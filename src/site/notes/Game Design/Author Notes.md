@@ -76,3 +76,7 @@ I can't guarantee support, which is why they are free.
 - **Stem** - An Unreal Engine 5.8 plugin that adds hierarchy guides for Unreal Engine's World Outliner, with selected and hovered path highlighting and adjustable line brightness and thickness.
   
 	- https://github.com/mippi-the-dork/Stem
+
+ - **Index** - An Unreal Engine 5.8 plugin that add persistent manual hierarchy ordering in the standard World Outliner. Allowing you to customize the order of actors and folders. 
+   
+	 - https://github.com/mippi-the-dork/Index
