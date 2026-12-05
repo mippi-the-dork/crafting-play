@@ -18,6 +18,17 @@ Start at level n = 0 with a value of 100. Compare linear growth of 20 per level 
 
 The difference gets larger as the number of upgrades grows. Check the whole supported level range, not just the first three entries.
 
+Bars show linear growth and the line shows compound growth, using the values above. Both begin at 100.
+
+```mermaid
+xychart-beta
+    title "Growth per level"
+    x-axis "Level" [0, 1, 2, 3, 4]
+    y-axis "Value" 0 --> 220
+    bar [100, 120, 140, 160, 180]
+    line [100, 120, 144, 172.8, 207.36]
+```
+
 ## Make a benefit saturate
 
 A simple diminishing-return formula for nonnegative investment x is B(x) = 100x / (x + 50). Both x and 50 use the same investment units. B is a percentage-point benefit approaching 100 but never reaching it at finite x.
@@ -29,6 +40,17 @@ A simple diminishing-return formula for nonnegative investment x is B(x) = 100x 
 | 100 | About 66.67 |
 | 150 | 75 |
 | 200 | 80 |
+
+The benefit curve shows why each equal investment buys less additional benefit. Values are rounded as in the table above.
+
+```mermaid
+xychart-beta
+    title "Diminishing returns"
+    x-axis "Investment" [0, 50, 100, 150, 200]
+    y-axis "Benefit points" 0 --> 100
+    line [0, 50, 66.67, 75, 80]
+```
+
 
 The first 50 investment gives 50 points. The next 50 gives about 16.67. If the benefit represents damage reduction, define how it combines with other mitigation and whether a cap is needed. Don't assume the curve alone prevents invulnerability when multiple rules combine.
 

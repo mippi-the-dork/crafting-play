@@ -94,6 +94,18 @@ Use a 1 to 5 rating for each dimension. A 1 means the evidence points to a major
 
 The total is 4 to 20 when all four items are rated. As an optional triage convention, 16-20 suggests a candidate for further validation, 11-15 suggests investigation and mitigation, and 4-10 suggests a major rethink. A high total cannot override an unresolved safety, accessibility, data loss or fundamental design issue. Unknown items remain open risks. Don't use the number to greenlight production.
 
+This trace turns an expectation into a testable rule change. Use it alongside the four-step audit, not as a score.
+
+```mermaid
+flowchart TD
+    A["Identify learned expectation"] --> B["Propose a change"]
+    B --> C["Provide cues and responses"]
+    C --> D["Test player interpretation"]
+    D --> E{"Fair and understandable?"}
+    E -->|Yes| F["Retain or refine"]
+    E -->|No| B
+```
+
 ### The rule of fair exchange
 
 If you take away something the player relies on, consider what replaces its function. That might be a different tool, a valuable insight, a new decision or an intentionally authored loss. The exchange doesn't have to be a reward. But the player should have a reason to keep engaging with the new rules.

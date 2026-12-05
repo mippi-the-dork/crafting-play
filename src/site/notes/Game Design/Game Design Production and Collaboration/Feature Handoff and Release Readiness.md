@@ -36,3 +36,6 @@ After release or the end of a feature cycle, compare the outcome to the original
 The goal of an autopsy is to improve how the team works, not to identify someone to blame for a design problem that became visible late.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+After launch, verify compatibility and decide how to contain problems during deployment. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
+

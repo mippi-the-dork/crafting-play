@@ -55,3 +55,6 @@ Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
 
 During full production, changes can affect the work of several departments. [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative design in production]] describes ways to contain experiments and retest shared behavior.
+
+A controlled test with live players also needs an exposure plan and a safety stop. See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
+

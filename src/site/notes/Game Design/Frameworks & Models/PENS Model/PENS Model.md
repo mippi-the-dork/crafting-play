@@ -26,6 +26,17 @@ The examples are design shorthand, not a validated questionnaire. Later need-fru
 
 A difficult game can satisfy competence, and a comfortable game can fail to satisfy it. Frustration with a failed attempt isn't automatically psychological need frustration. Find out what the player thought happened and why.
 
+A design lever does not directly determine a psychological need outcome. Use the three needs in the table as lenses, and collect evidence of the actual player experience.
+
+```mermaid
+flowchart TD
+    A["Design choices"] --> B["Situation in play"]
+    B --> C["Player interpretation"]
+    C --> D["Need-related experience"]
+    D --> E["Observe and ask"]
+    E --> A
+```
+
 ## The three psychological needs
 
 ### Autonomy
@@ -231,3 +242,6 @@ There isn't a one-to-one mapping between the eight Octalysis drives and the thre
 - Deci, Edward L., Richard Koestner and Richard M. Ryan. *A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation*. Psychological Bulletin, 1999.
 - Chen, Beiwen, et al. *Basic Psychological Need Satisfaction, Need Frustration, and Need Strength Across Four Cultures*. Motivation and Emotion, 2015.
 - Csikszentmihalyi, Mihaly. *Flow: The Psychology of Optimal Experience*. 1990.
+
+When working on live games, separate motivation and healthy return behavior from activity metrics. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+

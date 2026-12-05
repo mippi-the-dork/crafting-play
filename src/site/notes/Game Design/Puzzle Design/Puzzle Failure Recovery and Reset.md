@@ -22,6 +22,17 @@ A dead end is a state from which the goal can't be reached with the current rule
 
 Don't make an object respawn where it might duplicate itself. Specify what is removed, what is restored and which progress remains.
 
+A reset is a state transition, not a reward operation. This example separates whether recovery is needed from how it is performed.
+
+```mermaid
+flowchart TD
+    A["Player cannot progress"] --> B{"Reachable goal?"}
+    B -->|Yes| C["Continue or offer hint"]
+    B -->|No| D["Offer defined recovery"]
+    D --> E["Restore valid state"]
+    E --> F["Verify dependencies"]
+```
+
 ## Write the boundaries of a reset
 
 Imagine a room contains one battery. The player can take it outside the room and use it elsewhere. When they reset the first room, do they get a new battery? Does the remote machine lose power? What if another player has it?

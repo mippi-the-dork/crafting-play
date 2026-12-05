@@ -94,6 +94,17 @@ A designer can't directly set someone's mental model. Inspect what they're looki
 
 The player's interpretation influences the next action. That action changes the simulation and produces further evidence. The three spaces interact throughout play, rather than forming a one-way pipeline that ends once the game displays a result.
 
+The barrel example illustrates the loop among the three spaces. The same system event can lead to different mental models in different players.
+
+```mermaid
+flowchart TD
+    I["Player input"] --> S["System: damage resolved"]
+    S --> T["Story: barrel explodes"]
+    T --> M["Mental model: barrels explode"]
+    M --> N["Plan the next action"]
+    N --> I
+```
+
 ## 5. Application to Game Loop
 
 Grip illustrates the loop using a player shooting an explosive barrel. The following trace turns that idea into a debugging exercise.

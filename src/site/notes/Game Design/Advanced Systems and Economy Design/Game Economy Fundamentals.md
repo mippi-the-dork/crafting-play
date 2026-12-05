@@ -50,3 +50,6 @@ Take one game you know and sketch a resource, two ways to earn it and two ways t
 - Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Ernest Adams, *Fundamentals of Game Design*, third edition (2014), chapter 14, Core Mechanics.
+
+Once the game is released, existing balances and ownership become part of any change. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].
+

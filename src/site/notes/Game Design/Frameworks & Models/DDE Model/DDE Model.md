@@ -20,12 +20,9 @@ The design categories belong to the same layer. Dynamics and experience develop 
 
 ```mermaid
 flowchart TD
-    B["Blueprint"] --> D["Design"]
-    M["Mechanics"] --> D
-    I["Interface"] --> D
-    D --> Y["Dynamics"]
+    D["Design: blueprint, mechanics, interface"] --> Y["Dynamics"]
     Y --> E["Experience"]
-    E -.->|"Evidence for iteration"| D
+    E -.->|Evidence| D
 ```
 
 ## 1. Design

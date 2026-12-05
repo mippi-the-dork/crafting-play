@@ -56,3 +56,6 @@ If you want to specialize, choose one path from here.
 If your first project is getting too large, return to one smaller interaction. You can learn more from a tiny feature you can actually test than from a large design document that never becomes playable.
 
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
+
+If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].
+

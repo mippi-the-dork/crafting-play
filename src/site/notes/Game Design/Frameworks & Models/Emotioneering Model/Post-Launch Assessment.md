@@ -59,6 +59,17 @@ For a live game, a change may affect an economy, matchmaking pool or shared prog
 
 See [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] for structuring the review.
 
+After release, a design finding only becomes a useful change once the team checks the affected systems and verifies the result.
+
+```mermaid
+flowchart TD
+    A["Report or observation"] --> B["Identify affected version"]
+    B --> C["Confirm the problem"]
+    C --> D["Choose proportionate change"]
+    D --> E["Verify before release"]
+    E --> F["Compare after release"]
+```
+
 ## Monitoring and comparing versions
 
 A dashboard can help identify unusual changes in gameplay events and survey results. It can't tell you that players are experiencing an emotional peak in real time unless you've collected appropriate evidence for that claim.
@@ -81,3 +92,6 @@ When players express attachment to a character or desire for more of a particula
 
 - Livingston, Ian. *Post-launch in Games User Research*. In *Games User Research*, edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.
 - Drachen, Anders and Shawn Connor. *Game Analytics for Games User Research*. In *Games User Research*. Oxford University Press, 2018.
+
+If the game remains in active development after launch, follow [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] for version-aware evidence and recurring changes.
+

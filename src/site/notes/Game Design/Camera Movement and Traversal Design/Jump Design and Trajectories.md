@@ -37,6 +37,24 @@ For a landing at the starting height, total airborne time is 2a. At constant hor
 
 A landing higher or lower than takeoff changes the airborne time. Don't apply the equal-height formula to uneven terrain. The horizontal range also changes if the player can accelerate, brake or steer in the air.
 
+For the first example in the table, height is 4t minus 5t squared. These idealized samples are in seconds and meters, with landing at the launch height.
+
+| Time (s) | Height (m) |
+|---:|---:|
+| 0 | 0 |
+| 0.2 | 0.6 |
+| 0.4 | 0.8 |
+| 0.6 | 0.6 |
+| 0.8 | 0 |
+
+```mermaid
+xychart-beta
+    title "Jump height"
+    x-axis "Seconds" [0, 0.2, 0.4, 0.6, 0.8]
+    y-axis "Meters" 0 --> 1
+    line [0, 0.6, 0.8, 0.6, 0]
+```
+
 ## Shape the jump for the experience
 
 A variable-height jump may respond to releasing the button early by reducing upward speed or increasing downward acceleration. A faster fall may improve the rhythm of repeated jumps. Extra time around the apex can make landings easier to adjust. Those are different changes to the trajectory.

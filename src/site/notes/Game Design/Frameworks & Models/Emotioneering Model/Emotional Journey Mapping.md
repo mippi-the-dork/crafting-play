@@ -41,6 +41,17 @@ Suppose you're building a survival adventure. The player and a companion explore
 
 This is a target map. It says what we want to happen, not what will happen. It gives level design, narrative, gameplay, audio and art requirements they can actually work with.
 
+The expedition target map has a possible sequence of authored opportunities. These labels are intended experiences, not measurements of emotion.
+
+```mermaid
+flowchart TD
+    A["Arrival: curiosity"] --> B["Investigation: unease"]
+    B --> C["Threat: urgency"]
+    C --> D["Safety: relief"]
+    D --> E["Separation: concern"]
+    E --> F["Choose to search or escape"]
+```
+
 ## Player-driven journeys
 
 A single line through a story won't cover every possible playthrough. Players can take a different route, skip a conversation, retry an encounter or spend twenty minutes exploring something you thought would take two.

@@ -15,6 +15,16 @@ Expected value is the probability-weighted average of possible results. If the r
 
 Variance measures the probability-weighted squared distance from the mean. For these two attacks, variance is 0 and 100 damage points squared respectively. Standard deviation is the square root of variance, giving 0 and 10 damage points. Those numbers describe spread but don't fully describe the shape of the distribution.
 
+Same average damage, different reliability. This shows the chance to meet the 5-damage threshold, not the expected damage.
+
+```mermaid
+xychart-beta
+    title "Chance to deal at least 5"
+    x-axis ["Reliable", "Swingy"]
+    y-axis "Chance (%)" 0 --> 100
+    bar [100, 50]
+```
+
 ## Expected damage isn't time to kill
 
 If an enemy has 15 health and both attacks can be repeated with no other mechanics, reliable requires exactly two hits. Swingy requires one successful 20-damage hit. Under independent 50% success per attempt, the expected number of attempts is two, but some fights last much longer.

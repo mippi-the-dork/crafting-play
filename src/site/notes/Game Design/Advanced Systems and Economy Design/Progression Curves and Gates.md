@@ -35,6 +35,17 @@ If earnings average 50 XP per successful activity, reaching level 5 takes 14 suc
 
 A constant increment in XP cost produces a growing cumulative threshold. An exponential cost grows by a multiplier, rather than a fixed addition. Neither is inherently better. Compare expected effort against the pacing you want, then test actual players.
 
+Bars represent the incremental XP cost. The line is cumulative XP. Notice how the total grows faster even though each next cost increases by a fixed 50 after level 2.
+
+```mermaid
+xychart-beta
+    title "XP by level"
+    x-axis "Level" [1, 2, 3, 4, 5]
+    y-axis "XP" 0 --> 750
+    bar [0, 100, 150, 200, 250]
+    line [0, 100, 250, 450, 700]
+```
+
 ## Place gates where they serve the experience
 
 A gate is a condition that restricts access. It can be a resource payment, demonstrated ability, completed quest or world state. A resource gate can pace acquisition, but it doesn't demonstrate mastery unless the way to earn the resource actually requires that mastery.
@@ -55,3 +66,6 @@ Create a five-step progression route. Estimate the time for three player profile
 - Joris Dormans, *Integrating Emergence and Progression* (2011).
 
 Use [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and graphs]] to compare progression values over the entire supported range.
+
+Time-bounded progression adds missed weeks and returning players to the design problem. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+

@@ -32,19 +32,17 @@ Selector
 
 Each sequence must define what happens if the condition changes while an action is running. Retreat might interrupt patrol but should release its reserved destination when canceled.
 
-The example tree prioritizes retreat, then attack, then patrol. Each sequence has its own conditions. Read the tree along with the implementation's execution semantics.
+The example tree prioritizes retreat, attack, investigate, then patrol. The compact diagram shows initial eligibility on one evaluation, not the full tick or failure semantics. The text tree above specifies the actual conditions. Read it alongside your implementation's execution rules.
 
 ```mermaid
 flowchart TD
-    S["Selector"] --> R["1. Retreat sequence"]
-    S --> A["2. Attack sequence"]
-    S --> P["3. Patrol"]
-    R --> RC["Threatened"]
-    R --> RP["Retreat possible"]
-    R --> RA["Retreat"]
-    A --> AV["Player visible"]
-    A --> AP["Attack available"]
-    A --> AA["Attack"]
+    S["Selector, highest priority first"] --> R{"Retreat eligible?"}
+    R -->|Yes| A["Retreat"]
+    R -->|No| Q{"Attack eligible?"}
+    Q -->|Yes| B["Attack"]
+    Q -->|No| I{"Sound known?"}
+    I -->|Yes| C["Investigate"]
+    I -->|No| P["Patrol"]
 ```
 
 ## Build reusable behaviors

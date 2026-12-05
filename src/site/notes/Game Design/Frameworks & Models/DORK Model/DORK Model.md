@@ -21,20 +21,13 @@ If you want to examine a specific information or feedback problem, the [[Game De
 
 [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|The 3Cs]] applies player expectations to the relationship between motion, view and input interpretation.
 
-Use DORK as four related lenses when examining one design decision. These are not sequential production phases or a score.
+Use DORK as four related lenses when examining one design decision. These are not sequential production phases or a score. Use the four principles in the table above independently or together.
 
 ```mermaid
 flowchart TD
-    O["A design problem"]
-    O --> D["Deliberate Design: intent"]
-    O --> I["Organic Integration: relationships"]
-    O --> R["Reliable Consistency: expectations"]
-    O --> K["Kairos Moments: timing"]
-    D --> T["Prototype and observe"]
-    I --> T
-    R --> T
-    K --> T
-    T -.->|"Revise the decision"| O
+    O["A design problem"] --> L["Apply DORK lenses"]
+    L --> T["Prototype and observe"]
+    T -.->|Revise| O
 ```
 
 ## 1. **Deliberate Design:**

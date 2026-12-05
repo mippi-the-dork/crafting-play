@@ -52,3 +52,6 @@ Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playt
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
 
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.
+
+Return-rate comparisons need an explicit eligible cohort and complete observation windows. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
+

@@ -31,3 +31,6 @@ Specify whether progress belongs to the account, character, team or current sess
 For competitive play, separate permanent unlocks from skill ratings. A player with more unlocked options should not receive more rating points merely because they have spent more time playing. Decide what is allowed in each format and communicate those rules.
 
 See [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]], [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]], [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] and [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchmaking and Skill Differences]].
+
+For live seasons, consider which progress persists and how players rejoin friends. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+

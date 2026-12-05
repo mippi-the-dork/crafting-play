@@ -107,3 +107,6 @@ See [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check
 - Ravaja, Niklas, Timo Saari, Mikko Salminen, Jari Laarni, Jussi Holopainen and Aki Järvinen. *Emotional Response Patterns and Sense of Presence during Video Games: Potential Criterion Variables for Game Design*. NordiCHI, 2004.
 - Barrett, Lisa Feldman, Ralph Adolphs, Stacy Marsella, Aleix M. Martinez and Seth D. Pollak. *Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements*. Psychological Science in the Public Interest, 2019.
 - Vanden Abeele, Vero, Katta Spiel, Lennart Nacke, Daniel Johnson and Kathrin Gerling. *Development and Validation of the Player Experience Inventory: A Scale to Measure Player Experiences at the Level of Functional and Psychosocial Consequences*. International Journal of Human-Computer Studies, 2020.
+
+For released games, define version, eligibility and guardrails before comparing outcomes. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]].
+

@@ -78,6 +78,18 @@ Use [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choi
 | Economy alignment | Trace micro, meso and macro resource loops and conversions | Test representative builds, including extreme strategies |
 | Incentive audit | Compare rewarded behavior with the intended activity | Re-route rewards or adjust constraints and retest |
 
+Use the four checks before making a commitment. When the test reveals a collision, fix or accept the trade-off deliberately and validate again.
+
+```mermaid
+flowchart TD
+    A["Proposed hybrid"] --> B["Four compatibility checks"]
+    B --> C["Prototype the riskiest overlap"]
+    C --> D{"Conflict resolved?"}
+    D -->|Yes| E["Retain and verify"]
+    D -->|No| F["Revise or narrow scope"]
+    F --> C
+```
+
 ### Compatibility scorecard
 
 Rate each dimension 1-5, or mark Unknown. A 1 indicates a serious documented conflict, 3 indicates mixed evidence or an unresolved risk, and 5 indicates the representative test supports the design.

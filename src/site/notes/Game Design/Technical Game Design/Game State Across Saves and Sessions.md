@@ -39,3 +39,6 @@ Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interface
 
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+Live reward recovery needs a stable claim identity across revisions. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and try [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].
+

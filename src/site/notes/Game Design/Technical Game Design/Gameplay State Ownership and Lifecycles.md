@@ -32,8 +32,6 @@ One owner changes the authoritative fact. Other systems can request changes and 
 flowchart TD
     Q["Input or world request"] --> O["State owner"]
     O --> S["Committed gameplay state"]
-    S --> F["Feedback"]
-    S --> P["Persistence when required"]
-    S --> A["Other gameplay observers"]
+    S --> F["Feedback, persistence, observers"]
 ```
 

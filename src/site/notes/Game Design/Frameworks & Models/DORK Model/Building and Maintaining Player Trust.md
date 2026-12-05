@@ -82,3 +82,6 @@ Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback
 [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal affordances]] explores how consistent cues and surface rules help players trust the world.
 
 [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental persistence]] helps preserve the consequences of player actions, and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI testing]] separates expected behavior from misleading cues.
+
+In a live game, the promises established by previous versions matter when rules change. See [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|Live Balance Changes and Player Trust]] and [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]].
+

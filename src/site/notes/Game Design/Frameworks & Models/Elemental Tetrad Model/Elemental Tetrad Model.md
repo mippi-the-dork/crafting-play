@@ -53,6 +53,17 @@ Take persistent fog in a combat area. The artist may want it to establish atmosp
 
 The original *Silent Hill* on PlayStation provides a helpful observation: fog limits what the player can see while supporting unease and uncertainty. That is a useful way to examine the relationship between presentation, visibility and platform constraints. It doesn't establish what motivated every technical or creative decision made by the developers.
 
+One concrete way to use the tetrad after a proposed change. The four elements are interdependent, not four sequential stages of production.
+
+```mermaid
+flowchart TD
+    A["Proposed change"] --> B["Check all four elements"]
+    B --> C["Find affected dependencies"]
+    C --> D["Prototype the risky interaction"]
+    D --> E["Review evidence together"]
+    E --> A
+```
+
 ## The alignment and balance pipeline
 
 Start with the experience, not a prescribed order of departments. A prototype might start with an animation, a story scenario, a new input device or a rule. The starting point can change as the project develops.

@@ -18,6 +18,17 @@ Linear interpolation (lerp) between values a and b is a + (b - a)t. For a transi
 
 Smoothstep starts and ends with zero slope. Applying it to the door's normalized elapsed time produces a gentle start and finish. It doesn't guarantee that the door moves at a safe speed or has correct collision.
 
+Bars are the linear fraction. The line is smoothstep. Both start and finish at the same values, but the change is distributed differently across time.
+
+```mermaid
+xychart-beta
+    title "Linear and smoothstep"
+    x-axis "Normalized time" [0, 0.25, 0.5, 0.75, 1]
+    y-axis "Fraction" 0 --> 1
+    bar [0, 0.25, 0.5, 0.75, 1]
+    line [0, 0.15625, 0.5, 0.84375, 1]
+```
+
 ## A fixed duration is different from following a target
 
 For a one-second transition, calculate t = clamp(elapsed / 1 second, 0, 1) and interpolate from a stored start to a stored end. If the target moves every frame, a follow system may instead repeatedly move a fraction of the current error. Using the same fraction per frame makes behavior depend on frame rate.

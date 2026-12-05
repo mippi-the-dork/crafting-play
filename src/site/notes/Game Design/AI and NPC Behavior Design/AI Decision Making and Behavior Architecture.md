@@ -27,3 +27,16 @@ Avoid changing decisions every update without a reason. Define commitments, inte
 See [[Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI\|state machines]], [[Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers\|behavior trees]], [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|utility AI]] and [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|goal-oriented planning]]. Pick the simplest approach that supports the experience and authoring workflow.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+Choice and execution have different responsibilities. A rule can invalidate the chosen action while it runs.
+
+```mermaid
+flowchart TD
+    A["Read relevant facts"] --> B["Choose action"]
+    B --> C["Check requirements"]
+    C --> D["Execute and observe"]
+    D --> E{"Still appropriate?"}
+    E -->|Yes| D
+    E -->|No| B
+```
+

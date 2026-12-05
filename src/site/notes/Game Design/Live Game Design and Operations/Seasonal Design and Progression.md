@@ -1,0 +1,36 @@
+---
+{"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/seasonal-design-and-progression/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter with practical examples and study activities.
+
+A season is a bounded period of content, rules or progression. It can offer a fresh challenge, storyline or different way to play. It doesn't need to reset the whole game.
+
+## Decide what lasts beyond a season
+
+| State | Example policy |
+|---|---|
+| Permanent ownership | Earned cosmetic remains available |
+| Seasonal progression | Rank resets next season |
+| Seasonal currency | Converts under stated rules |
+| Temporary rules | Event modifier ends at announced time |
+| Story content | Remains accessible or has an archive policy |
+
+Write these rules before building rewards. A player who earns something near the end should know whether they can claim, use and keep it. Don't store permanent ownership as a temporary event flag.
+
+## Set a realistic completion path
+
+Suppose a four-week season requires 400 points. A player can earn 160 points each week from flexible activities. Three ordinary weeks suffice. A missed week doesn't prevent completion.
+
+| Weeks completed | Points |
+|---|---:|
+| 1 | 160 |
+| 2 | 320 |
+| 3 | 480 |
+| 4 | 640 |
+
+These are fictional design values, not telemetry. Check actual activity duration, accessibility and whether progression favors one repetitive strategy. Read [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+
+Test someone who starts late, someone who reaches the cap early and someone who claims a reward after the event ends. Coordinate with [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] on the exact cutoff.
+
+See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

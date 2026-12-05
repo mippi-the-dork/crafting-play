@@ -19,6 +19,16 @@ Suppose the shield restores 10 points per second, starts at 15 and has a maximum
 
 The function's domain is the input range where the rule is defined. The output range is the set of values it can produce. A formula for negative elapsed time isn't needed here because the model doesn't allow that input.
 
+The graph samples the shield formula at whole seconds. The original table includes the exact cap at 3.5 seconds, so the straight segment from 3 to 4 seconds is only a sampled approximation.
+
+```mermaid
+xychart-beta
+    title "Shield recovery"
+    x-axis "Seconds" [0, 1, 2, 3, 4, 5]
+    y-axis "Shield points" 0 --> 60
+    line [15, 25, 35, 45, 50, 50]
+```
+
 ## Compare the shapes
 
 | Shape | Example use |

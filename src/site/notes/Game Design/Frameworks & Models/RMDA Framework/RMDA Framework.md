@@ -90,6 +90,17 @@ Art, sound, narrative and interface can shape those conditions. RMDA's inclusion
 
 The paper presents this taxonomy as a proposal. It doesn't establish that MDA's problems have been eliminated or that every studio should adopt RMDA.
 
+A practical way to trace the RMDA taxonomy in a prototype, rather than treating desired emotion as a guaranteed output.
+
+```mermaid
+flowchart TD
+    A["Desired emotional response"] --> M["Specify entity mechanics"]
+    M --> D["Observe runtime dynamics"]
+    D --> E["Investigate experience"]
+    E --> R["Revise mechanics or intent"]
+    R --> M
+```
+
 ## 4. Connecting Aesthetics Objectives
 
 ### 4.1 Significance of Aesthetics

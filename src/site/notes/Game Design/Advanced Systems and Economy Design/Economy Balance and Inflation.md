@@ -55,3 +55,6 @@ Avoid removing existing resources just because the number looks large. Durable i
 
 - Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+
+A live economy includes prior player investments and persistent balances. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] before changing reward rates.
+

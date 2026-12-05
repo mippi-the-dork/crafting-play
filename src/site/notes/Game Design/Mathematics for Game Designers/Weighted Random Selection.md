@@ -18,6 +18,16 @@ With integer weights, draw an integer uniformly from 0 through 9. Values 0-5 sel
 
 If ore is ineligible, remove it before drawing. Wood now has probability 6/7, crystal 1/7. The weights aren't absolute percentages. Adding an item or changing a weight can affect every other item's probability.
 
+With the given weights, these are the probabilities for one independent draw. A short series of draws need not follow these proportions exactly.
+
+```mermaid
+xychart-beta
+    title "Reward probability"
+    x-axis ["Wood", "Ore", "Crystal"]
+    y-axis "Chance (%)" 0 --> 100
+    bar [60, 30, 10]
+```
+
 ## Define the edge cases
 
 - Zero-weight entries cannot be selected.

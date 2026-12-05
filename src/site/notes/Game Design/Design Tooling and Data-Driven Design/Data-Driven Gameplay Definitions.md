@@ -27,3 +27,6 @@ If a designer needs to define a new kind of firing behavior, adding another numb
 Epic Games' *Data Driven Gameplay Elements* documentation provides one engine-specific example of data and curve tables. [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and references]] covers stable IDs, and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] establishes the safe data domain.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+Runtime data changes need release controls and compatibility checks. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
+

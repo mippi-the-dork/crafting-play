@@ -143,6 +143,17 @@ A quick diagnostic asks what the intended motivation is, which rule changes the 
 | Session fit | Can players make worthwhile progress within relevant time constraints? | Session observation, interruption and save tests |
 | Friction isolation | Do secondary systems support or productively challenge the primary motivation? | Comparison tests and actual incentive behavior |
 
+The audit connects the promised experience to evidence rather than a predicted commercial outcome. Use the four checks above to identify what to test.
+
+```mermaid
+flowchart TD
+    A["Promised player fantasy"] --> B["Identify core activity"]
+    B --> C["Four motivation checks"]
+    C --> D["Prototype risky friction"]
+    D --> E["Observe actual play"]
+    E --> B
+```
+
 ### Motivation risk scorecard
 
 Rate 1-5 per dimension, or Unknown. 1 indicates serious unresolved issues, 3 mixed evidence or uncertainty, and 5 representative evidence supporting the proposed intent.

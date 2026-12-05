@@ -65,6 +65,16 @@ The first route completes with more credits than the investment route. The third
 
 If surplus scrap has no value after the final round, the investment faces a short payback horizon. If the workshop persists into the next contract, its value may change. That would be a different scenario with a different end condition.
 
+End credits for the three example approaches. All three meet the contract, but the credit count alone cannot capture the value of the remaining scrap and kits.
+
+```mermaid
+xychart-beta
+    title "Credits after eight rounds"
+    x-axis ["Direct", "Investment", "Kits"]
+    y-axis "Credits" 0 --> 30
+    bar [24, 16, 21]
+```
+
 ## Trace the full state space
 
 The following counts come from enumerating all valid action histories, merging identical end-of-round states only for the distinct-state count. Every history counts once, not according to how likely a player is to choose it.

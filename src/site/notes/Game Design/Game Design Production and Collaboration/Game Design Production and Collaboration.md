@@ -47,3 +47,6 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity m
 [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World production]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring]] address common challenges when many content authors work with shared systems.
 
 The [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] study paths address the work of putting feature definitions into practice, with shared ownership, debugging, authoring and validation.
+
+For an ongoing service, plan release support alongside content capacity. See [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]] and [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]].
+

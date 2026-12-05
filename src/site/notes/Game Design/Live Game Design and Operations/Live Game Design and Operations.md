@@ -1,0 +1,36 @@
+---
+{"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-game-design-and-operations/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** Study path under active development.
+
+A game that's still running after launch has two design problems. You're designing the experience players have today, and you're designing how that experience can change without breaking the game they've already invested in.
+
+Live operations (live ops) is the ongoing work of running, supporting and updating a released game. Live game design concerns the rules, content, progression, rewards and player experience. The two overlap, but a designer isn't automatically responsible for service infrastructure, incident response or deployment.
+
+## Pick a starting point
+
+| Problem | Read |
+|---|---|
+| Decide what to update | [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|Live Game Design Fundamentals]], [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]] |
+| Plan recurring content | [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]], [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]] |
+| Understand return behavior | [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]], [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]], [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] |
+| Learn from the live game | [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]], [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] |
+| Change existing systems | [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]], [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|Live Balance Changes and Player Trust]] |
+| Release safely | [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] |
+| Support players | [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]], [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]] |
+| Work sustainably | [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]], [[Game Design/Live Game Design and Operations/Sunset and Long-Term Access\|Sunset and Long-Term Access]] |
+| Practice | [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] |
+
+```mermaid
+flowchart TD
+    A["Player experience today"] --> B["Observe and investigate"]
+    B --> C["Choose a change"]
+    C --> D["Validate before release"]
+    D --> E["Release and monitor"]
+    E --> A
+    E --> F["Stop or recover if needed"]
+    F --> B
+```
+
+Read [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|core loops]], [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]] and [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production]] alongside this section. Live games add deployed versions, persistent player state, support obligations and decisions made under incomplete evidence.

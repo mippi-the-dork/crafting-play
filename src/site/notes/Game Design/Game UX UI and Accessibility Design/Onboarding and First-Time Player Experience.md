@@ -47,3 +47,6 @@ See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level De
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).
 - Celia Hodent, *The Gamer's Brain* (2017).
+
+An experienced player returning to an unfamiliar version needs different onboarding from a new player. See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|Live Game Design Fundamentals]].
+

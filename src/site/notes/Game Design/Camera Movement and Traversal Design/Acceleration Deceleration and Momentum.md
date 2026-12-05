@@ -27,6 +27,16 @@ Use compatible units. These are ideal continuous motion equations, not guarantee
 
 Doubling speed quadruples stopping distance if braking stays constant. That can affect ledge placement and how early a camera needs to reveal a hazard.
 
+At the same braking magnitude of 10 m/s², stopping distance grows with the square of starting speed. The fourth row above uses a different braking magnitude and is not plotted.
+
+```mermaid
+xychart-beta
+    title "Ideal stopping distance"
+    x-axis ["2 m/s", "4 m/s", "6 m/s"]
+    y-axis "Meters" 0 --> 2
+    bar [0.2, 0.8, 1.8]
+```
+
 ## Choose how turns work
 
 A character could immediately change the direction of velocity when input changes, preserve some sideways momentum or depend on character facing and steering. Test a full reversal separately from a 90-degree turn. A player may feel in control when running in a straight line but slide past every doorway.
