@@ -24,4 +24,14 @@ A broad phase is a fast way to find possible collisions. The more detailed narro
 
 Test initial overlap, exact contact, very fast movement across a thin obstacle and disabled collision channels. Use engine collision queries where appropriate, and work with engineers on swept movement for tunneling problems. See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|combat hit volumes]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera collision]].
 
+## A fast projectile can miss a target in an endpoint test
+
+A projectile travels along the x-axis from (0, 0) to (10, 0) in one simulation step. A circular target is centered at (5, 0) with radius 1 meter. Neither endpoint is inside the circle, but the segment clearly crosses it.
+
+For a nonzero segment from A to B, calculate t = clamp(((C - A) · (B - A)) / |B - A|², 0, 1), where C is the circle center. The closest point on the segment is A + t(B - A). Here t = 0.5, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the circle.
+
+For a target at (5, 2), the closest point is still (5, 0), but the distance is 2 meters and the test fails.
+
+A segment test models a point moving along a line. If the projectile has volume, use a suitable swept shape or expand the simple static target shape by the projectile radius where that geometry permits it. For moving targets, collision timing gets more involved. Work with engineering to resolve which hit happened first, especially when a wall and a target share a step. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

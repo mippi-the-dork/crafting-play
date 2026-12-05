@@ -26,4 +26,24 @@ When a sound occurs during a search, decide whether it overrides the current loc
 
 See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|memory and beliefs]] for the underlying information.
 
+## Trace a search through a small encounter
+
+A guard hears a sound at a storage room. It walks there, waits 2 seconds while checking the area, then checks one nearby hiding spot if that spot is reachable. It returns to its routine if no new evidence appears.
+
+```mermaid
+flowchart TD
+    A["Hear sound"] --> B["Investigate position"]
+    B --> C["Check area"]
+    C --> D{"New evidence?"}
+    D -->|Yes| E["Evaluate evidence"]
+    D -->|No| F["Check nearby hiding spot"]
+    F --> G["Return to routine if clear"]
+```
+
+This is a basic search sequence, not the complete guard state machine. A confirmed sighting can interrupt it at any point. A blocked route needs its own fallback and feedback.
+
+Watch the player during the search. They should be able to work out which space is dangerous without knowing the exact algorithm. Test from behind a wall and from a place where the player can see the guard but the guard can't see them. Record which cues tell the player the search is still active.
+
+A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practicum]].
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

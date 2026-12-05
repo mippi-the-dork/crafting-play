@@ -25,4 +25,19 @@ A position includes the origin. A direction doesn't. Translating a camera change
 
 See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] for camera-relative movement and reference frame choices.
 
+## Work through camera-relative input
+
+Suppose a top-down camera rotates 90 degrees counterclockwise from its initial alignment with the world. Its right direction is now (0, 1) and its forward direction on the ground plane is (-1, 0). If the player presses right and forward together, the raw world displacement direction is (-1, 1).
+
+Clamp the combined input length to 1 if diagonals should have the same maximum speed as cardinal movement. The resulting direction is approximately (-0.707, 0.707). At 4 m/s, that's roughly (-2.828, 2.828) m/s.
+
+| Input (right, forward) | World direction before clamping |
+|---|---|
+| (1, 0) | (0, 1) |
+| (0, 1) | (-1, 0) |
+| (1, 1) | (-1, 1) |
+| (0, 0) | (0, 0) |
+
+For a pitched 3D camera, decide how to construct a ground-plane basis. Projecting the view forward onto the ground can produce a nearly zero vector when looking straight down. Define a fallback or use camera yaw. Don't normalize every nonzero analog input, since that would turn a gentle stick tilt into full-speed movement. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] and [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|Player Movement Fundamentals]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

@@ -39,4 +39,22 @@ A locked door might require a key. Reaching a room while holding the key is a di
 
 A graph doesn't prove a route is physically traversable or enjoyable. Check the geometry and player abilities in the prototype. See [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|world topology]], [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI navigation]] and [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]]. Amit Patel's *Red Blob Games* has interactive explanations of graph search and grids.
 
+## The same room can have different reachable futures
+
+Build a small route model with three places: Entry, Supply and Exit. Entry connects to Supply, where the player can collect a key. Exit can only be reached from Entry while holding the key.
+
+```mermaid
+flowchart TD
+    A["Entry, no key"] --> B["Supply, no key"]
+    B --> C["Supply, key"]
+    C --> D["Entry, key"]
+    D --> E["Exit, key"]
+```
+
+This diagram shows one valid solution through the state graph, not every possible movement edge. Returning from Supply without collecting the key is also possible. It leads back to the original Entry state.
+
+If a reachability tool marks Entry as visited without recording key possession, it might never explore Entry with the key. The tool could report that Exit is unreachable even when the design is fine. A visited state needs to identify every aspect of the world that changes the available transitions.
+
+Think about consumable keys, switches, unlocked shortcuts and one-way drops the same way. Don't represent irrelevant details that make the state space enormous. See [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]], [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]] and Amit Patel's Introduction to the A\* Algorithm (Red Blob Games) for the underlying graph search.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

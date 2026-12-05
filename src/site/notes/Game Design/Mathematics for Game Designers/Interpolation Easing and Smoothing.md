@@ -37,4 +37,22 @@ For exponential smoothing toward a fixed target with decay rate k in inverse sec
 
 For rotations, use an appropriate angle or quaternion interpolation method and define arc behavior. Lerp isn't a universal substitute for a motion controller. See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assists]].
 
+## Tune a follow camera in seconds, not frames
+
+For exponential smoothing, half-life is the time required to remove half the remaining error while the target stays fixed. If you want a 0.25 second half-life, use alpha = 1 - 2^(-dt / 0.25) in the lerp update. The equivalent decay constant is ln(2) / 0.25, or about 2.773 per second.
+
+A sudden target move from 0 to 8 meters leaves this much position error:
+
+```mermaid
+xychart-beta
+    title "Camera error"
+    x-axis "Seconds" [0, 0.25, 0.5, 0.75, 1]
+    y-axis "Error (m)" 0 --> 8
+    line [8, 4, 2, 1, 0.5]
+```
+
+That curve never reaches the target exactly in finite time in the mathematical model. If the camera must settle completely, define a snap tolerance. A moving target may produce persistent lag. A shorter half-life reduces lag, but can also expose rapid changes in target position.
+
+Try the same fixed target at 30 and 120 updates per second. Then try sudden reversals and collisions separately, since obstacle handling and a moving target change the assumptions. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|Camera Assistance and Player Control]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

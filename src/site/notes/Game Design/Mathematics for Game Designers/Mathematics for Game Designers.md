@@ -53,6 +53,22 @@ These are resources you can work through alongside Crafting Play. Some teach mat
 
 Try one exercise while using each resource. Draw a vector from an enemy to its target, graph two reward curves or make a tiny weighted route graph. Change a value and predict what will happen before you look at the result.
 
+## Pick a small problem and predict an answer
+
+Don't start by trying to memorize all of linear algebra. Pick a feature, define its inputs, work a few examples by hand and compare those results with the prototype.
+
+| If you're working on... | Start with... | Then test... |
+|---|---|---|
+| A shield or guard vision arc | [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|Dot Product and Directional Tests]] | Targets just inside and outside the angle. |
+| A jumping character | [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|Kinematics Speed and Acceleration]] | Takeoff, apex and landing in your greybox. |
+| A follow camera | [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation Easing and Smoothing]] | Lag during a reversal and after a sudden stop. |
+| A reward table | [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]] | The chance of meeting a required cost. |
+| A locked route | [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] | The route before and after the key is collected. |
+
+Write down what each number means, including units, and which parts of the example are assumptions. Change one input and predict the new output before running the test. If the prediction is wrong, find out which part of the calculation or implementation doesn't match the rule.
+
+The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practicum]] also combines range, angle, obstruction, timing and random damage.
+
 ## Further reading
 
 - Fletcher Dunn and Ian Parberry, *3D Math Primer for Graphics and Game Development*, second edition. The authors also make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.

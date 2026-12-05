@@ -29,4 +29,30 @@ Martin Walsh's *Modeling Perception and Awareness in Tom Clancy's Splinter Cell 
 
 Test edge of range, exact angle, occlusion, sound behind a wall, simultaneous stimuli and losing a target. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI memory]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth detection]].
 
+## Build a detection meter with explicit sampling rules
+
+For an example guard, let sight exposure be a value from 0 to 1. While the target passes range, angle and line-of-sight tests, add 0.5 per elapsed simulation second. When it fails the tests, subtract 0.25 per second. Clamp exposure to the supported range.
+
+Start at 0. Suppose the player is visible for 1 second, hidden for 1 second and then visible for another 1.5 seconds.
+
+| Interval | Visibility | Exposure at end |
+|---|---|---:|
+| 0 to 1 s | Clear | 0.5 |
+| 1 to 2 s | Hidden | 0.25 |
+| 2 to 3.5 s | Clear | 1 |
+
+```mermaid
+xychart-beta
+    title "Detection exposure"
+    x-axis "Seconds" [0, 0.5, 1, 1.5, 2, 2.5, 3, 3.5]
+    y-axis "Exposure" 0 --> 1
+    line [0, 0.25, 0.5, 0.375, 0.25, 0.5, 0.75, 1]
+```
+
+These are authored numbers for a teaching example, not values from a shipped game. Confirm detection at 1. Decide separately how long a confirmed guard remains alert. Don't immediately revert to unaware when exposure dips below 1.
+
+Sample the target on a known schedule. A raycast every 0.2 seconds won't necessarily catch a player visible for only 0.05 seconds. Decide whether that is acceptable gameplay, then align the visible feedback with the actual sensing behavior. Martin Walsh's chapter in *Game AI Pro 2* discusses sight and awareness as related but distinct parts of the stealth experience.
+
+See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]].
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

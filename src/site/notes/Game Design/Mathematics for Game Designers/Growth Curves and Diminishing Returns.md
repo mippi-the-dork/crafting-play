@@ -56,4 +56,22 @@ The first 50 investment gives 50 points. The next 50 gives about 16.67. If the b
 
 Graph the curve, check its domain and look at the marginal gain, meaning what the next unit buys. Use actual rounding rules and compare affordability over time. [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|progression curves]], [[Game Design/Advanced Systems and Economy Design/Upgrade Systems\|upgrades]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]] show where those decisions matter.
 
+## Damage reduction and effective health
+
+Effective health is the amount of incoming damage a character can survive before a particular mitigation rule is applied. For a character with 100 health, damage reduction r between 0 and 1 (excluding 1), and no rounding, bypass or other modifiers, effective health is 100 / (1 - r).
+
+| Damage reduction | Effective health |
+|---:|---:|
+| 0% | 100 |
+| 25% | About 133.33 |
+| 50% | 200 |
+| 75% | 400 |
+| 90% | 1,000 |
+
+Each equal percentage point of reduction is worth more raw damage tolerance as you approach 100%. A curve with diminishing returns in the displayed reduction statistic may still produce strong growth in effective health.
+
+For the earlier formula B(x) = 100x / (x + 50), if B is damage reduction in percentage points, effective health becomes 100 × (1 + x / 50). Under these assumptions, it grows linearly with investment even though the reduction percentage saturates.
+
+Use the outcome players care about when choosing a balance curve. An integer hit model still needs breakpoint tests, and a healing or regeneration system changes survivability. See [[Game Design/Combat Design/Damage Health and Survivability\|Damage Health and Survivability]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Balancing and Tuning Mechanics]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

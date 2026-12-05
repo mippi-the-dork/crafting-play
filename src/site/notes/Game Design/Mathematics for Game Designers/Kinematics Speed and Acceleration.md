@@ -48,4 +48,14 @@ The actual engine may integrate movement in discrete steps, use different gravit
 
 [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]] works backward from design targets. [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|time steps]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] cover the difference between predicting a motion and evaluating how it feels.
 
+## Work backward from jump height and airtime
+
+Suppose a designer wants a jump that rises 1.5 meters and lands back at its starting height after 0.8 seconds. Assume a single constant downward acceleration and no collision. The time to the apex is 0.4 seconds.
+
+At the apex, vertical velocity is zero. With height h and time to apex T, the required gravity magnitude is 2h / T², and the launch speed is 2h / T. In this example those values are 18.75 m/s² and 7.5 m/s respectively. Gravity points down.
+
+If horizontal speed stays at 5 m/s, the theoretical range is 4 meters. Don't build a 4-meter mandatory gap just because that's the mathematical maximum. Radius, landing clearance, acceleration before takeoff, input timing and the actual movement integration all affect usability.
+
+Draw the target envelope in a greybox, then test the available jump from different approach speeds and input times. [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump Design and Trajectories]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] are where the reference model becomes level design guidance.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

@@ -26,4 +26,20 @@ Decide who can share information and what the shared report means. Instant perfe
 
 Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] for observations and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] for communication. In [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]], the agent pursues last-seen information without reading a hidden current player location.
 
+## Give each observation a source and a lifetime
+
+At simulation time 4 seconds, a guard sees the player at the gate. At time 6, sight is lost. At time 8, the guard hears a noise at the fountain. The noise doesn't prove the player is there.
+
+| Time | Information | Interpretation |
+|---:|---|---|
+| 4 s | Seen player at gate | Confirmed observation at that moment. |
+| 6 s | Lost contact | Current player location unknown. |
+| 8 s | Heard noise at fountain | New candidate for investigation. |
+
+If the guard stores only one vector called TargetPosition, both sight and sound may overwrite it. The decision system then has no way to distinguish a confirmed sighting from an unverified sound.
+
+A small observation record can hold location, source type, subject if known, time observed and time received. Expire or reduce its influence under a stated rule. Decide whether sound can replace the current search destination without deleting the last confirmed sighting.
+
+Test delayed reports. A report received at time 9 about a sighting at time 3 shouldn't automatically replace a direct sighting at time 4 simply because it arrived later. A later arrival isn't necessarily newer evidence. See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

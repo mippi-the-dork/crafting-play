@@ -25,4 +25,14 @@ Tangent is useful for extracting a width or height from an angle. In an ideal pe
 
 Try aiming from the four quadrants and across the angle wrap boundary. [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]], [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|rotations]] use these relationships.
 
+## Build a fan of projectiles without duplicating the center
+
+An aimed attack fires five projectiles across a 60-degree arc, including both boundaries. Measured relative to the aim direction, the offsets should be -30, -15, 0, 15 and 30 degrees.
+
+For N projectiles including both ends of an arc of width W, with N at least 2, the offset of projectile i is -W/2 + i × W/(N - 1), for i from 0 through N - 1. If N is 1, place the shot at the center and avoid division by zero.
+
+With four projectiles, the offsets are -30, -10, 10 and 30 degrees. There is no center shot. If the design requires one, choose an odd count or define a different pattern.
+
+A full radial pattern uses a different rule. Its first and last directions must not represent the same location on the circle. See [[Game Design/Combat Design/Ranged Combat Design\|Ranged Combat Design]] and [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]]. For tuning, show the actual shot directions in the editor instead of expecting a designer to infer them from a count and angle.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

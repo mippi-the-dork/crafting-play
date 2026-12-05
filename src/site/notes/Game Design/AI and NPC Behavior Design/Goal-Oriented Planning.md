@@ -37,4 +37,19 @@ A valid plan at selection time may become invalid during execution. If another a
 
 Jeff Orkin's *Three States and a Plan: The AI of F.E.A.R.* (GDC, 2006) discusses real-time action planning in a shipped game. That doesn't mean planning is required for every NPC. Use [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] to compare the alternatives and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|world affordances]] to define usable actions.
 
+## Replan when an expected effect doesn't happen
+
+The guard plans to collect a key and enter a room. Now give it another way in, through a vent it can crawl through. Use simple authored cost units.
+
+| Route | Steps and costs | Total |
+|---|---|---:|
+| Door | Move to key (2), take key (1), move to door (2), unlock (1), pass (1) | 7 |
+| Vent | Move to vent (3), crawl through (6) | 9 |
+
+The vent route is only available to agents with the necessary ability. The door route is initially cheaper. During execution, someone else takes the key. The guard can't apply the Take key effect because the precondition is no longer true.
+
+If it can use the vent, it may plan that alternative from its updated state. Recalculate movement costs from where it actually is. If there's no valid plan, don't keep asking for the missing key every update. Choose a documented failure response, such as requesting help, defending the entrance or waiting for the world state to change.
+
+These costs describe a selection policy, not measured travel times. The examples omit inventory capacity and other possible constraints. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]], [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

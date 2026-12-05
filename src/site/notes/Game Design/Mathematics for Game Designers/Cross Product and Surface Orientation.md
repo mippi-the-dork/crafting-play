@@ -24,4 +24,14 @@ For wall movement, projecting a displacement d onto a plane with unit normal n i
 
 See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate conventions]] and [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]]. Try constructing the same vectors in Immersive Linear Algebra's interactive figures.
 
+## Construct a slope-aligned movement basis
+
+You want an NPC to move along a ramp without trying to push directly into the ramp surface. Let the unit surface normal be (0, 0.6, 0.8), with +z up, and let the desired direction be (0, 1, 0). The dot product is 0.6. Subtract 0.6 times the normal to get the tangent displacement (0, 0.64, -0.48). Its length is 0.8.
+
+If you want a unit travel direction along the surface, divide by 0.8 to get (0, 0.8, -0.6). If instead the goal is to retain only the tangential part of the original velocity, don't normalize it.
+
+A surface frame can use a normalized tangent t, the normal n and a sideways direction computed from n × t. Test the cross-product order in your engine with known direction vectors.
+
+Two edge cases matter. A requested direction parallel to the normal projects to zero, and tiny changes in surface normals across mesh triangles can make the frame flicker. Handle the first explicitly and investigate the second with [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]]. Whether movement should respect this slope at all belongs in [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

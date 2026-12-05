@@ -41,4 +41,19 @@ Run the exact integer-ticket case first. Then sample many draws to check impleme
 
 See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]], [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|seeds]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]]. The math checks the distribution. It doesn't tell you whether the reward pacing works for players.
 
+## Check how adding one item affects the rest of a loot table
+
+Suppose the wood, ore and crystal table from above gains a sword with weight 10. The eligible total is now 20, not 10.
+
+| Entry | Original chance | Chance with sword |
+|---|---:|---:|
+| Wood | 60% | 30% |
+| Ore | 30% | 15% |
+| Crystal | 10% | 5% |
+| Sword | Not eligible | 50% |
+
+A designer who adds the sword without reviewing the rest of the table has effectively halved the drop rate of every existing item. If crystal is needed to craft a progression item, that change can alter the economy in a location the designer never opened.
+
+To preserve a fixed 10% crystal chance, you could first roll whether crystal is selected and then draw from the remaining eligible items if it isn't. That is a two-stage distribution, not the original single weighted draw. Define what happens if the second stage has no eligible items. See [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]]. A loot table editor should preview effective chances after all eligibility filters, not just display the authored weights.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

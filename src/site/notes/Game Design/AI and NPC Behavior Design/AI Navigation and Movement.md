@@ -26,6 +26,24 @@ Specify clearance, speed, special traversal, path constraints and failure behavi
 
 Test dynamic obstacles and changing access. A restored bridge needs a usable navigation connection, or agents may continue using a much longer route. Coordinate with [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|traversal networks]], [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|world state integration]].
 
+## Diagnose a guard that won't walk through a doorway
+
+The guard's debug goal is on the other side of the door. Before changing the AI's decision logic, establish which layer is refusing the request.
+
+| Observation | Investigate |
+|---|---|
+| No destination selected | Goal requirements or action eligibility. |
+| Destination selected, no complete route | Navigation connectivity, agent clearance, locks. |
+| Route ends at the door | Link requirement or path is only partial. |
+| Route goes through, movement stops | Collision, avoidance, animation or locomotion. |
+| Agent reaches the doorway and never completes | Arrival tolerance or interaction state. |
+
+Suppose the doorway requires a door-opening interaction before traversal. The path can include a conditional link, but the guard still has to execute the opening action and wait until the passage is usable. If the door locks during that wait, the navigation layer needs a useful failure result.
+
+Make a fixture with an open door, closed unlocked door and closed locked door. Run it using at least two agent sizes. Display the requested destination, actual path status, next waypoint and movement result at the same time.
+
+If the navmesh route is valid but an animation prevents the character from moving, adjusting the pathfinding cost won't fix it. See [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph search]] distinguishes abstract paths from physical movement. [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vectors]] and [[Game Design/Mathematics for Game Designers/Cross Product and Surface Orientation\|surface orientation]] help describe movement in space.

@@ -33,4 +33,17 @@ A ratio of health to expected damage is not generally a valid exact estimate of 
 
 Compare percentiles, failure streaks and the probability of meeting a meaningful threshold. Averages from a simulation have sampling uncertainty. Record the assumptions and sample count. See [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]], [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|economy modeling]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
 
+## Compare two rewards that have the same expected value
+
+A mission pays either a guaranteed 20 credits or 100 credits with a 20% success chance and nothing otherwise. Both average 20 credits per attempt. Assume independent attempts and no other income. A player needs at least 20 credits after three missions to buy a required tool.
+
+| Reward model | Expected total | Chance of affording tool |
+|---|---:|---:|
+| Guaranteed | 60 | 100% |
+| Random | 60 | 48.8% |
+
+The random model fails whenever all three missions pay nothing, which has probability 0.8³ = 0.512. More than half the players would still be blocked at this point, even though their average income matches the guaranteed model.
+
+If the tool is optional, that variability might support different strategies. If it's needed to continue the story, you've tied access to a random event. Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]] to decide which rewards can vary. When tuning the economy, report the share of players able to pay a required cost, not just average balances.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

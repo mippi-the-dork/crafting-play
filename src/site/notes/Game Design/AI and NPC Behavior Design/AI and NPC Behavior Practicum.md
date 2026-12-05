@@ -91,4 +91,22 @@ Next, prototype an NPC in the basin. Define how it selects a path to the request
 
 Keep the sensing, decision and execution traces available. If a player says the guard is cheating, inspect which observations reached the decision system before changing its behavior.
 
+## Test a single change to the priority order
+
+In the baseline, the guard ignores sound while it has unexpired confirmed memory. Try a variant that prioritizes a new sound over continuation of Chase or Search, but still prioritizes confirmed sight over sound.
+
+Keep every other rule the same. Starting at Patrol, use the following inputs in both models.
+
+| Tick | Sight | Sound | Baseline | Variant |
+|---:|---|---|---|---|
+| 1 | R | None | Chase, R, 2 | Chase, R, 2 |
+| 2 | None | M | Search, R, 1 | Investigate, M, 1 |
+| 3 | None | None | Search, R, 0 | Investigate, M, 0 |
+| 4 | None | None | Patrol, H, 0 | Patrol, H, 0 |
+| 5 | R | M | Chase, R, 2 | Chase, R, 2 |
+
+The variant can be redirected by sound immediately after losing sight. It doesn't retain the confirmed location anywhere in this deliberately small model, because the investigation overwrites the target field. In a real guard, you may want separate records for the last confirmed sighting and the current action destination.
+
+Use [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] to design those records before changing the rule again. If you're testing it in a playable space, keep level geometry and movement speed fixed. Observe whether the player understands when they can redirect the guard rather than assuming the new priority is automatically easier.
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

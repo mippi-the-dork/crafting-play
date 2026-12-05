@@ -38,6 +38,25 @@ Normalize inputs deliberately, document weights and identify which score terms m
 
 Bill Merrill's *Building Utility Decisions into Your Existing Behavior Tree* and Kevin Dill's *Dual-Utility Reasoning* in the *Game AI Pro* series are further reading. See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] for combining approaches.
 
+## Find the switching point before playtesting it
+
+Using the earlier three-action example, fix threat T at 0.5 and assume all actions are eligible. As health deficit H increases, compare the scores.
+
+| Deficit H | Heal | Retreat | Defend | Highest |
+|---:|---:|---:|---:|---|
+| 0 | 0 | 0.3 | 0.6 | Defend |
+| 0.25 | 0.2 | 0.375 | 0.475 | Defend |
+| 0.5 | 0.4 | 0.45 | 0.35 | Retreat |
+| 0.6 | 0.48 | 0.48 | 0.3 | Tie |
+| 0.75 | 0.6 | 0.525 | 0.225 | Heal |
+| 1 | 0.8 | 0.6 | 0.1 | Heal |
+
+At H = 0.6, the guard has 40% health left if deficit is one minus normalized health. Heal and Retreat are tied. Decide what happens at that boundary and what should interrupt an action already underway.
+
+A designer might require a challenger to beat the current action by at least 0.05 before switching. With Retreat active, that means Heal needs H of at least 0.7 in this particular example, assuming no other changes and exact arithmetic. If the current action becomes ineligible, abandon it regardless of that margin.
+
+Save the score terms, eligibility and chosen action in a timeline, rather than logging only the winner. Use [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|Functions Curves and Graphs]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to identify the input causing unexpected choices.
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|Functions and graphs]] help compare utility score shapes. [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Validation]] can reject invalid score inputs and unsupported eligibility configurations.

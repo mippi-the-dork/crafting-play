@@ -34,4 +34,14 @@ Use elapsed simulation time and scheduled boundaries instead of counting rendere
 
 Glenn Fiedler's *Fix Your Timestep!* explores simulation stepping further. Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]], [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|smoothing]] to understand why multiplying by dt doesn't solve every simulation problem.
 
+## Recover from a long update without inventing extra time
+
+Suppose an ability schedules a pulse every 0.2 seconds, starting after the first full interval. One update advances elapsed simulation time from 0 to 0.55 seconds. Exactly two pulse boundaries have passed. The partial interval is 0.15 seconds.
+
+If the next update advances time by 0.05 seconds, a third boundary is reached. Resetting the accumulator to zero after each update would have lost the partial interval.
+
+The game still needs a policy if it can't process every overdue event safely. Applying three attacks all at once may be unacceptable in real-time combat. Keeping pending events can create a backlog. Dropping pulses changes effective damage over time. These are different design rules, not interchangeable optimizations.
+
+In a test fixture, compare regular updates against uneven updates with the same total elapsed time. Under a no-drop schedule and exact arithmetic, both should cross the same boundaries. Allow for numerical precision around exact tick times and document which clock advances during pauses. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. Glenn Fiedler's *Fix Your Timestep!* explains why arbitrary time steps are also a simulation stability problem.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

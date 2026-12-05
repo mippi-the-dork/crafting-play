@@ -62,4 +62,31 @@ Check the exact integer tickets, geometric boundaries and update schedule indepe
 
 Read [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|direction testing]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]], [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected values]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|time steps]] for the building blocks.
 
+## Extend Relay Turret with an obstruction
+
+Keep the original damage rules and add a wall. Treat the turret and target as points in the 2D world. The wall is a closed vertical segment from (2, -1) to (2, 1). A shot requires the original angular and distance tests and an unobstructed segment from turret to target. Touching the wall counts as blocked.
+
+| Target | Original eligibility | Result with wall |
+|---|---|---|
+| (3, 0) | Yes | Blocked |
+| (4, 3) | Yes | Clear |
+| (1, 1) | Yes | Clear |
+| (4, 2) | Yes | Blocked at wall endpoint |
+| (3, 4) | No | Outside angle |
+
+For (4, 3), the sight line crosses x = 2 at y = 1.5, outside the wall. For (4, 2), the crossing is at y = 1, exactly on its endpoint. Try the cases on graph paper using [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry Bounds and Intersection Tests]].
+
+Now change the timing. Start with the original 0.5-second shot interval and make a target lose eligibility from time 0.4 through 0.8 seconds inclusive. Under a fixed schedule that skips ineligible shots without resetting the timer, the shots at 0.5, 1.0 and 1.5 seconds result in zero, one and one accepted shots respectively. The first accepted shot occurs at 1.0 seconds.
+
+If the firing timer should instead reset whenever a target is lost, specify when it restarts and calculate the new first shot time. Don't reuse the original expected defeat time in either case. Both policies change when accepted shots can occur.
+
+| What to inspect | Expected evidence |
+|---|---|
+| Geometry | Range, angle and obstruction each have a separate result. |
+| Timing | Scheduled shot events and skipped shots are distinguishable. |
+| Damage | A random ticket is drawn only for an accepted shot. |
+| Feedback | The warning effect and actual attack use the same eligibility contract. |
+
+Apply this exercise to [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

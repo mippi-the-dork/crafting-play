@@ -45,4 +45,22 @@ Plot S(t) using a graphing calculator or a spreadsheet. Change the rate and cap 
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]] develop these shapes further.
 
+## Author a capped distance-based ability
+
+Imagine a pulse attack that deals 40 damage inside 2 meters, fades to zero at 6 meters and does nothing beyond that. For distance d in meters, one possible rule is damage = 40 × clamp((6 - d) / 4, 0, 1).
+
+| Distance (m) | Damage |
+|---:|---:|
+| 0 | 40 |
+| 2 | 40 |
+| 3 | 30 |
+| 4 | 20 |
+| 5 | 10 |
+| 6 | 0 |
+| 8 | 0 |
+
+These samples use unequal distance steps at the ends. The table gives the exact values at the two breakpoints. Changing the outer radius changes the slope as well as the range. If the designer wants a separate falloff width control, derive that width from independent inputs and validate the resulting radii.
+
+Don't feed a negative distance or an outer radius equal to the inner one into a division and hope the outcome is useful. Decide whether a zero-width falloff should be rejected or interpreted as an instant cutoff. Tie the visible effect to the actual damage rule using [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]]. See [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] for how to enforce these conditions in a tool.
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

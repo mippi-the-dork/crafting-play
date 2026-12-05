@@ -49,4 +49,19 @@ Decide what happens at zero displacement. If you calculate an angle using invers
 
 Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]], [[Game Design/Combat Design/Defense and Counterplay\|defense and counterplay]] and [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vector normalization]] to build a test case.
 
+## Test a directional block from the defender's perspective
+
+A shield protects a 120-degree horizontal arc centered on the defender's facing. The half-angle is 60 degrees, giving a dot-product threshold of 0.5. Let the defender face (1, 0).
+
+| Displacement to attack origin | Normalized dot | Block eligible? |
+|---|---:|---|
+| (4, 0) | 1 | Yes |
+| (3, 4) | 0.6 | Yes |
+| (0, 3) | 0 | No |
+| (-2, 0) | -1 | No |
+
+The incoming projectile's velocity can point in the opposite direction from the displacement to its origin. If your rule uses the incoming direction, reverse that velocity before comparing it with defender facing. A hit from an explosion might use the blast center instead.
+
+Decide whether to sample facing at the moment of impact or at the beginning of an attack. A shield can look correct in a static test and still feel broken if you sample the wrong frame during a turn. Try both directions of the same attack in [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]] and log the values in [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
+
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
