@@ -29,3 +29,25 @@ Test waiting, rapid travel, restricted spaces, enemy encounters and player inter
 John Abercrombie's *Bringing BioShock Infinite's Elizabeth to Life: An AI Development Postmortem* (GDC, 2014) is further reading on the production challenges of companions.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Design around where the player wants to be
+
+A companion following exactly two meters behind can still be frustrating. The player turns around to aim, and the companion occupies the weapon's sightline. The player backs away from a threat, and the companion blocks the route.
+
+Follow behavior is a spatial problem as well as a distance problem. Consider current movement direction, camera framing, available paths and the ally's intended role. A combat companion may need a different preferred position from a civilian following the player.
+
+| Situation | Ally response to test |
+|---|---|
+| Player aiming | Avoid useful firing and viewing lanes where possible |
+| Player enters narrow passage | Follow through rather than stand beside them |
+| Player stops | Choose a useful idle space without crowding |
+| Player crosses unique traversal | Use a supported route or recovery policy |
+| Player requests stealth | Avoid starting an unauthorized fight |
+
+## Commands need more than an acknowledgment
+
+A command to hold position might be accepted but later become impossible because the floor collapses. Distinguish acceptance, execution, completion and failure. If the ally must move for self-preservation, communicate that it can no longer follow the order.
+
+Give story or hint behaviors an explicit priority relative to player control. A companion shouldn't answer a puzzle before the player has an opportunity to reason through it. An optional hint request or a declared inactivity condition can give the designer control over when guidance becomes available.
+
+Watch whether players spend their time playing or managing the companion. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]] to assess the impact on control and learning.

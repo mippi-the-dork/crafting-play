@@ -30,3 +30,27 @@ Work with engineers and technical designers to maintain tools. A designer should
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Gameplay debugging]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] apply to behavior traces, while [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|tool UX]] helps make those traces useful to designers.
+
+## Trace from the first wrong decision
+
+A designer notices a guard who keeps running toward a closed door. The debug overlay only shows its destination. That's not enough to tell whether the guard knows the door is locked, believes it can open it or is repeatedly trying a route that has already failed.
+
+A useful trace might look like this:
+
+| Time | Layer | Explicit result |
+|---:|---|---|
+| 1.0 | Perception | Heard sound at mill |
+| 1.1 | Decision | Investigate selected |
+| 1.2 | Navigation | Partial route, locked gate |
+| 1.3 | Execution | Move rejected, no usable route |
+| 1.4 | Decision | Alternate route requested |
+
+The last entry gives you a specific outcome to verify. If instead the guard repeats Investigate with the same invalid destination every update, investigate its failure policy. Don't start by making it walk faster.
+
+## Build authoring tools around real tasks
+
+A designer tuning awareness needs to see the sight range, cone, occlusion checks and current exposure separately. A tactical designer needs the invalid candidates as well as the chosen position. Show why invalid options were rejected.
+
+Preserve the agent ID, relevant tuning revision, inputs and selected actions in a reproducible trace. For random choices, capture the seed and relevant state where feasible. Avoid relying on a seed alone if execution order or other inputs affect results.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]] for readable tools and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] for keeping shared tuning distinct from runtime instance state.

@@ -29,3 +29,26 @@ A leader can be removed, a route can close and two groups can merge. Define what
 Use [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|memory]] to specify report contents, [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|reservations]] for shared objects and [[Game Design/Combat Design/Combat Encounter Pacing\|combat pacing]] for intended pressure. Test worst-case arrival conditions, not only an orderly formation in a test map.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Give the group a limited pressure budget
+
+A melee encounter contains five enemies. The player can read one or two attack wind-ups at a time, but when all five initiate attacks together, the result becomes unreadable.
+
+A shared attack permission can limit the number of enemies beginning an attack. It doesn't need to make every other enemy idle. Those enemies can reposition, threaten a route or wait with a readable stance.
+
+| Step | Holders | Available permissions |
+|---|---|---:|
+| Start, capacity 2 | None | 2 |
+| A begins attack | A | 1 |
+| B begins attack | A, B | 0 |
+| C requests permission | A, B | 0 |
+| A attack canceled | B | 1 |
+| C receives permission | B, C | 0 |
+
+C's original request may be rejected or queued according to policy. If queued, define how it expires and whether C is still eligible when a permission becomes available. Don't grant a token to C just because it was waiting if C has since died or lost its target.
+
+## Coordinate different roles
+
+A scout can communicate an observed threat while a protector claims a useful defensive location. Share just enough information for each role to act. A central controller can coordinate assignments, but individual agents still need to handle movement, interrupted actions and invalid destinations.
+
+Test a group losing its coordinator, merging with another group and moving into a narrower room. Check whether the same pressure budget still supports readable combat in that space. Use [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] for related resource and responsibility patterns.

@@ -40,3 +40,27 @@ flowchart TD
     E -->|No| B
 ```
 
+## Compare architectures using the same problem
+
+A wounded guard wants to protect a passage, but an approaching enemy may make healing or retreat more useful. The guard can only move, attack, heal and wait. Several architectures could organize those actions.
+
+| Approach | How the guard might decide |
+|---|---|
+| FSM | Enter Wounded, then Healing or Retreat according to explicit transitions |
+| Hierarchical state machine | Share emergency transitions across active combat states |
+| Behavior tree | Try eligible high-priority branches before ordinary defense |
+| Utility AI | Score healing, retreat and defense using current facts |
+| GOAP | Search for a sequence of actions that achieves a goal such as Safe and Healed |
+| HTN | Decompose an authored task such as Recover into a suitable method and its subtasks |
+
+GOAP is goal-oriented action planning. HTN means hierarchical task network planning. Both can produce a sequence of actions, but they organize the search differently. GOAP typically searches through actions that change the represented world state. HTN planning uses authored ways of breaking compound tasks into smaller tasks.
+
+A reactive system can reconsider when information changes. A planner may produce a sequence to execute across several actions. Neither automatically guarantees better behavior, and both need conditions for interruption and failure.
+
+## Separate behavior selection from the action library
+
+A healing action can have the same requirements and effects in all these systems. It requires an available item, starts an animation, restores health only at the declared commit point and reports interruption or completion. Changing from a tree to a planner shouldn't require inventing a different healing rule.
+
+Jeff Orkin describes a combination of action planning and a small state machine in *Three States and a Plan: The AI of F.E.A.R.* (GDC 2006). Epic's *StateTree* documentation describes a hierarchical state machine with selection and transition mechanisms inspired in part by behavior trees. These are examples of different design and implementation choices, not prescriptions for your project.
+
+Read [[Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI\|Finite State Machines for Game AI]], [[Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers\|Behavior Trees for Game Designers]], [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|Utility-Based AI]] and [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]]. Choose an approach based on the problems designers will author and debug repeatedly.

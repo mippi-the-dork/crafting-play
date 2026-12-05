@@ -56,3 +56,28 @@ Sample the target on a known schedule. A raycast every 0.2 seconds won't necessa
 See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Separate cone tests from actual visibility
+
+Suppose a guard faces along the positive X axis and has a 90-degree full horizontal vision cone. Its half-angle is 45 degrees. A target direction passes the angular test if the dot product of the normalized forward and target directions is at least cos(45 degrees), approximately 0.707.
+
+For a guard at (0, 0), consider these positions. Distances are in fictional level units and the sight range is 10.
+
+| Target | Distance | Dot product | Cone and range |
+|---|---:|---:|---|
+| (6, 0) | 6 | 1 | Pass |
+| (3, 4) | 5 | 0.6 | Fail angle |
+| (8, 6) | 10 | 0.8 | Pass |
+| (12, 0) | 12 | 1 | Fail range |
+
+A point passing these tests isn't necessarily visible. A wall may occlude it. A game may use different sight checks for a crouched player, partially exposed body or target behind glass. Define the actual sample used and how it relates to the visual geometry.
+
+See [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|Dot Product and Directional Tests]] for the underlying math.
+
+## Define how sensing becomes evidence
+
+A guard hears a noise behind a door. The game can report a sound position, but it doesn't need to reveal who made it. A confirmed sighting has a different meaning from a noise in the same place.
+
+Use separate sensory records for different kinds of evidence. Don't set confirmed awareness merely because a hearing event passed a distance test. Martin Walsh discusses perception and player feedback in *Modeling AI Perception and Awareness in Splinter Cell: Blacklist* (GDC 2014).
+
+Test the guard at the range and angle boundaries, at the edge of cover and during brief exposure between samples. Watch the detection cue while changing the update rate. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]].

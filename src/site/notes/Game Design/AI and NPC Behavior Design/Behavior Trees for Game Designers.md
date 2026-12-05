@@ -54,3 +54,27 @@ Make debug views show the selected branch, active leaf, relevant facts and failu
 Alex J. Champandard and Philip Dunstan's *The Behavior Tree Starter Kit* in *Game AI Pro* is further reading. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring and debugging]] for making decision logic inspectable.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Trace a running branch rather than reading only the graph
+
+A guard's tree selects a sequence containing Find Cover, Move to Cover and Attack. Finding cover succeeds, movement returns Running and the attack hasn't started. On the next decision update a grenade lands nearby, making Retreat eligible.
+
+| Evaluation | Current outcome |
+|---|---|
+| Find Cover | Success, destination reserved |
+| Move to Cover | Running |
+| Retreat becomes eligible | Depends on interrupt policy |
+| Move is aborted | Release the cover reservation |
+| Retreat starts | Select a valid destination |
+
+In a reactive priority tree, a higher-priority condition may interrupt a running branch. A tree with different memory or abort policies may continue the current action. Don't assume the drawing alone specifies that behavior.
+
+A task returning Success should mean its declared result actually occurred. If Move to Cover returns Success as soon as it submits a movement request, the next task might attack from the original position. Distinguish accepted requests from completed actions.
+
+## Avoid accidental fallback loops
+
+If Find Cover fails because every position is occupied, the tree may fall through to another branch. If no fallback offers a valid action, repeated evaluation can create rapid retries with no useful change.
+
+A fallback might hold the current position, request a different set of candidates or retry after a relevant change. Make failures visible in the debug trace. A Retry node isn't a substitute for an exit policy.
+
+Epic's *Behavior Tree Overview* documentation describes Unreal Engine's event-driven approach. Other tree implementations can use different evaluation and interruption semantics. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to expose active branches and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] to verify cancellation of shared claims.

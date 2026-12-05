@@ -30,3 +30,23 @@ Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|percep
 Steve Rabin's edited *Game AI Pro* series contains practitioner chapters on behavior, navigation and decision systems. It offers a range of approaches, not a single universal solution.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Design intelligence around the experience
+
+Imagine an enemy archer standing on a balcony. It could mathematically predict where the player will move and aim at that point every time. That might be useful for testing projectile accuracy. It could also eliminate a player's ability to learn and avoid the attack.
+
+A better gameplay contract might let the archer track the player during wind-up, commit to an aim direction before releasing the arrow and recover after the shot. The player can read the commitment and react. The archer's imperfection comes from a deliberate rule, not unreliable code.
+
+| Design question | Archer example |
+|---|---|
+| What does the NPC know? | Current visible target and last confirmed location |
+| What can it do? | Aim, shoot, reposition and seek protection |
+| When does it commit? | Aim locks near the end of wind-up |
+| What can the player do? | Break sight, dodge, close distance or interrupt |
+| What if the action fails? | Recover or choose a valid alternative |
+
+If a player runs behind a pillar just before release, decide whether the archer fires at the committed location or cancels. Both can work, but they teach different rules.
+
+There's a difference between intelligence and the appearance of intelligence. A few consistent responses with strong animation and level context can sell a believable character. An elaborate planner that repeatedly changes its mind may not.
+
+See [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]] for the player's response windows and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] for communicating an NPC's state. Design the simplest behavior that supports those opportunities, then expand it when playtests expose a real need.

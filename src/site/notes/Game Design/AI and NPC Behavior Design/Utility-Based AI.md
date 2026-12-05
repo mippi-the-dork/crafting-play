@@ -60,3 +60,34 @@ Save the score terms, eligibility and chosen action in a timeline, rather than l
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|Functions and graphs]] help compare utility score shapes. [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Validation]] can reject invalid score inputs and unsupported eligibility configurations.
+
+## Shape a response rather than adding a new branch for every value
+
+A guard's interest in cover may depend on exposure to danger. Normalize an authored exposure measure x to the range 0 to 1. One curve uses x directly. A second uses x squared, reducing the influence of smaller values while keeping both endpoints unchanged.
+
+| Exposure | Linear score | Squared score |
+|---:|---:|---:|
+| 0 | 0 | 0 |
+| 0.25 | 0.25 | 0.0625 |
+| 0.5 | 0.5 | 0.25 |
+| 0.75 | 0.75 | 0.5625 |
+| 1 | 1 | 1 |
+
+```mermaid
+xychart-beta
+    title "Example response curves"
+    x-axis ["0", ".25", ".5", ".75", "1"]
+    y-axis "Score" 0 --> 1
+    line [0, 0.25, 0.5, 0.75, 1]
+    line [0, 0.0625, 0.25, 0.5625, 1]
+```
+
+The upper curve is linear, the lower curve is squared. These are fictional scores. If choosing cover only competes with other options at high exposure, the squared curve may be useful. Check the actual competing score ranges before selecting it.
+
+## Make the scores explainable
+
+A score of 0.8 doesn't mean an 80% chance to choose the action. It only becomes a probability if your selection policy explicitly converts scores to a distribution.
+
+Eligibility comes first. An unavailable cover point shouldn't receive a high score simply because it offers excellent protection. A valid point may still be undesirable because of travel time, exposure or commitment.
+
+Show designers the raw input, normalized value, curve output, weighted contribution and final score for each candidate. Check ties and near-ties when the agent is already committed to an action. Kevin Dill and Dave Mark's GDC session *Improving AI Decision Modeling Through Utility Theory* discusses using response curves and other utility-based techniques. Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] for authoring controls.

@@ -30,3 +30,26 @@ Malte Skarupke's *Automated AI Testing: Simple tests will save you time* in the 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Fixtures]] help repeat a decision test before observing real gameplay. [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Timing contracts]] identify which step owns a transition.
+
+## Keep the decision test from depending on movement
+
+A guard hears a sound, selects Investigate and requests movement. You can test that decision with synthetic sensory inputs without loading a level. Then separately test the movement action in a controlled environment and finally test the connected behavior in the actual encounter.
+
+| Test | Input | Pass condition |
+|---|---|---|
+| Logic | Sound at mill, no sight | Investigate mill |
+| Memory | Sight lost, continuation remains | Search last-known location |
+| Execution | Valid destination and route | Reach within declared tolerance |
+| Interruption | Agent disabled during movement | Cancel action and release claims |
+| Integration | Destination becomes blocked | Defined failure or fallback |
+| Experience | Player sees and hears the guard | Player can identify the opportunity to hide |
+
+The first five can produce explicit expected results. The last requires observing the player. An AI that passes every automated test can still make an encounter boring or confusing.
+
+## Test invariants as well as specific traces
+
+An invariant is a rule that should always hold. A disabled guard never initiates a new attack. A one-slot object never has two accepted owners. A sound never becomes confirmed sight just because both occurred at the same coordinates.
+
+Enumerate reachable states when the rule space is small, as in [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]]. For large systems, combine targeted tests with varied scenarios and controlled randomness. Retest interrupted actions, simultaneous events and missing dependencies.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] to create fixtures the team can rerun when tuning changes. Then use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to distinguish a technically correct response from a good player experience.

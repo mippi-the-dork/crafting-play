@@ -47,3 +47,24 @@ If the navmesh route is valid but an animation prevents the character from movin
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph search]] distinguishes abstract paths from physical movement. [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vectors]] and [[Game Design/Mathematics for Game Designers/Cross Product and Surface Orientation\|surface orientation]] help describe movement in space.
+
+## Author costs and traversal requirements
+
+Imagine an agent at S needs to reach a station T. It has two possible routes. The short route uses a locked gate, and the longer route goes around a wall.
+
+| Route | Edges and costs | Total |
+|---|---|---:|
+| Gate route | S to G (2), G to T (3) | 5 |
+| Wall route | S to W (4), W to T (4) | 8 |
+
+For an agent able to open the gate, the gate route may be cheapest. If it can't use the gate, remove that connection from its eligible route search. Assigning a higher cost to a physically impossible edge isn't the same as forbidding it.
+
+If opening the gate adds four cost units, the gate route costs 9 and the wall route costs 8. The agent may prefer the longer distance if cost represents travel and interaction effort. Keep the meaning and units of cost consistent across routes.
+
+## Define arrival as part of the action
+
+Reaching a point near a chair doesn't mean an NPC is ready to sit. The action may need a specific position, facing and free slot. Design approach points that support movement and animation for the actual agent sizes, especially around corners and tight furniture.
+
+Craig Reynolds' *Steering Behaviors For Autonomous Characters* (GDC 1999) separates steering from higher-level goals and lower-level locomotion. A route, movement request and physical motion are distinct responsibilities.
+
+Build a small navigation fixture with a narrow passage, a conditional door, a blocked goal and two agents approaching from opposite directions. Record route status, movement status and the final action result. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].

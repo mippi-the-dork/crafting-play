@@ -27,3 +27,25 @@ A story scene may require a character to reach a destination or be available for
 Use [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]], [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|simulation boundaries]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]]. The two practica in this revision model route availability and limited agent knowledge separately so their results can be inspected before combining them in a build.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Keep world truth separate from what the NPC believes
+
+A guard plans to pass through a gate. While it approaches, a quest closes the gate and locks it. The guard may not yet know why the gate closed, but navigation and interaction checks must respect the actual restriction.
+
+| System | Responsibility |
+|---|---|
+| Gate state | Authoritative open, closed and locked facts |
+| Navigation | Apply current traversal constraints |
+| Perception | Report what the guard can observe |
+| Decision | Choose how to respond to the available facts |
+| Quest | Advance only when its declared requirements are met |
+
+If the quest directly changes the guard's destination while its normal behavior continues to issue movement requests, both systems may compete for control. Use an explicit ownership contract for authored sequences. Specify whether normal behavior is suspended, allowed to react or resumes after the sequence ends.
+
+## Make interrupted authored moments recoverable
+
+Suppose a quest needs a merchant at a meeting point. The merchant is currently using a workstation. The story event may need to cancel that reservation, travel to the meeting location and report arrival. If the route becomes invalid, the quest needs an agreed fallback rather than waiting forever.
+
+A cinematic can use a special movement rule, but that rule should not accidentally grant ordinary NPCs access to a locked region. Test the state before and after the authored moment, including interrupted interactions and save/load.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] to define the boundaries.

@@ -37,3 +37,22 @@ Test different player speeds and approach angles at the same population. Then ch
 
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Build recognizable movement from small rules
+
+A flock doesn't need a unique script for every bird. Individual agents can respond to nearby neighbors with separation (avoid crowding), alignment (move in a similar direction) and cohesion (stay near the group). Craig W. Reynolds' *Flocks, Herds, and Schools: A Distributed Behavioral Model* (SIGGRAPH 1987) is a foundational reference for this approach.
+
+Those rules can produce convincing motion, but they don't guarantee that the flock stays out of buildings or follows a safe migration path. Add environmental constraints appropriate to the game. A designer should be able to define usable spaces, movement speeds and reaction distances without writing individual flight paths.
+
+## Decide how much the player can disrupt
+
+A school of fish in a river might react to an approaching player by moving away. If the fish also provide resources, their flight changes the time and effort required to gather those resources. That needs a different level of state persistence than decorative fish.
+
+| Situation | Design requirement |
+|---|---|
+| Decorative flock flies away | Recover believable ambient activity |
+| Collectible wildlife removed | Preserve earned resource and population policy |
+| Crowd blocks a route | Allow a readable path or intended challenge |
+| Agent leaves the loaded region | Preserve relevant identity or consequences |
+
+Test a crowd near a doorway, a flock approaching an obstacle and a fast player crossing several population regions. Look for repeated spawn/despawn, stuck agents and abrupt changes in density. See [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI Navigation and Movement]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]].

@@ -40,3 +40,22 @@ Don't assume that two simulation tiers are equivalent merely because the NPC end
 
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Estimate query demand before measuring actual cost
+
+Suppose 40 nearby agents each perform 10 perception queries per second. Another 160 distant agents perform two each per second. Together that's 400 + 320 = 720 queries per second. If all 200 ran at 10 per second, the count would be 2,000.
+
+| Policy | Nearby queries/s | Distant queries/s | Total |
+|---|---:|---:|---:|
+| All detailed | 400 | 1600 | 2000 |
+| Split detail | 400 | 320 | 720 |
+
+The split reduces query count by 64% in this example. It doesn't establish a 64% improvement in CPU time. Query costs vary with the scene, agent state, implementation and what other work the agents perform. A costly navigation search and a cheap cached fact check shouldn't be treated as equivalent operations.
+
+## Budget spikes and transitions
+
+At 60 frames per second, a frame has about 16.7 ms. That isn't an AI budget. It's the time available for producing a frame, and which work fits within it depends on the game's threading and actual bottlenecks. Work with engineering to allocate and profile the AI work.
+
+If every nearby agent updates on the same frame, an otherwise reasonable average query rate can produce spikes. Staggering some updates may help, but check the resulting delay before the agent reacts to the player. Critical events may need a different update policy from routine evaluation.
+
+Test a dense crowd, a sudden alarm and the player rapidly entering a previously quiet region. Log the number of detailed agents, decisions, expensive queries and worst-case frame costs. Review gameplay behavior at the tier boundaries as well as performance. See [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-Aware Gameplay Design]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]].

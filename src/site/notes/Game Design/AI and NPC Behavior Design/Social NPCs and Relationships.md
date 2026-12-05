@@ -35,3 +35,24 @@ Make the relevant relationship cues observable without exposing every hidden val
 
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Use more than a single friendship value where it matters
+
+Imagine a merchant who trusts the player to repay debts but belongs to a faction that opposes the player's current mission. A single friendship score might hide that conflict. The merchant could remain willing to trade while refusing to provide information about the faction.
+
+| Information | Effect on behavior |
+|---|---|
+| Personal trust | Willingness to lend equipment |
+| Faction standing | Access to faction-controlled services |
+| Knowledge of recent action | Response to a witnessed or reported event |
+| Current fear | May temporarily refuse interaction regardless of trust |
+
+These are possible dimensions, not a request to simulate a person's entire personality. Add a dimension only when it supports decisions the player can understand.
+
+## Define how the NPC learns and how the player repairs a relationship
+
+A player breaks a rule while no NPC is present. If that action affects global reputation immediately, establish why the world has that information. If only witnesses know, design the way reports change other NPCs' beliefs. The player needs enough feedback to understand the consequence without necessarily seeing every internal value.
+
+A reconciliation task might restore access to a merchant without making the faction friendly. Keep the effect and its scope clear. If a required quest depends on a relationship threshold, provide an intended alternate path when the threshold can't be restored.
+
+Test the same action with a witness, without a witness and with a delayed report. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]].

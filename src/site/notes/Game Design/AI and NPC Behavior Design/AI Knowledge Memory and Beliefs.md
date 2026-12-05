@@ -43,3 +43,24 @@ A small observation record can hold location, source type, subject if known, tim
 Test delayed reports. A report received at time 9 about a sighting at time 3 shouldn't automatically replace a direct sighting at time 4 simply because it arrived later. A later arrival isn't necessarily newer evidence. See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Distinguish new information from newly received information
+
+A guard sees the player at the east gate at time 10. A teammate's report arrives at time 12, describing a sighting at the west gate from time 8. The report arrived later but describes an older observation.
+
+| Record | Observed time | Received time |
+|---|---:|---:|
+| Own sighting, east gate | 10 | 10 |
+| Teammate report, west gate | 8 | 12 |
+
+If your policy keeps the most recent confirmed observation, the guard should retain the east gate as its last-known location. Depending on the design, the older report might still inform a search, but it shouldn't silently replace fresher evidence.
+
+Some records don't compete directly. A sound at the west gate could be worth investigating even though it isn't a confirmed sighting. Keep the last-known position separate from the current investigation destination. That lets the guard change tasks without pretending it forgot where it last saw the player.
+
+## Share beliefs under a declared rule
+
+A squad alert can communicate that a threat was detected without including the exact location. A more detailed report could include a location and observation time. Decide which agents are allowed to receive it, whether there's a delay and whether it expires.
+
+If a scout falsely identifies a noise as the player, don't automatically convert the report into perfect knowledge for every other guard. Use [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] to define what gets shared and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] to test stale information and lost contact.
+
+A debug view should show why the NPC believes something, not just the position it is moving toward.

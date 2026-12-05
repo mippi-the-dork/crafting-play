@@ -34,3 +34,24 @@ Try blocking the route before the NPC leaves home, while they are traveling and 
 
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Decide whether a missed activity is skipped or rescheduled
+
+A baker has a morning routine: travel to the bakery, prepare bread, open the shop. An alarm interrupts the preparation. At noon the alarm ends. Should the baker prepare bread late, resume the shop with existing stock or skip opening for the day?
+
+| Policy | Experience consequence |
+|---|---|
+| Resume interrupted task | World activity remains visible but can delay service |
+| Skip to current scheduled activity | Predictable access, may omit meaningful work |
+| Reschedule task | Persistent consequences, more scheduling complexity |
+| Provide alternate service | Protects needed access, changes the world's response |
+
+Decide which events actually affect persistent state. If preparing bread creates sellable items, don't grant those items just because a distant clock advanced past preparation time. An abstract simulation could still apply the result if its requirements were satisfied under a defined policy.
+
+## Handle the routine's boundaries
+
+Say a shop normally opens at 08:00 and closes at 18:00. At 17:59 the player begins a trade. Define whether the current transaction can finish, whether new trades are rejected at 18:00 and what happens if the NPC leaves during the interaction.
+
+Time, schedule and activity state are different things. A schedule may indicate what the NPC wants to do next without immediately interrupting a valid committed action.
+
+Build a fixture with an occupied workstation, a blocked path and a clock jump across the opening time. See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]].

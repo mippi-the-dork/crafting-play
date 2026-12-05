@@ -29,3 +29,26 @@ A ranged enemy that always retreats to its ideal distance may make melee play fr
 Test the same enemy in open spaces, cramped rooms and mixed groups. A location scoring rule that works in one arena may fail against different geometry. See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|coordination]] and [[Game Design/Combat Design/Enemy Group Composition\|enemy composition]] for shared pressure.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Filter positions before scoring them
+
+A ranged enemy needs a position from which it can fire at the player while limiting exposure. Generate several candidate positions, then reject ones that don't satisfy the role's requirements.
+
+Suppose the distance score rewards nearby positions, protection scores measure suitable cover and firing angle scores measure a valid opportunity. All values are normalized from 0 to 1. Use a weighted sum of 0.3 distance, 0.4 protection and 0.3 firing angle.
+
+| Candidate | Distance score | Protection | Firing angle | Result |
+|---|---:|---:|---:|---:|
+| A, occupied | 1 | 1 | 1 | Reject |
+| B | 0.8 | 0.5 | 0.9 | 0.71 |
+| C | 0.4 | 0.9 | 0.8 | 0.72 |
+| D, unreachable | 0.6 | 1 | 1 | Reject |
+
+C wins narrowly. If B is the current position, moving to C for a difference of 0.01 may not be worth exposing the enemy during travel. A switching margin or commitment period can prevent aimless repositioning. Epic's *Environment Query System Overview* describes an engine tool for evaluating environmental candidates. The particular scores here are a fictional design example.
+
+## Make positioning support the player's choices
+
+The best cover for an enemy isn't necessarily the best encounter for the player. If every enemy selects positions with perfect protection and overlapping lines of fire, the player may have no opportunity to advance.
+
+Author restrictions around useful lanes, attack permissions and readable commitments. Let an enemy choose a less protected position when its role requires it to apply pressure. Test the resulting encounter rather than only the selected point.
+
+See [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|Utility-Based AI]] for scoring and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for pressure across several enemies.

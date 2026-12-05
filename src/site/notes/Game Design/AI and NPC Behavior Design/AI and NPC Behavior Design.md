@@ -43,6 +43,25 @@ Use [[Game Design/World Design and Environmental Systems/World Design and Enviro
 
 The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise tests a finite agent decision model with limited information. Its world counterpart, [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], models changing access and route costs.
 
+## Follow one NPC from design to production
+
+Suppose a level designer needs a guard who makes a courtyard difficult to cross without making stealth impossible. Start with where the guard should direct attention, what a player can observe and how they can regain safety after a mistake. Don't start by choosing a graph editor.
+
+| Stage | Design work |
+|---|---|
+| Intent | Define the threat, opportunities and limits |
+| Information | Specify sight, sounds, reports and memory |
+| Decision | Define priorities, goals and interruptions |
+| Execution | Establish movement, animation and world interactions |
+| Feedback | Telegraph what the guard believes and intends |
+| Verification | Test rules, path failures and player interpretation |
+
+If the guard walks into a wall, identify which stage failed. If it reaches the intended destination but players think it has perfect knowledge, inspect the information and feedback stages. A different planning algorithm may solve neither problem.
+
+Try [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] as a starting exercise, then build a small greybox with actual sight tests and blocked routes. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to inspect the decisions. Compare the original goal with player behavior before deciding whether further simulation detail is worthwhile.
+
+For a more production-oriented study of AI, read [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Behavior Intent and Agent Roles]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI Decision Making and Behavior Architecture]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] together. An architecture needs to support the way your team will create, tune, verify and maintain NPCs, not just the initial prototype.
+
 ## Further reading
 
 - Steve Rabin (editor), *Game AI Pro: Collected Wisdom of Game AI Professionals* and subsequent volumes.

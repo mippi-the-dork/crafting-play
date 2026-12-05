@@ -110,3 +110,28 @@ The variant can be redirected by sound immediately after losing sight. It doesn'
 Use [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] to design those records before changing the rule again. If you're testing it in a playable space, keep level geometry and movement speed fixed. Observe whether the player understands when they can redirect the guard rather than assuming the new priority is automatically easier.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Extend confirmed memory by one tick
+
+Change only priority 2 so a confirmed sighting produces Chase, X, 3 instead of Chase, X, 2. Keep the countdown rule, sight priority, sound priority and disable rule identical. This variant requests search for three subsequent ticks without confirmed sight.
+
+| Tick | Sight | Sound | Baseline | Longer memory |
+|---:|---|---|---|---|
+| 1 | R | None | Chase, R, 2 | Chase, R, 3 |
+| 2 | None | M | Search, R, 1 | Search, R, 2 |
+| 3 | None | None | Search, R, 0 | Search, R, 1 |
+| 4 | None | M | Investigate, M, 1 | Search, R, 0 |
+| 5 | None | M | Investigate, M, 1 | Investigate, M, 1 |
+| 6 | M | R | Chase, M, 2 | Chase, M, 3 |
+| 7 | Disabled | | Disabled, none, 0 | Disabled, none, 0 |
+| 8 | R | None | Disabled, none, 0 | Disabled, none, 0 |
+
+The important difference appears at tick 4. The baseline guard has exhausted its confirmed memory continuation and investigates the new sound. The variant spends another tick searching the ridge. At tick 5 both investigate the mill.
+
+There are 14 reachable states in the longer-memory model, compared with 12 in the baseline. Each has ten possible inputs, so checking every reachable state against every input requires 140 and 120 combinations, respectively.
+
+## Turn the decision model into a level test
+
+Greybox a home post, mill and ridge. Make a wall that breaks sight between the two destinations and an alternate route the player can use while hidden. Record the actual sensory events first, then compare the guard's decisions with the written model. Don't treat the paper model's ticks as seconds unless you define that mapping.
+
+Try deliberately distracting the guard just as its search expires. Ask the player what they think the guard knows. Only change the memory duration if the longer or shorter search produces the intended decision opportunities. Use [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]].

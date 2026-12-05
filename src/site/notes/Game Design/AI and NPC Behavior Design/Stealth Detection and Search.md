@@ -47,3 +47,24 @@ Watch the player during the search. They should be able to work out which space 
 A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practicum]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Design a search area, not a hidden homing target
+
+A guard last saw the player leave a corridor at junction A. From A, the player could reach a locker, a doorway or a stair within the next few seconds. The guard can investigate those locations using its knowledge of the space, not the player's hidden position.
+
+| Candidate | Reason to inspect |
+|---|---|
+| Junction A | Last confirmed location |
+| Locker | Accessible hiding place nearby |
+| Doorway | Plausible exit from junction |
+| Stair | Route into another search area |
+
+A search policy might inspect the junction first, then one reachable candidate selected by distance or route plausibility. If two guards are searching, assign different candidates instead of having both inspect the same locker. Give each investigation a limit and a way to respond to fresh evidence.
+
+A player who deliberately chooses an unexpected route should have a chance to escape. If every search just happens to choose the actual hidden location first, the system undermines that choice.
+
+## Give the player a readable recovery window
+
+After losing sight, the guard may continue pursuing toward the last confirmed location, check the area and then return to patrol. Communicate the difference between an active chase and an uncertain search through movement, posture, dialogue or a readable interface.
+
+Test two hidden routes from the same last-seen point. With the same sensory events and controlled randomness, the guard should make the same initial search decisions in both cases unless the game explicitly has other evidence. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]].

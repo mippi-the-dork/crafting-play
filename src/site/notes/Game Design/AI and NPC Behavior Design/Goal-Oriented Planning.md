@@ -53,3 +53,36 @@ If it can use the vent, it may plan that alternative from its updated state. Rec
 These costs describe a selection policy, not measured travel times. The examples omit inventory capacity and other possible constraints. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]], [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Compare goal-based planning with task decomposition
+
+In GOAP, the designer authors actions with conditions, effects and costs. The planner searches for a sequence that satisfies a represented goal. In HTN planning, a designer authors compound tasks and methods that decompose them into smaller tasks. Each method can have conditions that determine when it's appropriate. Primitive tasks correspond to actions that can be executed.
+
+Suppose a guard's compound task is Restore Access.
+
+| Method | Conditions | Subtasks |
+|---|---|---|
+| Use key | Key available and door operable | Move to key, collect, move to door, unlock |
+| Use alternate passage | Agent can traverse passage | Move to passage, traverse |
+| Request assistance | Ally available and able to help | Request help, wait for result, verify access |
+
+The methods express alternatives the designer wants the agent to consider. They aren't automatically all valid plans. A planner still needs to evaluate task conditions in the represented state, account for effects and search according to its implementation. A method can also contain other compound tasks.
+
+```mermaid
+flowchart TD
+    A["Restore access task"] --> B{"Suitable method?"}
+    B -->|Key| C["Collect key and unlock"]
+    B -->|Passage| D["Approach and traverse"]
+    B -->|Assistance| E["Request and verify help"]
+    C --> F["Check actual outcome"]
+    D --> F
+    E --> F
+```
+
+This is a simplified method overview, not a full HTN search graph. Troy Humphreys' *Exploring HTN Planners through Example* in *Game AI Pro* works through task decomposition and planning concepts.
+
+## Separate predicted effects from committed effects
+
+During planning, the system may simulate the effect HasKey = true. That doesn't give the character a key in the actual world. At execution, the pickup must still succeed under the real rules.
+
+Record which plan was selected, which primitive is executing, what effect was expected and why execution failed. If a plan is invalidated, consider a bounded replan or fallback rather than repeatedly discarding work every decision update. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].

@@ -31,3 +31,22 @@ Use [[Game Design/Combat Design/Enemy Archetypes and Behaviors\|enemy archetypes
 Test whether players understand why the agent acts the way it does. A clever internal decision that players cannot observe may add complexity without improving play.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+## Give each role a reason to exist in the encounter
+
+A melee pursuer and a ranged protector both want to defeat the player, but they should create different decisions. The pursuer closes distance and threatens exposed movement. The protector denies a useful route or covers an ally. If both simply take the shortest path to attack range, their roles exist only in their equipment names.
+
+| Role | Intended pressure | Deliberate limitation |
+|---|---|---|
+| Pursuer | Forces movement out of safe positions | Commits to a readable path or attack |
+| Protector | Makes a particular approach costly | Remains tied to a defended area |
+| Scout | Introduces uncertainty and alerts allies | Limited direct combat capability |
+| Support | Changes the usefulness of other enemies | Exposes itself during assistance |
+
+These aren't required archetypes. A game's enemy roles should come from its actual player verbs and encounter goals.
+
+Write an intent statement in terms of player behavior. For example, the protector should encourage the player to find an alternate route or disrupt the defense before attacking. Then define mechanical signals that make that behavior possible.
+
+Test the protector alone and alongside a pursuer. A protector may cover the only escape route while the pursuer closes in, creating a trap rather than a useful tactical decision. Adjust positioning rules or encounter layout before simply reducing their damage.
+
+Use [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|Combat AI and Tactical Positioning]] to specify position choice and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] to define how roles share opportunities.
