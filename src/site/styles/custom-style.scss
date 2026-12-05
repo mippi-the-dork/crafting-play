@@ -1,13 +1,16 @@
 body {
-    /***
-      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
-      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
-   ***/
-    //  background-color: white;
-    //  .content {
-    //   font-size: 14px;
-    //  }
-    //  h1 {
-    //   color: black;
-    //  }
+    &.markdown-preview-view pre.mermaid {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        padding: 16px 0;
+        overflow-x: auto;
+
+        > svg {
+            display: block;
+            margin-inline: auto;
+            max-width: 100%;
+            height: auto;
+        }
+    }
 }
