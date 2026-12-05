@@ -30,6 +30,18 @@ Then describe which aspects may vary. A mission can choose a different route or 
 
 See [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|Rules Constraints and Content Grammars]], [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] and [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]].
 
+## Prototype the contract with paper modules
+
+Before building a procedural dungeon generator, make six or eight index cards describing spaces. Include entry and exit connections, the activity, any required ability and any resource granted.
+
+Assemble a few complete routes by hand. Mark which arrangements create useful choices, which require particular prerequisites and which are uninteresting even though they work.
+
+The next step is to turn those observations into rules. Start with compatibility and completion requirements. Then add preferences for the kinds of sequences the designer wants to see. Keep at least one handcrafted reference route to compare against generated results.
+
+You can do this without coding a generator. The paper exercise helps separate design decisions from the implementation and makes it easier to discuss authoring costs with engineering.
+
+See [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] for an exact finite example.
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).

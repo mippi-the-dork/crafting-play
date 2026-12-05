@@ -105,3 +105,29 @@ Choose one legal movement rule from the existing exercise and propose a change. 
 | Explanation | Can a player infer why the new action works? |
 
 A solvable puzzle is not necessarily interesting. A longer solution is not necessarily harder in a useful way. Playtest the reasoning, not just completion. Patrick Traynor's GDC session *System-Centric Puzzle Design in 'Patrick's Parabox'* discusses mechanic iteration and puzzle playtesting. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].
+
+## Generate a small family of valid layouts
+
+Keep the baseline rules of Switchyard Nine, including the Circle starting mode and both seal locations. Change only the switch location. It can now be placed at B, D, E, F or H. The selected switch is the only cell where toggling is legal.
+
+Before testing, define the generator contract. A valid layout must have a reachable completion state, and every reachable nonterminal state must have a route to completion under the unlimited-action rules.
+
+Use the same breadth-first state search as the baseline. To find states with no route to success, reverse the legal transitions and search backward from every completed state. Compare that result with the states reachable from the start.
+
+| Switch position | Reachable states | Dead ends | Minimum actions | Shortest sequences |
+|---|---:|---:|---:|---:|
+| B | 60 | 0 | 9 | 3 |
+| D | 60 | 0 | 9 | 3 |
+| E (baseline) | 60 | 0 | 9 | 4 |
+| F | 60 | 0 | 9 | 3 |
+| H | 60 | 0 | 9 | 3 |
+
+All five candidates meet the contract. The comparison includes both terminal goal states when counting reachable states. It doesn't count invalid movement requests as actions.
+
+The five layouts share the same shortest solution length, but the set of shortest sequences changes. A player might find the switch easier to notice or more convenient to reach in one version. Those differences are not captured by the shortest-path calculation.
+
+Pick a layout, draw it on paper and hide the table of shortest solutions from the player. Compare their first attempts with the baseline. Preserve the same gate cues and seal rules so you're testing the switch location rather than changing the puzzle's visual language.
+
+This is a small example of Highly Designed Proceduralism. The designer defines the core problem and selects what can vary. The generator has a bounded family of layouts and an explicit validation contract. It doesn't need to invent new puzzle rules each time.
+
+See [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]], [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].

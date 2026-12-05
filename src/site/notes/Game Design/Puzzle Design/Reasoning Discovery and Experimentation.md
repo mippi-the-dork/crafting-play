@@ -31,3 +31,15 @@ Avoid building a puzzle where the only way to distinguish two plausible theories
 A blind guess can succeed. Don't use completion alone as evidence of understanding. Present a second puzzle with the same rule in a different arrangement and watch whether the player can apply it without repeating the first route from memory.
 
 Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]], [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to examine what the player actually learned.
+
+## Let players distinguish two plausible rules
+
+A switch changes a group of gates. In the first layout the player only sees one nearby gate when operating it. They may reasonably assume the switch affects only that gate.
+
+Place a second gate in view during a safe demonstration, or give both gates a shared symbol and readable state feedback. The player can now test whether the rule is local or applies to the whole group.
+
+In a second layout, put the affected gate elsewhere. Observe whether players operate the switch when they reach that gate or conclude they need another control. This tests whether they learned the general relationship.
+
+Avoid adding an unrelated state change during the demonstration. If a timer opens a third gate at the same moment, players may associate that gate with the switch too.
+
+See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].

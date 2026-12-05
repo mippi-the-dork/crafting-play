@@ -33,6 +33,21 @@ Check for missing entities, contradictory conditions, impossible timed objective
 
 See [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest and Mission Design]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]], [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]] and [[Game Design/Multiplayer Design/Multiplayer Progression\|Multiplayer Progression]].
 
+## Bind a mission to the world that exists
+
+A generated delivery requires the player to collect a sealed part from one station and deliver it to another. Choose locations that can be reached in the current progression state. Then bind the actual item identity, source and recipient to the accepted mission instance.
+
+| World change | Rule to decide |
+|---|---|
+| Recipient moves | Update the destination if the mission still makes sense. |
+| Route closes | Supply a valid alternate route or defined recovery. |
+| Part is lost | Recover it under the agreed ownership rule. |
+| Recipient becomes unavailable | Resolve cancellation, replacement or a story consequence. |
+
+Don't silently regenerate an accepted mission whenever a requirement changes. The player may already have invested time or resources. Keep progress and the feedback consistent with the response to the change.
+
+Separate selection-time validation from execution-time checks. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] and [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]].
+
 ## Further reading
 
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).

@@ -35,6 +35,14 @@ If you're studying puzzle games as a genre, start with [[Game Design/Genre Disse
 
 Draw a room with one movable object, one switch and one exit. Decide what makes the switch work and what happens if the player removes the object. Then draw a second version that asks the player to use the same rules in a different order. Don't worry about environment art yet. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] when the layout matters, and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] when the state changes are the tricky part.
 
+## Build a puzzle family around one idea
+
+Start with a single authored puzzle and write down the intended realization. Keep the rules and feedback stable while changing one relationship, such as the position of a switch. Then check whether the new layout supports a different reasoning path.
+
+The [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] has a small finite generator example that varies a switch location. Every candidate is checked for solvability and recovery. The accepted candidates still need to be played by people who haven't seen the answer.
+
+This approach is useful even when the final puzzles are all handcrafted. Generating several arrangements can expose interesting problems for the designer to refine. Use [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] to choose which parts of the problem can vary, and [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] to preserve the learning order.
+
 ## Further reading
 
 - Scott Kim, *The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*, GDC (2003).

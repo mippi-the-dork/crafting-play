@@ -31,6 +31,27 @@ Give designers control over important boundaries, not just a hundred unexplained
 
 See [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]] and [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]].
 
+## Highly Designed Proceduralism in practice
+
+The designer is still designing the experience when the content is generated. Instead of leaving the important decisions to chance, decide which relationships must survive variation and which decisions the player should reconsider between runs.
+
+Think of a mission with a fixed rescue moment, variable approach routes and a contextual extraction. The designer authors the rescue, sets the arrival conditions and defines how alternate routes change the player's plan. The generator assembles valid combinations rather than inventing the experience from scratch.
+
+```mermaid
+flowchart TD
+    A["Intended player experience"] --> B["Author rules and moments"]
+    B --> C["Generate compatible variation"]
+    C --> D["Validate requirements"]
+    D --> E["Inspect and playtest"]
+    E -->|"Revise intent or rules"| B
+```
+
+Start with several handcrafted reference examples. Name the decisions worth retaining. Convert those into inspectable constraints, compatible modules and preferences. Then give the designers ways to steer the output, pin important relationships or reject a candidate.
+
+The approach isn't a requirement to use one generation technique, nor does it promise that a valid candidate is fun. A useful generator can be quite simple. The difficult work is finding the experience worth repeating and the variation worth supporting.
+
+See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]], [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]].
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).

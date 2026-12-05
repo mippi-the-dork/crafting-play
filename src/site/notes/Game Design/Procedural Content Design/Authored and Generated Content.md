@@ -28,6 +28,22 @@ In a small prototype, build a few examples by hand first. They give the team a b
 
 See [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]], [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] and [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]].
 
+## Decide who owns the result
+
+Suppose a designer approves a station layout, moves two cover objects and changes the exit. A later update to the generator should not automatically replace that approved work.
+
+Distinguish an output that is baked into an authored level from one that is regenerated whenever a session starts. A baked output becomes content with ordinary review, migration and testing responsibilities. A runtime output retains a dependency on the generator and the inputs available during play.
+
+| Use case | Useful approach |
+|---|---|
+| Tutorial | Author the learning moment, generate cosmetic details if useful. |
+| Campaign region | Generate candidate layouts, approve and edit the selected result. |
+| Repeatable expedition | Compose compatible authored modules at runtime. |
+
+Highly Designed Proceduralism can use any of these approaches. The deciding factor is which parts of the experience need deliberate control and which benefit from variation, not how much content is generated.
+
+Keep editable ownership clear, including which changes survive regeneration. The Tanagra prototype by Gillian Smith, Jim Whitehead and Michael Mateas is a useful historical example of designer and generator collaborating on a platformer layout. See [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature Ownership and Decision Making]].
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

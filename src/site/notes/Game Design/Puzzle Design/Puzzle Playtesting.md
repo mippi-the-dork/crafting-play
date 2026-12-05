@@ -36,3 +36,13 @@ A time-to-solve average can hide players who quit. Record completion, assisted c
 Run valid routes, boundary actions, alternate solutions, missing objects, resets and saving/loading. For a finite model, use automated exploration where practical. It finds some failures that playtesting may never reach, while players reveal comprehension failures a solver can't detect.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+
+## Compare two layouts without accidentally teaching the answer
+
+The Switchyard Nine variants all have the same minimum solution length. Test whether a relocated switch changes first-time reasoning.
+
+Give one group the baseline layout first and another group a variant first. Keep the written rules, mode cues and starting state equivalent. Observe the first meaningful choice, unsuccessful gate attempts, switch use and hint requests. If players play both, keep first-attempt and repeat-attempt results separate.
+
+Ask players afterward why they changed modes at a particular moment. Someone may complete the puzzle by following a familiar route without understanding the gate relationship. Someone else may understand it but choose a longer path.
+
+A shortest-path solver verifies a different property than a first-time player test. Use both. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]].

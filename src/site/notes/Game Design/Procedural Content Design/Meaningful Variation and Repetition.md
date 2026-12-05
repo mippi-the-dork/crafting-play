@@ -32,6 +32,16 @@ Use [[Game Design/Procedural Content Design/Procedural Content Design Practicum\
 
 See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness Uncertainty and Fairness]], [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]].
 
+## Count the decisions a generator actually changes
+
+The baseline Field Station model has seven accepted combinations. Three contain Survey and four contain Cache. None contains Ravine.
+
+That means changing the visual details of a Ravine module is irrelevant to the baseline mission distribution. It cannot appear under the current contract. Adding a key to Ravine's granted item makes one new combination valid, but whether that feels distinct depends on the activity used to acquire the key.
+
+Measure output families and the decisions each creates. An approach that grants the same item can still ask the player to scout, navigate or fight in different ways. Conversely, two visibly different approaches might demand exactly the same decision.
+
+For a sample of generated missions, record approach, available equipment, challenge, extraction and the actual strategies observed. A useful output distribution isn't necessarily uniform. A rare pattern might be a special event. But a declared design goal of varied approaches needs evidence that each intended family can appear. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].
+
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).

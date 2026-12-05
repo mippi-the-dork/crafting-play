@@ -34,6 +34,22 @@ Before investing in a polished interface, walk a designer through a representati
 
 Use [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]], [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
+## Give a designer a safe regeneration workflow
+
+A designer selects a beacon room and pins its reveal. They then want to replace everything before the beacon without moving its doorway or changing the exit.
+
+A good tool session has an explicit scope.
+
+- Preview the new approach and challenge.
+- Highlight the pieces that will be replaced and the dependencies that will change.
+- Preserve pinned relationships, including the entrance orientation.
+- Validate the candidate and report any conflict.
+- Accept the new version as one undoable operation.
+
+A pin is not a promise that a valid candidate always exists. If every compatible approach violates a new restriction, report that the pinned configuration cannot be satisfied under the current rules. Let the designer decide what to relax.
+
+The 2010 Tanagra paper by Gillian Smith, Jim Whitehead and Michael Mateas describes an example of mixed-initiative level authoring. Use it as inspiration for a collaborative tool, not as a requirement to replicate its underlying algorithm. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]].
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

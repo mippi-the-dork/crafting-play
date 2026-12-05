@@ -34,3 +34,13 @@ Test a fixed collection of seeds when comparing versions. Also test new seeds so
 See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness Uncertainty and Fairness]], [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]].
 
 [[Game Design/Mathematics for Game Designers/Probability and Random Events\|Probability]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] establish the assumptions behind a draw. A known seed cannot substitute for checking the rule and the generator.
+
+## Separate layout variation from decoration
+
+A room generator first chooses an approach, then a challenge, then an extraction. Suppose the decoration system begins requesting random numbers between each of those selections. Adding a new decorative object could now change the mission even with the same seed.
+
+One option is to assign separate deterministic random streams to layout and decoration. The layout stream is consumed only by layout choices. Decoration can then change without affecting those choices, provided the input contract and implementation also remain the same.
+
+Record enough information to reproduce a rejected candidate. For Field Station, a candidate ID identifies an exact combination, but the rules version determines whether it is valid. A seed identifies a sequence under a particular generator, not the meaning of every resulting room.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]]. When upgrading a generator, decide whether existing saved worlds retain their actual layouts or must reconstruct them with their original version.

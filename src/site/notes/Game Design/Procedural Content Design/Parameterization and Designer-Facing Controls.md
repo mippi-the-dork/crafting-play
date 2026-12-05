@@ -35,6 +35,23 @@ Aim for a few meaningful high-level inputs with detail where the task requires i
 
 Use [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]], [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Balancing and Tuning Mechanics]].
 
+## Expose a useful pacing constraint instead of a mystery slider
+
+Field Station has a maximum total pressure of 5. A designer lowering it to 4 should see that the accepted candidate list shrinks from seven to four, not merely receive a less intense mission.
+
+| Control | Preview or explanation |
+|---|---|
+| Maximum total pressure | Accepted count and rejected combinations. |
+| Allowed approaches | Which challenge and extraction requirements remain satisfiable. |
+| Pinned challenge | Compatible approach and extraction pairs. |
+| Selection policy | Expected frequencies for the accepted output list. |
+
+Show impossible configurations before attempting generation where the tool can establish them. A pinned Locked Gate with Cache as the only allowed approach is impossible under the baseline item rules, regardless of the pressure limit.
+
+For a large generator, a complete count may be expensive. The tool can expose a bounded sample and label it as a sample rather than claiming an exhaustive result.
+
+Work with tools engineering on responsive previews and the designer workflow. See [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]].
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

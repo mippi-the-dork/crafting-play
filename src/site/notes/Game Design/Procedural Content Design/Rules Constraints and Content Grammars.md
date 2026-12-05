@@ -32,6 +32,16 @@ An invariant is a property that should hold across every accepted output. Make t
 
 Check whether your constraints can be satisfied together. Tightening one rule may eliminate an entire content family. Use [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]] for a small example, and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] for deciding how to handle impossible candidates.
 
+## Attach requirements to a grammar expansion
+
+Build a simple mission from Entry, Preparation, Challenge, Beacon and Exit. Preparation can produce a Key or a Supply kit. Challenge can become Locked Gate or Flooded Passage.
+
+The grammar describes the available sequences. The dependency rule says Locked Gate needs Key and Flooded Passage needs Supply kit. Selecting each of the two slots independently gives four possible combinations, but only two satisfy the item rules.
+
+You can generate the preparation first and restrict the challenge choices, or generate the challenge first and restrict preparation. Both can produce valid combinations. They may produce different distributions when the options have unequal weights or different numbers of compatible choices.
+
+Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).

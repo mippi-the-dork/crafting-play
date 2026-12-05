@@ -34,3 +34,20 @@ Don't confuse several kinds of uniqueness. A puzzle might have one final arrange
 For a finite model with completely specified rules, exhaustive search can establish whether a goal is reachable. It doesn't establish that a person can discover the solution from the available evidence. For physics or large continuous systems, exhaustive enumeration may not be practical. Use bounded tests and state what they cover.
 
 Try these ideas with [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], then use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] to decide which legal alternate solutions to keep.
+
+## Distinguish reachable goals from recoverable states
+
+Consider a simple puzzle with a start room, a switch and a goal. From the start, the player can reach the switch, but they can also take a one-way drop into a chamber with no exit.
+
+```mermaid
+flowchart TD
+    A["Start"] --> B["Switch"]
+    B --> C["Goal"]
+    A --> D["Dead end"]
+```
+
+The puzzle is solvable because at least one route reaches the goal. It isn't recoverable from every reachable state. A generator that only searches for one valid solution will accept this output.
+
+For a finite state graph, find the states reachable from the initial state. Then search backward from all goal states along reversed legal connections. States found in the first search but not the second cannot reach a goal under the modeled rules.
+
+If failure is an intended part of the puzzle, include the documented reset or retry policy in the analysis where appropriate. Don't silently treat reset as a normal solution step. See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].

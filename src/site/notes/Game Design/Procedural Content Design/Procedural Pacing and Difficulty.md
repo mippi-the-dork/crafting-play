@@ -36,3 +36,13 @@ Design an intended range of outcomes, not just an average. Check the worst combi
 Use [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]], [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
 [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World pacing]] applies pacing to larger travel and recovery intervals, while [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|directors]] coordinate encounter opportunities.
+
+## Check the recovery gap, not just the pressure total
+
+A generated route has three high-pressure modules and one recovery module. The designer wants at least one low-pressure section between any two high-pressure modules. With only one recovery module, this is impossible if no other sections can act as recovery.
+
+A higher number of generation attempts won't fix the conflict. The authoring tool should either identify the incompatible requirements or return a readable failure after its bounded search.
+
+If the planner adds two recovery modules, the rule can be satisfied with a high, low, high, low, high sequence. That doesn't prove players actually have time to recover. A roaming enemy may follow them into the quiet section, or they may sprint through it.
+
+Treat pressure and recovery as authored constraints, then measure actual resource state and travel time. See [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World Pacing and Travel]] and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]].

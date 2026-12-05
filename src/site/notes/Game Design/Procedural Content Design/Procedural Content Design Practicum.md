@@ -135,3 +135,28 @@ When the generator fails, it's tempting to raise the attempt limit. First check 
 | Changed rule version | Records the version, does not assume old output remains valid |
 
 A fallback is a design decision. If a failed generator silently returns a route that violates a required progression gate, the output is not acceptable just because it looks complete. See [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]].
+
+## Restore a missing approach through design, not relaxed validation
+
+Keep the baseline pressure budget at 5 and give Ravine a key, retained just like the Survey key. In a playable version, the key could be recovered through a different activity, such as navigating the ravine rather than surveying the station. This is a hypothetical new module contract, not just a numerical adjustment.
+
+| Result | Baseline | Ravine grants key |
+|---|---:|---:|
+| Valid Survey combinations | 3 | 3 |
+| Valid Ravine combinations | 0 | 1 |
+| Valid Cache combinations | 4 | 4 |
+| Total valid combinations | 7 | 8 |
+
+The added candidate is ID 10 (R L T). Its total pressure is 2 + 2 + 1 = 5, and both item requirements are met. Every original accepted candidate remains valid.
+
+Now compare two policies. Draw uniformly from all eight valid combinations, or first draw uniformly from the three eligible approach families and then uniformly within that family's accepted combinations.
+
+| Family | Uniform combination | Uniform family |
+|---|---:|---:|
+| Survey | 37.5% | 1/3 |
+| Ravine | 12.5% | 1/3 |
+| Cache | 50% | 1/3 |
+
+The family-first policy makes the single Ravine combination appear frequently. Each Survey combination has probability 1/9, while each Cache combination has probability 1/12. This is an intentional change in the final distribution, not an improvement in the number of accepted candidates.
+
+Choose a policy based on the variety you want the player to encounter. Test whether the new approach actually demands a different plan while preserving the authored beacon moment. See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].

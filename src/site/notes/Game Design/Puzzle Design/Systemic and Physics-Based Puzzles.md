@@ -32,6 +32,22 @@ The more reusable the interactions are, the harder it can be to predict every le
 
 Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic Design and Emergence]], [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]].
 
+## Define success as a result rather than a specific object
+
+A pressure plate requires a combined load of at least 10 gameplay weight units. Two blocks weigh 6 units each and another weighs 3. If the plate accepts summed weight from eligible objects, the pair of heavy blocks succeeds. One heavy block and the light block provide 9 and fail.
+
+| Arrangement | Combined load | Activated? |
+|---|---:|---|
+| One heavy block | 6 | No |
+| Heavy and light | 9 | No |
+| Two heavy blocks | 12 | Yes |
+
+If the design allows shared objects to activate the plate, don't reject a different valid arrangement just because the level designer expected the player to use one particular crate. If weight is counted through a stack, specify that rule rather than assuming the contact model provides it.
+
+Test boundary values, stacked objects, objects falling on the plate and duplicate contact notifications. Decide how long the required load must remain stable before the gate responds if bouncing causes flickering.
+
+See [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Systemic Environmental Interactions]] and [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]].
+
 ## Further reading
 
 - Patrick Traynor, *System-Centric Puzzle Design in 'Patrick's Parabox'*, GDC (2024).

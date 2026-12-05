@@ -32,6 +32,24 @@ Test more than the critical route. Can players understand their location, return
 
 See [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]], [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|Spatial Metrics and Gameplay Geometry]], [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]], [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
+## Generate a route without losing its return path
+
+An authored room contains a one-way drop into a lower chamber. The generator chooses the preceding and following rooms. A connection check that treats every socket as bidirectional could report a route back to the start that doesn't exist.
+
+```mermaid
+flowchart TD
+    A["Upper approach"] --> B["One-way drop"]
+    B --> C["Lower objective"]
+    C --> D["Return staircase"]
+    D --> A
+```
+
+Treat the drop as a directed connection. If the return staircase is optional content, the generator must still supply a valid exit if the player can enter the chamber.
+
+Give each module connection metadata for direction, capability, clearance and relevant state. After laying out the geometry, verify that the actual character and camera can use the connections represented by the graph.
+
+Try the timed route in [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] as an example of why fixed connectivity isn't enough once access changes over time. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]].
+
 ## Further reading
 
 - David Pittman, *Level Design in a Day: Procedural Level Design in Eldritch*, GDC (2015).

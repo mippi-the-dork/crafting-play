@@ -34,3 +34,20 @@ A clue can be redundant without being useless. It might confirm an inference or 
 For a language-based problem, verify that the wording means what you intend. "Before" could refer to spatial order, chronological order or display order. Localization can change the constraints, so have the localized puzzle checked independently.
 
 Use [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]], [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]] to formalize the puzzle and its assistance.
+
+## Check the clue set, not just the answer
+
+With the revised container puzzle, Battery must be left, Key middle and Map right. Remove one clue at a time and count the arrangements that still satisfy the remaining clues.
+
+| Removed clue | Remaining valid arrangements |
+|---|---:|
+| No clue removed | 1 |
+| Battery isn't middle | 2 |
+| Map is right of Battery | 3 |
+| Key isn't right | 2 |
+
+These counts assume exactly one item per container. Each revised clue now contributes to the uniqueness of the answer.
+
+A clue can still be worth keeping when it is logically redundant. It might establish the intended reasoning path or confirm an important inference. But you should know what happens when you remove it, especially if a generator chooses clues independently.
+
+Write the correct arrangement, enumerate possible alternatives and inspect which clues eliminate them. If a puzzle is meant to be solvable without guessing, also trace what a player can deduce from the clues they have actually found. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]].

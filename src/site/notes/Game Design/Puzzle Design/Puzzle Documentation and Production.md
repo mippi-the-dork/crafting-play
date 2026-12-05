@@ -40,3 +40,21 @@ Use [[Game Design/Level and Encounter Design/Level Design Documentation\|Level D
 The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] chapter explains how to make the puzzle reproducible and usable by other people after implementation.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|graph reachability]] to record repeatable puzzle conditions without confusing a solvability check with the player experience.
+
+## Turn an insight into a small acceptance test
+
+The player should realize a seal remains collected when the gate mode changes. A designer can express this as a test independent of the preferred solution.
+
+| Setup or action | Expected result |
+|---|---|
+| Collect the southern seal | Southern seal recorded, indicator updates. |
+| Reach the switch | Seal remains collected. |
+| Toggle mode | Gate states change, seal remains collected. |
+| Enter exit with one seal | No completion. |
+| Enter exit with both seals | Completion occurs once. |
+
+The layout and presentation can evolve while these rules remain stable. If the team decides to change the persistence rule, update the test and the player-facing cues together.
+
+For each generated layout, record its candidate identifier, generator configuration and test result. QA can reproduce an invalid result without needing to rediscover the same layout randomly.
+
+See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]].

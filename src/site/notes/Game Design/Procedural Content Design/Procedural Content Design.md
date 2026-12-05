@@ -35,6 +35,22 @@ Decide which part of play benefits from variety. A puzzle tutorial might need a 
 
 You don't have to generate everything. A small, dependable tool that saves the team from placing the same pieces repeatedly might be more useful than a runtime world generator.
 
+## Use Highly Designed Proceduralism as a working approach
+
+Start by identifying the moments, decisions and world rules that define the experience. Author those deliberately. Let a procedure vary the parts that benefit from changing, using constraints and compatible content to protect the intended relationships.
+
+Try the following workflow:
+
+1. Build a few reference experiences by hand.
+2. Separate fixed relationships from variable content.
+3. Describe compatible modules, constraints and selection preferences.
+4. Generate and inspect candidates, including failed ones.
+5. Test the resulting play, then change the rules or authoring tools where needed.
+
+The generator is a tool for design, not a replacement for it. Even a small content selector can be useful if its choices change what the player does.
+
+Start with [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]], then work through the [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]]. To see the same approach applied to a finite puzzle family, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games: A Textbook and an Overview of Current Research* (2016).

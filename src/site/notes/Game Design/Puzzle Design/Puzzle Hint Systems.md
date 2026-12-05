@@ -34,6 +34,23 @@ If players regularly need the first hint to recognize a required object, fix the
 
 See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]], [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]] and [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]].
 
+## Give a hint for the player's current state
+
+In Switchyard Nine, a player who hasn't collected either seal might need help recognizing that Circle mode leaves the southern seal accessible. A player who already has that seal needs a different hint.
+
+| Current state | Possible next hint |
+|---|---|
+| Circle, neither seal | Check which seal can be reached in Circle mode. |
+| Circle, southern seal collected | Inspect the switch. |
+| Triangle, southern seal collected | Check which northern gates are now available. |
+| Both seals collected | Find an open route to the exit. |
+
+These hints assume the baseline puzzle and unlimited actions. They don't claim to provide the shortest route from every cell. If the player has used a different collection order, evaluate that state rather than selecting a message from an assumed walkthrough.
+
+A solver can find a legal next step, but a useful hint may instead identify the relationship that player hasn't noticed. Offer a direct next action only when the requested assistance calls for it.
+
+See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+
 ## Further reading
 
 - Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).

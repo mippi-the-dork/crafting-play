@@ -52,3 +52,19 @@ See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and 
 The [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise gives a small weighted state graph for testing access and recoverability.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression fixtures]] to test input data, generated output and repairs separately.
+
+## Keep a repair from destroying the intended challenge
+
+In Field Station, a selected Locked Gate challenge requires a key. An approach without a key is invalid. If the generator automatically puts a key beside the gate, it solves the dependency but removes the reason to take the approach seriously.
+
+| Repair candidate | Design effect |
+|---|---|
+| Select a compatible approach | Changes preparation activity. |
+| Select another challenge | Changes the problem being solved. |
+| Place a free key at the gate | May remove the intended preparation decision. |
+
+No repair is automatically best. Identify which activities are pinned and which parts are allowed to change. If the key-search activity is protected, changing the challenge may also be unacceptable.
+
+Log the original candidate, failing rules, repair choice and revalidated result. Keep the counts before and after repair separate. A validator that only reports final success hides how often the generator fails.
+
+When repair is forbidden or no valid candidate exists, return a meaningful reason instead of just increasing the attempt budget. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].

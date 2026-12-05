@@ -33,6 +33,18 @@ When testing multiplayer, consider team roles, spawn points and simultaneous obj
 
 See [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter Design and Composition]], [[Game Design/Combat Design/Enemy Group Composition\|Enemy Group Composition]], [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]], [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]].
 
+## Budget threats and usable responses together
+
+Suppose a small arena offers one protected route. A ranged enemy costs 2 pressure, a pursuer costs 2 and an area-denial enemy costs 3. A budget of 5 allows either ranged and pursuer or ranged and area denial.
+
+The second combination might cover the only protected route. That problem isn't visible in the total.
+
+Author compatibility tags based on what the space provides: alternate cover, retreat routes, sightline breaks and room to evade. Make the encounter requirements explicit. An area-denial threat needn't be prohibited in every small arena, but its valid placement and timing must leave the intended responses available.
+
+Prototype each role on its own before comparing combinations in the same arena. James Lantz's 2015 GDC session on procedural stealth in *Invisible, Inc.* is relevant further reading for the design challenges of generated stealth encounters.
+
+See [[Game Design/Combat Design/Enemy Group Composition\|Enemy Group Composition]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]].
+
 ## Further reading
 
 - James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015).

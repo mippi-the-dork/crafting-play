@@ -33,6 +33,16 @@ For each prototype, write one sentence describing the intended realization. For 
 
 See [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Reasoning Discovery and Experimentation]], [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] and [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]] for separating the intended thinking from other demands.
 
+## Separate the puzzle from the interaction used to solve it
+
+A designer creates a door with two powered sockets. If a single battery is available and both sockets must be powered at once, the problem is impossible unless another rule supplies power.
+
+Perhaps the intended insight is that the first socket latches a mechanism and the battery can be reused. If so, design and communicate that rule before adding more objects. If the latch is only available here, the player needs a reason to expect the exception.
+
+Prototype the intended realization with the smallest set of pieces. Let players act without a walkthrough, then observe what they think happened. A test of whether they can pick up a battery isn't yet a test of whether they understand the latch.
+
+Use [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Reasoning Discovery and Experimentation]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]]. Save new mechanics or extra objects until you know what meaningful decision they add.
+
 ## Further reading
 
 - Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).

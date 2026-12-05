@@ -44,3 +44,13 @@ Test reset during movement, object attachment, delayed feedback, failure and suc
 Keep recovery easy to discover. If a deliberate irreversible move is part of the challenge, communicate its commitment and provide an appropriate restart route. Players can learn from failure when the cost fits the intended decision.
 
 See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]].
+
+## Make recovery part of the state model
+
+Suppose a puzzle permits a battery to fall into a pit. If the exit needs that battery and no other power source exists, dropping it creates a dead end unless recovery is available.
+
+Specify what reset means before letting other systems use the battery. The simplest local reset can restore the battery to its initial position, remove the lost instance and clear any incomplete powered state. If another puzzle consumes the battery, that reset boundary is no longer sufficient.
+
+Test recovery from the initial configuration, a partially completed puzzle, a missing battery and a completed puzzle. Decide what should happen to permanent completion and earned rewards rather than automatically resetting those too.
+
+A generated variant should not rely on hidden recovery to compensate for an invalid layout. Validate the normal solution path separately from reset behavior. See [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]].

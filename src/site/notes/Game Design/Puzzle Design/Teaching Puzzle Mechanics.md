@@ -32,6 +32,16 @@ When testing, don't tell the player to repeat the lesson. Give them a new proble
 
 Use [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]] for the spatial implementation and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]] for planning the larger learning curve.
 
+## Teach the invariant before generating the practice
+
+Start with an authored switch puzzle where the player can see the switch and two gates change together. The next puzzle keeps the same rule but relocates the switch and changes the approach.
+
+When generating practice variants, preserve the rule cues and ensure the required observation is available. A generated tutorial can work, but it must still demonstrate the intended relationship. If the first lesson depends on a particular sightline, that is a placement requirement.
+
+Use an unfamiliar second layout to check transfer. If the player remembers a route but cannot explain why a newly placed gate is closed, they may not have learned the rule.
+
+The finite variants in [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] let you inspect this difference without writing a new game system. See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] for protecting specific teaching moments.
+
 ## Further reading
 
 - Peter Howell, *Schematically Disruptive Game Design* (2011).

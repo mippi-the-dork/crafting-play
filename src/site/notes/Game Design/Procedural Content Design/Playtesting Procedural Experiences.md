@@ -32,6 +32,18 @@ A long play session might show someone becoming familiar with the generator's pa
 
 Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]].
 
+## Test content families rather than a convenient collection of seeds
+
+A designer wants to see whether a new approach module adds useful planning. In Field Station, build one representative mission for the original approach and one for the new approach. Keep the challenge and extraction matched where the rules allow it.
+
+Run a separate generator test that checks how often the new approach appears, and whether it ever appears with unintended combinations. This answers a different question from whether the new approach is enjoyable.
+
+For human testing, record what the player considers before committing to a route. If one player sees both missions, vary the order where possible so practice on the first doesn't always favor the second. Record prior exposure.
+
+Keep exceptional outputs as regression fixtures even if they are rare. A failure involving a mandatory objective matters more than its frequency alone suggests.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]].
+
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).

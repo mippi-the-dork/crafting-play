@@ -33,3 +33,20 @@ Avoid forcing the player into a scripted sequence simply because the generator p
 Use [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative Pacing]], [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]], [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Level and World Design\|Procedural Level and World Design]].
 
 [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] can select systemic encounters while respecting authored moments and recovery intervals.
+
+## Specify what a generated approach must preserve
+
+In Field Station, the beacon is fixed between Challenge and Extraction. Imagine that the beacon activation includes a deliberate reveal of the extraction route. Reserving the beacon room alone doesn't guarantee that moment.
+
+Give the room a small contract. It needs a completed challenge, a safe observation position and enough space for the camera. Its exit must lead into a valid extraction module. Decorative objects must not obstruct the view.
+
+| Property | Fixed or variable? |
+|---|---|
+| Beacon interaction and reveal | Fixed relationship. |
+| Exact room position | Variable within compatible layouts. |
+| Approach activity | Variable, with arrival state validated. |
+| Extraction route | Variable, previewed from the beacon. |
+
+An authored moment can itself contain systemic gameplay. The player may choose when to activate the beacon, where to stand and which route to take afterward. Don't confuse deliberate placement with a cutscene.
+
+Inspect the scene from each supported arrival direction after generating the surroundings. If the generator can't place a valid reveal, reject that placement rather than quietly sacrificing the moment. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].

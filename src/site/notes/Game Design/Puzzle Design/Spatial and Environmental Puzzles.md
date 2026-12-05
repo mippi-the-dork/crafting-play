@@ -32,6 +32,16 @@ A door and switch need not always be visible at the same time. Depending on the 
 
 See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]], [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]].
 
+## Calculate the travel requirement before adding a timer
+
+A switch opens a gate for 6 seconds. The clear route from switch to gate is 20 meters. A player who travels at 4 m/s with no acceleration or turning losses reaches the gate in 5 seconds.
+
+That leaves one second in the ideal model. Interacting with the switch, turning, acceleration, obstacles and camera adjustments may consume that margin. Determine when the timer begins and whether the player must cross the threshold or clear the entire gate before it closes.
+
+If the intended challenge is finding the route, not executing precise movement, give the player a suitable timing allowance or avoid the timer altogether.
+
+Prototype the exact geometry before tuning the duration. Test with supported movement settings and input devices. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|Kinematics Speed and Acceleration]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
+
 ## Further reading
 
 - Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).

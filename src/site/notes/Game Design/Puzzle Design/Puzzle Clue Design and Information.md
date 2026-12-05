@@ -32,6 +32,21 @@ Red herrings are plausible but misleading pieces of information. Use them with c
 
 See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]] and [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]].
 
+## Write an evidence map for a puzzle
+
+The exit of a room needs two seals. A central switch changes two groups of gates. You expect the player to collect one seal, operate the switch and then collect the other.
+
+| Intended inference | Evidence available before the decision |
+|---|---|
+| Both seals are required | Two empty indicators on the exit. |
+| The switch changes gate access | Mode label and change feedback. |
+| A seal stays collected after switching | Persistent seal indicator. |
+| Current access depends on mode | Gate symbols and open or closed state. |
+
+The table is not a walkthrough. It describes which facts need to be discoverable so the player can work out their own route. In Switchyard Nine, all gate conditions are available from the start. The challenge is planning, not discovering the rules by trial and error.
+
+Test the evidence at the point where it matters. If players think the seal disappears when they change modes, inspect the state feedback before simplifying the route. See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] and [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]].
+
 ## Further reading
 
 - Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).
