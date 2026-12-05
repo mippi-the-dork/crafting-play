@@ -8,6 +8,8 @@ A player presses the same button to reload, interact and pick up an item. In a q
 
 The problem isn't necessarily a shortage of buttons. It's a conflict between actions and contexts.
 
+[[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control design for play]] covers movement bases and the difference between requested direction and actual character motion. [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Forgiving mechanics]] develops timing and cancellation rules.
+
 ## Separate action from physical input
 
 An action is something the game allows the player to request, such as Jump or Interact. A binding maps a physical input to that action. A control scheme is a collection of mappings and the rules governing their use.

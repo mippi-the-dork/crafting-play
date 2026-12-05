@@ -147,3 +147,5 @@ Shop probabilities, upgrades, rerolls and economy create a second system of risk
 **Teamfight Tactics (2019)**: Traits, items, shop decisions and version-specific mechanics such as augments or the carousel create changing preparation problems.
 
 **Super Auto Pets (2021)**: Team lineup, ordering, purchases and triggered abilities illustrate a compact approach to automated combat, including asynchronous play.
+
+[[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|Game AI decision architecture]] offers approaches for designing agent behavior in strategy games.

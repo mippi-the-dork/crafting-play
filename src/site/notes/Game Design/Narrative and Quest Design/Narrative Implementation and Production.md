@@ -48,3 +48,5 @@ Test placeholders for behavior before treating the final assets as proof that th
 - inkle, *Writing with Ink* and *Running Your Ink*.
 
 Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] to agree which deliverables narrative, design, art, engineering and QA need from each other.
+
+[[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI integration]] helps establish when authored scenes can interrupt agent autonomy and when a fallback is needed.

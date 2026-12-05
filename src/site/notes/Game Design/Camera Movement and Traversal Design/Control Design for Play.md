@@ -1,0 +1,50 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/control-design-for-play/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on translating player intentions into actions and movement.
+
+Imagine holding the stick forward as a third-person camera swings around a corner. Does the character keep heading toward the door, or start running wherever the camera now faces?
+
+That question belongs to the Controls part of [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]]. Controls are the interpretation of intent, not just an input mapping screen.
+
+## Choose a reference frame
+
+A reference frame establishes which direction an input means.
+
+| Basis | Pressing forward means | Trade-off |
+|---|---|---|
+| World-relative | A fixed direction in the world. | Stable across camera changes, may not correspond to screen up. |
+| Camera-relative | Toward the camera's defined forward direction on the movement plane. | Usually intuitive for free cameras, but camera changes may redirect held input. |
+| Character-relative | In the direction the character faces. | Useful for steering or tank controls, requires deliberate turns. |
+| Screen-relative | Toward the top of the screen according to a defined projection or mapping. | Useful in fixed or isometric views, may need special mapping when the view changes. |
+
+For free movement on level ground, let the camera's horizontal forward vector be F and its right vector be R. With stick values x (right) and y (forward), requested direction is xR + yF. This assumes F and R are perpendicular, normalized directions in the movement plane. Clamp the vector magnitude if diagonal input would otherwise exceed the maximum intended strength. Preserve analog magnitude if a partial stick should produce a slower request.
+
+If the camera can point straight down, projecting its forward vector onto the ground may produce a vector with no usable length. Choose a stable fallback basis, such as camera yaw or the last valid orientation. Games with custom gravity need a defined local up direction and movement plane.
+
+## Shape the response
+
+| Control property | What it changes |
+|---|---|
+| Dead zone | Which small input deflections are ignored. |
+| Response curve | How input strength maps to requested speed or rotation rate. |
+| Sensitivity | How much look or movement request an input produces. |
+| Filtering | How quickly changes in input affect the request. |
+| Context | Which actions are available and how conflicts are resolved. |
+
+A gamepad stick often represents a rotation rate while mouse motion represents an angular displacement. Applying the same time scaling to both can make one device behave incorrectly. Specify the intended mapping and let input engineering handle the device details. Specify degrees per second for a maximum stick-look rate, for example, and an appropriate angular sensitivity per unit of mouse motion.
+
+The character doesn't necessarily reach the requested speed immediately. The character's acceleration, state and collisions still determine actual motion. Keep both requested and resolved directions available in diagnostics.
+
+## Handle context and mode changes
+
+If a camera cut rotates the view by 180 degrees while the player is holding forward, immediately adopting the new basis would reverse their world direction. Possible alternatives include retaining the old basis until the input returns to neutral, interpolating the mapping, or keeping a world-relative scheme. Each creates different expectations and needs testing.
+
+A lock-on state might turn a character toward a target while movement remains camera-relative or becomes target-relative. Specify what happens when the target is lost, the player exits the mode or the camera encounters a wall.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]] for bindings, remapping and conflicts, and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving input]] for timing. Controls need to work on the supported devices and accommodate different physical needs, including alternative inputs for actions that demand simultaneous buttons or precise movements.
+
+For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+[[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vector normalization]] and [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] help distinguish input magnitude from requested world movement.

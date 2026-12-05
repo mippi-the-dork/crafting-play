@@ -59,3 +59,7 @@ In the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay An
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 
 A blockout is often part of a prototype. If the project needs evidence of repeatable production at the intended quality, see [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]].
+
+Use the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|metrics gym]] to check geometry against representative character behavior, camera framing and controls.
+
+Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|a route graph]] before blocking out several connected regions. Test actual clearance and visibility separately from graph connectivity.

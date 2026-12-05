@@ -55,3 +55,7 @@ Build a junction with three exits. Choose a destination and give a player only t
 - Kevin Lynch, *The Image of the City* (1960).
 - Don Norman, *The Design of Everyday Things*, revised edition (2013).
 - Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.
+
+[[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects how early a player can see a cue, while [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] connects environmental signifiers to actual movement permissions.
+
+Use [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|large-scale navigation]] to link local cues to the wider world.

@@ -31,3 +31,5 @@ Define the acceptable state range before the moment. It might include completed 
 Avoid forcing the player into a scripted sequence simply because the generator placed the scene there. If they can approach from several directions, test those approaches instead of assuming the route you used while authoring.
 
 Use [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative Pacing]], [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]], [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Level and World Design\|Procedural Level and World Design]].
+
+[[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] can select systemic encounters while respecting authored moments and recovery intervals.

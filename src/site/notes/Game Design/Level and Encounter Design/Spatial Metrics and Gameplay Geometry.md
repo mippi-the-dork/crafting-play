@@ -8,6 +8,10 @@ A two-meter doorway isn't automatically a good doorway. A character may fit thro
 
 Level design metrics are the dimensions and other measurable relationships that let gameplay work reliably in a space. Treat them as a shared design contract, not a universal standard.
 
+The [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics and level integration]] chapter develops the shared metrics gym. [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump design]] and [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] provide ideal calculations to guide its fixtures.
+
+[[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI navigation]] adds agent-specific movement constraints and path following to the player's geometry requirements.
+
 ## Measure the playable character
 
 | Metric | Why it matters |

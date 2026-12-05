@@ -8,6 +8,8 @@ Randomness is one way to create uncertainty. It isn't the only one. A player can
 
 The designer's job is to decide which uncertainty serves the experience and which just makes it harder to understand what's going on.
 
+See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]] for calculating the difference between an average and a particular experience.
+
 ## When uncertainty enters a decision
 
 | Type | Example | Design question |

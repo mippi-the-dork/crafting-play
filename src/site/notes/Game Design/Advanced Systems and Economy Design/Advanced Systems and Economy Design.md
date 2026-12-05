@@ -43,3 +43,7 @@ Don't add a currency just because other games have one. Every resource adds anot
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 
 Changes to shared economy rules can affect every reward and price. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] before committing a change to production.
+
+[[Game Design/World Design and Environmental Systems/Settlements and Points of Interest\|Settlements]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC schedules]] connect resource access to the world and its inhabitants.
+
+[[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Game mathematics]] provides useful foundations for [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth]], [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]].

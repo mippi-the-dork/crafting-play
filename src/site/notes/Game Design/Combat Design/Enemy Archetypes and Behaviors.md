@@ -8,6 +8,8 @@ An enemy that walks toward the player and attacks can be useful. Give it more he
 
 An enemy archetype is a recognizable role in the combat system. It describes the behavior and pressure the enemy creates, not just its appearance or difficulty.
 
+Use [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|agent roles]] to establish the player-facing contract and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] to compare ways to organize it.
+
 ## Design the pressure first
 
 | Archetype | Pressure it creates | Possible responses |

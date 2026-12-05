@@ -46,3 +46,5 @@ List five rewards in a prototype and the behaviors that earn them. Observe a pla
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
+
+For random reward tables, use [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]]. A fixed expected value doesn't guarantee a predictable individual experience.

@@ -1,0 +1,32 @@
+---
+{"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-game-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path establishes the foundations. More specialized techniques and production case studies will be added over time.
+
+Technical game design is the work of getting design intent into the game in a form that can be tested, tuned and maintained. The role varies by studio. It might involve visual scripting, feature implementation, system specifications, debugging and helping other designers use shared systems.
+
+Start with [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|the role]], then learn [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|contracts]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]]. The [[Game Design/Technical Game Design/Technical Design Practicum\|Capacitor Lock exercise]] lets you trace an interaction through a small set of rules before using an engine.
+
+## Find the problem you are working on
+
+| Chapter | What you will practice |
+|---|---|
+| [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|Technical Game Design Fundamentals]] | The technical designer's role and the problems it solves. |
+| [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] | Describe what another system can rely on. |
+| [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] | Track the owner, lifetime and reset behavior of gameplay facts. |
+| [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] | Define when communication happens and in what order. |
+| [[Game Design/Technical Game Design/Visual Scripting and Gameplay Logic\|Visual Scripting and Gameplay Logic]] | Organize designer-authored behavior so it can survive production. |
+| [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]] | Build shared interaction behavior with explicit variation points. |
+| [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] | Distinguish simulation time, real time and presentation. |
+| [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] | Specify what loads, resets, migrates and stays consistent. |
+| [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]] | Trace the first divergence instead of patching the symptom. |
+| [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|Technical Prototyping and Feature Hardening]] | Deliberately move an experiment toward maintainable production behavior. |
+| [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-Aware Gameplay Design]] | Define scale and degradation without guessing at runtime costs. |
+| [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] | Original timed interaction contract exercise. |
+
+## Related study paths
+
+[[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration]] covers the broader planning and ownership questions. [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] establishes what the rules should do. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] addresses the people who author content using those rules, and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] helps make the behavior measurable.
+
+Technical designers aren't expected to take over the entire engineering department. Agree on ownership, support and review for shared systems. Refer to Epic Games' *Balancing Blueprint and C++* documentation for an engine-specific discussion of implementation boundaries.

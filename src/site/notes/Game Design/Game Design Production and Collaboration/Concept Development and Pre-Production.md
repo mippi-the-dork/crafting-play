@@ -38,3 +38,5 @@ These outcomes can develop over several overlapping cycles. Don't hide unknowns 
 Mark Cerny and Michael John's *Myth vs. Method* (2002) describes a prototype-led approach to pre-production. Richard Lemarchand's *A Playful Production Process* (2021) is further reading on moving from ideas to a tested production direction.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+For a spatial game, build the initial [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] together before treating the movement and layout assumptions as settled.

@@ -46,3 +46,7 @@ The visual swing, collision window and resource cost need to agree. If timing fe
 ## Exercise
 
 Specify a quick attack and a slower hit with at least one different commitment. Draw the phases, list allowed follow-ups and test requests just before, at and after every boundary. Try the same specification at different rendering rates. The point isn't to prescribe one frame count for all games. It's to make the timing contract clear.
+
+[[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input buffering and forgiving mechanics]] provides examples of how to state timing windows, action priorities and consumption rules.
+
+[[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay timing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates]] help specify the timing rules before testing the actual feel of the attack.

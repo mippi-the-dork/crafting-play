@@ -47,3 +47,7 @@ Combat isn't mandatory for games. These chapters deal with fictional game mechan
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
 
 Combat features usually depend on several disciplines. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership and decision making]] helps clarify who is responsible for each decision.
+
+The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] study path extends the combat material into perception, navigation, decisions and non-combat agents.
+
+The [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] study path covers [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|directional tests]], [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|geometry]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|damage distributions]].

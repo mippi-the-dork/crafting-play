@@ -1,0 +1,27 @@
+---
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/open-linear-and-hub-based-worlds/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on choosing world structure around player activity and production needs.
+
+An open world isn't a requirement for exploration. A narrow route can still contain discoveries, hidden doors and meaningful decisions. Conversely, a world with no gates can feel repetitive if every route leads to the same activity.
+
+## Compare structures
+
+| Structure | What it makes easier | What to watch for |
+|---|---|---|
+| Linear sequence | Reliable ordering, authored pacing, progressive teaching. | Limited route choice and difficult backtracking. |
+| Hub and spokes | Familiar recovery place and distinct expeditions. | Repetitive journeys through the same entrance. |
+| Interconnected regions | Return routes, shortcuts and discovery of relationships. | Complex access states and navigation. |
+| Open network | Choosing goals and approaching them in different orders. | Experience variance, content spread and objective dependencies. |
+| Discrete destinations | Strong control of local spaces without building every connection. | Travel may feel disconnected from the fiction. |
+
+Most games combine structures at different scales. The world may contain open regions linked by a linear progression. A hub can contain free exploration. Physical openness doesn't prove that players have many useful choices. If the only rewarding destination is the highlighted quest, the practical route might still be linear.
+
+## Match the structure to the promise
+
+If players are meant to master a route and find shortcuts, a compact interconnected space may be a better fit than a vast open map. If they're supposed to plan journeys and discover alternate regions, give them information that makes the decision meaningful. A map with twenty icons won't automatically communicate which places connect or which require preparation.
+
+Account for content and testing costs. A highly open region must accommodate arrivals from different directions and at different stages. An authored sequence can assume more about what the player has already learned. Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|scoping]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|world progression]] to decide what variation your game can actually support.
+
+For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

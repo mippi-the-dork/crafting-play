@@ -50,3 +50,5 @@ Prototype three close-range actions against an enemy with two attack patterns. G
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
 - Steve Swink, *Game Feel* (2009 copyright edition).
+
+[[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-person camera design]] covers framing of the character and targets, including lock-on and close geometry.

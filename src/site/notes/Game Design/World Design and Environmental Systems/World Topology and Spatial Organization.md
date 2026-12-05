@@ -1,0 +1,32 @@
+---
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-topology-and-spatial-organization/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on mapping connections, dependencies and meaningful routes.
+
+Before you decide where the forest goes, decide what it connects. A route from the town to a mine can be short on a map but long in play if it crosses a bridge, climbs a cliff and requires a detour.
+
+Topology describes connectivity rather than exact geometry. A graph is a set of nodes (places or states) and edges (connections). A road between two towns might be an edge in both directions. A drop into a cave may only work one way.
+
+[[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs and path costs]] expands the basic graph model with edge weights, search and state-dependent access.
+
+## Draw a route graph
+
+| Node | Role |
+|---|---|
+| Town | Recovery and information. |
+| Ridge | Overlook and route choice. |
+| Mine | Objective and discovery. |
+| Tunnel | Unlockable return shortcut. |
+
+Draw the connections and label their conditions, direction and expected costs. A route might take two minutes when dry and be unavailable when flooded. Distinguish travel time from risk, resource cost or difficulty. If you combine them into one cost score, explain what that score represents.
+
+## Look for consequences
+
+A bottleneck connects otherwise separate parts of the graph. It can focus an encounter or establish a gate, but if it becomes unavailable the player might lose access to everything beyond it. A loop gives players another way around and may create a useful return route. A dead end can reward curiosity, act as a landmark or create a trap. None is inherently good or bad.
+
+A graph can reveal missing reverse routes and unreachable objectives. It cannot establish whether a path has sufficient clearance for the character or whether the player recognizes that it exists. Follow the graph with blockouts and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metric checks]].
+
+Start with the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise for a small weighted graph with changing access. For authored and generated graph validation, see [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation and repair]].
+
+For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

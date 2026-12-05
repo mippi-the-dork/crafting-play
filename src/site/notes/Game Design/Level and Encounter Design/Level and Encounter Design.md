@@ -53,3 +53,7 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 - Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
 
 Plan the work between geometry, movement, encounter systems and art with [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].
+
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|camera, movement and traversal study path]] treats player movement and the view as shared requirements for level design.
+
+The [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] study path builds from individual levels to routes, regions and persistent changes. [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] covers the agents that inhabit them.

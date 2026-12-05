@@ -53,3 +53,5 @@ Create a five-step progression route. Estimate the time for three player profile
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Joris Dormans, *Integrating Emergence and Progression* (2011).
+
+Use [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and graphs]] to compare progression values over the entire supported range.

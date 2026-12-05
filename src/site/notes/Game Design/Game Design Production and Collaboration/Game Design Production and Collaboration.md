@@ -43,3 +43,7 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity m
 - Mark Cerny and Michael John, *Myth vs. Method*, Game Developer (June 2002).
 - Greg Donovan, *The Vertical Slice Challenge*, Game Developers Conference (2015).
 - Blazej Zywiczynski, *Fear of Scope: The #1 Reason We Make Ludicrous Production Decisions*, Game Developers Conference (2022).
+
+[[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World production]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring]] address common challenges when many content authors work with shared systems.
+
+The [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] study paths address the work of putting feature definitions into practice, with shared ownership, debugging, authoring and validation.

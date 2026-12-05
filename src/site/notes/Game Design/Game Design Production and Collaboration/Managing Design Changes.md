@@ -38,3 +38,7 @@ Use versioned builds and communicate where the change can be tested. Work with e
 If the change is rejected, capture why and what evidence might justify reopening it. See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|dependencies and risk]] and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|iterative production]].
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+The example in [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs specifications]] illustrates how a change to sprint speed can affect several departments.
+
+A change to shared data may need [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|versioned import rules]], [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|reference migration]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression checks]].

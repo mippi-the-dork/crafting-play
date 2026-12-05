@@ -68,3 +68,7 @@ Write a one-page brief and draw the layout of one room. Include three functional
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] to connect the level spec to the current project goals and feature contracts. [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature handoff]] covers the material another designer needs to continue authoring.
+
+Link the current [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] to space requirements and test fixtures rather than maintaining separate copies of the movement values.
+
+The [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|world design production reference]] adds stable route IDs, access states and cross-region dependencies.

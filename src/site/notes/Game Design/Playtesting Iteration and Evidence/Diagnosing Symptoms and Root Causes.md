@@ -50,3 +50,7 @@ Pick one observed difficulty. List five possible contributing conditions without
 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
 - Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.
+
+For movement-related symptoms, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] identifies which character, camera and control values might help isolate the cause.
+
+When an NPC fails to move or act, trace [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision selection]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] separately.

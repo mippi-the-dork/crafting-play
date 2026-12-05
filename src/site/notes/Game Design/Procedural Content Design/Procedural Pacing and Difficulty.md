@@ -34,3 +34,5 @@ Difficulty may depend on equipment, knowledge, enemy composition, geometry and e
 Design an intended range of outcomes, not just an average. Check the worst combinations, unusually long sequences and situations where several individually acceptable pieces compound the challenge.
 
 Use [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]], [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+
+[[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World pacing]] applies pacing to larger travel and recovery intervals, while [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|directors]] coordinate encounter opportunities.

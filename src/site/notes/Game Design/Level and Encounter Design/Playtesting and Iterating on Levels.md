@@ -60,3 +60,7 @@ Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health C
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 - Robert Yang and collaborators, *The Level Design Book*, process and learning chapters.
 - Don Norman, *The Design of Everyday Things*, revised edition (2013).
+
+If a player misses a jump or gets stuck at a corner, use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning and playtesting]] to separate geometry, camera and character behavior.
+
+[[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World validation]] distinguishes route and state checks from actual player travel and navigation.

@@ -46,3 +46,5 @@ Build a tiny example first. Let a player interact with three objects governed by
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
 - Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
+
+[[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC routines]] and [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|environmental interactions]] provide examples of shared systems that can produce meaningful events.

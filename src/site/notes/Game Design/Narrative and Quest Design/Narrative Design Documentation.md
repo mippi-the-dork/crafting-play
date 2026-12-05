@@ -53,3 +53,5 @@ Track unapproved lines, missing recordings and placeholder content using explici
 Document a two-outcome quest on one page. Give it a stable ID, define the rules and write four acceptance tests. Hand it to someone else to prototype without verbal explanation. Every question they have about the intended behavior is useful feedback on the specification.
 
 Link the approved quest rules to the wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] rather than duplicating shared decisions in several specs.
+
+[[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Stable IDs]] protect references through dialogue or quest renames. [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Validation]] helps catch missing targets before playtesting.

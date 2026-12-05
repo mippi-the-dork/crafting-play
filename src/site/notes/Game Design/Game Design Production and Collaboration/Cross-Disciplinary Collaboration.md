@@ -33,3 +33,7 @@ Agree on interfaces between parts of the feature, such as which event signifies 
 Don't ask teams to attend meetings where they have no question to answer. If a decision only affects two people, resolve it with them and record it where others can discover it. Bring everyone together when the interaction between their work is the actual problem.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+[[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World production]] helps define the handoff between level, quest, AI, art and technical owners.
+
+Use [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|technical game design fundamentals]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] to establish who owns behavior and who supplies its data.

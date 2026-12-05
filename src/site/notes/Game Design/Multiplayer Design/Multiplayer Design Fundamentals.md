@@ -56,3 +56,5 @@ Take a solo prototype. Add a second participant and identify three rules whose m
 - Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
 
 The coordination between network engineering, design and QA is part of [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]].
+
+[[Game Design/AI and NPC Behavior Design/Companion and Ally Behavior\|Ally behavior]] and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] cover related AI roles when a game includes automated teammates.

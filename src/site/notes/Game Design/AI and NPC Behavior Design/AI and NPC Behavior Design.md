@@ -1,0 +1,55 @@
+---
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path establishes the foundations. Specialized techniques, production case studies and deeper implementation topics will continue to be developed.
+
+The player sees a guard investigate a noise, an ally choose a route or a merchant respond to changing conditions. The internal system could be simple or complicated. What matters is that its behavior supports the experience and can be understood, authored and tested.
+
+Start with [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game AI fundamentals]] and [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|behavior intent]]. Then distinguish [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|knowledge]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decisions]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|movement]]. These layers have different failure modes.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|Game AI Fundamentals]] | Designing npc behavior for the player experience. |
+| [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Behavior Intent and Agent Roles]] | Specifying what an agent contributes to play. |
+| [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] | Deciding what agents can detect and how awareness changes. |
+| [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] | Separating world facts from what an agent knows. |
+| [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI Decision Making and Behavior Architecture]] | Choosing decision models that support the intended behavior. |
+| [[Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI\|Finite State Machines for Game AI]] | Designing states, transition conditions and priorities. |
+| [[Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers\|Behavior Trees for Game Designers]] | Reading behavior trees as structured decisions and actions. |
+| [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|Utility-Based AI]] | Selecting between competing actions using scores. |
+| [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]] | Designing goals, actions, requirements and effects. |
+| [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI Navigation and Movement]] | Separating route selection from locomotion and local avoidance. |
+| [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] | Making world interactions usable by non-player agents. |
+| [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]] | Designing readable detection, investigation and recovery. |
+| [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|Combat AI and Tactical Positioning]] | Decisions that create readable threats, counterplay and spatial pressure. |
+| [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] | Designing multiple agents that act together without overwhelming each other or the player. |
+| [[Game Design/AI and NPC Behavior Design/Companion and Ally Behavior\|Companion and Ally Behavior]] | Supporting player intentions through allied npcs. |
+| [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC Routines and Schedules]] | Creating repeatable daily activity that supports gameplay and believable places. |
+| [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|Social NPCs and Relationships]] | Creating understandable social behavior and interactions. |
+| [[Game Design/AI and NPC Behavior Design/Wildlife Crowds and Ambient Agents\|Wildlife Crowds and Ambient Agents]] | Populating a world with useful behavior at appropriate simulation detail. |
+| [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI Directors and Encounter Pacing]] | Coordinating encounters and pressure above the individual agent level. |
+| [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and World System Integration]] | Coordinating agent decisions with shared environmental state, quests and access. |
+| [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] | Defining acceptable agent detail and behavior at scale. |
+| [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] | Helping designers inspect, tune and maintain agent behavior. |
+| [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] | Testing agent decisions, execution and player interpretation. |
+| [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|AI and NPC Behavior Practicum]] | Perception, limited knowledge, priority and decision timing. |
+
+## Connect the study paths
+
+Use [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] for environmental rules and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] for the relationship between those rules and agents. [[Game Design/Combat Design/Combat Design\|Combat Design]] focuses on the player's encounter with threats, and [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative design]] covers character motivation and authored story.
+
+The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise tests a finite agent decision model with limited information. Its world counterpart, [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], models changing access and route costs.
+
+## Further reading
+
+- Steve Rabin (editor), *Game AI Pro: Collected Wisdom of Game AI Professionals* and subsequent volumes.
+- Jeff Orkin, *Three States and a Plan: The AI of F.E.A.R.* (GDC, 2006).
+- Martin Walsh, *Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist*, *Game AI Pro 2*.
+- Alex J. Champandard and Philip Dunstan, *The Behavior Tree Starter Kit*, *Game AI Pro*.
+- Bill Merrill, *Building Utility Decisions into Your Existing Behavior Tree*, *Game AI Pro*.
+- Kevin Dill, *Dual-Utility Reasoning*, *Game AI Pro 2*.
+
+Use [[Game Design/Technical Game Design/Technical Game Design\|technical design]] for integration contracts and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] for [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|directional tests]], route graphs and decision scoring.

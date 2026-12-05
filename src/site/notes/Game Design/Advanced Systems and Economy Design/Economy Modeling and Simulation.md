@@ -67,3 +67,5 @@ Then ask whether the model captures the decisions that matter. Players may prefe
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Joris Dormans, *Integrating Emergence and Progression* (2011).
+
+[[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Spreadsheet models]] make assumptions and units inspectable. Use [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value and distributions]] when outcomes depend on random events.

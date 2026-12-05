@@ -47,3 +47,5 @@ Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Con
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).
 - Microsoft, *Xbox Accessibility Guidelines*, 103, 107 and 108.
 - Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).
+
+Use [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] to isolate decision, execution and information failures before changing difficulty.

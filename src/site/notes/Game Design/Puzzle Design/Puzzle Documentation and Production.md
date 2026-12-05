@@ -38,3 +38,5 @@ Don't wait until final presentation to test whether the puzzle works. Establish 
 Use [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
 
 The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] chapter explains how to make the puzzle reproducible and usable by other people after implementation.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|graph reachability]] to record repeatable puzzle conditions without confusing a solvability check with the player experience.

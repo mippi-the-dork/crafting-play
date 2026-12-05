@@ -1,0 +1,32 @@
+---
+{"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/design-tooling-and-data-driven-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path establishes the foundations. More specialized techniques and production case studies will be added over time.
+
+A design tool is useful when it makes the work of designing and testing a game easier. That might mean creating a hundred consistent enemies, allowing a designer to inspect one behavior or helping a team safely import changes to a shared data table.
+
+Start with [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]], [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]]. Work through [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] to see how an authoring workflow can be tested without an engine.
+
+## Find the problem you are working on
+
+| Chapter | What you will practice |
+|---|---|
+| [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] | Choose tools based on the task a designer needs to perform. |
+| [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] | Separate authored definitions from mutable gameplay instances. |
+| [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] | Choose parameters that describe the intended behavior. |
+| [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]] | Keep references stable as content changes. |
+| [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] | Give authors useful defaults and actionable errors. |
+| [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Spreadsheets and Balance Models]] | Use tables to make design calculations inspectable and testable. |
+| [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] | Move authored data between tools without losing intent. |
+| [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]] | Treat the content author as the user of an editor. |
+| [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] | Show the gameplay rule, not just its visual effect. |
+| [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] | Make design checks repeatable without confusing them with playtests. |
+| [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] | Test whether an authoring improvement actually helps a team. |
+| [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] | Original atomic data import and validation exercise. |
+
+## Related study paths
+
+[[Game Design/Technical Game Design/Technical Game Design\|technical game design]] establishes behavior and integration contracts. [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]] covers generation-specific controls. [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|game UX]] applies to the authoring experience too. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|mathematics]] provides ways to inspect the numbers flowing through a tool.
+
+For further reading, Katharine Neil's *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* (GDC 2017) discusses tool selection and design workflow. Epic Games' *Data Driven Gameplay Elements* documentation describes one engine's support for authored data and curves.

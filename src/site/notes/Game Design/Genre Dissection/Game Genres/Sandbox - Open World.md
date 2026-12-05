@@ -171,3 +171,5 @@ Define what changes one player can make to another's space, resources or progres
 **Sea of Thieves (2018)**: Sea of Thieves combines ship cooperation, exploration, objectives and encounters with other crews.
 
 **Ark: Survival Evolved (2017 full release)**: Taming, building, resources and server settings create different relationships between cooperation and conflict.
+
+[[Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds\|World structures]], [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|exploration loops]] and [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|world density]] expand the world-design questions raised by this genre.

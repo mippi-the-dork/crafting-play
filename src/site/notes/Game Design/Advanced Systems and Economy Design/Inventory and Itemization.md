@@ -48,3 +48,5 @@ Build an eight-item inventory on paper with two equipment slots and four storage
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+
+Represent shared item definitions separately from owned instances with [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] and preserve [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable IDs]] through renames.

@@ -39,3 +39,5 @@ Use [[Game Design/Procedural Content Design/Parameterization and Designer-Facing
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
 
 The [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|feature ownership]] chapter helps separate decisions about authoring behavior from implementation and technical architecture.
+
+[[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Tool UX]], [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]] support authoring tools beyond procedural generation.

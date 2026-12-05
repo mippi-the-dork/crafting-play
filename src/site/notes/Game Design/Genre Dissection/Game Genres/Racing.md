@@ -183,3 +183,5 @@ Decide whether movement remains constrained to a track or allows flight through 
 **Extreme-G (1997)**: Futuristic motorcycles, speed and weapons provide a comparison with ordinary vehicle racing rather than aerospace simulation.
 
 **Redout (2016)**: Antigravity motion and track geometry create handling and visual anticipation challenges.
+
+[[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration, braking and momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] are useful when studying vehicle control and advance visibility.

@@ -81,3 +81,7 @@ If they predict the wrong outcome, investigate the source of their expectation. 
 | The story implies a consequence the mechanics never support. | Agree on whether to change the story, the rule or the expectation. |
 
 Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] to examine the expectations involved and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to record the correction and follow-up test.
+
+A reliable [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|mantling or vaulting contract]] lets players use familiar surface cues without testing every object from scratch.
+
+The [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|systemic environmental interactions]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] chapters explore shared rules and intentional exceptions.

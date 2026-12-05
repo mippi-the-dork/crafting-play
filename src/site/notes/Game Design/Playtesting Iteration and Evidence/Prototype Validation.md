@@ -48,3 +48,5 @@ Choose one idea from a design brief. List its highest-risk assumptions. Pick the
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
 
 Match the prototype to the decision being made. [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and vertical slices]] distinguishes experience questions from production readiness questions.
+
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard practicum]] illustrates separating known mathematical motion from what a player can actually see and do.

@@ -8,6 +8,8 @@ A room can tell a story before anybody speaks. A workbench with tools left halfw
 
 Environmental storytelling uses the world and its arrangement to communicate events, relationships or circumstances. It can be authored, produced through play or a mixture of both.
 
+[[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|World-scale environmental storytelling]] takes the same approach across several connected locations and changing world states.
+
 ## Decide what the player should learn
 
 Henry Jenkins's essay *Game Design as Narrative Architecture* (2004) examines the ways game spaces support narratives. His discussion includes spaces that evoke familiar stories, allow events to be enacted, hold embedded narrative information or enable stories to arise during play. These ideas are a useful lens, not four mandatory features of every level.

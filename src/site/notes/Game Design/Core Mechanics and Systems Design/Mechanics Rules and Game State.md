@@ -81,3 +81,9 @@ Try it with a friend using paper tokens. Ask them to perform actions you didn't 
 - Miguel Sicart, *Defining Game Mechanics* (2008), Game Studies 8(2).
 - Carlo Fabricatore, *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (2007).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+
+[[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion states and transitions]] applies these rules to grounded movement, airborne movement, hanging and other movement states.
+
+[[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental state and persistence]] shows how to keep world facts consistent across departure, return and restoration.
+
+[[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|State ownership]] specifies who can write a fact and when it resets. [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save contracts]] handle persistence across sessions.

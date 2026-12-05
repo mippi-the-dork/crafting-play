@@ -33,3 +33,5 @@ See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and
 ## Further reading
 
 - Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).
+
+For traversal and real-time navigation, [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] connects the action to available information and resolved movement.

@@ -76,3 +76,7 @@ When a verb needs more value, try changing what it interacts with before adding 
 - Miguel Sicart, *Defining Game Mechanics* (2008).
 - Roberto Dillon, *Towards the Definition of a Framework and Grammar for Game Analysis and Design* (2014).
 - Donald A. Norman, *The Design of Everyday Things*, revised and expanded edition (2013), for affordances, signifiers and feedback in interaction design.
+
+For movement actions, [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] covers the interpretation of direction and input, while [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]] defines permissions and interruptions.
+
+[[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Gameplay interfaces]] separate the request from the resolved action. [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Message ordering]] helps feedback follow the actual result.

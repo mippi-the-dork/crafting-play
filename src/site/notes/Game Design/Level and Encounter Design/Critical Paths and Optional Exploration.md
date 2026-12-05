@@ -65,3 +65,7 @@ Use the map in [[Game Design/Level and Encounter Design/Level Design Practicum\|
 
 - Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
 - Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.
+
+[[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|Traversal abilities]] change which routes are reachable and what it costs to use them. Test new combinations against the existing gates.
+
+[[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro progression]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|traversal networks]] cover routes that change as players unlock abilities or alter the world.

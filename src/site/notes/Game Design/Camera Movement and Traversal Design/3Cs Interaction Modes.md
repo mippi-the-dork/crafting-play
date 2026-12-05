@@ -1,0 +1,55 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/3cs-interaction-modes/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on coordinating the 3Cs when gameplay changes interaction modes.
+
+The normal movement controller may be excellent, but the character stops obeying it when aiming, climbing or interacting. That's often where 3Cs problems become visible. The game changes what a player can do, what they can see and what their input means at the same time.
+
+An interaction mode is a combination of rules active during a particular activity. You don't need one giant state machine that owns all three Cs. You do need a clear agreement about which system has authority over each behavior.
+
+## Example: third-person exploration
+
+Consider a single-player exploration game with free movement, aiming, mantling and short authored sequences. The table illustrates one possible design. It isn't a standard configuration.
+
+| Mode | Character | Camera | Controls |
+|---|---|---|---|
+| Explore | Facing follows requested movement when moving. | Free orbit, with collision handling. | Move relative to camera yaw, look independently. |
+| Aim | Facing follows aim yaw, movement can strafe. | Shoulder framing, reduced optional follow. | Move relative to aim yaw, look changes aim. |
+| Mantle | Authored traversal motion, collision checked. | Follow destination and keep landing readable, preserve allowed manual look. | No normal movement until completion, an explicit cancel or interruption. |
+| Authored sequence | Motion is fixed by the sequence. | Authored framing within safety constraints. | Movement disabled, skip or cancel if supported. |
+| Recover | Resume appropriate movement state once safe. | Restore legal view and the current framing policy. | Restore valid context, clear requests that no longer belong. |
+
+Define exactly which input means cancel during a mantle. If cancel is permitted only during its approach phase, say so. When the character is in the air after cancellation, normal grounded motion isn't automatically available.
+
+## Establish how the mode changes
+
+For this example:
+
+- Aim can enter from Explore when the player requests it and the character is grounded. Release returns to Explore.
+- Mantle can enter from Explore or Aim when a valid candidate is selected and the required clearance exists. Entering Mantle leaves Aim.
+- A forced interruption takes priority over a mantle request or completion on the same update. It exits the active movement mode into recovery, then the movement system resolves support.
+- An authored sequence can start from Explore only when the game is in a safe state. Completion or a supported skip restores a legal camera and Explore, or Recover if support is invalid.
+- After any transition, an old press intended for a different context is not reinterpreted as a new action.
+
+These are deliberately limited rules. An actual game needs decisions about requests such as entering a sequence during a mantle, target loss, simultaneous inputs and other exceptional conditions. If a transition isn't specified, don't assume it's allowed.
+
+## Test the handoff between the Cs
+
+| Test | Expected behavior under this example |
+|---|---|
+| Hold movement, enter Aim | Requested direction uses the defined aim basis, facing changes to aim and strafe remains legal. |
+| Aim, then accept Mantle | Aim ends, normal steering is restricted, the view follows the mantle policy. |
+| Mantle, then take a forced hit | Interruption wins, motion and camera restore through recovery, no unexpected extra attack or jump. |
+| Hold an action through an authored sequence | Old input does not automatically become a new press when control returns. |
+| Exit Aim next to a wall | Camera returns toward a valid exploration pose without crossing geometry. |
+
+A test for the camera alone can't tell you whether the transition is good. Check character state, active input context, resolved view and feedback together. Include entry and exit, rapid repeated mode changes, externally forced interruptions and death or respawn.
+
+## Keep shared priorities explicit
+
+If two systems request the same property, decide how they combine. A camera's physical collision constraints may take precedence over an authored position, while an active aim mode decides orientation. Optional camera shake must respect the agreed comfort settings. An animation can suggest facing without taking authority away from the gameplay controller, unless the state intentionally grants it.
+
+This is where the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] is useful: create reusable patterns for state handoffs instead of solving each authored scene with a special rule. Document intentional exceptions. Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]], [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control reference frames]], [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera authority]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the 3Cs production contract]] to specify each part of the relationship.
+
+For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].

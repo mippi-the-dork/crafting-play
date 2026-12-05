@@ -45,3 +45,5 @@ See [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spati
 
 - Tom Cole and Paul Cairns, *Emotional and Functional Challenge in Core and Avant-garde Games* (2015).
 - Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
+
+[[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] covers pacing decisions above the level of a single enemy.

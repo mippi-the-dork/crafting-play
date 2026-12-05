@@ -49,3 +49,5 @@ In [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], incre
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+
+[[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Outcome distributions]] distinguishes expected damage from the number of attempts required to defeat a target. [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Balance models]] help keep the assumptions visible.

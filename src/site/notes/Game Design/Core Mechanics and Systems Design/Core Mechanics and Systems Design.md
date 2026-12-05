@@ -62,3 +62,9 @@ A systems designer owns design intent, rule behavior, design variables, expected
 For broader foundations, see Katie Salen Tekinbaş and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003), and Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012). Their approaches give you different ways to examine games as designed systems. The following chapters identify more specific sources where they are useful. The examples and exercises in this section are original teaching material, not reproduced designs or claims about a shipped game's private implementation.
 
 When these rules become shared production systems, use [[Game Design/Game Design Production and Collaboration/Game Design in Production\|game design in production]] to keep their intent and integration visible.
+
+When designing spatial actions, start with [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]]. Character motion, the information available through the camera and input interpretation need to agree.
+
+[[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Systemic environmental interactions]] takes shared rules into the wider world, while [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game AI]] addresses the agents that act within those rules.
+
+Use [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] to turn rule specifications into reliable behavior. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]] covers the arithmetic, geometry and probability used when describing and tuning these rules.

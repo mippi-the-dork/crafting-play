@@ -130,3 +130,7 @@ Budget route-specific writing, voice work, art and localization. Reusing scenes 
 **Doki Doki Literature Club! (2017)**: Poem choices and changes to the presentation play with established visual novel expectations. Study how the game introduces its normal interface before disrupting it, and distinguish fictional interface events from real file safety.
 
 **Phoenix Wright: Ace Attorney (2001)**: Evidence presentation and pressing testimony combine written scenes with investigative reasoning. Psyche-Locks are introduced in the sequel, Justice for All, not the first game. See Shu Takumi's 2002 development diary, republished by Capcom in 2014 as Unlocking Psyche-Locks: A New Gameplay Mechanic Is Born.
+
+[[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|Traversal mechanics]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|environmental communication]] help connect exploration to character capabilities.
+
+[[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration loops]] and [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|landmarks]] support discovery across a connected world.

@@ -36,3 +36,9 @@ Severity describes the impact of a failure. Priority describes how urgently it s
 Report actual behavior, expected behavior, reproduction steps, environment and relevant evidence. Don't invent certainty when a defect is intermittent. Record frequency and conditions as observed. Agree with QA and engineering on what needs retesting after the fix.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+Use the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] for movement and camera acceptance cases, then check the actual implementation across the supported configurations.
+
+[[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI test cases]] and [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|world validation]] distinguish deterministic checks from the experience in a build.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] for repeatable starting conditions and [[Game Design/Technical Game Design/Technical Design Practicum\|Capacitor Lock]] to practice specifying a small interaction.

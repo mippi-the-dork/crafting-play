@@ -33,3 +33,5 @@ Identify likelihood and impact separately. Coarse labels can support discussion 
 A timeboxed investigation of an unknown can make a plan more credible. If it doesn't resolve the question, decide whether to extend it, reduce scope or stop. Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping]] to revise the plan and [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|the Workshop Access exercise]] to try a small dependency schedule.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+[[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save compatibility]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable references]] are examples of dependencies that can outlast the current milestone.

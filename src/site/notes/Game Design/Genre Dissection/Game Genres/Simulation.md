@@ -143,3 +143,5 @@ Define a small set of verbs that work on several object types. If electricity ca
 **Dishonored (2012)**: Powers, stealth, combat, traversal and environmental interactions give players several ways to approach a space.
 
 **Prey (2017)**: Tools, abilities, physical objects and environmental access can turn the same obstacle into different problems.
+
+[[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Environmental cycles]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC schedules]] give examples of choosing the right detail for a simulation.

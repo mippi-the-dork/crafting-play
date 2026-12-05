@@ -1,0 +1,27 @@
+---
+{"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/rates-time-and-frame-independence/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Express continuous rates and discrete updates without mixing units.
+
+A player regenerates 12 health per second. A naive script adds 12 health every rendered frame. At 30 frames per second that's 360 health per second. At 60 it's 720. The rule is tied to display frequency instead of time.
+
+For a constant rate r and interval dt, the change is r × dt.
+
+| Update rate | dt | Health added each update | Total in one second |
+|---:|---:|---:|---:|
+| 30 Hz | 1/30 s | 0.4 | 12 |
+| 60 Hz | 1/60 s | 0.2 | 12 |
+| 120 Hz | 1/120 s | 0.1 | 12 |
+
+Keep fractional accumulation if the game uses integer display or integer health. Rounding 0.2 to zero every update would eliminate healing. Specify when and how whole units are applied.
+
+## Discrete events are different
+
+A turret fires every 0.25 seconds. If the simulation advances by 0.6 seconds and it started just after a shot, two scheduled shots are crossed, at 0.25 and 0.5. There's 0.1 seconds of elapsed time toward the next shot. The designer needs to decide whether to process all overdue shots, cap catch-up, delay them or use another rule. Each choice affects gameplay.
+
+Use elapsed simulation time and scheduled boundaries instead of counting rendered frames for this kind of rule. A fixed simulation tick is often useful, but you still need an explicit policy for pauses, time scaling, long stalls and accumulation.
+
+Glenn Fiedler's *Fix Your Timestep!* explores simulation stepping further. Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]], [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|smoothing]] to understand why multiplying by dt doesn't solve every simulation problem.
+
+For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].

@@ -590,3 +590,5 @@ Selected developer and publisher material for the game examples:
 - Blobfish. *Brotato*. Developer-published Steam description.
 
 The comparisons are Crafting Play's design interpretations, not claims about the developers' unreported intentions. Game-specific examples reflect the identified releases or modes where known. Exact balance values, version-specific details and historical origin claims should be checked against the relevant build or original documentation before being used as production requirements.
+
+For action-oriented games, [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] are a useful way to study how controls, the playable subject and camera interact.

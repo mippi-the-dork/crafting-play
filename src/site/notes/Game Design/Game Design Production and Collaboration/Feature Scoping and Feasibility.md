@@ -42,3 +42,9 @@ Distinguish effort (person-days of work) from elapsed time. Two days of animatio
 If you don't know whether the animation system can support a mechanic, schedule a small investigation first. Don't make the uncertain part disappear into an estimate. Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]] to expose where the cost can grow, and [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|scope control]] to decide what to protect when time runs short.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+New [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]] can increase the work needed in level design, animation, camera design and QA even when their implementation seems small.
+
+[[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|World content distribution]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI simulation budgets]] are useful for understanding the wider footprint of a large world.
+
+Use [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|technical prototypes]] for risky implementation questions, and agree on [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|scale and degradation]] before promising content quantities.

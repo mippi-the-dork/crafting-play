@@ -57,3 +57,5 @@ List every gold source and sink in one small daily loop. For three player profil
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+
+[[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental conditions]] can change access to resources, so test availability across world states.

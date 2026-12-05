@@ -69,3 +69,5 @@ At the end of a test, record the question, version, participants, observations, 
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.
 - Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. A game-specific reference for prototyping, playtesting and iteration.
+
+For a concrete exercise in isolating character, camera and input changes, try [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]].

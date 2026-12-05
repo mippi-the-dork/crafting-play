@@ -1,0 +1,28 @@
+---
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/environmental-storytelling-at-world-scale/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on communicating history and change across connected places.
+
+A player finds a broken water pump, then sees abandoned fields, then reaches a settlement using stored water. No single room needs to explain the entire disaster. The relationship between places tells the story.
+
+At world scale, environmental storytelling can be spread across routes and regions. The player may encounter the clues in any order.
+
+## Design relationships, not just props
+
+| Relationship | Possible expression |
+|---|---|
+| Cause and effect | Dam failure upstream and consequences downstream. |
+| Sequence | Old route, later replacement and signs of abandonment. |
+| Social relationship | Shared supplies, guarded border or distinct architecture. |
+| Change over time | Repaired infrastructure, returned residents or new restrictions. |
+
+Keep essential information discoverable from more than one route when order is flexible. Optional details can reward connecting clues. If a quest requires understanding a fact, don't put the only explanation where a normal route can bypass it.
+
+## Let player action change the evidence
+
+Repairing the pump might lower water, restore a service and change NPC dialogue. Those changes can reinforce the player's contribution. Don't promise an entire simulated settlement if the available production budget only supports a few visible changes. Choose evidence that matters.
+
+Work with narrative, environment art and audio. The designer establishes the playable relationships and state changes, while the other disciplines help communicate them through their craft. See [[Game Design/Level and Encounter Design/Environmental Storytelling\|environmental storytelling]], [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world persistence]].
+
+For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

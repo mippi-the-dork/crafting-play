@@ -8,6 +8,8 @@ A mechanic specification isn't a pitch. It's the agreement between the people bu
 
 The more a feature interacts with other systems, the more important the agreement becomes. You don't have to tell an engineer how to implement every detail. You do have to explain what behavior the game needs to support.
 
+[[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature contracts]], [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] turn shared mechanics into testable agreements between systems.
+
 ## Start with intent
 
 For a powered gate, the intent might be that the player must decide whether to spend scarce energy on a shortcut. The gate should behave like other powered equipment, and the player should understand the cost before committing.
@@ -79,3 +81,7 @@ Choose an interaction from your prototype. Write its intent in one sentence, its
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 
 The wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] chapters explain how those system rules become a shared contract across the team.
+
+For movement and traversal, the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] provides an example of a shared specification spanning character, camera, controls and level geometry.
+
+For agent-specific behavior, [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|agent contracts]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] help separate intent, knowledge, decisions and execution.

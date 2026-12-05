@@ -44,3 +44,9 @@ See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game Sta
 - Epic Games, *Networking Overview for Unreal Engine* and *Networking and Multiplayer in Unreal Engine*, versioned product documentation. Useful for seeing how one engine approaches these concepts.
 
 Network assumptions that are not yet verified belong in [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]]. The designer specifies player-facing behavior while engineering evaluates the technical approach.
+
+The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] helps clarify intended movement and camera responses before discussing network behavior with engineering.
+
+Agree how [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI simulation detail]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental state]] affect authoritative gameplay with the relevant engineering owners.
+
+Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|gameplay contracts]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|message ordering]] to define accepted requests and confirmed results. The networking implementation remains an engineering design question.

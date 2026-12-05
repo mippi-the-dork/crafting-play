@@ -37,3 +37,7 @@ See [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level a
 - David Pittman, *Level Design in a Day: Procedural Level Design in Eldritch*, GDC (2015).
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).
 - Brian Hess, *Plot and Parcel: Procedural Level Design in XCom 2*, GDC (2018).
+
+A generated route needs more than connectivity. Use the actual [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera constraints]] when validating traversable geometry.
+
+[[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World topology]] establishes access relationships to preserve when generating a region. [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World validation]] connects route tests to actual play.

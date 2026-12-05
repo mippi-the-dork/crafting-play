@@ -165,3 +165,5 @@ Test encounter order and card pools together. A counter to poison that arrives b
 **Monster Train (2020)**: Defending multiple floors combines deck construction with unit placement and capacity management.
 
 **Wildfrost (2023)**: Countdown-based actions and board position create timing considerations alongside card selection and upgrades.
+
+[[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro progression]] and [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] address connections between quests, world access and character relationships.

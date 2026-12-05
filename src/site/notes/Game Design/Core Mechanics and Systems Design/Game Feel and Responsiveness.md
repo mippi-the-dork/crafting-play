@@ -8,6 +8,8 @@ A mechanic can follow the correct rules and still feel wrong. The character migh
 
 Steve Swink's *Game Feel* examines the experience of real-time control and simulated motion, including the contribution of polish. Here we're using game feel to discuss how the player experiences an action through response, movement and feedback.
 
+A useful way to isolate a movement problem is to work through [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] and use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning and playtesting]] to compare input, character behavior and camera information separately.
+
 ## Follow the action from input to feedback
 
 | Stage | What to inspect |
@@ -66,3 +68,5 @@ For the next pass, use [[Game Design/Core Mechanics and Systems Design/Balancing
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008).
 - Don Norman, *The Design of Everyday Things*, revised edition (2013).
+
+[[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] support consistent motion and feedback, but they still need playtesting.

@@ -1,0 +1,26 @@
+---
+{"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/parameters-units-and-tuning-ranges/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Choose parameters that describe the intended behavior.
+
+A movement system exposes a jump impulse, gravity scale and maximum vertical speed. A designer wants a jump that's one meter high and takes 0.4 seconds to reach its apex. The existing parameters are valid from an implementation perspective but make that design question harder to answer.
+
+## Design the controls around the goal
+
+| Parameter kind | Example |
+|---|---|
+| Direct design target | Jump apex height in meters. |
+| Derived value | Initial vertical velocity calculated from height and time. |
+| Constraint | Maximum number of active projectiles. |
+| Presentation control | How quickly a highlight fades. |
+
+Don't expose two independent values that secretly control the same result. If a jump is defined by height and time to apex, calculate gravity and launch speed from those values under a stated model. If an advanced override is needed, show which values now take precedence.
+
+A hard range defines allowed values. A soft range is a convenient editing range and may permit values beyond it. A default is a starting point, not a promise that every valid value is enjoyable.
+
+Test zero, negative, minimum, maximum, just outside the allowed bounds and non-finite values where numeric types permit them. A zero cooldown might mean an intentional instant action or an invalid division. Specify the meaning before authoring.
+
+See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]] for an example of deriving useful parameters, [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] for conversion, and [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|procedural authoring controls]] for parameter dependencies.
+
+For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

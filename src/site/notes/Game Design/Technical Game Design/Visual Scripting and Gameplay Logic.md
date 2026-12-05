@@ -1,0 +1,26 @@
+---
+{"dg-publish":true,"permalink":"/game-design/technical-game-design/visual-scripting-and-gameplay-logic/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Organize designer-authored behavior so it can survive production.
+
+Visual scripting lets you build logic with nodes and connections instead of typing every instruction. It still has execution order, variables, data types and failure states. A hard-to-read graph is no easier to maintain than hard-to-read text code.
+
+Start with a tiny interaction. A switch requests an open or close action from a door. Keep the switch responsible for accepting interaction and the door responsible for its movement and state. Don't copy the door logic into each switch, pressure plate and quest trigger.
+
+## Organize around questions
+
+| Unit | Question it answers |
+|---|---|
+| Condition | Can this action happen right now? |
+| Request | What is the caller asking to do? |
+| State change | What actually becomes different? |
+| Presentation | How does the player know what happened? |
+
+Name functions and variables after what they mean, not their current visual position. Use parameters for authored differences and named functions for repeated behavior. A long graph containing unreadable branching and repeated sequences is often a signal that the underlying feature isn't divided clearly.
+
+Don't move everything into native code just because visual graphs look busy. And don't keep performance-sensitive or complex shared systems in script just because designers can access them. The right boundary depends on profiling, team skills, debugging needs and the stability of the interface. Engineers should own decisions about runtime architecture with informed input from technical designers.
+
+For an engine-specific historical discussion, see Epic Games' *Balancing Blueprint and C++* in the Unreal Engine documentation. The general trade-off is useful beyond Unreal. [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] help you make the same choice for your feature.
+
+For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

@@ -32,3 +32,5 @@ Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 101 (Text display), 102 (Contrast) and 103 (Additional channels for visual and audio cues).
+
+[[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] helps make relevant gameplay information available without assuming every important subject should be centered.

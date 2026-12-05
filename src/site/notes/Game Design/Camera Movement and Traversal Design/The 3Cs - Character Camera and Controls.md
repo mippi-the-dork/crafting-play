@@ -1,0 +1,99 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/the-3cs-character-camera-and-controls/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on the relationship between the three foundations of player interaction.
+
+You can have a perfectly tuned jump that nobody can land because the camera hides the destination. You can have a beautiful camera that makes a character run in the opposite direction to what the player expects. Fixing one problem in isolation may create another.
+
+That's why we talk about the 3Cs together: **Character, Camera and Controls**.
+
+The 3Cs describe the means by which players act on and perceive the game. Scott Rogers dedicates three chapters of *Level Up! The Guide to Great Video Game Design* to these foundations. Richard Lemarchand discusses them in the context of building a vertical slice in *A Playful Production Process*. Here we use the idea as a working design lens, not a formal model with a score.
+
+## What each C is responsible for
+
+| C | Design question | Examples of decisions |
+|---|---|---|
+| Character | What can the player act through, and what happens when that thing acts? | Collision shape, speed, acceleration, turning, jumps, attacks, interaction reach, stamina, animation commitments. |
+| Camera | What can the player see, and from what perspective? | View angle, projection, position, field of view, framing, look direction, occlusion handling, transitions. |
+| Controls | How does the player express an intention, and how does the game interpret it? | Bindings, reference frames, input response curves, timing, action priority, context, remapping and assistance. |
+
+Character doesn't mean just the person in the story or the character model. It's the playable representation and its capabilities. In a racing game it may be a vehicle. In a strategy game it may be a collection of units and a selection system. Some games have no avatar or moving camera. They still need clear controls and a readable presentation, but don't force the same three-part architecture onto every genre.
+
+## The player experiences the intersection
+
+The player's intended action passes through the controls into the character's behavior. The camera makes the available information and resulting motion visible. The player interprets that information and adjusts their next input. Audio, haptics and other feedback also contribute to that loop.
+
+Consider a third-person character moving around a corner.
+
+| What happens | What may be responsible |
+|---|---|
+| The character turns late after the stick moves. | Character acceleration or turn rate, input filtering, animation restrictions. |
+| The character moves in an unexpected direction. | The movement basis changed as the camera turned, or control priority switched. |
+| The character catches on the doorway. | Collision width, swept motion, approach angle, doorway geometry. |
+| The character disappears behind the wall. | Camera collision, view target, occlusion policy or level composition. |
+| The player releases the stick but keeps moving. | Braking, momentum, delayed interpretation or a retained input. |
+
+Don't diagnose a control problem from the symptom alone. Instrument the requested direction, resolved movement, current state and camera orientation. Then compare those values to what the player says they expected.
+
+### An example of one change affecting all three
+
+Say we increase the character's top running speed from 4 m/s to 6 m/s. If braking acceleration stays at 10 m/s², the ideal stopping distance increases from 0.8 m to 1.8 m. The physics assumptions here are a straight, level path with constant braking and no other effects.
+
+The extra speed changes how much space the player needs to stop. It also changes how much advance information the player needs from the camera and when jump input must arrive. If we leave the camera follow lag, corridor lengths and obstacle spacing alone, players could start overshooting turns and missing jumps.
+
+The designer could reduce braking distance, widen the view, adjust look-ahead or change level geometry. Each choice has a different effect on the experience. Agree what the extra speed is meant to achieve before trying every possible fix.
+
+## Establish a 3Cs baseline early
+
+Make a rough playable build that contains the basic character, camera and control mapping. It doesn't need final art, but the collision, view and response need to be representative enough to answer your questions. A character that plays well only in an empty space hasn't been tested against the game you're making.
+
+Create a small metrics gym containing:
+
+- A straight run, stop and reversal test.
+- A narrow passage, a corner and an enclosed room.
+- A slope, a step, a low ceiling and a ledge if the game uses those.
+- A gap and landing target at several approach speeds.
+- Interaction and action interruption cases.
+- Camera obstruction, changes in direction and any camera mode transitions.
+- Supported input methods and relevant accessibility settings.
+
+Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] for the geometry and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] for the test process.
+
+Agree on the following before content production depends on the baseline.
+
+| Contract area | What the team needs to know |
+|---|---|
+| Character | Actions and states, authority over position and rotation, metrics, restrictions and recovery. |
+| Camera | Supported views, camera target, framing, player input authority, collision and fallback rules. |
+| Controls | Input actions and contexts, reference frame, priorities, buffering, sensitivity and alternatives. |
+| Shared constraints | Unit conventions, timing, supported devices, level dimensions and behavior at transitions. |
+| Evidence | Build, test cases, unresolved questions and the decisions still open. |
+
+The baseline is a reference for the team, not a rule against improving gameplay. If the character's jump changes, check the ledges and gap widths already authored. If movement switches from world-relative to camera-relative, test camera cuts, lock-on and input remapping. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs specifications]] to track these dependencies.
+
+## What happens when the activity changes?
+
+Moving, aiming, climbing and interacting may each give different rules authority over character motion, camera framing and input. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs interaction modes]] to specify the handoff, including what happens to held inputs, camera constraints and interrupted actions.
+
+## Who owns the 3Cs?
+
+Typically gameplay design owns the player-facing intent. Technical designers and engineers implement and expose the underlying behavior, animation establishes readable and convincing motion, level designers work against agreed metrics, and UX and accessibility specialists help verify how players use it. Camera design might be a dedicated role or part of gameplay design. Actual ownership varies.
+
+What's important is that a change to one C has a clear route to the people whose work relies on it. A level designer shouldn't have to invent a second movement controller just to make one jump work. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] helps establish shared rules without eliminating intentional exceptions.
+
+## Study the Cs in more detail
+
+Start with [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|Character Design for Play]], [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera Design Fundamentals]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]]. Then work through [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] to compare a character change, a camera change and an input interpretation change against the same test conditions.
+
+## Further reading
+
+- Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.
+- Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021), Chapter 10.
+- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation*.
+
+For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+At the scale of a world, [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|landmark visibility]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|traversal connections]] need to be checked against the same 3Cs baseline.
+
+[[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|Reference frames]] make camera-relative and character-relative input easier to specify. [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|Transforms]] describe the relationships between those spaces.

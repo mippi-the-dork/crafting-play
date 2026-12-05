@@ -41,3 +41,5 @@ Design a room with two distinct enemy roles. Test each alone, then together. Rec
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
 - Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
+
+[[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI]] explores reservations, messages and shared limits used to support a group's intended behavior.

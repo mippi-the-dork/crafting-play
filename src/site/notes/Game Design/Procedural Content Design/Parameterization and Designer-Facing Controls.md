@@ -8,6 +8,8 @@ A designer wants more opportunities to scout before combat. The generator has a 
 
 The controls don't match the design task.
 
+[[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameter choices]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|definitions]] explain how to expose design intent and keep derived values consistent.
+
 ## Name controls for what they change
 
 A parameter is an input to a procedure. It might be a numeric value, a category, a range, a set of allowed pieces or a rule switch.

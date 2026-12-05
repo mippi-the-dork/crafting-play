@@ -42,3 +42,7 @@ Game design, UX, UI, accessibility, art, audio and engineering share this work. 
 - Microsoft, *Xbox Accessibility Guidelines*.
 
 The [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration study path]] connects usability and accessibility requirements to feature ownership, scope, acceptance and delivery.
+
+[[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, movement and traversal design]] expands player communication into the full 3Cs, including view authority, motion and input.
+
+The same [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|UX principles]] apply when designers are the users of an editor. Test the authoring workflow rather than assuming fewer controls means less friction.

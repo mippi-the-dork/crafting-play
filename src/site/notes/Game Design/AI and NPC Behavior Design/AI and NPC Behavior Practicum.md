@@ -1,0 +1,94 @@
+---
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper exercise on perception, limited knowledge, priority and decision timing.
+
+## Gatehouse Watch
+
+This exercise uses a guard from Tidebreak Basin. The guard's job is to notice disturbances, respond to a confirmed threat and return to a routine when evidence runs out.
+
+Don't simulate the guard's physical position yet. We're testing the decision layer: which action and destination it requests based on the facts it receives. A movement system would need its own route, completion and failure rules. The model is deliberately separate from the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] route graph.
+
+## 1. Define inputs and state
+
+There are three location labels: H (home post), M (mill) and R (ridge). Sight and sound events each have three possible values: none, M or R. A sight event means the sensing layer has already confirmed the player at that location. A sound event means a disturbance at that location, not necessarily the player.
+
+An input also may be Disabled. Treat it as a separate event that overrides sensing. No reset exists within a run.
+
+Track the decision state as a mode, a target (or none) and remaining continuation ticks. Start at Patrol, H, 0.
+
+| Mode | Meaning |
+|---|---|
+| Patrol | Request normal home-post routine. |
+| Chase | Request pursuit toward the confirmed location. |
+| Search | Request search of the last confirmed location. |
+| Investigate | Request inspection of a sound location. |
+| Disabled | No action. |
+
+Continuation ticks are whole abstract decision intervals, not frames or measured seconds. Higher values are not inherently better.
+
+## 2. Establish the priority order
+
+Evaluate once per tick. Apply the first matching rule and output the new state.
+
+| Priority | Condition | Next state |
+|---:|---|---|
+| 1 | Disabled event or current mode Disabled | Disabled, no target, 0 |
+| 2 | Confirmed sight at location X | Chase, X, 2 |
+| 3 | Current mode Chase or Search with remaining ticks > 0 | Search, retain target, remaining ticks minus 1 |
+| 4 | Sound at location X | Investigate, X, 1 |
+| 5 | Current mode Investigate with remaining ticks > 0 | Investigate, retain target, remaining ticks minus 1 |
+| 6 | Otherwise | Patrol, H, 0 |
+
+The tick with confirmed sight sets a two-tick continuation budget. On the next two ticks without sight, Search uses the remembered location, then the budget is exhausted. A new confirmed sight refreshes the budget and updates the target.
+
+Sound doesn't override an unexpired confirmed memory in this example. A new sound can replace an investigation target. When the sound stops, the guard continues investigating for one more tick. This doesn't mean the guard has physically reached the destination.
+
+The model never receives the hidden current player position. It only receives the two event values. That information boundary is part of the design contract.
+
+## 3. Trace a sequence
+
+At the start, the player is hidden from the guard. A disturbance occurs at the mill. Later the guard sees the player at the ridge, loses sight and receives a different sound.
+
+| Tick | Sight | Sound | Expected output |
+|---:|---|---|---|
+| 1 | None | M | Investigate, M, 1 |
+| 2 | None | None | Investigate, M, 0 |
+| 3 | R | M | Chase, R, 2 |
+| 4 | None | M | Search, R, 1 |
+| 5 | None | None | Search, R, 0 |
+| 6 | None | M | Investigate, M, 1 |
+| 7 | None | None | Investigate, M, 0 |
+| 8 | None | None | Patrol, H, 0 |
+| 9 | M | None | Chase, M, 2 |
+| 10 | Disabled event | | Disabled, none, 0 |
+| 11 | R | None | Disabled, none, 0 |
+
+The sight event at tick 3 wins over sound. The sound at tick 4 doesn't silently replace confirmed memory. The sound at tick 6 becomes relevant after the search expires.
+
+## 4. Test unexpected situations
+
+| Test | Expected behavior |
+|---|---|
+| Sound and sight arrive together | Chase uses sight location. |
+| No sight for two ticks after confirmation | Search retains last sight location both ticks. |
+| No sight or sound on next tick | Patrol. |
+| Sight returns during search | Chase uses new confirmed location and resets continuation. |
+| New sound during investigation | Investigate new sound location. |
+| Disabled during any mode | No action, even with later sight. |
+| Hidden player moves without an event | Decision unaffected. |
+
+Try every reachable state against every possible input. There are nine combinations of sight and sound plus the Disabled event. The baseline rules have 12 reachable states and 120 state/input combinations. You can enumerate them by starting with Patrol and adding unseen results until no new states appear.
+
+These checks can establish that the decision model behaves as written. They cannot establish whether the guard sees a real player, follows a path, animates correctly or communicates its awareness in a game.
+
+## 5. Change the behavior deliberately
+
+Try letting sound interrupt Search, or extending confirmed memory to three ticks. Record which cases change. The first variant makes the guard more distractible. The second changes how long the agent requests search. Neither proves a particular difficulty change until actual play is observed.
+
+Next, prototype an NPC in the basin. Define how it selects a path to the requested location, handles a flooded route, reacts when a move fails and tells the player what it's doing. Use [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]], [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth design]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|world integration]].
+
+Keep the sensing, decision and execution traces available. If a player says the guard is cheating, inspect which observations reached the decision system before changing its behavior.
+
+For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

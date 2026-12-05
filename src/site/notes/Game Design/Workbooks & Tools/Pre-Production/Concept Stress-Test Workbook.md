@@ -644,3 +644,5 @@ Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creati
 Fullerton's book teaches a playcentric, iterative approach that includes player experience goals, prototyping and playtesting. This workbook is Crafting Play's own approach to evaluating hybrid genre concepts. Its named protocols and sample thresholds are not attributed to Fullerton.
 
 When an assumption needs more than a rough test, use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] to agree on what evidence would justify moving ahead. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps turn those findings into a review decision.
+
+[[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World topology]] and [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|agent roles]] help test assumptions about the world and its inhabitants before production.

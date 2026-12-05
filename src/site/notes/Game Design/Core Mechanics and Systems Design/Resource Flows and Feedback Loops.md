@@ -82,3 +82,5 @@ Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|S
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+
+[[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates and time]], [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] make flows explicit and help check the units.

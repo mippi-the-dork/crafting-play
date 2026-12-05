@@ -42,3 +42,5 @@ This section builds on the [[Game Design/Core Mechanics and Systems Design/Core 
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.
 
 Quest dependencies and content commitments are part of [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].
+
+[[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|World-scale storytelling]] and [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] connect authored narrative to places and inhabitants.

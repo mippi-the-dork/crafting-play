@@ -1,0 +1,33 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-framing-and-composition/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on helping players see the information relevant to their next decision.
+
+A camera can make a game look beautiful and still be wrong for play. The player needs room to anticipate movement, see threats and understand where they are.
+
+## Frame around the action
+
+For a precision jump, show both the takeoff and landing area early enough that the player can adjust their approach. For close combat, keep the most immediate threats and useful movement options readable. For exploration, allow the player to inspect landmarks without forcing the view back toward an objective too quickly.
+
+| Tool | How it helps | Watch for |
+|---|---|---|
+| Look-ahead | Shows more of the space in a likely travel direction. | Losing visibility behind the character. |
+| Offset framing | Gives important subjects more room in the image. | Hiding threats on the opposite side. |
+| Camera window | Avoids following minor changes in position. | Important subject approaching an edge of the screen. |
+| Zoom or distance changes | Includes more subjects in the view. | Loss of readable detail or unexpected motion. |
+| Authored view | Reveals a particular landmark or spatial relationship. | Fighting the player's look input or hiding current danger. |
+
+For a simplified straight path, suppose a hazard is first visible 4 m ahead and the character is moving at 4 m/s. The player has at most one second before reaching it, assuming they maintain speed. If the character must brake 0.8 m before the hazard, they have less time to decide. The real available time also depends on recognizing the cue, input processing, other obstacles and reaction.
+
+Work backward from the decision the camera needs to support. A visible object isn't necessarily a recognized target. Test scale, contrast and movement in the actual scene.
+
+## Framing can change with context
+
+A camera might need different framing during aiming, sprinting or entering a narrow passage. Specify transitions and what happens if multiple requests compete. If the camera moves for cinematic composition while the player still has movement control, test whether the player's intended direction remains understandable.
+
+Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for environmental cues and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|visual hierarchy]] for competing information. The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] exercise compares centered and forward-offset framing using a simple measurable view.
+
+For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+[[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] gives an ideal reference for camera coverage, while [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]] help reason about world, camera and screen relationships.

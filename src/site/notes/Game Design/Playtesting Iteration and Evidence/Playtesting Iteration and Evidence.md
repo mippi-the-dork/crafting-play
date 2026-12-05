@@ -51,3 +51,7 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 
 Use [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews and feedback]] to communicate playtest findings and distinguish observations from proposed changes.
+
+[[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World design validation]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] provide discipline-specific examples of model checks and player investigation.
+
+[[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Regression checks]] establish whether a rule meets specified expectations. Use actual player observation to evaluate whether the rule works for the intended experience.

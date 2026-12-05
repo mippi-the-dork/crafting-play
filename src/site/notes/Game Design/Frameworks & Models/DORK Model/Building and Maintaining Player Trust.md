@@ -78,3 +78,7 @@ Respect the player's right to dislike a surprise. Players aren't responsible for
 5. Test whether players can now explain the event and make an informed decision in a comparable situation.
 
 Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] for action-level problems, [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] for released games and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for recording design investigations.
+
+[[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal affordances]] explores how consistent cues and surface rules help players trust the world.
+
+[[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental persistence]] helps preserve the consequences of player actions, and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI testing]] separates expected behavior from misleading cues.

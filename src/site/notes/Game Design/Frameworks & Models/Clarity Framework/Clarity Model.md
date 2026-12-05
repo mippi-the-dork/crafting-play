@@ -12,6 +12,8 @@ That's the kind of problem the Clarity Model is meant to address. It isn't just 
 
 If you're new to the model, start with its origin and five foundational principles. The information channels and four pillars explain how those ideas show up in play. The later pattern workflow, case studies and audits are a reference for applying them to real features.
 
+The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|their shared production contract]] are useful examples of consistent primitives, readable behavior and team-wide change management beyond UI.
+
 ## Where the Clarity Model Comes From
 
 The inspiration comes from the Clarity Design System, originally developed at VMware for complex enterprise software. It brings design guidance and reusable implementation together so developers can solve recurring interaction problems consistently. Its documentation also emphasizes inclusion, research, collaboration and improvement as product needs change.
@@ -672,3 +674,7 @@ Transparency alone doesn't make a system ethical. A clear but coercive consequen
 - Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*.
 
 Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.
+
+[[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI affordances]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] illustrate shared interaction contracts that can keep players and NPCs consistent across the world.
+
+[[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable gameplay components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|authored data]] are ways to implement a shared design vocabulary. [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-facing tool UX]] extends the Clarity lens to production workflows.

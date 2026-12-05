@@ -32,3 +32,5 @@ That doesn't mean the final generated levels have those proportions. Validation,
 Test a fixed collection of seeds when comparing versions. Also test new seeds so the team doesn't tune every setting around known examples. A given numeric seed may no longer produce comparable content after a version change, so inspect the actual generated differences.
 
 See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness Uncertainty and Fairness]], [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]].
+
+[[Game Design/Mathematics for Game Designers/Probability and Random Events\|Probability]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] establish the assumptions behind a draw. A known seed cannot substitute for checking the rule and the generator.

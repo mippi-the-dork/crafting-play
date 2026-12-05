@@ -35,3 +35,5 @@ For specific work, see [[Game Design/Playtesting Iteration and Evidence/Accessib
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide*.
+
+[[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] addresses adjustable camera behavior and movement input barriers. Test alternatives with the actual game and the people who need them.

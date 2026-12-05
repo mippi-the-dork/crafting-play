@@ -41,3 +41,5 @@ Give two characters different goals that depend on the same resource. Write one 
 - Steve Ince, *Writing for Video Games* (2006).
 - [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Player empathy and connection]].
 - [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player motivations and goals]].
+
+[[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Agent roles]] translates motivation into observable behavior without requiring the designer to prescribe a specific AI implementation.

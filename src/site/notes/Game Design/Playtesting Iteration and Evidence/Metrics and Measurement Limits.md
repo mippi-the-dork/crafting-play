@@ -50,3 +50,5 @@ Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playt
 
 - NIST/SEMATECH, *e-Handbook of Statistical Methods*, confidence intervals for proportions and exploratory data analysis.
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+
+[[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.

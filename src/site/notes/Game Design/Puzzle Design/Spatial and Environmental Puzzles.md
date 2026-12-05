@@ -35,3 +35,5 @@ See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Commun
 ## Further reading
 
 - Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).
+
+[[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]] help specify the physical rules that a spatial puzzle depends on.

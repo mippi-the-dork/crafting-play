@@ -6,6 +6,8 @@
 
 Prototype the dangerous unknown first. If you aren't sure a wall-running mechanic is enjoyable, a beautiful level built around it won't answer that question any better than a simple space with the right movement and feedback.
 
+A representative slice of a movement-based game needs a playable [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs baseline]], including camera and control behavior near representative geometry.
+
 ## Build for the question
 
 | Artifact | What it can help establish | Common mistake |
@@ -31,3 +33,7 @@ For testing individual hypotheses, use [[Game Design/Playtesting Iteration and E
 Greg Donovan's *The Vertical Slice Challenge* (GDC, 2015) discusses Volition's use of a vertical slice to evaluate readiness for production. Mark Cerny and Michael John describe related prototype-led practices in *Myth vs. Method* (2002). Neither implies every project needs the same deliverables.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+A representative world slice should test [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]], [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|NPC integration]] and repeatable region authoring.
+
+[[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|Technical prototyping]] distinguishes exploration, implementation and hardening. A prototype can answer a design question without being suitable for production.

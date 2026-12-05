@@ -1,0 +1,40 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/character-design-for-play/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on the character as the player's means of acting in the game.
+
+A character's personality can be expressed by how they move as much as by what they say. A heavy character who stops instantly may feel different from one who needs space to brake. Neither behavior is inherently better. Which one serves the game?
+
+This is the Character part of [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]], not a replacement for [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|narrative character design]].
+
+## Define playable capabilities
+
+Start with verbs and conditions. A verb is an action the player can take. Walk, steer, jump, mantle, push, aim and interact are examples.
+
+| Capability | Design decisions |
+|---|---|
+| Translate | Speed, acceleration, available directions, surface restrictions. |
+| Rotate | Facing direction, turn rate, turning while stationary or moving. |
+| Occupy space | Collision width and height, posture, stance, clearances. |
+| Interact | Range, angle, target selection and interruption. |
+| Commit | Actions that restrict steering or other actions, duration and recovery. |
+| Recover | Landing, stagger, falling, out-of-bounds and checkpoint behavior. |
+
+Body dimensions and the rendered model don't always match the actual collision bounds. Keep gameplay reach, collision, animations and cues in agreement at the places that matter. A humanoid's arm may visibly reach a lever while the interaction test requires them to be closer. That's a player-facing inconsistency worth investigating.
+
+## Which part is in charge of motion?
+
+Animation can follow simulated movement, or a system can take motion from an animation and apply it to the character. The latter is often called root motion. Some games mix these methods. For example, walking can respond continuously to movement input while a mantle uses an authored motion with a specific start and end.
+
+Decide which source determines position and facing in each state, who can interrupt the action, whether collision may shorten it and how the animation responds. Don't let the animation and controller both apply full movement to the same action.
+
+## Character feel is part of the promise
+
+A speedy character can still feel deliberate if attacks require commitment. A slow character can feel responsive if starting and stopping are predictable. Use the [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy]] to decide what matters and [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|movement fundamentals]] to start tuning.
+
+Distinguish character facing, movement direction and look direction. They may be independent while strafing. A turn-in-place animation can represent a change in facing without producing translation. A vehicle may be unable to move sideways at all. These rules affect the [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|controls]] and how the [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|camera]] follows the subject.
+
+Test the base character with actual inputs and representative geometry before finalizing animation coverage. Let the animator and technical owner help decide where authored transitions are needed. The designer needs dependable gameplay behavior, not a demand that every transition take a particular implementation approach.
+
+For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].

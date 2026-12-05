@@ -30,3 +30,5 @@ Teams may organize work with timeboxed iterations, continuous flow or a mix of a
 If a shared rule needs to change, don't hide the work in a tuning ticket. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|change control]] and agree on the affected content before committing it.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+[[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design tooling]] can reduce the cost of a tuning iteration. Check the actual authoring workflow before investing in a new editor.

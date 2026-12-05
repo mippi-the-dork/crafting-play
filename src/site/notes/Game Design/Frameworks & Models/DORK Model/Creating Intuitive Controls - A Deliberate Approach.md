@@ -127,3 +127,5 @@ Refer to [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success 
 
 - Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
 - Microsoft. *Xbox Accessibility Guideline 107: Input*. Xbox Accessibility Guidelines.
+
+[[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control design for play]] expands the movement reference frame, input curves and context changes that affect how intuitive controls feel.

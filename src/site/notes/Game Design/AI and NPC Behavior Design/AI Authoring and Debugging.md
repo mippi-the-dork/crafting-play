@@ -1,0 +1,32 @@
+---
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-authoring-and-debugging/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on helping designers inspect, tune and maintain agent behavior.
+
+An enemy doesn't attack. Without useful debug information, the team may spend hours adjusting attack scores when the actual problem is an invalid navigation destination.
+
+Designers need tools that explain the behavior, not just a graph full of nodes.
+
+## Useful information to expose
+
+| Debug view | What it answers |
+|---|---|
+| Agent role and active mode | What behavior is supposed to be running? |
+| Perception and memory | What facts were received, when and from where? |
+| Decision trace | Which options were eligible and why was this one selected? |
+| Action status | Is the action running, complete, blocked or canceled? |
+| Navigation | What destination and route were requested and what failed? |
+| Shared claims | Who owns the reservation or attack permission? |
+
+Record recent events with a useful order or timestamp. A single live value may change before the designer can inspect it. Provide a way to reproduce a situation and compare tuning variants.
+
+## Build safe authoring patterns
+
+Expose meaningful parameters with units, sensible ranges, validation and clear names. Let designers reuse behavior assets or templates without requiring them to know every technical detail. Avoid silent invalid configurations.
+
+Work with engineers and technical designers to maintain tools. A designer should describe the needed workflow and expected behavior. Jonas Gillberg's GDC 2016 session *AI Behavior Editing and Debugging in Tom Clancy's The Division* is further reading on authoring and managing behavior complexity. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared specifications]] and [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|documentation]].
+
+For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
+
+[[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Gameplay debugging]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] apply to behavior traces, while [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|tool UX]] helps make those traces useful to designers.

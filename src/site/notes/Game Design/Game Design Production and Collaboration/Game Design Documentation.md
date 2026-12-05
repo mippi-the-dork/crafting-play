@@ -37,3 +37,7 @@ Put the spec owner, review state and last meaningful revision near the top. Link
 Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|design change records]] for decisions with cross-feature consequences. Keep brainstorming and rejected alternatives available for context, but separate them from the current contract.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+[[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World documentation]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI debugging]] identify useful specialized artifacts.
+
+For a system that another designer will build on, include [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|the gameplay contract]], [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|parameter units]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|repeatable test cases]].

@@ -8,6 +8,10 @@ Imagine two identical enemies with the same behavior. Put one at the end of a lo
 
 Level design is the work of shaping playable spaces and the situations that occur within them. A level might be a platforming room, a competitive map, a dungeon, a board-game tile layout or a district in an open world. Not every game organizes its space into discrete levels.
 
+Establish [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] and representative [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] before authoring spaces that depend on them.
+
+When a space is part of a larger network, start with [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|world topology]] and define the region's purpose before choosing local geometry.
+
 ## Begin with purpose
 
 Before drawing rooms, write down what someone should be doing in the space and why. A good brief is specific enough to guide decisions but doesn't dictate every piece of geometry.

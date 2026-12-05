@@ -1,0 +1,50 @@
+---
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-and-environmental-systems/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path establishes the foundations. Specialized techniques, production case studies and deeper implementation topics will continue to be developed.
+
+A world isn't simply a collection of levels with a map connecting them. Its layout, routes, state and evolving activities determine what players can discover and how they plan their journeys.
+
+Start with [[Game Design/World Design and Environmental Systems/World Design Fundamentals\|world design fundamentals]], then use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|world topology]] to examine connectivity and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|macro progression]] to establish how access changes.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/World Design and Environmental Systems/World Design Fundamentals\|World Design Fundamentals]] | Turning a collection of locations into a playable world. |
+| [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] | Mapping connections, dependencies and meaningful routes. |
+| [[Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds\|Open Linear and Hub-Based Worlds]] | Choosing world structure around player activity and production needs. |
+| [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] | Controlling access without undermining exploration. |
+| [[Game Design/World Design and Environmental Systems/Regions Districts and Spatial Identity\|Regions Districts and Spatial Identity]] | Making large-scale areas distinguishable through play. |
+| [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] | Helping players build and use a mental model of the world. |
+| [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration Loops and Discovery]] | Giving curiosity a repeatable gameplay purpose. |
+| [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal Networks and Shortcuts]] | Designing changing route choices across the world. |
+| [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental Hazards and Conditions]] | Designing environmental pressure as readable gameplay. |
+| [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] | Making world changes reliable across visits and saves. |
+| [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Systemic Environmental Interactions]] | Interacting world rules and the consequences of combining them. |
+| [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Time Weather and Environmental Cycles]] | Introducing changing conditions without undermining player planning. |
+| [[Game Design/World Design and Environmental Systems/Settlements and Points of Interest\|Settlements and Points of Interest]] | Designing destinations with a reason to exist and a reason to visit. |
+| [[Game Design/World Design and Environmental Systems/Interiors Exteriors and Vertical Worlds\|Interiors Exteriors and Vertical Worlds]] | Connecting spaces that differ in scale, access and orientation. |
+| [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|World Density and Content Distribution]] | Spacing meaningful opportunities and estimating content workload. |
+| [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World Pacing and Travel]] | Shaping the rhythm between destinations and activities. |
+| [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|World Streaming and Simulation Boundaries]] | Designing around loaded regions, changing simulation detail and transitions. |
+| [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|Environmental Storytelling at World Scale]] | Communicating history and change across connected places. |
+| [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]] | Coordinating world structure, content and environmental rules across teams. |
+| [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] | Testing connectivity, progression, pacing and player interpretation. |
+| [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] | Route graphs, gates, shortcuts and persistent world state. |
+
+## Connect the study paths
+
+The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] study path addresses the agents that inhabit the world. Use [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] to coordinate agent behavior with the environmental state. [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] addresses individual spaces, while [[Game Design/Procedural Content Design/Procedural Content Design\|procedural content]] covers generated content. [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]] establishes the player capabilities these routes depend on.
+
+Try [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] to test a small world graph before building geometry.
+
+## Further reading
+
+- Nels Anderson and Jake Rodkin, *Designing for Exploration and Choice in Firewatch* (GDC, 2015).
+- Joel Burgess, *How We Used Iterative Level Design to Ship Skyrim and Fallout 3* (GDC, 2014).
+- Philippe Bergeron, *360 Approach for Open World Mission Design* (GDC, 2016).
+- Nicholas Routhier, *Assassin's Creed Origins: Monitoring and Validation of World Design Data* (GDC, 2018).
+
+[[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] models connected spaces, while [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable references]] help retain world changes.

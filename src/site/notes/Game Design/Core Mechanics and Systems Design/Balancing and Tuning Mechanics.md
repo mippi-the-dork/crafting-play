@@ -70,3 +70,7 @@ Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|S
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+
+For a movement-specific comparison, use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]].
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]], [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|graphs of functions]] to inspect changes before putting them into a prototype.

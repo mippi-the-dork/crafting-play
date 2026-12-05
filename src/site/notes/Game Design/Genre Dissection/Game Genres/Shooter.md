@@ -241,3 +241,5 @@ Persistent inventories connect matches to a larger economy. Test starting player
 **Hunt: Showdown 1896**: The original Hunt: Showdown reached full release in 2019 and transitioned to the 1896 branding in 2024 (Crytek, Introducing Hunt: Showdown 1896, 2024). Bounties, sound, rival hunters and extraction create competing goals.
 
 **ARC Raiders (2025)**: PvPvE extraction combines threats from other players and machines with resource recovery. Study how competing threat types affect the choice to leave.
+
+[[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person camera design]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] explore view and input relationships that affect aiming and combat.

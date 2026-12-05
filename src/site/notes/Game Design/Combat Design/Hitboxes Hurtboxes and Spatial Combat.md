@@ -49,3 +49,7 @@ The accepted hit event should specify which attack and target were involved. It 
 ## Exercise
 
 Create a test room with marked distances and three target shapes. Record successful contacts for the same action at different positions. Compare the detection result with what the animation looks like. Adjust the rule or presentation based on which one fails to support the intended reach.
+
+Check the [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera collision and occlusion]] rules separately from character collision and attack tests.
+
+[[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry and intersection tests]] develops the shape calculations. [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Debug visualization]] helps compare the actual hit test with the intended volume.

@@ -209,3 +209,7 @@ Contrast an inviting or familiar setting with its threatening state. Use consist
 **Bendy and the Ink Machine (2017, episodic launch)**: An animation studio setting, the Ink Demon and interaction tools combine mascot imagery with exploration and threat.
 
 **Poppy Playtime (2021, episodic launch)**: Toy characters, the GrabPack and VHS recordings connect recognizable threats with spatial puzzles and environmental story clues.
+
+[[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera design]] can control what the player knows about nearby space. Distinguish deliberate information constraints from unreadable interactions.
+
+[[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|search behavior]] help define readable threats and escape opportunities.

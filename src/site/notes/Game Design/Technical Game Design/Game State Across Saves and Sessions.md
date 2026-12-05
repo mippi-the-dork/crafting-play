@@ -1,0 +1,23 @@
+---
+{"dg-publish":true,"permalink":"/game-design/technical-game-design/game-state-across-saves-and-sessions/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Specify what loads, resets, migrates and stays consistent.
+
+The player closes a game while a quest reward is halfway through its animation. On return, should the quest be complete? Should the reward be in their inventory? These aren't independent questions. A save can capture a state that is internally inconsistent if the completion flag and grant aren't recorded under the same rule.
+
+## Classify the data
+
+- Persistent player progression and owned items.
+- Persistent world changes such as opened routes and quest outcomes.
+- Temporary encounter state that may reset at a checkpoint.
+- Presentation state that can be reconstructed from the actual gameplay state.
+- Authoring data and content versions, which an existing save may reference.
+
+Write save and restore expectations for meaningful transitions. For a one-time reward, record the claim and grant consistently or use a recovery strategy that cannot issue the same grant again. A designer defines what the player is owed. The engineer defines a durable storage and recovery implementation.
+
+Content changes can invalidate references. Use stable IDs instead of display names or row positions. If an upgrade is removed, decide whether an old save refunds its cost, migrates to another upgrade or retains a compatible legacy entry. Don't quietly reinterpret it as an unrelated item.
+
+Test saves before, during and after the transition. Include old versions, missing referenced content, load into the wrong location, interrupted operations and repeated loads. Work with QA and engineering on failure recovery and backups. [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world persistence]] covers the world side and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and migration]] covers the authoring side.
+
+For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

@@ -40,3 +40,5 @@ Don't assume a disconnect is voluntary. Make the resulting state clear and give 
 Suppose a turn-based activity normally waits for both requests. A separate timeout rule could submit Wait for an absent participant after a defined interval. That changes the game. Test whether deliberately waiting out the timer grants an advantage or harms a teammate.
 
 Use [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] for shared state and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] for disputed results. [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] covers testing interruptions rather than only successful matches.
+
+[[Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras\|Constrained camera design]] addresses the shared-view questions that arise when multiple players use one screen.

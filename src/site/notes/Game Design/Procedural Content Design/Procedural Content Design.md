@@ -41,3 +41,7 @@ You don't have to generate everything. A small, dependable tool that saves the t
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
 
 The ability to author, validate and maintain generated content matters just as much as the generator itself. See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] for ways to test production repeatability.
+
+[[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World design]] provides the larger structure that generated content needs to support. [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|NPC behavior]] covers the agents that use it.
+
+[[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design tooling]] and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] provide the general authoring, probability and spatial foundations for procedural systems.

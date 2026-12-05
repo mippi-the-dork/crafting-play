@@ -19,6 +19,8 @@ You can use these questions alongside [[Game Design/Frameworks & Models/MDA Fram
 
 If you want to examine a specific information or feedback problem, the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] has a narrower focus. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] looks at player motivation and experienced psychological needs from a different perspective.
 
+[[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|The 3Cs]] applies player expectations to the relationship between motion, view and input interpretation.
+
 ## 1. **Deliberate Design:**
 
 Every feature needs a reason to exist. A player should be able to understand the possibilities the game offers, act with intent and recognize the response. That does not mean every game needs familiar controls or predictable outcomes. It means unfamiliar rules need a way for players to learn them.
@@ -626,3 +628,5 @@ Imagine you're building an action game with a heavy enemy that can be interrupte
 The point isn't to apply four fixes at once. The questions help you identify where the problem might be, choose a change and see whether it makes a difference. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful before building the feature, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help investigate it in an existing build.
 
 When a design change affects established player expectations, [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] helps the team track the consequences across features rather than changing one interaction in isolation.
+
+[[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]] help establish trustworthy NPC behavior without making agents omniscient.

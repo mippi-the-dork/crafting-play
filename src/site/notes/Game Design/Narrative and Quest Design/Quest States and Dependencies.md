@@ -8,6 +8,8 @@ A player repairs a generator before accepting the repair quest. When they speak 
 
 A quest state describes where the quest is in its progression. World facts describe things that may be relevant to that progression. Keep them separate when they can change independently.
 
+[[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] covers required NPC availability and environmental state changes that might affect quest dependencies.
+
 ## Model the states
 
 The original [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] exercise uses this small state machine.
@@ -60,3 +62,5 @@ Draw the quest state graph and a separate list of persistent facts. Trace every 
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - inkle, *Writing with Ink*, documentation on variables and conditional flow.
+
+[[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] can expose blocked prerequisites. [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save and restore contracts]] help preserve quest changes consistently.

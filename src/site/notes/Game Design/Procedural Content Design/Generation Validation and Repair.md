@@ -36,3 +36,7 @@ Set an attempt or time budget. If no candidate meets the requirements, handle th
 Record the reason for rejection, any repair applied, and the final output. Revalidate after repair rather than assuming one fixed condition means the others still hold. If repairs are common, investigate which constraints and selection choices produce the failures.
 
 See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]], [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]].
+
+The [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise gives a small weighted state graph for testing access and recoverability.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression fixtures]] to test input data, generated output and repairs separately.

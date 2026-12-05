@@ -34,3 +34,5 @@ Don't assign QA ownership of whether an experience is fun. QA can verify specifi
 Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] to organize these conversations and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] to keep decisions visible.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+[[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay state ownership]] applies the same idea at the level of an individual gameplay fact. [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature contracts]] document what callers can rely on.

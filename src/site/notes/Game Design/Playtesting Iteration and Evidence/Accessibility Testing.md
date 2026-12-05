@@ -52,3 +52,5 @@ Choose an important interaction. List the information a player must perceive, th
 - Microsoft, *Xbox Accessibility Guidelines* (living developer guidance).
 - Microsoft, *Gaming and Disability Player Experience Guide* (living developer guidance).
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
+
+Test supported camera and movement options with the relevant users. [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] covers the specific interaction concerns.

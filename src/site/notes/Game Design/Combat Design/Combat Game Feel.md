@@ -43,3 +43,5 @@ Build a single fictional attack with temporary shapes. Confirm the collision rul
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).
 - Microsoft, *Xbox Accessibility Guidelines*, 103 (Additional channels for visual and audio cues).
+
+The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] connect combat response to the character, the input path and the view of threats.

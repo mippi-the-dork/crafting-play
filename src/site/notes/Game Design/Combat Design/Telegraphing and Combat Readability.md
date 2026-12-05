@@ -40,3 +40,7 @@ Design three attacks with different appropriate responses. Show the earliest cue
 
 - Microsoft, *Xbox Accessibility Guidelines*, 103 (Additional channels for visual and audio cues), 107 (Input) and 108 (Game difficulty options).
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).
+
+[[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects whether the telegraph is available in time for the player to act.
+
+[[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|Perception and awareness]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth detection]] distinguish internal information from the cues available to players.

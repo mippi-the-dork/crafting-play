@@ -55,3 +55,7 @@ Use a mechanic from your prototype. Build a first room where the mechanic can be
 - Don Norman, *The Design of Everyday Things*, revised edition (2013).
 - Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
 - Robert Yang and collaborators, *The Level Design Book*, process chapters.
+
+For movement verbs, see [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] and [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|climbing, mantling and vaulting]] for examples of teaching consistent surface rules.
+
+[[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration loops]] applies local discovery and teaching to a sequence of destinations that players may choose in different orders.

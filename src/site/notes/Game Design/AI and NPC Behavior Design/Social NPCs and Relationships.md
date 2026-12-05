@@ -1,0 +1,28 @@
+---
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/social-npcs-and-relationships/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on creating understandable social behavior and interactions.
+
+A character refuses to trade because the player attacked a member of their group. Another character still offers help because they have a different relationship. The interesting part is how the player understands those distinctions.
+
+## Model relevant relationships
+
+| Fact | Possible effect |
+|---|---|
+| Faction membership | Shared access or hostility. |
+| Personal relationship | Trust, willingness to help or refuse. |
+| Reputation | Response to relevant known actions. |
+| Current state | Availability, fear or urgency. |
+
+A number isn't a complete personality. A relationship score can support decisions, but define what actions change it, who knows about those actions and what thresholds mean. A merchant shouldn't gain perfect knowledge of an event in a distant region unless the game establishes that information can travel.
+
+## Communicate consequences
+
+A changed greeting or service refusal can help players understand the social state. Provide appropriate cues and ways to recover if the relationship affects required progression. If reconciliation is impossible, make the decision and consequences clear enough to support the intended experience.
+
+Use different levels of behavior detail depending on role. A major companion may require specific dialogue and authored story states. A background resident may only need a few reliable responses to local conditions.
+
+Work with narrative on motivations and dialogue. See [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|character goals]], [[Game Design/Narrative and Quest Design/Dialogue Design\|dialogue design]], [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]].
+
+For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

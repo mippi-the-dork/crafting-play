@@ -46,3 +46,5 @@ Design three upgrades for a prototype. For each, write the intended behavioral e
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
+
+[[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Diminishing returns]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|bonus stacking]] help compare upgrade paths without accidentally introducing a second stacking rule.

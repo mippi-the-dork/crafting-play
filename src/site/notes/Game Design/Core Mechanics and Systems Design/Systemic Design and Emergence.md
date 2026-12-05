@@ -8,6 +8,8 @@ Systemic design is about building rules that can work together across different 
 
 Take an electrical hazard. You could script a special event where a single generator redirects power to a door. Or you could define a power source, conductors, receivers and a rule for how a connected circuit behaves. The second approach gives you a set of building blocks. It doesn't automatically make a better game. It gives you different possibilities and a different set of production problems.
 
+[[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Environmental interactions]] extends these rules to hazards and world changes. [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] explains how agents can respond without automatically knowing every global fact.
+
 ## Properties and shared rules
 
 | Element | Properties | Behavior |
@@ -75,3 +77,5 @@ Create three paper objects that share one rule. Make a fourth object that intera
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
 - Joris Dormans, *Integrating Emergence and Progression* (2011), DiGRA conference proceedings.
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+
+[[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] provide implementation and authoring patterns for shared rules.
