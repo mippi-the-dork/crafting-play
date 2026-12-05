@@ -23,4 +23,24 @@ Don't move everything into native code just because visual graphs look busy. And
 
 For an engine-specific historical discussion, see Epic Games' *Balancing Blueprint and C++* in the Unreal Engine documentation. The general trade-off is useful beyond Unreal. [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] help you make the same choice for your feature.
 
+## Make a graph readable by making its responsibilities clear
+
+A visual script for a powered gate has several branches for input, item requirements, animation and navigation. Every branch changes the gate's Open Boolean directly. When the gate fails, nobody knows which branch last wrote the value.
+
+Restructure around a few named operations: Check Eligibility, Request Open, Complete Opening and Update Presentation. The request and completion operations belong to the gate's state owner. Presentation consumes the resulting state rather than writing it.
+
+```mermaid
+flowchart TD
+    A["Interact"] --> B["Request open"]
+    B --> C{"Accepted?"}
+    C -->|No| D["Show rejection"]
+    C -->|Yes| E["Begin operation"]
+    E --> F["Resolve usable state"]
+    F --> G["Update feedback"]
+```
+
+The graph is a conceptual flow, not an engine-specific Blueprint. Use functions for repeated decisions with clear inputs and outputs. Keep temporary experimental wiring isolated. When a task needs more complex shared runtime behavior, discuss the boundary with engineering instead of assuming a bigger graph is the only solution.
+
+Epic's Blueprint Best Practices documentation is relevant for Unreal projects. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

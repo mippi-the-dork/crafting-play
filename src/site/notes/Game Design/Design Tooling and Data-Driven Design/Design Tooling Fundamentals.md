@@ -23,4 +23,16 @@ Set a baseline. Measure representative tasks, error frequency and learning time 
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|tool UX]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]] to evaluate proposals. [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|technical game design]] describes the relationship between tools and runtime implementation.
 
+## Estimate the repeated cost before requesting a new tool
+
+A team authors 60 encounter variants. Assume each currently needs 12 minutes of repetitive setup, and a proposed tool would reduce that to 4 minutes under the same conditions.
+
+The estimated direct saving is 60 × 8 minutes = 480 minutes, or 8 hours. If developing and maintaining the tool costs 12 hours for this content batch, the time saving alone doesn't justify it yet. At that rate, 90 variants would recover the 12-hour cost.
+
+The value may still be there if the tool prevents expensive errors or lets designers try more encounter ideas. Measure the effort for those cases separately. Don't present an estimate as a measured outcome.
+
+Start with a representative task, including correction and review. Katharine Neil's GDC 2017 talk *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* offers useful context on choosing tools for design thinking as well as production.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

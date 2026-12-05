@@ -24,6 +24,24 @@ Write down what happens when the owner no longer exists. For example, a target r
 
 [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|game state]] explains the design layer. [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save boundaries]] extend the idea across loading and sessions.
 
+## Separate the action from the object that presents it
+
+A player begins operating a powered lock. The animation may be attached to the player, while the lock itself owns whether the door is unlocked. The tool charge belongs to its inventory or ability resource owner.
+
+If the player model is replaced during an animation, that must not accidentally refund the charge or create a second unlock. Decide whether the interaction continues or cancels when the initiating character is unavailable.
+
+```mermaid
+flowchart TD
+    A["Player requests interaction"] --> B["Lock resolves action"]
+    B --> C["Resource owner commits cost"]
+    C --> D["Lock updates operation state"]
+    D --> E["Presentation observes result"]
+```
+
+This is a simplified successful request path. A real transaction also needs a policy for the case where the cost cannot be committed, or execution fails after spending it.
+
+Write a lifetime for every fact. Which values reset at respawn, which remain with the world and which exist only during an interaction? See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 One owner changes the authoritative fact. Other systems can request changes and consume results without independently rewriting the same state.

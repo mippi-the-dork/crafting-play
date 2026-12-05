@@ -38,4 +38,21 @@ The two display names are successive versions, not simultaneous item definitions
 Write a migration fixture with a saved reference to the old definition. Load it after a rename and after a replacement. Check the resulting item and the rest of the save. Don't treat a successful file load as proof that the referenced content still means the same thing.
 
 
+## Protect references when a content library changes
+
+A designer renames a weapon's display label from Field Rifle to Scout Rifle. A quest still refers to weapon_014. The rename should not create a new weapon or invalidate an existing inventory.
+
+Now suppose someone duplicates the record to produce a weaker rifle. The duplicate needs its own identity, even if every other field initially matches. A duplicated stable ID makes it ambiguous which definition existing references should resolve.
+
+| Change | Identity policy |
+|---|---|
+| Rename or localization edit | Retain ID. |
+| Duplicate for a new variant | Create a new ID. |
+| Replace with a genuinely different item | Establish an explicit reference or migration policy. |
+| Reorder a table | Preserve row identities. |
+
+Keep a reference inventory so authors can see which quests, rewards and assets depend on a record before removing it. A valid import of the equipment table alone doesn't prove all those external dependencies are valid.
+
+Test a save created before the rename, another using the old weapon before replacement and a duplicate ID at import. Work with engineering on a compatible migration rather than treating display labels as a substitute for stable IDs. See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

@@ -27,4 +27,21 @@ The tool shouldn't silently change the designer's intent. Automatically repairin
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|fixtures]] to test the validator itself. [[Game Design/Procedural Content Design/Generation Validation and Repair\|procedural validation]] extends the same idea to generated content, and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|tool UX]] covers how authors experience these checks.
 
+## Validate a definition at the point where it becomes usable
+
+A spawn definition contains an enemy ID, a minimum and maximum count, and a spawn interval in seconds. An editor can check the local values while an author types, but it may not know whether the chosen enemy fits the level yet.
+
+| Stage | Example check |
+|---|---|
+| Edit | Minimum and maximum are nonnegative integers in the supported range. |
+| Apply | Minimum is not greater than maximum and interval is positive. |
+| Place in level | Spawn points support the enemy's collision and movement requirements. |
+| Build | Required referenced definitions are available in the intended build. |
+
+Choose when an error needs to block saving or publishing. An incomplete draft might be acceptable in the editor. An invalid definition that the running game is about to consume is a different problem.
+
+Report the first actionable reason without hiding independent failures. For example: Wave_05, minimum count 6 exceeds maximum 3. Never silently swap the numbers just to make the validator pass. The intended minimum might really be 2.
+
+Test the validator with valid boundaries, invalid relationships and missing data. See [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

@@ -42,6 +42,24 @@ flowchart TD
 
 Define the state owner, request identifier, result states and what listeners may do. Loading a saved Open gate should establish the current state without re-triggering the original one-time reward. Don't treat a notification as permission to resolve the operation again. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]], [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]].
 
+## Return enough information for the caller to act correctly
+
+A gate receives an interaction request while it is already opening. A Boolean result alone might leave the caller unable to distinguish a rejected interaction from one that is still in progress.
+
+| Result | Caller behavior |
+|---|---|
+| Accepted | Track the operation, don't announce completion yet. |
+| Busy | Leave existing operation running. |
+| Missing prerequisite | Show the relevant requirement. |
+| Open confirmed | Update access and success feedback. |
+| Cancelled or blocked | Apply the agreed recovery behavior. |
+
+These are possible contract outcomes, not a universal interface. Include an operation identifier where a delayed response needs to be associated with the request that caused it.
+
+If an earlier operation is cancelled and a new one starts, a delayed callback from the earlier operation must not complete the new one. Check the identifier and lifecycle before applying the result.
+
+Test a repeated request, an interruption and a result arriving after the owner has changed state. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 For the pickup example, the inventory owns the accepted quantity. The world object consumes only what the inventory actually accepted.

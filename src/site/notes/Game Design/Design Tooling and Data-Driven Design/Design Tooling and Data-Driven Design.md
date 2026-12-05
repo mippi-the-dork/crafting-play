@@ -33,3 +33,18 @@ For further reading, Katharine Neil's *Game Design Tools: For When Spreadsheets 
 
 For tools that support recurring live content, see [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]].
 
+## Build your first authoring workflow around a real task
+
+Pick a feature that needs several variations, such as weapons, abilities or encounter definitions. Author two examples by hand. Identify which values change and which rules must remain shared.
+
+| Work | Relevant chapter |
+|---|---|
+| Define the shared data | [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] |
+| Expose meaningful controls | [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] |
+| Catch invalid inputs | [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] |
+| Preview and inspect results | [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] |
+| Retain a known test setup | [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] |
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to practice importing and validating a small table before making an editor. The expanded exercise also handles a stale revision, which matters when more than one person edits a shared source.
+
+The goal is not to build the largest possible tool. It is to give designers a dependable way to create, adjust and evaluate the content they need.

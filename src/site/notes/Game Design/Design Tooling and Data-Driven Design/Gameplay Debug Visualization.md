@@ -37,4 +37,21 @@ For a jump preview, draw the modeled trajectory and the actual recorded characte
 Disable debug painting temporarily if it obscures the original problem or affects performance. A tool may show accurate geometry but still mislead if it mixes timestamps. See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump trajectories]] and [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] for the idealized motion model.
 
 
+## A detection cone isn't a detection result
+
+A guard's range is 5 meters and its half-angle is 45 degrees. A target at displacement (4, 3) from a guard facing (1, 0) is exactly 5 meters away. Its normalized dot product is 0.8, above the approximate cone threshold of 0.7071.
+
+If a wall blocks the sightline, range and angle pass while obstruction fails. Drawing the cone alone doesn't communicate why the guard failed to see the target.
+
+| Overlay detail | Example |
+|---|---|
+| Range test | Passed, distance 5 m, inclusive boundary. |
+| Angular test | Passed, dot 0.8. |
+| Obstruction | Failed, nearest blocking surface marked. |
+| Awareness result | No confirmed sight under the example rules. |
+
+Capture the values used by the actual query, including the simulation time. A screenshot drawn from a later character pose can make the trace appear wrong.
+
+Test a target exactly at the range boundary, just outside the angle and behind a wall. See [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|Dot Product and Directional Tests]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

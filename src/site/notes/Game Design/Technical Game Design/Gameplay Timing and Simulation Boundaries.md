@@ -23,4 +23,21 @@ A fixed timestep uses a regular simulation interval. It can help make step sizes
 
 Glenn Fiedler's *Fix Your Timestep!* is further reading on the engineering issues of simulation step sizes. [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates and frame independence]] explains the designer-facing arithmetic. [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|input buffering]] and [[Game Design/Combat Design/Attack Timing and Commitment\|combat timing]] are examples where the boundaries change how play feels.
 
+## Test the final tick explicitly
+
+A status effect deals 10 damage at each elapsed simulation second from 1 through 5. Assume no mitigation or immunity, and enough target health that the effect can finish.
+
+| Update interval | Scheduled damage crossed |
+|---|---|
+| 0 to 0.6 s | None |
+| 0.6 to 1.4 s | At 1 s |
+| 1.4 to 3.2 s | At 2 and 3 s |
+| 3.2 to 5 s | At 4 and 5 s |
+
+The result is 50 damage if every scheduled application is processed and the effect expires after the fifth one. If an update crosses the end of the effect, it must not generate a sixth application.
+
+Now consider an explicit cancellation request at exactly 5 seconds. Does cancellation resolve before the final application? With this example, either 40 or 50 damage is possible depending on the order policy. Pick the intended behavior and test it.
+
+For an implementation that uses integer simulation ticks, define which tick corresponds to the time boundary. Don't compare unrelated presentation and gameplay clocks. See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

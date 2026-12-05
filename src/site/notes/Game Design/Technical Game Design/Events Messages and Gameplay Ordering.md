@@ -24,6 +24,16 @@ Avoid a giant chain of events whose only documentation is a collection of arrows
 
 Use [[Game Design/Combat Design/Damage Health and Survivability\|damage rules]] for the actual combat model, [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for committed changes and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debugging]] when the observed order differs from the expected order.
 
+## Decide what happens when requests compete
+
+Two attacks target an enemy with 10 health in the same simulation step. One deals 8 damage and one deals 6. Assume no other effects and require health to stop at zero. A sequential rule resolving the 8-damage attack first applies 8, then 2, and the second request records the lethal result. Resolving the 6-damage attack first applies 6, then 4, and the other request records the lethal result.
+
+The final health is zero in both cases, but attribution differs. This matters if kill credit, rewards or special effects depend on the result. A different design could resolve both as a batch and explicitly share attribution.
+
+Define the relevant order. Where a listener can issue another command, decide when that command becomes eligible. Queuing it for a later resolution phase can avoid accidentally reentering the same partially completed operation.
+
+See [[Game Design/Combat Design/Damage Health and Survivability\|Damage Health and Survivability]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 The attack request and the confirmed result are separate messages. The health owner commits the change before presentation reacts.

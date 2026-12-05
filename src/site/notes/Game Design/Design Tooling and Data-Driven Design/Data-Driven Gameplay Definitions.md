@@ -26,6 +26,23 @@ If a designer needs to define a new kind of firing behavior, adding another numb
 
 Epic Games' *Data Driven Gameplay Elements* documentation provides one engine-specific example of data and curve tables. [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and references]] covers stable IDs, and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] establishes the safe data domain.
 
+## Prevent shared definitions from becoming shared runtime state
+
+Two rifles use the same definition with an 18-round magazine. Rifle A fires once. Rifle B hasn't fired yet.
+
+| Value | Definition | Rifle A | Rifle B |
+|---|---:|---:|---:|
+| Magazine capacity | 18 | 18 | 18 |
+| Remaining ammo | Not stored here | 17 | 18 |
+
+If both rifles suddenly have 17 rounds, investigate whether the firing logic modified the shared definition or a shared instance record. The definition describes what the weapon can do. The instance records what has happened to that specific weapon.
+
+Likewise, an approved weapon tuning change from capacity 18 to 12 doesn't automatically specify what happens to a currently loaded magazine with 17 rounds. It might clamp to 12, retain the excess until spent or defer the definition change to a safe boundary.
+
+Unreal Engine's Data Driven Gameplay Elements documentation is a useful implementation reference for tables and curves. The separation between authored data and instance state applies regardless of engine.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
 Runtime data changes need release controls and compatibility checks. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].

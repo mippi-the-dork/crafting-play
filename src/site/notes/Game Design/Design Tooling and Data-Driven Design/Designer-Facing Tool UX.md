@@ -41,4 +41,16 @@ Keep the selection stable across the operation if possible. Show which fields we
 Run a usability test with existing content, not a fresh demonstration asset. Ask an author to change one shared setting, preserve two overrides and undo the edit. Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|data identity]] to define what the tool must retain.
 
 
+## Make overrides visible where they matter
+
+A weapon family has a default reload duration of 2 seconds. Two weapon variants use that default and a third overrides it to 1.5 seconds. If an author selects all three, the field has mixed effective values.
+
+A bulk edit to the default should take the inheriting variants to the new value while preserving the third variant's intentional override. Editing all selected overrides is a separate operation with different consequences.
+
+Show where each value comes from: family default, local override or derived calculation. Give authors a clear way to reset a local override without deleting the definition. If a control is read-only because another value drives it, show that dependency.
+
+Test multi-selection with real mixed data. Change the default, create an override, reset it and undo each operation. If undo restores the number but loses the original ownership of the field, it hasn't restored the same state.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

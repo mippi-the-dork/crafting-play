@@ -24,4 +24,14 @@ Introduce changes with documentation, examples and a way to report problems. If 
 
 Katharine Neil's GDC session *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* is further reading on choosing tools for design work. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] help decide which improvements are worth pursuing.
 
+## Measure the cost of correcting a mistake
+
+A new batch editor makes applying one setting to twenty actors quicker. But if an author accidentally includes the wrong object, the tool also needs an understandable way to identify and reverse the change.
+
+Compare the old and new workflows using the same set of existing actors, including local overrides. Ask authors to change one common field, preserve unrelated values, discover an intentionally invalid input and undo the change.
+
+Record completion, time, incorrect edits, recovery attempts and help requests. Check the resulting assets rather than relying entirely on the author's impression of success.
+
+A fast tool that regularly changes the wrong data can cost more time in review and repairs than it saves in editing. Keep a fallback and a migration plan until the new workflow is proven with real content. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

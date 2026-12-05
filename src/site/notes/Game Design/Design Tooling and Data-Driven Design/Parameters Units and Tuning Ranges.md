@@ -65,4 +65,14 @@ Consider a repair tool that has a minimum effective range of 0.5 m, maximum of 2
 
 Reject or clearly resolve inverted ranges. A slider can constrain an individual value without ensuring the combination is valid. Provide a known baseline, explain exceptions and record a version when tuning data changes. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]].
 
+## Separate a player's design target from an implementation limit
+
+An ability throws a projectile at a target 12 meters away. At a constant speed of 24 m/s, the ideal travel time is 0.5 seconds. A designer may want to tune travel time rather than speed.
+
+For a fixed authored distance and positive desired duration, speed is distance divided by duration. At 0.25 seconds the required speed is 48 m/s. If the engine has a measured reliable speed limit of 40 m/s for this setup, that duration is outside the supported authoring range.
+
+Show the derived speed and explain the constraint. A mathematically valid value isn't necessarily an acceptable runtime configuration. Don't secretly clamp the speed and leave the duration presented as though it still matches the requested target.
+
+This simplified model ignores acceleration, obstruction and moving targets. Test the implementation at its real supported boundaries with engineering. See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|Numbers Units and Ratios]] and [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry Bounds and Intersection Tests]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

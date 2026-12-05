@@ -38,4 +38,21 @@ Make the next prototype answer the riskiest remaining question. If you're testin
 See [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] for a small rule prototype. Its graph verifies access and resource use, but not movement or camera behavior.
 
 
+## Write a transition plan before a prototype becomes shared content
+
+A grappling hook prototype supports one target and one movement path. Players enjoy it, so the team plans to use it across ten levels.
+
+Before those levels depend on it, agree on which aspects are stable. The attachment rules, target selection and cancellation behavior need a contract that level designers can author against. Experimental values can remain adjustable.
+
+| Milestone | Evidence |
+|---|---|
+| Feel prototype | Players can aim and pull toward a target. |
+| Integration prototype | Character, camera and target state interact as intended. |
+| Authoring-ready feature | Designers can create valid target variants without editing runtime logic. |
+| Hardened feature | Required interruption, save and performance cases are tested. |
+
+The milestones can overlap, but don't confuse a successful feel test with a production-ready system. If the initial script needs replacing, preserve the tested design targets and reference scenes rather than carrying fragile implementation choices forward.
+
+See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

@@ -32,3 +32,18 @@ Start with [[Game Design/Technical Game Design/Technical Game Design Fundamental
 Technical designers aren't expected to take over the entire engineering department. Agree on ownership, support and review for shared systems. Refer to Epic Games' *Balancing Blueprint and C++* documentation for an engine-specific discussion of implementation boundaries.
 
 Use [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] to practice specifying one feature in the context of world navigation and player feedback.
+
+## Practice the complete path from rule to feature
+
+Choose a small interaction that you can build without final animation or art. A powered lock works well because it involves input, eligibility, a resource cost, timing and a persistent result.
+
+1. Describe the player-facing behavior and what success means.
+2. Specify the state owner, lifetime and interaction contract.
+3. Build the smallest playable version.
+4. Expose the parameters that actually need to vary.
+5. Test accepted requests, failure cases and interruption.
+6. Give another designer a reproducible example.
+
+Use [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to see how related authored data can be validated before the runtime consumes it.
+
+Technical design is not measured by how complicated a graph looks. The useful result is a predictable feature that a team can understand, tune and maintain.

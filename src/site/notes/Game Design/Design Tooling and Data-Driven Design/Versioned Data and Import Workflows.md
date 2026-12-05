@@ -38,6 +38,16 @@ For a batch that fails validation, check more than the visible table. References
 [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] is a small test of a full-replacement import. Expand it with two versions of the same record to practice conflict handling.
 
 
+## Preview the difference against the accepted revision
+
+A team exports an equipment table and edits a cost. Another author adds a new row before the first author imports their older export. A full-replacement import could remove that row even if every incoming value is valid.
+
+Carry the exported base revision with the candidate. If the base no longer matches, present a conflict and let the author refresh or merge deliberately. A revision check isn't the same thing as a schema check. A current file format can still contain stale content.
+
+For an approved change, display added IDs, removed IDs, modified fields and affected references. Distinguish a preview of what would change from a successful committed import.
+
+Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
 A published data revision can affect persistent player state. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]].

@@ -40,4 +40,23 @@ If the stamina value is wrong, trace its owner and the transaction that changed 
 Document the exact input sequence, build, starting state and expected result. Include the relevant trace, not hours of unrelated logs. Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] to retain a small version of the failing case after the fix.
 
 
+## Read a trace in the order the game processed it
+
+A powered gate appears to open but the player can't walk through it. Capture the interaction request and the results from the systems involved.
+
+| Step | Expected | Observed |
+|---|---|---|
+| Request | Gate eligible | Gate eligible |
+| Start | Opening state | Opening state |
+| Resolution | Passage clear | Passage blocked |
+| Feedback | Open cue after clearance | Open cue despite blockage |
+
+The first mismatch is the passage clearance check. The presentation also announced the wrong result. Both matter, but they are different defects.
+
+Reproduce the case with an unobstructed gate first, then place an obstacle at the threshold. Record the gate state, collision shape and time of the actual query. If animation plays before resolution, establish whether that's intended anticipation or an incorrect success signal.
+
+Don't change collision settings across the entire game to fix one door. Identify which component owns the passage rule and report the smallest reproducible case to the appropriate developer.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

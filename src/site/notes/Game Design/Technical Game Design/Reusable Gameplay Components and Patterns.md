@@ -23,4 +23,21 @@ Create more than one authored example before deciding you have a reusable compon
 
 See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|the Clarity model]] for shared vocabulary and rules, [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|smart objects]] for agents interacting with reusable world objects, and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]] for protecting content from invalid combinations.
 
+## Build a shared interaction without forcing every object into one behavior
+
+Consider a door, a lift and a bridge. Each accepts an activation request, may require power and reports when it is usable. Their movement and failure conditions differ.
+
+| Shared responsibility | Object-specific implementation |
+|---|---|
+| Check activation requirement | Key, power source or access permission. |
+| Track an operation | Slide door, move lift or extend bridge. |
+| Confirm usable state | Passage clear, platform arrived or bridge connected. |
+| Announce result | Appropriate animation, sound and navigation update. |
+
+Agree on the shared contract before deciding how to structure the code. A lift might legitimately need a destination argument that a door doesn't. Don't add a dozen unused settings to every door just to make the lift fit an oversized abstraction.
+
+Prototype two or three actual use cases and see which relationships repeat. Engineering owns the runtime architecture. Technical design helps define supported authored variations, expected results and useful test fixtures.
+
+See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
