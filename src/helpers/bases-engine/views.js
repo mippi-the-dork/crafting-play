@@ -5,6 +5,7 @@
 
 const { parseWikilink, createNoteIndex } = require("./noteLinks");
 const { headerToId } = require("../utils");
+const { resolveFileProperty } = require("./exprEval");
 
 // --- Metadata helpers ---
 
@@ -82,6 +83,36 @@ function isISODate(str) {
 	return ISO_DATE_REGEX.test(str);
 }
 
+/**
+ * Return the YYYY-MM-DD calendar date for a Date that represents a
+ * date-only value, or null if it has a real time component.
+ * Date-only values reach us as UTC midnight (js-yaml parses unquoted
+ * `born: 1707-04-17` that way) or local midnight (coerceDate in
+ * exprEval builds dates in local time to match Obsidian). Serializing
+ * them with toISOString() would let the client's timezone conversion
+ * shift the displayed day and append a spurious midnight timestamp.
+ */
+function dateOnlyString(date) {
+	if (
+		date.getUTCHours() === 0 &&
+		date.getUTCMinutes() === 0 &&
+		date.getUTCSeconds() === 0 &&
+		date.getUTCMilliseconds() === 0
+	) {
+		return date.toISOString().slice(0, 10);
+	}
+	if (
+		date.getHours() === 0 &&
+		date.getMinutes() === 0 &&
+		date.getSeconds() === 0 &&
+		date.getMilliseconds() === 0
+	) {
+		const pad = (n) => String(n).padStart(2, "0");
+		return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
+	}
+	return null;
+}
+
 // --- Helper functions ---
 
 /**
@@ -100,7 +131,7 @@ function escapeHtml(str) {
 /**
  * Internal keys to skip during column auto-detection.
  */
-const INTERNAL_KEY_PATTERN = /^(tags|dg-.*|__formulas)$/;
+const INTERNAL_KEY_PATTERN = /^(tags|dg-.*|__formulas|ctime|mtime)$/;
 
 /**
  * Determine the list of columns for a view.
@@ -185,7 +216,10 @@ function getCellValue(row, column) {
 		return row._backlinks || [];
 	}
 	if (column === "file.tags") {
-		return (row.metadata && row.metadata.tags) || [];
+		return resolveFileProperty("tags", row) || [];
+	}
+	if (column === "file.ctime" || column === "file.mtime" || column === "file.size") {
+		return resolveFileProperty(column.slice(5), row);
 	}
 	// Handle formula.* columns
 	if (column.startsWith("formula.")) {
@@ -216,6 +250,14 @@ function formatCellValue(value, column, row) {
 		return `<a href="${escapeHtml(url)}" class="internal-link">${escapeHtml(name)}</a>`;
 	}
 
+	if ((column === "file.tags" || column === "tags" || column === "note.tags") && Array.isArray(value)) {
+		return value.map(formatTag).join(" ");
+	}
+
+	if (isImageValue(value)) {
+		return formatImage(value);
+	}
+
 	if (value === true) {
 		return '<input type="checkbox" checked disabled />';
 	}
@@ -227,6 +269,7 @@ function formatCellValue(value, column, row) {
 		return value.map((item) => {
 			const linkHtml = formatNoteLinkValue(item);
 			if (linkHtml) return linkHtml;
+			if (isImageValue(item)) return formatImage(item);
 			if (typeof item === "string" && item.startsWith("/")) {
 				// URL path — render as clickable internal link with title
 				const title = urlTitleMap[item]
@@ -272,10 +315,31 @@ function formatCellValue(value, column, row) {
 		if (value._basesType === "now") {
 			return '<span class="bases-dynamic-date" data-type="now"></span>';
 		}
-		return `<span class="human-date" data-date="${escapeHtml(value.toISOString())}"></span>`;
+		const dateOnly = dateOnlyString(value);
+		return `<span class="human-date" data-date="${escapeHtml(dateOnly || value.toISOString())}"></span>`;
 	}
 
 	return escapeHtml(String(value));
+}
+
+function isImageValue(value) {
+	return Boolean(value && typeof value === "object" && value.__basesImage);
+}
+
+function formatImage(value) {
+	return `<img class="obsidian-base-image" src="${escapeHtml(resolveImageSource(value))}" loading="lazy" />`;
+}
+
+/**
+ * Render a tag as the same <a class="tag"> the note header uses, so the
+ * search plugin's delegated click handler opens a tag search for it.
+ * The visible "#" is written as &#35; because the note layout runs the
+ * taggify filter over rendered content, and a literal ">#tag" would get
+ * wrapped in a second, nested <a class="tag">.
+ */
+function formatTag(tag) {
+	const name = escapeHtml(String(tag).replace(/^#/, ""));
+	return `<a class="tag" data-content="#${name}">&#35;${name}</a>`;
 }
 
 /**
@@ -404,6 +468,7 @@ function renderCards(view, properties) {
  * absolute/external URLs (left as-is).
  */
 function resolveImageSource(imgValue) {
+	if (isImageValue(imgValue)) imgValue = imgValue.src;
 	let src = String(imgValue).trim();
 
 	const wikilink = src.match(/^!?\[\[([^\]]+)\]\]$/);
