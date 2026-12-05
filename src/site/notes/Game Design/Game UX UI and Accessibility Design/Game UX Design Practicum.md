@@ -85,3 +85,16 @@ Next, add a pointer or touch alternative. Define direct item selection and expli
 Ask a player to equip B, inspect C and return to the previous equipment. Observe whether they understand what is equipped, what is inspected, why C is locked and where focus goes. Try again with a different navigation method or an accessible representation that exposes the same labels and states. A paper test can expose design problems, but can't establish actual screen reader compatibility or controller behavior.
 
 Use [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]], [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to plan the next iteration.
+
+## Add a recovery trace to the exercise
+
+Take an interaction from the existing practicum and assume the user accidentally chooses the wrong target. Record whether the action is reversible, what changed, what the player can still do and what feedback identifies the affected target.
+
+| Result | UX response |
+|---|---|
+| Nothing committed | Let the player correct selection |
+| Reversible change | Offer a clear undo when appropriate |
+| Irreversible change | Explain the consequence before commitment |
+| Outcome pending | Distinguish waiting from success |
+
+Don't automatically require a confirmation dialog for every action. A reversible, frequent interaction may need a faster path. Use [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]].

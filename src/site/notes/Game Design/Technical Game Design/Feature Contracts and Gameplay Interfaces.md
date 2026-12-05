@@ -26,6 +26,22 @@ Separate what the player attempted from what the authoritative system actually d
 
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] for rule definitions, [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] for communication timing and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] when more than one machine can observe the interaction.
 
+## Example: separate the operation from its notification
+
+A powered gate has a request to open, a state change to Opening and a later confirmed Open state. The interaction, animation, map update and navigation system can all observe this contract without independently changing the gate's state.
+
+```mermaid
+flowchart TD
+    A["Open request"] --> B{"Eligible?"}
+    B -->|No| R["Rejection"]
+    B -->|Yes| C["Opening"]
+    C --> D{"Passage clear?"}
+    D -->|No| F["Blocked"]
+    D -->|Yes| E["Open confirmed"]
+```
+
+Define the state owner, request identifier, result states and what listeners may do. Loading a saved Open gate should establish the current state without re-triggering the original one-time reward. Don't treat a notification as permission to resolve the operation again. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]], [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 For the pickup example, the inventory owns the accepted quantity. The world object consumes only what the inventory actually accepted.

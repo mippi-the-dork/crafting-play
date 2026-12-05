@@ -87,6 +87,22 @@ Focus is not permission. If the action must be within 1.5 m when committed, a re
 
 This table ignores obstacles and other permissions. Add target identity, focus ownership and cancellation to the test. If a moving object leaves reach after the press but before contact, specify whether the game cancels, follows or commits to the original position. Use [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal Affordances and Environmental Communication]] for readable targeting.
 
+## Worked specification: a powered gate
+
+A gate opens a shortcut after the player restores power. The design problem isn't just making the door move. The player needs to tell whether power is available, which side can operate it and whether opening the gate changes the route permanently.
+
+| Field | Example requirement |
+|---|---|
+| Intent | Let the player reclaim a route without retracing the whole level |
+| Eligible | Power restored, gate closed, target in reach, line of interaction unobstructed |
+| Accepted request | Enter Opening, reject duplicate open requests |
+| Completion | Transition to Open when passage is confirmed clear |
+| Interruption | If blocked, stop at a safe pose and communicate the blockage |
+| Persistence | Saved route availability matches the gate state after load |
+| Feedback | Distinct unpowered, available, opening, blocked and open cues |
+
+Specify responsibility for the gameplay state separately from the moving collision and animation. If the animation ends while the passage is blocked, the journal and map must not claim it's open. Test repeated inputs, interrupted motion, load during Opening and a player standing in the passage. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008).

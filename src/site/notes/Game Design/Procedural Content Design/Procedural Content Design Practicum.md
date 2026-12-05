@@ -121,3 +121,17 @@ Pick three accepted candidates that use different activities. Sketch one simple 
 Now inspect the generator's results rather than any one mission. Which authored content never appears? Which module combinations repeat? Can the designer explain why a candidate failed and change its conditions without breaking another constraint?
 
 Use [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|Rules Constraints and Content Grammars]], [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]].
+
+## Test the system when a designer edits a constraint
+
+When the generator fails, it's tempting to raise the attempt limit. First check if the constraints still permit any valid output at all. Keep a fixture for a permissive configuration, one with only a single valid candidate and one where no candidate can satisfy the rules.
+
+| Fixture | Expected behavior |
+|---|---|
+| Multiple valid candidates | Applies the declared selection policy |
+| Exactly one valid candidate | Returns it if search policy reaches it |
+| No valid candidates | Returns a readable failure or declared fallback |
+| Identical inputs and seed | Repeats the result under the same implementation |
+| Changed rule version | Records the version, does not assume old output remains valid |
+
+A fallback is a design decision. If a failed generator silently returns a route that violates a required progression gate, the output is not acceptable just because it looks complete. See [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]].

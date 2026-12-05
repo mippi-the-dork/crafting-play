@@ -35,6 +35,20 @@ Severity describes the impact of a failure. Priority describes how urgently it s
 
 Report actual behavior, expected behavior, reproduction steps, environment and relevant evidence. Don't invent certainty when a defect is intermittent. Record frequency and conditions as observed. Agree with QA and engineering on what needs retesting after the fix.
 
+## Make acceptance tests describe the rule
+
+Suppose a repair tool needs 3 cells and grants one restored state when used on an eligible broken device. If the request is accepted, payment and restoration commit together. A duplicate request after success has no effect.
+
+| Initial state | Request | Expected result |
+|---|---|---|
+| Broken, 2 cells | Repair | Rejected, still broken, 2 cells |
+| Broken, 3 cells | Repair | Restored, 0 cells |
+| Broken, 5 cells | Repair | Restored, 2 cells |
+| Restored, 5 cells | Repair | Rejected, unchanged |
+| Broken, 3 cells | Retry same accepted request | One restoration and one payment total |
+
+The last row describes a sequence, not a second independent repair. Agree with engineering how the operation is identified and committed. QA checks the cases, and design decides the behavior at the boundaries. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]].
+
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
 Use the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] for movement and camera acceptance cases, then check the actual implementation across the supported configurations.

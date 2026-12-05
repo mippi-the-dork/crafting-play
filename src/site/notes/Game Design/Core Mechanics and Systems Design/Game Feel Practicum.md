@@ -92,3 +92,11 @@ Those are hypotheses, not results. Record actual accepted press times, missed at
 Extend the exercise by specifying a cancellation rule, an input device change or a second competing action. Define the rule before adding tests. This base model doesn't describe continuous input, multiple simultaneous presses, animation canceling or concurrency.
 
 Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] to move from this toy model into a real prototype. For longer movement and combat exercises, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] and [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]].
+
+## Premade spreadsheet
+
+[Create your own copy of the Signal Bench spreadsheet](https://docs.google.com/spreadsheets/d/1USTdfPid9qjbhpSXHH-5lp5UG1W_IG7wAb-8aFT5hts/copy).
+
+The sheet uses the four original variants, a 20 ms tick, the legal window from tick 4 through tick 6 and an example press on tick 2. Green input cells let you change the timing parameters. The result table shows eligibility, acceptance and confirmation timing separately, and the second table enumerates all nine press times under each variant.
+
+This is a deterministic rule model, not a measurement of actual device or display latency. Use the paper exercise and the prototype instructions above to understand the assumptions and test the experience in play.

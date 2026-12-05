@@ -105,6 +105,16 @@ Give the team a testable target and a small repeatable scene rather than a reque
 
 For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Minds for Responsive Gameplay* looks at input allowances that support intended actions.
 
+## Diagnose the same symptom in different genres
+
+| Player complaint | Platformer | Turn-based tactics |
+|---|---|---|
+| It didn't do what I wanted | Jump request expired before contact | Target focus changed before confirmation |
+| It feels slow | Motion accelerates too gradually | Confirmation animation prevents the next choice |
+| It feels inconsistent | Landing cue disagrees with support | Legal action preview differs from the resolved rule |
+
+The problem doesn't have to involve real-time movement. In a tactics game, the player may need time to consider a choice but shouldn't have to wait through the same cosmetic animation every time they confirm a familiar action. Separate time spent deciding from time spent waiting for the system. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to isolate eligibility and presentation delay, then adapt the test to the genre.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008).

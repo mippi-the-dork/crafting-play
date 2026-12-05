@@ -91,3 +91,17 @@ Start with the baseline and let players inspect the whole grid. Record where the
 The designer's question is whether the decision about when to collect each seal is interesting, not whether the player can count to nine. Try a second layout using the same rules, without giving the player the first solution again.
 
 Use [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]], [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]], [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]] to plan the next test.
+
+## Review a new variant before adding it to the puzzle set
+
+Choose one legal movement rule from the existing exercise and propose a change. Before making a bigger puzzle, identify what new decision the rule creates. Compare the original and modified state graphs from the same starting position.
+
+| Comparison | What to record |
+|---|---|
+| Reachability | Is at least one goal state reachable? |
+| Shortest solution | Number of legal actions in a shortest route |
+| Recovery | Which reachable states cannot reach a goal? |
+| Redundancy | Does the new rule create new choices or just extra steps? |
+| Explanation | Can a player infer why the new action works? |
+
+A solvable puzzle is not necessarily interesting. A longer solution is not necessarily harder in a useful way. Playtest the reasoning, not just completion. Patrick Traynor's GDC session *System-Centric Puzzle Design in 'Patrick's Parabox'* discusses mechanic iteration and puzzle playtesting. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].

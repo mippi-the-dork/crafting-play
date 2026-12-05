@@ -38,3 +38,9 @@ C has four times the reports of A, but the same normalized rate. That's still no
 Use [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Further reading: the *Digital Thriving Playbook* covers measurement alongside design practices.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Don't let a convenient denominator hide the question
+
+Two fictional cohorts report 12 and 24 harmful interactions across 600 and 1,200 completed player-match exposures. Both have 20 reports per 1,000 exposures. The second cohort has more reports but not a higher observed rate under that denominator. It may still have a different severity distribution or reporting accessibility.
+
+If one cohort mostly plays long matches and another short matches, a per-match denominator may mask differences in exposure duration. Compare player-hours if appropriate, with explicit definitions. A normalized report rate is not the probability of harm because some incidents are never reported and one incident can create multiple reports. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]].

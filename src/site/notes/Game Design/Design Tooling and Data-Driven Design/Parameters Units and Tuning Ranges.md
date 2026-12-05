@@ -53,4 +53,16 @@ A designer should be able to tell whether a value is seconds, milliseconds, mete
 
 Save named baseline presets for controlled comparisons. Store the changed fields and build alongside the test results. A prototype's useful range is not necessarily the safe range for a shipped game. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
 
+## A tuning sheet needs constraints, not just sliders
+
+Consider a repair tool that has a minimum effective range of 0.5 m, maximum of 2 m and cooldown of 0.8 s. These fictional values have different units and a relationship between the two ranges.
+
+| Field | Unit | Validation |
+|---|---|---|
+| Minimum range | m | At least zero |
+| Maximum range | m | At least minimum range |
+| Cooldown | s | At least zero, zero behavior specified |
+
+Reject or clearly resolve inverted ranges. A slider can constrain an individual value without ensuring the combination is valid. Provide a known baseline, explain exceptions and record a version when tuning data changes. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

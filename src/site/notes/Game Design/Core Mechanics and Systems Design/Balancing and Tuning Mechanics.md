@@ -65,6 +65,28 @@ Avoid treating small playtest samples as proof that a number works for the entir
 
 Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]]. Compare changing the exposed cache's energy cost against reducing its reward. Each change affects a different resource relationship. Predict which viable routes disappear, which remain and which become attractive. Enumerate the routes or simulate them, then ask players why they prefer one. The preferred option may depend on whether they care about collecting surplus salvage or escaping with more energy.
 
+## Compare breakpoints, not just percentage changes
+
+If a target has 30 integrity, a hit of 7 damage requires five hits. Raising the hit to 8 reduces that to four. Raising it again to 9 still requires four. The long-run damage rate can change without affecting the number of action opportunities needed for this particular target.
+
+| Damage per hit | Hits to remove 30 integrity |
+|---:|---:|
+| 6 | 5 |
+| 7 | 5 |
+| 8 | 4 |
+| 9 | 4 |
+| 10 | 3 |
+
+```mermaid
+xychart-beta
+    title "Damage breakpoints"
+    x-axis "Damage per hit" [6, 7, 8, 9, 10]
+    y-axis "Hits" 0 --> 6
+    bar [5, 5, 4, 4, 3]
+```
+
+Test different target integrity values and protection rules before concluding that one breakpoint is the right tuning target. A weapon may feel stronger because it removes an entire threat exposure, not because each number appears much larger. See [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

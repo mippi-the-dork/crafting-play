@@ -59,6 +59,20 @@ The capture isn't the authoritative source for movement parameters. Use it to sh
 
 Set owners for the gameplay state, animation event, camera behavior and cue implementation. Do the review with temporary assets early enough to reject a feel target that won't fit the project. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]].
 
+## Example handoff: changing the jump without breaking the level
+
+The character team proposes a new launch tuning that increases the measured jump range. Record the original and proposed values, the intended player experience and the exact controller build. List affected content: minimum gaps, maximum expected gaps, camera look-ahead, ledge grab height, encounter retreat routes and animation contact.
+
+| Owner | Review evidence |
+|---|---|
+| Gameplay design | Intended challenge and stopping position |
+| Level design | Representative routes and shortcuts |
+| Animation | Takeoff, landing and interruption poses |
+| Camera and controls | Target visibility, input basis and handoff |
+| QA | Boundary cases and regression fixtures |
+
+Do not assume that a longer jump is an improvement. It may remove a meaningful route choice. Agree which level metrics are contractual and which are content-specific. See [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Camera Movement and Traversal Practicum]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|tuning parameters]] to keep the character, camera and control interfaces understandable across disciplines.

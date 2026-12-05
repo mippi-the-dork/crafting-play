@@ -43,6 +43,21 @@ Build one complete path first, then test the interactions that create the most u
 
 Write a quest brief around a single decision. List the actions that let the player make that decision, the information they need and the resulting changes to the game. Remove one task and ask whether the decision still works. If it does, determine what the removed task actually contributed.
 
+## Worked objective: deliver a part to a disabled pump
+
+A mission asks the player to obtain a pump component and restore a station. They might already have the part when the quest begins. They might find it before talking to the mechanic or restore the pump before returning to the quest giver.
+
+| World condition | Journal behavior |
+|---|---|
+| Pump not restored, no part | Show acquisition and restoration |
+| Part owned, pump not restored | Show restoration, skip false acquisition task |
+| Pump restored | Show completion or return objective according to contract |
+| Reward already granted | No second payout on another interaction |
+
+Keep the world state separate from the sequence of journal entries. Decide whether restoration performed outside the quest counts, whether the part is consumed and who can grant the reward. Test save and load before and after restoration and repeated quest-giver interactions. See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+
+Tim Stobo's GDC session *Game Narrative Summit: Pitching and Workshopping Side Quests for 'Horizon Forbidden West'* is further reading on a team's side quest pitching and workshopping process.
+
 ## Further reading
 
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.

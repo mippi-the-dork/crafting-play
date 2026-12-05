@@ -46,6 +46,12 @@ Write three versions of the same objective: a broad goal, a precise actionable t
 
 See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for spatial cues and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] for checking different information channels.
 
+## Test the moment the objective changes
+
+A player receives the objective to reach a relay. While they are on the way, a second character repairs it. The actual design problem is not just updating the marker. The player needs to know why their goal changed and what remains meaningful.
+
+Prepare three test cases: the objective changes before the player sees the relay, while they are interacting with it and after they complete it. Define the journal state, world interaction state and feedback for each. If the reward is tied to the player completing the interaction, the external repair should not grant it unless that is explicitly intended. See [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest and Mission Design]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

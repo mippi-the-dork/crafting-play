@@ -28,6 +28,12 @@ A camera might need different framing during aiming, sprinting or entering a nar
 
 Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for environmental cues and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|visual hierarchy]] for competing information. The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] exercise compares centered and forward-offset framing using a simple measurable view.
 
+## Example: reveal the decision before the turn
+
+A corridor ends at a left turn and a right turn. The left route has a visible hazard and the right has a resource. If the camera only reveals both after the player has committed to forward movement, the choice becomes a reaction test rather than a route decision.
+
+Place a marker at the intended decision point. Then test an approach at walking and sprinting speeds, with the camera at the minimum and maximum supported distance. Record the first moment each route is identifiable and the earliest safe point for changing direction. A wide view might reveal the hazard sooner but reduce the size of the details players need. A narrower view may support atmosphere while requiring another cue. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|Camera Assistance and Player Control]].
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] gives an ideal reference for camera coverage, while [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]] help reason about world, camera and screen relationships.

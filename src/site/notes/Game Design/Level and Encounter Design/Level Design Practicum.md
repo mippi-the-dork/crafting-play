@@ -111,3 +111,17 @@ If players always choose the same route, don't automatically make it more expens
 ## Deliver the exercise
 
 Save a layout, the progression graph, a metrics record, a short encounter specification, an annotated playtest record and at least one before-and-after blockout. Use [[Game Design/Level and Encounter Design/Level Design Documentation\|level design documentation]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] as guides. The goal is a playable level you can explain and improve, not a polished environment.
+
+## Turn the paper exercise into a greybox handoff
+
+The route table is a rule model, not a mandate that every route have the same length in the engine. After building the route, mark the points where travel starts and ends, the first point where the player can see the relevant cue and the point where the route actually becomes available.
+
+| Fixture | Acceptance check |
+|---|---|
+| Start to junction | Both intended choices can be discovered |
+| Route edge | Player can complete the segment with the approved controller |
+| Relay interaction | Route eligibility changes only when the relay is confirmed |
+| Return trip | The player can infer what changed without relying on memory alone |
+| Exit blocked | No false completion or invisible passage |
+
+Compare the measured travel time to the paper cost table. If they disagree, decide whether the paper model or the physical space needs revision. Do not quietly change a movement metric just to make one room fit. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]].

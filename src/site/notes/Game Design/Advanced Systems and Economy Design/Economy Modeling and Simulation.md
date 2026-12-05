@@ -48,6 +48,12 @@ The formulas shown contain line breaks for readability. Enter each as one formul
 
 An invalid row displays an error in the ending state rather than carrying a made-up value forward. Correct the action in that row without advancing the round. This matches the prototype's rejection rule. Do not treat an error as zero. The final condition is K9 at least 16 and L9 at least 1 with all eight action rows valid.
 
+## Use the premade Foundry Dispatch sheet
+
+[Create your own copy of the Foundry Dispatch spreadsheet](https://docs.google.com/spreadsheets/d/1gZoTEZR7sR4hnu8Whbpgrw9EvAra0735b7kdY5SWVOY/copy). The green cells are intended for inputs. The starting action sequence is D W I D D C D D, the early investment example in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]].
+
+The walkthrough above explains how to reproduce the formulas. Keep it as a reference when experimenting with new rules rather than simply replacing numbers in the final balance columns.
+
 ## Compare behaviors
 
 Build separate copies of the ledger for an immediate spender, a saver and someone who invests early. Keep parameter values shared. Compare end balances, the earliest time a purchase becomes available and actions rejected for lack of resources.

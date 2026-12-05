@@ -53,6 +53,14 @@ The table shows the state after each completed round, not the amount available b
 
 The contract succeeds. Installing cost one action, four credits and four scrap. The extractor produced ten extra scrap over the five remaining rounds, but the large leftover stock doesn't help this contract.
 
+## Premade spreadsheet
+
+[Create your own copy of the Foundry Dispatch spreadsheet](https://docs.google.com/spreadsheets/d/1gZoTEZR7sR4hnu8Whbpgrw9EvAra0735b7kdY5SWVOY/copy).
+
+The sheet starts with the early investment strategy (D W I D D C D D). With the default income, the end state is 11 scrap, 16 credits, one repair kit and an installed extractor. Try the other strategies or change the input values to investigate the trade-offs.
+
+If you want to learn how the model works under the hood, follow the complete setup instructions in [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]]. Building the model yourself is a useful exercise in its own right.
+
 ## Compare three approaches
 
 | Strategy | Eight actions in order | End scrap | End credits | End kits | Contract |

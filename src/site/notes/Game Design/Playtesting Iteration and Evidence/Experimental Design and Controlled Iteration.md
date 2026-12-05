@@ -48,6 +48,12 @@ Predefine the main outcome and what will inform the decision. Avoid repeatedly c
 
 Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
 
+## Example: compare a layout change without confusing it with practice
+
+Imagine a playtest comparing two gate locations. Six participants try version A first and six try B first. Everyone tries both, using equivalent but not identical tasks where possible. Record discovery, attempts to use the correct gate and time to first successful route. The first layout should not always be the easier one simply because the player has already learned the controls.
+
+If B improves discovery but slows traversal, report both outcomes. A small group can help find problems and generate hypotheses, but it doesn't establish a universal effect size. Document assignment, missing observations, device configuration and changes made during testing. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].
+
 ## Further reading
 
 - NIST/SEMATECH, *e-Handbook of Statistical Methods*, experimental design chapters.

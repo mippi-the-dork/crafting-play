@@ -55,6 +55,18 @@ Write down the baseline, predicted outcome, changed parameter and test condition
 
 In [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], increasing near-zone damage from two to three changes which sequences survive. This creates a measurable balance change without requiring a claim about how much real players enjoy it.
 
+## Example: expose the design assumptions in a tuning comparison
+
+Two fictional weapons deal 12 damage every 0.4 seconds and 24 damage every 0.8 seconds. Both have an ideal long-run rate of 30 damage per second. For this example, the first hit resolves at the end of the first cycle, and a target begins with 36 integrity.
+
+| Measure | Quick weapon | Heavy weapon |
+|---|---:|---:|
+| Hits to defeat target | 3 | 2 |
+| Time to defeat, no interruptions | 1.2 s | 1.6 s |
+| Wasted damage on final hit | 0 | 12 |
+
+The quick weapon ends this specific encounter sooner because of damage granularity. The heavy weapon may remain useful if the design allows it to deal more damage before an opponent retaliates or break a defense. Test actual opening times, recovery and misses instead of choosing a winner from the rate alone. See [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

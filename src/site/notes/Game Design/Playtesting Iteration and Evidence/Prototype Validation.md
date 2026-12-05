@@ -48,6 +48,12 @@ If a prototype tests whether an action is useful, keep the controls and feedback
 
 [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] shows how to separate action eligibility and confirmation delay. Record actual events before asking participants about preference. Do not infer that a timing change caused a subjective rating difference when variants also changed geometry, sound or input mapping.
 
+## Decide what a prototype is allowed to prove
+
+A one-room stealth prototype may test whether moving between cover creates an interesting decision. It doesn't prove the campaign can support that activity for ten hours. A polished camera demo may prove a transition is feasible without proving players enjoy the encounter that contains it.
+
+Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

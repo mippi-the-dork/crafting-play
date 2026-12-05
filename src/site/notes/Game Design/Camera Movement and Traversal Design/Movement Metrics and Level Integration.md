@@ -44,6 +44,17 @@ Keep a representative slice of actual content too. A fixture isolates behavior, 
 
 See [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] for the wider geometric design, [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] for early construction and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the 3Cs contract]] for managing shared changes.
 
+## Work backward from the required reaction space
+
+Suppose a player moves toward a barrier at 4 m/s, takes 0.25 s from seeing it to beginning braking, and then brakes at a constant 8 m/s². The reaction segment is 1 m and braking needs another 1 m. The ideal total is 2 m, before any geometry or collision margin. At 6 m/s, the same assumptions require 1.5 m of reaction space and 2.25 m of braking space, totaling 3.75 m.
+
+| Speed (m/s) | Reaction distance (m) | Braking distance (m) | Total (m) |
+|---:|---:|---:|---:|
+| 4 | 1 | 1 | 2 |
+| 6 | 1.5 | 2.25 | 3.75 |
+
+These are hypothetical agreed test conditions, not measured human reaction times or real-world vehicle safety guidance. The camera must reveal the barrier before the applicable distance. If players still miss it, check attention, cue contrast, actual speed and the stopping rule. See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|World density]] and [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming boundaries]] depend on actual movement speed and route conditions.

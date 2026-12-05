@@ -77,6 +77,29 @@ The right response depends on the intended experience. Don't add a resource drai
 
 Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] and list every place energy enters and leaves the system. Walk through one winning route and one losing route with a ledger. Add a rule where every recovered salvage unit improves the energy recovery rate. Predict which decisions change before testing it. Look for a feedback loop, not just an extra reward.
 
+## Trace the resource before tuning the reward
+
+Consider a fictional repair station. Each completed delivery grants 5 cells. Each repair consumes 3 cells. The station begins with 4. A delivery, repair, repair, delivery and repair leaves balances of 9, 6, 3, 8 and 5.
+
+| Step | Change | Balance |
+|---|---:|---:|
+| Start | 0 | 4 |
+| Deliver | 5 | 9 |
+| Repair | -3 | 6 |
+| Repair | -3 | 3 |
+| Deliver | 5 | 8 |
+| Repair | -3 | 5 |
+
+```mermaid
+xychart-beta
+    title "Repair station cells"
+    x-axis "Completed actions" [0, 1, 2, 3, 4, 5]
+    y-axis "Cells" 0 --> 10
+    line [4, 9, 6, 3, 8, 5]
+```
+
+The sum of grants is 10, the sum of costs is 9 and the net change is 1. A resource balance is a stock, not a rate. If the third repair occurred before the second delivery, it would still be legal at a balance of 3, leaving zero. A fourth repair would be rejected until the next grant. Check sequence eligibility as well as aggregate totals. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]] for spreadsheet-based experiments. Ernest Adams and Joris Dormans' GDC presentation *Introducing Machinations: A New Way to Design Game Mechanics* covers visual models and simulation of game mechanics.
+
 ## Further reading
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).

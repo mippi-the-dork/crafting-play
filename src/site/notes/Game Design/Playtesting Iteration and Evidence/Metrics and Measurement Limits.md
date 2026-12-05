@@ -46,6 +46,18 @@ Select measures that relate to the design intent and monitor trade-offs. The [[G
 
 Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the practicum]]. Report independent completion counts, assisted completion and route comprehension separately. Write one statement supported by those data and one stronger statement that is not. Then identify what additional information would make the stronger statement testable.
 
+## Example: separate failure from abandonment
+
+Suppose 20 players enter a tutorial room. Twelve complete it, five leave the room without completion and three are still attempting when observation ends. Counting the three as failures would pretend their outcomes were observed.
+
+| Observed status | Count |
+|---|---:|
+| Complete | 12 |
+| Left without completion | 5 |
+| Still attempting | 3 |
+
+The observed completion fraction by the cutoff is 12 of 20, or 60%. Among the 17 resolved observations, 12 completed, about 70.6%. Neither number alone gives the eventual completion rate for all 20. Keep the observation window and unresolved cases visible. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] to understand why people stopped.
+
 ## Further reading
 
 - NIST/SEMATECH, *e-Handbook of Statistical Methods*, confidence intervals for proportions and exploratory data analysis.
