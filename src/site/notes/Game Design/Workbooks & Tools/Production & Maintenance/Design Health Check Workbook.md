@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review date and acceptance test for each change.
+> **Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review date and acceptance test for each change.
 
 # How to Use This Workbook
 
@@ -514,7 +514,7 @@ Once Phase 5 is resolved, copy the code block below into your team's project wor
 
 ### How to Synthesize Your Diagnostic Results
 
-Once you have completed the audits and diagnostics in Phases 1 through 5, copy the code block below directly into your project's knowledge base (Obsidian, Notion, or local Markdown vault).
+Once you have completed the audits and diagnostics in Phases 1 through 5, copy the code block below directly into your project's knowledge base (Obsidian, Notion, or local Markdown vault). [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] offers diagnostic questions for accumulated currency, spending and access to necessary resources. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] provides a way to distinguish presentation, timing, state and balance problems.
 
 The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and scope boundaries. Review it with production and the affected disciplines before turning proposals into committed work.
 

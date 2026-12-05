@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/creating-intuitive-controls-a-deliberate-approach/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies Deliberate Design and Reliable Consistency from Mippi's [[DORK Model]] to input design.
+> **Status: Under Review.** This page applies Deliberate Design and Reliable Consistency from Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to input design.
 
 The player presses a button to vault a low wall. Instead, their character opens a nearby door. Both actions use the same button, the game recognizes the input correctly, and neither feature has a bug when tested on its own.
 
@@ -24,7 +24,7 @@ Research the activities players need to perform before choosing physical inputs.
 
 A trigger used to fire is familiar to many controller users, but that doesn't make it the right default for every game. A third-person action-adventure game might need to prioritize camera movement, navigation, combat and interaction. Test whether players can move between them without losing control of the character.
 
-Use [[Crafting and Navigating Player Expectations]] and [[Creating Detailed Personas]] when defining the audience and their likely assumptions.
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations\|Crafting and Navigating Player Expectations]] and [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]] when defining the audience and their likely assumptions.
 
 ## Map actions before mapping buttons
 
@@ -56,11 +56,11 @@ Sharing a binding can make a limited input scheme practical. A controller button
 
 When using taps, holds, double taps or modifier combinations, define how the gesture is recognized and when the action is committed. Holding an input may conflict with an immediate tap, and a double tap may cause unintended delay. These patterns aren't inherently bad, but they need to serve the intended activities and provide alternatives where appropriate.
 
-See [[Clarity Model]] for shared conventions and [[Consistent World Logic - Nurturing Player Engagement]] for predictable behavior.
+See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for shared conventions and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] for predictable behavior.
 
 ## Reduce confusion without removing meaningful complexity
 
-Players can learn complex controls when the game makes the relationship between inputs and actions understandable.
+Players can learn complex controls when the game makes the relationship between inputs and actions understandable. [[Game Design/Combat Design/Attack Timing and Commitment\|Attack timing]] examines how buffering and cancellation can affect a combat input.
 
 - Introduce controls through relevant tasks instead of explaining the whole scheme at once.
 - Make contextual prompts reflect the actual available action and current binding.
@@ -105,7 +105,7 @@ The game needs to distinguish an input that it recognizes from an action it can 
 
 In some movement games, coyote time allows a jump shortly after leaving an edge. Both techniques can make the intended movement more forgiving, but their timing is a tuning decision. A game that values strict commitment or timing may require a different approach.
 
-Define when an action can begin, be interrupted, be queued or be rejected. This prevents features from accidentally competing for the same inputs. Don't falsely indicate that an action succeeded when it was only requested. See [[Mastering Clear Action Feedback]] for the full action sequence.
+Define when an action can begin, be interrupted, be queued or be rejected. This prevents features from accidentally competing for the same inputs. Don't falsely indicate that an action succeeded when it was only requested. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] for the full action sequence.
 
 ## Playtest the controls in context
 
@@ -121,7 +121,7 @@ Test a small playable task with the expected inputs, including alternative bindi
 
 Record the input, the action requested, the actual state and the player's expectation separately. Engineering and QA can inspect implementation and reliability. Design owns the action requirements and tuning intent. UX supports mapping, discoverability and settings, while animation and audio help communicate action and outcome.
 
-Refer to [[Defining Success Metrics]] for collecting useful evidence and [[Design Health Check Workbook]] for recording fixes and retests.
+Refer to [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for collecting useful evidence and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for recording fixes and retests.
 
 ## Further reading
 

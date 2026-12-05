@@ -6,9 +6,9 @@
 
 Octalysis is a gamification framework developed by Yu-kai Chou. It looks at eight proposed reasons people engage with an activity, from the satisfaction of learning something to the desire to avoid losing something they value.
 
-The distinction Chou makes between function-focused and human-focused design is a useful starting point. A progression system can work exactly as specified and still give players no good reason to care about it. Before adding another reward track, look at what the player gets out of the activity itself.
+The distinction Chou makes between function-focused and human-focused design is a useful starting point. A progression system can work exactly as specified and still give players no good reason to care about it. Before adding another reward track, look at what the player gets out of the activity itself. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] distinguishes what makes an activity worth doing from what makes its payout attractive.
 
-Although Octalysis was developed for gamification and behavioral design, it can be applied to video games too. A game doesn't need to be a live service, have an experience bar or even track progress to use it. Think of the framework as a vocabulary for examining motivation, not a proven taxonomy of all human motives or a formula for increasing retention. For a psychological theory backed by research on video games, compare it with the [[PENS Model]].
+Although Octalysis was developed for gamification and behavioral design, it can be applied to video games too. A game doesn't need to be a live service, have an experience bar or even track progress to use it. Think of the framework as a vocabulary for examining motivation, not a proven taxonomy of all human motives or a formula for increasing retention. For a psychological theory backed by research on video games, compare it with the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]].
 
 ## The eight core drives
 
@@ -33,7 +33,7 @@ Players sometimes care about the purpose behind a task more than the material re
 
 Give players a way to see their contribution matter. This might be something as small as a previously isolated trader arriving in town. It doesn't require a story about saving the world. The meaning has to be supported by the game, not asserted in a quest description.
 
-Watch for the mismatch between the fiction and the loop. If a game calls players protectors but rewards them for ignoring people in need, investigate what the mechanics actually encourage. See [[Elemental Tetrad Model]].
+Watch for the mismatch between the fiction and the loop. If a game calls players protectors but rewards them for ignoring people in need, investigate what the mechanics actually encourage. See [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]].
 
 ### CD2: Development & Accomplishment
 
@@ -41,7 +41,7 @@ Players can enjoy becoming better at something and overcoming a challenge. Ackno
 
 A fighting game player who learns to punish a predictable attack has gained a skill. An experience bar can mark progression while that skill develops. If the experience bar grants success without requiring the player to learn, these two types of progress can come apart.
 
-Make goals readable and let players understand why they succeeded. Build a way for someone to measure their own improvement, whether that's a time, a replay, a new strategy or the ability to finish an encounter they once struggled with. See [[Progression Transparency]].
+Make goals readable and let players understand why they succeeded. Build a way for someone to measure their own improvement, whether that's a time, a replay, a new strategy or the ability to finish an encounter they once struggled with. See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 ### CD3: Empowerment of Creativity & Feedback
 
@@ -49,7 +49,7 @@ This drive is about the ability to form an idea, try it and see what happens. Ch
 
 A level designer places a movable object, a heat source and a physical barrier. If the game has consistent rules for these elements, players might find several useful ways to combine them. Each successful experiment teaches them something that can carry into the next room.
 
-Creative play needs enough structure to give experiments meaning. A thousand objects that all behave the same way offer less room for experimentation than ten objects that interact in useful ways. Show the result of an experiment and make it possible to try a different one. The [[Clarity Model]] helps with communicating consistent rules, while [[Feedback Loop for Creative Choices]] looks at this feedback directly.
+Creative play needs enough structure to give experiments meaning. A thousand objects that all behave the same way offer less room for experimentation than ten objects that interact in useful ways. Show the result of an experiment and make it possible to try a different one. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] helps with communicating consistent rules, while [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]] looks at this feedback directly.
 
 ### CD4: Ownership & Possession
 
@@ -79,7 +79,7 @@ The player wants to discover something that isn't known yet. Curiosity can come 
 
 Separate uncertainty about the outcome from uncertainty about the rules. A card game's next draw might be uncertain while its scoring rules remain clear. If the player can't even tell what a card does, it's hard to plan around that randomness.
 
-Repeated random rewards, especially when tied to real-money spending, introduce risks that don't follow from ordinary exploration or procedural variety. Don't treat a higher number of repeat purchases as evidence of a better experience. Provide clear information about costs and odds where relevant, meaningful spending controls, and consider removing paid chance mechanics entirely. See [[Gambling]] for the distinction between gambling and other game mechanics.
+Repeated random rewards, especially when tied to real-money spending, introduce risks that don't follow from ordinary exploration or procedural variety. Don't treat a higher number of repeat purchases as evidence of a better experience. Provide clear information about costs and odds where relevant, meaningful spending controls, and consider removing paid chance mechanics entirely. See [[Game Design/Genre Dissection/Game Genres/Gambling\|Gambling]] for the distinction between gambling and other game mechanics.
 
 ### CD8: Loss & Avoidance
 
@@ -154,7 +154,7 @@ Chou's second level of the framework examines the drives across four parts of th
 
 A five-hour single-player game can end. There's nothing wrong with players finishing an experience they enjoyed. A game with ongoing progression may need to revisit onboarding each time it introduces new systems.
 
-A common failure is designing the first ten hours around acquiring upgrades, then removing the only reason to play once the player reaches the cap. Understand whether the activity has value without the upgrade before you start adding new tiers. For more on learning and mastery, see [[PENS Model]].
+A common failure is designing the first ten hours around acquiring upgrades, then removing the only reason to play once the player reaches the cap. Understand whether the activity has value without the upgrade before you start adding new tiers. For more on learning and mastery, see [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]].
 
 ## Common failure patterns
 
@@ -186,7 +186,7 @@ Chou's Octalysis tool uses numerical estimates for the strength of drives. A tea
 | Players abandon a complex system | Poor onboarding, misaligned goals or uninteresting decisions | Observe them attempting a task and ask them to explain the options. |
 | Play sessions become longer | Enjoyment, social commitments, difficulty stopping or confusion | Look at voluntary stopping points and player reports, not duration in isolation. |
 
-See [[Defining Success Metrics]] for choosing evidence and [[Design Health Check Workbook]] for organizing an audit.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for choosing evidence and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for organizing an audit.
 
 ### Octalysis design review checklist
 
@@ -204,10 +204,10 @@ See [[Defining Success Metrics]] for choosing evidence and [[Design Health Check
 
 | Framework | Focus | How to use it alongside Octalysis |
 | --- | --- | --- |
-| [[Elemental Tetrad Model]] | Mechanics, story, aesthetics and technology | Check whether all design elements support the purpose and incentives presented to players. |
-| [[PENS Model]] | Autonomy, competence and relatedness | Test whether the incentive supports those needs or creates pressure that frustrates them. |
-| [[AGE framework]] | Actions, gameplay and experience | Trace how a player's action and the game's response connect to the hypothesized drive. |
-| [[MDA Framework]] | Mechanics, dynamics and aesthetics | Trace how rules create patterns of behavior and experiences that may support a motive. |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] | Mechanics, story, aesthetics and technology | Check whether all design elements support the purpose and incentives presented to players. |
+| [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] | Autonomy, competence and relatedness | Test whether the incentive supports those needs or creates pressure that frustrates them. |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | Actions, gameplay and experience | Trace how a player's action and the game's response connect to the hypothesized drive. |
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] | Mechanics, dynamics and aesthetics | Trace how rules create patterns of behavior and experiences that may support a motive. |
 
 These are different frameworks with different origins. Don't merge their categories into a single psychological model. Use the one that helps you formulate a testable question about the problem in front of you.
 

@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/progression-transparency/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
+> **Status: Under Review.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
 
 A player should be able to understand how what they're doing relates to where they're trying to go. That doesn't mean showing every number in the game. If a player wants to unlock a new ability, they need enough information to understand what it costs, what qualifies them for it, and whether their current actions are getting them closer.
 
-In the [[DORK Model]], progression transparency supports Deliberate Design and Reliable Consistency. The [[Clarity Model]] helps with communicating the rules and state. Progression itself is a separate design problem: what changes in the game over time, and why that change matters to the player.
+In the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], progression transparency supports Deliberate Design and Reliable Consistency. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] helps with communicating the rules and state. Progression itself is a separate design problem: what changes in the game over time, and why that change matters to the player. [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression curves and gates]] focuses on those underlying requirements, accumulated costs and unlock timing.
 
 ## Ways players progress
 
@@ -48,13 +48,13 @@ Keep rules and their presentation consistent. If a quest says to defeat ten enem
 | Unlocked | Grapple crafted, with a chance to practice its use |
 | Used | New routes become accessible, signaled through the world's visual language |
 
-The important feedback isn't the unlock animation. It's what the player can now do differently. [[Creating and Maintaining Consistent Visual Language]] explains how to establish signals for those new routes without adding an icon to every wall.
+The important feedback isn't the unlock animation. It's what the player can now do differently. [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] explains how to establish signals for those new routes without adding an icon to every wall.
 
 A game built around discovery may deliberately hide future content. You can communicate a meaningful next step without revealing the story twist, exact reward or location of a secret. Transparency is about informed action, not eliminating mystery.
 
 ## Motivation and challenge
 
-An unlock can help a player set a goal. It can also turn an enjoyable activity into work if the reward is the only reason left to do it. In the [[PENS Model]], competence concerns the experience of effectiveness, autonomy concerns volition, and relatedness concerns meaningful connection. Progression can support those needs, but earning XP isn't the same as becoming competent or having a meaningful choice.
+An unlock can help a player set a goal. It can also turn an enjoyable activity into work if the reward is the only reason left to do it. In the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]], competence concerns the experience of effectiveness, autonomy concerns volition, and relatedness concerns meaningful connection. Progression can support those needs, but earning XP isn't the same as becoming competent or having a meaningful choice.
 
 Penelope Sweetser and Peta Wyeth's *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005) includes clear goals, feedback, challenges and skills among its eight elements. The paper's initial evaluation concerns expert reviews of two real-time strategy games. Use these ideas as review questions, not a formula that guarantees enjoyment across genres.
 
@@ -62,7 +62,7 @@ Balance reward and effort around what you're trying to encourage. If collecting 
 
 ## Feedback loops
 
-A progression loop might involve completing a challenge, receiving resources, buying an ability and then attempting a different challenge. The player should be able to connect each step. [[Feedback Loop for Creative Choices]] addresses how meaningful responses can encourage further experimentation.
+A progression loop might involve completing a challenge, receiving resources, buying an ability and then attempting a different challenge. The player should be able to connect each step. [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]] addresses how meaningful responses can encourage further experimentation.
 
 If a player completes a mission and sees three different currencies increase, ask whether they understand which reward supports which goal. A simple notification is fine when all it needs to communicate is a completed objective. More complex systems may need a breakdown or a place to review history.
 
@@ -88,7 +88,7 @@ These are starting points for analysis, not claims that either implementation wo
 
 Test the system at the beginning, midway through and after a long absence. Ask players to predict what happens if they complete an activity, earn enough XP or fail a challenge. Observe whether they actually understand the relationship between effort and result. For competitive progression, test demotion and season changes too. For narrative progression, test skipped or optional objectives.
 
-Compare those findings with your intended experience and make targeted changes. See [[Aligning Player Expectations Through Iterative Prototyping]] and [[Player-Centric Decision Making]] for the process.
+Compare those findings with your intended experience and make targeted changes. See [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] for the process.
 
 ## Further reading
 

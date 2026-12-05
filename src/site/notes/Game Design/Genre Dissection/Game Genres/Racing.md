@@ -20,7 +20,7 @@ A good handling model gives the player enough control to learn from mistakes. Tu
 | Opponents | Can players understand the opportunities to pass? |
 | Assists | Do different input and skill levels have workable options? |
 
-Build a short track with a straight, a tight corner and a sweeping corner. Compare braking, entry angle and recovery across two vehicles before building more tracks. Test wheel, controller or keyboard inputs where supported. See [[Simulation#Vehicle Simulation]], [[Mastering Clear Action Feedback]] and [[Genre Glossary]].
+Build a short track with a straight, a tight corner and a sweeping corner. Compare braking, entry angle and recovery across two vehicles before building more tracks. Test wheel, controller or keyboard inputs where supported. See [[Game Design/Genre Dissection/Game Genres/Simulation#Vehicle Simulation\|Vehicle Simulation]], [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 

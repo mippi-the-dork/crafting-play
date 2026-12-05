@@ -1,0 +1,52 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/game-economy-fundamentals/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to the design of game economies.
+
+In a survival game, wood might build a shelter, feed a fire or make a weapon. The interesting part isn't the wood itself. It's that using it for one purpose can leave the player without enough for another.
+
+An economy connects resources, ways to obtain them and ways to use them. Resources can be physical objects, currencies, energy, action points or opportunities. Not every numerical value in a game is a resource. A difficulty setting, for example, may change resource relationships without being something the player acquires or spends.
+
+## Define the boundary first
+
+| Boundary | Example | What to count |
+|---|---|---|
+| Encounter | A squad has five action points per turn. | Points available for movement and abilities. |
+| Player | A character earns gold from quests and buys gear. | Character balances, earnings and expenses. |
+| Shared world | Players trade items with one another. | Total supply, individual ownership, trades and removals. |
+| Cross-session | Players unlock tools across repeated runs. | What persists and what resets. |
+
+The same event can mean different things at different scales. If Ada pays Ben 10 gold, Ada loses 10 and Ben gains 10. The shared economy hasn't created 10 more gold. If an automatic trading fee removes one gold from circulation, the shared supply decreases by one.
+
+Use [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|sources and sinks]] to classify transactions at the boundary you've chosen.
+
+## Start with decisions
+
+Make a small inventory of the resources in your prototype.
+
+| Question | Example |
+|---|---|
+| What is the resource for? | Repairing equipment or investing in a workshop. |
+| How can players get it? | Completing a delivery, trading or finding it. |
+| When can they use it? | During preparation, at a vendor or in combat. |
+| What do they give up? | Money, time, another useful material or a different action. |
+| What changes later? | Better production tools, new costs or new uses. |
+
+A cost only produces an interesting decision when something worthwhile competes with it. If the only possible use of wood is a mandatory repair, the resource mostly controls when the player can progress. That can be useful, but it's different from giving them a strategic choice.
+
+## Connect time scales
+
+A player can be comfortable inside every individual encounter and still have a poor campaign experience. They may earn more healing items than they ever use, then enter the final mission with enough to ignore its intended tension.
+
+Track encounter, session and long-term behavior separately. A resource can be scarce in one place and abundant in another. Design resets, storage limits or durable investment based on which decisions should survive between them.
+
+## Exercise
+
+Take one game you know and sketch a resource, two ways to earn it and two ways to use it. Mark which transactions create or remove the resource. Predict what becomes irrelevant if availability doubles. Compare your prediction with [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity]] and the [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch exercise]].
+
+## Further reading
+
+- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ernest Adams, *Fundamentals of Game Design*, third edition (2014), chapter 14, Core Mechanics.

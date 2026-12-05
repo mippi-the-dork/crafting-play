@@ -10,7 +10,7 @@ Pacing is how activities and demands unfold over time. Spatial pacing is the par
 
 ## Break intensity into observable demands
 
-Intensity is not a single number the level designer can accurately assign to every player. A designer can reason about what a situation demands.
+Intensity is not a single number the level designer can accurately assign to every player. A designer can reason about what a situation demands. [[Game Design/Combat Design/Combat Encounter Pacing\|Combat encounter pacing]] examines threat frequency, action windows and recovery both during and between fights.
 
 | Demand | Example |
 |---|---|

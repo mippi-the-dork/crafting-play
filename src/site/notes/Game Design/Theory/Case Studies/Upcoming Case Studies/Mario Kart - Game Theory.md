@@ -14,7 +14,7 @@ Nintendo's *Beginner Basics for Mario Kart 8 Deluxe* and multiplayer guide descr
 
 Driving a fast lap in Time Trials is primarily a performance and optimization problem. Racing against other players introduces strategic interaction. An item held for protection may be valuable when a threat approaches but less useful than an offensive option when catching a rival.
 
-The value of that choice depends on the rules, what another racer has available and the state of the race. See [[Racing#Kart Racing\|kart racing]].
+The value of that choice depends on the rules, what another racer has available and the state of the race. See [[Game Design/Genre Dissection/Game Genres/Racing#Kart Racing\|kart racing]].
 
 ## Worked example: Spend an item or retain it?
 
@@ -35,7 +35,7 @@ Item systems can create opportunities for changes in position. The important que
 
 Nintendo documents configurable item rules, including changes to which items occur. Test rules separately rather than describing one fixed balance for every match. A mechanism that helps trailing racers does not automatically make the game fair, nor does it imply every player prefers close races.
 
-A terminal ranking can be modeled as constant sum if it distributes fixed points. Enjoyment, progression and team goals may have different payoff structures. See [[Zero-Sum and Non-Zero-Sum Games]].
+A terminal ranking can be modeled as constant sum if it distributes fixed points. Enjoyment, progression and team goals may have different payoff structures. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
 ## Design exercise
 
@@ -48,7 +48,7 @@ Build a short track with an approach to a corner and one fictional temporary ite
 | Does recovery work? | Time lost and viable opportunities after a setback |
 | Does the match feel fair? | Player explanations of what happened and why |
 
-See [[Nash Equilibrium]] and [[Mastering Clear Action Feedback]].
+See [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
 
 ### References
 

@@ -14,7 +14,7 @@ Nintendo's official features overview describes player-directed exploration. Tak
 
 Most exploration and puzzle solving is not automatically game theory. Choosing a path while managing stamina, equipment, time and environmental conditions is a decision problem. Using an opponent's expected response to decide whether to attack or retreat can be modeled as a strategic interaction if the opponent is represented as an agent with actions and payoffs.
 
-For an enemy with a fixed AI policy, a decision tree or a planning model may be more useful than assuming it independently optimizes a utility function. See [[Sandbox - Open World]] and [[Consistent World Logic - Nurturing Player Engagement]].
+For an enemy with a fixed AI policy, a decision tree or a planning model may be more useful than assuming it independently optimizes a utility function. See [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]].
 
 ## Worked example: Choose an approach under uncertainty
 
@@ -46,7 +46,7 @@ Greybox a camp with two entry routes, a movable object and a shared interaction 
 | Are options meaningful? | Differences in time, resources and exposure |
 | Does failure teach? | What the player can explain after an unsuccessful attempt |
 
-Read [[Clarity Model]], [[Elemental Tetrad Model]] and [[Prioritizing Player Agency]] for related design considerations.
+Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]], [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] for related design considerations.
 
 ### References
 

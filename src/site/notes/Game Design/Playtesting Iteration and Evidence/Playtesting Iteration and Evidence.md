@@ -4,7 +4,7 @@
 
 > **Status: In Development.** This section introduces playtesting, iteration and evidence in game development. Advanced research methods, specialized multiplayer testing and production case studies will grow over time.
 
-Watching someone play your game can be painful. You've spent a week building a mechanic, explained it carefully in a tutorial, and the first player who tries it does something completely different. Good. You've learned something you couldn't learn from another week of designing on paper. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] applies these methods to comprehension, perceived agency and emotional response, with separate functional state tests.
+Watching someone play your game can be painful. You've spent a week building a mechanic, explained it carefully in a tutorial, and the first player who tries it does something completely different. Good. You've learned something you couldn't learn from another week of designing on paper. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] applies these methods to comprehension, perceived agency and emotional response, with separate functional state tests. The [[Game Design/Combat Design/Combat Playtesting\|combat playtesting guide]] applies the same methods to cues, accepted inputs, collision and hit outcomes.
 
 Playtesting is not about getting someone to agree that your game is fun. It's a way of finding out what happens when people interact with it, what they understand, what gets in their way and whether the design is producing the experience you intended.
 

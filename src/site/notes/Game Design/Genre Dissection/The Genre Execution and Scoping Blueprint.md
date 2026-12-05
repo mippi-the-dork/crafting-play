@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-genre-execution-and-scoping-blueprint/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is a Crafting Play production planning framework. Its budgets, audit and scorecard are working tools, not universal technical requirements or a substitute for project estimation.
+> **Status: Under Review.** This is a Crafting Play production planning framework. Its budgets, audit and scorecard are working tools, not universal technical requirements or a substitute for project estimation.
 
 If you're pitching an online survival game with destructible buildings, you've already committed to more than a set of design ideas. Somebody has to build the destruction, save the world state, handle replication, make the assets and test what happens when players destroy things in an order nobody anticipated.
 
-Genre conventions help you identify those commitments early. The Blueprint takes the desired experience and turns it into a set of questions about inputs, implementation and content production. It's the practical companion to [[Genre Dissection]] and [[The Hybridization Collision Matrix]]. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to establish the observable behavior of a reusable feature before estimating its production cost. [[Game Design/Level and Encounter Design/Level Design Documentation\|Level design documentation]] identifies the space-specific constraints and dependencies a team needs to agree on. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps identify which production assumptions can be tested before committing to content.
+Genre conventions help you identify those commitments early. The Blueprint takes the desired experience and turns it into a set of questions about inputs, implementation and content production. It's the practical companion to [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]]. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to establish the observable behavior of a reusable feature before estimating its production cost. [[Game Design/Level and Encounter Design/Level Design Documentation\|Level design documentation]] identifies the space-specific constraints and dependencies a team needs to agree on. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps identify which production assumptions can be tested before committing to content.
 
 ## Three budgets
 
@@ -38,7 +38,7 @@ A tertiary action in one game can be primary in another. An inventory-focused ga
 | Turn-based RPG/strategy | Are menu choices and comparisons manageable? | *Persona 5*, *Tactics Ogre* |
 | Platformer | Do movement, jumping and optional abilities work together? | *Celeste*, *Hollow Knight* |
 
-Make an input map for supported devices. Identify actions that have to happen simultaneously, actions that can wait, and actions that can be grouped into a context. Test remapping, holds, repeated presses, choice overload and accessibility with real users. A controller has a finite number of physical buttons, but no genre has a universal limit of two or three actions. See [[Creating Intuitive Controls - A Deliberate Approach]].
+Make an input map for supported devices. Identify actions that have to happen simultaneously, actions that can wait, and actions that can be grouped into a context. Test remapping, holds, repeated presses, choice overload and accessibility with real users. A controller has a finite number of physical buttons, but no genre has a universal limit of two or three actions. See [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]].
 
 ## Minimum Viable Loop (MVL)
 
@@ -72,7 +72,7 @@ Try the MVL stripping exercise.
 - Are we relying on unbuilt rewards or content to excuse a known problem?
 - Which missing features prevent a fair test of the intended experience?
 
-Use [[Aligning Player Expectations Through Iterative Prototyping]] for test design and [[Defining Success Metrics]] for deciding what evidence matters.
+Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] for test design and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for deciding what evidence matters.
 
 ## Technical and architectural dependencies
 
@@ -115,7 +115,7 @@ Fast execution and strategic planning have different information needs. Both nee
 | RTS | Unit, objective and resource state | Important alerts lost in noise | *StarCraft II* |
 | Colony sim/grand strategy | Readable hierarchy, drill-down detail, meaningful alerts | Vital facts buried in menus | *RimWorld*, *Crusader Kings III* |
 
-A game running at 60 frames per second presents a frame about every 16.7 milliseconds, but that is not the entire input-to-display latency and is not a universal timing window. Establish measured performance and responsiveness targets with engineering. [[Clarity Model]] and [[Elemental Tetrad Model]] cover the presentation, rules and implementation relationship.
+A game running at 60 frames per second presents a frame about every 16.7 milliseconds, but that is not the entire input-to-display latency and is not a universal timing window. Establish measured performance and responsiveness targets with engineering. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] cover the presentation, rules and implementation relationship.
 
 ## Execution audit and scorecard
 
@@ -176,7 +176,7 @@ A vertical slice normally shows a representative piece of the intended productio
 
 For authored puzzles such as *The Witness* and *Baba Is You*, a reusable mechanical test and a representative puzzle production pipeline can be more useful than broad procedural content generation. Choose the method based on what's actually hard to make.
 
-Use the [[Concept Stress-Test Workbook]] for a pre-production review and the [[Design Health Check Workbook]] once the team has production evidence. If there's a conflict with the intended player experience, return to [[The Player Fantasy Motivation Framework]] before committing to a technical solution.
+Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] for a pre-production review and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] once the team has production evidence. If there's a conflict with the intended player experience, return to [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] before committing to a technical solution.
 
 ## Further reading
 

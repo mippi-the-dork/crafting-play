@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This case study separates vanilla Minecraft rules from optional server economies, faction systems and hypothetical models. Server plugins, rules, editions and versions can change the conclusions.
 
-Minecraft (Mojang Studios, full release 2011) lets players decide what they want to accomplish. Two players may use the same resource to build a house together, compete for a scarce material or trade for something they cannot easily acquire. That's where [[Game Theory]] becomes useful: the outcome of one player's choice depends on what other players choose. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|Breath of the Wild case study]] considers systemic experimentation in a single-player environment, where many choices do not need a competitive payoff model.
+Minecraft (Mojang Studios, full release 2011) lets players decide what they want to accomplish. Two players may use the same resource to build a house together, compete for a scarce material or trade for something they cannot easily acquire. That's where [[Game Design/Theory/Game Theory\|Game Theory]] becomes useful: the outcome of one player's choice depends on what other players choose. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|Breath of the Wild case study]] considers systemic experimentation in a single-player environment, where many choices do not need a competitive payoff model.
 
 Not every survival decision is a game-theoretic problem. Choosing a safe route through a cave alone may be ordinary risk assessment. Choosing whether to share a mine with a competing group is a strategic interaction. This case study analyzes those distinctions rather than claiming Mojang implemented formal economic models.
 
@@ -28,11 +28,11 @@ The generated world distributes materials, structures and environments across sp
 
 ### A Note on Scope: Multiplayer Factions vs. Solo Play
 
-This analysis uses a hypothetical persistent multiplayer Survival server. References to faction territory, currency, protection, markets and diplomacy describe possible server configurations, not features every Minecraft player encounters. See [[Sandbox - Open World]] and [[Simulation]].
+This analysis uses a hypothetical persistent multiplayer Survival server. References to faction territory, currency, protection, markets and diplomacy describe possible server configurations, not features every Minecraft player encounters. See [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] and [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]].
 
 ### Nash Equilibrium in #Minecraft
 
-A [[Nash Equilibrium\|Nash equilibrium]] describes mutual best responses. An established economy or common automation technique isn't enough to demonstrate one. Specify who can change their strategy and what they value.
+A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses. An established economy or common automation technique isn't enough to demonstrate one. Specify who can change their strategy and what they value.
 
 #### 1. Cooperative Resource Gathering and Tragedy of the Commons
 
@@ -57,7 +57,7 @@ Redstone machines, crop farms and iron farms can reduce the time required per un
 
 Mechanism design asks how rules can be chosen to produce a desired outcome when people pursue their own objectives. Incentive compatibility has a more precise meaning than simply making cooperative play appealing: the prescribed behavior must be consistent with the mechanism's strategic requirements.
 
-A server administrator might reward maintaining communal infrastructure, allow private land claims or create a permissions system. Rather than assuming a rule eliminates griefing, examine whether players can benefit by violating or working around it. See Eric S. Maskin (2007), *Mechanism Design: How to Implement Social Goals*, and the [[DDE Model]] for a separate approach to tracing design choices to player experience.
+A server administrator might reward maintaining communal infrastructure, allow private land claims or create a permissions system. Rather than assuming a rule eliminates griefing, examine whether players can benefit by violating or working around it. See Eric S. Maskin (2007), *Mechanism Design: How to Implement Social Goals*, and the [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] for a separate approach to tracing design choices to player experience.
 
 ### 2. Player Expectation and Rule Transparency
 
@@ -93,7 +93,7 @@ In a two-team elimination minigame, scoring a win +1 and a loss -1 produces a ze
 
 ### 2. Non-Zero-Sum Elements (Cooperative Economies and Specialization)
 
-Two players can both benefit from specializing and exchanging resources, sharing tools or building infrastructure. A trade may benefit both even if the items transferred are worth different amounts to each participant. See [[Zero-Sum and Non-Zero-Sum Games]].
+Two players can both benefit from specializing and exchanging resources, sharing tools or building infrastructure. A trade may benefit both even if the items transferred are worth different amounts to each participant. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
 ## Cooperative vs. Non-Cooperative Gameplay
 
@@ -103,7 +103,7 @@ A miner, builder and farmer may each contribute to a shared goal. Agreeing on di
 
 ### 2. Non-Cooperative / Griefer and Raiding Play
 
-Raiding can be allowed competition under faction rules. Griefing is disruptive behavior, often against an agreed rule or expectation. Non-cooperative game theory can model either cooperative or hostile actions, depending on whether binding agreements are part of the model. See [[Cooperative vs. Non-Cooperative Games]].
+Raiding can be allowed competition under faction rules. Griefing is disruptive behavior, often against an agreed rule or expectation. Non-cooperative game theory can model either cooperative or hostile actions, depending on whether binding agreements are part of the model. See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]].
 
 ## The Iterated Prisoner’s Dilemma in Faction Politics
 
@@ -113,7 +113,7 @@ Repeated interactions can make future trade, assistance or retaliation matter mo
 
 ### 2. Tit-for-Tat and Reputation Enforcement
 
-Tit-for-tat begins with cooperation and then mirrors the other player's previous action. Axelrod and Hamilton (1981), *The Evolution of Cooperation*, examine repeated cooperation using particular assumptions. Such a policy can also create retaliatory cycles when people misinterpret accidents. Real communities need proportionate responses, forgiveness and dispute resolution. See [[Repeated Games and Strategies]].
+Tit-for-tat begins with cooperation and then mirrors the other player's previous action. Axelrod and Hamilton (1981), *The Evolution of Cooperation*, examine repeated cooperation using particular assumptions. Such a policy can also create retaliatory cycles when people misinterpret accidents. Real communities need proportionate responses, forgiveness and dispute resolution. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]].
 
 ## Signaling Theory and Costly Signaling in Faction Diplomacy
 
@@ -213,7 +213,7 @@ In a faction-enabled server, control of additional territory may increase access
 
 ## Ensuring Fair Play and Server Competitiveness
 
-Land-claim tools such as WorldGuard or GriefPrevention are optional third-party server tools, not vanilla systems. Protection, moderation and anti-cheat implementations differ by server. Coordinate with engineering and moderation teams, define expected behavior and test legitimate edge cases before restricting player actions. See [[Cheating & How Game Design Can Help Prevent It]].
+Land-claim tools such as WorldGuard or GriefPrevention are optional third-party server tools, not vanilla systems. Protection, moderation and anti-cheat implementations differ by server. Coordinate with engineering and moderation teams, define expected behavior and test legitimate edge cases before restricting player actions. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]].
 
 ## Influence of Player Behavior and Psychology
 

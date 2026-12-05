@@ -33,7 +33,7 @@ This exposes a coordination problem. A reservation, queue, priority rule or addi
 
 A household can work toward income, relationships or a construction goal while individual characters have different priorities. Introducing another Sim can provide more possibilities and more coordination problems. Not every player wants household efficiency, though. Some want dramatic stories, creative building or deliberately difficult situations.
 
-If the designer models all decisions as resource maximization, they may misread why players enjoy the simulation. See [[Simulation#Life Simulation\|life simulation]] and [[The Player Fantasy Motivation Framework]].
+If the designer models all decisions as resource maximization, they may misread why players enjoy the simulation. See [[Game Design/Genre Dissection/Game Genres/Simulation#Life Simulation\|life simulation]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]].
 
 ## Design exercise
 
@@ -46,7 +46,7 @@ Build a small household with two agents, one shared object and three activities.
 | Can players intervene? | How often queued or autonomous actions can be changed |
 | Is behavior expressive? | Variety of outcomes and player-directed stories |
 
-Use [[Clarity Model]] to evaluate the communication of autonomous actions, and [[DDE Model]] to trace rule changes into player-facing behavior.
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to evaluate the communication of autonomous actions, and [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] to trace rule changes into player-facing behavior.
 
 ### References
 

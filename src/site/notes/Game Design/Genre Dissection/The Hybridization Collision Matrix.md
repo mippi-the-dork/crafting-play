@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-hybridization-collision-matrix/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This Crafting Play framework is a design review tool. The ratings and patterns are working heuristics, not validated measures of commercial or psychological outcomes.
+> **Status: Under Review.** This Crafting Play framework is a design review tool. The ratings and patterns are working heuristics, not validated measures of commercial or psychological outcomes.
 
 A hybrid game isn't just two genres on the same store page. It's two or more sets of rules that have to work together under the player's hands. A combat system might reward moving quickly while a card system asks the player to stop and think. Both can be good on their own. Putting them together doesn't guarantee either one will still work.
 
-The Collision Matrix helps you examine those interactions before building a large amount of content. Start with [[Genre Dissection]] to identify the activities and expectations you want to combine. Use [[The Player Fantasy Motivation Framework]] to identify what the player is supposed to get out of them.
+The Collision Matrix helps you examine those interactions before building a large amount of content. Start with [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] to identify the activities and expectations you want to combine. Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] to identify what the player is supposed to get out of them.
 
 ## Anatomy of a collision
 
@@ -26,7 +26,7 @@ An economy is a set of resources and the rules governing how they're gained, spe
 
 These tiers are organizational aids, not fixed durations. Map the gains, costs, conversions and reset rules for each. If a card changes damage in combat and affects persistent upgrades, trace both.
 
-A choice that makes sense at one tier may be destructive at another. Letting people earn a little ammunition by fighting can support local decisions. Letting them farm unlimited ammunition before each encounter may remove the intended resource tension. See [[Progression Transparency]].
+A choice that makes sense at one tier may be destructive at another. Letting people earn a little ammunition by fighting can support local decisions. Letting them farm unlimited ammunition before each encounter may remove the intended resource tension. See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 ## Temporal pacing and controls
 
@@ -40,7 +40,7 @@ Real-time action often asks players to read movement, make decisions and execute
 | Spatial perspective | First-person aiming and overhead placement require different information and controls |
 | Flow interruption | A menu, loading transition or lengthy calculation breaks the intended rhythm |
 
-Animation commitment means that an action occupies time before the next action can execute. Input buffering stores a request briefly so it can execute at an allowed time. Both are useful design tools, but a buffer isn't an automatic fix for overlapping actions. Define the priority, expiry and cancellation rules. [[Creating Intuitive Controls - A Deliberate Approach]] and [[Mastering Clear Action Feedback]] cover this in more detail.
+Animation commitment means that an action occupies time before the next action can execute. Input buffering stores a request briefly so it can execute at an allowed time. Both are useful design tools, but a buffer isn't an automatic fix for overlapping actions. Define the priority, expiry and cancellation rules. [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] cover this in more detail.
 
 You can give players decision time through an active pause, slow motion, turn boundaries, a tactical wheel or a protected location. For multiplayer, decide what happens to other players and simulation during those moments. A pause that works in single-player may not be viable in a shared competitive match.
 
@@ -67,7 +67,7 @@ A reinforcing feedback loop amplifies a change. A balancing loop counteracts it.
 
 Sometimes the conflict is intentional. A limited oxygen supply can make exploration a meaningful risk. If the reward is valuable enough and the player has a way to prepare, the two systems can reinforce each other. The issue is whether that trade-off creates the desired behavior.
 
-Use [[Feedback Loop for Creative Choices]] to examine the information and consequences the game gives the player. Test actual reward rates, not only what the design document says the player should do.
+Use [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]] to examine the information and consequences the game gives the player. Test actual reward rates, not only what the design document says the player should do.
 
 ## Four-step compatibility audit
 
@@ -137,7 +137,7 @@ The titles are reference points for design analysis, not proof each uses the exa
 | Soulslike and Metroidvania | Recovery costs make exploration tedious | Contextual checkpointing | *Hollow Knight*, *Blasphemous* |
 | Shooter and immersive sim | Kill rewards discourage other solutions | Unified progression | *Deus Ex: Human Revolution*, *Dishonored* |
 
-For each reference, trace a complete loop in the actual game. Record what the player knows, the action they take, resource changes, and what becomes possible next. Then build the smallest prototype that tests your proposed solution. [[The Genre Execution and Scoping Blueprint]] covers its production implications, and [[The Convention Subversion Framework]] covers changes to learned rules.
+For each reference, trace a complete loop in the actual game. Record what the player knows, the action they take, resource changes, and what becomes possible next. Then build the smallest prototype that tests your proposed solution. [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] covers its production implications, and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] covers changes to learned rules.
 
 ## Further reading
 

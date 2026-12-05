@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-player-fantasy-motivation-framework/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is a Crafting Play framework for connecting intended player experience to genre, mechanics and session design. Its categories, matrices and scorecards are local design tools, informed by research but not validated psychological measurements.
+> **Status: Under Review.** This is a Crafting Play framework for connecting intended player experience to genre, mechanics and session design. Its categories, matrices and scorecards are local design tools, informed by research but not validated psychological measurements.
 
-A player who wants to feel like a resourceful survivor might enjoy being underpowered, scraping together supplies and finding a way out of danger. A player who wants to feel like a legendary warrior might enjoy cutting through a room full of enemies. Both could be playing the same underlying combat system. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] develops how a fantasy becomes a set of authored and expressive opportunities during play.
+A player who wants to feel like a resourceful survivor might enjoy being underpowered, scraping together supplies and finding a way out of danger. A player who wants to feel like a legendary warrior might enjoy cutting through a room full of enemies. Both could be playing the same underlying combat system. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] develops how a fantasy becomes a set of authored and expressive opportunities during play. [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|Build design]] shows how a fantasy can become a specific play style with strengths and limitations. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat design fundamentals]] develops how a combat fantasy translates into specific player behavior.
 
 The player fantasy is the experience or role the player imagines inhabiting through play. It doesn't have to be a fictional character. Organizing a train network, solving a difficult puzzle or competing against skilled opponents can all be fantasies of capability, identity or achievement.
 
-This framework helps you identify that promise and examine whether the rules deliver it. Use [[Genre Dissection]] to identify the genre patterns and [[The Hybridization Collision Matrix]] to investigate conflicts between systems.
+This framework helps you identify that promise and examine whether the rules deliver it. Use [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] to identify the genre patterns and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate conflicts between systems.
 
 ## Genre as an emotional contract
 
@@ -24,7 +24,7 @@ The fantasy fulfillment gap is the difference between the promised experience an
 
 ## Motivation mapping: SDT and player clusters
 
-Self-Determination Theory (SDT) distinguishes three basic psychological needs. Ryan, Rigby and Przybylski's *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006) investigates their relationship with game experience. The [[PENS Model]] covers how these needs have been applied to games.
+Self-Determination Theory (SDT) distinguishes three basic psychological needs. Ryan, Rigby and Przybylski's *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006) investigates their relationship with game experience. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] covers how these needs have been applied to games.
 
 | Need | Meaning | Possible design support |
 |---|---|---|
@@ -49,7 +49,7 @@ The six categories below are Crafting Play's practical adaptations of the Quanti
 | Creativity and Autonomy | Expression, construction and experimentation | Build, customize, decorate in sandbox, colony and life sims |
 | Social and Co-operation | Cooperation, competition, connection and shared experiences | Assist, coordinate, trade and compete in multiplayer, party and team games |
 
-Players can enjoy several of these at once. Don't assume a high preference for one means they dislike another. Use [[Exploring and Identifying Player Motivations and Goals]], [[Understanding Player Archetypes for Tailored Gaming Experiences]] and [[Creating Detailed Personas]] to turn these hypotheses into research.
+Players can enjoy several of these at once. Don't assume a high preference for one means they dislike another. Use [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Exploring and Identifying Player Motivations and Goals]], [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Understanding Player Archetypes for Tailored Gaming Experiences]] and [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]] to turn these hypotheses into research.
 
 ### Motivation mapping matrix
 
@@ -95,7 +95,7 @@ Don't equate mastery with execution alone or power with effortless stat scaling.
 
 Tension cycles are a useful pacing tool. Build pressure, reach a moment of decision or danger, resolve it, then give the player room to process what happened. Catharsis here means a felt release of tension, not a guaranteed emotional effect. Some games use overlapping peaks or keep tension unresolved for a long time.
 
-[[Emotional Pacing - Crafting Dynamic Player Experiences]] discusses how to plan and test those transitions. Track what players actually experience rather than assigning a fixed emotional rhythm to a genre.
+[[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] discusses how to plan and test those transitions. Track what players actually experience rather than assigning a fixed emotional rhythm to a genre.
 
 ## Session ergonomics and cognitive pacing
 
@@ -116,7 +116,7 @@ Mobile and handheld players can play long sessions. PC and console players may h
 | Grand strategy | Many ongoing decisions | Pause, filters, alerts and planning tools | Save policies appropriate to simulation and multiplayer |
 | Precision action/Soulslike | Repeated execution can be tiring | Checkpoints, practice tools, safe hubs | Clear consequences of interruption |
 
-Flow theory describes states of absorption and includes a relationship between perceived challenge and skill. It doesn't establish that equal levels always cause flow or that all high-challenge situations cause anxiety. See [[PENS Model]] and the GameFlow paper by Penelope Sweetser and Peta Wyeth (2005) for game-specific discussion of challenge, skill, clear goals and feedback.
+Flow theory describes states of absorption and includes a relationship between perceived challenge and skill. It doesn't establish that equal levels always cause flow or that all high-challenge situations cause anxiety. See [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and the GameFlow paper by Penelope Sweetser and Peta Wyeth (2005) for game-specific discussion of challenge, skill, clear goals and feedback.
 
 Look for mental or physical fatigue during testing. Offer breaks, adjustable input demands, optional complexity, clear feedback or better save support where appropriate. Don't assume the reaction to repetitive tasks will be boredom or the reaction to a challenge will be stress.
 

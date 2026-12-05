@@ -4,13 +4,13 @@
 
 > **Status: Under Review.** This page combines research on agency in games with Crafting Play guidance for designing meaningful actions and choices.
 
-Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle. When a choice affects a story, [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] helps distinguish what the player controls from what the game promises will happen.
+Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle. When a choice affects a story, [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] helps distinguish what the player controls from what the game promises will happen. [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat loops]] considers meaningful action opportunities under time and resource pressure.
 
 Player agency concerns the player's ability to act with intent and make a meaningful difference within the game. It's broader than branching narrative. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] offers a way to trace actions into the activities and goals that make those actions meaningful. [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful decisions and trade-offs]] provides practical tests for whether alternatives matter. [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical paths and optional exploration]] considers how required progression and route choices affect what players can do.
 
 Janet H. Murray discusses agency as an experience of taking meaningful action and recognizing its results in *Hamlet on the Holodeck* (1997). Noah Wardrip-Fruin and colleagues' *Agency Reconsidered* (2009) describes agency as a relationship between the actions the player wants to take, the actions the game supports and the underlying computational model. Agency isn't simply the number of options provided.
 
-The [[PENS Model]] describes autonomy as a related but different idea: the experience of acting willingly. A game can offer many consequential choices that a player doesn't want to make, or a narrow set of actions that a player willingly embraces.
+The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] describes autonomy as a related but different idea: the experience of acting willingly. A game can offer many consequential choices that a player doesn't want to make, or a narrow set of actions that a player willingly embraces.
 
 ## Different ways players exercise agency
 
@@ -40,11 +40,11 @@ A choice needs a purpose within the experience. The player should have a reasona
 | Feedback | Can the player recognize how the game responded, immediately or when the consequence becomes relevant? |
 | Constraint | Does a restriction serve the intended experience, or does it undermine the player's ability to act with intent? |
 
-Feedback doesn't mean revealing every hidden result in advance. A mystery game needs uncertainty. Make the nature of the choice readable without removing the reason to be curious or concerned about it. See [[Clarity Model]] and [[Feedback Loop for Creative Choices]].
+Feedback doesn't mean revealing every hidden result in advance. A mystery game needs uncertainty. Make the nature of the choice readable without removing the reason to be curious or concerned about it. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]].
 
 ## A worked example: returning for a companion
 
-In the expedition from [[Emotional Journey Mapping]], the player discovers that a companion is missing. The player can search for them, leave to get help or escape alone.
+In the expedition from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]], the player discovers that a companion is missing. The player can search for them, leave to get help or escape alone.
 
 | Option | Trade-off | Design requirement |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ The options don't have to lead to three entirely different endings. They could a
 
 If the companion must disappear for the story to work, don't pretend the player can prevent it. Agency can be present in the response to an unavoidable event. If the game implies that a rescue is possible when all options actually lead to the same unacknowledged outcome, the problem may be misleading communication rather than the absence of a branch.
 
-See [[Narrative Branching]] for managing narrative structures and [[Forging Emotional Bonds - Player Empathy and Connection]] for establishing the relationship before the decision.
+See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] for managing narrative structures and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]] for establishing the relationship before the decision.
 
 ## Working with authored characters and constraints
 
@@ -100,7 +100,7 @@ If they expected to be able to help someone but couldn't, find out why that expe
 
 If players understand the choice and voluntarily accept the limitation, the constraint may be working as intended. If they feel a choice was pointless because the game never recognizes it, investigate the consequence and its feedback.
 
-Use [[Building and Maintaining Player Trust]] when a feature establishes promises about choices and consequences, and [[Defining Success Metrics]] when evaluating agency through research. A player isn't required to feel immersion, attachment or satisfaction simply because the game provided a decision.
+Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] when a feature establishes promises about choices and consequences, and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] when evaluating agency through research. A player isn't required to feel immersion, attachment or satisfaction simply because the game provided a decision.
 
 ## Further reading
 

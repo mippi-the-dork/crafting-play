@@ -20,7 +20,7 @@ Start with the skill or knowledge the learner should gain. Define what they shou
 | Transfer | Can the learner apply the idea to a different problem? |
 | Accessibility | Can learners with different needs participate? |
 
-Test with the intended age group and a subject expert. Compare starting knowledge, performance during play and an appropriate follow-up task. Time played, score and enjoyment do not establish learning by themselves. See [[Defining Success Metrics]] and [[Genre Glossary]]. Mimi Ito's *Engineering Play* (2009) provides historical context for educational games and their place in everyday life.
+Test with the intended age group and a subject expert. Compare starting knowledge, performance during play and an appropriate follow-up task. Time played, score and enjoyment do not establish learning by themselves. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]]. Mimi Ito's *Engineering Play* (2009) provides historical context for educational games and their place in everyday life.
 
 **Games and related examples to study**
 
@@ -104,7 +104,7 @@ Distinguish primary sources, interpretations and invented content. A historical 
 
 Puzzle-based learning ties solving a problem to practising a concept. A successful answer should demonstrate something about the target skill, even if the activity is playful.
 
-Identify what learners need to infer and allow them to experiment with it. A puzzle can teach a rule within the game yet fail to teach the intended external concept. Provide a bridge to a new context, such as changing the numbers, representation or scenario. See [[Puzzle]].
+Identify what learners need to infer and allow them to experiment with it. A puzzle can teach a rule within the game yet fail to teach the intended external concept. Provide a bridge to a new context, such as changing the numbers, representation or scenario. See [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]].
 
 **Games and related examples to study**
 
@@ -132,7 +132,7 @@ Keep interaction tied to the story's meaning when comprehension is the goal. Too
 
 Educational simulations allow learners to practise decisions within a modeled system. Fidelity should match the skill being taught and the consequences of mistakes.
 
-Define the real procedure or concept, consult experts and specify which parts are simplified. Give learners a safe space to experiment, then teach how simulated outcomes differ from real ones. Assess performance with a suitable external task. A simulator is not automatically a substitute for professional instruction. See [[Simulation]].
+Define the real procedure or concept, consult experts and specify which parts are simplified. Give learners a safe space to experiment, then teach how simulated outcomes differ from real ones. Assess performance with a suitable external task. A simulator is not automatically a substitute for professional instruction. See [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]].
 
 **Games and related examples to study**
 

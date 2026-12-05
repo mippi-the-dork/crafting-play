@@ -4,11 +4,11 @@
 
 # Role-playing
 
-**Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
-Role-playing games (RPGs) let players inhabit and develop characters whose abilities, choices or relationships affect what happens. Character statistics, equipment, narrative decisions and party composition are common ways of supporting that experience. Not every RPG has branching dialogue, combat or a level system. [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and reactive narratives]] addresses the content and state costs of supporting different character choices.
+Role-playing games (RPGs) let players inhabit and develop characters whose abilities, choices or relationships affect what happens. Character statistics, equipment, narrative decisions and party composition are common ways of supporting that experience. Not every RPG has branching dialogue, combat or a level system. [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and reactive narratives]] addresses the content and state costs of supporting different character choices. [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|Character builds]] explores how equipment and abilities can support different roles without turning every choice into a raw stat ranking. [[Game Design/Combat Design/Weapons and Ability Design\|Weapons and abilities]] explores the action roles behind equipment and build decisions.
 
-Character progression is more interesting when it changes the decisions a player can make. A skill that opens a new path or changes how combat works can give a build its own identity. A series of upgrades that only increases damage can still support a power fantasy, but the encounters need to change alongside it. See [[Progression Transparency]].
+Character progression is more interesting when it changes the decisions a player can make. A skill that opens a new path or changes how combat works can give a build its own identity. A series of upgrades that only increases damage can still support a power fantasy, but the encounters need to change alongside it. See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 Plan the relationship between character power and player skill. A statistical check can reward preparation, while an execution challenge rewards timing and positioning. If both matter, test which one dominates. Define what a player can reasonably accomplish with an unconventional build and what happens when they invest badly. Avoid offering choices that look different but lead to the same result without a reason. Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|the Player Fantasy Motivation Framework]] to decide whether a build should primarily support mastery of the controls, mastery of the character system, expression, or some combination.
 
@@ -26,7 +26,7 @@ Narrative choices and systemic interactions add state that must persist through 
 
 Try building one obstacle with a combat route, skill-based route and resource-based route. Give three characters different strengths and run each through the obstacle. Then try a character whose build uses none of the obvious answers. Test whether the game offers a weaker solution, a new objective or a clear explanation of why the character needs to prepare.
 
-Read [[Genre Glossary]] for related progression structures and [[The Hybridization Collision Matrix]] for evaluating their interaction with real-time combat, tactical play and narrative.
+Read [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for related progression structures and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for evaluating their interaction with real-time combat, tactical play and narrative.
 
 **Games to study**
 
@@ -42,7 +42,7 @@ Western RPG is a historical and stylistic label, not a rule about where a game m
 
 Decide what character choices actually affect. A speech skill might offer a new dialogue route, reduce the cost of an encounter or expose information, rather than simply produce a larger number. Don't assume every available route needs equal content. Build a quest state model that tracks what happened and what the relevant characters know.
 
-Test conflicting quests, unusual character builds and player actions that happen in an unexpected order. Branching at every opportunity creates a considerable writing and QA burden. See [[Narrative Branching]].
+Test conflicting quests, unusual character builds and player actions that happen in an unexpected order. Branching at every opportunity creates a considerable writing and QA burden. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 **Games to study**
 
@@ -74,7 +74,7 @@ Action RPGs combine character development with direct, usually real-time combat.
 
 Define what a build changes about combat. Faster attacks, reach, status effects and resource use create different decisions. Higher damage alone may make the same decision easier. Test a low-power but skilled player and a high-power but inexperienced one. Decide how much each can overcome through execution or preparation.
 
-Animation commitment, avoiding damage, hit reactions and equipment feedback need to agree with character statistics. Coordinate attack data with combat animation and enemy design. See [[Fighting#Weapon-based Fighting\|weapon-based combat]].
+Animation commitment, avoiding damage, hit reactions and equipment feedback need to agree with character statistics. Coordinate attack data with combat animation and enemy design. See [[Game Design/Genre Dissection/Game Genres/Fighting#Weapon-based Fighting\|weapon-based combat]].
 
 **Games to study**
 
@@ -104,7 +104,7 @@ When creating additional floors, vary the problems players solve rather than onl
 
 Tactical RPGs combine character development with positional combat and carefully planned actions. Grids, turns, terrain, movement ranges and party roles are common, but some use continuous spaces or different time systems.
 
-Establish movement, attack and ability rules before balancing the roster. Position should create trade-offs: safety, access to a target, support range and vulnerability. Preview outcomes where useful, while leaving uncertainty that genuinely serves the game. [[Strategy#Turn-Based Strategy\|Turn-based strategy]] offers useful comparisons for clarity and action economy.
+Establish movement, attack and ability rules before balancing the roster. Position should create trade-offs: safety, access to a target, support range and vulnerability. Preview outcomes where useful, while leaving uncertainty that genuinely serves the game. [[Game Design/Genre Dissection/Game Genres/Strategy#Turn-Based Strategy\|Turn-based strategy]] offers useful comparisons for clarity and action economy.
 
 Persistent character growth can make early mistakes compound. Test underleveled parties, neglected units and recruitment or recovery options. Consider how permanent loss, resets and difficulty settings affect attachment to characters.
 

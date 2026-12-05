@@ -1,0 +1,69 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/economy-modeling-and-simulation/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to building repeatable spreadsheet and simulation models before implementing a full game.
+
+If a designer changes the starting income in a spreadsheet and the later resource totals don't update, the spreadsheet isn't a model. It's a record of one example.
+
+A model represents selected rules and assumptions so we can inspect their effects. A simulation applies those rules repeatedly, often across different starting states, decisions or random outcomes. Neither knows what a real player wants unless the model includes a behavior assumption.
+
+## Start with one row per step
+
+The [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] prototype has eight rounds. Every round starts with income, then one action. The ledger can be built in a spreadsheet without macros.
+
+| Column | Meaning |
+|---|---|
+| A | Round number |
+| B | Starting scrap |
+| C | Starting credits |
+| D | Starting kits |
+| E | Extractor installed at start (0 or 1) |
+| F | Scrap income |
+| G | Available scrap |
+| H | Selected action (W, D, C, S or I) |
+| I | Valid action? |
+| J | Ending scrap |
+| K | Ending credits |
+| L | Ending kits |
+| M | Extractor installed at end |
+
+Enter 0 in B2:E2, 1 in A2 and put the base yield (3) and bonus yield (2) in P1 and P2. Use a separate parameter block for costs and rewards if you want to tune those too. In this minimal sheet they're embedded in the formulas.
+
+```text
+F2 = $P$1 + $P$2*E2
+G2 = B2+F2
+I2 = OR(H2="W",AND(H2="D",G2>=3),
+        AND(H2="C",G2>=4),AND(H2="S",D2>=1),
+        AND(H2="I",G2>=4,C2>=4,E2=0))
+J2 = IF(I2,G2-IF(H2="D",3,IF(OR(H2="C",H2="I"),4,0)),NA())
+K2 = IF(I2,C2+IF(H2="D",4,IF(H2="S",7,IF(H2="I",-4,0))),NA())
+L2 = IF(I2,D2+IF(H2="C",1,IF(H2="S",-1,0)),NA())
+M2 = IF(I2,IF(H2="I",1,E2),NA())
+```
+
+In row 3, use A2+1 in A3, J2 in B3, K2 in C3, L2 in D3 and M2 in E3, all as formulas. Copy F2:G2 and I2:M2 down through row 9, leaving the action column editable. Copy the row-3 formulas through row 9. Choose an action in H for every round.
+
+The formulas shown contain line breaks for readability. Enter each as one formula, starting at the equals sign after the column label. Some spreadsheet locales use different argument separators.
+
+An invalid row displays an error in the ending state rather than carrying a made-up value forward. Correct the action in that row without advancing the round. This matches the prototype's rejection rule. Do not treat an error as zero. The final condition is K9 at least 16 and L9 at least 1 with all eight action rows valid.
+
+## Compare behaviors
+
+Build separate copies of the ledger for an immediate spender, a saver and someone who invests early. Keep parameter values shared. Compare end balances, the earliest time a purchase becomes available and actions rejected for lack of resources.
+
+For a small deterministic model, enumerate all valid actions from each state. Store both the set of distinct end states and the count of distinct action histories. Many histories can converge on the same state. A count of winning histories is not a probability of a human winning.
+
+For a random model, identify the distribution, sampling method and seed if reproducibility matters. Compare many runs and inspect tails as well as averages. An expected outcome doesn't guarantee that specific players can progress.
+
+## Test the model before trusting it
+
+Check conservation, invalid actions, boundary values and a few manually calculated rows. Change a single parameter and confirm the dependency updates. Compare simulated results against implementation logs once a prototype exists.
+
+Then ask whether the model captures the decisions that matter. Players may prefer a visually satisfying action over an efficient strategy, or misunderstand the cost entirely. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting]] investigates behavior the model cannot establish by itself.
+
+## Further reading
+
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Joris Dormans, *Integrating Emergence and Progression* (2011).

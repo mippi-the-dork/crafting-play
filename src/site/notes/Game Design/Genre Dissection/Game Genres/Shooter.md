@@ -4,13 +4,13 @@
 
 # Shooter
 
-**Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
-Shooters make aiming, firing and positioning central to how the player resolves challenges. Some demand fast execution, others reward patience, teamwork or resource management. A gun doesn't make a game a shooter by itself. Look at what the player spends their time doing and what they need to learn. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] examines how threat placement and geometry support those activities.
+Shooters make aiming, firing and positioning central to how the player resolves challenges. Some demand fast execution, others reward patience, teamwork or resource management. A gun doesn't make a game a shooter by itself. Look at what the player spends their time doing and what they need to learn. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] examines how threat placement and geometry support those activities. [[Game Design/Combat Design/Ranged Combat Design\|Ranged combat design]] develops how distance, aiming, travel and geometry affect fictional actions.
 
 A weapon is a collection of decisions: effective range, damage, fire rate, recoil, spread, reload time, ammunition, movement during use and the feedback that communicates a hit. Prototype a useful contrast between two weapons before building a roster. A shotgun and rifle that perform identically at every range give the player little reason to switch.
 
-Tune weapons against real encounters. Enemy movement, exposure time, level geometry, aim assistance, damage rules and player health change the value of the same shot. Give players readable confirmation of hits, misses and threats through [[Mastering Clear Action Feedback]]. In multiplayer, work with engineering on latency, hit validation and replication. Don't use network assumptions as a substitute for testing. The [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]] connects positioning and objective rules to decisions that depend on other players.
+Tune weapons against real encounters. Enemy movement, exposure time, level geometry, aim assistance, damage rules and player health change the value of the same shot. Give players readable confirmation of hits, misses and threats through [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]]. In multiplayer, work with engineering on latency, hit validation and replication. Don't use network assumptions as a substitute for testing. The [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]] connects positioning and objective rules to decisions that depend on other players.
 
 ### Prototype the weapon and encounter together
 
@@ -24,7 +24,7 @@ Tune weapons against real encounters. Enemy movement, exposure time, level geome
 
 Start with two weapons, a near target, a distant moving target and one obstacle. Repeat the encounter with varied health and ammunition. Try different inputs and accessibility settings. Record which weapons get used, not just average damage output. If one weapon is always the best answer, first work out whether the problem is the weapon or the encounter.
 
-See [[Genre Glossary]] for related camera, combat and match structures. The [[The Genre Execution and Scoping Blueprint\|scoping blueprint]] can help identify which of these systems the first playable build actually needs.
+See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for related camera, combat and match structures. The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|scoping blueprint]] can help identify which of these systems the first playable build actually needs.
 
 **Games to study**
 
@@ -104,7 +104,7 @@ Hero shooters give characters distinctive abilities and often team roles alongsi
 
 Build abilities around decisions the roster actually needs. Define each hero's effective range, role, counters, cooldowns and resource dependencies. Test compositions and interactions, not just isolated characters. An ability that seems harmless in a duel may become oppressive when combined with another team's crowd control.
 
-Clear silhouettes, effects and audio matter when several heroes use abilities at once. [[Clarity Model]] offers a way to examine communication under that kind of pressure. Set sustainable animation, voice, effects and balance budgets.
+Clear silhouettes, effects and audio matter when several heroes use abilities at once. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] offers a way to examine communication under that kind of pressure. Set sustainable animation, voice, effects and balance budgets.
 
 **Games to study**
 
@@ -232,7 +232,7 @@ Extraction shooters make entering an area, acquiring resources and escaping with
 
 The extraction decision needs a reason to exist. If leaving early is always optimal, there is little incentive to explore. If escape is trivially camped, the final decision may feel predetermined. Use route alternatives, objectives, threat information and a meaningful trade between gained rewards and continued risk.
 
-Persistent inventories connect matches to a larger economy. Test starting players, wealthy players, loss streaks, disconnects and team exploitation. Make clear what is at stake before a player enters a raid. See [[The Player Fantasy Motivation Framework]] and [[Adventure#Survival\|survival design]].
+Persistent inventories connect matches to a larger economy. Test starting players, wealthy players, loss streaks, disconnects and team exploitation. Make clear what is at stake before a player enters a raid. See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|survival design]].
 
 **Games to study**
 

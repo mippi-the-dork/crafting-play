@@ -6,7 +6,7 @@
 
 > **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
-Gambling involves staking something of value on an uncertain outcome. Simulated gambling, random rewards and chance-based games may share presentation or mechanics without necessarily being real-money gambling. This distinction matters both to design and to player protection. Legal classification depends on jurisdiction and specific features, not on a genre label.
+Gambling involves staking something of value on an uncertain outcome. Simulated gambling, random rewards and chance-based games may share presentation or mechanics without necessarily being real-money gambling. This distinction matters both to design and to player protection. Legal classification depends on jurisdiction and specific features, not on a genre label. For the separate question of real-money purchases, [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|responsible monetization]] discusses clear consent and the risks of paid random outcomes.
 
 This page examines these mechanics as game design references, not ways to gamble, encourage spending or improve gambling returns. Randomness can support variety and interesting decisions without requiring purchases or real stakes. A well-designed fictional game can make uncertainty understandable without using pressure, misleading near-misses or hidden costs. For a design ethics perspective on reward pressure and player autonomy, see the [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]].
 
@@ -20,7 +20,7 @@ This page examines these mechanics as game design references, not ways to gamble
 | Exit | Can the player stop without pressure or punishment? |
 | Audience | Are age, accessibility, protection and appropriate disclosures considered? |
 
-Build a prototype using fictional, non-purchasable points with no cash-out or real-world prize value. Let players inspect the rules, leave freely and understand every result. Real-money products require specialist compliance and safeguarding review. The US Federal Trade Commission's *Video Game Loot Box Workshop Staff Perspective* (2020) discusses concerns about spending pressure and unclear costs. See [[Game Theory]] and [[Genre Glossary]].
+Build a prototype using fictional, non-purchasable points with no cash-out or real-world prize value. Let players inspect the rules, leave freely and understand every result. Real-money products require specialist compliance and safeguarding review. The US Federal Trade Commission's *Video Game Loot Box Workshop Staff Perspective* (2020) discusses concerns about spending pressure and unclear costs. See [[Game Design/Theory/Game Theory\|Game Theory]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 
@@ -104,7 +104,7 @@ Define what the stake represents and make gains and losses understandable before
 
 Card games with gambling elements use random card distribution and, in some cases, wagering structures. Card games can also be competitive or strategic without financial stakes.
 
-Explain the card rules, turn sequence and information available to each participant. Distinguish a random draw from an action that changes the possible result. For a fictional game, keep stakes non-purchasable and avoid suggesting that success translates to real-money outcomes. See [[Party - Board Games#Card Games]].
+Explain the card rules, turn sequence and information available to each participant. Distinguish a random draw from an action that changes the possible result. For a fictional game, keep stakes non-purchasable and avoid suggesting that success translates to real-money outcomes. See [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Card Games\|Card Games]].
 
 **Games and related examples to study**
 

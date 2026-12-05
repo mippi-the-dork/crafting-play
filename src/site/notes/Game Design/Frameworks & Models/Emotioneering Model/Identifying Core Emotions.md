@@ -8,7 +8,7 @@ A core emotion is a feeling you want players to experience repeatedly or at part
 
 Start with what the player does, what they know, and what's at stake. If you're building a survival horror game, you might want to create dread during exploration, fear when enemies appear and relief when the player reaches a safe room. Each of those objectives has implications for the encounter, the player's abilities and the way the environment communicates danger. For a mechanic-based vocabulary of possible responses, compare the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]]. Neither a list of terms nor a planned feeling establishes how a real player responds.
 
-The distinction between [[Primary and Secondary Emotions\|primary and secondary emotions]] can help you choose the level of specificity you need. For example, fear might be a broad emotional target, while dread or regret describes a more particular experience. Don't assume that these terms form a fixed scientific hierarchy.
+The distinction between [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|primary and secondary emotions]] can help you choose the level of specificity you need. For example, fear might be a broad emotional target, while dread or regret describes a more particular experience. Don't assume that these terms form a fixed scientific hierarchy.
 
 ## Choosing emotional objectives
 
@@ -21,25 +21,25 @@ The distinction between [[Primary and Secondary Emotions\|primary and secondary 
 | What failure would undermine the objective? | Unreadable attacks or repeated unavoidable damage make navigation feel unfair instead of tense. |
 | How will we test it? | Watch players move through a short route and ask about their expectations, decisions and emotional reactions. |
 
-For more on player perspective, story context, culture, genre and changing objectives, see [[Considerations in Identifying Core Emotions]].
+For more on player perspective, story context, culture, genre and changing objectives, see [[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions\|Considerations in Identifying Core Emotions]].
 
 ## Putting the emotion into the game
 
-### [[Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]
+### [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]
 
 If the game is about vulnerability, check whether the mechanics actually leave the player vulnerable. Someone who can fight indefinitely without meaningful danger may stop being afraid regardless of the setting. #Amnesia: The Dark Descent uses limited ways of dealing with threats, exploration and hiding to create opportunities for tension.
 
 Pick an encounter and identify where the player can change the situation. How does the emotional experience change when the player makes a different decision? What happens if they find a reliable tactic you didn't expect? Emotional design needs to account for the interactive nature of games.
 
-### [[Visual and Audio Representation in Emotional Design\|Visual and Audio Representation]]
+### [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design\|Visual and Audio Representation]]
 
 Art and audio can help players understand a situation and shape its tone. A warning sound may tell a player a threat exists before they've seen it. Lighting, silhouette, spatial composition and animation can help direct attention toward what's important.
 
 #Hellblade: Senua's Sacrifice uses presentation and audio as part of Senua's subjective experience. Analyze how presentation interacts with play, without assuming that the experience represents everyone's response to the same cues.
 
-Talk with art and audio early. Define what needs to communicate the threat, what should remain uncertain and what the player needs to perceive in order to act. The [[Clarity Model]] is helpful when differentiating readable information from intentionally hidden information.
+Talk with art and audio early. Define what needs to communicate the threat, what should remain uncertain and what the player needs to perceive in order to act. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is helpful when differentiating readable information from intentionally hidden information.
 
-### [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements]]
+### [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements]]
 
 Character behavior, narrative, level design, systems and presentation should support the emotional purpose of the moment. They don't have to agree at all times. Contrast can be deliberate.
 

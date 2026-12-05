@@ -28,7 +28,7 @@ Meaning depends on the game. A red light might indicate a threat in a sci-fi sta
 | Material and wear | Show evidence of use, neglect, conflict or a change over time. |
 | Animation and silhouette | Communicate intent, vulnerability, physical weight or an upcoming action. |
 
-See [[Creating and Maintaining Consistent Visual Language]] for the communication side of this work.
+See [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] for the communication side of this work.
 
 ### Lighting and shadows
 
@@ -61,11 +61,11 @@ Voice acting, timing, pauses and delivery can make the same line carry different
 
 Give the dialogue system room to handle interruptions, repetition and changing priorities. If an enemy attacks while a character is explaining an important part of the story, make sure both immediate danger and the relevant conversation are accounted for.
 
-See [[Forging Emotional Bonds - Player Empathy and Connection]].
+See [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]].
 
 ## Designing signals together
 
-Consider the station encounter from [[Integration with Gameplay - Enhancing Emotional Engagement]]. The player restores power, and a creature responds to the sound.
+Consider the station encounter from [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay - Enhancing Emotional Engagement]]. The player restores power, and a creature responds to the sound.
 
 | Game state | Player needs to know | Possible visual and audio treatment |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ Consider the station encounter from [[Integration with Gameplay - Enhancing Emot
 
 Agree on which signals are informational and which are atmospheric. When a signal matters to a decision, account for players who can't hear it, distinguish its colors or perceive it clearly in a busy scene. Depending on the game, use a compatible alternative such as a distinct shape, readable animation, captions, directional indicators or optional haptics. Avoid using color or sound alone when another channel can communicate the same essential meaning.
 
-The [[Clarity Model]] offers a way to establish a consistent signal language across systems. Accessibility options can change how a signal is presented without requiring the player to interpret an entirely different game state.
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] offers a way to establish a consistent signal language across systems. Accessibility options can change how a signal is presented without requiring the player to interpret an entirely different game state.
 
 ## Examples from games
 

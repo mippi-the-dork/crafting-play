@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This case study uses Call of Duty: Modern Warfare III (2023) multiplayer as its main reference. Other titles, modes and patches can change the rules.
 
-Call of Duty is a useful study of how information, positioning and reward structures affect competitive play. The question isn't whether its developers explicitly used game theory. It's whether a designer can use [[Game Theory]] to examine the strategic consequences of the game's rules. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|Fortnite case study]] examines related positioning decisions under a shrinking play area, rather than a fixed team objective.
+Call of Duty is a useful study of how information, positioning and reward structures affect competitive play. The question isn't whether its developers explicitly used game theory. It's whether a designer can use [[Game Design/Theory/Game Theory\|Game Theory]] to examine the strategic consequences of the game's rules. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|Fortnite case study]] examines related positioning decisions under a shrinking play area, rather than a fixed team objective.
 
 ## Game Overview: The Structural Arena
 
@@ -32,7 +32,7 @@ Respawn rules can change available routes and the pressure on a position. Player
 
 ### 6. Information Asymmetry and Fog of War Mechanics
 
-A player rarely knows every opponent's position. Sound, sightlines, minimap rules, equipment and recon effects can reveal some of that information. Suppressors and firing indicators behave differently across franchise entries. Specify which rules are active before analyzing a stealth or information advantage. See [[Shooter#Tactical Shooter\|tactical shooters]].
+A player rarely knows every opponent's position. Sound, sightlines, minimap rules, equipment and recon effects can reveal some of that information. Suppressors and firing indicators behave differently across franchise entries. Specify which rules are active before analyzing a stealth or information advantage. See [[Game Design/Genre Dissection/Game Genres/Shooter#Tactical Shooter\|tactical shooters]].
 
 # Game Theory Analysis (Nash Equilibrium and Dynamic Equilibria)
 
@@ -40,7 +40,7 @@ A player rarely knows every opponent's position. Sound, sightlines, minimap rule
 
 ### Nash Equilibrium in #Call_of_Duty
 
-A [[Nash Equilibrium\|Nash equilibrium]] describes mutual best responses under a particular payoff model. Common tactics, frequent weapon choices or rapidly changing strategies aren't proof of equilibrium.
+A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses under a particular payoff model. Common tactics, frequent weapon choices or rapidly changing strategies aren't proof of equilibrium.
 
 #### 1. Aggressive / Rushing Strategy Equilibrium
 
@@ -77,7 +77,7 @@ A player covering an approach can help someone else score on the objective. Comm
 
 #### 2. Non-Cooperative / Individualist Play
 
-A player may value personal statistics differently from team results. The formal meaning of [[Cooperative vs. Non-Cooperative Games\|non-cooperative]] concerns whether binding agreements are modeled, not whether a player behaves selfishly.
+A player may value personal statistics differently from team results. The formal meaning of [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|non-cooperative]] concerns whether binding agreements are modeled, not whether a player behaves selfishly.
 
 # Repeated Game Strategies, Risk/Reward, and Decision Trees
 
@@ -89,7 +89,7 @@ Repeated engagements reveal opponent tendencies and allow players to learn route
 
 #### 2. Reputation and Lobby Dynamics
 
-Players who repeatedly encounter the same group can form expectations about coordination and reliability. Matchmaking, party formation and changing opponents limit what reputation information carries between matches. See [[Repeated Games and Strategies]].
+Players who repeatedly encounter the same group can form expectations about coordination and reliability. Matchmaking, party formation and changing opponents limit what reputation information carries between matches. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]].
 
 ### Risk and Reward in #Call_of_Duty
 
@@ -119,7 +119,7 @@ A player may take a fight to protect an objective, or pursue an elimination that
 
 ### Ensuring Fair Play and Competitiveness
 
-Balance changes require mode-specific evidence. Measure performance by map, loadout, input, skill and party composition instead of interpreting all statistics as weapon balance. Engineering should own network implementation and anti-cheat, while design defines expected outcomes, fairness and abuse cases. See [[Cheating & How Game Design Can Help Prevent It]].
+Balance changes require mode-specific evidence. Measure performance by map, loadout, input, skill and party composition instead of interpreting all statistics as weapon balance. Engineering should own network implementation and anti-cheat, while design defines expected outcomes, fairness and abuse cases. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]].
 
 ### Influence of Player Behavior and Psychology
 
@@ -127,11 +127,11 @@ A player may take more risks after falling behind or avoid a risky fight near a 
 
 ### Emotional Cascades and Meta-Stability (The Macro-Loop)
 
-Success can generate resources or position that make later success easier. Losses can change confidence, morale or willingness to cooperate. Distinguish a mechanical feedback loop from a hypothesis about emotion. A feedback loop does not establish an equilibrium. See [[Emotioneering Model]] and [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
+Success can generate resources or position that make later success easier. Losses can change confidence, morale or willingness to cooperate. Distinguish a mechanical feedback loop from a hypothesis about emotion. A feedback loop does not establish an equilibrium. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
 
 ### Player Engagement Through Interactive Design
 
-Give combatants ways to understand why a position matters and what they can do next. Spawn, camera, threat cues, objective indicators and equipment feedback combine into a readable play experience. See [[Mastering Clear Action Feedback]].
+Give combatants ways to understand why a position matters and what they can do next. Spawn, camera, threat cues, objective indicators and equipment feedback combine into a readable play experience. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
 
 ### Feedback Mechanisms and Learning
 
@@ -149,7 +149,7 @@ Match summaries and observable local feedback should help players distinguish po
 | Incentives | Does rewarding personal performance undermine team goals? |
 | Recovery | Can the losing side create a valuable opportunity without relying entirely on randomness? |
 
-Greybox a small map with two approaches, one objective and a limited utility resource. Test a rush and a hold against each other, then alter travel time or resource availability. Record objective contribution separately from eliminations. Reference [[Shooter]], [[Clarity Model]] and [[The Hybridization Collision Matrix]] when comparing competing incentives.
+Greybox a small map with two approaches, one objective and a limited utility resource. Test a rush and a hold against each other, then alter travel time or resource availability. Record objective contribution separately from eliminations. Reference [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] when comparing competing incentives.
 
 ### References
 

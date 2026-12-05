@@ -22,7 +22,7 @@ These terms describe different design concerns.
 
 Theme isn't another word for plot. A story about restoring power may explore trust or responsibility, depending on the circumstances, the characters and the decisions the player makes.
 
-See [[Genre-specific Emotions]] for the difference between genre conventions and emotional goals, and [[Defining Emotional Objectives in Game Design]] for making an intended feeling specific enough to test.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]] for the difference between genre conventions and emotional goals, and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]] for making an intended feeling specific enough to test.
 
 ## Articulating the theme
 
@@ -38,7 +38,7 @@ Write a question or a short statement that describes what the game explores. "Su
 
 This can give the team a shared direction without requiring every feature to explore the same question. A traversal mechanic might simply need to work reliably. If it does interact with the theme, make sure the relationship is intentional.
 
-The [[Elemental Tetrad Model]] can help look across mechanics, story, aesthetics and technology. [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] is useful when evaluating whether their implementation works together.
+The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] can help look across mechanics, story, aesthetics and technology. [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] is useful when evaluating whether their implementation works together.
 
 ## Theme and tone can change
 
@@ -62,7 +62,7 @@ A survival horror game gives players certain expectations about threats, resourc
 
 You can use a familiar convention to develop an unfamiliar idea. A tactical game might ask players to consider the consequences of their orders rather than treating victory as the only measure of success. An adventure game might explore responsibility through a character who depends on the player's discoveries.
 
-If the design deliberately breaks a convention, consider what expectation the player needs to bring to the moment and what new understanding replaces it. See [[The Convention Subversion Framework]] and [[Navigating Genre Conventions]].
+If the design deliberately breaks a convention, consider what expectation the player needs to bring to the moment and what new understanding replaces it. See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] and [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]].
 
 ## Reviewing theme in production
 
@@ -70,4 +70,4 @@ Agree on the main ideas in an early design workshop, then examine a representati
 
 Ask what the player is repeatedly encouraged to do. Compare that with the ideas the game explores. Check which consequences are visible and which require an explanation. When players interpret the situation differently from the team, establish whether the interpretation is supported by the game or caused by missing information.
 
-See [[Feedback Loop for Creative Choices]] for making consequences readable and [[Defining Success Metrics]] for recording the team's findings. The objective is to understand whether the playable experience supports the intended theme, not to test whether every player gives the team an approved interpretation.
+See [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]] for making consequences readable and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for recording the team's findings. The objective is to understand whether the playable experience supports the intended theme, not to test whether every player gives the team an approved interpretation.

@@ -12,7 +12,7 @@ What characters do in play matters at least as much as what they say. If a relat
 
 Empathy can involve understanding someone else's perspective or sharing something of what they feel. Attachment describes a bond with someone or something. Identification is the experience of relating to a character or taking on a role. These can overlap, but a player doesn't have to identify with a character to care about them, agree with them or enjoy spending time with them.
 
-Don't confuse player empathy with the designer's empathy for the player. The latter involves understanding the needs and circumstances of your audience. See [[Creating Detailed Personas]]. This page is about the relationships and situations players experience within the game.
+Don't confuse player empathy with the designer's empathy for the player. The latter involves understanding the needs and circumstances of your audience. See [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]]. This page is about the relationships and situations players experience within the game.
 
 David E. Freeman's *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004) discusses techniques for giving characters depth, developing relationships and deepening role identification. The following practices apply those broad concerns to gameplay and production.
 
@@ -40,7 +40,7 @@ An emotional decision works when the player has a reason to care about competing
 
 #Telltales_The_Walking_Dead presents interpersonal conflicts and choices under pressure. It's useful to study the context available at the moment of decision, the later acknowledgment of the choice, and the difference between apparent agency and actual consequences.
 
-Meaningful choice doesn't require complete control over the story. A game can present an unavoidable loss and still let players decide how to respond. Be honest about what the game allows the player to affect. See [[Prioritizing Player Agency]] and [[Narrative Branching]].
+Meaningful choice doesn't require complete control over the story. A game can present an unavoidable loss and still let players decide how to respond. Be honest about what the game allows the player to affect. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 ### Example: building a companion relationship
 
@@ -64,7 +64,7 @@ These examples describe design opportunities, not verified player reactions.
 - #Red_Dead_Redemption_2 (Rockstar Games) gives players opportunities to spend time with Arthur Morgan's companions through camp activities, conversations and missions.
 - #Journey (thatgamecompany) allows two travelers to share movement and communicate through simple non-verbal signals. Cooperation and shared travel can create a connection without conventional dialogue.
 
-Relatedness in the [[PENS Model]] is another useful lens for felt connection. It isn't the same as attachment to a fictional character, and a particular companion system doesn't guarantee that a player will experience relatedness.
+Relatedness in the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] is another useful lens for felt connection. It isn't the same as attachment to a fictional character, and a particular companion system doesn't guarantee that a player will experience relatedness.
 
 ## Production considerations
 
@@ -87,7 +87,7 @@ Don't measure attachment by how many times someone chooses to rescue a companion
 
 Ask what the player understood about the character, what mattered about the decision and whether they noticed how the character responded. If they felt a different kind of connection than the team expected, investigate why.
 
-See [[Defining Success Metrics]] for evidence collection and [[Emotional Journey Mapping]] for identifying which earlier interactions make later moments meaningful.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for evidence collection and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for identifying which earlier interactions make later moments meaningful.
 
 ## Further reading
 

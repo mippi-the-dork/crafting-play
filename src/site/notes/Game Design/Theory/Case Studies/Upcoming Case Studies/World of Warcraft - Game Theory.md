@@ -8,7 +8,7 @@
 
 World of Warcraft (Blizzard Entertainment, 2004) combines character development with a persistent multiplayer service. Players can participate in individual activities, coordinated group encounters, competitive modes, social communities and trade. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory\|League of Legends case study]] looks at the same broad question of team and individual incentives in a bounded competitive match instead.
 
-Blizzard's official *New Players Starter Guide: Welcome to World of Warcraft* provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Massively Multiplayer Online#MMORPG]].
+Blizzard's official *New Players Starter Guide: Welcome to World of Warcraft* provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]].
 
 ## Where game theory applies
 
@@ -33,7 +33,7 @@ This exposes a mismatch between the modeled requirement for two contributions an
 
 Professions, resource acquisition and trade can allow players to specialize and exchange goods. A buyer and seller may both value an exchange, so it needn't be zero-sum. The Auction House is a particular exchange mechanism, not proof of market equilibrium.
 
-Repeated interactions can build expectations and confidence, but guild membership does not guarantee cooperation. Reward distribution, attendance and conflict resolution can affect who wants to participate. See [[Repeated Games and Strategies]] and [[Minecraft - Game Theory]] for a different persistent multiplayer example.
+Repeated interactions can build expectations and confidence, but guild membership does not guarantee cooperation. Reward distribution, attendance and conflict resolution can affect who wants to participate. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] and [[Game Design/Theory/Case Studies/Minecraft - Game Theory\|Minecraft - Game Theory]] for a different persistent multiplayer example.
 
 ## Design exercise
 
@@ -46,7 +46,7 @@ Prototype a short group encounter with two different roles, a shared threat and 
 | Can newcomers contribute? | Participation and success by experience |
 | Is recovery possible? | Response after a missed mechanic or absent teammate |
 
-See [[Cooperative vs. Non-Cooperative Games]], [[Clarity Model]] and [[Defining Success Metrics]]. Group formation, moderation and accessible communication deserve attention alongside encounter balance.
+See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]]. Group formation, moderation and accessible communication deserve attention alongside encounter balance.
 
 ### References
 

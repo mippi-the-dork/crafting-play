@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/balancing-predictability-and-surprise-a-delicate-dance/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is supporting guidance for the [[DORK Model]], especially Reliable Consistency and Kairos Moments.
+> **Status: Under Review.** This is supporting guidance for the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], especially Reliable Consistency and Kairos Moments.
 
 A predictable action can produce a surprising result. A fire source ignites dry wood, the burning wood blocks a route, and smoke draws a guard to the player. Each rule might be familiar, but the situation they create together is new. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|Breath of the Wild case study]] is a practical example of making combinations surprising without requiring every rule to be unpredictable.
 
@@ -22,7 +22,7 @@ Players need enough knowledge to form plans, act deliberately and learn from the
 
 Predictability doesn't mean the most likely outcome must always happen. A player can make an informed decision about a risk without knowing whether the risk will pay off.
 
-See [[Clarity Model]] and [[SSM Framework]] for the communication and mental-model aspects of this problem.
+See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] for the communication and mental-model aspects of this problem.
 
 ## Sources of surprise
 
@@ -37,7 +37,7 @@ See [[Clarity Model]] and [[SSM Framework]] for the communication and mental-mod
 
 An adventure game's plot twist can surprise a player without changing the basic interaction rules. An unfamiliar enemy may create interest through a constraint or ability the player hasn't encountered. These are different design tools.
 
-Peter Howell's *Schematically Disruptive Game Design* (2011) explores the deliberate disruption of learned expectations. Use [[The Convention Subversion Framework]] to examine how a particular convention creates an expectation and how the design can challenge it.
+Peter Howell's *Schematically Disruptive Game Design* (2011) explores the deliberate disruption of learned expectations. Use [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] to examine how a particular convention creates an expectation and how the design can challenge it.
 
 ## The social contract
 
@@ -45,7 +45,7 @@ When deciding how far to depart from an established pattern, look at which expec
 
 The first event changes an expected outcome. The second undermines a learned action unless the game establishes a deliberate state that explains it.
 
-The social contract is a working idea within DORK's discussion of trust and consistency, not a demand that no rule can ever change. See [[Building and Maintaining Player Trust]].
+The social contract is a working idea within DORK's discussion of trust and consistency, not a demand that no rule can ever change. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
 
 ## A worked strategy example
 
@@ -67,6 +67,6 @@ There isn't a universal mix of predictable and surprising events. Some players e
 
 Consider the timing of a surprise, what information the player has, the cost of being wrong and the opportunity to adapt. A surprising weather shift in a simulation may work when the player has time to change their strategy. The same shift could feel unfair if its consequences are immediate, irreversible and unrelated to any recognizable rule.
 
-Use [[Emotional Pacing - Crafting Dynamic Player Experiences]] for the timing of changes and [[Primary and Secondary Emotions]] for distinguishing surprise from excitement, fear or amusement.
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for the timing of changes and [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Primary and Secondary Emotions]] for distinguishing surprise from excitement, fear or amusement.
 
 During playtests ask what players expected to happen before explaining the result. If a surprise doesn't work, investigate whether the player formed the required expectation, recognized what changed and had a meaningful way to interpret or respond to it.

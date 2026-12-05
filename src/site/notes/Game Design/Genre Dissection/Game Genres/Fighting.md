@@ -4,13 +4,13 @@
 
 # Fighting
 
-**Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Fighting games are built around the exchange between combatants. Reading an opponent, controlling space, committing to an attack, defending and responding are central to the play. Some focus on competitive duels, others on groups of opponents or expressive single-player combat. The categories below describe different rules, camera arrangements and combat structures.
 
-Think in terms of startup, active and recovery frames. An attack has time before it can hit, a period where it can hit and a period before the player can act again. Those durations, reach, damage, movement, hit reactions and cancel rules define the trade between risk and opportunity. [[Mastering Clear Action Feedback\|Action feedback]] has to communicate the result in time for the next decision.
+Think in terms of startup, active and recovery frames. An attack has time before it can hit, a period where it can hit and a period before the player can act again. Those durations, reach, damage, movement, hit reactions and cancel rules define the trade between risk and opportunity. [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Action feedback]] has to communicate the result in time for the next decision.
 
-Don't balance from damage values alone. Test what an attack lets the player do afterward, which moves punish it and whether the defender has a usable response. For online play, input latency and network behavior affect the same timing decisions. Coordinate with engineering early. Training tools, clear inputs and accessible alternatives can lower the barrier without removing the decisions that make the game deep. A local [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] model can help you reason about attack and defense choices, provided you define the timing, matchup and payoffs. It can't replace running those moves in the actual build.
+Don't balance from damage values alone. Test what an attack lets the player do afterward, which moves punish it and whether the defender has a usable response. For online play, input latency and network behavior affect the same timing decisions. Coordinate with engineering early. Training tools, clear inputs and accessible alternatives can lower the barrier without removing the decisions that make the game deep. A local [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] model can help you reason about attack and defense choices, provided you define the timing, matchup and payoffs. It can't replace running those moves in the actual build. [[Game Design/Combat Design/Attack Timing and Commitment\|Attack timing]] describes the commonly used notions of startup, active and recovery windows.
 
 ### Prototype the exchange
 
@@ -24,7 +24,7 @@ Don't balance from damage values alone. Test what an attack lets the player do a
 
 Begin with two characters, a basic strike, a slower long-range strike, a defense and a throw. Run a repeated matchup and record which attacks each player uses at different distances. An attack that is both safe and dominant at every range is a candidate for tuning. Check the defensive options before changing its damage.
 
-For further study, Capcom's Street Fighter 6 online manual describes Classic and Modern control types and training tools. It is useful for comparing input complexity with decision-making. See [[Genre Glossary]] and [[The Convention Subversion Framework]] when evaluating changes to established fighting conventions.
+For further study, Capcom's Street Fighter 6 online manual describes Classic and Modern control types and training tools. It is useful for comparing input complexity with decision-making. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] when evaluating changes to established fighting conventions.
 
 **Games to study**
 
@@ -40,7 +40,7 @@ Combat takes place primarily along a flat fighting plane even when the character
 
 Define a basic attack that controls space, an answer to jumps, a way to challenge blocking and a punish for predictable moves. These tools don't have to be equally available across the roster. If a character lacks one, test whether their alternative creates meaningful play. Use frame data, hitbox displays and recorded opponent behavior to investigate whether an apparent opening actually exists.
 
-Combos can reward execution, but prolonged loss of control is also a pacing cost. Meter, damage scaling, defensive escapes and reset rules are possible tuning tools. Keep counterplay readable under [[Clarity Model\|high information density]].
+Combos can reward execution, but prolonged loss of control is also a pacing cost. Meter, damage scaling, defensive escapes and reset rules are possible tuning tools. Keep counterplay readable under [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|high information density]].
 
 **Games to study**
 
@@ -56,7 +56,7 @@ Additional movement axes introduce the option of moving around attacks. Tracking
 
 Decide which attacks follow lateral movement, how close-range overlap works and what happens when players move against an obstacle. An attack can animate beautifully and still be misleading if its collision volume extends in an unexpected direction. Debug hitboxes, facing and distances from each side of the arena. Test the same move near a wall and in open space.
 
-The camera should preserve orientation without hiding the attacks the defender needs to read. More degrees of freedom increase animation, collision and AI work, so plan your [[The Genre Execution and Scoping Blueprint\|production scope]] accordingly.
+The camera should preserve orientation without hiding the attacks the defender needs to read. More degrees of freedom increase animation, collision and AI work, so plan your [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|production scope]] accordingly.
 
 **Games to study**
 
@@ -72,7 +72,7 @@ Professional wrestling games often simulate the spectacle and physical performan
 
 Choose how much control players have over holds, counters and dramatic turns. A long grapple animation can communicate power, but repeated uninterruptible sequences may slow the match. Design transitions, targeting and collision for multiple performers, objects and ropes before creating dozens of moves. If a mode supports multiple competitors, test interference and camera legibility.
 
-Wrestling simulations overlap with [[Sports\|sports games]] and fighting games. Mixed martial arts is a neighboring combat sport, not a synonym for professional wrestling.
+Wrestling simulations overlap with [[Game Design/Genre Dissection/Game Genres/Sports\|sports games]] and fighting games. Mixed martial arts is a neighboring combat sport, not a synonym for professional wrestling.
 
 **Games to study**
 
@@ -102,7 +102,7 @@ A competitive arena needs viable routes and opportunities to recover from pressu
 
 Beat 'em ups usually ask the player to fight groups across a stage. The challenge comes from spacing, crowd control, target selection and moving through enemy waves rather than reading one opponent alone.
 
-Give enemies distinct attack tells, ranges and movement patterns. A group of individually fair enemies can still create an unavoidable hit if every attack starts at once. Tune the encounter as a group, including off-screen attacks, stun duration, weapon pickups and escape options. See [[Action#Hack and Slash\|hack and slash]] for related combat design.
+Give enemies distinct attack tells, ranges and movement patterns. A group of individually fair enemies can still create an unavoidable hit if every attack starts at once. Tune the encounter as a group, including off-screen attacks, stun duration, weapon pickups and escape options. See [[Game Design/Genre Dissection/Game Genres/Action#Hack and Slash\|hack and slash]] for related combat design.
 
 When adding co-op, check how players share camera space, resources and crowd control. Two players can keep an enemy locked in hit reactions unless the encounter has ways to recover. Avoid solving that problem only by increasing enemy health.
 
@@ -152,7 +152,7 @@ Tactical fighting is a useful description for combat that rewards prediction, po
 
 Reduce the input burden if the goal is to expose the decision-making itself. A simplified command still needs meaningful timing, range and counterplay. For turn-based hybrids, the action economy (how much a participant can do per turn) and visible consequences replace some real-time execution demands. Don't confuse slower play with deeper choices.
 
-Use [[Strategy#Turn-Based Strategy\|turn-based strategy]] comparisons to study readable consequences and competing options. Test whether experienced players can explain why they selected a move, not just whether they memorized the correct answer.
+Use [[Game Design/Genre Dissection/Game Genres/Strategy#Turn-Based Strategy\|turn-based strategy]] comparisons to study readable consequences and competing options. Test whether experienced players can explain why they selected a move, not just whether they memorized the correct answer.
 
 **Games to study**
 

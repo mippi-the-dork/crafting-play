@@ -6,9 +6,9 @@
 
 Before a playtest, decide what you want to learn. If you're testing whether players feel attached to a companion, recording how many of them complete the mission is probably not enough.
 
-A success metric is an operational measure of something you care about. You need to define what it measures, who it applies to, how you'll collect it and what decision it can inform. Some useful evidence isn't numerical at all. This is why the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] asks you to record evidence and competing explanations, rather than turning a single change in the completion rate into a design conclusion. For examples of measures used to compare mechanic variants, see [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]]. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] explains denominators, distributions and uncertainty in more detail.
+A success metric is an operational measure of something you care about. You need to define what it measures, who it applies to, how you'll collect it and what decision it can inform. Some useful evidence isn't numerical at all. This is why the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] asks you to record evidence and competing explanations, rather than turning a single change in the completion rate into a design conclusion. For examples of measures used to compare mechanic variants, see [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]]. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] explains denominators, distributions and uncertainty in more detail. [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] shows why averages and total currency supply can hide the experience of different player cohorts.
 
-Start with [[Defining Emotional Objectives in Game Design]]. An objective describes the experience you want to create. A metric is one way to investigate whether that experience occurred.
+Start with [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]]. An objective describes the experience you want to create. A metric is one way to investigate whether that experience occurred.
 
 ## Choosing evidence
 
@@ -34,7 +34,7 @@ Ask open questions first when you want to learn what a player felt without sugge
 
 The Self-Assessment Manikin (SAM), developed by Margaret M. Bradley and Peter J. Lang (1994), uses pictorial self-reports to assess valence, arousal and dominance. Valence describes how pleasant or unpleasant a reported reaction is. Arousal concerns activation, while dominance concerns how in control the person feels. These dimensions aren't the same as identifying a specific emotion.
 
-For more specific questions about player experience, the [[PENS Model]] draws on research about autonomy, competence and relatedness. Vero Vanden Abeele and colleagues' Player Experience Inventory (PXI) distinguishes experiences related to game design features from psychological aspects such as mastery and immersion.
+For more specific questions about player experience, the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] draws on research about autonomy, competence and relatedness. Vero Vanden Abeele and colleagues' Player Experience Inventory (PXI) distinguishes experiences related to game design features from psychological aspects such as mastery and immersion.
 
 These are research tools with documented methods. Pick the one that addresses your question and consult the original publication before using or modifying it. A team-created survey isn't automatically validated just because it uses a similar scale.
 
@@ -52,7 +52,7 @@ How long did the threat last? How long did a player report feeling tense? These 
 
 Record the actual interval of a gameplay event separately from a participant's account of their reaction. If a chase lasts ninety seconds, a player might report tension only in the first few seconds. Use their account and observed actions to evaluate where the experience changed. Don't count the full chase as ninety seconds of fear.
 
-See [[Emotional Pacing - Crafting Dynamic Player Experiences]] for ways to change the duration and frequency of situations without assuming emotions follow a fixed timeline.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for ways to change the duration and frequency of situations without assuming emotions follow a fixed timeline.
 
 ## A worked measurement plan
 
@@ -99,7 +99,7 @@ On a small team, one person may wear several of those hats. The responsibilities
 
 Collect feedback at points that serve the research question, not wherever an intrusive survey is easiest to implement. Revisit the measurement plan when the objective, build or audience changes, and record those changes rather than adjusting the benchmark to make results look better.
 
-See [[Design Health Check Workbook]] for structuring a review and [[Post-Launch Assessment]] for using the same approach once a game is released.
+See [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for structuring a review and [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] for using the same approach once a game is released.
 
 ## Further reading
 

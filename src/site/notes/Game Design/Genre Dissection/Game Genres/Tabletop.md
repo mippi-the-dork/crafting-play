@@ -20,7 +20,7 @@ A major design advantage of tabletop prototyping is that players can test rules 
 | Resolution | Can players resolve an unusual outcome without asking the designer? |
 | Participation | Does each person contribute throughout a round? |
 
-Build a small paper prototype and write an independent rules reference. Have a new group play without your explanation. Note what they disagree on and what needs automation in a digital version. See [[Party - Board Games]], [[Strategy]] and [[Genre Glossary]].
+Build a small paper prototype and write an independent rules reference. Have a new group play without your explanation. Note what they disagree on and what needs automation in a digital version. See [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]], [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 Further reading: Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003), for a shared vocabulary of rules and play across physical and digital games. Consult the particular game rulebook when examining a specific mechanic.
 
@@ -50,7 +50,7 @@ Use the interface to expose state and legal actions rather than hide the entire 
 
 Tabletop RPG adaptations translate role-playing rules or traditions into digital experiences. A human game master can interpret unexpected actions, while software needs explicit systems or authored alternatives.
 
-Decide which character attributes, checks, actions and narrative choices the adaptation supports. Explain how digital rules differ from the tabletop edition. Test nonstandard builds, conflicting status effects and the order of quest actions. Do not imply that every possible tabletop action can be handled by software. See [[Role-playing]].
+Decide which character attributes, checks, actions and narrative choices the adaptation supports. Explain how digital rules differ from the tabletop edition. Test nonstandard builds, conflicting status effects and the order of quest actions. Do not imply that every possible tabletop action can be handled by software. See [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]].
 
 **Games and related examples to study**
 
@@ -92,7 +92,7 @@ Support the game host's authority to adjust the state and adjudicate unusual eve
 
 Turn-based strategy board games organize actions into turns or phases and reward planning under shared constraints. Some emphasize negotiation and hidden intentions, others territorial control or asymmetric roles.
 
-Write an explicit turn sequence and determine when players can respond to another's action. Test opening advantage and the effect of turn order. If an action takes several minutes, investigate what other players can do while waiting. Make end conditions and tie resolution understandable. See [[Strategy#Turn-Based Strategy]].
+Write an explicit turn sequence and determine when players can respond to another's action. Test opening advantage and the effect of turn order. If an action takes several minutes, investigate what other players can do while waiting. Make end conditions and tie resolution understandable. See [[Game Design/Genre Dissection/Game Genres/Strategy#Turn-Based Strategy\|Turn-Based Strategy]].
 
 **Games and related examples to study**
 

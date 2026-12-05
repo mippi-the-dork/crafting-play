@@ -1,0 +1,43 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/enemy-group-composition/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on designing combat situations from several interacting enemy roles.
+
+Two enemies that are perfectly readable on their own can become difficult to read when both attack at once. A third enemy might create a great priority decision, or it might make every intended response impossible.
+
+Enemy composition is the selection, placement and coordination of threats in an encounter. It's about the relationship between enemies and the player, not simply a budget of enemy difficulty values.
+
+## Combine roles deliberately
+
+| Pairing | Possible decision | What to test |
+|---|---|---|
+| Pursuer and ranged threat | Move while maintaining protection from distant attacks. | Whether a safe relocation route exists. |
+| Protector and support | Choose which target to address first. | Whether protection creates a stalemate. |
+| Area controller and pursuer | Leave restricted areas while managing pursuit. | Whether all escape routes are simultaneously denied. |
+| Two identical attackers | Manage overlapping commitments. | Whether their timing creates unavoidable hits. |
+
+The same pairing can work differently in a wide room, a narrow corridor or a space with raised platforms. [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Spatial combat]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]] help define the configuration.
+
+## Budget concurrent pressure
+
+Suppose a three-enemy group has two enemies capable of close attacks and one ranged threat. Each close attack has a long wind-up and recovery. Test whether allowing both to begin at any moment produces useful decisions. If their active intervals overlap with the ranged threat, a player may need a response that covers both.
+
+One design tool is an attack permission budget. An enemy must acquire permission to begin certain attacks and release it at a defined point. The rules may limit concurrent high-pressure actions while allowing positioning or lighter behavior. This isn't the same as making enemies take turns indefinitely.
+
+Define the scope of the permission, timeout and release conditions. A defeated or interrupted enemy must not keep blocking other enemies' actions. Test what enemies do when permission is unavailable so they don't look broken.
+
+## Design the group, not three isolated agents
+
+Individual enemy behavior may be valid while the combined result isn't. Consider pursuit, line-of-fire obstruction, audio overlap, path access and how enemies react to the player defeating another threat.
+
+Rodrigo Barros Lima and Olivier Tremblay-Ross's GDC session on *Marvel's Guardians of the Galaxy* covers production concerns related to multiple allies, enemy archetypes and threat management. Use it as a case study of coordination, not as a rule that every game needs the same systems.
+
+## Exercise
+
+Design a room with two distinct enemy roles. Test each alone, then together. Record which action opportunities match the solo tests and which disappear. Change one of the enemy positions or permissions and repeat. If every failure comes from an offscreen hit, address readability before changing damage.
+
+## Further reading
+
+- Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
+- Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.

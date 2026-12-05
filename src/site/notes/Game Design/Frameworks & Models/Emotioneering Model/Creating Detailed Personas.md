@@ -22,7 +22,7 @@ Demographics such as age, occupation or gender can matter in particular research
 
 ### Identifying patterns and archetypes
 
-Look for recurring goals, behavior and constraints. [[Understanding Player Archetypes for Tailored Gaming Experiences]] offers a vocabulary for discussing these patterns, but don't force interview findings into predetermined categories.
+Look for recurring goals, behavior and constraints. [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Understanding Player Archetypes for Tailored Gaming Experiences]] offers a vocabulary for discussing these patterns, but don't force interview findings into predetermined categories.
 
 For example, a fantasy RPG might attract someone who wants to understand its characters and another person who wants to explore at their own pace. Both could enjoy combat. A player with limited time may want a complex narrative, so a label like "core gamer" or "casual explorer" isn't enough.
 
@@ -71,7 +71,7 @@ An empathy map organizes what you know about the player's experience. A useful w
 | Feels (reported) | Says they feel confused, rather than curious about the quest. |
 | Need | Recall enough context to make the next decision. |
 
-This is separate from [[Emotional Journey Mapping]], which looks at how the experience changes over time and across situations.
+This is separate from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]], which looks at how the experience changes over time and across situations.
 
 ## Using personas in production
 
@@ -83,7 +83,7 @@ Designers can use personas to identify competing requirements. Narrative can use
 - Review the profiles when research, audience or scope changes.
 - Retire or revise a hypothesis if new findings don't support it.
 
-Use [[Aligning Player Expectations Through Iterative Prototyping]] and [[Defining Success Metrics]] to turn the decisions a persona informs into testable questions.
+Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to turn the decisions a persona informs into testable questions.
 
 ## Further reading
 

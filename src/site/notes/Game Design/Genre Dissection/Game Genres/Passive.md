@@ -20,7 +20,7 @@ Design the role of attention. A player who steps away should know what happens i
 | Exit | Can players stop without losing unreasonable progress? |
 | Presentation | Does the experience work without demanding constant attention? |
 
-Build a small system with one intervention and one automated process. Compare active use, a period away and a return. Make notification and time controls respectful. See [[The Player Fantasy Motivation Framework]] and [[Genre Glossary]].
+Build a small system with one intervention and one automated process. Compare active use, a period away and a return. Make notification and time controls respectful. See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 
@@ -76,7 +76,7 @@ A repetitive action needs a clear purpose and accessible alternatives. Do not re
 
 Relaxation games aim to offer a low-pressure or restorative experience. That goal is subjective. A relaxed player may still enjoy structured challenges, and a slow or quiet game may feel frustrating to someone else.
 
-Identify what removes pressure: no timer, forgiving failure, self-directed goals, predictable feedback or room to experiment. Avoid turning collection or completion into an obligation when that conflicts with the goal. Test different reactions without assuming a universal emotional effect. See [[Defining Emotional Objectives in Game Design]].
+Identify what removes pressure: no timer, forgiving failure, self-directed goals, predictable feedback or room to experiment. Avoid turning collection or completion into an obligation when that conflicts with the goal. Test different reactions without assuming a universal emotional effect. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]].
 
 **Games and related examples to study**
 
@@ -132,7 +132,7 @@ Define when control transfers between authored media and player action. Players 
 
 Watching simulators is a local label for experiences centered on observing an evolving system or interpreting its visible state. An observation-based task can be highly active if the player must identify patterns, inspect evidence or make decisions.
 
-Make the difference between observation and intervention clear. Provide tools to inspect the system, pause or replay if those actions support the goal. When a decision has consequences, preserve the relevant evidence long enough to reason about it. See [[Simulation]] and [[Adventure#Interactive Fiction]].
+Make the difference between observation and intervention clear. Provide tools to inspect the system, pause or replay if those actions support the goal. When a decision has consequences, preserve the relevant evidence long enough to reason about it. See [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] and [[Game Design/Genre Dissection/Game Genres/Adventure#Interactive Fiction\|Interactive Fiction]].
 
 **Games and related examples to study**
 
@@ -146,7 +146,7 @@ Make the difference between observation and intervention clear. Provide tools to
 
 Interactive experiences include works with player input but few conventional goals or scoring rules. The label is deliberately broad. An interactive installation, exploration work and narrative game may demand very different types of attention.
 
-Define the player's available agency and what the experience communicates through it. An action can be meaningful because it changes perception, pacing or interpretation, even when there is no win condition. Keep basic controls legible and let players discover what their actions affect. See [[Prioritizing Player Agency]].
+Define the player's available agency and what the experience communicates through it. An action can be meaningful because it changes perception, pacing or interpretation, even when there is no win condition. Keep basic controls legible and let players discover what their actions affect. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 **Games and related examples to study**
 

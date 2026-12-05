@@ -33,7 +33,7 @@ Separate the state from evidence flags. Two independent flags can produce four e
 
 ## Define conditions and effects
 
-A dependency is a condition that another action or event relies on. If the transmitter requires a cell, the transmission cannot succeed without one. If dialogue is meant to respond to prior evidence, it needs access to the relevant fact.
+A dependency is a condition that another action or event relies on. If the transmitter requires a cell, the transmission cannot succeed without one. If dialogue is meant to respond to prior evidence, it needs access to the relevant fact. The same state discipline applies to [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy transactions]] with resource and ownership conditions.
 
 Check all conditions before applying the effects of an action. The transmission should consume one cell, store the recipient and resolve the quest as one accepted operation. If multiple requests arrive, only one should succeed.
 

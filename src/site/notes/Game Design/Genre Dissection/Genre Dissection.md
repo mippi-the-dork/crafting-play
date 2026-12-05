@@ -2,9 +2,9 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/genre-dissection/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is the main navigation and analysis page for Crafting Play's genre research. Individual genre entries will continue to evolve.
+> **Status: Under Review.** This is the main navigation and analysis page for Crafting Play's genre research. Individual genre entries will continue to evolve.
 
-Calling a game a shooter tells you something about how it plays. Calling it horror tells you something about the experience it's trying to create. Calling it an MMO tells you something about the structure of its shared world. Those labels aren't interchangeable. And a single game can be all three. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] helps compare the role offered by a game regardless of its genre label.
+Calling a game a shooter tells you something about how it plays. Calling it horror tells you something about the experience it's trying to create. Calling it an MMO tells you something about the structure of its shared world. Those labels aren't interchangeable. And a single game can be all three. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] helps compare the role offered by a game regardless of its genre label. [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|Game economy fundamentals]] gives us a way to examine resource decisions independently of genre labels.
 
 Genre dissection is the process of separating those characteristics so you can make better design decisions. You're looking at what players actually do, what the rules make possible, what players expect and why the experience matters to them. The labels are useful when they help you ask the right questions. If you're studying the subject for the first time, the [[Game Design/Welcome\|Welcome page]] provides a route through the basic design concepts and genre analysis. [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]] helps you translate those activities and expectations into rules you can build. The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] shows how to make those activities possible within playable spaces.
 
@@ -41,14 +41,14 @@ Use a prototype to challenge the model. Good preparation reduces some forms of w
 
 | If you need to... | Use... |
 |---|---|
-| Find a genre, subgenre or descriptive label | [[Genre Glossary]] |
-| Understand what attracts players to an experience | [[The Player Fantasy Motivation Framework]] |
-| Combine mechanics or genres without undermining the core | [[The Hybridization Collision Matrix]] |
-| Decide what to build and prove first | [[The Genre Execution and Scoping Blueprint]] |
-| Challenge an established convention | [[The Convention Subversion Framework]] |
-| Record a pre-production concept review | [[Concept Stress-Test Workbook]] |
-| Diagnose a playable build | [[Design Health Check Workbook]] |
-| Review what happened after development | [[Design Autopsy Workbook]] |
+| Find a genre, subgenre or descriptive label | [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] |
+| Understand what attracts players to an experience | [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] |
+| Combine mechanics or genres without undermining the core | [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] |
+| Decide what to build and prove first | [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] |
+| Challenge an established convention | [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] |
+| Record a pre-production concept review | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] |
+| Diagnose a playable build | [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] |
+| Review what happened after development | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] |
 
 ## Common video game genres
 
@@ -58,41 +58,41 @@ The category pages include mechanics, common conventions, hybridization and desi
 
 | Family | Typical activity | Questions to investigate |
 |---|---|---|
-| [[Action]] | Execute and respond to changing situations | Timing, movement, control and recovery |
-| [[Adventure]] | Explore, discover, solve or progress through events | Guidance, obstacles, context and discovery |
-| [[Fighting]] | Compete in direct combat using distinct actions | Spacing, timing, counterplay and readability |
-| [[Music - Rhythm]] | Engage with musical or rhythmic patterns | Timing windows, feedback, audio and accessibility |
-| [[Puzzle]] | Infer rules and solve constraints | Information, reasoning and failure recovery |
-| [[Racing]] | Drive, pilot or otherwise compete in movement and speed | Handling, routes, opposition and time |
-| [[Shooter]] | Aim and use ranged attacks | Target selection, mobility, positioning and feedback |
-| [[Simulation]] | Interact with a model of a process or fictional system | Rules, feedback, degree of abstraction |
-| [[Sports]] | Play or manage activities modeled on sports | Rules, tactics, physical execution or management |
-| [[Strategy]] | Allocate resources, plan and respond to opposition | Decision timing, information, trade-offs |
+| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Execute and respond to changing situations | Timing, movement, control and recovery |
+| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Explore, discover, solve or progress through events | Guidance, obstacles, context and discovery |
+| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Compete in direct combat using distinct actions | Spacing, timing, counterplay and readability |
+| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music - Rhythm]] | Engage with musical or rhythmic patterns | Timing windows, feedback, audio and accessibility |
+| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Infer rules and solve constraints | Information, reasoning and failure recovery |
+| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Drive, pilot or otherwise compete in movement and speed | Handling, routes, opposition and time |
+| [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]] | Aim and use ranged attacks | Target selection, mobility, positioning and feedback |
+| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Interact with a model of a process or fictional system | Rules, feedback, degree of abstraction |
+| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Play or manage activities modeled on sports | Rules, tactics, physical execution or management |
+| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Allocate resources, plan and respond to opposition | Decision timing, information, trade-offs |
 
 ### Experience, structure and format
 
 | Category | Common emphasis | Questions to investigate |
 |---|---|---|
-| [[Educational - Informative]] | Learning or communicating a subject | Does the activity support the intended learning? |
-| [[Gambling]] | Games involving wagers and outcomes with chance or uncertainty | Separate simulated play from real-money gambling, disclose rules and consider harm |
-| [[Horror]] | Fear, dread, discomfort or tension | How do uncertainty, vulnerability and pacing interact? |
-| [[Massively Multiplayer Online]] | Large-scale shared online play | Shared state, social systems, moderation and scale |
-| [[Party - Board Games]] | Group play, social interaction or board game patterns | Turn structure, inclusion and social dynamics |
-| [[Passive]] | Low-input, observation or idle activities | What does the player decide, and when? |
-| [[Role-playing]] | Character role, development or consequential choices | Identity, progression, quest or systemic decisions |
-| [[Sandbox - Open World]] | Flexible activities or relatively open spatial structure | Goals, navigation, simulation and persistence |
-| [[Tabletop]] | Tabletop rules, adaptations or tools | Turn structure, components, social play and usability |
+| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational - Informative]] | Learning or communicating a subject | Does the activity support the intended learning? |
+| [[Game Design/Genre Dissection/Game Genres/Gambling\|Gambling]] | Games involving wagers and outcomes with chance or uncertainty | Separate simulated play from real-money gambling, disclose rules and consider harm |
+| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Fear, dread, discomfort or tension | How do uncertainty, vulnerability and pacing interact? |
+| [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online\|Massively Multiplayer Online]] | Large-scale shared online play | Shared state, social systems, moderation and scale |
+| [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]] | Group play, social interaction or board game patterns | Turn structure, inclusion and social dynamics |
+| [[Game Design/Genre Dissection/Game Genres/Passive\|Passive]] | Low-input, observation or idle activities | What does the player decide, and when? |
+| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] | Character role, development or consequential choices | Identity, progression, quest or systemic decisions |
+| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] | Flexible activities or relatively open spatial structure | Goals, navigation, simulation and persistence |
+| [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]] | Tabletop rules, adaptations or tools | Turn structure, components, social play and usability |
 
 These families aren't exclusive. Horror may be built around action, adventure, puzzles or simulation. A sandbox isn't necessarily open world, and an open world doesn't necessarily provide sandbox-like freedom.
 
 ### Subgenre examples and emerging structures
 
-- [[Action#Survivor-like\|Survivor-like]] and [[Role-playing#Rogue-like\|Roguelike/roguelite]]: examine variation, run structure and resets.
-- [[Role-playing#Deckbuilder Roguelike\|Deckbuilder roguelike]] and [[Strategy#Autobattler\|Autobattler]]: examine preparation, systemic combinations and how decisions resolve.
-- [[Role-playing#Soulslike\|Soulslike]], [[Adventure#Metroidvania\|Metroidvania]] and [[Horror#Survival Horror\|Survival horror]]: examine spatial risk, learning, resource pressure and progress gates.
-- [[Horror#Character Horror\|Character horror]]: consider the role of character presence and threat in the experience.
-- [[Shooter#Extraction Shooter\|Extraction shooter]] and [[Strategy#MOBA\|MOBA]]: examine session objectives, multiplayer commitments and economy.
-- [[Simulation#Immersive Sim\|Immersive sim]], [[Sandbox - Open World#Open World Crafting\|Open world crafting]] and [[Adventure#Survival\|Survival]]: examine shared world rules, preparation and different approaches to problems.
+- [[Game Design/Genre Dissection/Game Genres/Action#Survivor-like\|Survivor-like]] and [[Game Design/Genre Dissection/Game Genres/Role-playing#Rogue-like\|Roguelike/roguelite]]: examine variation, run structure and resets.
+- [[Game Design/Genre Dissection/Game Genres/Role-playing#Deckbuilder Roguelike\|Deckbuilder roguelike]] and [[Game Design/Genre Dissection/Game Genres/Strategy#Autobattler\|Autobattler]]: examine preparation, systemic combinations and how decisions resolve.
+- [[Game Design/Genre Dissection/Game Genres/Role-playing#Soulslike\|Soulslike]], [[Game Design/Genre Dissection/Game Genres/Adventure#Metroidvania\|Metroidvania]] and [[Game Design/Genre Dissection/Game Genres/Horror#Survival Horror\|Survival horror]]: examine spatial risk, learning, resource pressure and progress gates.
+- [[Game Design/Genre Dissection/Game Genres/Horror#Character Horror\|Character horror]]: consider the role of character presence and threat in the experience.
+- [[Game Design/Genre Dissection/Game Genres/Shooter#Extraction Shooter\|Extraction shooter]] and [[Game Design/Genre Dissection/Game Genres/Strategy#MOBA\|MOBA]]: examine session objectives, multiplayer commitments and economy.
+- [[Game Design/Genre Dissection/Game Genres/Simulation#Immersive Sim\|Immersive sim]], [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Crafting\|Open world crafting]] and [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]]: examine shared world rules, preparation and different approaches to problems.
 
 The appearance of new labels doesn't mean the old categories were wrong. People develop vocabulary around combinations that become recognizable. Some labels describe a historical tradition, others a set of mechanics or a particular experience.
 
@@ -111,7 +111,7 @@ Don't rely on the trailer, the setting or the name of a single mechanic. Play a 
 
 A verb is a player action such as jump, shoot, place or negotiate. A single verb doesn't identify a genre. Shooters and hunting simulations both involve aiming, but their goals, rules, pacing and feedback can create different experiences.
 
-Break down the mechanics, including state, resources, actions and consequences. Look at the story and fictional role, then consider the presentation and sensory feedback. The [[Elemental Tetrad Model]] is useful here, as is the [[MDA Framework]] for distinguishing rules, play behavior and experience.
+Break down the mechanics, including state, resources, actions and consequences. Look at the story and fictional role, then consider the presentation and sensory feedback. The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] is useful here, as is the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] for distinguishing rules, play behavior and experience.
 
 ### Worked classification examples
 
@@ -136,7 +136,7 @@ Subgenre refinement reworks conventions within a recognizable family. Cross-genr
 
 A hybrid can create new decisions and attract players who enjoy more than one type of activity. It can also introduce conflicting time demands, duplicated progression or incompatible incentives. A secondary loop needs to contribute to the whole, not merely have a good standalone design.
 
-See [[The Hybridization Collision Matrix]] for the three economy tiers, feedback conflicts and resolution patterns.
+See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for the three economy tiers, feedback conflicts and resolution patterns.
 
 ## Create an execution plan
 
@@ -152,17 +152,17 @@ Track what the player gains, spends and loses within an encounter, a session and
 
 ### Step 3: Align story with pacing
 
-A story can be delivered during play, through downtime or through authored sequences. Test whether the player can give it attention. Frequent interruptions can be effective in one game and disruptive in another. See [[Narrative Branching]] and [[Emotional Pacing - Crafting Dynamic Player Experiences]].
+A story can be delivered during play, through downtime or through authored sequences. Test whether the player can give it attention. Frequent interruptions can be effective in one game and disruptive in another. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]].
 
 ### Step 4: Align art, audio and UI
 
-Communication is part of the rules as experienced by the player. Use a shared visual language, prioritize signals and test the busiest situations. See [[Clarity Model]] and [[Creating and Maintaining Consistent Visual Language]].
+Communication is part of the rules as experienced by the player. Use a shared visual language, prioritize signals and test the busiest situations. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]].
 
 ### Step 5: Test player expectations
 
 Ask participants what they think they can do, why they made a choice and what they expected the consequence to be. Compare that against their actions. A genre-savvy tester may predict a different control or reward than a newcomer.
 
-The [[The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] expands on inputs, production costs, minimum viable loops and technical dependencies.
+The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] expands on inputs, production costs, minimum viable loops and technical dependencies.
 
 ### Scope and the 80/20 rule
 
@@ -183,7 +183,7 @@ A decorative convention may be cheap to change. A load-bearing one may perform a
 
 SUPERHOT Team's official description emphasizes its movement-related time mechanic. Rather than describing it as a pure shooter or a pure puzzle game, analyze which choices become possible when timing changes.
 
-The purpose of a subversion might be surprise, reducing friction, expanding expression or making a thematic point. Consider how players learn the new rule, what happens if they guess wrong and how the change affects other systems. The [[The Convention Subversion Framework\|Convention Subversion Framework]] contains an audit and a worked example.
+The purpose of a subversion might be surprise, reducing friction, expanding expression or making a thematic point. Consider how players learn the new rule, what happens if they guess wrong and how the change affects other systems. The [[Game Design/Genre Dissection/The Convention Subversion Framework\|Convention Subversion Framework]] contains an audit and a worked example.
 
 ## Case studies: alignment and misalignment
 
@@ -206,7 +206,7 @@ For *Redfall* and *Godfall*, the original notes treated genre collision as the c
 
 An indie team is making a cyberpunk bounty hunter game. It adds vehicle crafting inspired by *Subnautica*, card drafting inspired by *Slay the Spire*, branching romance and inventory weight. Testers spend fifteen minutes preparing for thirty seconds of shooting and aren't sure what the game is about.
 
-Determine whether the main activity is tactical card combat, real-time shooting or long-term preparation. If card-based fights are the intended hook, prototype that loop with a narrower preparation system. Keep other ideas in the design backlog until the team has evidence they contribute. If preparation is actually the attraction, build out the decision making and shorten or restructure combat instead.
+Determine whether the main activity is tactical card combat, real-time shooting or long-term preparation. If card-based fights are the intended hook, prototype that loop with a narrower preparation system. Keep other ideas in the design backlog until the team has evidence they contribute. If preparation is actually the attraction, build out the decision making and shorten or restructure combat instead. The [[Game Design/Combat Design/Combat Design\|combat design study path]] provides tools for analyzing conflicts across genres rather than defining the genre by combat alone.
 
 ### The accidental power fantasy
 
@@ -223,7 +223,7 @@ If the intent is sustained vulnerability, investigate scaling, reward sources an
 | Scope review | List each feature's contribution, dependency, cost and evidence |
 | Test | Build a small version that answers the largest unresolved question |
 
-Choose the project you're actually building rather than trying to satisfy every convention. Use the [[The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]] to describe its intended experience and [[Player-Centric Decision Making]] to test whether that description matches the audience.
+Choose the project you're actually building rather than trying to satisfy every convention. Use the [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]] to describe its intended experience and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] to test whether that description matches the audience.
 
 ## Further reading
 

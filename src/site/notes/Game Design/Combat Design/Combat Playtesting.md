@@ -1,0 +1,49 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-playtesting/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to investigating combat behavior, skill expression and access barriers.
+
+A tester says that a boss is unfair. Increasing the player's health might help them survive, but it won't fix an attack they can't see or a dodge the game refuses to accept.
+
+Start by identifying what happened.
+
+## Separate functional behavior from experience
+
+| Observation | Investigation |
+|---|---|
+| A hit appears to connect but doesn't damage | Contact, eligibility, protection and target reaction. |
+| A player is hit during a dodge | Actual input time, state, protection interval and position. |
+| The player never uses an ability | Availability, understanding, cost and usefulness. |
+| A fight lasts much longer than intended | Hit opportunities, action choices, misses, recovery and resources. |
+| A player calls an enemy unfair | Their expected response, cue recognition, actual result and alternative responses. |
+
+Functional QA verifies that the system behaves as specified. A design playtest investigates whether that behavior produces the experience we want. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|playtesting fundamentals]].
+
+## Record enough context to explain the result
+
+At minimum, record the encounter version, loadout, starting state and relevant events. If you're investigating a timing issue, collect the input request, action acceptance or rejection, action phase, collision event and applied result. Context matters when several actions overlap.
+
+Define a metric's denominator. If an attack hits 30 times across 50 accepted attempts, its hit rate is 60% under that definition. Excluding attempts against blocked or invulnerable targets may be useful for a different question, but don't quietly change the definition between comparisons.
+
+Track time spent learning, time lost to recovery after defeat and whether the player notices the intended openings. Don't treat defeat rate as proof of difficulty quality.
+
+## Test different kinds of players
+
+A designer who knows every attack can avoid problems a new player encounters. Include people with differing familiarity, input preferences and access needs. Test difficulty options and assistance in real encounters, not only in an isolated settings screen.
+
+Microsoft's Xbox Accessibility Guidelines discuss input methods, alternate cue channels and difficulty options. Adam Oliver's GDC talk about combat accessibility in *God of War Ragnarok* is a useful production case for distinguishing intended demands from unintended barriers.
+
+A player may understand exactly what to do but be unable to execute it within the available time. Another may have the required motor skill but not understand a cue. These require different investigations.
+
+## Change one thing you can learn from
+
+If players identify the correct threat but frequently respond late, compare cue timing or response availability before changing damage. If the same threat goes unnoticed, investigate visual priority, sound and camera coverage first.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] to plan the comparison. The [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] has deterministic rules so students can separate a failed plan from a real-time execution problem.
+
+## Further reading
+
+- Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).
+- Microsoft, *Xbox Accessibility Guidelines*, 103, 107 and 108.
+- Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).

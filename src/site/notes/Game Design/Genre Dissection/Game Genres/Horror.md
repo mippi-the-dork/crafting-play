@@ -4,11 +4,11 @@
 
 # Horror
 
-**Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Horror describes the experience a game is trying to create, not a single mechanical format. Fear, dread, disgust, anxiety and vulnerability can come from a shooter, an adventure, a survival game or even a management game. The threat might be physical, psychological or social. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] helps create changes in anticipation, pressure and opportunities for recovery. [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative pacing]] distinguishes story tension from mechanical intensity, especially when a quiet moment can be more unsettling than an encounter.
 
-Decide what the player fears losing and what they can do about it. A threat that always kills immediately can become less frightening once the player understands the restart cost. A threat with readable but incomplete information lets players imagine consequences and make decisions under pressure. Use [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] to vary anticipation, exposure and recovery. Constant alarm can turn into background noise.
+Decide what the player fears losing and what they can do about it. A threat that always kills immediately can become less frightening once the player understands the restart cost. A threat with readable but incomplete information lets players imagine consequences and make decisions under pressure. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] to vary anticipation, exposure and recovery. Constant alarm can turn into background noise.
 
 Give players enough evidence to understand their options without revealing every threat. Audio, lighting, space, camera and controls need to support the same intention. Test fear separately from frustration. If players can't explain why they died or repeatedly miss a necessary interaction, the problem may be communication rather than difficulty. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] helps distinguish what a threat is actually doing from the player's understanding of it. Those don't have to match perfectly for horror to work.
 
@@ -24,7 +24,7 @@ Give players enough evidence to understand their options without revealing every
 
 A useful greybox exercise is a small route through three rooms with a threat that enters from two possible directions. Give the player one way to observe it and one way to avoid it. Test how they describe their decisions before and after a failure. Are they afraid of what might happen, or irritated because they don't know which action the game recognizes?
 
-For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* (2015) discusses the design goal of a single threatening creature and a vulnerable player. Peter Howell's *Schematically Disruptive Game Design* (2011) examines how disrupting learned expectations can be applied to horror. See [[Genre Glossary]] for adjacent labels.
+For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* (2015) discusses the design goal of a single threatening creature and a vulnerable player. Peter Howell's *Schematically Disruptive Game Design* (2011) examines how disrupting learned expectations can be applied to horror. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for adjacent labels.
 
 **Games to study**
 
@@ -36,9 +36,9 @@ For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* 
 
 # Survival Horror
 
-Survival horror connects fear to resource scarcity and vulnerable decisions. Limited ammunition, healing, inventory space or safe locations can make avoidance as valuable as combat. The player doesn't have to be powerless.
+Survival horror connects fear to resource scarcity and vulnerable decisions. Limited ammunition, healing, inventory space or safe locations can make avoidance as valuable as combat. The player doesn't have to be powerless. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] considers how limited protection and recovery can support vulnerability without making every fight mandatory.
 
-Balance the cost of encountering a threat against the reward for dealing with it. If defeating everything produces more supplies than it consumes, scarcity may disappear. If avoidance always works without cost, combat becomes irrelevant. Give players ways to estimate the risk, prepare and recover. Compare [[Adventure#Survival\|survival systems]].
+Balance the cost of encountering a threat against the reward for dealing with it. If defeating everything produces more supplies than it consumes, scarcity may disappear. If avoidance always works without cost, combat becomes irrelevant. Give players ways to estimate the risk, prepare and recover. Compare [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|survival systems]].
 
 Test consecutive encounters, not just isolated rooms. A supply economy needs to survive missed pickups and imperfect combat. Save and checkpoint rules affect willingness to explore, so make sure the punishment fits the intended tension.
 
@@ -54,7 +54,7 @@ Test consecutive encounters, not just isolated rooms. A supply economy needs to 
 
 Psychological horror builds unease through interpretation, uncertainty, memory, identity or distorted perception. It can use physical threats, but the player is often questioning what events mean as much as whether they can survive them.
 
-Establish a consistent baseline before changing it. A familiar corridor that changes subtly can create doubt because the player knows what to expect. If everything is already random, the change has less meaning. Decide which rules remain reliable so the player can continue making decisions. See [[The Convention Subversion Framework]].
+Establish a consistent baseline before changing it. A familiar corridor that changes subtly can create doubt because the player knows what to expect. If everything is already random, the change has less meaning. Decide which rules remain reliable so the player can continue making decisions. See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]].
 
 Handle sensitive themes with care. Mental illness is not a synonym for violence or evil. For disorientation, consider motion settings, flashing effects and other accessibility options. A game can unsettle the player without making its controls or real-world safety unreliable.
 
@@ -88,7 +88,7 @@ Monster horror centers on a creature or group of creatures whose behavior create
 
 Define what the monster can detect, where it can travel and which actions expose the player. Give it tells that can be learned, while preserving enough variation to keep players attending to the threat. More clever AI is not automatically more frightening. A simple rule that interacts with the environment can produce interesting situations.
 
-Test the threat across room layouts and against repeated actions. If hiding always defeats it, tension disappears. If nothing reliably breaks pursuit, the player may stop trying. See [[Clarity Model]] for communicating threat states and [[The Hybridization Collision Matrix]] for conflicts between combat and stealth.
+Test the threat across room layouts and against repeated actions. If hiding always defeats it, tension disappears. If nothing reliably breaks pursuit, the player may stop trying. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for communicating threat states and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for conflicts between combat and stealth.
 
 **Games to study**
 
@@ -152,7 +152,7 @@ Slasher horror builds tension around a pursuing killer and the vulnerability of 
 
 Decide how pursuit starts, how information is shared and what breaks contact. In asymmetric games, both sides need meaningful decisions even though their powers differ. A survivor caught early should not have to spend most of a long match waiting without input unless the mode justifies it. Test spawn patterns, camping, coordinated teams and inexperienced killers.
 
-In an authored game, the player needs to understand the stakes of decisions before a character faces permanent consequences. See [[Narrative Branching]].
+In an authored game, the player needs to understand the stakes of decisions before a character faces permanent consequences. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 **Games to study**
 
@@ -166,7 +166,7 @@ In an authored game, the player needs to understand the stakes of decisions befo
 
 Gothic horror uses settings and themes such as decay, inheritance, isolation, ruined architecture, obsession and forbidden acts. It can support action, adventure or role-playing mechanics rather than requiring one specific loop.
 
-Build the setting around repeated motifs that mean something to play. A locked family wing might communicate a past event, a spatial goal and a threat at once. Use lighting, sound and composition to direct attention without making all dark surfaces equally important. See [[Thematic Consistency]].
+Build the setting around repeated motifs that mean something to play. A locked family wing might communicate a past event, a spatial goal and a threat at once. Use lighting, sound and composition to direct attention without making all dark surfaces equally important. See [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]].
 
 Distinguish oppressive atmosphere from repetitive punishment. A player may feel vulnerable while having powerful combat tools if the world, costs and consequences support that feeling.
 

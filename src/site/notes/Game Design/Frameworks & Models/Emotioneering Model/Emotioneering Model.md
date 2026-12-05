@@ -8,7 +8,7 @@ Imagine a companion who always tells you how much they trust you, but never reli
 
 Emotional design is about the situations we create, what players can do about them and what those actions mean. Freeman's work explores techniques including giving supporting characters depth, making their relationships matter to the player, and deepening the player's identification with a role. His book is the source to consult for the original techniques. The broader planning, UX, analytics and production practices on this page are Crafting Play guidance.
 
-Use this approach with [[MDA Framework]] when tracing rules to experiences, and with [[6-11 Framework]] when exploring possible emotional and motivational responses. An emotional goal is a hypothesis. Players aren't obliged to feel what we wrote in the design document.
+Use this approach with [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] when tracing rules to experiences, and with [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] when exploring possible emotional and motivational responses. An emotional goal is a hypothesis. Players aren't obliged to feel what we wrote in the design document.
 
 ## A practical example of emotional complexity
 
@@ -27,35 +27,35 @@ We don't need to tell the player that they are conflicted. The situation gives t
 
 This is Crafting Play's example, inspired by Freeman's discussion of emotional complexity, not a technique or scene copied from the book.
 
-## 1. [[Defining Emotional Objectives in Game Design\|Define Emotional Objectives]]:
+## 1. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Define Emotional Objectives]]:
 
 Write down the intended experience before choosing the dramatic scene or the mechanic that will carry it.
 
-### 1.1 [[Identifying Core Emotions\|Identify Core Emotions]]:
+### 1.1 [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions\|Identify Core Emotions]]:
 
 Name the feeling in ordinary language and describe the situation that might produce it.
 
-#### **[[Primary and Secondary Emotions\|Primary Emotions]]:**
+#### **[[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Primary Emotions]]:**
 
 Pick the main emotional target for a particular moment. Fear, joy, sadness, surprise and excitement describe different possibilities. A horror encounter may aim for apprehension before the threat appears, rather than a constant state of panic.
 
-#### **[[Primary and Secondary Emotions\|Secondary Emotions]]:**
+#### **[[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Secondary Emotions]]:**
 
 Describe related feelings that add specificity. Relief after an escape feels different from amusement at an unexpected animation. Primary and secondary here are planning labels, not a claim that every emotion belongs to a fixed psychological hierarchy.
 
-#### **[[Considerations in Identifying Core Emotions\|Considerations]]:**
+#### **[[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions\|Considerations]]:**
 
 Ask why the experience matters to this player and this character, how it connects to the theme, and what might make the intended response unlikely. An audience can interpret the same act in different ways.
 
-#### [[Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]:
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]:
 
 Find a player action that can carry the feeling. A threat with a predictable patrol path can invite stealth and create tension as the player decides when to move. A cutscene about danger doesn't give the player that decision.
 
-#### [[Visual and Audio Representation in Emotional Design\|Visual and Audio Representation]]:
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design\|Visual and Audio Representation]]:
 
 Work with art and audio to establish information and tone. A flickering light can limit the player's confidence about a space, while a distant sound can suggest a threat. Meaning depends on context, not a universal color or musical formula.
 
-#### [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements]]:
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements]]:
 
 Check how character behavior, rules, environment and feedback reinforce or intentionally challenge the intended experience. If the narrative says a companion is vulnerable but the simulation never allows anything to threaten them, discuss whether the difference is deliberate.
 
@@ -63,7 +63,7 @@ Check how character behavior, rules, environment and feedback reinforce or inten
 
 Draw a timeline of what might happen across a mission or session. Include quiet moments, optional paths, setbacks and repeated attempts. Don't assume all players take the same route or reach a beat at the same time.
 
-### 1.3 [[Forging Emotional Bonds - Player Empathy and Connection\|Player Empathy and Connection]]:
+### 1.3 [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Player Empathy and Connection]]:
 
 Give characters needs, contradictions and opportunities for interaction. Let a relationship develop through repeated behavior before asking the player to make a sacrifice. Control over a choice is not control over a person's emotional response.
 
@@ -77,7 +77,7 @@ If the theme is responsibility, a mechanic that lets players choose between savi
 
 #### [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]]:
 
-Horror often relies on uncertainty and threat, while adventure may invite discovery. Those are design tendencies, not genre requirements. Use [[Navigating Genre Conventions]] to identify which expectations the game needs to establish or challenge.
+Horror often relies on uncertainty and threat, while adventure may invite discovery. Those are design tendencies, not genre requirements. Use [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]] to identify which expectations the game needs to establish or challenge.
 
 #### **Narrative Integration:**
 
@@ -87,7 +87,7 @@ A character's response to an event can change how the player interprets it. Let 
 
 Choose an art and audio direction that supports the scene and gives useful gameplay information. Intentional contrast can be powerful: cheerful music in a disturbing location may make the player uneasy.
 
-#### [[Crafting and Navigating Player Expectations\|Player Expectations]]:
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations\|Player Expectations]]:
 
 Identify the expectation before subverting it. The player must understand enough of the pattern for a deviation to carry meaning. Check interpretation across cultures and levels of genre familiarity.
 
@@ -95,7 +95,7 @@ Identify the expectation before subverting it. The player must understand enough
 
 World-building and environmental storytelling can imply what happened before the player arrived. A neglected room beside a carefully maintained one can communicate grief or duty without an exposition dump.
 
-#### **[[Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing]]:**
+#### **[[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing]]:**
 
 Decide when the game asks for attention, action or reflection. A tense encounter immediately followed by another may work for a chase, but obscure an important revelation. Timing depends on the intent.
 
@@ -115,7 +115,7 @@ Design describes the desired behavior and experience. Narrative, art, audio and 
 
 A metric measures something specific. Emotion is not directly observable through a playtime counter or facial expression alone. Distinguish ratings players give you, observations, and behavioral indicators.
 
-#### [[Defining Success Metrics\|Define Success Metrics]]:
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Define Success Metrics]]:
 
 Define a question and the evidence that could answer it. For example, after a companion's departure, ask players to describe what the relationship meant. A rating of concern can supplement the answer, but cannot establish an exact intensity of feeling.
 
@@ -287,9 +287,9 @@ Share the profile with relevant disciplines and ask what assumptions it makes ab
 
 Use a shared, accessible location and a named owner for the profiles. Archive older versions so you can understand what changed.
 
-### 2.2 [[Exploring and Identifying Player Motivations and Goals\|Player Motivations and Goals]]:
+### 2.2 [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player Motivations and Goals]]:
 
-Players may seek competition, discovery, social connection, mastery, escape or story. [[PENS Model]] and [[6-11 Framework]] offer different ways to discuss those motivations. Do not treat either as a complete classification of individuals.
+Players may seek competition, discovery, social connection, mastery, escape or story. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] offer different ways to discuss those motivations. Do not treat either as a complete classification of individuals.
 
 ### **2.3 Gaming Habits and Preferences:**
 
@@ -327,7 +327,7 @@ Ask players which moments they remember and why. An understated interaction may 
 
 Study how players communicate, share strategies and find groups. Don't assume a visible community speaks for everyone, and include safety and moderation in social feature planning.
 
-### 2.12 [[Understanding Player Archetypes for Tailored Gaming Experiences\|Player Archetypes]]:
+### 2.12 [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Player Archetypes]]:
 
 Archetypes describe useful recurring behaviors, not immutable player types. A person can seek different experiences across games or even across sessions.
 
@@ -343,9 +343,9 @@ Map the main beats and the range of player routes through them. A quiet moment c
 
 Define what a character wants, what they fear, what they do under pressure and how that changes. An NPC can reveal more through a contradictory action than through an explanation of their entire history.
 
-### [[Prioritizing Player Agency\|Player Agency]]:
+### [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]]:
 
-Give choices a consequence where the experience calls for it. A moral dilemma works best when the alternatives are understood enough to matter. Multiple endings are one option, not a requirement. See [[Narrative Branching]] for the cost and structure of branching.
+Give choices a consequence where the experience calls for it. A moral dilemma works best when the alternatives are understood enough to matter. Multiple endings are one option, not a requirement. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] for the cost and structure of branching.
 
 ## 4. **Gameplay Mechanics:**
 
@@ -385,7 +385,7 @@ Feedback communicates what changed. Rewards give a reason to value an outcome. N
 
 ### **Feedback Systems:**
 
-Show the result of an action promptly enough for the player to associate it with what they did. [[Mastering Clear Action Feedback]] explains the relationship between action, outcome and feedback.
+Show the result of an action promptly enough for the player to associate it with what they did. [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] explains the relationship between action, outcome and feedback.
 
 ### **Reward Structure:**
 
@@ -401,7 +401,7 @@ UX encompasses how players understand, control and navigate the experience.
 
 ### **Uninterrupted Immersion:**
 
-Reduce friction that doesn't serve the design. A tense inventory decision may be intended, while a confusing menu layout is not. [[Clarity Model]] provides more ways to examine information problems.
+Reduce friction that doesn't serve the design. A tense inventory decision may be intended, while a confusing menu layout is not. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] provides more ways to examine information problems.
 
 ### **Accessibility:**
 

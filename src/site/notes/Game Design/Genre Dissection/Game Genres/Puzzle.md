@@ -20,7 +20,7 @@ Start with a rule that can be learned and a goal that can be tested. A puzzle is
 | Failure | Can they explain what went wrong and try again? |
 | Hint | Does it expose the missing information rather than give away every step? |
 
-Test without explaining the solution. Record actions and where the player changes strategies, rather than just completion time. Compare [[Adventure]] for clue-based puzzles and [[Clarity Model]] for clear interaction rules.
+Test without explaining the solution. Record actions and where the player changes strategies, rather than just completion time. Compare [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] for clue-based puzzles and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for clear interaction rules.
 
 For further study, Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition (2014), discusses puzzles as a design topic. Use the lenses as questions to test rather than fixed rules.
 
@@ -64,7 +64,7 @@ Tune level goals separately from random refills. A board with too few useful mov
 
 Physics puzzles make the simulated consequences of forces, mass, friction or motion part of the challenge. The player doesn't need accurate equations, but they need to predict enough to make a meaningful adjustment.
 
-Decide which properties are simulated and which are simplified. Use consistent collision and reset behavior. If small input differences cause wildly different outcomes, check whether the player has adequate control to repeat an experiment. Teach important rules with isolated objects before building large contraptions. Compare [[Simulation]] for more on selecting useful abstractions.
+Decide which properties are simulated and which are simplified. Use consistent collision and reset behavior. If small input differences cause wildly different outcomes, check whether the player has adequate control to repeat an experiment. Teach important rules with isolated objects before building large contraptions. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for more on selecting useful abstractions.
 
 **Games and related examples to study**
 

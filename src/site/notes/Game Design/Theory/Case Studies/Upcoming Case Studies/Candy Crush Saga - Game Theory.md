@@ -14,7 +14,7 @@ King's help articles *Controls: How to Switch and Match Candies*, *Which Game Mo
 
 Most ordinary level play is a decision problem against uncertainty, not a strategic interaction between opponents. A random refill isn't a player choosing a best response. This distinction matters because a Nash equilibrium isn't the right tool for every game with choices.
 
-A useful model for a limited-move puzzle is sequential decision-making. An action changes the board, which changes the next available actions. Chance enters when the board refills. The player can plan a few steps ahead, but may have to revise their plan based on what appears. See [[Puzzle#Match-3 Puzzles\|match-3 puzzles]].
+A useful model for a limited-move puzzle is sequential decision-making. An action changes the board, which changes the next available actions. Chance enters when the board refills. The player can plan a few steps ahead, but may have to revise their plan based on what appears. See [[Game Design/Genre Dissection/Game Genres/Puzzle#Match-3 Puzzles\|match-3 puzzles]].
 
 ## Worked example: Immediate match or future opportunity?
 
@@ -31,7 +31,7 @@ If the goal instead required at least one blocker, both choices would satisfy it
 
 ## Where strategic interdependence can appear
 
-Events with competition or cooperation between players may introduce strategic interactions. Specify the event and its rules before using [[Game Theory]]. A leaderboard with fixed submitted scores is different from a timed competition in which people react to one another.
+Events with competition or cooperation between players may introduce strategic interactions. Specify the event and its rules before using [[Game Design/Theory/Game Theory\|Game Theory]]. A leaderboard with fixed submitted scores is different from a timed competition in which people react to one another.
 
 A developer's decision to sell a booster and a player's decision whether to acquire it can also be modeled as interacting incentives, but that is a commercial system rather than ordinary puzzle solving. A design analysis should examine how costs, disclosures and available alternatives affect player autonomy. Do not assume a purchase is necessary or that a failure was intentionally engineered to cause spending.
 
@@ -46,7 +46,7 @@ Build one small matching board with an objective, a fixed move limit and a contr
 | Does chance overwhelm planning? | Results across fixed and varied refill sequences |
 | Is the difficulty fair? | Available legal moves, success across seeds and availability of meaningful alternatives |
 
-The [[Clarity Model]] is useful for communicating goals and cascade results. [[Defining Success Metrics]] can help separate completion, mastery and perceived fairness.
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is useful for communicating goals and cascade results. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] can help separate completion, mastery and perceived fairness.
 
 ### References
 

@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/aligning-player-expectations-through-iterative-prototyping/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This page covers the practical process. More production case studies are planned.
+> **Status: Under Review.** This page covers the practical process. More production case studies are planned.
 
 A prototype is a way to answer a question before committing to the cost of building the real thing. If you're developing an RPG, you probably don't need a finished character model, a skill tree and six enemy types to find out whether your basic attack and dodge mechanics work together. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] can help you identify the assumptions worth testing before those features become production commitments. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] is a small example of testing rules on paper before building an engine prototype. [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|Greyboxing]] is the corresponding approach for testing spatial hypotheses in a playable level. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] develops this distinction between the question and the kind of prototype needed.
 
-In the [[DORK Model]], iterative prototyping supports Deliberate Design. Build something, put it in front of people, figure out where your assumptions were wrong, and change it. You're testing whether the experience matches your intent, not asking players to design the game for you.
+In the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], iterative prototyping supports Deliberate Design. Build something, put it in front of people, figure out where your assumptions were wrong, and change it. You're testing whether the experience matches your intent, not asking players to design the game for you.
 
 ## Decide what you're testing
 
@@ -31,7 +31,7 @@ Greyboxing means building a playable space with simple shapes instead of final a
 
 Imagine a strategy game where players keep running out of resources. In a test, three players say they need more starting money. Watching the recording shows they spent their resources on units before realizing that buildings generate more income. Increasing the starting money might delay the same failure. Making income readable and introducing the building mechanic earlier might address the real issue.
 
-Record what players actually do separately from what they say. Both are useful. A player's suggested fix is often a good clue about the problem, but it isn't automatically the right solution. See [[Defining Success Metrics]] and [[Player-Centric Decision Making]] for ways of turning those findings into decisions.
+Record what players actually do separately from what they say. Both are useful. A player's suggested fix is often a good clue about the problem, but it isn't automatically the right solution. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] for ways of turning those findings into decisions.
 
 ### Example: a simulation game's progression
 
@@ -43,7 +43,7 @@ Record what players actually do separately from what they say. Both are useful. 
 | Evidence | Which upgrades players plan toward, what they believe is required, and where they stop |
 | Decision | Keep, change or reject the presentation based on the observed problems |
 
-This is a small design test, not proof that the change improves long-term engagement. Check [[Progression Transparency]] for the progression questions behind it.
+This is a small design test, not proof that the change improves long-term engagement. Check [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] for the progression questions behind it.
 
 ## Low-tech prototyping
 
@@ -57,7 +57,7 @@ Paper isn't free of costs. It takes facilitation time and may introduce barriers
 
 An open-world game can prototype NPC interactions, weather and traversal separately. Eventually, put them together. A pleasant traversal mechanic might become irritating when bad weather obscures navigation, and a good conversation system might conflict with the pace of a chase.
 
-Horror is especially dependent on context. A jump scare that works in a single test might become predictable after ten minutes. Test the lead-up, the silence afterward, the player's movement and the narrative information they have at the time. [[Emotional Pacing - Crafting Dynamic Player Experiences]] covers how these parts work across an experience.
+Horror is especially dependent on context. A jump scare that works in a single test might become predictable after ten minutes. Test the lead-up, the silence afterward, the player's movement and the narrative information they have at the time. [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] covers how these parts work across an experience.
 
 ## Keep the pipeline flexible
 

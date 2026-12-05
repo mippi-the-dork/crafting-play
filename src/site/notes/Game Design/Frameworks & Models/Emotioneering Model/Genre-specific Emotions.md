@@ -16,7 +16,7 @@ An emotional palette is a working collection of feelings you want to explore or 
 
 Don't confuse that palette with a list of mechanics, actions or themes. Competition is a relationship between participants, problem-solving is an activity, and immersion is an aspect of experience. Those things can contribute to emotions, but aren't emotion names in themselves. Excitement, relief, regret and satisfaction are more specific descriptions of how a situation might feel.
 
-See [[Genre Dissection]], [[The Player Fantasy Motivation Framework]] and [[Primary and Secondary Emotions]] for different ways of describing these relationships.
+See [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]], [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Primary and Secondary Emotions]] for different ways of describing these relationships.
 
 ## Common emotional palettes by genre and form of play
 
@@ -24,21 +24,21 @@ These examples are starting points for design. Some labels describe genres, othe
 
 | Genre or form of play | Activities or qualities | Possible emotional targets | Game examples |
 | --- | --- | --- | --- |
-| [[Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | #Devil_May_Cry, #Bayonetta |
-| [[Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | #The_Legend_of_Zelda |
-| [[Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | #Mass_Effect |
-| [[Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | #Civilization VI |
-| [[Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | #The_Sims, #Cities_Skylines |
-| [[Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | #Resident_Evil |
-| [[Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | #FIFA series |
-| [[Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | #Street_Fighter, #Mortal_Kombat |
-| [[Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | #Portal |
+| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | #Devil_May_Cry, #Bayonetta |
+| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | #The_Legend_of_Zelda |
+| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | #Mass_Effect |
+| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | #Civilization VI |
+| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | #The_Sims, #Cities_Skylines |
+| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | #Resident_Evil |
+| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | #FIFA series |
+| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | #Street_Fighter, #Mortal_Kombat |
+| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | #Portal |
 | Survival | Managing resources and coping with environmental or other threats. | Tension, anxiety, relief, accomplishment. | #The_Forest |
 | Stealth | Reading threats, concealment, timing and planning. | Suspense, anticipation, relief, pride. | #Metal_Gear_Solid |
-| [[Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | #The_Witcher 3: Wild Hunt |
-| [[Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | #Forza_Horizon |
-| [[Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | #Kerbal_Space_Program |
-| [[Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | #Beat_Saber |
+| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | #The_Witcher 3: Wild Hunt |
+| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | #Forza_Horizon |
+| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | #Kerbal_Space_Program |
+| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | #Beat_Saber |
 | Mystery/Investigation | Interpreting clues, making deductions and testing explanations. | Intrigue, doubt, surprise, satisfaction. | #L_A_Noire |
 | Comedy/Parody | Humor, absurdity, contrast, satire and subversion. | Amusement, surprise, embarrassment. | #South_Park: The Stick of Truth |
 | Interactive Drama | Interpersonal situations, decisions and narrative consequences. | Empathy or concern, regret, affection, unease. | #Heavy_Rain |
@@ -50,7 +50,7 @@ Genre examples also change across entries, modes and players. A competitive raci
 
 ## Combining genre and theme
 
-Theme describes the ideas a game explores. Genre provides patterns of play through which those ideas can be expressed. See [[Thematic Consistency]].
+Theme describes the ideas a game explores. Genre provides patterns of play through which those ideas can be expressed. See [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]].
 
 | Combination | Possible focus | Design opportunity |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ For a horror-survival encounter, fear may come from not knowing where the threat
 
 Players can participate in shaping the situations that give emotions meaning. A strategy player who chooses to save a valuable unit at the cost of an objective may experience different feelings from one who accepts the loss. A detective might be satisfied by their deduction or disappointed when their favored theory is disproved.
 
-This doesn't mean the player needs unlimited choices or control over every event. A tightly authored game can support meaningful decisions about how to act and how to interpret a situation. See [[Prioritizing Player Agency]] and [[Integration with Gameplay - Enhancing Emotional Engagement]].
+This doesn't mean the player needs unlimited choices or control over every event. A tightly authored game can support meaningful decisions about how to act and how to interpret a situation. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay - Enhancing Emotional Engagement]].
 
 ## Subverting genre expectations
 
@@ -89,7 +89,7 @@ Subversion isn't automatically innovative, and mixing genres isn't automatically
 
 Define what expectation you're working with, how players learn it, what changes and what understanding or activity replaces it. If the player never formed the expectation, the surprise might not mean anything. If the exception makes a reliable rule impossible to learn, the result might be confusion rather than surprise.
 
-See [[The Convention Subversion Framework]], [[Balancing Predictability and Surprise - A Delicate Dance]] and [[The Hybridization Collision Matrix]] for related design problems.
+See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]], [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for related design problems.
 
 ## Choosing what to test
 

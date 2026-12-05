@@ -4,11 +4,11 @@
 
 > **Status: Under Review.** This page explains Roberto Dillon's published A.G.E. framework, followed by Crafting Play applications to prototyping, onboarding, controls and design diagnosis.
 
-A player can jump, dash and climb. Those are actions. Using them to navigate a room full of hazards is gameplay. The feeling of getting through a difficult room after several attempts is part of the player's experience.
+A player can jump, dash and climb. Those are actions. Using them to navigate a room full of hazards is gameplay. The feeling of getting through a difficult room after several attempts is part of the player's experience. [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat loops]] offers a practical example of tracing actions through a repeated activity.
 
 The important difference is that a list of actions doesn't tell us what players do with them. And knowing what they do doesn't automatically tell us how they'll feel about it. If you need to work out how an individual action behaves, start with [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions and interactions]]. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|interviews]] offer different evidence about actions, activities and experience.
 
-Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, *Towards the Definition of a Framework and Grammar for Game Analysis and Design*, explicitly connects the layers through rules and goals. It also uses his [[6-11 Framework]] to describe experience.
+Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, *Towards the Definition of a Framework and Grammar for Game Analysis and Design*, explicitly connects the layers through rules and goals. It also uses his [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to describe experience.
 
 ## A.G.E. Architectural Pipeline
 
@@ -42,7 +42,7 @@ To turn an action into a reliable feature, discuss input mapping, response timin
 - Coyote time allows a jump for a short grace period after leaving a ledge.
 - Haptic feedback uses vibration or other touch-based signals to communicate an event.
 
-These techniques can help with a precision platformer. They aren't requirements for every game. A deliberate attack may need commitment and a visible recovery period. [[Creating Intuitive Controls - A Deliberate Approach]] and [[Mastering Clear Action Feedback]] discuss these choices in more detail.
+These techniques can help with a precision platformer. They aren't requirements for every game. A deliberate attack may need commitment and a visible recovery period. [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] discuss these choices in more detail.
 
 ### 2.2 Layer 2: Gameplay (Meso / Structural Tier)
 
@@ -78,7 +78,7 @@ Dillon's diagram describes relationships among layers and their links. This sect
 
 A player who sees a low wall might expect to vault over it. The shape suggests a possibility, but whether the game supports it is a separate question. A player who fears being detected may ignore an available route because it looks dangerous.
 
-[[SSM Framework]] separates the actual system from the story context and the player's mental model. That's useful when the player doesn't even attempt an action you expected them to use.
+[[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] separates the actual system from the story context and the player's mental model. That's useful when the player doesn't even attempt an action you expected them to use.
 
 #### 2. Schema Internalization and Predictive Execution
 
@@ -208,7 +208,7 @@ Use qualitative observations rather than invented percentages of attention.
 
 Introduce actions and constraints in a sequence that fits the audience. Sometimes showing the whole objective first helps an action make sense. Sometimes isolating a verb is best.
 
-Use [[Progression Transparency]] to communicate how practice and new capabilities relate to advancement. Support adjustable controls and optional practice. Don't assume that every player wants mastery of the same activity.
+Use [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] to communicate how practice and new capabilities relate to advancement. Support adjustable controls and optional practice. Don't assume that every player wants mastery of the same activity.
 
 ## Layer-Specific Design Anti-Patterns
 
@@ -232,7 +232,7 @@ A hit that changes enemy health but barely produces sound or animation can feel 
 
 #### 1. Illusion of Choice (Dominant Strategy)
 
-If a heavy attack works better than all the alternatives, players may rely on it. Verify the conditions in which other moves matter. Costs, recovery, enemy behavior or situational strengths can create different uses. [[Nash Equilibrium]] explains formal dominance and equilibrium, which aren't the same as simply observing a popular tactic.
+If a heavy attack works better than all the alternatives, players may rely on it. Verify the conditions in which other moves matter. Costs, recovery, enemy behavior or situational strengths can create different uses. [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] explains formal dominance and equilibrium, which aren't the same as simply observing a popular tactic.
 
 #### 2. Bullet-Sponge Scaling
 
@@ -321,25 +321,25 @@ These bridges are Crafting Play comparisons. Overlap does not mean equivalence b
 | Rules and Gameplay | Mechanics and Dynamics | Gameplay is the resulting activity, not the rule set itself. |
 | Goals and Experience | Aesthetics | Goals connect activities to experience. Neither model guarantees a specific feeling. |
 
-[[MDA Framework]] gives a broad view of game systems and experience. [[RMDA Framework]] uses more defined mechanics and dynamics categories for design traceability.
+[[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] gives a broad view of game systems and experience. [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] uses more defined mechanics and dynamics categories for design traceability.
 
 ### 8.2 A.G.E. and the 6-11 Framework Delivery Pipeline
 
-Dillon directly uses the [[6-11 Framework]] to describe the Experience layer. A chase might involve Survival, Fear and possibly Excitement. Escape might support Joy or Pride. These relationships can run in more than one direction and vary by player.
+Dillon directly uses the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to describe the Experience layer. A chase might involve Survival, Fear and possibly Excitement. Escape might support Joy or Pride. These relationships can run in more than one direction and vary by player.
 
 For the same encounter, a player interested in exploration may react differently from someone trying to avoid a dangerous loss. Use the categories to discuss likely responses and test them rather than claim the actions produce a fixed emotional sequence.
 
 ### 8.3 A.G.E. and the Elemental Tetrad Interdependence
 
-[[Elemental Tetrad Model]] highlights mechanics, story, aesthetics and technology. Each can affect more than one A.G.E. layer. Hardware influences available input and feedback. Mechanics define actions and rules. Visual and audio design support interpretation, while story gives goals context. No one-to-one mapping is required.
+[[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] highlights mechanics, story, aesthetics and technology. Each can affect more than one A.G.E. layer. Hardware influences available input and feedback. Mechanics define actions and rules. Visual and audio design support interpretation, while story gives goals context. No one-to-one mapping is required.
 
 ### 8.4 A.G.E. and the Clarity Model Signal Pipeline
 
-[[Clarity Model]] can help diagnose whether the player recognizes an available action, understands its result and knows the information needed for the next decision. Clarity supports interpretation, not a guaranteed emotional outcome.
+[[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] can help diagnose whether the player recognizes an available action, understands its result and knows the information needed for the next decision. Clarity supports interpretation, not a guaranteed emotional outcome.
 
 ### 8.5 A.G.E. and PENS Need Satisfaction Mapping
 
-[[PENS Model]] explores experiences related to autonomy, competence and relatedness. Responsive controls and understandable challenges may support competence. Multiple meaningful approaches may support autonomy. Shared activities may support relatedness. Observe the experience rather than assuming that the feature automatically satisfies a need.
+[[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] explores experiences related to autonomy, competence and relatedness. Responsive controls and understandable challenges may support competence. Multiple meaningful approaches may support autonomy. Shared activities may support relatedness. Observe the experience rather than assuming that the feature automatically satisfies a need.
 
 ### 8.6 Synthesis Matrix: Cross-Framework Mapping Across A.G.E.
 

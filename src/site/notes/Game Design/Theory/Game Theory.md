@@ -90,7 +90,7 @@ Start with the definition and basic concepts below, then look at the case studie
 ## 8. Interactive Design Elements Influenced by Game Theory
 
 - ### Branching Narratives and Player Choices
-    - Planned: distinguish strategic interaction between characters from ordinary branching choices. See [[Narrative Branching]].
+    - Planned: distinguish strategic interaction between characters from ordinary branching choices. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 - ### Dynamic Game Environments
     - Planned: examine decisions whose consequences depend on an evolving game state.

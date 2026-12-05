@@ -1,0 +1,51 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/currencies-prices-and-exchange/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on currencies, prices and resource exchange.
+
+If a vendor wants 100 coins, the player has a rough idea what that means once they know how coins are earned. If another vendor wants 12 purple tokens, and the only way to get those is to exchange blue tokens at a third vendor, the player has another set of relationships to learn.
+
+A currency is a resource used to pay for or exchange value. Some currencies work across most of a game. Others intentionally limit purchasing power to one activity or reward category.
+
+## Give each currency a job
+
+| Currency design | Example | Reason to separate it |
+|---|---|---|
+| General | Gold used for common equipment | A shared measure of spending power. |
+| Specialized | Research points used for discoveries | Progress tied to a particular activity. |
+| Local | Encounter action points | A budget that resets at a defined boundary. |
+| Tradeable | Tokens exchanged between players | Player-driven value and transactions. |
+
+More currencies don't necessarily make an economy deeper. Ask whether the separation produces a useful choice or prevents an unwanted substitution. If two currencies always convert at a fixed rate and have identical uses, one may be unnecessary.
+
+## Compare prices in context
+
+Suppose a tool costs 60 coins and a player earns 12 coins per successful delivery. Five successful deliveries buy it from an empty balance if there are no other expenses. If each delivery takes four minutes, the direct work represents 20 minutes. Failed runs, other costs, travel and player skills change that estimate.
+
+Opportunity cost is the best alternative the player gives up by spending. A 60-coin tool might compete with three 20-coin repairs. The number alone doesn't tell you whether the tool is a good purchase.
+
+## Check the exchange graph
+
+| Exchange | Input | Output |
+|---|---|---|
+| A to B | 10 A | 5 B |
+| B to A | 5 B | 12 A |
+
+Following both exchanges creates two A from the initial ten without any other cost. If repeatable, the cycle increases A each time. That might be an intentional production system with a time or capacity limit. If not, investigate the cycle before launch.
+
+Check rounding and transaction fees. Each trade must be evaluated using the actual quantities the implementation accepts. A nominal exchange rate may hide a different effective rate at small quantities.
+
+## Prices aren't always fixed
+
+An NPC price can be set by the designer. A market price can depend on supply, demand, available substitutes and which players can trade. A high asking price isn't evidence that an item actually sold for that amount.
+
+Keep price presentation clear before a player commits. If real money is involved, see [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|responsible monetization]] for a separate set of requirements.
+
+## Exercise
+
+Choose three resources and draw their possible conversions. Follow every short cycle, including small quantities and rounding. Record whether it creates anything, what the costs are and whether those costs matter. See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]].
+
+## Further reading
+
+- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).

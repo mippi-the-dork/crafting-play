@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/mastering-clear-action-feedback/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the Deliberate Design and Reliable Consistency principles of the [[DORK Model]] to player actions, using the [[Clarity Model]] as a complementary lens for communication.
+> **Status: Under Review.** This page applies the Deliberate Design and Reliable Consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to player actions, using the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] as a complementary lens for communication.
 
 The player presses jump and nothing appears to happen. They press it again. The character jumps, then performs another action when it lands.
 
@@ -23,11 +23,11 @@ This isn't just a matter of making every action feel immediate. Some actions hav
 | Outcome | What changed as a result? | Attack hits, misses, is blocked or is interrupted. |
 | Recovery | What can the player do next? | Character finishes the recovery state and other actions become available. |
 
-This is a design trace, not a mandatory engine architecture. Some stages are simultaneous or unnecessary for a simple action. Others may be separated across animation, physics, simulation or network systems.
+This is a design trace, not a mandatory engine architecture. Some stages are simultaneous or unnecessary for a simple action. Others may be separated across animation, physics, simulation or network systems. [[Game Design/Combat Design/Combat Game Feel\|Combat game feel]] develops the relationship between accepted contact, reaction and perceived impact.
 
 Keep the actual state separate from its presentation. An animation can suggest that an attack connected even when the hit was blocked. A sound may confirm a button press without confirming that an action was possible.
 
-See [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] for shared feedback conventions and [[Creating Intuitive Controls - A Deliberate Approach]] for input mapping.
+See [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Crafting Clarity - The Art of Clear Feedback Mechanisms]] for shared feedback conventions and [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] for input mapping.
 
 ## Responsiveness and intended timing
 
@@ -78,7 +78,7 @@ The goal is meaningful coordination, not maximum intensity. Too many overlapping
 
 Follow the shared signal language and allow suitable options for reducing motion, changing feedback intensity or using alternate sensory channels. Microsoft's Xbox Accessibility Guideline 103 offers guidance on presenting important visual and audio cues through additional methods. Don't require haptics for essential information when a player doesn't have or use a vibrating controller.
 
-See [[Visual and Audio Representation in Emotional Design]] and [[Creating and Maintaining Consistent Visual Language]].
+See [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design\|Visual and Audio Representation in Emotional Design]] and [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]].
 
 ## Consistency across actions
 
@@ -93,7 +93,7 @@ Decide which parts of the response belong to a shared convention and which are s
 | Rejected actions communicate relevant limitations. | Different states may need different feedback, or communicate through an existing indicator. |
 | A completed task updates the world or relevant progress state. | A puzzle, rescue and crafting action can have distinct presentation. |
 
-Document those patterns and review new actions against them. Good conventions allow players to carry knowledge from one feature to the next. See [[Consistent World Logic - Nurturing Player Engagement]].
+Document those patterns and review new actions against them. Good conventions allow players to carry knowledge from one feature to the next. See [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]].
 
 ## Edge cases and interrupted actions
 
@@ -130,7 +130,7 @@ In a puzzle adventure, repeated attempts to place an already accepted object may
 
 Test with actual players early. QA verifies behavior against requirements, while user research helps determine whether people interpret the experience as intended. Neither replaces the other.
 
-After release, use appropriate reporting channels to collect actionable examples. Acknowledge confirmed issues, communicate verified changes accurately and retest affected scenarios. See [[Post-Launch Assessment]] and [[Building and Maintaining Player Trust]].
+After release, use appropriate reporting channels to collect actionable examples. Acknowledge confirmed issues, communicate verified changes accurately and retest affected scenarios. See [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
 
 ## Further reading
 

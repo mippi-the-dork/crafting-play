@@ -10,7 +10,7 @@ That isn't necessarily a problem with difficulty. The situation may have stopped
 
 An emotional peak is a point or period of relatively strong emotional experience. It could be triumph after a difficult encounter, sorrow following a loss or wonder when discovering something unexpected. A peak can be quiet. Loud music, spectacle and a high number of enemies don't automatically make a moment emotionally important.
 
-Sustaining peaks means maintaining the value of important moments across the experience, not holding the player at maximum emotional intensity for the entire game. See [[Emotional Pacing - Crafting Dynamic Player Experiences]] for the broader rhythm.
+Sustaining peaks means maintaining the value of important moments across the experience, not holding the player at maximum emotional intensity for the entire game. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for the broader rhythm.
 
 ## Set up the moment
 
@@ -20,7 +20,7 @@ Gradual escalation is one way to build anticipation. Start with smaller challeng
 
 ## Keep the situation worth responding to
 
-Imagine the station expedition from [[Emotional Journey Mapping]]. The player is trying to reach shelter while a creature searches the station.
+Imagine the station expedition from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]]. The player is trying to reach shelter while a creature searches the station.
 
 | Stage | Design opportunity | What could undermine it |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ After a demanding encounter, give players an opportunity to reassess the situati
 
 Not every player needs the same amount of time. An experienced player might resolve the encounter quickly, while someone who struggled may need a longer break. Where feasible, let the player choose when to proceed or use reliable gameplay conditions to govern a transition.
 
-Player agency can also shape the peak. A successful strategy, a difficult decision or choosing to help a companion can give the outcome personal meaning. See [[Prioritizing Player Agency]] and [[Forging Emotional Bonds - Player Empathy and Connection]].
+Player agency can also shape the peak. A successful strategy, a difficult decision or choosing to help a companion can give the outcome personal meaning. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]].
 
 ## Examples from games
 
@@ -63,6 +63,6 @@ These examples illustrate design opportunities. They don't establish a universal
 | Players rush through a quiet section. | Their goal doesn't require attention to the content. | Check whether the optional activity supports the theme or intended experience. |
 | Players feel misled by a surprise. | A familiar expectation was broken without sufficient context. | Review the convention and make the exception understandable in retrospect where appropriate. |
 
-Surprise and subversion can renew interest, but don't use them to undermine every reliable signal in the game. See [[Balancing Predictability and Surprise - A Delicate Dance]] and [[Thematic Consistency]].
+Surprise and subversion can renew interest, but don't use them to undermine every reliable signal in the game. See [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]].
 
-Observe the experience before changing the intensity. A longer encounter, louder cue or higher difficulty may address the wrong problem. Ask players which moments stood out, what made them meaningful and when the situation stopped being interesting. Compare those reports with the sequence they actually played, using the approach in [[Defining Success Metrics]].
+Observe the experience before changing the intensity. A longer encounter, louder cue or higher difficulty may address the wrong problem. Ask players which moments stood out, what made them meaningful and when the situation stopped being interesting. Compare those reports with the sequence they actually played, using the approach in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].

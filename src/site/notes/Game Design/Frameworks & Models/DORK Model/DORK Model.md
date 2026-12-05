@@ -4,7 +4,7 @@
 
 > **Status: In Development.** The DORK Model is an original Crafting Play framework created by Mippi. This page explains its four principles and how to put them to work.
 
-You can build a mechanic that passes every functional test and still watch players use it in ways you didn't expect. The controls work, the damage numbers are correct, and the AI does what the spec says. But something about the experience is wrong. For a story-driven application of reliable decisions and communication, try [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], which models how information and a limited resource affect player choice.
+You can build a mechanic that passes every functional test and still watch players use it in ways you didn't expect. The controls work, the damage numbers are correct, and the AI does what the spec says. But something about the experience is wrong. For a story-driven application of reliable decisions and communication, try [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], which models how information and a limited resource affect player choice. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat fundamentals]] provides ways to specify which player behaviors a fight should support before implementing it.
 
 DORK is a way to approach that kind of problem. It connects design intent, the relationships between mechanics, the reliability of the game and the timing of important moments. It also accounts for the work the team has to do to get there. When you're ready to turn that intent into something testable, use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications and system validation]]. [[Game Design/Level and Encounter Design/Level Design Fundamentals\|Level design fundamentals]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]] provide ways to investigate these questions in a level. [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research questions]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnosis]] help test the assumptions behind those design choices.
 
@@ -15,9 +15,9 @@ DORK is a way to approach that kind of problem. It connects design intent, the r
 | Reliable Consistency | Can people trust the way the game and the team operate? |
 | Kairos Moments | Is this the right moment for an action, event or change to happen? |
 
-You can use these questions alongside [[MDA Framework]], which separates rules, behavior and experience. DORK puts more emphasis on design judgment, expectations, timing and production practices. Treat it as a design lens, not a proven prediction of player behavior. The four principles can be used independently or together, depending on the problem.
+You can use these questions alongside [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]], which separates rules, behavior and experience. DORK puts more emphasis on design judgment, expectations, timing and production practices. Treat it as a design lens, not a proven prediction of player behavior. The four principles can be used independently or together, depending on the problem.
 
-If you want to examine a specific information or feedback problem, the [[Clarity Model]] has a narrower focus. [[PENS Model]] looks at player motivation and experienced psychological needs from a different perspective.
+If you want to examine a specific information or feedback problem, the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] has a narrower focus. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] looks at player motivation and experienced psychological needs from a different perspective.
 
 ## 1. **Deliberate Design:**
 
@@ -30,21 +30,21 @@ Every feature needs a reason to exist. A player should be able to understand the
 
 Start by identifying who you are designing for and which experience you want to support. A mobile racing game might benefit from familiar touch controls, but neither age nor platform tells you what every player wants. Observe the audience using the controls before committing to them.
 
-##### [[Navigating Genre Conventions\|Genre Conventions]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Genre Conventions]]:
 
-Players bring expectations from other games. In an RPG, character development or taking on a role may matter more than a specific quest structure. You can deliberately break a familiar convention, but make sure the player has a way to understand the new rule. [[The Convention Subversion Framework]] covers that trade-off.
+Players bring expectations from other games. In an RPG, character development or taking on a role may matter more than a specific quest structure. You can deliberately break a familiar convention, but make sure the player has a way to understand the new rule. [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] covers that trade-off. [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] gives a practical example of tracing deliberate economic decisions through a small set of consistent rules.
 
-##### [[Creating and Maintaining Consistent Visual Language\|Consistent Visual Language]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Consistent Visual Language]]:
 
 Visual language is the pattern of cues that tells the player what an object means or what it can do. A dark visual style may serve a mysterious atmosphere, but interactable objects and dangers still need to be distinguishable. Test the cues with someone who has not been taught them.
 
 #### Reducing Confusion by Implementing Design Elements:
 
-##### [[Creating Intuitive Controls - A Deliberate Approach\|Intuitive Controls]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Intuitive Controls]]:
 
 A control is easier to learn when its relationship to the action makes sense. Steering a vehicle with a wheel can help, but existing habits, device access and the handling model also matter. Test the mapping rather than assuming the real-world analogy solves it.
 
-##### [[Crafting Clarity - The Art of Clear Feedback Mechanisms\|Clear Feedback Mechanisms]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Clear Feedback Mechanisms]]:
 
 After a player acts, they need enough feedback to know what changed. That might be a sound, animation, icon, haptic response or combination. If the action was rejected, communicate why when the game calls for it.
 
@@ -52,7 +52,7 @@ After a player acts, they need enough feedback to know what changed. That might 
 
 Show the player what progress has been made and what remains when it matters. A mission progress indicator or an unlock requirement can support planning. Hidden rewards and discoveries may be more effective when the player does not know every detail.
 
-##### [[Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic]]:
 
 If an object reacts to fire in one room and not in the next, players need a way to understand that difference. The world can contain exceptions, mysteries and surprises. The rules need enough consistency to let players learn from their actions.
 
@@ -62,14 +62,14 @@ If an object reacts to fire in one room and not in the next, players need a way 
 
 Collect observations, interviews and community reports. A repeated complaint can tell you where to investigate, but it does not necessarily tell you how to fix the problem. Decide what to test.
 
-##### [[Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]]:
 
 Prototype the uncertain part before committing to production. If players expect an attack to interrupt an enemy and it does not, test whether the problem is a rule, a cue or the expectation set by earlier encounters.
 
 ### 1.2 Intentional Player Actions:
 #### Enabling Players to Take Actions with Deliberate Intent:
 
-##### [[Mastering Clear Action Feedback\|Clear Action Feedback]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Clear Action Feedback]]:
 
 When a player presses attack, tell them whether the input was accepted. Then communicate what the attack actually did. A sword swinging through an enemy with no hit reaction makes it hard to distinguish a miss, armor or invulnerability. Feedback supports control without having to reveal every hidden rule.
 
@@ -97,11 +97,11 @@ Let decisions alter a system or relationship when doing so supports the experien
 
 #### Social Contract and Creative Subversion:
 
-##### [[Building and Maintaining Player Trust\|Maintaining Player Trust]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Maintaining Player Trust]]:
 
 The player is constantly building a mental model of the game, a working idea of how things behave. If a surprise breaks that model, give them a way to revise it. An unexplained failure can teach the player to stop trusting their own decisions.
 
-##### [[Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise]]:
+##### [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise]]:
 
 Predictability gives the player material to plan around. Surprise makes them reconsider that plan. A familiar enemy appearing in a new formation can change the challenge without changing the rules. You can also make a deliberately unreliable narrator part of the fiction, as long as the experience supports it.
 
@@ -146,7 +146,7 @@ Give the player a reason to care about an action beyond the immediate reward whe
 
 ##### **Dynamic Player Agency:**
 
-Agency isn't the number of options on screen. It is the player's ability to act with meaningful effects. If two approaches produce different risks or consequences, the decision may matter even if both reach the same destination. See [[Prioritizing Player Agency]].
+Agency isn't the number of options on screen. It is the player's ability to act with meaningful effects. If two approaches produce different risks or consequences, the decision may matter even if both reach the same destination. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 ##### **Rewarding Exploration:**
 
@@ -179,7 +179,7 @@ Community discussions can reveal scenarios the team hasn't encountered. A public
 
 ##### **Surveys and Analytics:**
 
-Surveys capture what players say they think or feel. Analytics record selected behaviors in a particular build. A high quit rate at a mission could reflect difficulty, a bug, session length or something outside the game. Use [[Defining Success Metrics]] to choose measurements that address the actual question.
+Surveys capture what players say they think or feel. Analytics record selected behaviors in a particular build. A high quit rate at a mission could reflect difficulty, a bug, session length or something outside the game. Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to choose measurements that address the actual question.
 
 #### Adaptive Design:
 
@@ -197,7 +197,7 @@ Communicate the intent behind important decisions when it helps players understa
 
 ## 2. **Organic Integration:**
 
-A feature can work perfectly on its own and fight the rest of the game. Look at the interaction between systems, pacing and player goals. See [[The Hybridization Collision Matrix]] for a way to investigate those conflicts. On the development side, iteration allows good ideas to change instead of forcing an early plan to remain fixed.
+A feature can work perfectly on its own and fight the rest of the game. Look at the interaction between systems, pacing and player goals. See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for a way to investigate those conflicts. On the development side, iteration allows good ideas to change instead of forcing an early plan to remain fixed.
 
 ### 2.1 Player Discoverability and Progression:
 
@@ -245,7 +245,7 @@ Structure gives exploration direction. Freedom gives the player room to choose. 
 
 ### 2.2 Challenges and Emergent Gameplay:
 
-When two systems interact, don't assume the only useful outcome is the one you originally designed. [[MDA Framework]] distinguishes rules from the behavior that emerges when people play with them.
+When two systems interact, don't assume the only useful outcome is the one you originally designed. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] distinguishes rules from the behavior that emerges when people play with them.
 #### Organic Challenges:
 
 ##### **Mechanics-Driven Challenges:**
@@ -391,7 +391,7 @@ Recognize when an experiment changed a team's understanding of the problem. The 
 
 ##### **Continuous Improvement Loop:**
 
-Use the [[Design Health Check Workbook]] to turn a recurring issue into a hypothesis, candidate fix and test. When a change creates another problem, record that relationship. The goal is to learn, not merely to keep iterating forever.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to turn a recurring issue into a hypothesis, candidate fix and test. When a change creates another problem, record that relationship. The goal is to learn, not merely to keep iterating forever.
 
 ## 3. **Reliable Consistency:**
 
@@ -540,7 +540,7 @@ If a release produces unexpected behavior, investigate and adjust the plan. Cons
 
 ## 4. **Kairos Moments:**
 
-Kairos is used here to mean choosing the right moment, not just a particular time on a clock. A new ability can work well once the player understands what problem it solves, and fail if introduced before that problem is apparent. Timing can be authored, triggered by game state or chosen by the player. See [[Emotional Pacing - Crafting Dynamic Player Experiences]].
+Kairos is used here to mean choosing the right moment, not just a particular time on a clock. A new ability can work well once the player understands what problem it solves, and fail if introduced before that problem is apparent. Timing can be authored, triggered by game state or chosen by the player. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]].
 
 ### **4.1 Strategic Timing in Design:**
 
@@ -564,7 +564,7 @@ Make a choice matter to the situation rather than adding a choice just because t
 
 ##### Adaptive Dialogue Systems:
 
-Use conditions, flags or branching dialogue to respond to previous choices when it serves character or story. Track what the game knows. An NPC responding to something that did not happen undercuts trust. [[Narrative Branching]] covers the structure.
+Use conditions, flags or branching dialogue to respond to previous choices when it serves character or story. Track what the game knows. An NPC responding to something that did not happen undercuts trust. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] covers the structure.
 
 ##### Strategic Challenges:
 
@@ -623,4 +623,4 @@ Imagine you're building an action game with a heavy enemy that can be interrupte
 | Reliable Consistency | Does the cue communicate the same rule every time? | Reproduce the counter from different positions and game states. Check whether the rules and feedback agree. |
 | Kairos Moments | Has the player had a chance to learn the counter before facing pressure from other enemies? | Introduce the enemy in a controlled encounter, then combine it with another threat. Observe whether players transfer what they learned. |
 
-The point isn't to apply four fixes at once. The questions help you identify where the problem might be, choose a change and see whether it makes a difference. The [[Concept Stress-Test Workbook]] is useful before building the feature, and the [[Design Health Check Workbook]] can help investigate it in an existing build.
+The point isn't to apply four fixes at once. The questions help you identify where the problem might be, choose a change and see whether it makes a difference. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful before building the feature, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help investigate it in an existing build.

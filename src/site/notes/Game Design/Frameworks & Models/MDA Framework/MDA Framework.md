@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains the original MDA framework and develops practical ways to use it.
 
-You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you tools for tracing those interactions, and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] helps you test the effects of a parameter change. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] can help establish which changes produced different behavior.
+You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you tools for tracing those interactions, and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] helps you test the effects of a parameter change. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] can help establish which changes produced different behavior. [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] offers a small original rule set for examining how specific mechanics produce different decision patterns.
 
 The #MDA framework gives us three ways to look at that problem. Robin Hunicke, Marc LeBlanc and Robert Zubek presented it in *MDA: A Formal Approach to Game Design and Game Research* (2004).
 
@@ -36,7 +36,7 @@ A button press is input. The action it triggers is the verb, such as jump or rel
 
 ### 1.4 Core Gameplay:
 
-Look for the actions and rules that players return to repeatedly. In a platformer, jumping, movement and landing may underpin the [[Action#Platformer\|platforming]] loop. Supporting mechanics are still important when they give those actions context.
+Look for the actions and rules that players return to repeatedly. In a platformer, jumping, movement and landing may underpin the [[Game Design/Genre Dissection/Game Genres/Action#Platformer\|platforming]] loop. Supporting mechanics are still important when they give those actions context.
 
 ### 1.5 Balancing Act:
 
@@ -48,7 +48,7 @@ Scoring, collision, physics and AI decision rules can all be mechanics when they
 
 ### 1.7 Player Agency:
 
-Available actions create opportunities for agency, but the player also needs meaningful consequences and enough information to act on them. See [[Prioritizing Player Agency]].
+Available actions create opportunities for agency, but the player also needs meaningful consequences and enough information to act on them. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 ### 1.8 Evolution Over Time:
 
@@ -86,7 +86,7 @@ A challenge that matches a player's capabilities may support concentration and e
 
 ### 2.5 Narrative Progression:
 
-The order in which events happen can produce a player's own story. A rescue that succeeds because another player runs out of ammo at the right moment can be memorable even if no one scripted that exact event. [[Narrative Branching]] covers authored consequences.
+The order in which events happen can produce a player's own story. A rescue that succeeds because another player runs out of ammo at the right moment can be memorable even if no one scripted that exact event. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] covers authored consequences.
 
 ### 2.6 Adaptability:
 
@@ -94,7 +94,7 @@ An AI that changes tactics based on state can alter encounter behavior. Dynamic 
 
 ### 2.7 Feedback Loops:
 
-A reinforcing feedback loop amplifies an initial change, while a balancing loop counteracts it. A kill rewarding equipment that makes more kills easier reinforces a lead. An increased maintenance cost for expanded territory can counteract it. These are different from the information feedback in [[Mastering Clear Action Feedback]].
+A reinforcing feedback loop amplifies an initial change, while a balancing loop counteracts it. A kill rewarding equipment that makes more kills easier reinforces a lead. An increased maintenance cost for expanded territory can counteract it. These are different from the information feedback in [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
 
 ### 2.8 Pacing:
 
@@ -120,7 +120,7 @@ The experience is what the player actually takes away from play.
 
 ### 3.1 Definition:
 
-In MDA, aesthetics are qualities of the player's experience. The term is broader than visuals and audio. Compare [[Elemental Tetrad Model]], where aesthetics is used for the sensory presentation of the game.
+In MDA, aesthetics are qualities of the player's experience. The term is broader than visuals and audio. Compare [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]], where aesthetics is used for the sensory presentation of the game.
 
 ### 3.2 Player Experience:
 
@@ -164,7 +164,7 @@ Submission is play as a pastime. A familiar farming routine or a low-demand acti
 
 ### 3.12 Player-Driven Aesthetics:
 
-Players bring different interests, skills and contexts to the same game. A game can support a combination of experiences without trying to appeal to everyone. [[PENS Model\|PENS]] gives another perspective on player experience and motivation.
+Players bring different interests, skills and contexts to the same game. A game can support a combination of experiences without trying to appeal to everyone. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] gives another perspective on player experience and motivation.
 
 ### 3.13 Key Questions:
 
@@ -194,7 +194,7 @@ A phase transition can be triggered by a milestone, a story event, a resource th
 
 ### 4.5 Engagement and Flow:
 
-Changing demands and recovery time can support pacing. Matching challenge and skill is one consideration, not a guarantee of flow. See [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
+Changing demands and recovery time can support pacing. Matching challenge and skill is one consideration, not a guarantee of flow. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
 
 ### 4.6 Examples of Game Phases:
 
@@ -234,7 +234,7 @@ Start with the experience you want the player to have, then identify the behavio
 
 ### 5.2 Understanding Player Motivations:
 
-Observe what players choose and ask why. A genre label does not tell you everyone's motives. [[The Player Fantasy Motivation Framework]] can help turn assumptions into questions.
+Observe what players choose and ask why. A genre label does not tell you everyone's motives. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] can help turn assumptions into questions.
 
 ### 5.3 Tailoring Mechanics to Player Experience:
 
@@ -310,7 +310,7 @@ Use representative players to check whether an interaction makes sense and meets
 
 ### 6.10 Data-Driven Decision-Making:
 
-Choose a measure that answers a question. A high completion rate might reflect understanding, excessive ease or a skip. Pair numbers with observation and see [[Defining Success Metrics]].
+Choose a measure that answers a question. A high completion rate might reflect understanding, excessive ease or a skip. Pair numbers with observation and see [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 
 ## 7. Expanding the Model:
 
@@ -386,7 +386,7 @@ Engagement changes during a session and over the lifetime of a game. Examine spe
 
 ### 8.5 Emotional Impact:
 
-Intended emotional impact is a hypothesis. [[Defining Emotional Objectives in Game Design]] shows how to state an experience goal that can guide the work.
+Intended emotional impact is a hypothesis. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]] shows how to state an experience goal that can guide the work.
 
 ### 8.6 Narrative Integration:
 
@@ -430,7 +430,7 @@ Movement, combat and resource allocation appear across genres but can serve diff
 
 ### 9.3 Dynamic Dynamics:
 
-Identify the behavior characteristic of the experience. In [[Strategy]], anticipating another player's plans may matter more than rapid input. In [[Action]], timing and positioning often carry more weight.
+Identify the behavior characteristic of the experience. In [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]], anticipating another player's plans may matter more than rapid input. In [[Game Design/Genre Dissection/Game Genres/Action\|Action]], timing and positioning often carry more weight.
 
 ### 9.4 Aesthetic Variation:
 
@@ -442,11 +442,11 @@ MDA can help analyze scripted narratives, open-world encounters and competitive 
 
 ### 9.6 Player Engagement Strategies:
 
-In [[Horror]], a limited resource might encourage cautious play and tension. In a strategy game, limited resources might encourage planning. The same mechanic can serve different aesthetics.
+In [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]], a limited resource might encourage cautious play and tension. In a strategy game, limited resources might encourage planning. The same mechanic can serve different aesthetics.
 
 ### 9.7 Innovation and Hybrid Genres:
 
-Hybrid games combine systems that may compete for attention or reinforce each other. Use [[The Hybridization Collision Matrix]] to investigate the specific interactions.
+Hybrid games combine systems that may compete for attention or reinforce each other. Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate the specific interactions.
 
 ### 9.8 Adaptability to Trends:
 
@@ -458,7 +458,7 @@ Define intended player experiences for each audience and scenario. Genre can sug
 
 ### 9.10 Educational and Serious Games:
 
-An educational game can be analyzed using MDA, but enjoyment and learning transfer are separate outcomes. Test the learning goal directly. See [[Educational - Informative]].
+An educational game can be analyzed using MDA, but enjoyment and learning transfer are separate outcomes. Test the learning goal directly. See [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational - Informative]].
 
 ### 9.11 Guiding Development Decisions:
 
@@ -610,7 +610,7 @@ Imagine a prototype where players can dodge twice before recovering stamina. The
 | Dynamics | Players spend their dodges early and get hit during recovery. | Observe whether a clearer windup changes when they dodge. |
 | Aesthetics | Players report that damage feels arbitrary rather than tense. | Ask them to explain why they were hit after the next test. |
 
-Don't assume the stamina meter is the problem. If players cannot read the enemy, making dodge cheaper might hide the issue rather than fix it. The [[Clarity Model]] and [[DORK Model]] offer related ways to examine player expectations and feedback. Record the question and the results in the [[Design Health Check Workbook]].
+Don't assume the stamina meter is the problem. If players cannot read the enemy, making dodge cheaper might hide the issue rather than fix it. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] offer related ways to examine player expectations and feedback. Record the question and the results in the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]].
 
 ## References
 

@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/building-and-maintaining-player-trust/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is supporting guidance for Mippi's original [[DORK Model]], particularly Deliberate Design, Reliable Consistency and the timing of Kairos Moments.
+> **Status: Under Review.** This is supporting guidance for Mippi's original [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], particularly Deliberate Design, Reliable Consistency and the timing of Kairos Moments.
 
 A player learns that dodging through an enemy's attack avoids damage. An hour later, an apparently identical attack hits them in the middle of a dodge. They don't know whether the timing was different, the enemy had a different ability or the game simply ignored its own rules. [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosis]] helps determine whether the problem comes from the rule, its implementation or the way the game communicates it.
 
 The problem isn't that they took damage. It's that they no longer know whether the knowledge they gained earlier is useful.
 
-Player trust is a player's willingness to rely on the game's rules, signals, commitments and operation. It develops through experience. A difficult game can earn trust when its challenges are understandable, while a forgiving game can lose it if its responses seem arbitrary. In multiplayer, that confidence also depends on whether everyone plays under the agreed rules. [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] looks at the limits of design's role in protecting those rules.
+Player trust is a player's willingness to rely on the game's rules, signals, commitments and operation. It develops through experience. A difficult game can earn trust when its challenges are understandable, while a forgiving game can lose it if its responses seem arbitrary. In multiplayer, that confidence also depends on whether everyone plays under the agreed rules. [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] looks at the limits of design's role in protecting those rules. [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|Responsible monetization]] considers trust when real money is involved, including readable terms and explicit purchase decisions. [[Game Design/Combat Design/Defense and Counterplay\|Counterplay]] explores how players learn which responses work under different conditions.
 
 ## The social contract
 
@@ -26,7 +26,7 @@ Some expectations come from the game's promises and design. Others come from pri
 
 An open-world RPG may teach players that certain materials can be affected by magic. That gives them a reason to experiment with those materials elsewhere. They don't need to know every possible outcome, but they need a reliable basis for deciding what to try.
 
-See [[Consistent World Logic - Nurturing Player Engagement]] for the rules and [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] for communication.
+See [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] for the rules and [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Crafting Clarity - The Art of Clear Feedback Mechanisms]] for communication.
 
 ## Creative subversion
 
@@ -43,7 +43,7 @@ Distinguish the things the player learned to rely on from the things they only l
 
 Some games deliberately deny agency or use unreliable narrators. That can serve the design. It doesn't mean every inconsistent rule or misleading purchase should be defended as a creative choice.
 
-See [[The Convention Subversion Framework]] and [[Balancing Predictability and Surprise - A Delicate Dance]].
+See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] and [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]].
 
 ## Maintaining trust as the game changes
 
@@ -77,4 +77,4 @@ Respect the player's right to dislike a surprise. Players aren't responsible for
 4. Fix the appropriate cause. That might involve a rule, presentation, a bug or an inaccurate product promise.
 5. Test whether players can now explain the event and make an informed decision in a comparable situation.
 
-Use [[Mastering Clear Action Feedback]] for action-level problems, [[Post-Launch Assessment]] for released games and [[Design Health Check Workbook]] for recording design investigations.
+Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] for action-level problems, [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] for released games and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for recording design investigations.

@@ -10,7 +10,7 @@
 
 A pitch can sound great on paper and fall apart as soon as you try to play it. Imagine aiming a tank cannon while managing an army and trying to fix a factory that supplies your ammo. All three systems may be fun in their own games, but what happens when they ask for the same player's attention at the same time? If the concept relies on player choice or story reactivity, use [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] to specify which consequences actually need prototyping.
 
-Use this workbook after [[Unfiltered Ideation & The Context Dump]]. It helps you turn a feature list into decisions about what to prototype, where systems could conflict and what you need to learn before committing production time. Look for risks, not reasons to kill promising ideas. The [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|gameplay loop chapter]] provides a way to map the activity you intend to prototype. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] for spatial assumptions that need to be tested with actual movement and camera behavior. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps choose the cheapest test that can address each risk.
+Use this workbook after [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]]. It helps you turn a feature list into decisions about what to prototype, where systems could conflict and what you need to learn before committing production time. Look for risks, not reasons to kill promising ideas. The [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|gameplay loop chapter]] provides a way to map the activity you intend to prototype. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] for spatial assumptions that need to be tested with actual movement and camera behavior. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps choose the cheapest test that can address each risk. For a resource-heavy concept, [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|economy modeling]] can reveal invalid assumptions before implementation. If the concept depends on combat, [[Game Design/Combat Design/Combat Design Fundamentals\|combat fundamentals]] helps define a minimal interaction to test before adding enemy variety.
 
 A core loop can be drawn at different scales. "Explore, fight, collect, upgrade" describes a broad loop. "Watch an enemy, choose a target, aim, act, read the result" describes a smaller recurring activity inside it. The latter also includes thinking and observation, which may leave no immediate trace in the game's state. Emmanuel Guardiola's *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016) proposes a way to model that circulation between player actions. It distinguishes this approach from broad objective, challenge and reward cycles, as well as from input and feedback alone.
 
@@ -174,7 +174,7 @@ Copy the block into your notes with your current assumptions, decisions and ques
 
 ### Step 1: Concept Guardrail
 
-Start with the player fantasy, the role, capability or experience the game is trying to support. You might want players to feel like skilled frontline pilots, commanders making decisions about territory or engineers optimizing a factory. Those are possible goals, not universal reasons people choose an FPS, RTS or automation game. [[PENS Model]] offers a separate perspective on motivation, and [[Defining Emotional Objectives in Game Design]] can help express an experience goal in testable language.
+Start with the player fantasy, the role, capability or experience the game is trying to support. You might want players to feel like skilled frontline pilots, commanders making decisions about territory or engineers optimizing a factory. Those are possible goals, not universal reasons people choose an FPS, RTS or automation game. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] offers a separate perspective on motivation, and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]] can help express an experience goal in testable language.
 
 One risk in a hybrid is **Cognitive Discord**, the workbook's name for demands that conflict in timing, attention or thinking style. Different demands can also create interesting pressure when the player has ways to manage them.
 
@@ -335,7 +335,7 @@ For the camera hand-off, test the following cases with both the proposed protect
 | Vehicle is destroyed while in map view | Does the game communicate the state and provide an intended recovery path? |
 | Player attempts a command during transition | Is the action handled consistently, and is rejected input communicated? |
 
-These are design cases to discuss with engineering and QA. They are not proof that autopilot is the right solution. [[DORK Model]] provides questions about consistency, intentional actions and timing.
+These are design cases to discuss with engineering and QA. They are not proof that autopilot is the right solution. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] provides questions about consistency, intentional actions and timing.
 
 Record the candidate interaction rules and the tests you need to run. Leave unverified decisions open.
 
@@ -420,7 +420,7 @@ If a complex system is important to the game, consider an interface players can 
 
 Change one unfamiliar interface at a time where possible. For example, compare the holographic command interface with a 2D tactical overlay using the same command set. Give a new player the task of sending a squad to defend a location. Watch whether they can locate the command, use it correctly and return to combat.
 
-If both interfaces work, choose based on the intended experience, accessibility and production cost. If neither works, the problem may be the command interaction rather than its presentation. [[Clarity Model]] and [[Navigating Genre Conventions]] can help frame that question.
+If both interfaces work, choose based on the intended experience, accessibility and production cost. If neither works, the problem may be the command interaction rather than its presentation. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]] can help frame that question.
 
 Copy the block into your notes after deciding which innovations to test, retain or defer.
 
@@ -554,7 +554,7 @@ When the team agrees on a testable scope, copy the block. Record the hypothesis,
 
 Copy the master brief below once you have recorded the five phases. Use one decision and validation record per unresolved risk, not just one for the entire project.
 
-This **Preproduction Brief** records the current design hypothesis, key interactions, scope decisions and open questions. Update it when evidence changes the plan. Once work moves into production, the [[Design Health Check Workbook]] can help investigate problems in the playable build.
+This **Preproduction Brief** records the current design hypothesis, key interactions, scope decisions and open questions. Update it when evidence changes the plan. Once work moves into production, the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help investigate problems in the playable build.
 
 ```markdown
 # [Project Working Title] - Concept Stress-Test Brief

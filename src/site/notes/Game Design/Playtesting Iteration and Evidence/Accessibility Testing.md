@@ -6,7 +6,7 @@
 
 A player can't react to a warning they can't perceive. They can't execute a required action if its input demands are incompatible with the way they play. Neither problem tells you whether the intended challenge is interesting.
 
-Accessibility testing investigates barriers that prevent people from perceiving, understanding or interacting with the game. Difficulty and accessibility overlap, but they aren't the same thing. A difficult puzzle can be accessible if a player has the information and tools needed to attempt it.
+Accessibility testing investigates barriers that prevent people from perceiving, understanding or interacting with the game. Difficulty and accessibility overlap, but they aren't the same thing. A difficult puzzle can be accessible if a player has the information and tools needed to attempt it. [[Game Design/Combat Design/Telegraphing and Combat Readability\|Combat readability]] examines access to threat information even when other actions and effects compete for attention.
 
 ## Look at the actual gameplay task
 

@@ -6,7 +6,7 @@
 
 A player walks up to a door, sees a handle, presses interact, and nothing happens. Is the door locked? Is it decorative? Did the input fail? The game knows exactly what happened. The player doesn't. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics, rules and game state]] explains how to model the conditions that determine what the door does.
 
-Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article *The SSM Framework of Game Design*. It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
+Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article *The SSM Framework of Game Design*. It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
 
 | Space | What belongs here | Door example |
 |---|---|---|
@@ -30,7 +30,7 @@ Don't confuse an input with the mechanic. The player presses a button. The movem
 
 Dynamics are what happens when the system's rules interact over time. In that platformer, players may discover that they can bounce off enemies to cross wider gaps, or use moving platforms to avoid a dangerous enemy.
 
-The mechanic provides a possibility. The behavior arises when that possibility meets an encounter, a player decision or another rule. Designers can encourage desired dynamics through constraints and level layouts, but they don't control every combination. [[RMDA Framework]] provides another vocabulary for identifying and working with these interactions.
+The mechanic provides a possibility. The behavior arises when that possibility meets an encounter, a player decision or another rule. Designers can encourage desired dynamics through constraints and level layouts, but they don't control every combination. [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] provides another vocabulary for identifying and working with these interactions.
 
 ## 2. Story
 
@@ -40,7 +40,7 @@ Grip borrows a term from filmmaking for the lower layer of Story space. Mise-en-
 
 A fire hazard in a platformer could be represented as glowing coals, a jet of flame, or an abstract red tile. The simulation may use the same collision rule. The presentation changes what the player expects. Glowing coals suggest heat, while a red tile may only make sense after a tutorial establishes the convention.
 
-This isn't just about making the game look good. When a platform looks solid, players expect to stand on it. When an enemy sounds close, they may plan around an approaching threat. [[Creating and Maintaining Consistent Visual Language]] covers the design of repeatable visual cues.
+This isn't just about making the game look good. When a platform looks solid, players expect to stand on it. When an enemy sounds close, they may plan around an approaching threat. [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] covers the design of repeatable visual cues.
 
 ### 2.2 Drama
 
@@ -60,7 +60,7 @@ Grip uses affordances to refer to possibilities the player attributes to an obje
 | Similar-looking decorative door | Cannot interact | The door should behave like the earlier door |
 | Crate that breaks when hit | Can destroy it | Perhaps other wooden objects will break too |
 
-The player can't inspect a collision component or event graph. They build expectations from what they can observe. If the decorative door uses exactly the same visual language as a functional one, it may create a plausible but wrong expectation. [[Consistent World Logic - Nurturing Player Engagement]] connects this issue to dependable rules.
+The player can't inspect a collision component or event graph. They build expectations from what they can observe. If the decorative door uses exactly the same visual language as a functional one, it may create a plausible but wrong expectation. [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] connects this issue to dependable rules.
 
 ### 3.2 Schemas
 
@@ -82,7 +82,7 @@ The system produces information the presentation can use. It doesn't have to sim
 
 Presentation gives that abstract event context. The object looks like a fuel barrel, flames spread, a sound plays, debris scatters and nearby characters react. Those signals communicate what happened.
 
-Some outputs are more informative than others. A loud explosion establishes something happened, but it may not tell the player whether they caused it or how far its damage extends. Use [[Clarity Model]] to inspect the timing, priority and readability of those signals.
+Some outputs are more informative than others. A loud explosion establishes something happened, but it may not tell the player whether they caused it or how far its damage extends. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to inspect the timing, priority and readability of those signals.
 
 ### 4.3 Mental Model Space
 
@@ -127,7 +127,7 @@ A useful mental model lets a player plan. Someone who expects barrels to explode
 
 The loop gives us a way to trace agency and engagement. If the player can form a reasonable plan and act on it, the resulting feedback helps them refine their understanding. Different players can reach different plans from the same set of possibilities. New rules and surprises may require them to revise their expectations.
 
-[[AGE framework]] helps trace the action, gameplay activity and experience. SSM focuses the investigation on the relationship between behavior, context and interpretation.
+[[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] helps trace the action, gameplay activity and experience. SSM focuses the investigation on the relationship between behavior, context and interpretation.
 
 ## 6. Example of Mental Model Shift
 
@@ -174,7 +174,7 @@ Plot twists can deliberately disrupt an existing schema. A companion betraying t
 
 Compelling characters and believable environments can help players imagine a world beyond the simulation. That doesn't mean every object needs a full simulation. A convincing suggestion of life can sometimes be more useful than a costly feature nobody notices.
 
-Emotions can influence the player's choices and mental model. A fearful player might interpret a distant sound as a threat and avoid an objectively safe corridor. Another player might investigate it. [[Emotioneering Model]] and [[6-11 Framework]] offer other approaches to considering emotional intent without claiming a guaranteed response.
+Emotions can influence the player's choices and mental model. A fearful player might interpret a distant sound as a threat and avoid an objectively safe corridor. Another player might investigate it. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] and [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] offer other approaches to considering emotional intent without claiming a guaranteed response.
 
 ## 8. Adaptive Gameplay in System Space
 

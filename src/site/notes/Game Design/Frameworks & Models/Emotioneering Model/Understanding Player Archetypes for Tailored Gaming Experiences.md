@@ -25,7 +25,7 @@ Bartle's Killer category includes an interest in imposing oneself on other playe
 
 Nick Yee's 2006 study of online game motivations found ten motivation subcomponents grouped into achievement, social and immersion. It offers another way to think about overlapping motives rather than treating a player as one exclusive type. Both works have particular research contexts. Neither establishes a universal classification for every genre.
 
-See [[Exploring and Identifying Player Motivations and Goals]] for ways to identify motives through research, and [[PENS Model]] for a different question about what makes participation feel satisfying.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Exploring and Identifying Player Motivations and Goals]] for ways to identify motives through research, and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] for a different question about what makes participation feel satisfying.
 
 ## Practical archetypes
 
@@ -54,7 +54,7 @@ Consider the distinction between a Collector and a Completionist. A Collector ma
 
 ## Designing for the interests you want to support
 
-You don't need to satisfy all fourteen archetypes in every game. Decide who the game is for, what activities express its identity and what production effort you can justify. See [[The Player Fantasy Motivation Framework]] and [[The Genre Execution and Scoping Blueprint]].
+You don't need to satisfy all fourteen archetypes in every game. Decide who the game is for, what activities express its identity and what production effort you can justify. See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]].
 
 Imagine a co-op expedition game where players investigate ruins, recover artifacts and return safely.
 
@@ -67,13 +67,13 @@ Those interests can be supported by the same expedition rather than four separat
 
 For social features, factor in moderation, accessibility, matchmaking and the cost of maintaining the system. Adding chat or multiplayer to a single-player game just to support an archetype isn't automatically worthwhile.
 
-Progression should follow the intended experience. A new tool can provide room for strategy, exploration or expression. Giving every activity a reward currency can create paperwork instead of meaningful choice. See [[Octalysis Framework]] and [[Prioritizing Player Agency]].
+Progression should follow the intended experience. A new tool can provide room for strategy, exploration or expression. Giving every activity a reward currency can create paperwork instead of meaningful choice. See [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] and [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 ## Research and iteration
 
 Identify behavior in a specific situation before assigning a motive. A player who visits every room might be curious, looking for a required item or following a checklist. Ask them what they were trying to accomplish and why.
 
-Build [[Creating Detailed Personas\|player personas]] from recurring research findings when a representative profile will help the team make decisions. When there isn't evidence yet, mark the profile as a hypothesis.
+Build [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|player personas]] from recurring research findings when a representative profile will help the team make decisions. When there isn't evidence yet, mark the profile as a hypothesis.
 
 During a playtest, record the player's goals, experience with the genre, what opportunities they noticed, what they actually did and why they say they did it. Review the results by context and by the interests the game aims to support. Don't use the archetypes as a way to exclude inconvenient feedback.
 

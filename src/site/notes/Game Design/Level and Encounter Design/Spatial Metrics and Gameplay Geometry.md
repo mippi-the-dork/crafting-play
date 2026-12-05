@@ -26,7 +26,7 @@ Don't use an asset's rendered size as a substitute for its collision bounds. Tes
 
 If a character travels at a constant five meters per second, crossing a twenty-meter straight corridor takes four seconds. That's an estimate. Acceleration, braking, turning, surface effects and obstructions can change the real duration.
 
-For a simple jump model with constant gravity, no air control, starting and ending at the same height, and horizontal speed held at four meters per second, a measured airborne time of 0.8 seconds gives a horizontal range of 3.2 meters. That theoretical distance isn't a safe gap width. Collision shape, takeoff timing, landing constraints and control forgiveness affect the reachable envelope.
+For a simple jump model with constant gravity, no air control, starting and ending at the same height, and horizontal speed held at four meters per second, a measured airborne time of 0.8 seconds gives a horizontal range of 3.2 meters. That theoretical distance isn't a safe gap width. Collision shape, takeoff timing, landing constraints and control forgiveness affect the reachable envelope. [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Spatial combat]] develops the relationship between character position, collision and apparent reach.
 
 Build a test range with gaps and elevations in known increments. Test at low and high approach speeds. Record what most players can do reliably, as well as the physical maximum. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] for input buffering and coyote time.
 

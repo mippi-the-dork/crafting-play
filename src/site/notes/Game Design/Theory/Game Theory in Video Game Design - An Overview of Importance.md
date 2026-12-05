@@ -17,11 +17,11 @@ Suppose attackers pick the north or south entrance, while defenders choose which
 | Enter north | (-1, +1) | (+1, -1) |
 | Enter south | (+1, -1) | (-1, +1) |
 
-Each cell lists attacker payoff first. The numbers are invented for this exercise. No fixed choice works against every opponent choice. Under these symmetric assumptions, each side independently choosing either entrance with equal probability is a mixed-strategy [[Nash Equilibrium]]. Neither side can improve its expected payoff by unilaterally changing its probabilities.
+Each cell lists attacker payoff first. The numbers are invented for this exercise. No fixed choice works against every opponent choice. Under these symmetric assumptions, each side independently choosing either entrance with equal probability is a mixed-strategy [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]]. Neither side can improve its expected payoff by unilaterally changing its probabilities.
 
 Now imagine the north route takes half as long. Or one side can hear footsteps before making a decision. The assumptions have changed. So have the incentives. A useful model begins with those details, not a claim about how real people must behave.
 
-Use the [[Game Theory]] study map to explore the formal concepts and their applications.
+Use the [[Game Design/Theory/Game Theory\|Game Theory]] study map to explore the formal concepts and their applications.
 
 ### Defining Game Theory in the Gaming World
 
@@ -47,15 +47,15 @@ When analyzing a risk, list the relevant outcomes, their values and any justifie
 
 ##### Multiplayer Dynamics and Game Theory
 
-A multiplayer game can contain shared objectives, opposed objectives and partly aligned interests at the same time. A [[Nash Equilibrium]] is a strategy profile in which no player can improve their expected payoff by changing strategy alone. A dominant strategy is at least as good as every alternative against all relevant opponent strategies (strictly better in the strict case). Dominance and equilibrium aren't the same thing.
+A multiplayer game can contain shared objectives, opposed objectives and partly aligned interests at the same time. A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a strategy profile in which no player can improve their expected payoff by changing strategy alone. A dominant strategy is at least as good as every alternative against all relevant opponent strategies (strictly better in the strict case). Dominance and equilibrium aren't the same thing.
 
-[[Cooperative vs. Non-Cooperative Games]] and [[Zero-Sum and Non-Zero-Sum Games]] explain separate ways to classify models.
+[[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] and [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] explain separate ways to classify models.
 
 ##### Impact of Player Decisions on Game Narrative
 
 A branching story isn't automatically a game-theory problem. It may be a single-person decision problem if the alternatives and consequences are fixed. If another character independently chooses whether to make a deal, resist or betray the player, a strategic model may help analyze the interaction.
 
-A choice can affect later resources or relationships without requiring formal game theory. [[Narrative Branching]] is useful for thinking through branches, persistent state and production costs.
+A choice can affect later resources or relationships without requiring formal game theory. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] is useful for thinking through branches, persistent state and production costs.
 
 #### Predictive Modeling of Player Behavior
 
@@ -103,7 +103,7 @@ Challenge can come from having to understand another player's intentions and cho
 
 ##### Sustaining Long-Term Interest
 
-Repeated matches, varied opponents and changing conditions can give familiar rules new meaning. [[Repeated Games and Strategies]] explains why future encounters sometimes affect present choices. Replayability can also come from mastery or exploration without a repeated-game model.
+Repeated matches, varied opponents and changing conditions can give familiar rules new meaning. [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] explains why future encounters sometimes affect present choices. Replayability can also come from mastery or exploration without a repeated-game model.
 
 An adaptive opponent can help someone practice a new strategy, but constant countering may prevent them from learning a consistent rule. Ask what the player should take away from the encounter.
 
@@ -137,7 +137,7 @@ Modify what players know, what they can commit to, or how outcomes affect each p
 
 ##### Encouraging Unique Narrative Structures
 
-Consider a scenario in which two factions want the same resource but can form an agreement. The available choices, information and consequences provide a possible strategic model. Branching dialogue or changing a world state alone is not enough to establish strategic interaction. See [[SSM Framework]] for the relationship between world and system state.
+Consider a scenario in which two factions want the same resource but can form an agreement. The available choices, information and consequences provide a possible strategic model. Branching dialogue or changing a world state alone is not enough to establish strategic interaction. See [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] for the relationship between world and system state.
 
 ##### Promoting Strategic Depth and Complexity
 
@@ -153,7 +153,7 @@ Players have different preferences, contexts and abilities. A model that assumes
 
 ##### Understanding Player Motivations and Behaviors
 
-Bartle's player types (achievers, explorers, socializers and killers) are a model developed in the context of MUDs, not categories generated by game theory or a universal personality test. Use them as possible questions about motivation. [[Understanding Player Archetypes for Tailored Gaming Experiences]], [[PENS Model]] and [[6-11 Framework]] discuss different ways to investigate what players seek.
+Bartle's player types (achievers, explorers, socializers and killers) are a model developed in the context of MUDs, not categories generated by game theory or a universal personality test. Use them as possible questions about motivation. [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Understanding Player Archetypes for Tailored Gaming Experiences]], [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] discuss different ways to investigate what players seek.
 
 ##### Designing Flexible Game Systems
 
@@ -185,7 +185,7 @@ Crafting, resource changes and faction control can create different game states 
 
 ##### Enhanced Player Agency and Immersion
 
-Meaningful consequences can support player agency. The player may value different outcomes, so communicate what is known and uncertain. Personalization can support a chosen experience, but should not silently remove meaningful choices or claim to infer a player's emotions from behavior alone. Read [[Prioritizing Player Agency]] for the wider design concern.
+Meaningful consequences can support player agency. The player may value different outcomes, so communicate what is known and uncertain. Personalization can support a chosen experience, but should not silently remove meaningful choices or claim to infer a player's emotions from behavior alone. Read [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] for the wider design concern.
 
 ### The Power of Game Theory in Crafting Successful Games
 
@@ -209,7 +209,7 @@ Try the entrance example in a small greybox. Test three conditions with the same
 | B | North is shorter but more exposed | Do players use different routes or discover one obvious answer? |
 | C | Defenders receive a readable cue before choosing | Does additional information change attacker choices? |
 
-Record strategy choices, timing, actual outcomes and what players understood. Compare them with the model, then revise either the rules or your assumptions. Don't change every parameter at once. The [[Concept Stress-Test Workbook]] provides a structure for the next test, and the [[Design Health Check Workbook]] can help when examining an existing system.
+Record strategy choices, timing, actual outcomes and what players understood. Compare them with the model, then revise either the rules or your assumptions. Don't change every parameter at once. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] provides a structure for the next test, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help when examining an existing system.
 
 ## Further Reading
 

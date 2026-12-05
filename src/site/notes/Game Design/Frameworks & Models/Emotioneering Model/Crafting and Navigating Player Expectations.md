@@ -22,7 +22,7 @@ An expectation is a prediction the player makes about what the game offers, how 
 | Earlier play | A particular surface has always been climbable. | Preserve the learned rule or communicate a meaningful exception. |
 | Story and culture | The player interprets a gesture, symbol or character role in a particular way. | Investigate different interpretations rather than relying on one assumed audience. |
 
-The [[Clarity Model]] explains how the game communicates possibilities and rules. The [[SSM Framework]] is useful for considering the relationship between simulation, presentation and the mental model players build from them.
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] explains how the game communicates possibilities and rules. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] is useful for considering the relationship between simulation, presentation and the mental model players build from them.
 
 A player familiar with #The_Witcher 3 may expect character progression, exploration and consequential decisions in another RPG. A player of #Call_of_Duty may expect familiar movement and shooting controls, depending on the modes and entries they played. Neither tells us what every RPG or FPS player wants.
 
@@ -39,7 +39,7 @@ Decide which expectations are part of the experience your game promises, which a
 
 Fulfillment depends on implementation. A game may advertise exploration, but a level full of invisible boundaries and inaccessible destinations can undermine that promise. Use QA to verify behavior and player research to understand whether the experience communicates what it offers.
 
-You don't need to add a feature because people expect it. If a game has no jump, teach the player a useful traversal language early and build spaces that support it. See [[The Genre Execution and Scoping Blueprint]] for decisions about convention and scope.
+You don't need to add a feature because people expect it. If a game has no jump, teach the player a useful traversal language early and build spaces that support it. See [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] for decisions about convention and scope.
 
 ## Subverting expectations
 
@@ -49,7 +49,7 @@ In #Spec_Ops: The Line, familiar military shooter actions take on a different me
 
 Neither case means unfamiliarity alone is enough. A rule change needs a purpose and a way for the player to understand what happened, even when that understanding comes later.
 
-See [[The Convention Subversion Framework]] and [[Balancing Predictability and Surprise - A Delicate Dance]] for designing deliberate deviations.
+See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] and [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] for designing deliberate deviations.
 
 ## Cultural context and inclusive design
 
@@ -76,7 +76,7 @@ Consider a survival adventure where a player can restore power to a station but 
 
 Treat those predictions as hypotheses until you've tested them with players. Recruit people with varied genre experience and relevant access needs, not just the team or the most vocal community members.
 
-When an expectation is wrong, decide whether the game should support the expected action, communicate the existing limitation better, or intentionally challenge the assumption. See [[Building and Maintaining Player Trust]] and [[Aligning Player Expectations Through Iterative Prototyping]].
+When an expectation is wrong, decide whether the game should support the expected action, communicate the existing limitation better, or intentionally challenge the assumption. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] and [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]].
 
 ## Further reading
 

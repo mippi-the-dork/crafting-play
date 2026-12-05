@@ -23,7 +23,7 @@ You don't need to learn every framework at once. Start with a game you know well
 
 For example, make a room with a locked door and a switch. What tells the player they can use the switch? How do they know it changed the door? What happens if they try the door first? A model helps explain why the interaction works or fails. The prototype helps you check your explanation.
 
-Once you have a small prototype, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]]. Its chapters build on those first six steps, and the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] gives you a small game you can play and tune without an engine. Next, [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] shows how to put those mechanics to work in a playable space. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|Playtesting, Iteration and Evidence]] to test what you have built and decide what to change.
+Once you have a small prototype, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]]. Its chapters build on those first six steps, and the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] gives you a small game you can play and tune without an engine. Next, [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] shows how to put those mechanics to work in a playable space. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|Playtesting, Iteration and Evidence]] to test what you have built and decide what to change. When you are ready to work with interconnected resources, [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|advanced systems and economy design]] builds on those foundations. If your game involves fighting, [[Game Design/Combat Design/Combat Design\|combat design]] builds on those systems, spaces and evidence.
 
 ## Find the topic you need
 
@@ -37,11 +37,12 @@ If you're trying to solve a problem right now, start wherever it makes sense. Th
 | Design narrative, characters or meaningful choices | [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]], [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]], [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]], [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]] |
 | Understand why someone plays | [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]], [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player Motivations]], [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy]] |
 | Study competition, cooperation or strategic balance | [[Game Design/Theory/Game Theory\|Game Theory]], [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
-| Plan progression and incentives | [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]], [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]], [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] |
+| Design combat, enemies and defensive responses | [[Game Design/Combat Design/Combat Design\|Combat Design]], [[Game Design/Combat Design/Attack Timing and Commitment\|Attack timing]], [[Game Design/Combat Design/Enemy Archetypes and Behaviors\|Enemy archetypes]], [[Game Design/Combat Design/Combat Design Practicum\|Combat practicum]] |
+| Plan progression and incentives | [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|Advanced Systems and Economy Design]], [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]], [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]], [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] |
 | Scope a game or diagnose a build | [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Scoping Blueprint]], [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]], [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] |
 | Learn from another game or a finished project | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
 
-The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] now has a dedicated study path. [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and quest design]] also has a dedicated study path. Economy design and other disciplines have connections throughout the current material, with deeper coverage still being developed. These routes are starting points, not a full curriculum for each discipline.
+The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] now has a dedicated study path. [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and quest design]] also has a dedicated study path. [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|Advanced systems and economy design]] now expands the resource, reward and progression foundations. [[Game Design/Combat Design/Combat Design\|Combat design]] now has a dedicated study path for player actions, enemies, encounters and tuning. Other disciplines will continue to be developed. These routes are starting points, not a full curriculum for each discipline.
 
 ## Table of Contents
 
@@ -60,6 +61,14 @@ The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level d
 ### Narrative & Quest Design
 
 [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]] introduces playable stories, player roles, objectives, quest states, dialogue, branching and narrative production. Start with [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|narrative fundamentals]] or build [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], an original quest prototype.
+
+### Advanced Systems & Economy Design
+
+[[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|Advanced Systems and Economy Design]] explores resource economies, progression, rewards, itemization, crafting, builds and economic balance. Start with [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|game economy fundamentals]] or use [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] to model and test how the rules interact.
+
+### Combat Design
+
+[[Game Design/Combat Design/Combat Design\|Combat Design]] is the study path for combat fundamentals, action timing, readable threats, weapons, defense, enemy roles and boss encounters. Start with [[Game Design/Combat Design/Combat Design Fundamentals\|combat fundamentals]] or try [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], an original paper combat exercise.
 
 ### Frameworks & Models
 
@@ -120,7 +129,7 @@ Use these in the order that fits your project. If you're already in production, 
 
 ### Author Notes
 
-- [[Game Design/Author Notes\|Author Notes]] - About the author, the project, and free tools for developers.
+- [[Game Design/Author Notes\|Author Notes]] - About the author, the living handbook and Unreal Engine tools for developers.
 
 ## How to use the handbook
 

@@ -12,7 +12,7 @@ The aim isn't to keep everyone playing forever. A player who finishes a finite g
 
 ## Establish a baseline before launch
 
-Use the [[Defining Success Metrics\|measurement plan]] to identify the experience you're trying to evaluate. Agree on the data you need, what it can tell you and who will review it. If you're evaluating an emotional objective, preserve the target from [[Emotional Journey Mapping]] alongside any validated pre-release findings.
+Use the [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|measurement plan]] to identify the experience you're trying to evaluate. Agree on the data you need, what it can tell you and who will review it. If you're evaluating an emotional objective, preserve the target from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] alongside any validated pre-release findings.
 
 Track the build, platform, game mode and relevant changes. A new patch, a discount, a new audience or a platform release can change the composition of the player base. Comparing aggregate numbers alone can give a misleading impression of whether a design change helped.
 
@@ -57,7 +57,7 @@ A design issue might actually be an instrumentation problem or a bug. Verify tha
 
 For a live game, a change may affect an economy, matchmaking pool or shared progression system. Consider dependencies and existing player investments. For a finished single-player game, a targeted accessibility or bug fix may be more appropriate than additional content.
 
-See [[Design Health Check Workbook]] and [[Design Autopsy Workbook]] for structuring the review.
+See [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] for structuring the review.
 
 ## Monitoring and comparing versions
 
@@ -67,7 +67,7 @@ Track comparable measures across releases, and separate new and returning player
 
 A before-and-after comparison can be useful, but a difference might be caused by something other than the patch. An appropriate controlled comparison can help when it is feasible and ethical. Agree on the question and evaluation criteria first, and make sure variations don't expose players to unreasonable risks or unfair conditions.
 
-If a change increases completion rates but reduces reported enjoyment or understandable agency, investigate the trade-off. More activity isn't automatically a better experience. See [[PENS Model]] and [[Octalysis Framework]] for different motivational lenses.
+If a change increases completion rates but reduces reported enjoyment or understandable agency, investigate the trade-off. More activity isn't automatically a better experience. See [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] for different motivational lenses.
 
 ## Keeping the feedback loop useful
 

@@ -10,7 +10,7 @@ Game theory studies decisions where the outcome depends on more than one decisio
 
 In a zero-sum model, the total of all players' payoffs is zero for every possible outcome. In a constant-sum model the total is always the same number. We can convert a constant-sum model to a zero-sum one by subtracting fixed amounts that add up to the total. If the total varies across possible outcomes, it's non-zero-sum. The sign of the total can be positive or negative.
 
-This distinction is different from whether the game allows cooperation, or whether the players happen to cooperate. See [[Cooperative vs. Non-Cooperative Games]] for that separate distinction.
+This distinction is different from whether the game allows cooperation, or whether the players happen to cooperate. See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] for that separate distinction.
 
 ### Definition and Examples
 
@@ -51,7 +51,7 @@ A zero-sum payoff structure tells us about incentives, not fairness. A match can
 #### Rewarding Skill and Strategy
 
 - **Skill:** Identify what the game rewards, such as aiming, timing, planning or bluffing. A win alone doesn't isolate the contribution of each skill.
-- **Strategy:** A strategy is a plan for what to do under the relevant circumstances. Look for dominant options and meaningful counterplay. [[Nash Equilibrium]] explains a formal test for unilateral deviations.
+- **Strategy:** A strategy is a plan for what to do under the relevant circumstances. Look for dominant options and meaningful counterplay. [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] explains a formal test for unilateral deviations.
 - **Feedback:** Replays, damage breakdowns and practice tools can help players discover why a choice succeeded or failed.
 - **Variety:** Consider alternate viable approaches. Not every strategy must be equally effective against every opponent.
 
@@ -106,7 +106,7 @@ Competitive and cooperative phases can create different incentives. PvP and PvE 
 
 #### **Dynamic Player Relationships**
 
-Temporary alliances can be interesting when players understand the benefits, commitments and costs of breaking them. Test whether joining an alliance is always optimal, and what happens when a player refuses. Fiction can explain why a truce exists without changing the underlying incentives. [[Repeated Games and Strategies]] examines how future encounters affect choices.
+Temporary alliances can be interesting when players understand the benefits, commitments and costs of breaking them. Test whether joining an alliance is always optimal, and what happens when a player refuses. Fiction can explain why a truce exists without changing the underlying incentives. [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] examines how future encounters affect choices.
 
 ## Game Theory and Player Psychology
 
@@ -114,7 +114,7 @@ Game theory models incentives under stated assumptions. Player psychology concer
 
 ### **Understanding Player Motivations**
 
-A player may value winning, learning, helping a friend or expressing a character. Losing a match can still be a satisfying experience. [[PENS Model]] and [[6-11 Framework]] offer other ways to discuss motivation.
+A player may value winning, learning, helping a friend or expressing a character. Losing a match can still be a satisfying experience. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] offer other ways to discuss motivation.
 
 ### Zero-Sum and Competitive Drive
 

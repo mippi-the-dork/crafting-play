@@ -6,7 +6,7 @@
 
 Among Us (Innersloth, 2018) gives players an unusual problem. The people who appear to share your goal may be working against you. Information is incomplete, conversation changes beliefs and a safe-looking action may become dangerous depending on where somebody else goes. Compare the role of communication here with the group contributions in the [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]], where players can share a goal without having identical personal incentives.
 
-That's a useful setting for [[Game Theory]]. This is an analysis of the rules and incentives, not a claim that Innersloth designed the game using a particular mathematical model.
+That's a useful setting for [[Game Design/Theory/Game Theory\|Game Theory]]. This is an analysis of the rules and incentives, not a claim that Innersloth designed the game using a particular mathematical model.
 
 ## Game Overview
 
@@ -14,13 +14,13 @@ In Classic mode, Crewmates work toward completing tasks or removing all Impostor
 
 The two teams have different information and actions. An Impostor knows who the other Impostors are, while a Crewmate begins without reliable knowledge of everyone else's allegiance. A player might know they saw somebody enter a room, but not what happened after they left.
 
-Read [[Party - Board Games#Social Deduction Games\|social deduction games]] for the genre context. Innersloth's official Among Us game overview describes the basic objectives and voting structure.
+Read [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Social Deduction Games\|social deduction games]] for the genre context. Innersloth's official Among Us game overview describes the basic objectives and voting structure.
 
 ## Game Theory Analysis of #Among_Us
 
 ### Nash Equilibrium in #Among_Us
 
-A [[Nash Equilibrium]] is a profile of strategies in which no player can improve their expected payoff by changing their strategy alone. It isn't a balance between aggression and caution, and there isn't one universal equilibrium for an entire match. The available actions, beliefs, settings and other players' strategies all matter.
+A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a profile of strategies in which no player can improve their expected payoff by changing their strategy alone. It isn't a balance between aggression and caution, and there isn't one universal equilibrium for an entire match. The available actions, beliefs, settings and other players' strategies all matter.
 
 #### Impostor Strategy
 
@@ -49,7 +49,7 @@ No cell is a mutual best response. In this specific model, a mixed equilibrium e
 
 Treat each team as one player and score victory as +1 and defeat as -1. Under standard mutually exclusive win conditions, the terminal contest is zero-sum in this model.
 
-That doesn't mean every task, kill or vote transfers an equal amount of value between people. See [[Zero-Sum and Non-Zero-Sum Games]].
+That doesn't mean every task, kill or vote transfers an equal amount of value between people. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
 #### Non-Zero-Sum Elements
 
@@ -63,7 +63,7 @@ Crewmates have a shared win condition but may disagree about what evidence means
 
 ### Non-Cooperative Play of Impostors
 
-Impostors oppose the crew but can coordinate within their team. In the formal sense, [[Cooperative vs. Non-Cooperative Games\|non-cooperative game theory]] models individual strategy choices without requiring enforceable agreements. Teamwork does not automatically place a game in cooperative game theory.
+Impostors oppose the crew but can coordinate within their team. In the formal sense, [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|non-cooperative game theory]] models individual strategy choices without requiring enforceable agreements. Teamwork does not automatically place a game in cooperative game theory.
 
 ### Repeated Game Strategies
 
@@ -139,7 +139,7 @@ Conversation is a core interaction. Give participants accessible communication, 
 
 ### Real-Time Decision Making
 
-Movement and meetings create a rhythm between uncertain observation and deliberate interpretation. The space needs to support both. See [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] and [[Clarity Model]] for ways to examine feedback and information under pressure.
+Movement and meetings create a rhythm between uncertain observation and deliberate interpretation. The space needs to support both. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for ways to examine feedback and information under pressure.
 
 ## Feedback Mechanisms and Learning
 
@@ -160,4 +160,4 @@ Use task feedback, meeting results and clear role information according to what 
 
 ### References
 
-Innersloth, *Among Us* official game overview and *FAQ*. John Nash (1950), *Equilibrium Points in N-Person Games*. See [[Repeated Games and Strategies]] for further study of repeated interactions.
+Innersloth, *Among Us* official game overview and *FAQ*. John Nash (1950), *Equilibrium Points in N-Person Games*. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.

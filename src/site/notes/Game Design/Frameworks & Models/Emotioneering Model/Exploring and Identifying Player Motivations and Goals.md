@@ -8,7 +8,7 @@ A player goal is what someone is trying to accomplish. A motivation is why it ma
 
 Two players can be trying to reach the same mountain peak for different reasons. One wants to test their traversal skill, while the other wants to know what the view looks like. A third player might be following a friend. If you design the mountain exclusively around a time trial, you may be working against two of those motivations.
 
-The distinction matters because behavior alone rarely tells us why someone did something. Use the [[PENS Model]] to examine autonomy, competence and relatedness. [[Octalysis Framework]] offers another vocabulary for studying incentives and activities. [[The Player Fantasy Motivation Framework]] helps connect reasons for playing to the fantasy the game offers.
+The distinction matters because behavior alone rarely tells us why someone did something. Use the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] to examine autonomy, competence and relatedness. [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] offers another vocabulary for studying incentives and activities. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] helps connect reasons for playing to the fantasy the game offers.
 
 ## Why motivation matters
 
@@ -46,7 +46,7 @@ Behavioral data can show what happened at scale. It can't independently establis
 
 Suppose most players use the same weapon. It could fit their preferred playstyle, be the only weapon they've unlocked, be significantly stronger than the alternatives or simply be the weapon the tutorial taught them to use. Investigate those possibilities before designing another similar weapon.
 
-Collect only useful data, communicate what you're collecting and respect consent and privacy. Compare events with actual gameplay context, observations and player reports. See [[Defining Success Metrics]].
+Collect only useful data, communicate what you're collecting and respect consent and privacy. Compare events with actual gameplay context, observations and player reports. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 
 ### Community interaction
 
@@ -60,13 +60,13 @@ You can test a motive without building a complete game. Give people two ways to 
 
 For example, in a prototype traversal challenge, one path is technically difficult but direct, while another is safer and offers an interesting discovery. Let players choose and ask why. Revise the routes based on what you learn, and test with a different group. Keep the reward, time cost and information available to players in mind when interpreting the choice.
 
-See [[Aligning Player Expectations Through Iterative Prototyping]].
+See [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]].
 
 ## Best practices
 
 Treat a player profile as a working hypothesis, not a permanent label. Players' priorities change as they learn, socialize, become tired or find a new activity. An experienced builder in a sandbox may want guidance when they try the combat system for the first time.
 
-Use [[Understanding Player Archetypes for Tailored Gaming Experiences]] and [[Creating Detailed Personas]] to organize what you've learned. Keep the evidence, assumptions and known gaps attached to those profiles.
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Understanding Player Archetypes for Tailored Gaming Experiences]] and [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]] to organize what you've learned. Keep the evidence, assumptions and known gaps attached to those profiles.
 
 Before making a design change, identify which motive and which player goal it serves. Be honest about conflicts. Competitive fairness might require restrictions that limit creative expression, while unrestricted cooperation might make a survival challenge less demanding. Test the trade-off against the experience the game is meant to provide.
 

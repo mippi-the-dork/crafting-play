@@ -14,7 +14,7 @@ The FIDE *Laws of Chess* effective January 1, 2023, specify legal moves, checkma
 
 A game of perfect information is one in which the player making a decision knows the previous moves and relevant state. In chess there is no hidden hand of pieces or randomly generated next move. Players may not know what the opponent intends, but that is different from hidden game state.
 
-Chess can be modeled as a finite extensive-form game under appropriate termination rules. A strategy specifies actions across positions, not just the next move. This structure supports minimax reasoning: select a move while accounting for the opponent's best possible response. See [[Game Theory]] and [[Strategy#Turn-Based Strategy\|turn-based strategy]].
+Chess can be modeled as a finite extensive-form game under appropriate termination rules. A strategy specifies actions across positions, not just the next move. This structure supports minimax reasoning: select a move while accounting for the opponent's best possible response. See [[Game Design/Theory/Game Theory\|Game Theory]] and [[Game Design/Genre Dissection/Game Genres/Strategy#Turn-Based Strategy\|turn-based strategy]].
 
 ## Worked example: A tiny game tree
 
@@ -33,7 +33,7 @@ This result doesn't mean human players are expected to search all possible futur
 
 With win, draw and loss utilities of +1, 0 and -1, the two players' terminal payoffs sum to zero. The conventional 1, 0.5, 0 points instead produce a constant sum of 1.
 
-Optimal strategies against each other would give a game-theoretic value. Standard chess is not solved, and historical opening popularity or strong engine play is not proof of its exact value. A strong move in a position is not itself a [[Nash Equilibrium]].
+Optimal strategies against each other would give a game-theoretic value. Standard chess is not solved, and historical opening popularity or strong engine play is not proof of its exact value. A strong move in a position is not itself a [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]].
 
 Tournament standpoints may differ. Two players could both prefer a draw to a risky result given league standings. A tournament payoff model might include ranking points or qualification prospects rather than merely the board result.
 
@@ -49,7 +49,7 @@ Chess shows how a small set of piece rules can create a large decision space thr
 | First-mover advantage | How do results vary by seating, experience and rules? |
 | Draw conditions | Are repetition, stalemate and other terminal states understandable? |
 
-Build a fictional two-player grid game with three piece roles and a short horizon. Draw its game tree by hand, compare best responses and test whether the rules produce predictable but interesting outcomes. Review [[Zero-Sum and Non-Zero-Sum Games]] and [[Tabletop]].
+Build a fictional two-player grid game with three piece roles and a short horizon. Draw its game tree by hand, compare best responses and test whether the rules produce predictable but interesting outcomes. Review [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] and [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]].
 
 ### References
 

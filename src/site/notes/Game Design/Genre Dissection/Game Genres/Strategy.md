@@ -4,13 +4,13 @@
 
 # Strategy
 
-**Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
-Strategy games ask players to make decisions about competing goals, resources and future consequences. Tactical decisions tend to concern the immediate situation, while strategic decisions shape the conditions under which later situations happen. Most games contain some mixture of both.
+Strategy games ask players to make decisions about competing goals, resources and future consequences. Tactical decisions tend to concern the immediate situation, while strategic decisions shape the conditions under which later situations happen. Most games contain some mixture of both. [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and resource management]] looks at the economic pressures that make competing plans matter.
 
 Start with the resource or capability that makes choosing necessary. If the player can afford every army, upgrade and expansion at once, they have little reason to plan. Time, information, territory, production capacity, actions and money can all serve as constraints. Give each choice a meaningful opportunity cost, which is what the player gives up by taking one option over another. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Civilization - Game Theory\|Civilization case study]] explores long-term allocation and rival responses, while [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory\|the chess case study]] examines a much more constrained perfect-information contest.
 
-Make the relationship between a decision and its outcome visible. A loss after twenty minutes is difficult to learn from if nothing indicates where the plan failed. Provide useful forecasts, status feedback, history or post-match information without solving the game for the player. See [[Game Theory in Video Game Design - An Overview of Importance\|game theory]] for reasoning about interacting decisions.
+Make the relationship between a decision and its outcome visible. A loss after twenty minutes is difficult to learn from if nothing indicates where the plan failed. Provide useful forecasts, status feedback, history or post-match information without solving the game for the player. See [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance\|game theory]] for reasoning about interacting decisions.
 
 Test different openings, recovery paths and late-game states. A small economic advantage can grow into a decisive lead. Sometimes that's the intended reward for good planning, but players need to understand when a comeback remains possible.
 
@@ -26,7 +26,7 @@ Test different openings, recovery paths and late-game states. A small economic a
 
 Build a small map with two resource sites, three unit roles and one objective. Compare an early attack with an economic opening and a defensive opening. Play from both sides, then change starting resources or visibility. If one opening always wins, investigate the timing windows and opportunity costs before adding more units.
 
-For further study, Subset Games' official Into the Breach description identifies telegraphed enemy attacks as a central feature. Study the game itself for how limited actions, movement and visible intent interact. See [[Genre Glossary]] and [[The Genre Execution and Scoping Blueprint\|genre scope planning]].
+For further study, Subset Games' official Into the Breach description identifies telegraphed enemy attacks as a central feature. Study the game itself for how limited actions, movement and visible intent interact. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|genre scope planning]].
 
 **Games to study**
 
@@ -122,7 +122,7 @@ Multiplayer online battle arenas (MOBAs) often put teams of individually control
 
 Design for interdependence without making teamwork the only way to perform basic actions. Distinct roles, vision, resource allocation and objectives should create reasons to coordinate. A player who falls behind needs to understand what contributions remain useful.
 
-Test hero combinations, map sides, timing of objectives and repeated advantages. A winning fight may lead to additional resources and stronger equipment, increasing the advantage. Tune the degree of snowballing against match length and opportunities for recovery. See [[The Hybridization Collision Matrix]].
+Test hero combinations, map sides, timing of objectives and repeated advantages. A winning fight may lead to additional resources and stronger equipment, increasing the advantage. Tune the degree of snowballing against match length and opportunities for recovery. See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]].
 
 **Games to study**
 

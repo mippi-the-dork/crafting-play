@@ -4,13 +4,13 @@
 
 > **Status: Under Review.** Working notes on resource behavior, with simplified numerical examples.
 
-Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool.
+Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] explores how resource constraints affect recoveries and the number of decisions a player can make before defeat.
 
 Don't start by picking a number for the maximum stamina. Start by asking what decisions stamina is supposed to create.
 
 ## Stocks, flows and limits
 
-A stock is an amount held at a particular moment, like energy in a battery or items in an inventory. A flow is an amount entering or leaving the stock over time. A source adds a resource to the part of the system you're modeling. A sink removes it. A transfer moves it between stocks. A conversion trades one resource for another.
+A stock is an amount held at a particular moment, like energy in a battery or items in an inventory. A flow is an amount entering or leaving the stock over time. A source adds a resource to the part of the system you're modeling. A sink removes it. A transfer moves it between stocks. A conversion trades one resource for another. [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Sources and sinks]] expands this accounting into currencies, trading and shared-world supply.
 
 | Element | Relay station example |
 |---|---|

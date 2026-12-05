@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/creating-and-maintaining-consistent-visual-language/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** Additional game-specific visual breakdowns are planned.
+> **Status: Under Review.** Additional game-specific visual breakdowns are planned.
 
-Visual language is the set of patterns a game uses to communicate meaning through what the player sees. A silhouette tells you what an enemy might do. A material suggests whether a surface can be climbed. An icon tells you which resource you're spending. Players learn these patterns through repeated encounters, so changing them without a reason can cause mistakes even when the art looks great. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] explains how these patterns also help players interpret a space.
+Visual language is the set of patterns a game uses to communicate meaning through what the player sees. A silhouette tells you what an enemy might do. A material suggests whether a surface can be climbed. An icon tells you which resource you're spending. Players learn these patterns through repeated encounters, so changing them without a reason can cause mistakes even when the art looks great. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] explains how these patterns also help players interpret a space. [[Game Design/Combat Design/Telegraphing and Combat Readability\|Combat readability]] applies this language to attacks, responses and outcomes.
 
-This is where the [[DORK Model]] principle of Reliable Consistency and the [[Clarity Model]] overlap. The former asks whether the rules and expectations hold up. The latter gives you a way to build and maintain a shared communication system across the whole game.
+This is where the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] principle of Reliable Consistency and the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] overlap. The former asks whether the rules and expectations hold up. The latter gives you a way to build and maintain a shared communication system across the whole game.
 
 ## A style guide isn't just an art bible
 
@@ -30,7 +30,7 @@ Suppose the game teaches players that a yellow handle marks a manually operated 
 
 The material, handle shape, prompt, sound and animation all communicate the same rules. If one level uses yellow handles as set dressing on inaccessible doors, players will waste time testing them. If a broken door looks exactly like a locked one, they might search the whole level for a key they don't need.
 
-Don't solve every issue by putting another icon on screen. First ask what the door itself can tell the player. [[Consistent World Logic - Nurturing Player Engagement]] covers the rules behind this example, while [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] covers the signals.
+Don't solve every issue by putting another icon on screen. First ask what the door itself can tell the player. [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] covers the rules behind this example, while [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Crafting Clarity - The Art of Clear Feedback Mechanisms]] covers the signals.
 
 ## Make the visual meaning readable
 
@@ -47,7 +47,7 @@ Microsoft's Xbox Accessibility Guidelines 102 and 103 address contrast and alter
 
 ## Theme, animation and technology
 
-A medieval fantasy game and a science fiction game might share the exact same state machine for a door. Their art, sounds and animation should make those rules feel native to each world. See [[Thematic Consistency]] for the wider relationship between theme and systems.
+A medieval fantasy game and a science fiction game might share the exact same state machine for a door. Their art, sounds and animation should make those rules feel native to each world. See [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] for the wider relationship between theme and systems.
 
 Realistic rendering doesn't automatically communicate better than stylization. High-quality shadows, reflections, dense foliage and particle effects can obscure a useful route or an enemy silhouette. A stylized game can have the same problem if every visual element competes for attention. Test both the aesthetic appeal and the readability of actual play.
 

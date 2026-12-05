@@ -1,0 +1,50 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/inventory-and-itemization/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to designing items, storage and equipment decisions.
+
+A player opens a reward chest, receives a sword, opens their inventory, compares 14 stats and discovers the sword is worse than what they already own. That entire interruption may have produced no meaningful decision.
+
+Itemization is the design of the items that exist in the game, how they differ, how players obtain them and what they can do with them. Inventory design determines what players can carry, access, equip, move or discard.
+
+## Give items clear roles
+
+| Role | Example | What the designer needs to specify |
+|---|---|---|
+| Consumable | Healing kit | Effect, quantity, usage conditions. |
+| Equipment | Shield | Slot, behavior, compatibility, trade-offs. |
+| Material | Scrap | Recipe inputs, acquisition and stack rules. |
+| Key item | Access card | Unlocks, ownership, whether it can be lost. |
+| Collection | Trophy | Display, completion or other intended use. |
+
+An item can serve several roles. If a material is also equipped or used as fuel, those interactions need explicit rules.
+
+## Pick capacity rules that fit the decisions
+
+A slot inventory limits the number of items or stacks. A weight limit penalizes heavier items. A grid can make shape and packing part of the experience. An unrestricted inventory avoids much of the management work, but may remove preparation decisions.
+
+Suppose a six-slot inventory allows a tool in one slot and consumable stacks of up to five. Two tools and three full stacks take five slots. If the player finds six more consumables of a new type, only five fit unless they free another slot. Define whether the remaining unit is left in the world, returned to the source or refused as part of an all-or-nothing pickup.
+
+Don't make the player lose something silently.
+
+## Make comparisons about play
+
+A weapon that reloads quickly and one that hits harder can support different situations. Rarity can communicate distribution, but it doesn't automatically tell us which weapon is better for this player. [[Game Design/Combat Design/Weapons and Ability Design\|Weapons and ability design]] focuses on how equipment changes player actions rather than merely its inventory attributes.
+
+Show the effects that matter to a choice. If comparing armor, explain which attacks it protects against, whether movement changes and what the player gives up by replacing the existing item. See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|build design]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]].
+
+## Design the whole item lifecycle
+
+Acquisition, storage, equip, use, repair, upgrade, trade, discard and recovery are separate operations. Decide which are allowed. Define ownership for multiplayer, handling for full storage and whether equipment can be destroyed while assigned to an active loadout.
+
+Make item data reusable so the item designer isn't rebuilding pickup logic for every asset. Engineering owns transaction integrity and persistence, while design specifies the intended results. See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]].
+
+## Exercise
+
+Build an eight-item inventory on paper with two equipment slots and four storage slots. Give the player two encounters that favor different preparations. Observe whether the item limit makes planning interesting or just adds sorting work. Try reducing the item count before adding another sorting feature.
+
+## Further reading
+
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).

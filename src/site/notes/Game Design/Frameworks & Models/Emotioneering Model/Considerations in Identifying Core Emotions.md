@@ -38,14 +38,14 @@ Notice how many of these experiences depend on something that happened earlier. 
 
 Define what gives the player a reason to care. Don't rely on the assumption that an emotional speech automatically establishes attachment. A small sequence in which a companion helps someone, reacts to a player's decision or shares an ordinary moment can give later events meaning.
 
-The fantasy exploration in #The_Elder_Scrolls V: Skyrim provides a context where discovery and curiosity fit the activities players perform. Use [[Genre-specific Emotions]] and [[Thematic Consistency]] to think through the ways genre expectations support or conflict with an emotional target.
+The fantasy exploration in #The_Elder_Scrolls V: Skyrim provides a context where discovery and curiosity fit the activities players perform. Use [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] to think through the ways genre expectations support or conflict with an emotional target.
 
 Metrics can help, but be specific about what they represent. In #Undertale, the player's choices can change encounters and story outcomes. Those choices would be useful contextual data in a study of the player's experience, but observing a choice alone doesn't establish how the player felt. A player may spare a character out of empathy, curiosity, a mechanical goal or prior knowledge.
 
-Record behavior, self-reported emotion and the relevant game state separately. Ask about emotional intensity or duration when appropriate, but don't infer either from playtime or a facial expression alone. See [[Defining Success Metrics]].
+Record behavior, self-reported emotion and the relevant game state separately. Ask about emotional intensity or duration when appropriate, but don't infer either from playtime or a facial expression alone. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 
 ## Revisit the objective as the game changes
 
 Narrative context, the player's understanding and the systems available to them change over time. An early enemy that feels threatening may become familiar once players learn how it works. That's often appropriate. But if the design still depends on fear, the encounter may need a different source of uncertainty, or the emotional objective needs to change.
 
-Write down what you learned in playtests and what the next build will change. Check interpretations across different players, including people with different accessibility needs and familiarity with the genre. Use [[Emotional Journey Mapping]] to track changes across the experience instead of trying to maximize emotional intensity in every scene.
+Write down what you learned in playtests and what the next build will change. Check interpretations across different players, including people with different accessibility needs and familiarity with the genre. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] to track changes across the experience instead of trying to maximize emotional intensity in every scene.

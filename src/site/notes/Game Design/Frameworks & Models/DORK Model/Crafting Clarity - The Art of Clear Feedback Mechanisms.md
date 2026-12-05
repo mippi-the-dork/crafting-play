@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/crafting-clarity-the-art-of-clear-feedback-mechanisms/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the communication and consistency principles of the [[DORK Model]] and [[Clarity Model]] to feedback across the game.
+> **Status: Under Review.** This page applies the communication and consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to feedback across the game.
 
 The player restores power to a station. They hear a generator start, see the lights come on and watch a nearby door unlock. They have a reason to understand that the state of the world changed.
 
@@ -20,7 +20,7 @@ Feedback is information the game communicates about a change, action, result or 
 | Explain a rejected action | A usable door signals that power is unavailable. |
 | Communicate an environmental change | Weather, lighting and relevant indicators reveal that conditions have changed. |
 
-[[Mastering Clear Action Feedback]] focuses on the sequence from player input to outcome. This page focuses on the shared feedback language that applies to actions and ongoing world states.
+[[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] focuses on the sequence from player input to outcome. This page focuses on the shared feedback language that applies to actions and ongoing world states.
 
 ## Build a consistent feedback language
 
@@ -36,7 +36,7 @@ Decide what each cue means before choosing how intense it should be. A hit sound
 
 The same meaning can have different presentations that suit the world. A magical door and a powered door don't need identical sound effects, but their unavailable and successful states should be distinguishable using conventions the player can learn.
 
-See [[Creating and Maintaining Consistent Visual Language]] and [[Consistent World Logic - Nurturing Player Engagement]].
+See [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]].
 
 ## Timing and competition between cues
 
@@ -46,7 +46,7 @@ A storm can approach gradually. A player doesn't need a notification every time 
 
 Feedback also competes for attention. During combat, a warning about an imminent threat may matter more than a reward notification. Review the timing, contrast, mix and placement of signals in actual encounters rather than looking at each cue in isolation.
 
-Art, audio, UX and gameplay should agree on signal meaning and priority. See [[Visual and Audio Representation in Emotional Design]].
+Art, audio, UX and gameplay should agree on signal meaning and priority. See [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design\|Visual and Audio Representation in Emotional Design]].
 
 ## Multiple sensory channels and accessibility
 

@@ -2,15 +2,15 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/narrative-branching/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is a foundation for designing and implementing branching stories. More shipped-game case studies and production examples are planned.
+> **Status: Under Review.** This is a foundation for designing and implementing branching stories. More shipped-game case studies and production examples are planned.
 
 Narrative branching is the use of player actions and game state to determine which narrative content plays out. It can be as small as a changed line of dialogue or as large as an entirely different quest, location or ending. When choices change access to a place, use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths and optional exploration]] to check spatial dependencies. For a practical implementation, [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|branching and reactive narratives]] shows how to separate authored paths from persistent state and account for content costs.
 
-Within the [[DORK Model]], branching is a tool for Deliberate Design and Organic Integration. Decide what the player should be able to influence, what should be authored, and how the game remembers the difference. If you're promising choices, players need to encounter the consequences of those choices.
+Within the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], branching is a tool for Deliberate Design and Organic Integration. Decide what the player should be able to influence, what should be authored, and how the game remembers the difference. If you're promising choices, players need to encounter the consequences of those choices.
 
 ## Decide what the player can influence
 
-Not every decision needs to change the ending. Some choices are about expressing who the character is. Others affect relationships, resources, objectives or which events happen. A linear story can still support agency in how the player approaches its challenges. See [[Prioritizing Player Agency]]. Use [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|thematic consistency]] to ask whether a choice expresses the ideas the story explores, and not just whether another branch can be afforded.
+Not every decision needs to change the ending. Some choices are about expressing who the character is. Others affect relationships, resources, objectives or which events happen. A linear story can still support agency in how the player approaches its challenges. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]. Use [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|thematic consistency]] to ask whether a choice expresses the ideas the story explores, and not just whether another branch can be afforded.
 
 | Choice type | Example |
 |---|---|
@@ -30,7 +30,7 @@ Both options should be understandable from the player's perspective. The player 
 
 Foreshadowing is how you set up information that becomes relevant later. A warning from another character, an earlier demonstration of a faction's behavior or a detail about the NPC's history can all prepare players for consequences without spelling them out.
 
-Surprising the player works best when they can make sense of it afterward. A person they trusted might turn against them, but their motives should be believable in retrospect. [[Balancing Predictability and Surprise - A Delicate Dance]] covers how to use surprise without breaking established expectations.
+Surprising the player works best when they can make sense of it afterward. A person they trusted might turn against them, but their motives should be believable in retrospect. [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] covers how to use surprise without breaking established expectations.
 
 ### Give choices weight
 
@@ -130,7 +130,7 @@ Run a test with players unfamiliar with the story. Let them make a decision and 
 
 A useful review includes players with different cultural backgrounds and experiences, especially when choices involve identity, relationships or sensitive themes. Work with writers, relevant consultants and localization teams when appropriate. Don't assume all players read the same tone into an expression or that your own moral interpretation is universal.
 
-For the next iteration, change the smallest thing that addresses a demonstrated problem. Sometimes it is a missing state condition. Sometimes it's an unclear choice description. Sometimes the entire decision has no real purpose and needs a different design. [[Aligning Player Expectations Through Iterative Prototyping]] covers how to test that kind of question cheaply.
+For the next iteration, change the smallest thing that addresses a demonstrated problem. Sometimes it is a missing state condition. Sometimes it's an unclear choice description. Sometimes the entire decision has no real purpose and needs a different design. [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] covers how to test that kind of question cheaply.
 
 ## Further reading
 

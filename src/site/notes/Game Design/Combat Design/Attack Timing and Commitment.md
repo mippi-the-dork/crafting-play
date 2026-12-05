@@ -1,0 +1,48 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/attack-timing-and-commitment/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to attack phases, timing and interruption rules.
+
+The player presses Attack, sees their character begin a swing and then presses Dodge. What happens? If the attack can always be cancelled, there may be little risk in starting it. If the attack can't ever be cancelled, the player needs to understand the commitment they made.
+
+## Define the phases
+
+| Phase | What happens | Questions to specify |
+|---|---|---|
+| Startup | The action begins before its effect becomes active. | When is movement or cancellation allowed? |
+| Active | The action can apply its effect. | Which targets qualify, and how often? |
+| Recovery | The active effect ended, but some action restrictions remain. | When can the next action begin? |
+
+These are common fighting-game terms that can be useful in other combat genres. A projectile may remain active after the character's recovery ends. A sustained beam can have repeated damage pulses. Don't force every ability into a single hit model.
+
+```text
+Time (ms): 0       200  300                  650
+           |Startup|Active|    Recovery       |
+Next action restricted until 650 unless a defined cancel is available
+```
+
+Use half-open ranges for the example: startup is 0 to just before 200 ms, active is 200 to just before 300 ms, recovery is 300 to just before 650 ms. The total is 650 ms. A hit detected at precisely 300 ms isn't in that active window.
+
+At a fixed 60 simulation steps per second, a 12-step startup lasts 0.2 seconds. A six-step active phase lasts 0.1 seconds. The example's 350 ms recovery is 21 steps. If your simulation isn't fixed at that rate, don't treat rendered frames as simulation time. Be explicit about the clock.
+
+## Design input and cancellation
+
+Input buffering stores an otherwise early request for a short period so it can execute when legal. Cancelling ends one action early to begin another permitted action. These are distinct. Buffering a dodge doesn't mean the current attack has already been cancelled.
+
+| Rule | Example |
+|---|---|
+| Buffer | A dodge requested within the final 100 ms of recovery can execute at the next legal moment. |
+| Cancel | A hit-confirmed attack may transition into a follow-up during a specified interval. |
+| Interrupt | Receiving a certain hit forces a reaction, if the action isn't protected. |
+| Armor | An action resists certain interruptions, but may still take damage. |
+
+Define priority when input, hit reactions and cancellation requests arrive together. A player shouldn't be charged twice for a buffered action or execute a stale request long after the situation has changed.
+
+## Test timing in play
+
+The visual swing, collision window and resource cost need to agree. If timing feels wrong, measure input to action start, animation phase and accepted collision events separately. Use [[Game Design/Combat Design/Combat Game Feel\|combat game feel]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|collision]] before changing the animation's speed.
+
+## Exercise
+
+Specify a quick attack and a slower hit with at least one different commitment. Draw the phases, list allowed follow-ups and test requests just before, at and after every boundary. Try the same specification at different rendering rates. The point isn't to prescribe one frame count for all games. It's to make the timing contract clear.

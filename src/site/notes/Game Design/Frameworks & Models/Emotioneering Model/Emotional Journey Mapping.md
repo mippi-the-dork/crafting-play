@@ -12,7 +12,7 @@ It works for narrative, combat, puzzles and systems. Start with a small part of 
 
 ## Planning the journey
 
-Begin with the [[Defining Emotional Objectives in Game Design\|emotional objectives]]. Decide what matters about the experience, rather than picking an emotion because it sounds interesting. A horror game might aim for dread, fear and relief, while an adventure game might emphasize curiosity, discovery and pride.
+Begin with the [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objectives]]. Decide what matters about the experience, rather than picking an emotion because it sounds interesting. A horror game might aim for dread, fear and relief, while an adventure game might emphasize curiosity, discovery and pride.
 
 Think about these separately:
 
@@ -24,7 +24,7 @@ Think about these separately:
 
 A high-intensity experience isn't necessarily unpleasant, and a quiet one isn't necessarily positive. An intense victory and an intense defeat have very different meanings. Don't use one vertical line on a chart to represent every property of an emotional experience. If you draw a curve, label what it represents and whether it's a design target or collected evidence.
 
-See [[Primary and Secondary Emotions]] for the limitations of treating emotion labels as fixed categories.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Primary and Secondary Emotions]] for the limitations of treating emotion labels as fixed categories.
 
 ## A worked example: returning from an expedition
 
@@ -56,7 +56,7 @@ Start with the likely route, then map alternatives that could change the experie
 
 Map repeatable emotional patterns as well as major narrative beats. A good combat encounter may repeatedly offer anticipation, pressure, an opportunity to act and a moment of resolution. The exact timing and result are determined partly by the player.
 
-See [[Narrative Branching]] for authored alternatives, and [[Emotional Pacing - Crafting Dynamic Player Experiences]] for controlling the conditions and rhythm around those alternatives.
+See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] for authored alternatives, and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for controlling the conditions and rhythm around those alternatives.
 
 ## Examples from games
 
@@ -79,7 +79,7 @@ Record the situations the player encountered, skipped or repeated. Ask them to d
 
 Compare the reported experience with the planned experience. A different emotion can still be desirable if it serves the game. Investigate the cause of unwanted differences before changing the content.
 
-Keep the map manageable. Update it when the encounter changes, assign responsibilities to the relevant disciplines and verify major transitions as part of the next playtest. See [[Defining Success Metrics]] for how to track the evidence.
+Keep the map manageable. Update it when the encounter changes, assign responsibilities to the relevant disciplines and verify major transitions as part of the next playtest. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for how to track the evidence.
 
 ## Further reading
 

@@ -6,7 +6,7 @@
 
 An encounter is a situation that asks the player to respond. Combat is one kind of encounter. Crossing a moving hazard, negotiating with a character, operating several machines under pressure and coordinating a group traversal are encounters too.
 
-Adding more enemies isn't the same thing as designing a more interesting encounter. A single enemy and a useful piece of cover might create a better decision than six enemies standing in the open.
+Adding more enemies isn't the same thing as designing a more interesting encounter. A single enemy and a useful piece of cover might create a better decision than six enemies standing in the open. [[Game Design/Combat Design/Enemy Group Composition\|Enemy group composition]] expands on how several recognizable combat roles can create new decisions or remove intended openings.
 
 ## Describe the situation before populating it
 

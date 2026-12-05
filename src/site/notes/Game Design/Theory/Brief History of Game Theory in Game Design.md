@@ -4,7 +4,7 @@
 
 Game theory didn't start as a way to make video games. It developed through problems in law, mathematics, economics and biology. Those problems give us useful tools for analyzing choices in games today.
 
-This timeline follows two threads: the history of mathematical [[Game Theory]] and examples of strategic interaction in video games. A game can illustrate a theory without its developers having deliberately used that theory.
+This timeline follows two threads: the history of mathematical [[Game Design/Theory/Game Theory\|Game Theory]] and examples of strategic interaction in video games. A game can illustrate a theory without its developers having deliberately used that theory.
 
 > **Status: Under Review.** The historical notes and design examples are a starting point for study.
 
@@ -18,7 +18,7 @@ The early mathematical work addresses specific problems, such as dividing an est
 
 ## The Impact of Game Theory on Game Design
 
-Start with a real design problem. What can each player do, what does each player know, and what do they stand to gain or lose? [[Game Theory in Video Game Design - An Overview of Importance|Game theory in video game design]] explains how to build a small model without confusing its predictions with the results of a playtest.
+Start with a real design problem. What can each player do, what does each player know, and what do they stand to gain or lose? [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance\|Game theory in video game design]] explains how to build a small model without confusing its predictions with the results of a playtest.
 
 ## Through the Years: [Chronology of Game Theory](https://drive.google.com/file/d/1-SMx4CYlZT3HdEIi8LZVGXSinVY_Bi9I/view?usp=drive_link)
 
@@ -48,7 +48,7 @@ Notice how the allocation rule changes with the available resources. Equal share
 
 Robert Aumann and Michael Maschler showed in 1985 that the allocations correspond to the nucleolus of an appropriately constructed bankruptcy game. The nucleolus is a solution concept that compares the shortfalls of every possible coalition. It minimizes the largest shortfall first, then the next largest, and so on, subject to the allocation constraints.
 
-For a designer, think of a guild splitting an insufficient reward among members with competing claims. [[Cooperative vs. Non-Cooperative Games|Cooperative game theory]] gives us tools for checking whether a proposed split is stable or how it treats competing groups. A mathematical allocation doesn't tell us on its own whether players will consider it fair.
+For a designer, think of a guild splitting an insufficient reward among members with competing claims. [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative game theory]] gives us tools for checking whether a proposed split is stable or how it treats competing groups. A mathematical allocation doesn't tell us on its own whether players will consider it fair.
 
 ### 1700s: The Beginnings of Mathematical Strategy
 
@@ -68,7 +68,7 @@ Waldegrave's solution is commonly cited as an early example of a minimax mixed s
 
 #### Impact and Recognition
 
-This was a solution to a particular game, not a general minimax theorem. For a modern example of the same reasoning, a dueling game might make it costly to always attack from one direction. The defender can exploit that pattern. See [[Zero-Sum and Non-Zero-Sum Games|zero-sum games]] for the formal assumptions.
+This was a solution to a particular game, not a general minimax theorem. For a modern example of the same reasoning, a dueling game might make it costly to always attack from one direction. The defender can exploit that pattern. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|zero-sum games]] for the formal assumptions.
 
 ### 1800s: Economic Models and Evolutionary Theory
 
@@ -78,7 +78,7 @@ Economics and biology introduced problems in which the payoff from a choice depe
 
 In *Researches into the Mathematical Principles of the Theory of Wealth* (1838), Augustin Cournot modeled competition between two producers. Each firm chooses how much to produce, and its profit depends on both firms' output through the market price.
 
-A Cournot equilibrium occurs when each firm's output is a best response to the other's. This is a specific example of what we now call a [[Game Design/Theory/Nash Equilibrium|Nash equilibrium]], more than a century before Nash's general formulation. Cournot didn't invent the modern term or the general theory.
+A Cournot equilibrium occurs when each firm's output is a best response to the other's. This is a specific example of what we now call a [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]], more than a century before Nash's general formulation. Cournot didn't invent the modern term or the general theory.
 
 #### 1871: Charles Darwin and Evolutionary Game Theory
 
@@ -142,15 +142,15 @@ Von Neumann and Morgenstern's *Theory of Games and Economic Behavior* (1944) est
 
 Nash introduced his equilibrium result in *Equilibrium Points in N-Person Games* (1950) and developed non-cooperative games in his 1950 doctoral thesis. The linked journal paper, *Non-Cooperative Games*, was published in 1951. The supplied PDF contains that journal article.
 
-A [[Game Design/Theory/Nash Equilibrium|Nash Equilibrium]] is a strategy profile where no player can improve their own expected payoff by changing strategy alone, given the other players' strategies. Every finite game has at least one Nash equilibrium when mixed strategies are available.
+A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a strategy profile where no player can improve their own expected payoff by changing strategy alone, given the other players' strategies. Every finite game has at least one Nash equilibrium when mixed strategies are available.
 
-A Nash equilibrium needn't be fair, efficient or unique. It's a stability concept under specified assumptions. Learn how these models differ from coalition-based approaches in [[Cooperative vs. Non-Cooperative Games|Cooperative vs. Non-Cooperative Games]].
+A Nash equilibrium needn't be fair, efficient or unique. It's a stability concept under specified assumptions. Learn how these models differ from coalition-based approaches in [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]].
 
 #### 1952: Merrill M. Flood's "[Some Experimental Games](https://drive.google.com/file/d/1aYZtMLdNfgbyvzizxRSTAW54OwF8YJ4i/view?usp=drive_link)"
 
 Merrill Flood and Melvin Dresher conducted an experiment in 1950 involving the payoff structure now associated with the Prisoner's Dilemma. Flood reported experimental games in a 1952 RAND memorandum, *Some Experimental Games*, followed by a 1958 journal publication of the same title.
 
-The dilemma highlights a conflict between individual incentives and collective outcomes. Both players can be better off if both cooperate, even though defection is individually advantageous regardless of the other's action in the standard one-shot game. [[Repeated Games and Strategies|Repeated games]] explain why future interactions can change the incentives.
+The dilemma highlights a conflict between individual incentives and collective outcomes. Both players can be better off if both cooperate, even though defection is individually advantageous regardless of the other's action in the standard one-shot game. [[Game Design/Theory/Repeated Games and Strategies\|Repeated games]] explain why future interactions can change the incentives.
 
 #### 1956: Melvin Dresher's "[Theory of Games of Strategy](https://drive.google.com/file/d/17okq915hnul1FMo4CNkvNmN3SqXJRdES/view?usp=drive_link)"
 

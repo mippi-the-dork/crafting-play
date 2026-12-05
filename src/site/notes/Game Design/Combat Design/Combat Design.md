@@ -1,0 +1,47 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This is a study path for designing playable combat systems and encounters. Specialist work on competitive fighting games, tactical combat, multiplayer networking and large-scale simulations will be expanded separately.
+
+An enemy swings at the player. The player dodges, recognizes an opening and lands a hit. For a few seconds, the rules, animation, sound, camera, level geometry and enemy behavior all have to agree on what's happening. If one of them doesn't, a perfectly reasonable damage value won't save the experience.
+
+Combat design is the work of establishing those interactions, the decisions they create and the circumstances in which players use them. It includes the tools the player uses, the threats they face, what they know and how the game responds.
+
+## Study path
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Combat Design/Combat Design Fundamentals\|Combat Design Fundamentals]] | Establish combat intent, fantasy and scope. |
+| [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat Loops and Decision Making]] | Model the repeated decisions inside a fight. |
+| [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]] | Specify timing windows, recovery and cancellation. |
+| [[Game Design/Combat Design/Telegraphing and Combat Readability\|Telegraphing and Combat Readability]] | Communicate threats, opportunities and outcomes. |
+| [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]] | Connect collision, range, position and presentation. |
+| [[Game Design/Combat Design/Damage Health and Survivability\|Damage Health and Survivability]] | Model damage, defense and survival without reducing combat to numbers. |
+| [[Game Design/Combat Design/Melee Combat Design\|Melee Combat Design]] | Shape close-range actions, movement and commitment. |
+| [[Game Design/Combat Design/Ranged Combat Design\|Ranged Combat Design]] | Design aiming, projectiles, distance and pressure. |
+| [[Game Design/Combat Design/Weapons and Ability Design\|Weapons and Ability Design]] | Give tools distinct jobs and readable trade-offs. |
+| [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]] | Design proactive and reactive responses to threats. |
+| [[Game Design/Combat Design/Enemy Archetypes and Behaviors\|Enemy Archetypes and Behaviors]] | Build enemies that produce understandable decisions. |
+| [[Game Design/Combat Design/Enemy Group Composition\|Enemy Group Composition]] | Combine threats, manage attention and coordinate attacks. |
+| [[Game Design/Combat Design/Boss Design\|Boss Design]] | Build a distinct challenge from the game's established language. |
+| [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] | Arrange pressure, opportunities and recovery inside and between fights. |
+| [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] | Investigate the response from input to perceived impact. |
+| [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] | Compare tools and encounters under actual conditions. |
+| [[Game Design/Combat Design/Combat Documentation and Production\|Combat Documentation and Production]] | Specify behavior, dependencies and team ownership. |
+| [[Game Design/Combat Design/Combat Playtesting\|Combat Playtesting]] | Investigate execution, comprehension and experience. |
+| [[Game Design/Combat Design/Combat Design Practicum\|Combat Design Practicum]] | Build and evaluate an original deterministic combat model. |
+
+## Where this fits
+
+Start with [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] if you're new to designing actions and states. Combat encounters use the same objectives, routes and spatial relationships covered in [[Game Design/Level and Encounter Design/Level and Encounter Design\|level and encounter design]]. Resources, loadouts and progression build on [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|economy and systems design]].
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is particularly useful when several threats compete for the player's attention. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] helps connect deliberate actions, reliable behavior, related systems and the timing of meaningful moments.
+
+Combat isn't mandatory for games. These chapters deal with fictional game mechanics, not real fighting or weapon training. Some ideas, such as timing, readable pressure and counterplay, also apply to racing, sports and nonviolent encounters.
+
+## Further reading
+
+- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

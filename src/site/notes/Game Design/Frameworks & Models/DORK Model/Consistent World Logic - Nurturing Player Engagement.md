@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/consistent-world-logic-nurturing-player-engagement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the Deliberate Design, Organic Integration and Reliable Consistency principles of Mippi's [[DORK Model]] to world rules.
+> **Status: Under Review.** This page applies the Deliberate Design, Organic Integration and Reliable Consistency principles of Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to world rules.
 
 A player burns a wooden barricade to reach a room. Later, they find another barricade made from the same material, use the same tool and get no reaction. Is this a different kind of wood? Is the tool out of fuel? Did the level designer forget to mark the object as flammable?
 
@@ -12,7 +12,7 @@ Consistent world logic means the game establishes relationships between objects,
 
 ## The rule, the state and the player's understanding
 
-The [[SSM Framework]] distinguishes the simulation, its presentation and the player's mental model. A mental model is a working explanation of how the player believes the game operates. That explanation may differ from the rules actually implemented.
+The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] distinguishes the simulation, its presentation and the player's mental model. A mental model is a working explanation of how the player believes the game operates. That explanation may differ from the rules actually implemented.
 
 | Layer | Example |
 | --- | --- |
@@ -23,7 +23,7 @@ The [[SSM Framework]] distinguishes the simulation, its presentation and the pla
 
 A different outcome can be consistent if the relevant state is different. The difficulty is making the difference available to the player at the right time.
 
-See [[Clarity Model]] for the game's shared language of rules and signals.
+See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for the game's shared language of rules and signals.
 
 ## Establish cause and effect
 
@@ -65,7 +65,7 @@ Narrative can give the rules context. If electricity is scarce, a level might sh
 
 Character progression can work in much the same way. A character learns to use a new tool through an encounter, and that capability becomes available in later spaces. Not every ability needs an elaborate story justification, but changes should be compatible with the player's understanding of the character and the game.
 
-Sometimes the design deliberately contradicts a familiar rule. A magical storm could change the behavior of equipment, or an unreliable narrator might misrepresent an event. Establish the new conditions when the experience requires it and let the player learn from the change. See [[Thematic Consistency]] and [[Balancing Predictability and Surprise - A Delicate Dance]].
+Sometimes the design deliberately contradicts a familiar rule. A magical storm could change the behavior of equipment, or an unreliable narrator might misrepresent an event. Establish the new conditions when the experience requires it and let the player learn from the change. See [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] and [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]].
 
 ## Testing world logic
 
@@ -80,4 +80,4 @@ If they predict the wrong outcome, investigate the source of their expectation. 
 | A readable exception invalidates a useful strategy everywhere else. | Revisit the scope and purpose of the exception. |
 | The story implies a consequence the mechanics never support. | Agree on whether to change the story, the rule or the expectation. |
 
-Use [[Building and Maintaining Player Trust]] to examine the expectations involved and [[Design Health Check Workbook]] to record the correction and follow-up test.
+Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] to examine the expectations involved and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to record the correction and follow-up test.

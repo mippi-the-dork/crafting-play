@@ -1,0 +1,51 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-balancing-and-tuning/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to comparing combat tools and tuning them against intended behavior.
+
+A shotgun-like fictional weapon and a long-range beam have different purposes. Balancing them doesn't require that they deal identical damage at every distance. It requires understanding the situations where each is supposed to matter.
+
+Combat balance is a relationship between tools, threats, rules and outcomes relative to the game's design goals. Tuning changes the parameters of those relationships.
+
+## Establish a comparable test
+
+Imagine an attack has a 0.2-second startup, resolves one hit of 18 damage at 0.2 seconds and has a total cycle of 0.6 seconds. Its ideal long-run damage rate is 30 per second. Another attack deals 30 damage at 0.5 seconds and has a one-second cycle, also 30 per second.
+
+| Condition | First action | Second action |
+|---|---:|---:|
+| A 0.4-second opening from a ready state | 18 damage | 0 damage |
+| A 0.55-second opening from a ready state | 18 damage | 30 damage |
+| Uninterrupted long-run rate | 30 per second | 30 per second |
+
+The numbers assume no misses, protection, delays or changes in legal action availability. They describe successful hits, not whether the player can safely complete recovery before the opening ends. That distinction matters when comparing commitment.
+
+## Use actual thresholds
+
+Damage, stun duration, range and resource costs often create breakpoints. If an enemy requires five hits at one value and four at another, a small change can have a large effect on the player's exposures to attack.
+
+Investigate effects on other systems. Faster fights may consume fewer healing resources, change progression income and reduce the time other enemies have to act. A change to combat is sometimes a change to the [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|economy]] or [[Game Design/Combat Design/Combat Encounter Pacing\|encounter pacing]].
+
+## Build a tuning matrix
+
+| Test condition | What to compare |
+|---|---|
+| Isolated target | Accepted hits, duration and resource use. |
+| Moving target | Target tracking, misses and openings. |
+| Mixed enemy group | Threat priority and defensive opportunities. |
+| Low resources | Available recovery and fallback choices. |
+| Different player experience levels | Comprehension, execution and learning. |
+| Different loadouts | Combined effects, weaknesses and dominance. |
+
+Don't assume that a high win rate proves a tool is overpowered. It may be used by experienced players, selected for favorable situations or simply easier to understand. Combine data with observation and controlled comparisons.
+
+## Tune in traceable steps
+
+Write down the baseline, predicted outcome, changed parameter and test condition. If an action needs coordinated timing and animation changes, record that group of changes together. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
+
+In [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], increasing near-zone damage from two to three changes which sequences survive. This creates a measurable balance change without requiring a claim about how much real players enjoy it.
+
+## Further reading
+
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

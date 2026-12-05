@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on designing useful gameplay event records and interpreting them in context.
 
-Telemetry is data recorded by the game about what happens during play. Analytics is the process of examining that data to answer a question. A dashboard showing ten million events doesn't tell you anything useful unless you know what those events mean, when they're recorded and which players they represent.
+Telemetry is data recorded by the game about what happens during play. Analytics is the process of examining that data to answer a question. A dashboard showing ten million events doesn't tell you anything useful unless you know what those events mean, when they're recorded and which players they represent. [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Economic accounting]] helps determine which resource creation, removal and transfer events need to be recorded separately. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] develops how event definitions help diagnose an accepted attack, a rejected request and a valid hit.
 
 Start with the design question, then ask what information you need.
 

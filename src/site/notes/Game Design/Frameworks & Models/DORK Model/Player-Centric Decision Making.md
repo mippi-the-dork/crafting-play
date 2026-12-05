@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/player-centric-decision-making/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This page is a foundation for player research and design decisions. More research methods and case studies are planned.
+> **Status: Under Review.** This page is a foundation for player research and design decisions. More research methods and case studies are planned.
 
 Player-centric design means making design decisions with a working understanding of the people who are going to play the game. It doesn't mean designing a game by committee or giving players everything they ask for. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] help you develop that understanding without asking players to design the solution.
 
-Under Deliberate Design in the [[DORK Model]], the intended experience gives you direction and player research helps you find out whether you're getting there. If the two disagree, you need to understand why before deciding what to change.
+Under Deliberate Design in the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], the intended experience gives you direction and player research helps you find out whether you're getting there. If the two disagree, you need to understand why before deciding what to change.
 
 ## Understand the audience
 
@@ -29,9 +29,9 @@ People play for different reasons. Some enjoy mastery, exploration or expression
 
 Look at preferred activities (planning, fighting, solving puzzles), preferred game structures (session-based multiplayer, long campaigns), fictional themes and the context of play. A science fiction setting isn't necessarily a shooter, and someone who likes strategy games might also enjoy action games.
 
-[[Exploring and Identifying Player Motivations and Goals]] and [[The Player Fantasy Motivation Framework]] help identify what the player is hoping to get out of the game. [[Navigating Genre Conventions]] covers the knowledge they might bring into it.
+[[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Exploring and Identifying Player Motivations and Goals]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] help identify what the player is hoping to get out of the game. [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]] covers the knowledge they might bring into it.
 
-A familiar control or interface may help an experienced player get started. It may mean nothing to someone who's never played that sort of game. Familiarity isn't the same as accessibility. Offer sensible onboarding, alternative inputs and readable signals. See [[Creating Intuitive Controls - A Deliberate Approach]].
+A familiar control or interface may help an experienced player get started. It may mean nothing to someone who's never played that sort of game. Familiarity isn't the same as accessibility. Offer sensible onboarding, alternative inputs and readable signals. See [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]].
 
 ## Four example audiences
 
@@ -65,7 +65,7 @@ A clear purchase price or straightforward expansion model can help families unde
 
 If the intended audience values competition and mastery, make the rules learnable and stable enough to practice. Offer responsive controls, useful configuration, a readable match state and a skill ceiling that supports improvement over time.
 
-Ranked matchmaking, spectator support, anti-cheat measures and clear rules for competition may be important production requirements. They're not automatically necessary for every multiplayer game. See [[Cheating & How Game Design Can Help Prevent It]].
+Ranked matchmaking, spectator support, anti-cheat measures and clear rules for competition may be important production requirements. They're not automatically necessary for every multiplayer game. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]].
 
 Competitive balance isn't just a design spreadsheet. Network behavior, input differences, exploits, visual clarity and feedback all affect the experience. Work with engineering, QA, security and community teams to establish what can realistically be supported. A changing metagame (the strategies players use given the current rules and each other's behavior) isn't automatically healthy or unhealthy.
 
@@ -86,7 +86,7 @@ Different research methods answer different questions.
 | Community feedback | Identifying concerns, suggestions and emerging issues | The most vocal participants aren't necessarily representative |
 | Personas | Sharing an evidence-based picture of different needs | Fictional assumptions can become stereotypes if not checked |
 
-A persona is a research-based representation of a group of users with relevant needs and behaviors, not a guess at what a demographic likes. See [[Creating Detailed Personas]].
+A persona is a research-based representation of a group of users with relevant needs and behaviors, not a guess at what a demographic likes. See [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]].
 
 Recruit people who fit your test question, including newcomers, experienced players and people whose accessibility needs matter to the game. Explain what is being recorded, get appropriate consent and avoid collecting unnecessary personal information. For research with children, involve qualified researchers and follow the applicable consent and safeguarding requirements.
 
@@ -94,7 +94,7 @@ Recruit people who fit your test question, including newcomers, experienced play
 
 Imagine players frequently leave a dungeon after dying to a particular enemy. Analytics identifies the location and frequency of the problem. A playtest suggests that players can't distinguish the enemy's blockable and unblockable attacks. An interview reveals that some players assume the shield mechanic is broken.
 
-Reducing enemy damage might keep players alive longer, but it wouldn't address the communication problem. Revising the attack telegraph and testing it again would be a better starting point. See [[Creating and Maintaining Consistent Visual Language]].
+Reducing enemy damage might keep players alive longer, but it wouldn't address the communication problem. Revising the attack telegraph and testing it again would be a better starting point. See [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]].
 
 Use a short decision record.
 
@@ -106,7 +106,7 @@ Use a short decision record.
 | Change | Different anticipation poses and distinct audio cues |
 | Validation | Test recognition in isolation and under combat pressure |
 
-Be careful when interpreting metrics. More playtime could indicate enjoyment, grinding, confusion or slow loading. A high success rate could indicate mastery or a trivial challenge. Define the outcome you're actually after in [[Defining Success Metrics]].
+Be careful when interpreting metrics. More playtime could indicate enjoyment, grinding, confusion or slow loading. A high success rate could indicate mastery or a trivial challenge. Define the outcome you're actually after in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 
 ## Communicate and maintain expectations
 
@@ -120,4 +120,4 @@ Player research is a tool for making better decisions, not a replacement for cre
 
 - Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.
 - Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*.
-- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006). See the [[PENS Model]] for its application to player motivation.
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006). See the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] for its application to player motivation.

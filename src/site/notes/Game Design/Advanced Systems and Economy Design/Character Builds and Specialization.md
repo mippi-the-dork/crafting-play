@@ -1,0 +1,43 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/character-builds-and-specialization/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to combining abilities, equipment and progression into different ways of playing.
+
+Two players pick the same character class. One uses movement and short-range attacks to get in and out quickly. The other sacrifices mobility to hold a position. If the game supports both approaches, their choices are more interesting than a competition over who found the highest damage number.
+
+A build is a configuration of abilities, stats, equipment and other choices that shapes how the player interacts with the game. Specialization gives a build strengths and weaknesses that matter in different situations.
+
+## Define the play style first
+
+| Build direction | What the player does | Possible weakness |
+|---|---|---|
+| Scout | Find routes and reposition quickly | Poor at holding a fixed point. |
+| Defender | Control space and protect allies | Slow to respond to distant events. |
+| Technician | Deploy useful devices and manage resources | Limited direct pressure when unprepared. |
+
+These are hypothetical roles, not required classes. Different games define roles through skills, equipment, actions or a mixture.
+
+What does the player want to be good at? The [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy framework]] and [[Game Design/Narrative and Quest Design/Player Identity and Role\|player role]] can help you phrase a role as behavior rather than a label.
+
+## Create meaningful constraints
+
+Suppose a loadout has three points. A mobility ability costs two, a heavy defense ability costs two, and a repair ability costs one. A player can't equip mobility and heavy defense simultaneously, but either can be paired with repair. A point cost creates a choice if the alternatives support different situations. [[Game Design/Combat Design/Weapons and Ability Design\|Weapons and abilities]] describes the roles and interaction rules that make those combinations matter in play.
+
+Use slot limits, opportunity costs, mutually exclusive talents or shared cooldowns when they produce the decision you're after. If there's a dominant combination, making each component more expensive might make experimentation harder without resolving the interaction.
+
+## Evaluate combinations, not only individual stats
+
+An ability that restores one energy per hit and an ability that hits several enemies can interact differently than either would alone. Determine whether restoration is per shot, per hit, per unique target or per attack event. An unintended loop may only appear when two valid components interact.
+
+Test build performance across encounter types, player skill and progression stages. A build that excels in one boss fight might struggle in a long traversal section. If every encounter tests the same strength, specialization becomes a disguised ranking.
+
+## Support learning and change
+
+Players often choose a talent before understanding the system that uses it. Consider previewing abilities, offering practice situations or allowing reasonably accessible respecialization. Expensive permanent choices can discourage curiosity, especially when a misleading description makes a poor choice irreversible.
+
+In cooperative games, account for team composition and interactions. Don't assume that every build needs to perform every task equally well.
+
+## Exercise
+
+Give three loadouts the same three-point budget. Build two encounters with different demands. Predict which options each encourages. Check whether one loadout is strictly preferable across both and whether the player understands why. Use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balance and tuning]] to define the test before changing numbers.

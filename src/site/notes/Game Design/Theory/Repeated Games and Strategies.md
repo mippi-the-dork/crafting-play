@@ -20,7 +20,7 @@ A repeated game can have a fixed number of rounds, an unknown end, or an indefin
 
 #### Repeated Game Dynamics
 
-Consider two players who can share supplies or keep them. This is the same hypothetical prisoner's dilemma structure discussed in [[Cooperative vs. Non-Cooperative Games]].
+Consider two players who can share supplies or keep them. This is the same hypothetical prisoner's dilemma structure discussed in [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]].
 
 | A vs. B | B shares | B keeps |
 |---|---|---|
@@ -111,7 +111,7 @@ Feedback turns a repeated attempt into an opportunity to learn. Give a player en
 - Tutorial progression in #The_Legend_of_Zelda games and #Portal can prepare players to recognize more complex variations of familiar rules.
 - #Minecraft communities share creations, approaches and lessons. Community tools support learning without needing to be part of the formal stage game.
 
-See [[Mastering Clear Action Feedback]] and [[Progression Transparency]] for feedback design.
+See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] for feedback design.
 
 ## Examples of Repeated Game Strategies in Popular Games
 
@@ -188,7 +188,7 @@ Give players a reason to reconsider a choice when the situation changes. A large
 
 Branching choices in #Life_is_Strange, strategic planning in #Civilization and #XCOM, consequential narrative decisions in #The_Witcher 3, and risks in #Dark_Souls all involve decisions with later effects. These do not automatically qualify as repeated games.
 
-For a formal model of a changing-state decision, identify which state variables carry forward, what information is observed and how each action alters future options. [[Narrative Branching]] discusses the production cost of alternate story paths.
+For a formal model of a changing-state decision, identify which state variables carry forward, what information is observed and how each action alters future options. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] discusses the production cost of alternate story paths.
 
 #### Player Feedback and Analytics
 
@@ -201,7 +201,7 @@ For a prototype, run the same two-player supply-sharing problem under two condit
 | A | One encounter with an anonymous partner | Sharing, keeping and stated reasons |
 | B | Several encounters with the same recognizable partner | Whether past behavior affects later choice, and when cooperation breaks |
 
-Keep rewards and task rules fixed. If you add a reputation score or persistent resources at the same time, you won't know which variable caused the change. Record the expected horizon, what each player can observe, and the differences between player reports and the payoff prediction. Use that evidence to decide what to change next. [[Concept Stress-Test Workbook]] provides a way to record assumptions and tests.
+Keep rewards and task rules fixed. If you add a reputation score or persistent resources at the same time, you won't know which variable caused the change. Record the expected horizon, what each player can observe, and the differences between player reports and the payoff prediction. Use that evidence to decide what to change next. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] provides a way to record assumptions and tests.
 
 ## Further Reading
 

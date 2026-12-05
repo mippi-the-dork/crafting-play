@@ -8,7 +8,7 @@
 
 Fortnite Battle Royale asks players to survive a match while moving through an area constrained by a closing Storm. Loot, combat, movement, cover and player decisions affect whether they reach the end. Build-enabled and Zero Build modes can present different ways to respond to danger. Compare the fixed objective structure covered in the [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]].
 
-Epic's official Battle Royale description identifies survival through the Storm and competition to become the last remaining player or winning group. Specific player counts, item availability and timing rules vary. See [[Action#Battle Royale]].
+Epic's official Battle Royale description identifies survival through the Storm and competition to become the last remaining player or winning group. Specific player counts, item availability and timing rules vary. See [[Game Design/Genre Dissection/Game Genres/Action#Battle Royale\|Battle Royale]].
 
 ## Strategic decisions under incomplete information
 
@@ -33,7 +33,7 @@ This is an anti-coordination model. It illustrates how shared routes may create 
 
 In a solo match, an individual winner is exclusive. With more than two players, assigning each winner +1 and each loser -1 doesn't sum to zero, although a different normalization can make terminal payoffs constant sum. The result depends on what the model counts.
 
-Squads introduce shared goals, information and resource allocation. Players may gain by reviving or protecting a teammate, but those decisions also cost time and exposure. Team coordination is not identical to the formal definition of cooperative game theory. See [[Zero-Sum and Non-Zero-Sum Games]].
+Squads introduce shared goals, information and resource allocation. Players may gain by reviving or protecting a teammate, but those decisions also cost time and exposure. Team coordination is not identical to the formal definition of cooperative game theory. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
 ## Design exercise
 
@@ -47,7 +47,7 @@ Create a small map with three entry points and a closing safe region. Vary route
 | Counterplay | Whether players can respond when a route becomes occupied |
 | Team play | Whether supporting allies creates useful contributions |
 
-Use [[Clarity Model]] to examine spatial threat communication and [[The Hybridization Collision Matrix]] when comparing survival, combat and building structures.
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to examine spatial threat communication and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] when comparing survival, combat and building structures.
 
 ### References
 

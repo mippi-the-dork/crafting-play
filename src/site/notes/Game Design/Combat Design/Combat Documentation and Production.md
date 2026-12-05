@@ -1,0 +1,57 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-documentation-and-production/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to communicating combat behavior across disciplines and keeping content maintainable.
+
+An attack isn't implemented by writing "heavy strike" in a design document. Someone has to know when it becomes active, what happens on contact, which states it affects and how it interacts with every other action.
+
+The goal isn't to write the longest possible specification. It's to make the intended behavior and the unresolved decisions clear.
+
+## Specify an action
+
+| Field | Hypothetical example |
+|---|---|
+| ID and role | Strike_Quick, use a short opening at close range. |
+| Input and eligibility | Attack request while ready, enough stamina, eligible equipment. |
+| Startup | 200 ms, no attack contact. |
+| Active interval | From 200 ms to before 300 ms. |
+| Recovery | From 300 ms to before 650 ms. |
+| Spatial detection | Defined sweep, one accepted hit per target per action. |
+| Cost | Spend one stamina when the action begins successfully. |
+| Effect | Two damage on an unprotected eligible target. |
+| Interruption | Specify permitted reactions and whether cost is refunded. |
+| Feedback | Distinguish accepted hit, guard, miss and rejected input. |
+
+The numerical timings match the example in [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]]. They're not prescriptions for other games. Fill in the detection shape, allowed cancel windows and interruption conditions before handing this specification to an implementer.
+
+## Establish ownership
+
+| Discipline | Typical responsibility |
+|---|---|
+| Combat design | Intended rules, roles, values, timing and balance target. |
+| Enemy design | Threat behavior, attack selection and interactions with the player. |
+| Level design | Spatial arrangements, objectives, enemy composition and recovery opportunities. |
+| Engineering and technical design | State systems, collision, targeting, tools, runtime integrity and performance. |
+| Animation | Poses, transitions, motion and timing communication. |
+| Audio, VFX and UI | Cues, contact feedback and information priority. |
+| QA and user research | Verify behaviors and investigate player experience. |
+
+On a small team, one person may perform several of these jobs. Agree on who owns the shared rule and what other teams need to know.
+
+## Keep the data usable
+
+Reusable action definitions should share common properties. A design change to startup should not require manually editing unrelated copies in animation graphs, design spreadsheets and testing lists.
+
+Animation events can contribute timing information, but define where authoritative effects are committed. If a contact event fires twice, an interrupted action ends early or a frame is skipped, the game should still behave according to the specified rules. Engineering owns the implementation details, particularly where networking or time scaling is involved.
+
+Ian Holstead's *Fighting with Data* GDC session discusses production lessons from data-driven combat systems on *Assassin's Creed Valhalla*. Treat that as a practical reference for tool and system decisions, not a demand for the same architecture.
+
+## Test contracts, not just happy paths
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to record examples of a valid attack, insufficient resources, target loss, multiple contacts and interruption. Tie those examples to a stable action ID. Repeat tests when shared rules change.
+
+## Further reading
+
+- Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

@@ -20,7 +20,7 @@ Think about the group, not just the individual player. Setup, rule explanation, 
 | Social dynamics | Does interaction support the intended kind of conversation? |
 | End condition | Can the group tell when the game ends and why someone won? |
 
-Use a paper or simple digital prototype before committing to art and technology. Watch how players teach each other, interpret rules and react to the result. Compare [[Tabletop]], [[Game Theory]] and [[Genre Glossary]].
+Use a paper or simple digital prototype before committing to art and technology. Watch how players teach each other, interpret rules and react to the result. Compare [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]], [[Game Design/Theory/Game Theory\|Game Theory]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 Donald X. Vaccarino, *Dominion* (2008), original published rulebook, provides a useful primary reference for the turn structure of deckbuilding rather than relying on a summary of the game.
 
@@ -50,7 +50,7 @@ Decide which rules should be automated and which actions need explicit confirmat
 
 Card games use a collection of cards to represent actions, information, resources or pieces. Cards can be drawn from a shared deck, constructed before a match or added to a deck during play. These formats make different demands on the player.
 
-Design how information is distributed and how card effects resolve. Players need to understand timing, targets, hand limits and the cost of using a card. Decide how random draws interact with preparation. When building a deck construction system, test card combinations as well as individual effects. See [[Role-playing#Deckbuilder Roguelike]].
+Design how information is distributed and how card effects resolve. Players need to understand timing, targets, hand limits and the cost of using a card. Decide how random draws interact with preparation. When building a deck construction system, test card combinations as well as individual effects. See [[Game Design/Genre Dissection/Game Genres/Role-playing#Deckbuilder Roguelike\|Deckbuilder Roguelike]].
 
 **Games and related examples to study**
 
@@ -92,7 +92,7 @@ Teach each activity just in time. Define a consistent vocabulary for start, succ
 
 Social deduction games give players different roles or information and ask them to reason about others' intentions. Discussion, voting, deception and observed actions can provide evidence.
 
-Define what information is public, private or uncertain. Give honest players evidence they can discuss, and hidden-role players meaningful decisions beyond lying. Test silence, collusion, early elimination, new players and disruptive behavior. Clarify that deception is part of the fictional match, not permission for harassment. See [[Among Us - Game Theory]].
+Define what information is public, private or uncertain. Give honest players evidence they can discuss, and hidden-role players meaningful decisions beyond lying. Test silence, collusion, early elimination, new players and disruptive behavior. Clarify that deception is part of the fictional match, not permission for harassment. See [[Game Design/Theory/Case Studies/Among Us - Game Theory\|Among Us - Game Theory]].
 
 **Games and related examples to study**
 
@@ -120,7 +120,7 @@ Design for a group with different skill levels and attention spans. A short roun
 
 Word games use spelling, vocabulary, association or linguistic constraints. In social play, discussion and shared cultural knowledge may matter as much as an individual solution.
 
-Define accepted words, regional variants and whether players may challenge answers. Give feedback that distinguishes an illegal word from an unsuccessful strategy. Localize rules and dictionaries, not just interface text. See [[Puzzle#Word Puzzles]].
+Define accepted words, regional variants and whether players may challenge answers. Give feedback that distinguishes an illegal word from an unsuccessful strategy. Localize rules and dictionaries, not just interface text. See [[Game Design/Genre Dissection/Game Genres/Puzzle#Word Puzzles\|Word Puzzles]].
 
 **Games and related examples to study**
 
@@ -134,7 +134,7 @@ Define accepted words, regional variants and whether players may challenge answe
 
 Strategy board games rely on planning, competing goals and a shared ruleset. They may include chance, conflict, negotiation, trade, placement or cooperation. The challenge can emerge from other players as well as the board.
 
-Design opportunity costs around actual turns. If a player has a single obvious move every round, additional actions may be unnecessary. Test opening advantages, player count and recovery from setbacks. Make rule interactions clear and establish how ties, simultaneous effects and end conditions work. See [[Strategy]].
+Design opportunity costs around actual turns. If a player has a single obvious move every round, additional actions may be unnecessary. Test opening advantages, player count and recovery from setbacks. Make rule interactions clear and establish how ties, simultaneous effects and end conditions work. See [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]].
 
 **Games and related examples to study**
 

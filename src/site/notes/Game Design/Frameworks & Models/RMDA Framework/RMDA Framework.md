@@ -8,7 +8,7 @@ You're building a loot-driven action game. The desired experience is discovery a
 
 The problem isn't necessarily the shopping mechanic on its own. It's the behavior that emerges from the shop interacting with the rest of the economy. If buying equipment is always faster than hunting for it, the player has little reason to explore.
 
-Rogério Junior and Frutuoso Silva's 2021 paper, *Redefining the MDA Framework: The Pursuit of a Game Design Ontology*, proposes RMDA as a more explicit design vocabulary built on the [[MDA Framework]]. It gives developers a way to describe what an entity does, what behavior that produces during play, and what kind of experience that behavior is meant to support.
+Rogério Junior and Frutuoso Silva's 2021 paper, *Redefining the MDA Framework: The Pursuit of a Game Design Ontology*, proposes RMDA as a more explicit design vocabulary built on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]]. It gives developers a way to describe what an entity does, what behavior that produces during play, and what kind of experience that behavior is meant to support.
 
 ## 1. Objective and Context
 
@@ -22,7 +22,7 @@ The goal is traceability. If we're adding a camera shake, we ought to know why i
 
 The original #MDA framework introduced the distinction between mechanics, dynamics and aesthetics. Junior and Silva argue that definitions can become inconsistent when designers try to use them as a production vocabulary. They propose narrower definitions and named subdivisions, not a fourth layer called Rules.
 
-Other frameworks take different approaches. The [[DDE Model]] broadens the idea of design to include content, presentation and implementation. The [[AGE framework]] starts from player actions and connects them to recurring gameplay activities. Choose whichever helps identify the problem you're facing.
+Other frameworks take different approaches. The [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] broadens the idea of design to include content, presentation and implementation. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] starts from player actions and connects them to recurring gameplay activities. Choose whichever helps identify the problem you're facing.
 
 ## 2. Creativity Support
 
@@ -132,7 +132,7 @@ Don't rely on encounter visits alone to establish emotional response. Ask player
 
 ### 5.1 Background
 
-The original MDA paper describes eight kinds of fun as an initial vocabulary. Roberto Dillon's [[6-11 Framework]] offers a different vocabulary for engagement, using six emotion labels and eleven instinct categories.
+The original MDA paper describes eight kinds of fun as an initial vocabulary. Roberto Dillon's [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] offers a different vocabulary for engagement, using six emotion labels and eleven instinct categories.
 
 ### 5.2 Integration in #RMDA
 
@@ -152,11 +152,11 @@ RMDA can describe the parts of a design that produce a behavior. Jesse Schell's 
 
 | Tool | Useful when |
 |---|---|
-| [[MDA Framework]] | You want a high-level analysis of mechanics, dynamics and experience. |
-| [[AGE framework]] | You want to trace player verbs through rules and goals. |
-| [[Elemental Tetrad Model]] | You're considering story, mechanics, aesthetics and technology together. |
-| [[SSM Framework]] | The player's understanding doesn't match the simulation or narrative intention. |
-| [[Clarity Model]] | You suspect the player can't read a rule, threat or state change. |
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] | You want a high-level analysis of mechanics, dynamics and experience. |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | You want to trace player verbs through rules and goals. |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] | You're considering story, mechanics, aesthetics and technology together. |
+| [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] | The player's understanding doesn't match the simulation or narrative intention. |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] | You suspect the player can't read a rule, threat or state change. |
 
 ### 6.2 Practical Application
 
@@ -235,7 +235,7 @@ The following checklist is a Crafting Play production application.
 - [ ] If permitted, write up a case study including assumptions, results and limitations.
 - [ ] Share useful lessons through workshops, articles or team discussions, without disclosing restricted project material.
 
-[[Concept Stress-Test Workbook]] is useful for recording the experience hypothesis before implementation. [[Design Health Check Workbook]] can help when revisiting a shipped system.
+[[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful for recording the experience hypothesis before implementation. [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help when revisiting a shipped system.
 
 ## Further Reading
 

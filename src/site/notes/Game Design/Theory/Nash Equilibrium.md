@@ -12,7 +12,7 @@ That's a Nash equilibrium.
 
 It doesn't mean the game is balanced, that both players are happy or that they've found the best outcome together. It means that nobody has a better strategy given what everyone else is doing.
 
-This distinction is one of the reasons [[Game Theory\|game theory]] can be useful to a designer. It helps you examine the incentives your rules create, even when those incentives lead to behavior you didn't intend.
+This distinction is one of the reasons [[Game Design/Theory/Game Theory\|game theory]] can be useful to a designer. It helps you examine the incentives your rules create, even when those incentives lead to behavior you didn't intend.
 
 John Nash introduced the concept in his 1950 paper, *Equilibrium Points in N-Person Games*, and developed it further in *Non-Cooperative Games* (1951).
 
@@ -78,7 +78,7 @@ Both choosing Left and both choosing Right are pure-strategy equilibria. Neither
 
 **Coordination and Conflict**
 
-The two examples show why competitive and cooperative behavior can both be analyzed with the same concept. What matters is the modeled incentive to change. See [[Cooperative vs. Non-Cooperative Games\|cooperative and non-cooperative games]] for the distinction between teamwork in gameplay and the mathematical meaning of those terms.
+The two examples show why competitive and cooperative behavior can both be analyzed with the same concept. What matters is the modeled incentive to change. See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|cooperative and non-cooperative games]] for the distinction between teamwork in gameplay and the mathematical meaning of those terms.
 
 **Equilibrium in Mixed Strategies**
 
@@ -93,11 +93,11 @@ Take a hypothetical penalty kick game. The shooter chooses Left or Right, and th
 
 Neither player can stick to a predictable pure strategy without giving the other an incentive to switch. But if each independently chooses Left and Right with equal probability, neither can improve their expected payoff by changing that distribution alone. Each expects 0.
 
-Real penalties aren't necessarily symmetric, but this example shows why a mixed strategy can make sense even when the rules themselves contain no random event. It's also a [[Zero-Sum and Non-Zero-Sum Games\|zero-sum game]] in the specified payoffs.
+Real penalties aren't necessarily symmetric, but this example shows why a mixed strategy can make sense even when the rules themselves contain no random event. It's also a [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|zero-sum game]] in the specified payoffs.
 
 **Dynamic Nature in Game Play**
 
-When decisions happen over time, strategies may depend on previous actions, available information and what happens next. A single encounter model might miss revenge, reputation or opportunities to cooperate in later rounds. [[Repeated Games and Strategies\|Repeated games]] examine those relationships under specific assumptions. A balance patch changes the game being modeled.
+When decisions happen over time, strategies may depend on previous actions, available information and what happens next. A single encounter model might miss revenge, reputation or opportunities to cooperate in later rounds. [[Game Design/Theory/Repeated Games and Strategies\|Repeated games]] examine those relationships under specific assumptions. A balance patch changes the game being modeled.
 
 **Impact on Game Design and Player Experience**
 
@@ -125,7 +125,7 @@ A game-theoretic model can identify patterns a strong AI would exploit. Dynamic 
 
 In a trading game, a stable market price doesn't by itself establish a Nash equilibrium. You need to know what buyers and sellers can do, which outcomes they value, and whether an individual can gain by changing their offer while the rest stay the same.
 
-A real-time strategy game gives you similar questions about resource allocation. If a player invests in economy rather than defense, does that pay off against each likely opening? A payoff table can help you reason about the incentives before a full simulation is available. Read [[Strategy]] for related resource and timing problems.
+A real-time strategy game gives you similar questions about resource allocation. If a player invests in economy rather than defense, does that pay off against each likely opening? A payoff table can help you reason about the incentives before a full simulation is available. Read [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] for related resource and timing problems.
 
 ### Cooperative and Team-Based Games
 
@@ -143,7 +143,7 @@ A competitive puzzle game, or a co-op puzzle where players make interdependent c
 
 A player deciding how to respond to a faction's ultimatum may care about how that faction will respond. If the faction is modeled as a decision-making agent with objectives and possible responses, game theory can help explore that interaction.
 
-A scripted dialogue tree alone isn't proof of an equilibrium. [[Narrative Branching]] covers choices, consequences and state changes from a narrative design perspective.
+A scripted dialogue tree alone isn't proof of an equilibrium. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] covers choices, consequences and state changes from a narrative design perspective.
 
 ### Implications for Game Design
 
@@ -174,7 +174,7 @@ Before you tune numbers, decide whether the problem is the payoff, the cost, the
 
 Record the game version, matchup, player familiarity, time limit and outcome. Watch what strategies people choose and what they give up by choosing them. Compare the behavior with your model. If players keep avoiding an apparently strong option, investigate whether its execution cost or perceived risk is missing from the payoff.
 
-The [[Design Health Check Workbook]] provides a way to investigate problems during production.
+The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] provides a way to investigate problems during production.
 
 ### Encouraging Strategic Diversity
 
@@ -204,7 +204,7 @@ A strategy that works for an expert may demand execution a beginner hasn't learn
 
 #### Encouraging Strategic Experimentation
 
-Make alternatives understandable. Players can't evaluate a counter if they don't know why their last attempt failed. [[Mastering Clear Action Feedback\|Clear action feedback]] can help them connect an outcome to their decision. Rewards for experimentation can also encourage trial, but check that they don't pay players to ignore the actual objective.
+Make alternatives understandable. Players can't evaluate a counter if they don't know why their last attempt failed. [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Clear action feedback]] can help them connect an outcome to their decision. Rewards for experimentation can also encourage trial, but check that they don't pay players to ignore the actual objective.
 
 #### Ensuring Game Longevity
 
@@ -226,7 +226,7 @@ Look for decisions where the best response changes based on what other players c
 
 ### Supporting Player Engagement
 
-Competitive balance is a design goal, not something an equilibrium proves. Ask players whether they recognize their options, whether counterplay makes sense, and whether improving their decisions changes their outcomes. [[PENS Model\|PENS]] offers a separate lens on player motivation and experienced competence.
+Competitive balance is a design goal, not something an equilibrium proves. Ask players whether they recognize their options, whether counterplay makes sense, and whether improving their decisions changes their outcomes. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] offers a separate lens on player motivation and experienced competence.
 
 ### Creating Adaptive Challenges
 

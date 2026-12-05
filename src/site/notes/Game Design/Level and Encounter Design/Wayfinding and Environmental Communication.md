@@ -24,7 +24,7 @@ A landmark can help orient a player without being their destination. A tall towe
 
 ## Communicate before the decision
 
-Place information where the player makes a choice, not thirty meters after it. At a fork, the player might see an objective through a window, hear machinery from one direction or recognize a route from an earlier visit.
+Place information where the player makes a choice, not thirty meters after it. At a fork, the player might see an objective through a window, hear machinery from one direction or recognize a route from an earlier visit. [[Game Design/Combat Design/Telegraphing and Combat Readability\|Combat readability]] applies similar information principles under the pressure of several threats.
 
 | Cue | Possible use | Potential failure |
 |---|---|---|

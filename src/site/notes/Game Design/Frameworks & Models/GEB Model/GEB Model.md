@@ -6,7 +6,7 @@
 
 A serious game can be fun to play and still teach the wrong thing. Imagine a game that asks players to manage a wetland. If draining every pond earns the highest score, the game is teaching something through its rules, whether or not that was the designer's intention.
 
-GEB gives evaluators a structured way to look at both gameplay and educational content. It builds on [[MDA Framework]] and the Four Pillars of Educational Games (4PEG). It is an evaluation rubric that can also guide design, not a replacement for measuring learning.
+GEB gives evaluators a structured way to look at both gameplay and educational content. It builds on [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] and the Four Pillars of Educational Games (4PEG). It is an evaluation rubric that can also guide design, not a replacement for measuring learning.
 
 ## The published GEB scoring model
 
@@ -116,7 +116,7 @@ The following categories organize design work. They are not the formal GEB scori
 
 ### 2.1 Game Design Principles:
 
-Start with what players do, what changes in the game and what the experience feels like. [[MDA Framework]] provides a useful way to separate those layers.
+Start with what players do, what changes in the game and what the experience feels like. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] provides a useful way to separate those layers.
 
 #### Player Experience:
 
@@ -128,7 +128,7 @@ A mechanic is a rule or interaction the player can use. In a resource-management
 
 #### Narrative and Storytelling:
 
-A story can give a decision a reason to matter. It can also distract from a technical exercise. Use [[Narrative Branching]] if choices need to produce different outcomes.
+A story can give a decision a reason to matter. It can also distract from a technical exercise. Use [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] if choices need to produce different outcomes.
 
 ### 2.2 Educational Principles:
 
@@ -160,7 +160,7 @@ Observe persistence, experimentation and the reasons people stop. Compare that w
 
 #### Feedback and Rewards:
 
-Tell players what changed and why when they make a mistake. Rewards should reflect relevant progress rather than reward clicking through material. See [[Mastering Clear Action Feedback]].
+Tell players what changed and why when they make a mistake. Rewards should reflect relevant progress rather than reward clicking through material. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
 
 ### 2.4 Integration of Game, Education, and User Experience:
 
@@ -216,7 +216,7 @@ Greybox the bridge with simple shapes and a load indicator. Test whether learner
 
 #### Iterative Refinement:
 
-Test one revision against the previous version where practical. Separate failures in controls, rules and subject understanding. [[Concept Stress-Test Workbook]] offers a method for recording design risks and decisions.
+Test one revision against the previous version where practical. Separate failures in controls, rules and subject understanding. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] offers a method for recording design risks and decisions.
 
 ### 3.4 Implementation:
 
@@ -228,7 +228,7 @@ Check that representations and outcomes stay accurate as content expands. Have s
 
 #### User Interface (UI) Design:
 
-Show which inputs are available, which state changed and how to recover. UX, engineering and accessibility specialists help establish the interface and its implementation. See [[Clarity Model]].
+Show which inputs are available, which state changed and how to recover. UX, engineering and accessibility specialists help establish the interface and its implementation. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
 ### 3.5 Evaluation:
 
@@ -280,7 +280,7 @@ Distinguish interest in learning the task from interest in earning an unrelated 
 
 #### *Components:*
 
-Offer meaningful choices, feedback that shows progress and opportunities for mastery. Badges can record milestones, but a badge count does not establish competence. [[PENS Model]] examines autonomy, competence and relatedness.
+Offer meaningful choices, feedback that shows progress and opportunities for mastery. Badges can record milestones, but a badge count does not establish competence. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] examines autonomy, competence and relatedness.
 
 ### 4.3 Accessibility:
 
@@ -448,7 +448,7 @@ An unsuccessful result is useful if you can identify what failed.
 
 #### Post-Mortem Analysis:
 
-Review the original goal, scope, assumptions, playtest evidence and observed outcome. [[Design Autopsy Workbook]] provides a postmortem structure.
+Review the original goal, scope, assumptions, playtest evidence and observed outcome. [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] provides a postmortem structure.
 
 #### Adapting to Player Feedback:
 
@@ -623,4 +623,4 @@ Use the following checklist as an applied design review. It does not replace the
 - Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). *A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*. Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.
 - Rooney, Pauline (2012). *A Theoretical Framework for Serious Game Design: Exploring Pedagogy, Play and Fidelity and their Implications for the Design Process*. International Journal of Game-Based Learning, 2(4), 41-60. A separate framework covering teaching, play and how closely a simulation represents its intended subject.
 - Pashler, Harold, Mark McDaniel, Doug Rohrer, and Robert Bjork (2008). *Learning Styles: Concepts and Evidence*. Psychological Science in the Public Interest, 9(3), 105-119. A review of the evidence required to justify matching instruction to learning-style categories.
-- Dillon, Roberto (2013). *Serious Games and Fun: An Analysis*. International Journal of Innovative Research and Development, 2(5), 1046-1063. An application of the [[6-11 Framework]] to serious game examples.
+- Dillon, Roberto (2013). *Serious Games and Fun: An Analysis*. International Journal of Innovative Research and Development, 2(5), 1046-1063. An application of the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to serious game examples.

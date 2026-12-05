@@ -1,0 +1,44 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/ranged-combat-design/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to ranged combat, fictional aiming mechanics and pressure at a distance.
+
+The player fires at an enemy and moves behind cover. The enemy responds by taking a different position. Good ranged combat can create a constant negotiation over distance, visibility and when to expose yourself.
+
+A ranged action applies an effect away from its source. It might use an instantaneous trace, a projectile with travel time, a targeted area or a sustained beam. The implementation affects the decisions the player makes.
+
+## Define the action type
+
+| Type | Design properties | Typical trade-off |
+|---|---|---|
+| Hitscan | Resolve a trace when an accepted shot occurs. | Immediate resolution, less travel-time prediction. |
+| Projectile | Move an entity or simulated effect over time. | Travel time creates opportunities to reposition. |
+| Area effect | Resolve within a specified region. | Position and timing matter, including unintended targets. |
+| Sustained effect | Apply an effect over a duration or at intervals. | Exposure, resource use and interruption matter. |
+
+A hitscan action can have visual travel effects without simulated projectile travel. Decide what the player is meant to predict, and make the presentation match the resolution rule.
+
+## Read the geometry
+
+Suppose a fictional projectile travels at a constant 20 world meters per second. A stationary target 10 meters from its origin would be reached after 0.5 seconds on an unobstructed straight path, ignoring acceleration and other effects.
+
+That isn't the same as input-to-hit time. Startup, spawning, impact detection and other implementation delays may contribute. When targets move or the projectile curves, the simplified calculation no longer describes every hit.
+
+Range, line of sight and line of fire are separate constraints. A target may be visible but obstructed by a barrier relative to the action's origin. A third-person camera can see around a corner that the character's weapon can't shoot through. Communicate the actual result.
+
+## Give accuracy and restraint a purpose
+
+Aiming, spread, recoil presentation, movement restrictions, firing cadence, ammunition and reload rules can shape the rhythm of an exchange. Decide which parts ask for precision and which parts ask for a strategic choice.
+
+If a game supports input devices with different aiming behavior, work with the input and accessibility owners to investigate appropriate assistance. Test the experience of aiming under representative pressure, not only against stationary targets.
+
+## Build the encounter around movement
+
+A ranged enemy that applies constant pressure may make cover useful. If it never gives the player a readable opening, leaving cover can feel arbitrary. A second threat can encourage relocation, provided the player can recognize and act on the combined pressure.
+
+See [[Game Design/Combat Design/Enemy Group Composition\|enemy composition]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|environmental communication]] for using spaces and cues to support those decisions.
+
+## Exercise
+
+Prototype two fictional ranged actions with similar nominal damage but different resolution types. Compare a stationary target, a moving target and an obstructed target. Identify which decisions change because of travel time, resource limits or visibility. Avoid designing the tools as direct copies of existing game weapons.

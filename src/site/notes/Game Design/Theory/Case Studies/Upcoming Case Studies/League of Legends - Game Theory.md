@@ -8,7 +8,7 @@
 
 League of Legends (Riot Games, 2009) combines individual character control with team competition. Two teams of five players develop champions, contest space and objectives, and try to destroy the opposing Nexus. Roles and abilities create different contributions to the same outcome. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] offers a contrasting group contribution problem where coordinated PvE success may not require defeating another team.
 
-Riot's *How to Play League of Legends* describes the basic team structure, lanes and win condition. The actual value of a particular champion, strategy or item depends on the match and patch. See [[Strategy#MOBA]].
+Riot's *How to Play League of Legends* describes the basic team structure, lanes and win condition. The actual value of a particular champion, strategy or item depends on the match and patch. See [[Game Design/Genre Dissection/Game Genres/Strategy#MOBA\|MOBA]].
 
 ## Individual incentives and team outcomes
 
@@ -46,7 +46,7 @@ Prototype a team objective with two roles, an alternate personal resource goal a
 | Information | Can players predict the consequence of committing? |
 | Recovery | Is a useful response available to a team that falls behind? |
 
-See [[Game Theory]], [[Nash Equilibrium]], [[Clarity Model]] and [[The Player Fantasy Motivation Framework]].
+See [[Game Design/Theory/Game Theory\|Game Theory]], [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]].
 
 ### References
 

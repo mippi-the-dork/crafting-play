@@ -20,7 +20,7 @@ Decide whether the player is performing a known sequence, improvising within rul
 | Feedback | Does a miss identify an early, late or incorrect action? |
 | Accessibility | Are alternate cues, inputs and practice options available? |
 
-Chart a short musical phrase at multiple difficulty levels. Test the same chart on different audio devices and inputs. Avoid requiring color or hearing alone where alternatives can preserve the intended challenge. Microsoft's Xbox Accessibility Guidelines 103 and 107 are useful references for cue redundancy and input alternatives. See [[Clarity Model]] and [[Genre Glossary]].
+Chart a short musical phrase at multiple difficulty levels. Test the same chart on different audio devices and inputs. Avoid requiring color or hearing alone where alternatives can preserve the intended challenge. Microsoft's Xbox Accessibility Guidelines 103 and 107 are useful references for cue redundancy and input alternatives. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 
@@ -76,7 +76,7 @@ A note can arrive too early, too late or with the wrong input. Track those outco
 
 Rhythm combat ties attack, movement or defense to a musical timing structure. Combat needs both an understandable threat state and rhythmic cues, and the two can compete.
 
-Decide which actions are restricted to a beat and which work outside it. A player must be able to distinguish missing a beat from selecting the wrong combat response. Enemies should telegraph attacks within the timing system, and damage feedback should not obscure the next beat. Test fast and irregular patterns. Compare [[Fighting]] and [[Shooter]].
+Decide which actions are restricted to a beat and which work outside it. A player must be able to distinguish missing a beat from selecting the wrong combat response. Enemies should telegraph attacks within the timing system, and damage feedback should not obscure the next beat. Test fast and irregular patterns. Compare [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] and [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]].
 
 **Games and related examples to study**
 

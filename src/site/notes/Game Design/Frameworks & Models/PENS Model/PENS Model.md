@@ -8,9 +8,9 @@ PENS stands for Player Experience of Need Satisfaction. It's a way to understand
 
 Those are different experiences. The number of wins won't tell you which one happened.
 
-Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski applied Self-Determination Theory (SDT) to video games in their 2006 paper *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. PENS builds on three psychological needs from SDT: autonomy, competence and relatedness. Research on games links satisfaction of these needs with outcomes such as enjoyment and intention to play again. That doesn't mean the model predicts everyone's behavior or guarantees retention.
+Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski applied Self-Determination Theory (SDT) to video games in their 2006 paper *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. PENS builds on three psychological needs from SDT: autonomy, competence and relatedness. Research on games links satisfaction of these needs with outcomes such as enjoyment and intention to play again. That doesn't mean the model predicts everyone's behavior or guarantees retention. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] examines how a reward can support a choice or make a player feel obliged to repeat an activity they dislike.
 
-Use PENS alongside the [[MDA Framework]] when you want to investigate why a particular mechanic and its resulting player behavior feel rewarding. Where MDA helps trace the relationship between mechanics, dynamics and aesthetics, PENS provides a specific psychological lens.
+Use PENS alongside the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] when you want to investigate why a particular mechanic and its resulting player behavior feel rewarding. Where MDA helps trace the relationship between mechanics, dynamics and aesthetics, PENS provides a specific psychological lens.
 
 ## Need satisfaction and need frustration
 
@@ -44,7 +44,7 @@ A tightly authored platformer can support autonomy if players understand its rul
 
 A stealth encounter with three entrances isn't necessarily more autonomous than one entrance. If every entrance leads to the same forced sequence, the three choices add navigation without adding meaningful ownership. Conversely, a single corridor can give the player interesting decisions about timing, movement, noise and resource use.
 
-Start with what the player can actually influence. Then look at how the game communicates those options. [[Prioritizing Player Agency]] and [[Clarity Model]] are useful for distinguishing a real decision from one the interface only appears to offer.
+Start with what the player can actually influence. Then look at how the game communicates those options. [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] are useful for distinguishing a real decision from one the interface only appears to offer.
 
 ### Competence
 
@@ -61,7 +61,7 @@ Imagine two players dying to the same overhead attack. One sees the enemy raise 
 | Recovery and practice | Failure gives the player another reasonable opportunity to learn. | Replaying trivial content overwhelms the time spent practicing. |
 | Mastery opportunities | Experienced players can refine timing, strategy or execution. | Upgrades erase the need to make decisions. |
 
-When tuning, distinguish difficulty from readability. A boss can be too hard, or its attacks can be too hard to read. Those problems require different fixes. See [[Creating Intuitive Controls - A Deliberate Approach]], [[Mastering Clear Action Feedback]] and [[Progression Transparency]].
+When tuning, distinguish difficulty from readability. A boss can be too hard, or its attacks can be too hard to read. Those problems require different fixes. See [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]], [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 Competence doesn't require a reward popup every time the player succeeds. The player's ability to land a jump they previously missed is already powerful feedback. A medal can acknowledge that achievement, but shouldn't replace the achievement.
 
@@ -81,7 +81,7 @@ A co-op game can encourage players to protect one another, share a resource or c
 
 If the game includes a rescue mechanic, don't just ask whether rescuing is possible. Ask whether players notice who helped them, whether helping feels worthwhile, and whether the rescued player remains involved. Many social systems fail at the point where a helpful action becomes invisible.
 
-For character relationships, see [[Forging Emotional Bonds - Player Empathy and Connection]].
+For character relationships, see [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]].
 
 ## Motivation, rewards and flow
 
@@ -104,7 +104,7 @@ The overjustification effect describes circumstances where adding an external re
 
 Take an enjoyable combat system and add a daily quota requiring twenty kills with a weapon the player dislikes. The combat hasn't necessarily become worse, but the reason for playing has changed. Instead of choosing an encounter and experimenting, the player might repeat the shortest available fight.
 
-Try rewards that recognize learning or open new meaningful ways to play. If the only reason someone participates in a mode is currency, investigate the mode itself before increasing the payout. See [[Octalysis Framework]] for a different way to examine motivational incentives.
+Try rewards that recognize learning or open new meaningful ways to play. If the only reason someone participates in a mode is currency, investigate the mode itself before increasing the payout. See [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] for a different way to examine motivational incentives.
 
 ### Flow
 
@@ -186,7 +186,7 @@ Relatedness doesn't belong exclusively to the endgame. A welcoming first match c
 
 The original PENS research used participant reports and other measures to study experience. PENS measures have included related constructs such as presence and intuitive controls, but those aren't extra SDT needs. If you're doing formal research, use an appropriate validated instrument and its documented scoring instructions. The questions on this page are informal design prompts, not scale items or a substitute for research methods.
 
-For a team playtest, keep notes on behavior, player explanations and build conditions separate. See [[Defining Success Metrics]] and [[Design Health Check Workbook]].
+For a team playtest, keep notes on behavior, player explanations and build conditions separate. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]].
 
 ### PENS design review checklist
 
@@ -207,11 +207,11 @@ For a team playtest, keep notes on behavior, player explanations and build condi
 
 | Framework | What it contributes | PENS question |
 | --- | --- | --- |
-| [[Elemental Tetrad Model]] | Mechanics, story, aesthetics and technology as connected design elements. | Which of those elements supports or interferes with the experience of a need? |
-| [[AGE framework]] | Actions, gameplay and experience as a way to reason about design. | When performing an action, what makes the player feel effective or willing? |
-| [[Clarity Model]] | Understandable, consistent rules and signals across the game's systems. | Can players read the system well enough to make decisions and learn? |
-| [[6-11 Framework]] | A design lens for behavioral instincts and emotional experience. | Is there evidence that the targeted experience supports need satisfaction? |
-| [[Octalysis Framework]] | Eight proposed motivational drives and their role at different points in the experience. | Is the incentive willingly pursued, does it support mastery or belonging, or does it produce unwanted pressure? |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] | Mechanics, story, aesthetics and technology as connected design elements. | Which of those elements supports or interferes with the experience of a need? |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | Actions, gameplay and experience as a way to reason about design. | When performing an action, what makes the player feel effective or willing? |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] | Understandable, consistent rules and signals across the game's systems. | Can players read the system well enough to make decisions and learn? |
+| [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] | A design lens for behavioral instincts and emotional experience. | Is there evidence that the targeted experience supports need satisfaction? |
+| [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] | Eight proposed motivational drives and their role at different points in the experience. | Is the incentive willingly pursued, does it support mastery or belonging, or does it produce unwanted pressure? |
 
 There isn't a one-to-one mapping between the eight Octalysis drives and the three needs. Ownership can support autonomy when it enables customization or undermine it when it creates an obligation to maintain something. Social competition can support competence and connection, or frustrate both. Treat the relationship as a hypothesis to test.
 

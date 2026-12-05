@@ -6,7 +6,7 @@
 
 If you describe an RPG as "fight, loot, level up, repeat," you've described a broad structure. You haven't yet explained what makes fighting interesting or what players think about while they do it. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] examines how spaces and transitions influence the timing of those activities.
 
-A gameplay loop is a recurring pattern of activity and consequences. It might describe a few seconds of interaction, an encounter, a mission or a repeated session. Some games contain loops that aren't primarily about progress, rewards or winning. A player can repeat an activity because it's expressive or enjoyable in itself.
+A gameplay loop is a recurring pattern of activity and consequences. It might describe a few seconds of interaction, an encounter, a mission or a repeated session. Some games contain loops that aren't primarily about progress, rewards or winning. A player can repeat an activity because it's expressive or enjoyable in itself. [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat loops]] looks at the smaller decision cycle inside an encounter.
 
 Emmanuel Guardiola's *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016) proposes a way of modeling how players move between activities, including thought and observation that may not directly appear in the game state. He distinguishes this from broad objective, challenge and reward cycles and the input/feedback interaction loop. Choose the scale of the model based on what you need to find out.
 
@@ -48,7 +48,7 @@ A reward might be new information, access to a place, a changed relationship or 
 
 ## Connect progression to decisions
 
-Progression is a change in capability, knowledge, opportunities or state over time. It can alter the loop instead of just increasing the numbers.
+Progression is a change in capability, knowledge, opportunities or state over time. It can alter the loop instead of just increasing the numbers. [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression curves and gates]] provides a way to calculate accumulated costs and access thresholds across a longer loop.
 
 | Kind of progression | Relay example | Possible problem |
 |---|---|---|

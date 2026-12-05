@@ -1,0 +1,43 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/advanced-systems-and-economy-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** Working study path for interconnected systems, resources and progression. Specialist combat, multiplayer markets and large-scale live economy studies will need deeper coverage.
+
+A player has 50,000 gold and nothing they care to buy. A new player of the same game runs out of money after repairing their starting equipment. Both problems can exist at once. Changing the price of everything won't necessarily help either player.
+
+An economy is part of the game whether or not anyone spends money on it. Ammunition, cards, inventory slots, turn opportunities and character abilities can all be resources. Economy design is about what players can acquire, what they give up to use it and how those decisions change as the game progresses. [[Game Design/Combat Design/Combat Design\|Combat design]] develops the action, threat and encounter side of resource decisions such as stamina and ammunition.
+
+Start with [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] if you're new to game design. This section builds on the [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|stock and flow model]] and takes it into production.
+
+## Study path
+
+| Chapter | What you'll learn to do |
+|---|---|
+| [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|Game Economy Fundamentals]] | Define the economic boundary, resources and player decisions. |
+| [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Resource Sources and Sinks]] | Track creation, removal, transfer and conversion. |
+| [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and Resource Management]] | Make limitations support decisions without trapping players. |
+| [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange\|Currencies Prices and Exchange]] | Give currencies a purpose and evaluate exchange costs. |
+| [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]] | Map the pace of growth, unlocks and access. |
+| [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] | Connect rewards to behavior and player motivation. |
+| [[Game Design/Advanced Systems and Economy Design/Inventory and Itemization\|Inventory and Itemization]] | Design item roles, capacity, loot and equipment decisions. |
+| [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems\|Crafting and Conversion Systems]] | Design recipes and the production chains they create. |
+| [[Game Design/Advanced Systems and Economy Design/Upgrade Systems\|Upgrade Systems]] | Compare investments, timing and diminishing returns. |
+| [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|Character Builds and Specialization]] | Support distinct play styles and meaningful commitment. |
+| [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy Balance and Inflation]] | Diagnose accumulation, market prices and purchasing power. |
+| [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] | Test invariants, repeated requests and unintended loops. |
+| [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|Responsible Monetization Design]] | Separate game economy decisions from spending real money. |
+| [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]] | Build a ledger, spreadsheet and repeatable model. |
+| [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]] | Work through an original production and trade example. |
+
+## Pick the right scale
+
+A puzzle may need a model of three consumable items. A strategy game may need a model of connected production chains. A shared online world may need a population model, trade data and a coordinated plan for changing the live economy.
+
+Don't add a currency just because other games have one. Every resource adds another relationship to teach, tune and maintain. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to make those relationships readable and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] to connect them to the experience you're designing.
+
+## Further reading
+
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).

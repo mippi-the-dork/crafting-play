@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/feedback-loop-for-creative-choices/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This page covers design patterns for responding to player creativity. More finished-game case studies are planned.
+> **Status: Under Review.** This page covers design patterns for responding to player creativity. More finished-game case studies are planned.
 
 If a player finds a clever way around a problem, the game needs to understand enough about what happened to respond appropriately. That doesn't mean the game has to congratulate them. Sometimes the response is an enemy reacting to a noise, a door opening because the player found another power source, or a character remembering what the player did.
 
-This is one way the [[DORK Model]] supports Organic Integration and Kairos Moments. A player tries something, sees the world react and uses that information to make their next decision. When the response makes sense within the game's established rules, the player has a reason to experiment again.
+This is one way the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] supports Organic Integration and Kairos Moments. A player tries something, sees the world react and uses that information to make their next decision. When the response makes sense within the game's established rules, the player has a reason to experiment again.
 
 ## The two-way relationship
 
@@ -18,7 +18,7 @@ Now suppose that barrel contains something the player needs later. They might ha
 
 ## Acknowledge what happened
 
-Acknowledgment tells the player that the game recognized the relevant action or outcome. It doesn't have to involve an extra reward. You can see the same principle at work in [[Mastering Clear Action Feedback]], but here the emphasis is on the choice and its consequences rather than the individual button press.
+Acknowledgment tells the player that the game recognized the relevant action or outcome. It doesn't have to involve an extra reward. You can see the same principle at work in [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]], but here the emphasis is on the choice and its consequences rather than the individual button press.
 
 | Type of acknowledgment | Example | What it communicates |
 |---|---|---|
@@ -28,9 +28,9 @@ Acknowledgment tells the player that the game recognized the relevant action or 
 | Dialogue | A previously learned fact opens a new conversation option | Knowledge matters |
 | Crafting | Combining compatible materials produces an item with expected properties | The materials and rules support experimentation |
 
-Don't make every response a custom scripted event. Shared properties and rules can cover many interactions at once. A plate can check weight instead of looking for a specific crate. A guard can react to a suspicion value rather than a list of every possible distraction. This helps maintain [[Consistent World Logic - Nurturing Player Engagement]].
+Don't make every response a custom scripted event. Shared properties and rules can cover many interactions at once. A plate can check weight instead of looking for a specific crate. A guard can react to a suspicion value rather than a list of every possible distraction. This helps maintain [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]].
 
-For story-specific events, persistence matters. If the game recognizes a decision in one scene and forgets it in the next, the player learns that the acknowledgment was only cosmetic. Track the states that later content actually needs. [[Narrative Branching]] goes into how to manage that.
+For story-specific events, persistence matters. If the game recognizes a decision in one scene and forgets it in the next, the player learns that the acknowledgment was only cosmetic. Track the states that later content actually needs. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] goes into how to manage that.
 
 ## Rewards aren't always prizes
 
@@ -46,7 +46,7 @@ Players may enjoy a creative solution because it saved time, made a fight easier
 
 A rewarding result can include a cost. A player who talks their way past a guard might owe that guard a favor. A player who sneaks through a vent avoids combat but leaves a companion behind. Each approach has its own result instead of one receiving a bigger score just because it was less obvious.
 
-In *Agency Reconsidered* (2009), Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine agency in relation to actions people want to take and those a system supports. More actions don't automatically make the player feel more in control. Give the player meaningful opportunities within the experience you're actually building. See [[Prioritizing Player Agency]].
+In *Agency Reconsidered* (2009), Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine agency in relation to actions people want to take and those a system supports. More actions don't automatically make the player feel more in control. Give the player meaningful opportunities within the experience you're actually building. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 ## Consistency, surprise and challenge
 
@@ -54,7 +54,7 @@ Players should be able to use knowledge from one interaction to reason about ano
 
 Surprise can come from a combination of familiar rules. Imagine an enemy that retreats from fire but normally blocks a path. The player sets a torch on an oil trail, making the enemy move and revealing a shortcut. The surprise isn't that the rules suddenly changed. It's that the player found a new use for them.
 
-The design question isn't how many clever solutions you can predict in advance. It's whether your systems can respond to sensible combinations, and whether the resulting behavior supports the game. [[Balancing Predictability and Surprise - A Delicate Dance]] covers this relationship in more detail.
+The design question isn't how many clever solutions you can predict in advance. It's whether your systems can respond to sensible combinations, and whether the resulting behavior supports the game. [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] covers this relationship in more detail.
 
 ## Respect the game's social contract
 
@@ -67,7 +67,7 @@ Creative choices need boundaries. If a survival game establishes food and water 
 | Exploit bypasses an important challenge or harms other players | Fix the underlying rule or implementation, and explain significant changes |
 | Action isn't supported | Communicate the limitation clearly instead of presenting a misleading affordance |
 
-An affordance is an opportunity for action. A handle suggests that a thing can be pulled, for example. Don't make a game look more interactive than its systems really are. See [[Building and Maintaining Player Trust]] for how those expectations affect the relationship with players.
+An affordance is an opportunity for action. A handle suggests that a thing can be pulled, for example. Don't make a game look more interactive than its systems really are. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] for how those expectations affect the relationship with players.
 
 ### Give players a way to adapt
 
@@ -79,7 +79,7 @@ The important part is that the player's next options follow from the state they'
 
 A door opening, a character changing their behavior or an item appearing in the crafting result can communicate more than a second confirmation message. When consequences happen much later, a small reminder may help connect the outcome to its cause. Don't interrupt every moment of experimentation with tutorials, badges or text.
 
-Use visual and audio channels that fit the event, with alternatives when information is important. [[Creating and Maintaining Consistent Visual Language]] and the [[Clarity Model]] address how to manage competing signals.
+Use visual and audio channels that fit the event, with alternatives when information is important. [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] and the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] address how to manage competing signals.
 
 ## Playtest the unexpected
 

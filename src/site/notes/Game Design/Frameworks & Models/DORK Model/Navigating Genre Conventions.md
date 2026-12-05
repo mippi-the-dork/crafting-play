@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/navigating-genre-conventions/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is a practical overview. The genre research pages cover individual genres and their conventions in more detail.
+> **Status: Under Review.** This is a practical overview. The genre research pages cover individual genres and their conventions in more detail.
 
 Players bring knowledge from other games into yours. If they see a health bar, an inventory grid or a familiar first-person weapon view, they start making assumptions about what they can do. Those assumptions can save you a lot of onboarding work, provided the game actually behaves the way its presentation suggests.
 
-Under Deliberate Design in the [[DORK Model]], a genre convention is a design decision to keep, adapt or challenge. It's not a rule you must blindly follow. [[Genre Dissection]] and the [[Genre Glossary]] help separate the core activity, supporting mechanics and themes that players associate with particular genres.
+Under Deliberate Design in the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], a genre convention is a design decision to keep, adapt or challenge. It's not a rule you must blindly follow. [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] and the [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] help separate the core activity, supporting mechanics and themes that players associate with particular genres.
 
 ## Keep what's doing useful work
 
@@ -33,7 +33,7 @@ An action-adventure game might borrow RPG-style upgrades to give players more co
 
 Combining features is cheap on a pitch deck. In a build, the systems have to share the player's time, attention and goals. An upgrade system that rewards repetition may interfere with a competitive game built around equal starting conditions. Either adjust the upgrade rules or establish separate modes.
 
-Use [[The Hybridization Collision Matrix]] to look at those conflicts and [[The Genre Execution and Scoping Blueprint]] to assess what the idea costs to build. For purposeful departures, see [[The Convention Subversion Framework]] and [[Crafting and Navigating Player Expectations]].
+Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to look at those conflicts and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] to assess what the idea costs to build. For purposeful departures, see [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] and [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations\|Crafting and Navigating Player Expectations]].
 
 ## A review exercise
 

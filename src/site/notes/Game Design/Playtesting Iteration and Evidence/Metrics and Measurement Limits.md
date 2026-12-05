@@ -4,9 +4,9 @@
 
 > **Status: Under Review.** Working introduction to interpreting quantitative evidence. Examples are invented and not industry benchmarks.
 
-Numbers are useful when they describe something you care about. They become dangerous when you start treating the number as the experience.
+Numbers are useful when they describe something you care about. They become dangerous when you start treating the number as the experience. [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] applies distribution and cohort comparisons to currency stocks and purchasing power.
 
-A high completion rate might mean a tutorial teaches the game well. It might also mean that the tutorial automatically completes itself. Before celebrating the number, ask what was required of the player.
+A high completion rate might mean a tutorial teaches the game well. It might also mean that the tutorial automatically completes itself. Before celebrating the number, ask what was required of the player. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] applies denominator definitions to accepted attack attempts and hit outcomes.
 
 ## Define what you're measuring
 

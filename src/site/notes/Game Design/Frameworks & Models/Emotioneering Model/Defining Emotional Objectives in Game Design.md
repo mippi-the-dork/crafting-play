@@ -10,11 +10,11 @@ An emotional objective describes what you want the player to feel, when you want
 
 ## Identifying core emotions and crafting emotional journeys
 
-Start with [[Identifying Core Emotions]], then use [[Emotional Journey Mapping]] to see how those objectives develop as the game progresses. Ask what the player brings to each moment, what they do, what the game communicates and how the consequences change the next moment.
+Start with [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions\|Identifying Core Emotions]], then use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] to see how those objectives develop as the game progresses. Ask what the player brings to each moment, what they do, what the game communicates and how the consequences change the next moment.
 
 In #The_Last_of_Us, threat and attachment coexist. #Life_is_Strange illustrates how relationships and choices can give later events emotional weight. #Bioshock_Infinite offers material for examining how setting, story and repeated imagery shape the meaning of gameplay. These are interpretations for study, not claims about internal design documents.
 
-Use [[Forging Emotional Bonds - Player Empathy and Connection]], [[Thematic Consistency]] and [[Genre-specific Emotions]] to develop the supporting design.
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]], [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] and [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]] to develop the supporting design.
 
 ## A working emotional objective
 
@@ -37,7 +37,7 @@ A metric isn't the emotional objective. Completion time, retry count and paths t
 
 For games with ongoing updates, such as #Fortnite, #No_Mans_Sky, #Overwatch and #League_of_Legends, behaviors, feedback and player circumstances can change between versions. Treat them as examples of contexts where evaluating reactions over time matters, not evidence that any particular studio used a specific emotion metric or survey method.
 
-Set a benchmark relative to the initial objectives, track unintended responses and revisit changes after release. See [[Defining Success Metrics]] and [[Post-Launch Assessment]].
+Set a benchmark relative to the initial objectives, track unintended responses and revisit changes after release. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]].
 
 ## Consistency, pacing and team ownership
 
@@ -45,4 +45,4 @@ Give emotionally demanding moments space. #Final_Fantasy_X offers examples of em
 
 Use mechanics as well as presentation. #Hollow_Knight is useful for studying how exploration, tension, isolation and relief can change across interconnected areas. #Minecraft is useful for looking at how consistent visual language and rules give players room to find their own meaning through play. Neither example establishes how the original studio documented or revised emotional objectives.
 
-Write the objective into the feature or encounter brief. Assign ownership for the relevant work, build a prototype and use feedback to revise it. See [[Emotional Pacing - Crafting Dynamic Player Experiences]] for placing changes in emotional intensity across the game.
+Write the objective into the feature or encounter brief. Assign ownership for the relevant work, build a prototype and use feedback to revise it. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for placing changes in emotional intensity across the game.

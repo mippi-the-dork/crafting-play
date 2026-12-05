@@ -4,11 +4,11 @@
 
 > **Status: Under Review.** The Clarity Model is Crafting Play's game-design adaptation of ideas behind the Clarity Design System. The four pillars, gameplay patterns and production practices below extend those ideas into interactive worlds. They're a practical working model, not a framework published or validated by the Clarity Design System team.
 
-Imagine a game with three different doors. One opens when you approach it, one needs a key, and one is locked until the power comes back on. They all look identical. When the player walks up to the third door, it does nothing. [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective communication]] applies this same discipline to readable quest states, information cues and choices.
+Imagine a game with three different doors. One opens when you approach it, one needs a key, and one is locked until the power comes back on. They all look identical. When the player walks up to the third door, it does nothing. [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective communication]] applies this same discipline to readable quest states, information cues and choices. [[Game Design/Combat Design/Telegraphing and Combat Readability\|Combat readability]] applies the shared language principle to threat cues, impact and safe response opportunities.
 
 You could add an interaction prompt to solve the immediate problem. But what happens when the level design team adds another fifty doors? What happens when the same power dependency affects an elevator? If every team invents a different solution, players have to keep relearning how the game works.
 
-That's the kind of problem the Clarity Model is meant to address. It isn't just a way to make individual features readable. It's a way to design a game whose spaces, systems, interactions and feedback teach a consistent language over time. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] connects these shared patterns to reusable gameplay rules, while [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] connects the patterns to moment-to-moment play. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|teaching mechanics through levels]] show how this shared vocabulary works in the spaces themselves. [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility testing]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] help verify whether that language is usable by the players who encounter it.
+That's the kind of problem the Clarity Model is meant to address. It isn't just a way to make individual features readable. It's a way to design a game whose spaces, systems, interactions and feedback teach a consistent language over time. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] connects these shared patterns to reusable gameplay rules, while [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] connects the patterns to moment-to-moment play. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|teaching mechanics through levels]] show how this shared vocabulary works in the spaces themselves. [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility testing]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] help verify whether that language is usable by the players who encounter it. [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange\|Currency and exchange design]] applies this principle to prices, conversion relationships and readable costs.
 
 If you're new to the model, start with its origin and five foundational principles. The information channels and four pillars explain how those ideas show up in play. The later pattern workflow, case studies and audits are a reference for applying them to real features.
 
@@ -70,7 +70,7 @@ Don't confuse a global baseline with a non-negotiable number. A designer should 
 
 The systemic material rules in games like *The Legend of Zelda: Breath of the Wild* and *Dishonored* are useful illustrations of players learning relationships they can apply in different situations. They aren't evidence that either developer used this framework. A shared set of properties, such as conductivity or flammability, can create new interactions when combined with other systems. An authored exception can still be valuable when it supports a memorable encounter. Make it understandable, not necessarily predictable in advance.
 
-[[Consistent World Logic - Nurturing Player Engagement]] covers world behavior more directly. [[DORK Model]] can help examine whether a convention actually holds across the rest of a design.
+[[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] covers world behavior more directly. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] can help examine whether a convention actually holds across the rest of a design.
 
 ### 2. Communicate semantic meaning through multiple channels
 
@@ -150,7 +150,7 @@ For example, if three resources all serve the same function in combat, consider 
 
 Maintain a shared record of core metrics, interaction patterns and their exceptions. Revisit it during feature reviews and vertical-slice milestones. When a shared behavior changes, identify affected content, test dependencies, and coordinate the migration rather than allowing incompatible versions to accumulate unnoticed. A one-off experiment can remain local until evidence supports making it part of the common language.
 
-[[The Genre Execution and Scoping Blueprint]] and [[Concept Stress-Test Workbook]] provide complementary ways to consider the purpose and cost of a feature before committing to it.
+[[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] and [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] provide complementary ways to consider the purpose and cost of a feature before committing to it.
 
 ## Game Design as Information Architecture
 
@@ -160,7 +160,7 @@ This applies to the structure of a whole activity. Imagine getting through a sec
 
 The world itself is an interface. Lighting can lead the eye, a silhouette can suggest an enemy's role, an animation can communicate an attack, and a sound can confirm that a door unlocked. The player also learns from what the system actually allows them to do. A metal gate that visibly opens after a circuit is restored communicates more than a notification alone.
 
-[[SSM Framework]] describes the relationship between the actual game, its presentation and the player's mental model. Clarity focuses on how the team intentionally designs the relationships between them, including how recurring patterns let players carry what they've learned into new situations.
+[[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] describes the relationship between the actual game, its presentation and the player's mental model. Clarity focuses on how the team intentionally designs the relationships between them, including how recurring patterns let players carry what they've learned into new situations.
 
 **Clarity isn't the same as full transparency.** A horror game can hide a creature from the player while communicating that something is nearby. A puzzle can hide its solution while making the rules of interaction understandable. The goal is to make uncertainty an intentional part of the design.
 
@@ -222,7 +222,7 @@ Consider three things when designing a space:
 - **Contrast and focus.** Give relevant information an appropriate visual priority. Don't use color alone when shape, pattern, position or text can provide another cue.
 - **Effects and occlusion.** Test the busiest moments, not just a clean screenshot. Repeated effects and moving actors can obscure a route or a threat.
 
-[[Creating and Maintaining Consistent Visual Language]] covers how these conventions can remain understandable across a game.
+[[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Creating and Maintaining Consistent Visual Language]] covers how these conventions can remain understandable across a game.
 
 ### 2.2 Pillar 2: Mechanical and Systemic Clarity (Combat and Rule Transparency)
 
@@ -249,7 +249,7 @@ A ledge may look climbable even if the game doesn't support climbing. If similar
 
 Interaction grammar is the set of conventions players learn about objects and rules. Give them enough consistency to apply what they've learned. Exceptions can be useful for discovery or storytelling, but should have a reason and enough evidence for the intended experience.
 
-Input also communicates intention. When the player wants to jump, open a door or take cover, the control should make it reasonably clear what action is requested. Context-sensitive controls can reduce button complexity, but competing interactables can make them hard to predict. See [[Creating Intuitive Controls - A Deliberate Approach]] and [[Consistent World Logic - Nurturing Player Engagement]].
+Input also communicates intention. When the player wants to jump, open a door or take cover, the control should make it reasonably clear what action is requested. Context-sensitive controls can reduce button complexity, but competing interactables can make them hard to predict. See [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]].
 
 ### 2.4 Pillar 4: Audiovisual and Tactile Feedback Clarity (Feedback Readability and Feel)
 
@@ -259,7 +259,7 @@ A weapon strike may need an impact sound, a reaction animation or a visual effec
 
 Don't confuse strong feedback with usable feedback. Heavy shake can hide the target, hit-stop can disrupt timing, and repeated sound cues can mask other information. Provide ways to reduce effects that interfere with access or comfort.
 
-[[Mastering Clear Action Feedback]] and [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] offer additional feature-level guidance.
+[[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Crafting Clarity - The Art of Clear Feedback Mechanisms]] offer additional feature-level guidance.
 
 ### The Four Pillars Information Matrix
 
@@ -548,7 +548,7 @@ Keep the record where designers and other disciplines can find it during ordinar
 
 When a new mechanic needs to break a convention, ask why. If the exception supports the experience, establish how the player can discover or infer it. If many exceptions share the same purpose, the original pattern might need a revision.
 
-A clarity review isn't just a pass on the final art. It belongs in feature design, blockout, first playable implementation, content production and playtesting. [[Design Health Check Workbook]] can help track recurring failures and [[Concept Stress-Test Workbook]] can help define the assumptions to test before committing to a feature.
+A clarity review isn't just a pass on the final art. It belongs in feature design, blockout, first playable implementation, content production and playtesting. [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help track recurring failures and [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] can help define the assumptions to test before committing to a feature.
 
 ## Pre-Production and Vertical Slice Clarity Review
 
@@ -559,7 +559,7 @@ Use these questions before building large amounts of content. Repeat the review 
 - [ ] **Reusable patterns and components.** Can designers create representative content through familiar building blocks? Do the components handle their relevant states, variations and edge cases, without requiring every level to invent a new interaction grammar?
 - [ ] **Peak density.** At the busiest representative moments, do information priorities, readable targets, opportunities to respond, accessible cues and intended pacing still hold up?
 
-Record evidence from real play, not just whether a checklist item sounds reasonable. Use the answers to decide which patterns to standardize and which still need exploration. [[Design Health Check Workbook]] can help revisit the same questions during production.
+Record evidence from real play, not just whether a checklist item sounds reasonable. Use the answers to decide which patterns to standardize and which still need exploration. [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help revisit the same questions during production.
 
 ## Systemic Audit Workflows and Grey-Box Diagnostics
 
@@ -628,29 +628,29 @@ The following bridges are comparisons developed for Crafting Play, not statement
 
 ### 9.1 Clarity and the A.G.E. Framework (Actions, Gameplay, Experience)
 
-[[AGE framework]] separates player actions, resulting gameplay and emotional experience, with rules and goals linking them. Clarity helps inspect whether the action registered, whether the rule and goal were understood, and whether the player could interpret the resulting experience.
+[[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] separates player actions, resulting gameplay and emotional experience, with rules and goals linking them. Clarity helps inspect whether the action registered, whether the rule and goal were understood, and whether the player could interpret the resulting experience.
 
 ### 9.2 Clarity and the 6-11 Framework (Instincts and Emotions)
 
-The [[6-11 Framework]] uses Fear, Anger, Joy/Happiness, Pride, Sadness and Excitement, along with eleven instinct categories. Survival, Exploration/Curiosity and Color Appreciation can be relevant when designing communication around a threat, discovery or visual attraction.
+The [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] uses Fear, Anger, Joy/Happiness, Pride, Sadness and Excitement, along with eleven instinct categories. Survival, Exploration/Curiosity and Color Appreciation can be relevant when designing communication around a threat, discovery or visual attraction.
 
 A clear cue may support anticipation, but it doesn't guarantee fear or joy. A threat that one player finds exciting may feel stressful to another. Observe the response.
 
 ### 9.3 Clarity and the Elemental Tetrad (Interdependent Pillars)
 
-[[Elemental Tetrad Model]] considers mechanics, story, aesthetics and technology together. Mechanics establish behavior, story gives it context, presentation communicates it, and technology determines which methods are possible. The four Clarity pillars can affect all of those aspects.
+[[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] considers mechanics, story, aesthetics and technology together. Mechanics establish behavior, story gives it context, presentation communicates it, and technology determines which methods are possible. The four Clarity pillars can affect all of those aspects.
 
 ### 9.4 Clarity and the MDA / RMDA Framework Bridge
 
-[[MDA Framework]] and [[RMDA Framework]] connect design decisions, runtime behavior and experience. Clarity can help explain why a mechanically possible behavior doesn't appear in a playtest. Perhaps the player doesn't know the action exists or misunderstands its result. That is a different issue from the mechanic having little tactical value.
+[[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] and [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] connect design decisions, runtime behavior and experience. Clarity can help explain why a mechanically possible behavior doesn't appear in a playtest. Perhaps the player doesn't know the action exists or misunderstands its result. That is a different issue from the mechanic having little tactical value.
 
 ### 9.5 Clarity and PENS Need Satisfaction Mapping
 
-[[PENS Model]] examines autonomy, competence and relatedness. Readable options may support autonomy, actionable feedback may support competence, and understandable teammate needs may support relatedness. These are hypotheses about the player's experience, not direct guarantees of need satisfaction.
+[[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] examines autonomy, competence and relatedness. Readable options may support autonomy, actionable feedback may support competence, and understandable teammate needs may support relatedness. These are hypotheses about the player's experience, not direct guarantees of need satisfaction.
 
 ### 9.6 Clarity and the Octalysis Framework (Behavioral Motivation)
 
-[[Octalysis Framework]] describes motivational Core Drives. Transparent progress can help players understand Development and Accomplishment (CD2). Understandable uncertainty can support Unpredictability and Curiosity (CD7). Communicating potential losses can help someone make informed decisions about Loss and Avoidance (CD8).
+[[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] describes motivational Core Drives. Transparent progress can help players understand Development and Accomplishment (CD2). Understandable uncertainty can support Unpredictability and Curiosity (CD7). Communicating potential losses can help someone make informed decisions about Loss and Avoidance (CD8).
 
 Transparency alone doesn't make a system ethical. A clear but coercive consequence can still be a poor design decision. Consider informed choice and the effect on the player independently.
 

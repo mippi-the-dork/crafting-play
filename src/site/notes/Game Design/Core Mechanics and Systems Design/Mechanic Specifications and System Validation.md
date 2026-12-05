@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working chapter on documenting and validating playable rules.
 
-A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to investigate whether the specified behavior supports the intended experience.
+A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to investigate whether the specified behavior supports the intended experience. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] provides examples of the invariants and transaction behavior a resource specification should cover. [[Game Design/Combat Design/Combat Documentation and Production\|Combat documentation]] provides an example specification for timing, contact and action eligibility.
 
 The more a feature interacts with other systems, the more important the agreement becomes. You don't have to tell an engineer how to implement every detail. You do have to explain what behavior the game needs to support.
 

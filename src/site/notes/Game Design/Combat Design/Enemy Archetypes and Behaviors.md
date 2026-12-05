@@ -1,0 +1,50 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/enemy-archetypes-and-behaviors/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to enemy roles, behavior and the design of readable threats.
+
+An enemy that walks toward the player and attacks can be useful. Give it more health, another attack and a different appearance, and you may still have an enemy asking exactly the same question.
+
+An enemy archetype is a recognizable role in the combat system. It describes the behavior and pressure the enemy creates, not just its appearance or difficulty.
+
+## Design the pressure first
+
+| Archetype | Pressure it creates | Possible responses |
+|---|---|---|
+| Pursuer | Makes staying in one place costly. | Reposition, interrupt or create distance. |
+| Ranged threat | Makes exposed movement risky. | Use cover, change routes or reach the source. |
+| Area controller | Restricts useful parts of the space. | Read safe areas or disable the effect. |
+| Protector | Interferes with reaching another target. | Change position, separate targets or address the protection. |
+| Support | Changes another enemy's capabilities. | Prioritize the support or overcome its effect. |
+
+These aren't required enemy categories. An enemy can combine roles. Start with the behavior you need the player to learn, rather than trying to fill every slot in a roster.
+
+## Describe behavior as state and decisions
+
+A small enemy might idle, acquire a target, approach, wind up, attack, recover and reassess.
+
+```text
+Idle -> Acquire -> Approach -> Wind-up -> Attack -> Recover
+                     ^                                |
+                     +---------- Reassess ------------+
+```
+
+Not every transition goes through every state. If the player is already within range, Approach may be unnecessary. If the target disappears during wind-up, define whether the attack commits, retargets or cancels. If the enemy is defeated, stop its pending actions unless a post-defeat effect is explicitly part of the design.
+
+A behavior tree, state machine or utility selection system may implement the decisions. Design should specify what the enemy is trying to accomplish, what information it has, and how it behaves when conditions change. Programming and technical design can choose the most appropriate implementation.
+
+## Set the enemy's knowledge
+
+If a guard loses sight of the player, does it know exactly where the player went? The answer depends on the intended challenge. A believable search may use the last known position, while an abstract arena enemy may always know its target.
+
+Don't assume the enemy has every fact the game has. Define perception, memory and response to information from allies. Separate intended knowledge from navigation failure. Travis McIntosh's GDC talk on the human enemies in *The Last of Us* is a useful production study for the interaction between navigation, spatial analysis and behavior.
+
+## Exercise
+
+Write a one-page archetype specification with a role, two attacks, a standard approach behavior and recovery conditions. Test it in open space, near an obstacle and with an unreachable target. Then put it beside a second enemy and investigate what new situation those two roles create.
+
+## Further reading
+
+- Travis McIntosh, *The Last of Us: Human Enemy AI*, GDC (2014).
+- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

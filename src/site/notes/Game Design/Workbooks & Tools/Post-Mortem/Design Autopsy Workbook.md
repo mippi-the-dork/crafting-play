@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
+> **Status: Under Review.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
 
 # How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Forensic Approach
 
-Use this workbook after shipping a game, ending a prototype or studying another team's game. You don't need access to the original developers to learn from a title, but you do need to distinguish what you observed from what you inferred. When studying a level, [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] provides a useful vocabulary for separating observed behavior from interpretation. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] can help you assess what a project’s recorded results actually support. When examining narrative scope, [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|narrative production]] provides a way to examine content dependencies and shared tooling.
+Use this workbook after shipping a game, ending a prototype or studying another team's game. You don't need access to the original developers to learn from a title, but you do need to distinguish what you observed from what you inferred. When studying a level, [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] provides a useful vocabulary for separating observed behavior from interpretation. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] can help you assess what a project’s recorded results actually support. When examining narrative scope, [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|narrative production]] provides a way to examine content dependencies and shared tooling. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] can help identify whether an incident arose from an incentive, a rule interaction or an implementation defect. [[Game Design/Combat Design/Combat Documentation and Production\|Combat production]] offers a reference for reviewing how data and departmental ownership affected implementation.
 
 'Combat was fun, but the pacing felt off' is a useful starting point. It isn't a diagnosis. Work from specific observations, identify competing explanations and use the available evidence to decide what to test or carry forward.
 

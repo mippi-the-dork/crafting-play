@@ -12,7 +12,7 @@ Start with what the player is doing and why it matters. Emotional design works t
 
 ## Connecting the objective to the activity
 
-The [[MDA Framework]] describes how rules and mechanics give rise to patterns of play and contribute to the player's experience. The [[AGE framework]] helps trace actions, rules, gameplay, goals and experience. Use them to turn an emotional objective into something you can prototype.
+The [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] describes how rules and mechanics give rise to patterns of play and contribute to the player's experience. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] helps trace actions, rules, gameplay, goals and experience. Use them to turn an emotional objective into something you can prototype.
 
 | Emotional objective | Gameplay condition | Player activity | Possible failure |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ The [[MDA Framework]] describes how rules and mechanics give rise to patterns of
 
 Treat each connection as a hypothesis, not a guaranteed emotional trigger. Some players find stealth relaxing because they enjoy planning. Others find it stressful because they don't know how the detection rules work.
 
-See [[Identifying Core Emotions]] and [[Defining Emotional Objectives in Game Design]] for deciding what you want to investigate.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions\|Identifying Core Emotions]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]] for deciding what you want to investigate.
 
 ## A worked example: getting past a threat
 
@@ -41,7 +41,7 @@ Start with a small number of rules.
 
 Now the player has reasons to care about the sound of their own actions, the position of the creature and the consequences of operating the switch. The flashlight, level geometry, AI behavior and power system all contribute to that situation.
 
-If players ignore the creature and sprint past it every time, investigate movement, detection and encounter layout before increasing the volume of the soundtrack. If they never arrive at the switch because they can't recognize usable routes, investigate clarity before making the creature easier. See [[Clarity Model]].
+If players ignore the creature and sprint past it every time, investigate movement, detection and encounter layout before increasing the volume of the soundtrack. If they never arrive at the switch because they can't recognize usable routes, investigate clarity before making the creature easier. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
 ## Let the player's actions matter
 
@@ -49,7 +49,7 @@ Player decisions can change the conditions of an emotional experience. In the st
 
 Narrative choices can work similarly. Someone might return to help a companion, choose a safer route or leave the situation unresolved. What matters is whether those actions have recognizable meaning in context.
 
-Adaptation can be systemic or authored. An AI search state, a change in a relationship or a different route through a level can all respond to player actions. Avoid promising that every decision produces a new story branch. See [[Prioritizing Player Agency]] and [[Narrative Branching]] for the scope of those decisions.
+Adaptation can be systemic or authored. An AI search state, a change in a relationship or a different route through a level can all respond to player actions. Avoid promising that every decision produces a new story branch. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] for the scope of those decisions.
 
 ## Examples from games
 
@@ -71,7 +71,7 @@ Study how the other traveler can become meaningful through shared movement and c
 
 The game puts familiar third-person shooter actions into a story that questions the meaning and consequences of those actions. Some decisions are offered to the player, while other events are required to progress.
 
-That distinction matters. The emotional conflict may come from being asked to participate in a disturbing event, not necessarily from having a genuine opportunity to avoid it. Don't describe every authored action as a branching moral choice or assume every player feels guilt. See [[The Convention Subversion Framework]].
+That distinction matters. The emotional conflict may come from being asked to participate in a disturbing event, not necessarily from having a genuine opportunity to avoid it. Don't describe every authored action as a branching moral choice or assume every player feels guilt. See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]].
 
 ## Reviewing the integration
 
@@ -83,7 +83,7 @@ That distinction matters. The emotional conflict may come from being asked to pa
 | Do presentation and story support or deliberately contrast the activity? | Review the moment with the relevant disciplines. |
 | Does the transition serve the experience? | Provide an understandable change of state, including abrupt changes when appropriate. |
 
-See [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] and [[Emotional Journey Mapping]] for examining the same encounter across disciplines and over time. Use [[Defining Success Metrics]] to compare observed actions and reported experience with the original objective.
+See [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for examining the same encounter across disciplines and over time. Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to compare observed actions and reported experience with the original objective.
 
 ## Further reading
 

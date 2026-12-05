@@ -8,7 +8,7 @@
 
 Massively multiplayer online (MMO) games support large numbers of players interacting within an online service, often with persistent characters, communities, economies or shared world state. There is no universally accepted player-count threshold. A game with a large player base and small separate matches is not automatically an MMO.
 
-Design what players share and how they affect one another. A persistent economy needs resource sources, trade and removal rules. A shared world needs ways to distribute players across activities without eliminating the sense of community. A social game needs communication, moderation and safe participation. These are design and production problems, not merely server capacity. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft - Game Theory]] study looks at group contributions, personal rewards and repeated interaction. Use [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]] to consider abuse and fair play alongside the team's security and moderation plans.
+Design what players share and how they affect one another. A persistent economy needs resource sources, trade and removal rules. A shared world needs ways to distribute players across activities without eliminating the sense of community. A social game needs communication, moderation and safe participation. These are design and production problems, not merely server capacity. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft - Game Theory]] study looks at group contributions, personal rewards and repeated interaction. Use [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]] to consider abuse and fair play alongside the team's security and moderation plans. [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] distinguishes currency creation from changes in the prices players actually pay.
 
 ### Prototype the shared experience
 
@@ -20,7 +20,7 @@ Design what players share and how they affect one another. A persistent economy 
 | Economy | Can undesirable advantages accumulate indefinitely? |
 | Safety | Can users report, block and recover from disruptive behavior? |
 
-Prototype one shared activity with observable contributions from several players. Run it with a low population, an overcrowded group and a disconnect. Work with engineering on replication, authority, partitioning and persistence. See [[The Genre Execution and Scoping Blueprint]] and [[Genre Glossary]]. Microsoft's Xbox Accessibility Guideline 120 covers accessible communication.
+Prototype one shared activity with observable contributions from several players. Run it with a low population, an overcrowded group and a disconnect. Work with engineering on replication, authority, partitioning and persistence. See [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]]. Microsoft's Xbox Accessibility Guideline 120 covers accessible communication.
 
 **Games and related examples to study**
 
@@ -62,7 +62,7 @@ Small firefights must remain readable within the larger conflict. Give players l
 
 MMO strategy games combine planning, resource decisions and competition within a persistent online environment. Actions may unfold while players are offline or operate through separate timed encounters.
 
-Decide which actions can happen in a player's absence and how players receive understandable updates. Protect against exploitative group advantages and make recovery or exit feasible. Time-based progression should not require constant checking or punish healthy breaks. See [[Strategy]].
+Decide which actions can happen in a player's absence and how players receive understandable updates. Protect against exploitative group advantages and make recovery or exit feasible. Time-based progression should not require constant checking or punish healthy breaks. See [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]].
 
 **Games and related examples to study**
 
@@ -146,7 +146,7 @@ Give players ways to participate at different levels of commitment. Design commu
 
 MMO sandboxes emphasize player-directed goals and systemic interactions in shared online environments. Resource extraction, crafting, trade, territorial control and community projects may produce long-running activity.
 
-Define ownership, rights and resource flows before building a large world. If players can alter another player's work, make the consequences and recovery options clear. Test whether small groups can participate against established groups. See [[Sandbox - Open World]].
+Define ownership, rights and resource flows before building a large world. If players can alter another player's work, make the consequences and recovery options clear. Test whether small groups can participate against established groups. See [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]].
 
 **Games and related examples to study**
 

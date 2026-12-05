@@ -1,0 +1,51 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/damage-health-and-survivability/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on damage, protection, recovery and survivability in fictional games.
+
+An enemy with 100 health dies in four hits from a weapon that deals 25 damage. Raise that enemy's health to 101 and it now takes five hits. A one-point change has added an entire attack to the encounter.
+
+Damage is a change to a target's ability to continue, often represented by health. Combat may also use posture, shields, temporary impairment, stagger or a defeat condition unrelated to health. Start with the decisions those systems create.
+
+## Specify the damage model
+
+| Layer | Example question |
+|---|---|
+| Base damage | What effect does the action request? |
+| Modifiers | What bonuses or reductions apply, and in what order? |
+| Protection | Does a shield, guard or armor absorb or reduce the effect? |
+| Minimum and rounding | Is there fractional damage, a minimum accepted hit or rounding? |
+| Applied damage | How much does the target's state actually change? |
+| Consequence | Does the target react, lose a capability, become defeated or remain active? |
+
+A simple hypothetical rule applies a flat reduction of 4, then a percentage reduction of 25%, rounding down once at the end. A 24-damage hit becomes (24 - 4) x 0.75 = 15. A different order would yield 14. Neither order is inherently correct. Specify it.
+
+## Calculate hits and time separately
+
+With constant positive applied damage, no healing and no other protection:
+
+```text
+Hits required = round up(health / damage per hit)
+```
+
+For 100 health and 24 damage, five accepted hits are needed. With 25 damage, four are needed. If the first hit lands at 0.2 seconds and subsequent hits land every 0.5 seconds, those cases end at 2.2 and 1.7 seconds respectively, assuming no misses or interruptions.
+
+Don't multiply hits by attack duration without checking when the first and last hits occur. Time to defeat depends on actual hit timing, movement, downtime, accuracy and transitions.
+
+## Health is a budget, not just a bar
+
+More health can give players room to learn. It can also prolong a solved encounter. If damage is unavoidable, increasing healing might let a player continue without making the situation any more interesting.
+
+Protection layers can support different strategies. A rechargeable shield encourages a different rhythm than a consumable healing item. A posture meter might reward sustained pressure even if base health changes slowly. Decide how recovery and damage interact. See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity]].
+
+Define whether shields spill excess damage into health, when regeneration starts and how simultaneous damage and healing resolve. Include zero-health behavior and maximum values. A friendly heal shouldn't revive a defeated actor unless revival is an explicit mechanic.
+
+## Exercise
+
+Design two hypothetical enemies with the same nominal health and different defensive behavior. Predict time to defeat with two attack patterns. Test accepted hits, interruptions and damage thresholds. Then observe whether the player is choosing different strategies or just repeating the same action for longer.
+
+## Further reading
+
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

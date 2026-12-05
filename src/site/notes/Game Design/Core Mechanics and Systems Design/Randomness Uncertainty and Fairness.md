@@ -49,7 +49,7 @@ Games aren't required to use independent draws. Designers can use a shuffled bag
 | Weighted draws | Outcomes have different selection probabilities | Small weights may be hard to notice in play |
 | Failure protection | A defined rule increases success odds or guarantees an outcome after failures | Reduces some streaks but changes the probability model |
 
-Make sure the description of the odds matches the actual system. If a rule changes the odds over time, a fixed probability label can mislead the player.
+Make sure the description of the odds matches the actual system. If a rule changes the odds over time, a fixed probability label can mislead the player. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] gives a worked example of the gap between expected attempts and actual reward availability.
 
 ## Fairness and perceived fairness
 

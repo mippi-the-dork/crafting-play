@@ -8,7 +8,7 @@
 
 A Civilization match asks players to make decisions whose consequences might not become apparent for many turns. Settling a city, developing infrastructure, researching a technology or committing an army changes future opportunities. Other civilizations pursue their own goals while those decisions unfold. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] provides a different example of individual contributions and shared or competing interests over time.
 
-Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual and the Gathering Storm expansion manual (2019) describe different rules, including the expansion's diplomatic victory structure. See [[Strategy#4X\|4X strategy]].
+Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual and the Gathering Storm expansion manual (2019) describe different rules, including the expansion's diplomatic victory structure. See [[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X strategy]].
 
 ## Opportunity cost and strategic interdependence
 
@@ -27,13 +27,13 @@ Two neighboring civilizations in a hypothetical two-turn model choose military p
 
 If the other develops, arming is better (5 versus 4). If the other arms, arming is also better (2 versus 0). Both arm is the only Nash equilibrium in this toy model. Yet both would prefer mutual development to mutual arming.
 
-This is a possible representation of an arms race, not a claim that military production always dominates development in Civilization VI. Change the assumptions: trade opportunities, terrain, alliance rules and military maintenance may change the payoffs. See [[Nash Equilibrium]].
+This is a possible representation of an arms race, not a claim that military production always dominates development in Civilization VI. Change the assumptions: trade opportunities, terrain, alliance rules and military maintenance may change the payoffs. See [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]].
 
 ## Repeated interactions and diplomacy
 
 Neighbors may trade, negotiate or compete across many turns. Their actions can influence future expectations and the value of agreements. A trade can benefit both sides even if final victory remains exclusive. A mutually beneficial agreement is also not automatically binding in the formal game-theoretic sense.
 
-A game with several competing civilizations is not inherently zero-sum just because one wins. Resource growth, trade and player-specific goals may give several participants more value than they could have acquired separately. See [[Repeated Games and Strategies]] and [[Cooperative vs. Non-Cooperative Games]].
+A game with several competing civilizations is not inherently zero-sum just because one wins. Resource growth, trade and player-specific goals may give several participants more value than they could have acquired separately. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] and [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]].
 
 ## Designing strategic incentives
 

@@ -20,7 +20,7 @@ Design the reasons a player moves through the world, not only the size of the ma
 | Persistence | Can changes survive travel, saves and reloads? |
 | Agency | Can players choose an approach that still leads to meaningful consequences? |
 
-Build a small region with two landmarks, a problem with several approaches and a tool that works in more than one place. Test a player who ignores the intended path. Coordinate with engineering on streaming, AI, persistence and performance before scaling the region. See [[Clarity Model]], [[The Genre Execution and Scoping Blueprint]] and [[Genre Glossary]].
+Build a small region with two landmarks, a problem with several approaches and a tool that works in more than one place. Test a player who ignores the intended path. Coordinate with engineering on streaming, AI, persistence and performance before scaling the region. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]], [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 For a developer perspective, Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa, *Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild* (GDC 2017), discuss the changes to the series and their implementation.
 
@@ -36,7 +36,7 @@ For a developer perspective, Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Tak
 
 Open world RPGs combine character growth, quests and systemic or authored exploration in a relatively open environment. The map may also contain restricted regions, instanced dungeons or gated progression.
 
-Decide how quest state, enemy difficulty and player growth interact. A fixed difficulty region can reward preparation and convey danger, while scaling can keep more areas viable. Both have costs. Test quests in unexpected order and make sure characters can acknowledge important previous events. Don't make the map a checklist unless clearing activities is part of the desired experience. See [[Role-playing]].
+Decide how quest state, enemy difficulty and player growth interact. A fixed difficulty region can reward preparation and convey danger, while scaling can keep more areas viable. Both have costs. Test quests in unexpected order and make sure characters can acknowledge important previous events. Don't make the map a checklist unless clearing activities is part of the desired experience. See [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]].
 
 **Games and related examples to study**
 
@@ -50,7 +50,7 @@ Decide how quest state, enemy difficulty and player growth interact. A fixed dif
 
 Open world action-adventures combine movement through an expansive environment with combat, traversal, discovery or authored missions. The world is part of the player's decision space.
 
-Create routes that work for the movement abilities the game provides. Introduce encounters through landmarks, environmental cues and approachable goals. If an authored mission depends on a specific arrival direction, either support alternate approaches or communicate the restriction. Test interruptions between mission beats and how players resume. Compare [[Action]] and [[Adventure]].
+Create routes that work for the movement abilities the game provides. Introduce encounters through landmarks, environmental cues and approachable goals. If an authored mission depends on a specific arrival direction, either support alternate approaches or communicate the restriction. Test interruptions between mission beats and how players resume. Compare [[Game Design/Genre Dissection/Game Genres/Action\|Action]] and [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]].
 
 **Games and related examples to study**
 
@@ -64,7 +64,7 @@ Create routes that work for the movement abilities the game provides. Introduce 
 
 Open world survival makes movement, preparation and resource scarcity part of staying alive across a connected or broadly explorable environment.
 
-Map the relationship between safety, resources and hazardous routes. If all valuable resources are next to a permanent safe base, exploration may lose its purpose. If every journey is punishing, players may stop experimenting. Define what the player can predict about conditions and what can change. Persistence, spawn rules and save handling affect long-term play. See [[Adventure#Survival]].
+Map the relationship between safety, resources and hazardous routes. If all valuable resources are next to a permanent safe base, exploration may lose its purpose. If every journey is punishing, players may stop experimenting. Define what the player can predict about conditions and what can change. Persistence, spawn rules and save handling affect long-term play. See [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]]. [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems\|Crafting and conversion]] examines recipe chains and shared ingredients as parts of a wider systemic game.
 
 **Games and related examples to study**
 
@@ -92,7 +92,7 @@ Keep travel, time and geographic representation aligned with the intended action
 
 Open world racing connects roads, routes, events and vehicle handling in an explorable space. The world may allow races to emerge from the same roads used for free driving.
 
-Make routes readable at speed. Landmarks help orient players, while event design needs clear boundaries and approaches. Street traffic, road barriers and shortcuts change the value of a route. Test driving toward an event from an unexpected direction and rejoining after a crash. Avoid confusing a large navigation map with a compelling racing route. See [[Racing]].
+Make routes readable at speed. Landmarks help orient players, while event design needs clear boundaries and approaches. Street traffic, road barriers and shortcuts change the value of a route. Test driving toward an event from an unexpected direction and rejoining after a crash. Avoid confusing a large navigation map with a compelling racing route. See [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]].
 
 **Games and related examples to study**
 
@@ -134,7 +134,7 @@ Plan what a player can notice from a distance, what they discover on arrival and
 
 Open world crafting connects gathered resources with tools, equipment and consumables. Crafting is useful when it changes what a player can do, not just when it adds a recipe list.
 
-Design recipes around meaningful differences in availability, transport, prerequisites and use. Explain why an item cannot be made and which materials are missing. Test whether players hoard everything because value is unclear. Consider storage, search and batch crafting when the number of recipes grows. See [[Adventure#Survival]].
+Design recipes around meaningful differences in availability, transport, prerequisites and use. Explain why an item cannot be made and which materials are missing. Test whether players hoard everything because value is unclear. Consider storage, search and batch crafting when the number of recipes grows. See [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]].
 
 **Games and related examples to study**
 
@@ -162,7 +162,7 @@ Define snapping, collision, stability, permissions and feedback before expanding
 
 Open world multiplayer places several players within an explorable environment where they can influence each other's experiences. Persistence, server boundaries and session size vary.
 
-Define what changes one player can make to another's space, resources or progress. Decide how cooperation, conflict and recovery work when players are absent. Account for harassment, griefing and moderation early. Engineering needs to support authority, replication and persistence, but the design team must define what outcomes are acceptable. See [[Massively Multiplayer Online]].
+Define what changes one player can make to another's space, resources or progress. Decide how cooperation, conflict and recovery work when players are absent. Account for harassment, griefing and moderation early. Engineering needs to support authority, replication and persistence, but the design team must define what outcomes are acceptable. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online\|Massively Multiplayer Online]].
 
 **Games and related examples to study**
 

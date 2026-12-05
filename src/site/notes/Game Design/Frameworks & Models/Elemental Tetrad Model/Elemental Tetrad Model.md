@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/elemental-tetrad-model/elemental-tetrad-model/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** The core model is established. The production workflows and cross-framework mappings on this page are Crafting Play applications, with further case studies planned.
+> **Status: Under Review.** The core model is established. The production workflows and cross-framework mappings on this page are Crafting Play applications, with further case studies planned.
 
 A perfectly tuned combat system can still feel terrible if the animation hides when an attack becomes dangerous. A beautifully lit level can be impossible to navigate. A great story can ask players to behave in a way the reward system actively discourages.
 
@@ -64,7 +64,7 @@ Start with the experience, not a prescribed order of departments. A prototype mi
 | Production | Integrate representative content, mechanics, presentation and narrative | A playable slice that demonstrates shared standards and content cost |
 | Polish and release | Review behavior under worst-case conditions and fix regressions | Target hardware measurements, readability, state and accessibility checks |
 
-See [[Aligning Player Expectations Through Iterative Prototyping]] for deciding what a prototype should answer. A greybox (a playable space built with simple geometry) can establish movement and level proportions. It can't validate every audio, narrative or visual question. Bring the appropriate disciplines in while the change is still cheap.
+See [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] for deciding what a prototype should answer. A greybox (a playable space built with simple geometry) can establish movement and level proportions. It can't validate every audio, narrative or visual question. Bring the appropriate disciplines in while the change is still cheap.
 
 Avoid optimizing one measurement in isolation. A higher frame rate is useful, but not if the fix hides gameplay information. Better visuals aren't an improvement if the player can't see an essential path. Ask what matters most in the actual scenario.
 
@@ -92,7 +92,7 @@ A beginner might be trying to understand the controls, an experienced player mig
 | Aesthetics | Recognize signals and routes | Read patterns in busy situations | Distinguish subtle states and timing |
 | Technology | Use comfortable, stable controls | Rely on consistent performance | Tune settings and evaluate responsiveness |
 
-A player who loves narrative may remain focused on story for the entire campaign. A competitive player may care deeply about input behavior from the first match. Plan onboarding, optional detail and settings around the people playing your game, not a fixed progression of attention. See [[Player-Centric Decision Making]] and [[Progression Transparency]].
+A player who loves narrative may remain focused on story for the entire campaign. A competitive player may care deeply about input behavior from the first match. Plan onboarding, optional detail and settings around the people playing your game, not a fixed progression of attention. See [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] and [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 ## Anti-patterns and pillar disconnects
 
@@ -105,7 +105,7 @@ A player who loves narrative may remain focused on story for the entire campaign
 | Form over function | Beautiful scenery makes enemies or routes unreadable | Test signal priority, contrast and occlusion |
 | Weightless impact | A strong attack gives little indication of contact | Check timing, animation, sound and state changes |
 
-Ludonarrative dissonance refers to a perceived conflict between gameplay and narrative. It can be intentional. Railroading is about the gap between promised choice and actual control, not whether a game is linear. [[Narrative Branching]] and [[Balancing Predictability and Surprise - A Delicate Dance]] explain those distinctions.
+Ludonarrative dissonance refers to a perceived conflict between gameplay and narrative. It can be intentional. Railroading is about the gap between promised choice and actual control, not whether a game is linear. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] and [[Game Design/Frameworks & Models/DORK Model/Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise - A Delicate Dance]] explain those distinctions.
 
 ## Greybox audit workflow
 
@@ -122,7 +122,7 @@ Ludonarrative dissonance refers to a perceived conflict between gameplay and nar
 | Combat feels unresponsive at peak density | CPU or GPU load, input queue, simulation, animation | Profile a busy encounter and compare timing against a quiet one |
 | Players feel cheated by attacks | Hit region, unclear telegraph, buffering, intended timing | Review actual attack events and player perception, then tune for this encounter |
 
-Don't impose universal wind-up times, hit-stop lengths, frame rates or deterministic networking requirements. The appropriate implementation depends on the game. See [[Mastering Clear Action Feedback]], [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] and [[Creating Intuitive Controls - A Deliberate Approach]].
+Don't impose universal wind-up times, hit-stop lengths, frame rates or deterministic networking requirements. The appropriate implementation depends on the game. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]], [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|Crafting Clarity - The Art of Clear Feedback Mechanisms]] and [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]].
 
 ### Designer greybox checklist
 
@@ -156,14 +156,14 @@ The tetrad doesn't have to replace another framework. It asks a different questi
 
 | Framework | How to use it alongside the tetrad |
 |---|---|
-| [[AGE framework]] | Examine actions, gameplay and experience, then check which elements support each |
-| [[Clarity Model]] | Design shared signals, gameplay components and rules so the elements communicate reliably |
-| [[6-11 Framework]] | Explore which instincts and emotions an interaction might call on, then test whether the elements support them |
-| [[MDA Framework]] and [[RMDA Framework]] | Trace relations between formal rules, play behavior and experience. MDA's aesthetics refers to experiential responses, not just audiovisual presentation |
-| [[PENS Model]] | Investigate whether the game supports autonomy, competence and relatedness rather than assuming a particular element satisfies them |
-| [[Octalysis Framework]] | Consider motivational design patterns and their consequences without assigning each drive to a single element |
-| [[Emotioneering Model]] | Develop and test emotional objectives across the four elements |
-| [[DORK Model]] | Review deliberate intent, integration, reliable rules and timing across disciplines |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | Examine actions, gameplay and experience, then check which elements support each |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] | Design shared signals, gameplay components and rules so the elements communicate reliably |
+| [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] | Explore which instincts and emotions an interaction might call on, then test whether the elements support them |
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] and [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] | Trace relations between formal rules, play behavior and experience. MDA's aesthetics refers to experiential responses, not just audiovisual presentation |
+| [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] | Investigate whether the game supports autonomy, competence and relatedness rather than assuming a particular element satisfies them |
+| [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] | Consider motivational design patterns and their consequences without assigning each drive to a single element |
+| [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] | Develop and test emotional objectives across the four elements |
+| [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] | Review deliberate intent, integration, reliable rules and timing across disciplines |
 
 For example, a cooperative rescue mechanic might support relatedness through shared goals, communication and mutual assistance. That requires the mechanics, story, presentation and technology to work together. No single element is responsible for creating the feeling.
 
@@ -179,7 +179,7 @@ Schell's Lens of the Elemental Tetrad invites designers to consider the four ele
 | Aesthetics | What can the player perceive, and how does the action feel? |
 | Technology | What does the medium make possible, and where are the limits? |
 
-Use the [[Design Health Check Workbook]] or [[Concept Stress-Test Workbook]] to record unresolved dependencies, the evidence needed and who owns the next test.
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] or [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] to record unresolved dependencies, the evidence needed and who owns the next test.
 
 ## Further reading
 

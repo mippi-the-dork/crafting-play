@@ -10,7 +10,7 @@ Which part of the game is telling the truth?
 
 Consistency across design elements is about making the different parts of an experience compatible with the intended design. It doesn't mean everything has to evoke the same emotion at the same time. It means the player can understand the relationship between what the game says, what it allows them to do and what happens as a result.
 
-The [[Elemental Tetrad Model]] is useful here because it treats mechanics, story, aesthetics and technology as interconnected elements. The [[DORK Model]] asks related questions through Organic Integration and Reliable Consistency.
+The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] is useful here because it treats mechanics, story, aesthetics and technology as interconnected elements. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] asks related questions through Organic Integration and Reliable Consistency.
 
 ## What needs to fit together
 
@@ -23,7 +23,7 @@ The [[Elemental Tetrad Model]] is useful here because it treats mechanics, story
 | Technology | Can the implementation sustain the intended behavior? | Animation and gameplay states frequently disagree, making character reactions unreadable. |
 | Feedback | Can players understand the outcome of their actions? | A relationship changes but there is no meaningful way to recognize that change. |
 
-Use [[Thematic Consistency]] to examine the ideas the game expresses. Use [[Clarity Model]] to examine how states and rules are communicated. Neither replaces the question of whether the actual experience works.
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] to examine the ideas the game expresses. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to examine how states and rules are communicated. Neither replaces the question of whether the actual experience works.
 
 ## Consistency and deliberate contrast
 
@@ -35,7 +35,7 @@ Don't assume that every contradiction is interesting. Test whether people notice
 
 ## A cross-disciplinary review
 
-Consider the expedition from [[Emotional Journey Mapping]]. The player and companion restore power in a station. The companion later disappears.
+Consider the expedition from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]]. The player and companion restore power in a station. The companion later disappears.
 
 | Intended condition | Design requirements | Relevant ownership |
 | --- | --- | --- |
@@ -64,6 +64,6 @@ Prototype the interaction in context. A working companion mechanic in a test roo
 
 Observe where the intended relationship between action and experience breaks down. Running a playtest after each discipline has finished its isolated work is often too late to resolve a disagreement about the feature's purpose.
 
-Check whether players recognize consequences through actual state changes and character behavior. A notification about a relationship doesn't necessarily communicate what the relationship means. For more on feedback, see [[Mastering Clear Action Feedback]] and [[Feedback Loop for Creative Choices]].
+Check whether players recognize consequences through actual state changes and character behavior. A notification about a relationship doesn't necessarily communicate what the relationship means. For more on feedback, see [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]].
 
-Use [[Design Health Check Workbook]] to record the specific mismatch, responsible owner and follow-up test. Fix the underlying disagreement instead of adding another layer of explanation to a contradictory system.
+Use [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to record the specific mismatch, responsible owner and follow-up test. Fix the underlying disagreement instead of adding another layer of explanation to a contradictory system.

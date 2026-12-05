@@ -21,7 +21,7 @@ Think of pacing as the relationship between the situations players encounter and
 | Transition | Moving from a fight to a conversation. | Does the player understand what changed and why? |
 | Mental load | Tracking enemies, resources and traversal hazards. | Can the player still make useful decisions? |
 
-These variables interact. Increasing the number of threats might raise tension for one player and make another player stop caring about any individual threat. Use [[Emotional Journey Mapping]] to identify the planned moments and [[Clarity Model]] to check how players recognize changes in state.
+These variables interact. Increasing the number of threats might raise tension for one player and make another player stop caring about any individual threat. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] to identify the planned moments and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to check how players recognize changes in state.
 
 ## Building the rhythm through play
 
@@ -38,7 +38,7 @@ Recovery doesn't mean removing all interest. A quiet room can provide narrative 
 
 Sometimes a quiet section should be uncomfortable. A deserted familiar space might be more disturbing than a loud chase. Vary the type of demand, not simply the volume of the music or the number of enemies.
 
-### [[Sustaining Emotional Peaks\|Sustainability of Emotional Peaks]]
+### [[Game Design/Frameworks & Models/Emotioneering Model/Sustaining Emotional Peaks\|Sustainability of Emotional Peaks]]
 
 Look at how long a moment continues to give the player something meaningful to respond to. Once a chase becomes a predictable sequence of identical jumps, simply extending it can dilute its effect.
 
@@ -52,7 +52,7 @@ A revelation can change the meaning of several earlier experiences. Establish th
 
 In a narrative adventure, a companion might have been helping the player for a long time before the player discovers their reasons for doing so. The reveal carries more weight if their earlier behavior supports the new information. A sudden explanation doesn't fix a character whose behavior never made sense in play.
 
-See [[Forging Emotional Bonds - Player Empathy and Connection]].
+See [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]].
 
 ## Pacing when the player controls the clock
 
@@ -87,7 +87,7 @@ Use these examples to study how design elements can create pacing, not as proof 
 
 Build a rough playable sequence before polishing individual high points. Agree on the intended experience with the disciplines involved. For an encounter, gameplay and level design might own the rules and layout, while audio, art and narrative provide signals and context. Production can help manage dependencies.
 
-Ask players about specific moments in a follow-up interview. Look at their actions, their reported experience and the actual game state separately. Try changes to duration, order or transitions before assuming a moment needs more effects. See [[Defining Success Metrics]] and [[Considerations in Identifying Core Emotions]].
+Ask players about specific moments in a follow-up interview. Look at their actions, their reported experience and the actual game state separately. Try changes to duration, order or transitions before assuming a moment needs more effects. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions\|Considerations in Identifying Core Emotions]].
 
 ## Further reading
 

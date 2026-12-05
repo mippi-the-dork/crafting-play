@@ -1,0 +1,45 @@
+---
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-design-fundamentals/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to combat design as a playable discipline.
+
+If the player is supposed to feel like an improvising survivor, giving them unlimited ammunition, instant healing and no reason to move might work against that fantasy. Those rules could be exactly right for a game about overwhelming power.
+
+Before we decide how fast an attack should be, we need to decide what a fight asks of the player.
+
+## Define the experience
+
+Combat is a conflict expressed through playable rules. The player may be trying to defeat an opponent, survive until help arrives, defend a location, escape or secure a resource. Violence isn't required for every kind of conflict, and defeating every enemy isn't the only possible objective.
+
+| Design intent | What the player might do | What could undermine it |
+|---|---|---|
+| Tactical deliberation | Assess options, plan positions and commit actions. | Choices with no differing consequences. |
+| Speed and aggression | Keep moving and seize openings. | Rewards that favor waiting indefinitely. |
+| Desperation | Manage limited supplies and avoid unwanted fights. | Abundant resources that erase the pressure. |
+| Expressive mastery | Combine tools and adapt to opponents. | One sequence that beats every situation. |
+
+Start with the [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy framework]]. Then describe the actions that support the fantasy. A word like powerful doesn't tell us whether players should overpower enemies directly, manipulate the battlefield or outthink a difficult opponent.
+
+## Establish the core responsibilities
+
+Combat design defines the intended behavior of player actions, weapons, abilities, threats and responses. Enemy design defines how opponents pressure and respond to the player. Level design places those interactions in a playable situation. Animation, audio, VFX and engineering make the actions intelligible and functional.
+
+These responsibilities overlap, but their questions are different. An animator shouldn't have to guess when an attack becomes dangerous. A designer shouldn't have to rewrite collision code every time an attack's timing changes. See [[Game Design/Combat Design/Combat Documentation and Production\|combat production]] for the handoff.
+
+## Prototype the smallest meaningful fight
+
+Start with one player action, one threat and one response. Give the enemy enough behavior to make the response matter. If the only way to win is to mash the attack button, decide whether that's the intended experience or whether something is missing.
+
+Try a second threat before adding six weapons. Watch how the first action changes value when the situation changes. Use [[Game Design/Combat Design/Combat Loops and Decision Making\|combat loops]] and [[Game Design/Combat Design/Defense and Counterplay\|counterplay]] to describe what players are learning.
+
+Mihir Sheth's 2019 GDC talk about changing the perspective of *God of War* is a useful study case for the relationship between a franchise's combat identity, its camera and its underlying systems. Don't treat a solution for one camera and game as a universal design rule.
+
+## Exercise
+
+Write a combat brief with three intended player behaviors, two unwanted behaviors and one encounter objective. Create a test with no final art. Ask whether a player has enough information to make the intended decision. Don't start adding content until you can identify the decisions the prototype actually supports.
+
+## Further reading
+
+- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
+- Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).

@@ -6,7 +6,7 @@
 
 > **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
-Simulation games model selected parts of a real or fictional system and let players interact with their consequences. Accuracy is always relative to what is being modeled. The goal may be training, experimentation, storytelling, managing resources or enjoying the sensation of operating a vehicle.
+Simulation games model selected parts of a real or fictional system and let players interact with their consequences. Accuracy is always relative to what is being modeled. The goal may be training, experimentation, storytelling, managing resources or enjoying the sensation of operating a vehicle. [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy simulation]] provides a small reproducible model for examining resource stocks and changes over time.
 
 A simulation is not a copy of reality. It is a collection of rules that produces consequences the player can observe. Decide which relationships matter, then choose an appropriate level of detail. An aircraft trainer needs different fidelity from a farming management game. Adding another variable that produces no new decisions only increases the cost of understanding and maintaining it. Use the [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] to compare the actual model with the information and expectations available to the player. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Sims - Game Theory\|Sims case study]] is an example of how a simulation can include scheduling decisions and coordination problems.
 
@@ -20,7 +20,7 @@ A simulation is not a copy of reality. It is a collection of rules that produces
 | Feedback | Can the player trace a change to its likely cause? |
 | Edge cases | What happens with no resources, extreme inputs or conflicting actions? |
 
-Prototype a small system with one input, two interacting variables and an observable result. Test what happens when changing one variable alone and when changing both. Make the rules consistent across repeated runs. See [[Elemental Tetrad Model]], [[Clarity Model]] and [[Genre Glossary]].
+Prototype a small system with one input, two interacting variables and an observable result. Test what happens when changing one variable alone and when changing both. Make the rules consistent across repeated runs. See [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 Ian Bogost, *Persuasive Games: The Expressive Power of Videogames* (2007), is useful further reading on how modeled rules can express an argument. A simulation reflects design choices about what to represent and what to leave out.
 
@@ -134,7 +134,7 @@ Select the frame of reference and the simulation timescale. The player must unde
 
 Immersive sims emphasize systemic interaction and player-directed problem solving in authored spaces. They needn't simulate every detail of reality. Their value often comes from mechanics sharing rules across situations.
 
-Define a small set of verbs that work on several object types. If electricity can affect one device, decide whether a similar device responds in the same way. Shared rules create useful combinations but also multiply edge cases. Track which doors, AI states, environmental objects and quest triggers can be affected together. Test surprising approaches before blocking them. See [[Consistent World Logic - Nurturing Player Engagement]] and [[Sandbox - Open World]].
+Define a small set of verbs that work on several object types. If electricity can affect one device, decide whether a similar device responds in the same way. Shared rules create useful combinations but also multiply edge cases. Track which doors, AI states, environmental objects and quest triggers can be affected together. Test surprising approaches before blocking them. See [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] and [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]].
 
 **Games and related examples to study**
 

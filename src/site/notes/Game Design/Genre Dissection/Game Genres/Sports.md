@@ -20,7 +20,7 @@ Pick which parts of the real sport the player actually controls. Timing, aiming,
 | Team AI | Do teammates respond to the situation predictably? |
 | Match pacing | Does downtime support planning or just delay play? |
 
-Prototype a short match or single scoring opportunity before building leagues, rosters and customization. Test beginners against experienced players and AI. A simulation of a real sport should specify the ruleset and season where necessary. See [[Fighting]], [[Simulation]] and [[Genre Glossary]].
+Prototype a short match or single scoring opportunity before building leagues, rosters and customization. Test beginners against experienced players and AI. A simulation of a real sport should specify the ruleset and season where necessary. See [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]], [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
 **Games and related examples to study**
 
@@ -160,7 +160,7 @@ Teach how a ball's trajectory and field placement affect the batting decision. M
 
 Exergames use deliberate bodily movement as an interaction method. They may incorporate balance, dance, gestures or exercise activities. They aren't interchangeable with medical or fitness interventions, and effectiveness depends on the person, activity and context.
 
-Design motion tracking, calibration and safe space requirements as core interactions. Allow movement alternatives, breaks and adjustable intensity. Do not punish players for stopping or imply that a score measures their overall health. Test detection with varying bodies and abilities rather than assuming all players can perform the same gestures. See [[Music - Rhythm#Dance]].
+Design motion tracking, calibration and safe space requirements as core interactions. Allow movement alternatives, breaks and adjustable intensity. Do not punish players for stopping or imply that a score measures their overall health. Test detection with varying bodies and abilities rather than assuming all players can perform the same gestures. See [[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Dance\|Dance]].
 
 **Games and related examples to study**
 

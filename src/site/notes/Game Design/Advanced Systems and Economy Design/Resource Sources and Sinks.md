@@ -1,0 +1,59 @@
+---
+{"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/resource-sources-and-sinks/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working reference for accounting for resource creation, movement and removal.
+
+You add repair costs to a multiplayer game to reduce the amount of gold in circulation. The person receiving the repair payment is another player. Gold moved from one account to another. It didn't leave the economy.
+
+A source, sometimes called a faucet, creates a resource inside the boundary you're modeling. A sink removes it. A transfer changes ownership or location, and a conversion consumes one resource to produce another. See [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|stocks and flows]] for the underlying model.
+
+## Classify the event
+
+| Event | Effect on shared gold supply |
+|---|---|
+| System grants a quest reward of 40 gold | +40 |
+| Player pays an NPC vendor 15 gold, payment removed | -15 |
+| Player pays another player 20 gold | 0 |
+| Market takes a 2 gold fee that is destroyed | -2 |
+| Player moves 50 gold to their own bank | 0 |
+
+If the vendor has an actual stock of money that is included in the model, the vendor payment is a transfer instead. Write down that assumption before drawing conclusions.
+
+## Use a ledger
+
+Start with 100 total gold across all players. A quest creates 40. A vendor removes 15, and a trade fee removes 2. The new shared total is 123.
+
+```text
+Ending total = starting total + creation - removal
+123 = 100 + 40 - 15 - 2
+```
+
+Transfers cancel when summing all included accounts. A conversion can be a sink for one currency and a source for another resource. Keep units separate. You cannot add 40 gold and three swords to report 43 resources.
+
+## Make sources worth earning
+
+A source affects where players spend their time. If a repetitive activity consistently offers both greater reward and lower risk than alternatives, expect some players to choose it even if they'd rather do something else.
+
+A comparison needs a definition of time, success and failure. A 30 gold quest that takes three minutes returns 10 gold per minute in that successful run. A five-minute activity paying 60 returns 12 per minute. Neither figure includes travel or unsuccessful attempts.
+
+## Make sinks serve the game
+
+| Sink | Possible purpose | Risk |
+|---|---|---|
+| Consumable use | Cost of taking an action | Players avoid the action entirely. |
+| Repairs | Link damage and economic expense | Struggling players may lose access to recovery. |
+| Cosmetic purchase | Expression and collection | Unwanted items won't be bought. |
+| Permanent investment | Choice between current and future capability | Early advantages may compound. |
+| Market fee | Remove currency when trading | Trading may move elsewhere or stop. |
+
+A sink can be optional and still useful. If players want what it provides, it can remove a surplus without turning progress into a bill. Measure actual spending, not just the listed price.
+
+## Exercise
+
+List every gold source and sink in one small daily loop. For three player profiles, record starting balance, earnings, costs and ending balance for five sessions. If the surplus climbs, investigate whether it weakens a desired decision before proposing another sink. See [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]].
+
+## Further reading
+
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).

@@ -4,9 +4,9 @@
 
 > **Status: Under Review.** Roberto Dillon introduced the 6-11 Framework in *On the Way to Fun* (2010) and described it in a 2011 conference paper.
 
-A designer can make a combat encounter mechanically sound and still miss the intended emotional experience. The player may understand every rule but feel bored rather than threatened. Dillon's framework gives you a vocabulary for investigating that gap.
+A designer can make a combat encounter mechanically sound and still miss the intended emotional experience. The player may understand every rule but feel bored rather than threatened. Dillon's framework gives you a vocabulary for investigating that gap. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat design fundamentals]] connects that intended emotion to specific interactions and conditions the designer can test.
 
-Dillon proposes six emotions and eleven categories of instinct or motivation as a way of analyzing why games engage players. He relates these to [[MDA Framework]], and later to his [[AGE framework]]. The links can run both ways. A dangerous situation may prompt fear and defensive action, while existing fear can lead a player to seek safety. It is not a one-way mechanism for producing a guaranteed feeling.
+Dillon proposes six emotions and eleven categories of instinct or motivation as a way of analyzing why games engage players. He relates these to [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]], and later to his [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]]. The links can run both ways. A dangerous situation may prompt fear and defensive action, while existing fear can lead a player to seek safety. It is not a one-way mechanism for producing a guaranteed feeling.
 
 The following five-stage tracing method is Crafting Play's practical application, not Dillon's original diagram.
 
@@ -22,7 +22,7 @@ Don't confuse a useful design vocabulary with an established universal model of 
 
 ### Analytical Role in the Crafting Play Architecture
 
-Dillon uses this vocabulary to investigate experience in [[AGE framework]] and MDA. Crafting Play can also use it to plan pacing and compare intended with observed emotional responses. It does not replace MDA's categories of aesthetic experience or make them objective measurements.
+Dillon uses this vocabulary to investigate experience in [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] and MDA. Crafting Play can also use it to plan pacing and compare intended with observed emotional responses. It does not replace MDA's categories of aesthetic experience or make them objective measurements.
 
 ## The Core 6 Emotions
 
@@ -222,7 +222,7 @@ The relationships below are Crafting Play integrations with other frameworks. So
 
 ### 4.1 Integration with the A.G.E. Framework (Actions, Gameplay, Experience)
 
-[[AGE framework]] separates actions, gameplay and experience. For example, pressing dodge is an action, the invulnerability window and enemy timing belong to gameplay, and the player might experience relief or pride. The same rules can produce different responses.
+[[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] separates actions, gameplay and experience. For example, pressing dodge is an action, the invulnerability window and enemy timing belong to gameplay, and the player might experience relief or pride. The same rules can produce different responses.
 
 #### Systemic Alignment Rules
 
@@ -230,7 +230,7 @@ Start with an observed action or an emotional target. Trace both directions betw
 
 ### 4.2 Integration with MDA & RMDA Frameworks
 
-[[MDA Framework]] separates mechanics, dynamics and aesthetics. The 6-11 vocabulary gives designers another way to describe possible motivations and emotions within that last layer. It doesn't replace the eight aesthetic categories, and the two models use different abstractions.
+[[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] separates mechanics, dynamics and aesthetics. The 6-11 vocabulary gives designers another way to describe possible motivations and emotions within that last layer. It doesn't replace the eight aesthetic categories, and the two models use different abstractions.
 
 | MDA layer | Design example | 6-11 reading |
 |---|---|---|
@@ -240,11 +240,11 @@ Start with an observed action or an emotional target. Trace both directions betw
 
 #### Narrative Integration via RMDA
 
-[[RMDA Framework]] is the related Crafting Play discussion of narrative and mechanics. A loss in a story can motivate care for survivors, while betrayal can motivate revenge. Neither is a guaranteed response. Give players a meaningful action that expresses the theme, and check whether the story and rules support each other.
+[[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] is the related Crafting Play discussion of narrative and mechanics. A loss in a story can motivate care for survivors, while betrayal can motivate revenge. Neither is a guaranteed response. Give players a meaningful action that expresses the theme, and check whether the story and rules support each other.
 
 ### 4.3 Integration with the Clarity Model (UX & Cognitive Load)
 
-[[Clarity Model]] addresses how players understand information and actions. Cognitive load is about the demands on working memory. Intrinsic load relates to the complexity of the material relative to the learner's prior knowledge. Extraneous load comes from avoidable demands. Germane processing is associated with learning, though its treatment as a distinct load varies across versions of the theory.
+[[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] addresses how players understand information and actions. Cognitive load is about the demands on working memory. Intrinsic load relates to the complexity of the material relative to the learner's prior knowledge. Extraneous load comes from avoidable demands. Germane processing is associated with learning, though its treatment as a distinct load varies across versions of the theory.
 
 | Design concern | Readable version | Problem version |
 |---|---|---|
@@ -259,11 +259,11 @@ Separate fear of the fictional threat from frustration with the interface. Playe
 
 ### 4.4 Integration with the DDE Model (Design, Dynamics, Experience)
 
-[[DDE Model]] discusses design, dynamics and experience. Define the experience hypothesis, observe actual play and compare results across control configurations. For example, a directional subtitle or visual warning can communicate a pursuing enemy without requiring hearing. Accessibility changes can preserve meaningful decisions without preserving every physical demand.
+[[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] discusses design, dynamics and experience. Define the experience hypothesis, observe actual play and compare results across control configurations. For example, a directional subtitle or visual warning can communicate a pursuing enemy without requiring hearing. Accessibility changes can preserve meaningful decisions without preserving every physical demand.
 
 ### 4.5 Integration with the DORK Model
 
-Mippi's [[DORK Model]] connects deliberate design, organic integration, reliable consistency and Kairos moments. A 6-11 hypothesis can help articulate the emotional target during iteration.
+Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] connects deliberate design, organic integration, reliable consistency and Kairos moments. A 6-11 hypothesis can help articulate the emotional target during iteration.
 
 | Stage | What to test |
 |---|---|
@@ -276,11 +276,11 @@ A player exploring an RPG may enjoy collection, role-playing or discovery, but g
 
 ### 4.6 Integration with the Emotioneering Model
 
-David Freeman's Emotioneering techniques concern emotional depth and identification with a role. The [[Emotioneering Model]] page adds Crafting Play guidance for emotional design. An NPC who needs help can give players a reason to protect them, but attachment cannot be assumed. Give the relationship time to develop through action, dialogue and consequences. Moral choices or trauma may produce sadness or reflection, but also indifference or discomfort.
+David Freeman's Emotioneering techniques concern emotional depth and identification with a role. The [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] page adds Crafting Play guidance for emotional design. An NPC who needs help can give players a reason to protect them, but attachment cannot be assumed. Give the relationship time to develop through action, dialogue and consequences. Moral choices or trauma may produce sadness or reflection, but also indifference or discomfort.
 
 ### 4.7 Integration with the GEB Model (Gaming Educational Balanced)
 
-The published [[GEB Model]] (Gaming Educational Balanced) evaluates gameplay, educational content and their balance. Use 6-11 as a separate tool for forming hypotheses about why a learning activity might be engaging. Assess actual learning independently.
+The published [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] (Gaming Educational Balanced) evaluates gameplay, educational content and their balance. Use 6-11 as a separate tool for forming hypotheses about why a learning activity might be engaging. Assess actual learning independently.
 
 #### GEB Model Integration: Pedagogical Objectives & Affective Triggers
 
@@ -295,7 +295,7 @@ Competition and collecting can help a task or distract from it. Verify whether t
 
 ### 4.8 Integration with the SSM Framework (System Space & Story Space)
 
-The [[SSM Framework]] discusses system space and story space. Consider whether the rules and fiction give players compatible reasons to act.
+The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] discusses system space and story space. Consider whether the rules and fiction give players compatible reasons to act.
 
 | Dimension | Example | Possible motive | Possible feeling |
 |---|---|---|---|
@@ -430,7 +430,7 @@ Trace each important verb to its rule and purpose. Collecting without risk can b
 
 #### Phase 3: Emotional Pacing & Resolution Audit
 
-Plan changes in intensity, and allow recovery where appropriate. Fear and sadness do not always need a positive resolution. Distinguish the challenge itself from avoidable problems, and ask players which caused frustration. See [[Emotional Pacing - Crafting Dynamic Player Experiences]].
+Plan changes in intensity, and allow recovery where appropriate. Fear and sadness do not always need a positive resolution. Distinguish the challenge itself from avoidable problems, and ask players which caused frustration. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]].
 
 #### Phase 4: Sensory Polish & Feedback Escalation
 

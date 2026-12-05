@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/genre-glossary/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This glossary is a navigation aid for Crafting Play's genre notes. The labels are intentionally broad and will continue to be refined as the individual pages are expanded.
+> **Status: Under Review.** This glossary is a navigation aid for Crafting Play's genre notes. The labels are intentionally broad and will continue to be refined as the individual pages are expanded.
 
 Use this like a vocabulary map, not a scientific classification system. A game can appear under several headings because the entries describe different things: player actions, rules, camera perspective, match structure, theme, platform, purpose and presentation. Some names are established genre terms. Others are descriptive labels used here to make related approaches easier to find. A heading doesn't mean every game beneath it shares the same mandatory mechanics.
 
-Start with [[Genre Dissection]] for how to analyze genre. The [[The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] helps translate those observations into a production plan, while the [[The Hybridization Collision Matrix\|Hybridization Collision Matrix]] helps compare systems that cross categories.
+Start with [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] for how to analyze genre. The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] helps translate those observations into a production plan, while the [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Hybridization Collision Matrix]] helps compare systems that cross categories.
 
 A few distinctions are especially useful.
 
@@ -954,4 +954,4 @@ A genre label is the start of a design question. Compare a few games that share 
 
 Treat the gambling and randomized acquisition entries as descriptive vocabulary, not recommendations for monetization. Real-money wagering, simulated gambling and randomized virtual rewards are distinct structures with different risks. Avoid assuming that a virtual reward has no cost or that a game mechanic establishes a learning or health benefit.
 
-For deliberate departures from an established convention, see [[The Convention Subversion Framework]]. For player goals rather than genre labels, see [[The Player Fantasy Motivation Framework]] and [[Player-Centric Decision Making]].
+For deliberate departures from an established convention, see [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]]. For player goals rather than genre labels, see [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]].

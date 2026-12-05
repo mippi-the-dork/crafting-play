@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-convention-subversion-framework/","dg-note-properties":{}}
 ---
 
-**Status: Under Review.** This is a Crafting Play design framework, not a validated psychological risk model. The worksheets and examples are intended for use in prototype reviews.
+> **Status: Under Review.** This is a Crafting Play design framework, not a validated psychological risk model. The worksheets and examples are intended for use in prototype reviews.
 
 Players learn more than the controls when they play a game. They learn what a door means, which spaces are safe, what an objective marker is asking them to do, and what happens when they fail. They bring some of that knowledge from other games.
 
@@ -10,7 +10,7 @@ Subversion means deliberately challenging one of those expectations. It's a desi
 
 ## The implicit genre contract
 
-The genre contract is shorthand for the expectations a game establishes through its presentation, rules, prior examples and promises. It's not a literal contract, and not every player arrives with the same expectations. See [[Building and Maintaining Player Trust]].
+The genre contract is shorthand for the expectations a game establishes through its presentation, rules, prior examples and promises. It's not a literal contract, and not every player arrives with the same expectations. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
 
 A mental model is a player's working explanation of how the game works. When the game introduces a familiar situation, players apply that explanation. Peter Howell's *Schematically Disruptive Game Design* (2011) considers deliberate disruption of learned gameplay expectations, particularly in horror. The following framework applies that idea to practical design decisions.
 
@@ -52,13 +52,13 @@ These four categories overlap. Use them to identify what expectation you're targ
 
 *Undertale* makes nonviolent interaction and enemy-specific behavior part of its encounter design. In *Shadow of the Colossus*, climbing and finding ways to reach a colossus's vulnerable areas are central to the fights. Both are opportunities to examine how changing the expected combat activity changes its meaning. *Sifu* is another useful study in how failure and aging interact with mastery.
 
-A new option has to work as an actual choice. If nonlethal combat takes much longer and produces none of the rewards needed to progress, players may reasonably abandon it. See [[Feedback Loop for Creative Choices]].
+A new option has to work as an actual choice. If nonlethal combat takes much longer and produces none of the rewards needed to progress, players may reasonably abandon it. See [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]].
 
 ### Narrative
 
 *BioShock* uses the Would You Kindly reveal to reframe the player's obedience to instructions. *Spec Ops: The Line* interrogates the military hero fantasy through an authored campaign. Both raise questions about agency, authorship and the meaning of following orders. Don't assume every player interprets those moments the same way.
 
-A linear story isn't automatically railroading. If the experience explicitly limits choice, the authored constraint can be the point. See [[Narrative Branching]] for how to communicate the scope of a choice.
+A linear story isn't automatically railroading. If the experience explicitly limits choice, the authored constraint can be the point. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] for how to communicate the scope of a choice.
 
 ### Interface and meta
 
@@ -144,7 +144,7 @@ None of these patterns is safe in every context. Test the scope of the surprise 
 
 These are examples to study, not proof that a given method produced commercial success. Compare the rule, the signal, what players can discover and the cost of being wrong.
 
-When reviewing a proposed subversion, use [[Navigating Genre Conventions]] to identify the convention's existing job, [[The Hybridization Collision Matrix]] to investigate system conflicts and [[The Genre Execution and Scoping Blueprint]] to estimate the production cost. For the wider research workflow, see [[Genre Dissection]].
+When reviewing a proposed subversion, use [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]] to identify the convention's existing job, [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate system conflicts and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] to estimate the production cost. For the wider research workflow, see [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]].
 
 ## Further reading
 

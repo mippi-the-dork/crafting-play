@@ -26,7 +26,7 @@ The published framework divides Design into Blueprint, Mechanics and Interface. 
 | Mechanics | Implementation of the game's abstract functionality | A permission check, interaction state, AI response and gate movement logic |
 | Interface | Everything communicating the game in a perceptible form, beyond menus and HUDs | Gate geometry, guard dialogue, animation, sound and an interaction prompt |
 
-Mechanics has a narrower, implementation-oriented meaning here than in some other models. Interface includes the presentation of the game world itself, not merely its software interface. Compare this with [[Elemental Tetrad Model]], which treats mechanics, story, aesthetics and technology as intertwined aspects.
+Mechanics has a narrower, implementation-oriented meaning here than in some other models. Interface includes the presentation of the game world itself, not merely its software interface. Compare this with [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]], which treats mechanics, story, aesthetics and technology as intertwined aspects.
 
 ### 1.1 Conceptual Design
 
@@ -40,7 +40,7 @@ Identify the actual interaction, its conditions and its consequences. Innovation
 
 Prototype early so you can see whether the operation creates the intended behavior. Introduce complexity when players have enough information to use it. If persuasion, bribery and disguise all open the gate, find out whether one option is so cheap that the others never matter. Balance is an iterative design task rather than a spreadsheet guarantee.
 
-[[RMDA Framework]] is helpful when a discussion needs finer distinctions between operations and resulting behavior.
+[[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] is helpful when a discussion needs finer distinctions between operations and resulting behavior.
 
 ### 1.3 Visual and Audio Design
 
@@ -52,7 +52,7 @@ Dynamic sound or music can respond to an encounter, but don't require a musical 
 
 Interface includes the gate's material, its animation and sound, as well as any HUD prompts. A responsive menu doesn't solve an unreadable physical interaction.
 
-Identify which feedback the player needs to form a decision, then validate it with people who haven't seen the design. Support different ways of receiving and acting on information. See [[Clarity Model]] and [[Creating Intuitive Controls - A Deliberate Approach]] for more practical diagnostics.
+Identify which feedback the player needs to form a decision, then validate it with people who haven't seen the design. Support different ways of receiving and acting on information. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] for more practical diagnostics.
 
 ### 1.5 Technical Design
 
@@ -82,7 +82,7 @@ Ecological systems can create similar behavior through interacting needs, resour
 
 Character development, skill trees and meaningful choice change the options available over time. These changes can create new dynamics when combined with encounters and other systems.
 
-Randomized challenges and adaptive difficulty may keep a mastered activity interesting, but don't erase learned rules without a design reason. A stealth specialist should still recognize how detection works after leveling up. See [[Repeated Games and Strategies]] for the distinction between repeated strategic interactions and broader progression.
+Randomized challenges and adaptive difficulty may keep a mastered activity interesting, but don't erase learned rules without a design reason. A stealth specialist should still recognize how detection works after leveling up. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for the distinction between repeated strategic interactions and broader progression.
 
 ## 3. Experience
 
@@ -110,7 +110,7 @@ The game can present a challenge as a kind of story experienced through play. Th
 
 Moral dilemmas and emotionally significant events work when their context and consequences matter to the player. The presentation of an encounter, including weather, ambient storytelling and sound, can change its meaning without changing the underlying operation.
 
-Make room for mixed reactions. [[Emotioneering Model]] discusses emotional complexity, and [[6-11 Framework]] offers another vocabulary for examining engagement. Neither guarantees emotion through a prescribed mechanic.
+Make room for mixed reactions. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] discusses emotional complexity, and [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] offers another vocabulary for examining engagement. Neither guarantees emotion through a prescribed mechanic.
 
 ### 3.2 Player Satisfaction
 
@@ -137,7 +137,7 @@ Here's a hypothetical prototype that demonstrates the relationships in the three
 | Experience | The encounter feels like paying a toll rather than outsmarting security. |
 | Revision hypothesis | Make bribery carry a distinct consequence and make other routes readable. |
 
-Test whether players understand the alternatives and why they choose them. If nobody notices the disguise option, raising the bribe cost may only increase frustration. [[SSM Framework]] helps inspect that difference between systemic possibilities and player interpretation.
+Test whether players understand the alternatives and why they choose them. If nobody notices the disguise option, raising the bribe cost may only increase frustration. [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] helps inspect that difference between systemic possibilities and player interpretation.
 
 ## 4. Adaptability and Evolution
 
@@ -162,7 +162,7 @@ A patch is a change to Design that may alter Dynamics and Experience. A new enem
 
 ### Multiplayer and cooperative gameplay
 
-Shared objectives, complementary roles and individual rewards can encourage cooperation. Competitive systems establish opposing incentives. Define how players communicate and what information teams need, then look for incentives to abandon or exploit teammates. [[Cooperative vs. Non-Cooperative Games]] helps separate formal strategic models from gameplay genres.
+Shared objectives, complementary roles and individual rewards can encourage cooperation. Competitive systems establish opposing incentives. Define how players communicate and what information teams need, then look for incentives to abandon or exploit teammates. [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] helps separate formal strategic models from gameplay genres.
 
 ### Community building, communication and content
 
@@ -300,7 +300,7 @@ This is a Crafting Play working checklist, built around the published three pill
 - [ ] Anticipate maintenance and supported platform changes without overbuilding for hypothetical needs.
 - [ ] For learning-oriented projects, evaluate whether skills transfer beyond the immediate task when that is an objective.
 
-[[Design Health Check Workbook]] provides a structure for investigating an existing design. [[Concept Stress-Test Workbook]] helps turn an early idea into a testable hypothesis.
+[[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] provides a structure for investigating an existing design. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] helps turn an early idea into a testable hypothesis.
 
 ## Further Reading
 

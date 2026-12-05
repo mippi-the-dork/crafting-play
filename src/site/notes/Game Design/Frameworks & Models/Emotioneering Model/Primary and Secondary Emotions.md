@@ -54,7 +54,7 @@ A character may feel sadness while the player feels anger, curiosity or relief. 
 
 Different emotions can coexist. Mekler and colleagues' 2016 workshop paper explores the design of emotional complexity through positive and negative affect. An experience doesn't have to feel pleasant at every moment to be worthwhile.
 
-Consider the player's interpretation, their relationship to the characters, the meaning of choices, and the emotional pacing across encounters. See [[Identifying Core Emotions]] for defining objectives, [[Emotional Journey Mapping]] for planning their progression, and [[Forging Emotional Bonds - Player Empathy and Connection]] for building investment.
+Consider the player's interpretation, their relationship to the characters, the meaning of choices, and the emotional pacing across encounters. See [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions\|Identifying Core Emotions]] for defining objectives, [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for planning their progression, and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]] for building investment.
 
 ## Testing the emotional objective
 
@@ -64,7 +64,7 @@ Consider the player's interpretation, their relationship to the characters, the 
 - Look for unintended reactions. Frustration with the controls, for instance, can spoil a scene intended to evoke grief.
 - Adjust the context, mechanics, presentation or pacing rather than assuming stronger music or brighter effects will solve the problem.
 
-No single measurement gives us direct access to what someone feels. Use a combination of observation and voluntary player feedback, and compare the result with the objective in [[Defining Emotional Objectives in Game Design]].
+No single measurement gives us direct access to what someone feels. Use a combination of observation and voluntary player feedback, and compare the result with the objective in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]].
 
 ## Further reading
 

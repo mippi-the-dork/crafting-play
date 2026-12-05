@@ -13,7 +13,7 @@ Learn to separate three questions:
 | Question | Formal distinction | Design use |
 |---|---|---|
 | What can players commit to together? | Cooperative or non-cooperative model | Agreements, enforcement and coalition rewards |
-| How are outcomes valued? | [[Zero-Sum and Non-Zero-Sum Games]] | Conflicting, shared or mixed incentives |
+| How are outcomes valued? | [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] | Conflicting, shared or mixed incentives |
 | How do people play together? | Co-op, competitive or hybrid gameplay | Roles, communication, encounters and relationships |
 
 A cooperative game-theory model focuses on what groups of players can achieve together and how that value might be allocated. A non-cooperative model specifies individual strategies, their interactions and the resulting payoffs. It can model cooperation, even binding agreements if their enforcement is explicitly included in the rules. The distinction is about the model, not whether players are friendly or playing on a team.
@@ -86,7 +86,7 @@ Here is an invented one-round example. Two players decide whether to guard an ob
 | A guards | (3, 3) | (0, 5) |
 | A loots | (5, 0) | (1, 1) |
 
-For both players, looting is better regardless of the other's choice. Both looting is a [[Nash Equilibrium]], even though both guarding would give each more. This is a prisoner's dilemma. It is non-cooperative as modeled, non-zero-sum in payoffs, and occurs inside a co-op gameplay setting. The designer could change the reward for guarding, enforce a shared goal, or change the information and future consequences instead of just telling players to cooperate.
+For both players, looting is better regardless of the other's choice. Both looting is a [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], even though both guarding would give each more. This is a prisoner's dilemma. It is non-cooperative as modeled, non-zero-sum in payoffs, and occurs inside a co-op gameplay setting. The designer could change the reward for guarding, enforce a shared goal, or change the information and future consequences instead of just telling players to cooperate.
 
 #### Characteristics
 
@@ -177,7 +177,7 @@ Reward the behavior you want. If the best rewards go to whoever lands the final 
 | Individual contribution | Players farm a measured action instead of helping | Recognition for relevant support and objective progress |
 | Assist bonus | Repeated low-value actions earn points | Cap or validate context-sensitive credit |
 
-For a more detailed model of progression feedback, see [[Progression Transparency]].
+For a more detailed model of progression feedback, see [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]].
 
 ### Non-Cooperative Game Design
 
@@ -203,7 +203,7 @@ Give players ways to approach a problem, then check whether an option has become
 
 ##### Diverse Strategic Options
 
-Distinct characters, equipment and builds can support different approaches. Make the costs and opportunities matter. More options won't add depth if one choice wins in every situation. A customization system may support expression without needing to be part of the competitive balance. See [[Nash Equilibrium]] for the formal difference between best responses, equilibrium and dominance.
+Distinct characters, equipment and builds can support different approaches. Make the costs and opportunities matter. More options won't add depth if one choice wins in every situation. A customization system may support expression without needing to be part of the competitive balance. See [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] for the formal difference between best responses, equilibrium and dominance.
 
 ##### Dynamic Game Environments
 
@@ -227,7 +227,7 @@ A formal model predicts incentives under assumptions. It cannot tell you how the
 
 ### Cooperative Games
 
-Shared success can create attachment, relief and pride. It can also produce frustration when a teammate doesn't act as expected. Observe how groups plan, handle failure, include less experienced players and recover from mistakes. Check that helping another player doesn't require surrendering all personal agency. [[PENS Model]] and [[Emotioneering Model]] offer other perspectives on player experience.
+Shared success can create attachment, relief and pride. It can also produce frustration when a teammate doesn't act as expected. Observe how groups plan, handle failure, include less experienced players and recover from mistakes. Check that helping another player doesn't require surrendering all personal agency. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] offer other perspectives on player experience.
 
 ### Non-Cooperative Games
 
@@ -277,7 +277,7 @@ For a competitive feature, identify the relevant payoff, information, starting c
 
 Prototype the same raid objective with two reward rules: personal loot only, and objective credit for both players plus an individual contribution signal. Keep the encounter otherwise unchanged. Observe help, abandonment and resource use, then ask what each person was trying to achieve. Compare the result with the payoff model before tuning.
 
-Make sure the experiment serves the wider experience. [[DORK Model]] can help connect intended behavior to integration, reliability and timing. [[Repeated Games and Strategies]] examines how a future encounter can change today's incentives.
+Make sure the experiment serves the wider experience. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] can help connect intended behavior to integration, reliability and timing. [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] examines how a future encounter can change today's incentives.
 
 ## Further Reading
 

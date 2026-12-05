@@ -8,7 +8,7 @@ Action games put a lot of weight on how the player executes a decision in real t
 
 > **Status: Under Review.** This page covers action and six related branches, with examples drawn from particular games and modes. It is a working genre reference, not a definitive taxonomy.
 
-The categories below overlap. Arcade describes a style or heritage of play, Battle Royale describes an elimination format, and Stealth describes a way of approaching obstacles. They can coexist with [[Shooter]], [[Adventure]] or [[Role-playing]]. Read [[Genre Dissection]] for the approach to classifying games in Crafting Play. For a focused example of how routes and timing matter when other players are making decisions too, read [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|the Fortnite case study]].
+The categories below overlap. Arcade describes a style or heritage of play, Battle Royale describes an elimination format, and Stealth describes a way of approaching obstacles. They can coexist with [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]], [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] or [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]]. Read [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] for the approach to classifying games in Crafting Play. For a focused example of how routes and timing matter when other players are making decisions too, read [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|the Fortnite case study]].
 
 ### Attribute Breakdown
 
@@ -20,8 +20,8 @@ An action game usually asks the player to execute decisions as conditions change
 - **Spatial collision and hitboxes:** A hitbox is the region used to determine whether an attack connects. A hurtbox is a region that can receive the hit. Visual meshes and gameplay collision shapes need not match exactly. Some attacks use traces, targeting rules or other representations instead of physical contact.
 - **Attack timing:** Startup is the time before a move can hit, active time is when it can hit, and recovery is the time before the character can act again. Cancels let particular actions interrupt a move. Invincibility frames, or i-frames, specify a period when certain damage is ignored. These relationships can matter even if timing is measured in seconds rather than frames.
 - **Resource management under pressure:** Ammo, stamina, health, cooldowns and ability meters create choices while the player moves or fights. A limited dash can make approaching a target risky. Decide which resources the player needs to track during an encounter and which can wait.
-- **Feedback and game feel:** Hit-stop briefly freezes or slows action to emphasize contact. Sound, animation, effects and haptics help communicate impact and responsiveness. A large effect isn't necessarily readable. Provide alternate cues and reduced-motion options where appropriate. See [[Mastering Clear Action Feedback]].
-- **Threat telegraphing and pattern recognition:** A telegraph is a warning before an action occurs, such as a sword being drawn back before a swing. It gives the player information they can act on. Test the cue against other effects, camera angles and sound in the actual encounter. [[Clarity Model]] is useful here.
+- **Feedback and game feel:** Hit-stop briefly freezes or slows action to emphasize contact. Sound, animation, effects and haptics help communicate impact and responsiveness. A large effect isn't necessarily readable. Provide alternate cues and reduced-motion options where appropriate. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
+- **Threat telegraphing and pattern recognition:** A telegraph is a warning before an action occurs, such as a sword being drawn back before a swing. It gives the player information they can act on. Test the cue against other effects, camera angles and sound in the actual encounter. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is useful here.
 
 ### Hybridization Analysis
 
@@ -32,7 +32,7 @@ An action game usually asks the player to execute decisions as conditions change
 - **Different forms of mastery:** Someone might win through precise execution, positioning or resource planning. Test whether strategic alternatives really offset an execution demand rather than just appearing to offer a choice.
 
 **Design challenges**
-- **Competing attention:** An inventory screen that asks the player to compare ten stats during a firefight may interrupt the intended demand. A pause, quick-select interface or deliberate safe area might help. See [[The Hybridization Collision Matrix]].
+- **Competing attention:** An inventory screen that asks the player to compare ten stats during a firefight may interrupt the intended demand. A pause, quick-select interface or deliberate safe area might help. See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]].
 - **Pacing changes:** A puzzle or dialogue can break combat momentum, or it can give the player a useful break. Decide why the rhythm changes and how the transition works.
 
 ### Genre Alignment Rationale (The "How" and "Why")
@@ -71,7 +71,7 @@ PlatinumGames' third-person shooter combines familiar cover with a suit that let
 
 ##### **Why & How It Fits the Genre**
 
-id Software's campaign uses combat to replenish combat resources. A player short on ammo can create another decision rather than simply retreat to find a pickup. The interaction between movement, enemy selection and resource needs gives the encounter its rhythm.
+id Software's campaign uses combat to replenish combat resources. A player short on ammo can create another decision rather than simply retreat to find a pickup. The interaction between movement, enemy selection and resource needs gives the encounter its rhythm. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat fundamentals]] examines the role of fighting within the intended experience of an action game.
 
 ##### **Defining Mechanics**
 - **Arena navigation:** Double jumps, dashes and swing bars support movement across multiple levels of an arena. Routes matter because the player has to reach enemies, pickups and safer positions.
@@ -88,7 +88,7 @@ id Software's campaign uses combat to replenish combat resources. A player short
 
 # Arcade
 
-Arcade originally refers to a place and a commercial form of play, but developers also use it to describe games built around immediately recognizable goals, repeatable attempts and score or survival mastery. These qualities aren't limited to games in cabinets. [[MDA Framework]] separates a scoring rule, the behaviors it creates and the experience of mastery.
+Arcade originally refers to a place and a commercial form of play, but developers also use it to describe games built around immediately recognizable goals, repeatable attempts and score or survival mastery. These qualities aren't limited to games in cabinets. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] separates a scoring rule, the behaviors it creates and the experience of mastery.
 
 ### Attribute Breakdown
 
@@ -168,7 +168,7 @@ Hipster Whale adapts road-crossing into a repeatable distance challenge. Traffic
 
 # Hack and Slash
 
-Hack and slash often asks the player to close distance, commit to attacks and manage groups of enemies. Combos are sequences of attacks that connect or transition into one another. [[Creating Intuitive Controls - A Deliberate Approach]] and [[Mastering Clear Action Feedback]] cover the input and response side of that experience.
+Hack and slash often asks the player to close distance, commit to attacks and manage groups of enemies. Combos are sequences of attacks that connect or transition into one another. [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] cover the input and response side of that experience.
 
 ### Attribute Breakdown
 
@@ -248,7 +248,7 @@ Supergiant's action roguelite combines room-based combat with weapon choices, up
 
 # Stealth
 
-Stealth is largely about information. The player wants to know where a threat is, what it can perceive and what will happen if they are discovered. They don't necessarily need the full AI state. [[Consistent World Logic - Nurturing Player Engagement]] and [[Building and Maintaining Player Trust]] cover how players learn such rules.
+Stealth is largely about information. The player wants to know where a threat is, what it can perceive and what will happen if they are discovered. They don't necessarily need the full AI state. [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic - Nurturing Player Engagement]] and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] cover how players learn such rules.
 
 ### Attribute Breakdown
 
@@ -328,7 +328,7 @@ Arkane's game combines stealth with interacting systems and supernatural mobilit
 
 # Platformer
 
-A platformer makes moving through the environment a central problem. A jump can be a route choice, a timing challenge or a tool for expression. [[Creating Intuitive Controls - A Deliberate Approach]] is useful when tuning how inputs become movement.
+A platformer makes moving through the environment a central problem. A jump can be a route choice, a timing challenge or a tool for expression. [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Creating Intuitive Controls - A Deliberate Approach]] is useful when tuning how inputs become movement.
 
 ### Attribute Breakdown
 
@@ -408,7 +408,7 @@ Nintendo's 3D platform adventure combines authored challenges with open explorat
 
 # Battle Royale
 
-Battle Royale matches use elimination and a shared space to create different pressures as the field narrows. Winning the match and surviving an individual encounter are related but different objectives. [[Zero-Sum and Non-Zero-Sum Games]] explains why an elimination format doesn't by itself establish the mathematical payoffs.
+Battle Royale matches use elimination and a shared space to create different pressures as the field narrows. Winning the match and surviving an individual encounter are related but different objectives. [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] explains why an elimination format doesn't by itself establish the mathematical payoffs.
 
 ### Attribute Breakdown
 
@@ -488,7 +488,7 @@ Epic's Battle Royale includes a build-enabled format where players can create ge
 
 # Survivor-like
 
-Survivor-like games often put the player's attention on positioning and upgrades instead of individually firing every attack. The power curve and enemy waves interact to create a changing demand over a run. This overlaps with [[Passive]], [[Progression Transparency]] and [[The Player Fantasy Motivation Framework]].
+Survivor-like games often put the player's attention on positioning and upgrades instead of individually firing every attack. The power curve and enemy waves interact to create a changing demand over a run. This overlaps with [[Game Design/Genre Dissection/Game Genres/Passive\|Passive]], [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]].
 
 ### Attribute Breakdown
 
