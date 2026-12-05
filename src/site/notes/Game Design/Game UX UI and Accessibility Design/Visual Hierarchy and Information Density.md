@@ -29,6 +29,25 @@ Color can reinforce meaning, but don't make it the only distinction between sele
 
 Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]], [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] and [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]].
 
+## Density should follow the decision
+
+A strategy game may need several resource totals visible at once so a player can compare production and demand. An action game in the middle of a firefight may only need immediate threat, weapon availability and current protection. The useful amount of information depends on the task.
+
+Imagine an equipment view with eight stats for each of twenty items. Cards may help players recognize different item types, while a table aligns comparable attributes. A compact mode can show more rows, but only if the text and controls remain usable.
+
+| Presentation | Useful when | Risk |
+|---|---|---|
+| Detailed cards | Recognizing distinct items | Harder to compare many attributes |
+| Aligned table | Comparing common fields | Small targets or excessive horizontal scrolling |
+| Compact rows | Scanning many familiar items | Reduced readability |
+| Expanded rows | More room for labels and access needs | More scrolling |
+
+Clarity Design System's *Density* documentation uses shared spacing and size values to support different layout modes. In a game, apply the same discipline to related screens rather than inventing a unique compact layout for every menu.
+
+Test larger text and longer localized labels. If a compact layout can't fit them, allow it to reflow or switch presentation rather than clipping the information. Preserve navigation and focus visibility when the layout changes. Microsoft's XAG 101 and 102 provide guidance on text display and contrast.
+
+Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for the wider design-system philosophy and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] for access requirements.
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 101 (Text display), 102 (Contrast) and 103 (Additional channels for visual and audio cues).

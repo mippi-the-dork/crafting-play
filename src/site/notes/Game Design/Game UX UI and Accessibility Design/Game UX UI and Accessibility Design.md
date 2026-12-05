@@ -35,6 +35,25 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity m
 
 Game design, UX, UI, accessibility, art, audio and engineering share this work. Teams vary in how they assign responsibilities. A gameplay designer needs to specify what information and decisions the mechanic requires, but shouldn't have to invent every accessibility feature or build every widget alone.
 
+## Start with a player task, not a screen
+
+A player wants to cross a flooded passage. To do that, they need to recognize the hazard, discover the appropriate tool, equip it, understand the controls and verify that the action worked. The experience spans world design, gameplay rules, menus, camera, audio and feedback.
+
+| Where the task breaks | Read |
+|---|---|
+| Can't identify a usable object | [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] |
+| Can't find the necessary tool | [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] |
+| Can find the item but can't equip it | [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] |
+| Can't execute the action | [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]] |
+| Doesn't understand the outcome | [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] |
+| Can't perceive or operate the interaction | [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] |
+
+Use the task to establish which discipline needs to be involved. Redesigning a menu won't fix a mechanic that rejects valid input. Tuning the mechanic won't fix an inaccessible equipment flow.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] extends the philosophy of a software design system into game design. Its principles apply to the consistent meaning of traversal markings, attack signals, interaction rules and production components, not just UI colors and spacing. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] establishes much of the interaction foundation that players rely on.
+
+Prototype a complete task with [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench]] and then test it with players using realistic inputs and display conditions.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design* (2017).

@@ -30,6 +30,27 @@ A veteran player may combine several familiar actions into one routine. A newcom
 
 See [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]], [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]], [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural Pacing and Difficulty]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]].
 
+## Move avoidable memory demands out of the task
+
+Imagine a crafting puzzle with a recipe containing three symbols. Remembering their order may be the intended challenge. In a different game, crafting is a routine way to prepare for exploration. Requiring the player to memorize the order before every craft may add work without adding a useful decision.
+
+Decide whether information should remain available, be shown when relevant or deliberately be withheld as part of the activity. Repeat visits to a reference screen aren't always a sign of poor design, but observe why the player needs them.
+
+| Design demand | Keep when | Reduce when |
+|---|---|---|
+| Remembering a sequence | Memory is part of the challenge | It's just a prerequisite for routine work |
+| Tracking multiple threats | Prioritization is the intended skill | Threat cues overlap unreadably |
+| Comparing several values | Trade-offs are meaningful | Units or categories are inconsistent |
+| Switching tasks | Planning when to switch is meaningful | The UI loses the previous context |
+
+## Test the moment of interruption
+
+A player opens their journal, remembers a route and returns to the world. A notification interrupts them halfway through. Can they resume where they left off without reconstructing the entire plan?
+
+Support context restoration and make task status visible. For an onboarding sequence, let players repeat guidance rather than expecting them to remember every prompt from the first session.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]]. A useful cognitive-load investigation identifies the specific demands competing for attention, not just whether the screen feels busy.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).

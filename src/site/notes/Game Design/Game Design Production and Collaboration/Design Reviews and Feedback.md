@@ -42,3 +42,24 @@ If the review can't resolve a disagreement, identify who has authority over that
 Give useful feedback without turning it into a judgment of the person who did the work. The goal is a better game. If the review reveals that different departments were working from different requirements, fix that communication problem as well as the feature.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+## Separate the kind of review from the kind of evidence
+
+A review of a puzzle prototype is about whether the rule creates an interesting problem. A review of its final presentation may focus on whether clues are readable. Both are useful, but mixing them without a clear goal can send the designer in several directions at once.
+
+| Review | Question | Useful evidence |
+|---|---|---|
+| Exploration | Is this worth developing? | Playable alternatives |
+| Design contract | Do we understand the desired behavior? | Rules, states and failure cases |
+| Integration | Do the parts work together? | Shared build and reproducible examples |
+| Readiness | Can we accept the current result? | Agreed criteria and known gaps |
+
+When someone says a jump feels floaty, ask where in the experience they noticed it. A slow upward curve, a delayed landing response and a camera that lags behind the character can produce similar descriptions. They require different investigations.
+
+## Record what was decided, not just what was said
+
+A useful decision record might say: reduce landing input lock for this test because players understood the obstacle but couldn't respond after touchdown. Owner: movement designer. Verify in the landing fixture and the representative combat encounter. Revisit if the shorter recovery enables unintended attack cancels.
+
+Record options that weren't chosen and the reason if it matters to future work. Don't treat the rejected idea as a personal defeat or add it to the backlog by default.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]].

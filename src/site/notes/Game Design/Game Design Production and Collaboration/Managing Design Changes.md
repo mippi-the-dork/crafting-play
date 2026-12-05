@@ -42,3 +42,26 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 The example in [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs specifications]] illustrates how a change to sprint speed can affect several departments.
 
 A change to shared data may need [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|versioned import rules]], [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|reference migration]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression checks]].
+
+## Classify a change by what already depends on it
+
+A movement designer proposes increasing maximum jump height from 2 to 2.5 meters. That might be a useful improvement in a test map. In the actual game, a 2.3-meter ledge previously used as a boundary becomes reachable.
+
+| Dependency | What to inspect |
+|---|---|
+| Level geometry | Previously inaccessible routes |
+| Quest gating | Objectives the player may bypass |
+| Enemy attacks | Threats designed for the old reach |
+| Animation and camera | Readability and transitions |
+| Saved content definitions | Older authored values and assumptions |
+| Acceptance fixtures | Expected reach and traversal limits |
+
+The change isn't necessarily bad. Its impact is larger than the value being edited. Use a test branch or isolated configuration where appropriate to investigate before disrupting content authoring.
+
+## Make the acceptance decision explicit
+
+Record the previous behavior, proposed behavior and evidence supporting the change. For the jump example, list the approved movement range, levels tested and any content changes needed. If accepting the change requires a new route through a level, assign that work rather than silently assuming the level designer will notice.
+
+A rollback may restore the old parameter, but it doesn't automatically undo all level changes made while testing the new one. Coordinate dependent content and revision boundaries before relying on rollback.
+
+See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]].

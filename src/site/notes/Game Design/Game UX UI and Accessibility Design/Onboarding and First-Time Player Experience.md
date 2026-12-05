@@ -45,6 +45,28 @@ See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level De
 
 Teaching someone the game does not automatically teach them community expectations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]].
 
+## Teach a rule without requiring blind obedience
+
+A player learns that a dash can cross a gap. If the only way forward is to press Dash when a prompt appears, completion establishes that the player followed the prompt. It doesn't show that they understand what the dash is for.
+
+Build a safe introduction, then offer a second situation where the player needs to recognize the opportunity themselves. For example, they could choose between a short walking route and a faster dash route. Later, introduce a hazard that makes timing matter.
+
+| Learning stage | What to observe |
+|---|---|
+| Demonstration | Can the player identify the action and input? |
+| First attempt | Do they understand the result? |
+| Transfer | Can they choose the action in a new situation? |
+| Combination | Can they use it alongside another rule? |
+| Recovery | Do they know how to retry or find help? |
+
+Offer a hint after evidence of confusion, rather than immediately performing the decision for the player. The exact trigger depends on the game. Someone reading the room may be thinking rather than stuck.
+
+## Support players returning to unfamiliar mechanics
+
+A person might skip the tutorial because they played an earlier version. If controls or rules changed, they need a way to discover the difference. Keep a reference or optional practice area available. Restore appropriate settings and show the actual mapped inputs.
+
+Test both a fresh account and a returning account with old equipment and progress. Use [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]].
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).

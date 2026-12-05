@@ -28,3 +28,22 @@ At the review, record which criteria are met, which aren't, what remains unknown
 A red milestone isn't permission to cut every remaining test. Work with production and leadership to reset the plan or remove approved scope. Use [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|release readiness]] to distinguish feature approval from the wider decision to ship.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+## Use explicit evidence states rather than percentage complete
+
+A feature review is scheduled for Friday. The team has completed most of its tasks, but the checkpoint case hasn't been tested and the intended controller feedback is still missing. A progress bar saying 90% complete doesn't establish readiness.
+
+| Criterion | Evidence state | Decision |
+|---|---|---|
+| Base interaction works | Verified in candidate | Met |
+| Checkpoint restoration | Not yet tested | Unknown |
+| Required cue | Known missing | Not met |
+| Representative performance | Verified only in test map | Insufficient evidence |
+
+Unknown is not a pass or a failure. It tells the team what remains to be investigated. A gate based on required criteria should remain open until the relevant evidence is available or an authorized change to the requirement is agreed.
+
+## Distinguish approval to learn from approval to scale
+
+A pre-production review can approve another experiment because the team found a promising direction. A production readiness review may require proof that designers can repeatedly author the intended content with the available tools and budget. Don't require a rough prototype to meet final release standards, but don't use its success to claim those standards are met either.
+
+Record the specific build and evidence behind each decision. If a candidate changes, revisit the affected criteria. Use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]].

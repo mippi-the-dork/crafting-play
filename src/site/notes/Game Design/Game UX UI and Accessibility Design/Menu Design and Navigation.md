@@ -34,6 +34,28 @@ Test all supported navigation alternatives, including digital inputs where appli
 
 The [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench practicum]] gives you a small state model to build and test. See [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
+## Define focus restoration when the content changes
+
+A player focuses the third item in a list and opens its details. While the details are open, the item is sold or removed by another valid game action. Returning to list index three might focus an unrelated item or nothing at all.
+
+Restore focus by stable item identity when the item still exists. If not, use a declared fallback, such as the next available item or the previous item if the next doesn't exist. If the list is empty, focus a valid action that lets the player continue or leave.
+
+| Situation | Example fallback |
+|---|---|
+| Previously focused item remains | Restore that item |
+| Item removed, next item exists | Focus next item |
+| Removed item was last | Focus previous item |
+| No items remain | Focus a meaningful empty-state action |
+| Confirmation closes | Restore the invoking control or a safe valid alternative |
+
+## Separate focus from choice
+
+Moving a cursor onto equipment shouldn't equip it unless your design deliberately uses preview-on-focus and distinguishes that from commitment. A controller user moving through a list and a pointer user hovering over rows need consistent information, even if their navigation differs.
+
+Microsoft's XAG 112 and 113 cover navigation and communicating focus. XAG 114 addresses giving players context before activation. Test that all intended paths are reachable with supported inputs and that focus is visible after screen transitions, dialog cancellation and content refresh.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench]] to model a small flow before adding more screens.
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 112 (UI navigation) and 114 (UI context).

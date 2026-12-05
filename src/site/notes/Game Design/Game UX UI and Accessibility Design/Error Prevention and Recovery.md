@@ -30,6 +30,28 @@ A game may intentionally allow costly decisions, such as spending limited resour
 
 See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]], [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]].
 
+## Make the cost of the safeguard proportional to the action
+
+A player adjusts camera sensitivity ten times while finding a comfortable value. A confirmation dialog after each adjustment interrupts the task. Immediate preview, a visible current value and a Reset option may support that task better.
+
+Now compare it with deleting a character save. The cost of a mistaken activation is much higher and reliable recovery may not exist. Identify the affected character or slot, state what will be lost and require a deliberate action. Don't rely on a red button alone.
+
+| Error type | Possible response |
+|---|---|
+| Wrong target selected | Preview target and allow correction |
+| Reversible preference change | Show result and provide reset |
+| Invalid resource request | Explain the missing requirement |
+| Irreversible action | Explain consequence before commitment |
+| Unknown transaction outcome | Check authoritative result before retrying |
+
+Microsoft's XAG 115 addresses error messages and destructive actions. Use it as guidance alongside the actual game's recovery rules.
+
+## Test an interrupted recovery
+
+Suppose a player changes a display setting and can no longer see the interface. A timed revert may help if they don't confirm the new setting. Make sure the confirmation time is adequate and the recovery doesn't depend entirely on the inaccessible display.
+
+In a networked inventory flow, Undo needs a defined transaction. It may not be possible to reverse a trade after another player has spent the item. Don't advertise an undo that can't be honored. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]].
+
 ## Further reading
 
 - Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).

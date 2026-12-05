@@ -104,3 +104,26 @@ Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health C
 Deliver the brief, schedule, change record, test cases and a decision about feature readiness. Mark all unperformed implementation tests as untested rather than passed.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+## Add a resource constraint without changing the longest dependency chain
+
+Run a new variant of the baseline, without lockpicking. Add task L, Integrate checkpoint diagnostics, taking one Engineering day after B. QA needs the diagnostics to verify the feature, so G now requires E, F and L. All other original tasks, owners and estimates remain unchanged.
+
+The new dependency chain A, B, L, G, H, I is also seven days, just like the chain through F. But F and L share the same engineer. Neither may start before Day 4 and they cannot run together.
+
+| Day | Engineering | Audio | QA |
+|---|---|---|---|
+| 2 to 3 | B | | |
+| 4 | F | E | |
+| 5 | L | | |
+| 6 | | | G |
+| 7 | H | | |
+| 8 | | | I |
+
+Design, level design and UX retain their original baseline tasks. Total effort is now 12 person-days, and the earliest feasible review is Day 8 under the one-engineer rule. Swapping F and L on Days 4 and 5 gives the same finish.
+
+Now assume a second qualified engineer is available on Day 4 and can complete L independently without additional integration work. F and L can finish together, allowing G on Day 5, H on Day 6 and I on Day 7. The total effort stays at 12 person-days.
+
+This isolates a resource constraint rather than extending a prerequisite chain. It doesn't imply that adding a person to an actual project always saves a day. Coordination, specialist knowledge and shared code can change the estimate.
+
+Write a plan comparing extension, reassignment and deferral. If the diagnostics are necessary to meet the acceptance criteria, don't remove them merely to preserve the date. See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|Development Dependencies and Risk]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]].

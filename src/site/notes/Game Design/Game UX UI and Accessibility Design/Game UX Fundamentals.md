@@ -32,6 +32,28 @@ A horror game might deliberately limit information about a threat. If players ca
 
 See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]], [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]].
 
+## Diagnose the moment a player's intention breaks
+
+Imagine a player who knows they need to open a gate, walks up to it and presses Interact. The gate stays closed. Several different problems can produce that same observation.
+
+| Cause | Appropriate investigation |
+|---|---|
+| Wrong target selected | Highlight and proximity rules |
+| Missing prerequisite | State feedback and access requirements |
+| Correct input not accepted | Input and gameplay state trace |
+| Accepted request still pending | Feedback and network timing |
+| Cannot reach usable position | Movement metrics and level geometry |
+
+Ask what the player intended and observe what the game actually did. If you ask only whether they liked the interaction, you may miss the actual failure.
+
+## Identify intentional and accidental friction
+
+Friction is effort or resistance between a person's intention and the outcome. Some friction creates gameplay. Choosing whether to spend a limited repair kit is meaningful. Opening three irrelevant menus just to find out whether you have one generally isn't.
+
+A survival game might intentionally make equipment management slow during danger. That doesn't require confusing labels or unreliable focus. State which costs are part of the design, and which are accidental barriers.
+
+Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] to evaluate the choice, and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to check whether the player can act on it.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).

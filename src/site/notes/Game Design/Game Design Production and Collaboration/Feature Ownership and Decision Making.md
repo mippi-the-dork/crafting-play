@@ -36,3 +36,23 @@ Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Co
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
 [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay state ownership]] applies the same idea at the level of an individual gameplay fact. [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature contracts]] document what callers can rely on.
+
+## Assign a decision, not an entire problem to one department
+
+Imagine a dash whose animation suggests invulnerability, but the player can still take damage. Design needs to decide whether invulnerability is part of the intended move. Animation and VFX need to know what state they should communicate. Engineering needs to establish how the existing damage rules can enforce the decision.
+
+| Decision | Owner in this example |
+|---|---|
+| Is the dash invulnerable? | Feature designer, with combat lead review where needed |
+| Which hit rules implement that choice? | Engineering owner |
+| How does the cue communicate the state? | Art, animation and UX owners working with design |
+| Does the implemented behavior meet the contract? | QA verifies, design evaluates the experience |
+| Does the change affect a milestone? | Production and responsible leads |
+
+Don't send animation an instruction to make the dash feel invulnerable before deciding whether the mechanic actually is invulnerable. Equally, don't let the visual treatment silently define a different gameplay rule.
+
+## Delegate within agreed boundaries
+
+A lead designer can approve a range of dash distances for an assigned designer to explore. Changes outside that range, or changes that invalidate established level metrics, may need a broader review. Write the boundary so the designer can continue finding the fun without waiting for permission on every small adjustment.
+
+If a conflict remains, identify the specific decision nobody is authorized to make and route it to the appropriate owner. See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|Cross-Disciplinary Collaboration]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|Design Reviews and Feedback]].

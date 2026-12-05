@@ -39,3 +39,21 @@ Agree on a shared [[Game Design/Camera Movement and Traversal Design/3Cs Specifi
 [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] covers the implementation-facing work, while [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] focuses on workflows and reusable authoring systems.
 
 The [[Game Design/Learning Game Design/Game Design in Practice\|game design role reference]] explains how responsibilities vary across teams and how to show design evidence in a manageable first project.
+
+## Keep your working time attached to the player problem
+
+Imagine a designer working on a climbing feature. They spend three days creating final ledge markers before the team has agreed on which surfaces the character can reach. The markers look good, but the movement rules change and the work has to be redone.
+
+The priority should have been establishing a repeatable climb interaction and verifying its metrics. The designer can then work with level design on placement guidance, animation on readable transitions and UX on the information the player needs.
+
+| Activity | Useful outcome |
+|---|---|
+| Play the current build | Identify the actual experience problem |
+| Investigate with the owner | Establish cause and possible changes |
+| Author or tune | Produce a testable improvement |
+| Verify in representative content | Check the changed behavior and dependencies |
+| Communicate decisions | Let other disciplines proceed with confidence |
+
+A designer may sometimes implement a widget, repair a script or help QA reproduce an issue. That can be the right thing to do on a small team. But distinguish temporary help from a permanent responsibility that prevents the designer from evaluating the game.
+
+Keep a small list of unanswered design questions alongside the task list. A task can be complete while its associated question remains unanswered. Ask whether the player can reliably reach, recognize and use the intended mechanic, not simply whether the climbing ticket is closed. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative Design in Production]].

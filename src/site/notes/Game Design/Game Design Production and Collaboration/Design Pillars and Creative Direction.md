@@ -33,3 +33,25 @@ Creative direction holds the game's experience together across disciplines. Desi
 A pillar may change when evidence changes. Record why, identify the affected features, and make the new intent visible before asking the team to work against it.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+## Turn pillars into questions people can use
+
+A pillar such as Every expedition is a choice about risk becomes useful when you can apply it to a mechanic. If a salvage item has no effect on route, resources or danger, choosing it may not support that pillar.
+
+Imagine three proposed features for the exploration game.
+
+| Proposal | Pillar check |
+|---|---|
+| Heavy salvage slows swimming | Offers a cost if players can choose another route |
+| Randomly locked exits | Undermines the ability to read and plan risks |
+| A safe drop-off point | Allows a player to trade time for recovery |
+
+The check isn't a score or a vote. It describes what the proposal adds and which existing promise it could contradict. A feature can support one pillar while putting pressure on another. Discuss that conflict explicitly.
+
+## Make the pillar observable
+
+Write one sentence describing what the player should actually do. For risk-aware exploration, players should be able to recognize an expensive return route before committing to a salvage pickup. That statement can inform layout, UI, sound, resource tuning and playtests.
+
+Avoid repeating the pillars as decorations at the top of every document. Link to the current approved direction and explain which pillar matters to the particular decision. If the direction changes, work with the relevant leads to identify which contracts and content must change.
+
+Use [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to examine intent and consistency, and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] to check whether the proposed rule supports a real choice.

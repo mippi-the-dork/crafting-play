@@ -40,3 +40,20 @@ Mark Cerny and Michael John's *Myth vs. Method* (2002) describes a prototype-led
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
 For a spatial game, build the initial [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] together before treating the movement and layout assumptions as settled.
+
+## Test combinations after testing the individual ideas
+
+Suppose a flooded-ruin prototype contains oxygen management, underwater navigation and a limited carrying capacity. Each mechanic works on paper. Combined, players may be spending more time returning to the surface than exploring the ruin.
+
+Test a short version of the loop with oxygen enabled, then a comparable version without the oxygen constraint. Watch what changes. Do players plan routes around safe air pockets? Do they abandon interesting side paths because the return cost is too high? A constraint that creates useful decisions for one room may become repetitive across a longer game.
+
+| Unknown | Evidence that would change the direction |
+|---|---|
+| Oxygen creates route planning | Players choose and explain different routes |
+| Carrying limits matter | Different salvage choices produce different trips |
+| Water height changes exploration | Players use new routes after a water change |
+| The combination is sustainable | Repeated runs still offer useful decisions |
+
+Don't promise that every mechanic in the pitch will survive pre-production. A good investigation can identify which parts should be simpler or left out.
+
+Before approving a larger prototype, write the result you need to observe and the costliest unanswered production question. For example, the water system might be fun but difficult to author across dozens of levels. Test the room-building workflow before committing to the full world. Use [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].

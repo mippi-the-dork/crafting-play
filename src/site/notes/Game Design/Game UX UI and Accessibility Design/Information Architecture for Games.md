@@ -31,3 +31,32 @@ Separate information needed for immediate decisions from reference details. A we
 Use labels a player can interpret without knowing the team's internal terminology. Check whether labels still make sense when translated and when a screen reader announces them without visual context.
 
 See [[Game Design/Advanced Systems and Economy Design/Inventory and Itemization\|Inventory and Itemization]], [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]], [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]].
+
+## Group information around the decisions people make
+
+A player choosing a weapon for an expedition needs to know its range, ammunition type and compatibility with their current equipment. They may also want its history, appearance or detailed statistics. Those pieces of information don't have equal priority for the immediate task.
+
+| Primary view | Supporting detail |
+|---|---|
+| Item identity and equipped state | Description and history |
+| Relevant stat differences | Complete stat breakdown |
+| Cost or missing requirements | Where requirements can be obtained |
+| Action and predicted consequence | Additional customization |
+
+Use progressive disclosure, meaning information is available in layers as a person needs more detail. This doesn't mean hiding costs, incompatibility or other facts that could change a decision.
+
+## Follow the returning path
+
+Suppose a player filters inventory by tools, opens item details and checks a training requirement. They press Back. Retaining the filter, scroll position and meaningful focus avoids making them repeat the search.
+
+```mermaid
+flowchart TD
+    A["Filtered inventory"] --> B["Inspect selected item"]
+    B --> C["Inspect missing requirement"]
+    C --> B
+    B --> A
+```
+
+If the item disappears while the detail view is open, choose a valid fallback and explain why. Don't restore focus to an object that no longer exists.
+
+Clarity Design System's *Datagrid* guidance discusses using aligned attributes for comparisons and preserving identifying columns when scrolling. The same idea can support an equipment table or strategy game's resource view. See [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]] and [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]].

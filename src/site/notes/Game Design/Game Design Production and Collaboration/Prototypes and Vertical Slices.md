@@ -37,3 +37,27 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 A representative world slice should test [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]], [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|NPC integration]] and repeatable region authoring.
 
 [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|Technical prototyping]] distinguishes exploration, implementation and hardening. A prototype can answer a design question without being suitable for production.
+
+## Prototype the production method as well as the mechanic
+
+A vertical slice includes a polished encounter with an enemy that can climb onto balconies. The encounter looks convincing because an engineer manually placed special commands for every climb. The next designer can't build another encounter without asking the engineer to repeat that work.
+
+That slice may show a desirable experience, but hasn't established a viable authoring method.
+
+| Evidence | Question |
+|---|---|
+| Playable encounter | Does climbing create interesting pressure? |
+| Authoring workflow | Can a designer place a second valid climb? |
+| Integration | Do navigation, collision and animation agree? |
+| Failure cases | What happens when access is blocked? |
+| Measured effort | How much work did each discipline spend? |
+
+Build a second, smaller encounter using the intended content workflow. Don't count manual work done for the first scene as automatically reusable. Record setup time, revisions, defects and any special support the designer needed.
+
+Greg Donovan's *The Vertical Slice Challenge* (GDC 2015) discusses using a slice to judge whether a team understands both what it is making and how to make it.
+
+## Separate exploration from acceptance
+
+A throwaway prototype can use shortcuts to answer a design question quickly. A representative slice should make those shortcuts visible instead of allowing the team to mistake them for completed systems.
+
+Write the unanswered questions and decide which must be resolved before expanding content. Read [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]] to evaluate both play and production readiness.

@@ -37,3 +37,24 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World production]] helps define the handoff between level, quest, AI, art and technical owners.
 
 Use [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|technical game design fundamentals]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] to establish who owns behavior and who supplies its data.
+
+## Agree on a shared timing reference
+
+A heavy door opens over 1.5 seconds. Animation shows a gap at 0.7 seconds, but collision remains blocking until 1.5. Audio plays the unlocked cue at 0.2 seconds. The player sees and hears success before the passage is usable.
+
+The problem isn't which department made the best asset. The feature needs a shared definition of when its state changes.
+
+| Moment | Required state or feedback |
+|---|---|
+| Request accepted | Begin the opening process |
+| Lock disengages | Show and sound the lock's release |
+| Passage becomes usable | Collision and visible opening agree |
+| Opening completes | Door reaches its declared resting state |
+
+Write the milestones in terms of player-facing meaning. Animation and engineering can propose how to synchronize them. Audio can identify which moments need distinct cues. QA checks whether those events agree under interruption and repeated requests.
+
+## Review the interaction across the whole feature
+
+Use a shared test map where the player can approach, activate, leave halfway through and return. If one department needs to change the timing, identify the other dependent events rather than approving an isolated asset change.
+
+Don't make the designer responsible for each department's implementation. Give each owner a clear question and enough context to solve it. Verify the integrated result together. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].

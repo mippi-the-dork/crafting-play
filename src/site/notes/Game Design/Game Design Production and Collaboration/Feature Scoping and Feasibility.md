@@ -48,3 +48,22 @@ New [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and A
 [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|World content distribution]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI simulation budgets]] are useful for understanding the wider footprint of a large world.
 
 Use [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|technical prototypes]] for risky implementation questions, and agree on [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|scale and degradation]] before promising content quantities.
+
+## Separate a reusable system from the content built with it
+
+Suppose the team wants ten destructible doors. A fictional estimate allocates six person-days to the shared destruction mechanic and two person-days to author and verify each door. That produces 26 person-days before integration changes or maintenance.
+
+If the team hand-crafts a special destruction behavior for every door at four person-days each, the total reaches 40. Under these assumptions, the shared approach saves 14 person-days at ten doors. At three doors, both approaches cost 12. Beyond three, the shared approach is cheaper in this simplified model.
+
+| Doors | Shared system | Bespoke work |
+|---:|---:|---:|
+| 1 | 8 | 4 |
+| 3 | 12 | 12 |
+| 5 | 16 | 20 |
+| 10 | 26 | 40 |
+
+This isn't a rule that every mechanic needs a general system. The estimate excludes unknown integration and maintenance costs, and a shared system needs to support the actual differences between doors. A rare cinematic door may reasonably remain bespoke.
+
+Ask which content variants are genuinely needed and whether the common behavior can be authored safely. Avoid promising a reusable system when the team hasn't established the range of use cases.
+
+Use [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] to assess the authoring opportunity. Work with the appropriate owners to estimate the actual workload.

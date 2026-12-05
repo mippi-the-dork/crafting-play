@@ -36,6 +36,24 @@ Start with the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered I
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] connects shared design rules, reusable components and communication across the game. [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] helps you make better decisions about the experience. The production chapters connect this work to responsibilities, dependencies and commitments.
 
+## Follow a feature from question to shipped behavior
+
+A designer proposes a scanner to help players locate salvage in an exploration game. Before the team commits to it, the designer needs evidence that searching is the problem. If players see the salvage and simply don't care about it, a scanner doesn't address the issue.
+
+| Decision | Useful deliverable |
+|---|---|
+| Is this worth pursuing? | Small experiment with an experience goal |
+| What are we committing to? | Feature contract and excluded scope |
+| How can we build it? | Feasibility assessment and dependency plan |
+| Does it work in context? | Representative build and player evidence |
+| Can others maintain it? | Authoring guidance, tests and ownership |
+
+These aren't mandatory documents for every feature. A small interaction may need a short spec and a test map. A shared mechanic used in dozens of levels may need durable authoring rules and migration decisions.
+
+Follow [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept Development and Pre-Production]] and [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]] when the main question is whether something is worth building. Once the game depends on it, use [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature Ownership and Decision Making]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]] to protect the experience.
+
+Richard Lemarchand's *A Playful Production Process* (2021) connects creative game design and project management. Use the process as a way to make better decisions, not a reason to spend more time maintaining documents than playing and improving the game.
+
 ## Further reading
 
 - Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021).

@@ -32,3 +32,25 @@ When a gameplay rule changes, update the associated UI states, prompts, narratio
 See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practicum]].
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|design documentation]] to keep interaction contracts aligned with gameplay rules and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to make the states verifiable.
+
+## Specify the state of a component, not just its layout
+
+A tool card contains a name, equipment status and action. Several screens use the same card, but one uses a gray border for Locked and another uses gray to mean Equipped. The visual inconsistency is a symptom of a missing shared contract.
+
+| State | Required information | Available action |
+|---|---|---|
+| Available | Name and relevant properties | Inspect or equip |
+| Equipped | Name and equipped status | Inspect |
+| Locked | Name and missing requirement | Inspect |
+| Pending | Requested action and current status | Cancel if supported |
+| Removed | Item no longer available | Recover to valid navigation context |
+
+Describe how these states are communicated with text, visual cues and accessibility labels. The UI art team can choose presentation details within the agreed design language. Engineering connects the component to the actual state, and QA verifies the transitions.
+
+## Establish when a new component is justified
+
+If ten menus need the same kind of selection, a reusable component can reduce repeated work and inconsistent behavior. But a component that tries to handle every possible interaction may become difficult to author and maintain.
+
+Start with recurring tasks and shared semantics. Record allowed variation, supported inputs, layout behavior and known restrictions. Add examples and verification cases when the component changes.
+
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for shared design-language governance and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]] for authoring workflows.

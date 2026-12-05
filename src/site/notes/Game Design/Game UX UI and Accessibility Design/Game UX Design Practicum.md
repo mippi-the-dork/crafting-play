@@ -98,3 +98,30 @@ Take an interaction from the existing practicum and assume the user accidentally
 | Outcome pending | Distinguish waiting from success |
 
 Don't automatically require a confirmation dialog for every action. A reversible, frequent interaction may need a faster path. Use [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]].
+
+## Compare an immediate-equip variant
+
+Start a separate variant of Equipment Bench. Keep List, Detail and Closed, including navigation, focus restoration and locked-item behavior. Remove Confirm. On Detail, Activate equips an available, unequipped item immediately and returns to List with that item focused. Inspecting a locked item or the equipped item leaves Detail unchanged and shows the existing explanation.
+
+| Task from initial state | Original | Immediate equip |
+|---|---|---|
+| Equip B | Next, Activate, Activate, Next, Activate | Next, Activate, Activate |
+| Inspect C and try equip | Next, Next, Activate, Activate | Same |
+| Equip B, then restore A | 10 inputs | 6 inputs |
+
+The restore path in the immediate variant starts from List with B equipped and focused. Previous focuses A, Activate opens Detail of A and Activate equips it. The original requires the same three inputs plus Next and Activate to apply the confirmation. Both variants preserve inspection, navigation and a deliberate way to restore earlier equipment.
+
+| Reachable screen configurations | Original | Immediate |
+|---|---:|---:|
+| List | 6 | 6 |
+| Detail | 6 | 6 |
+| Confirm | 4 | 0 |
+| Closed | 2 | 2 |
+| Total | 18 | 14 |
+| State/event pairs | 72 | 56 |
+
+Only Activate on Detail for an available, unequipped item changes equipment in the immediate variant. C remains locked and Closed stays terminal. Restoring A is another equipment change, not a one-button undo.
+
+Try both versions with players. Watch accidental activations, time spent comparing items and whether they know which item is equipped. The smaller state model and shorter input sequence don't by themselves prove the immediate variant is more usable.
+
+See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to evaluate the actual task.

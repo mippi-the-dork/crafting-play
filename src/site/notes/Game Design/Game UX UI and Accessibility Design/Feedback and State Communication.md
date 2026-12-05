@@ -60,3 +60,23 @@ These are examples, not a requirement that every state makes a sound. Repetition
 
 Microsoft's *Xbox Accessibility Guidelines* 103 and 110 discuss alternatives across sensory channels and haptic settings. Not every controller supports vibration and not every player can feel it. Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to test signal timing and intensity separately.
 
+## Design a hierarchy for competing feedback
+
+A player collects a key during a combat encounter. A large reward notification appears while an enemy begins an unblockable attack. Both cues are correct, but the reward covers the information the player needs to survive.
+
+Make a distinction between urgency and importance. A key may be important to progression but doesn't require covering a threat at that exact moment. A short pickup cue can acknowledge ownership and a quieter journal entry can preserve the information until the player has time to inspect it.
+
+| Cue | Time sensitivity | Presentation choice |
+|---|---|---|
+| Incoming threat | Immediate | Protect a readable channel |
+| Accepted key pickup | Short-term | Brief confirmation, persistent inventory record |
+| New optional task | Can wait | Queue or show in a suitable moment |
+| Failed critical action | Immediate if a response is needed | Explain the state and recovery |
+
+## Keep feedback grounded in the actual result
+
+If a door opens while the player is looking away, a sound may communicate the change. If several nearby doors use the same sound, players may not know which one opened. Pair the event with an appropriate directional cue or persistent state that can be inspected.
+
+Microsoft's *Xbox Accessibility Guidelines*, particularly XAG 103, describe alternatives for important visual and audio information. Don't assume a different visual shape is enough for someone who can't see the display, or that a vibration alone communicates the same detailed meaning.
+
+Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] to prioritize signals and test them with sound disabled, camera motion and overlapping events.

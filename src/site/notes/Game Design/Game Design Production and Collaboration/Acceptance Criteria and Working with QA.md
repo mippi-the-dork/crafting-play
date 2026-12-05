@@ -56,3 +56,27 @@ Use the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications an
 [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI test cases]] and [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|world validation]] distinguish deterministic checks from the experience in a build.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] for repeatable starting conditions and [[Game Design/Technical Game Design/Technical Design Practicum\|Capacitor Lock]] to practice specifying a small interaction.
+
+## Define the boundary where the rule changes
+
+Suppose a charge attack can be released at any time, but deals its full effect only after 0.8 seconds of accepted charge time. You want to check the exact boundary, interruption and repeated release.
+
+| Setup | Input | Expected |
+|---|---|---|
+| Charging for 0.79 seconds | Release | Partial effect |
+| Charging for 0.8 seconds | Release | Full effect |
+| Charging, stun before release | Release afterward | Rejected, no charge effect |
+| Full release already committed | Duplicate release | No additional effect |
+| New valid charge | Release once | Evaluate the new charge independently |
+
+The values are fictional and assume the simulation can represent those times under the agreed clock and comparison policy. If the mechanic uses discrete steps, define the equivalent step boundaries instead of testing an unsupported precision.
+
+## Make failures actionable
+
+A defect report should make it possible for someone else to reproduce or understand the problem without watching the original designer play for an hour. Include the build, feature revision, setup, actions, actual result, expected result and relevant evidence.
+
+If the player loses health despite a successful dodge, record whether the dodge request was accepted, the invulnerability state was active under the current rules and the damage committed. Those details help determine whether the problem belongs to input, timing, damage or feedback.
+
+Design can own the intended rule, QA can verify it and engineering can determine the appropriate implementation. The acceptance case should not prescribe an internal algorithm unless that algorithm is part of the actual requirement.
+
+See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].

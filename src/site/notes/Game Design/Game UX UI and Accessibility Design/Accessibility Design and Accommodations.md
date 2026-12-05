@@ -34,6 +34,29 @@ For specific work, see [[Game Design/Playtesting Iteration and Evidence/Accessib
 
 Communication tools and protective controls need to remain accessible in a social activity. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]].
 
+## Start with the required task and its barriers
+
+Imagine a lock puzzle where the player has to identify one of three pressure levels and turn a valve when the pressure is safe. The original design uses a green light, a yellow light and a red light. The interesting decision is when to operate the valve, not whether the player can distinguish those colors.
+
+| Required information or action | Barrier to investigate | Alternative to prototype |
+|---|---|---|
+| Identify pressure | Color-only signal | State labels, shapes, supported spoken or audio cues |
+| Find the valve | Small or ambiguous target | Readable object cue and navigation aid |
+| Operate the valve | Sustained hold required | Toggle or timed single-press action |
+| Read the result | Brief display disappears | Persistent state or reviewable feedback |
+
+The alternatives should communicate the same information that is otherwise available to the player. Don't assume that adding a sound covers all visual barriers, or changing color covers all hearing barriers.
+
+## Test combinations of accommodations
+
+A player enables enlarged text and uses digital-only navigation. A menu may work with enlarged text when using a mouse, and work with digital navigation at its original size. The combination might clip the focused control outside the visible scroll region.
+
+Include representative combinations in the test plan. Review required tasks from startup through gameplay, settings, failure recovery and save management. Include players with relevant access needs and work with specialists to understand findings.
+
+Microsoft's *Gaming and Disability Player Experience Guide* organizes barriers and related guidance by access needs. Its *Xbox Accessibility Guidelines* cover specific game features. These resources support design and verification, but don't prove a game's accessibility or replace applicable platform checks.
+
+See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide*.

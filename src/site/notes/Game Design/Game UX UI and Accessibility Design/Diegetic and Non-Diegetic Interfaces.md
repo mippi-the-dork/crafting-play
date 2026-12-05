@@ -29,6 +29,25 @@ Offer alternative presentation where needed. The same state can be conveyed thro
 
 Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]], [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]], [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]].
 
+## Use presentation to support the intended cost of checking information
+
+A survival game shows oxygen on a wrist gauge. Reading the gauge requires raising the character's arm and may block part of the player's view. That can be an intentional decision when checking oxygen competes with looking for a threat. It can also be an unnecessary barrier if the pose is hard to see or perform.
+
+Separate the oxygen rule from its representation. The same authoritative value can be delivered by a gauge, an optional overlay and a spoken status. An alternate presentation shouldn't create a different oxygen balance unless that is an explicit game rule.
+
+| Choice | Design question |
+|---|---|
+| In-world gauge | Can it be inspected reliably at the required moment? |
+| Screen overlay | Does it reveal more than the character is meant to know? |
+| Audio cue | Can the meaning be conveyed without conflicting with other sounds? |
+| Optional text | Can it communicate the important state without clutter? |
+
+## Test the presentation while the camera moves
+
+A device attached to the character may become obscured by animation, field of view or lighting. An objective marker in world space can overlap enemies or disappear behind geometry. These problems don't automatically mean the concept is wrong, but they need a recovery or alternative.
+
+Record the player task and what must be perceived before choosing the interface style. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] to check the result.
+
 ## Further reading
 
 - Erik Fagerholt and Magnus Lorentzon, *Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games* (2009), master's thesis.

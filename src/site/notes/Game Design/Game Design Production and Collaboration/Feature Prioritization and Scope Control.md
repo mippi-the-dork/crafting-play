@@ -34,3 +34,23 @@ Keep the rejected idea in your discovery notes if it might be useful later. A de
 Use [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|prioritizing design changes]] for evidence-based triage, and [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to make a scope adjustment visible. Production and the accountable leads need to agree which commitments change and which dates or quality requirements remain.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
+
+## Don't trade a required outcome for an optional improvement
+
+Imagine a release with three candidate tasks and six available design-days. A checkpoint bug can cause players to lose an earned key. Fixing the design contract and verifying the affected content needs two days. An optional enemy variant needs four. An improved equipment comparison needs three.
+
+| Option | Design-days | Player consequence |
+|---|---:|---|
+| Checkpoint recovery | 2 | Prevent loss of required progress |
+| Enemy variant | 4 | Adds a new encounter option |
+| Equipment comparison | 3 | Helps players make informed choices |
+
+These fictional estimates cover only design work. The checkpoint problem is a required outcome under the agreed release gate. After reserving two days, the other two options compete for four remaining days. Choose based on current player evidence, dependencies and the rest of the team's capacity. Don't treat their estimates as a reason to skip the required recovery.
+
+A smaller equipment comparison could be a separate proposal if it retains the information players need. Obtain a revised estimate rather than assuming that cutting a field saves a fixed amount of time.
+
+## Record the effect of a cut
+
+If a new enemy is postponed, identify any rewards, tutorial text and encounters that already depend on it. If the enemy is essential to teaching another mechanic, deferral may require redesign rather than merely deleting an asset.
+
+Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] to trace those consequences and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]] to distinguish optional work from agreed release criteria.

@@ -41,3 +41,27 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World documentation]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI debugging]] identify useful specialized artifacts.
 
 For a system that another designer will build on, include [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|the gameplay contract]], [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|parameter units]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|repeatable test cases]].
+
+## Write the minimum contract a teammate can act on
+
+Here's a compact example for a fictional dash. It's not a recommended tuning preset.
+
+| Field | Approved behavior |
+|---|---|
+| Intent | Let the player cross a short exposed gap |
+| Availability | Grounded, with one available charge |
+| Input | Press the mapped Dash action |
+| Motion | Move up to 4 m over 0.2 seconds, stopping at blocking geometry |
+| Commit | Consume one charge when dash begins |
+| Interruption | A stun ends dash without restoring the spent charge |
+| Recovery | Charge regenerates 2 seconds after dash ends |
+| State feedback | Available, unavailable, active and recovering |
+| Open question | Should dash be usable while carrying a large object? |
+
+The example fixes enough behavior for a developer to build and test a first version. It doesn't need to dictate a particular physics query, animation system or code structure. The unresolved carrying question needs an owner before content depends on it.
+
+## Keep one decision in one place
+
+Movement data, the specification and the task board often serve different purposes. A designer should be able to find the current dash distance in the authoritative tuning source, the rules for spending a charge in the feature spec, and the next piece of work in the task board. Repeating the same values in all three creates a maintenance problem.
+
+When a decision changes, write why and which other teams must know. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] to connect the spec to actual verification.

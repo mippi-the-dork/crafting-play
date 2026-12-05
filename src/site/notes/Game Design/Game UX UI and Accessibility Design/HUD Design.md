@@ -29,3 +29,24 @@ Test with actual camera motion, combat effects, different aspect ratios, support
 Consider optional HUD layouts, scale and visibility settings. If the player hides an element, check whether required information has another accessible presentation. Don't force a minimalist HUD as the only way to experience the game.
 
 Use [[Game Design/Combat Design/Telegraphing and Combat Readability\|Telegraphing and Combat Readability]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|Diegetic and Non-Diegetic Interfaces]] and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]].
+
+## Budget attention by gameplay context
+
+A HUD can change what it emphasizes without hiding required information. During traversal, a direction marker and movement state might matter most. During combat, aiming, threats and available abilities take priority. In a safe area, detailed exploration information can be useful again.
+
+| Context | Always useful | Usually deferrable |
+|---|---|---|
+| Combat | Threat and response information | Full inventory details |
+| Exploration | Navigation and route conditions | Detailed combat history |
+| Interaction | Target and expected action | Unrelated objective notifications |
+| Recovery | Current failure and next safe action | Optional achievements |
+
+These aren't universal defaults. Define the game's actual information requirements and make sure changes in context don't create unpredictable layout movement.
+
+## Resolve overlap without losing meaning
+
+Imagine three off-screen threats from roughly the same direction. Three arrows stacked at one edge may conceal each other. You could group them, display a count or prioritize the most urgent, provided the player can still understand the relevant danger.
+
+Test whether important HUD elements remain readable over bright effects, dark spaces and rapid camera movement. Test the maximum expected simultaneous cues, not just a quiet test room. Include larger text and optional HUD settings.
+
+A HUD shouldn't be the sole source of required information if players can disable it. An alternative presentation might be a world cue, a supported audio signal or an accessible reference. See [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|Diegetic and Non-Diegetic Interfaces]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].

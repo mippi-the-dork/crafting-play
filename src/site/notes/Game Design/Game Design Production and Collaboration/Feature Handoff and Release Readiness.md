@@ -39,3 +39,26 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 
 After launch, verify compatibility and decide how to contain problems during deployment. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
 
+## Have someone else author the next example
+
+A designer builds the first working repair station, but every placement requires a manually assigned internal reference. Another designer places a second station and the first one starts receiving its requests.
+
+A handoff test should expose that problem before the feature is replicated across levels.
+
+| Test | Expected evidence |
+|---|---|
+| Place a new station using the guide | No undocumented setup required |
+| Create a second station | Independent runtime state |
+| Use an invalid parameter | Useful validation or safe rejection |
+| Interrupt the repair | Resources and state follow the contract |
+| Reload a saved station | Persistent state restored correctly |
+
+The original designer can observe the authoring session without coaching. Record where the guide or tool fails to communicate what the next person needs.
+
+## Preserve release evidence and ownership
+
+Keep the feature spec, supported variants, known limitations and relevant test results attached to the same revision. If a feature depends on an old asset or service configuration, identify which versions are supported before a release candidate is accepted.
+
+A handoff doesn't remove design responsibility for future consequences. If a shared repair rule changes, someone still needs to review the stations already used in content. Establish which owner receives new issues and how changes are communicated.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].

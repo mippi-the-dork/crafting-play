@@ -30,6 +30,29 @@ Test with relevant players, including those using the supported alternative inpu
 
 Use [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting and Selecting Playtesters]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practicum]].
 
+## Keep completion separate from independence
+
+A test asks eight players to equip a tool suitable for a mission. Five complete the task without assistance, two complete after a moderator explains where the menu is, and one abandons it.
+
+| Outcome | Count | Share |
+|---|---:|---:|
+| Independent completion | 5 | 62.5% |
+| Completion with assistance | 2 | 25% |
+| Abandoned | 1 | 12.5% |
+| Total completion | 7 | 87.5% |
+
+Both completion figures are accurate, but they answer different questions. Reporting only 87.5% completion hides the assistance required. These are fictional observations, not population estimates.
+
+Decide in advance what counts as task completion, what counts as a hint and how to record partial success. Don't instruct a participant to click the right button and then describe the result as independent discovery.
+
+## Watch the route, not just the final screen
+
+Two players might take the same time to equip a tool. One spends that time comparing meaningful differences. The other repeatedly opens the wrong screen and eventually guesses correctly. Timing alone doesn't distinguish them.
+
+Record the attempted path, requests for help, misleading cues and player explanation of the outcome. Keep observations separate from your proposed solution.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] to interpret the evidence. Run the revised flow with a fresh participant group where possible so familiarity doesn't hide the original problem.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).

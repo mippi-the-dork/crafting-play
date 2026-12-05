@@ -35,3 +35,27 @@ A timeboxed investigation of an unknown can make a plan more credible. If it doe
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
 [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save compatibility]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable references]] are examples of dependencies that can outlast the current milestone.
+
+## A dependency graph isn't a staffing plan
+
+Suppose an approved mechanic requires a two-day implementation, followed by two separate one-day integration tasks, then a one-day test. Both integration tasks depend on implementation, and testing requires both integrations.
+
+With two available integration owners, the shortest elapsed schedule is four days. If one person needs to complete both integration tasks, it takes five, assuming no other work. The prerequisite graph hasn't changed. The resource constraint has.
+
+```mermaid
+flowchart TD
+    A["Implementation: 2 days"] --> B["Integration A: 1 day"]
+    A --> C["Integration B: 1 day"]
+    B --> D["Test: 1 day"]
+    C --> D
+```
+
+A useful plan identifies the actual constrained owner, not just the number of parallel branches. The diagram shows a four-day dependency lower bound, not a promise of four-day delivery.
+
+## Investigate the cheapest high-impact uncertainty
+
+If the feature needs AI navigation through a door, verify whether the door can expose an appropriate traversal contract before finalizing every encounter. A one-hour test may reveal a week of work the schedule didn't account for.
+
+Write a risk response as an action with a trigger. If three representative routes fail for the agreed agent type, stop final layout work and review the movement contract. The trigger makes it easier for people to know when the risk has become an issue.
+
+Use [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Workshop Access]] for a worked scheduling example and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] for effort estimates.

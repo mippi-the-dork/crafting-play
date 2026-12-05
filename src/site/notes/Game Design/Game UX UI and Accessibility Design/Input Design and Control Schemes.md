@@ -48,6 +48,28 @@ Actions and physical bindings are separate, but the mapping needs a clear lifecy
 
 Relevant accessibility guidance includes Microsoft *Xbox Accessibility Guidelines* 107 (Input). Use [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for reference frames and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]] for how requests survive timing changes.
 
+## Choose how a request survives context changes
+
+A player presses Jump 80 ms before landing. The game has a fictional input buffer of 100 ms. If the request is still valid when the character lands, the jump can execute. If the player opened a menu 30 ms after the press, decide whether the buffered request is cancelled or preserved.
+
+| Event | Example policy |
+|---|---|
+| Jump pressed before landing | Buffer for up to 100 ms |
+| Landing before expiry | Consume valid request once |
+| Buffer expires before landing | Discard request |
+| Gameplay context closes | Cancel buffered gameplay actions |
+| Player remaps Jump | Reconcile active inputs and update prompts |
+
+This policy defines a buffer interval as start inclusive and end exclusive. At exactly 100 ms the request has expired. The numbers are made up for the example. Work with engineering on the actual simulation and input timing.
+
+Don't confuse an input buffer with coyote time, a short interval after leaving a ledge during which a jump may still be permitted. One retains a request until a later opportunity. The other extends the availability of the action. They can coexist.
+
+## Preserve the action when offering an input alternative
+
+A repair requires two seconds of uninterrupted commitment. Holding a button for two seconds is one way to express that commitment. A press-to-start, press-to-cancel alternative can preserve the same duration and cancellation rules without requiring sustained physical input.
+
+Microsoft's XAG 107 discusses input alternatives and remapping. Verify the entire path, including menus and prompts, rather than only the gameplay action. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 107 (Input).

@@ -40,6 +40,28 @@ A held action needs a clear contract as well. Show progress when that progress m
 
 Consider the range of input and attention needs when deciding how the player confirms the target. A small reticle can help in a precision game but may be a poor default for reading a crowded inventory or a room full of interactive props. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|interaction range and ownership]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
+## Define the targeting contract for crowded spaces
+
+A shelf contains a battery, a switch and a cabinet door. The player points toward the switch, but the nearest-object rule selects the battery instead. Moving slightly closer makes the highlight flicker between both.
+
+You could prioritize distance, aim direction, visibility or a deliberate cycling action. Decide which matters for your control scheme. A first-person game may prioritize the object under the reticle, while a top-down game may need a different selection rule.
+
+| Situation | Expected behavior to define |
+|---|---|
+| Two valid targets overlap | Show which target is selected |
+| Current target leaves range | Clear selection or choose a valid alternative |
+| Target becomes unavailable | Explain or remove the action cue |
+| Player presses during target change | Resolve according to the declared snapshot or revalidation rule |
+| Hold starts on one target | Don't silently redirect progress to another |
+
+A small selection hysteresis can reduce rapid switching near a boundary by keeping the current eligible target until another becomes sufficiently preferable. It shouldn't hold an invalid target indefinitely.
+
+## Make the signifier match the rule
+
+If worn paint identifies climbable edges, artists and level designers need a shared authoring rule for when to use it. A decorative edge with identical paint teaches a false expectation. This is where interaction design becomes a production concern rather than just a prompt.
+
+Use [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal Affordances and Environmental Communication]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to define a consistent interaction language. Test cluttered spaces, moving targets, input remaps and invalidated requests with [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 ## Further reading
 
 - Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).
