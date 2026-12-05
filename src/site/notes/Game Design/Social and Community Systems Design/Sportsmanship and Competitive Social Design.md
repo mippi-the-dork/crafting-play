@@ -25,3 +25,20 @@ Suppose a teammate holds a route while others score. A reward system that counts
 Read [[Game Design/Multiplayer Design/Competitive Game Mechanics\|Competitive Game Mechanics]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]], [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]]. Further study: Jeffrey Lin's *Enhancing Sportsmanship in Online Games* (GDC Vault) and Fair Play Alliance's panel *Impact of Social Systems and Game Design on Player Interactions*.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Reward the objective without turning teammates into judges
+
+A team-based escort objective advances while someone stays near the payload. A flank player intercepts enemies before they reach the group. A scoreboard that only counts eliminations may show a poor picture of both roles, particularly if the flank prevents fights rather than winning lots of them.
+
+Useful feedback can describe what the player did without turning every action into currency. Show time contesting the objective, successful defensive actions or other relevant events where those measures actually describe the role. Don't assume any count is a complete measure of contribution.
+
+| Feedback choice | Behavior to test |
+|---|---|
+| Elimination totals | Chasing opponents instead of escorting |
+| Objective time | Standing near the payload when leaving would help |
+| Optional recognition | Appreciation or pressure to exchange votes |
+| Team result | Cooperation or frustration at invisible effort |
+
+You can't repair every incentive by adding another score. Sometimes a clearer shared goal and better feedback about why the team succeeded are enough.
+
+Playtest the same scenario with different feedback presentations while keeping the actual rules fixed. Observe which roles people choose next and ask what they thought their teammates contributed. See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|Competitive Game Mechanics]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].

@@ -33,4 +33,18 @@ These are fictional design values, not telemetry. Check actual activity duration
 
 Test someone who starts late, someone who reaches the cap early and someone who claims a reward after the event ends. Coordinate with [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] on the exact cutoff.
 
+## Budget around a normal week, not a perfect week
+
+The four-week example above allows a missed week. Now suppose earning 160 points involves eight deliveries worth 20 points each, at 15 minutes per successful delivery. Completing the season requires 20 deliveries, or five hours of successful activity across the season. That excludes matchmaking, failed attempts and preparation.
+
+| Activity plan | Points | Successful play time |
+|---|---:|---:|
+| 4 deliveries per week for 4 weeks | 320 | 4 hours |
+| 5 deliveries per week for 4 weeks | 400 | 5 hours |
+| 8, 8 and 4 across 3 weeks | 400 | 5 hours |
+
+The same requirement can feel different depending on how play is distributed. A player with one free evening may prefer to do several deliveries together. Someone with short sessions might prefer a few at a time. Let people choose when the activity supports it.
+
+Now add a second activity that grants 40 points in 30 minutes. It has the same ideal earning rate, but may appeal to a different player. Test actual completion rates and failure costs before calling them equivalent. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] for incentives and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] for the risks of turning optional seasonal content into a recurring obligation.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

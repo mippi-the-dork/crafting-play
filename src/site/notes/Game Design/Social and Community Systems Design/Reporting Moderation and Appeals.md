@@ -34,3 +34,21 @@ Don't automatically punish someone because several players report them. Coordina
 Read [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|Griefing Prevention and Player Safety]], [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]]. Test reports after a match, accidental duplicate submissions and the case where the reporter blocked the reported player.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Give the report a useful context
+
+A player reports unwanted chat after a match. They may remember the behavior but not the exact account name. The match result already knows the participants, so let them select a recent participant without asking them to type an identifier.
+
+Offer relevant categories and a description field where appropriate. Explain what context is submitted, keep private information restricted and provide a receipt. The report should not publicly announce who sent it.
+
+| Outcome of an action | What the player should understand |
+|---|---|
+| Report accepted | The concern has been submitted |
+| Network error | Submission wasn't confirmed, retry may be safe |
+| Contact blocked | Applicable contact restrictions take effect |
+| Review complete | Only permitted outcome information is shared |
+| Appeal submitted | The appropriate review process has begun |
+
+Avoid designing public punishment feedback that lets a group infer which person reported them. A report ID can help support locate a case without exposing the contents to other players.
+
+Electronic Arts' *Positive Play Charter* and its account restriction appeal documentation are examples of distinguishing conduct expectations, protection and enforcement processes. They aren't a substitute for policies tailored to your game. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].

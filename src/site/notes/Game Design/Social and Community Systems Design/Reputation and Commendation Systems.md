@@ -27,3 +27,20 @@ Suppose a frequently matched player receives 30 thanks from 100 eligible interac
 See [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]]. Consider whether a recognition system should be separated entirely from moderation decisions.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Keep appreciation separate from access
+
+Suppose a post-match screen offers three optional thanks categories: good coordination, useful guidance and enjoyable play. Each eligible recipient can receive at most one thanks per sender per match. The system doesn't expose who declined to vote.
+
+Now consider attaching 100 currency to each thanks. A premade group can repeatedly award it to each other. Strangers who rarely get matched have fewer earning opportunities. Even if the system prevents duplicate votes, it hasn't solved unequal access or collusion.
+
+| Approach | Trade-off |
+|---|---|
+| Private thank-you | Low pressure, limited public discovery |
+| Public recognition badge | Discoverable, may invite status competition |
+| Currency reward | Stronger incentive, can encourage farming |
+| Access gate based on votes | Can exclude unfamiliar or less visible players |
+
+If you use recognition to help people discover communities, explain the specific activity it represents. Don't label someone safe simply because they have many commendations.
+
+Try a prototype with acknowledgment alone before adding progression. Observe whether players understand the categories and whether quieter contributors get noticed. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].

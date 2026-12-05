@@ -25,6 +25,20 @@ Work with community, support, localization and accessibility specialists. Design
 
 Read [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|Live Balance Changes and Player Trust]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]]. Valve's Steamworks *Events and Announcements Tools* documentation offers an example of publishing and classifying updates.
 
+## Turn reports into design questions
+
+A player writes that a boss is impossible since the patch. Another says it's finally interesting. Neither statement gives you enough information to tune an attack.
+
+Record the observed situation, affected version, encounter stage and what each player expected. A report might reveal that the shield warning is hard to see with the new lighting, while an experienced player who already knows the timing has no problem. Lowering the boss's health won't repair that warning.
+
+Write the public note around facts the team can support. For a fictional fix:
+
+> The shield charge now uses a distinct animation and sound before the attack. The damage and timing haven't changed. We're checking whether players can identify the charge more reliably in crowded fights.
+
+The note explains what changed and what didn't. It doesn't claim the problem is solved before the evidence is available. If you later discover the timing also changed, correct the note.
+
+For larger patches, separate expected rule changes, known issues, recovery information and the next status update. Work with community and support so a player asking the same question through a different channel gets the same answer. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|Design Reviews and Feedback]].
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
 Community communication is different from individual reports and investigations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].

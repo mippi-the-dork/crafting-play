@@ -32,3 +32,20 @@ This example describes an information dependency, not a rule that all cooperatio
 Use [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]], [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]] and [[Game Design/Multiplayer Design/Player Communication\|Player Communication]] to define responsibilities. Try removing one player from a prototype midway through an activity. Decide whether the challenge should allow a substitute, graceful failure or an alternate route. Communicate that rule in advance.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Design both jobs before connecting them
+
+Two players are repairing a broken bridge. A controls a winch while B adjusts a brace. In the first version, B waits until A finishes a ten-second button hold. Then A waits while B performs a similar hold. The dependency works, but neither player has much influence over the other's decisions.
+
+In a second version, B identifies which brace is under strain and A adjusts tension. B then chooses a safe repair timing based on the new tension. Make that state visible to both players. They can coordinate through pings or shared visual information rather than requiring voice chat.
+
+| Design lever | Effect to investigate |
+|---|---|
+| Shared state visibility | Can both understand why a repair failed? |
+| Adjustable timing | Can players adapt their actions? |
+| Alternate tool | Can someone recover from a mistake? |
+| Safe reset | Can a group try a different approach? |
+
+Interdependence can be optional, too. A solo repair might take a different route through the puzzle, while a team can coordinate to open a shortcut. Choose whether the intended challenge is access, efficiency or a different set of decisions. See [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]].
+
+Watch each participant separately. If only one can explain what happened, the other may have been following orders rather than making useful decisions.

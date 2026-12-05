@@ -54,3 +54,19 @@ Candidates still have to satisfy hard constraints. A large population can fill t
 Read [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchmaking and Skill Differences]], [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]]. Try changing the queue population and role requirements. Evaluate both worst-case waits and match quality.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Evaluate more than one candidate
+
+Suppose a solo player with rating 1000 has already waited 30 seconds under the example search schedule. The permitted difference is 75 and the hard connection limit is 100 ms. Three available candidates satisfy the same mode and version rules.
+
+| Candidate | Rating | Delay | Eligible? |
+|---|---:|---:|---|
+| A | 1030 | 120 ms | No |
+| B | 1060 | 70 ms | Yes |
+| C | 1080 | 50 ms | No, difference too large |
+
+B is the only eligible match. A's smaller rating difference doesn't override the connection limit. If the player waits until 60 seconds, C becomes eligible under the wider rating preference. At that point, define how the selection ranks delay and estimated skill difference rather than relying on whichever candidate the system finds first.
+
+A pairwise search is much simpler than a team match. Parties may need to stay together, roles may need to be filled and the service may account for latency to different servers. Engineering owns efficient search implementation. Design defines the quality contract and the acceptable trade-offs.
+
+Test a queue with no eligible candidates and allow the player to cancel without losing unrelated state. Use [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] to review the inputs.

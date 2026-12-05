@@ -34,4 +34,21 @@ Read [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] for motivat
 
 Compare two events with the same return rate. One leaves players satisfied and the other makes them complain about chores. What evidence would justify calling either a success? See [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]].
 
+## Distinguish someone leaving satisfied from someone giving up
+
+Imagine two versions of a 20-minute activity. Version A ends cleanly with a reward and a natural stopping point. Version B leaves a nearly complete progress bar that resets at midnight. Both may bring people back tomorrow, but B adds a cost to leaving.
+
+Don't treat that cost as evidence of enjoyment. Check whether players feel free to take a break, know how to resume and still have interesting decisions after the reward is gone.
+
+| Signal | What to ask |
+|---|---|
+| Shorter sessions | Are people finishing efficiently or leaving frustrated? |
+| More frequent sessions | Is there more enjoyable play or more required check-ins? |
+| Higher activity completion | Did difficulty, clarity or reward pressure change? |
+| Fewer returns after completion | Did people get what they came for? |
+
+Compare return patterns against a clearly defined population and the reason for the activity. A story game designed to be finished doesn't need the same retention objectives as a persistent cooperative world.
+
+In a playtest, let participants choose when to stop. Give them an option to continue with no extra reward and ask what they would choose and why. That's not a substitute for live data, but it can uncover motivations a return rate can't explain. See [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]].
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

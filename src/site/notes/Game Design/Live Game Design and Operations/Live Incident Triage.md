@@ -29,4 +29,22 @@ Don't confuse loudness with severity. One issue destroying a save can be more ur
 
 After recovery, record timeline, impact, contributing causes and follow-up actions. Avoid blaming the person closest to the failure. Read [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]]. Further study: Michael Vork Larsen, *A QA Perspective on Live Game Production* (GDC).
 
+## Separate containment from diagnosis
+
+A festival reward is granting two items instead of one. Some players have traded the excess items. The immediate question is not why the reward code failed, but what can be safely contained while the team investigates.
+
+| Phase | Example design input |
+|---|---|
+| Confirm | Intended one reward per completion |
+| Contain | Pause only new festival claims if safe |
+| Assess | Which grants and exchanges have occurred? |
+| Recover | Protect legitimate ownership and verify missing rewards |
+| Reopen | Test claims, duplicates and trade outcomes |
+
+Don't tell affected players to keep trying a broken claim. If repeated attempts can worsen the issue, communicate a known safe alternative or acknowledge that one isn't available.
+
+An incident record should distinguish the scope confirmed by evidence from the scope suspected by the team. A timestamp when a report arrived isn't necessarily when the fault began. Use rule revisions and verified player records to establish the affected interval.
+
+After the incident, turn the missing protection into a test or tool requirement. For example, a test that submits the same reward request twice and checks inventory would directly address a duplicate grant. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. For broader operational context, Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy edited *Site Reliability Engineering: How Google Runs Production Systems* (2016).
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

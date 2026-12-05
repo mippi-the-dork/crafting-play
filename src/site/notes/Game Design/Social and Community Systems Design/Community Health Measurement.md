@@ -44,3 +44,20 @@ See [[Game Design/Social and Community Systems Design/Social and Community Syste
 Two fictional cohorts report 12 and 24 harmful interactions across 600 and 1,200 completed player-match exposures. Both have 20 reports per 1,000 exposures. The second cohort has more reports but not a higher observed rate under that denominator. It may still have a different severity distribution or reporting accessibility.
 
 If one cohort mostly plays long matches and another short matches, a per-match denominator may mask differences in exposure duration. Compare player-hours if appropriate, with explicit definitions. A normalized report rate is not the probability of harm because some incidents are never reported and one incident can create multiple reports. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]].
+
+## Don't lose the players who leave early
+
+Suppose a team measures reports per completed player-match exposure. Players leaving before the match ends are excluded from that denominator. If unwanted contact is causing early departures, those encounters are exactly the ones you need to investigate.
+
+| Fictional period | A | B |
+|---|---:|---:|
+| Completed player-match exposures | 1000 | 1000 |
+| Early departures | 50 | 150 |
+| Reports from completed exposures | 20 | 20 |
+| Reports from early departures | 5 | 30 |
+
+Both periods have 20 reports per 1,000 completed exposures. Counting all started exposures gives 25/1050 and 50/1150, or about 23.8 and 43.5 reports per 1,000 started exposures. This assumes each listed departure is a distinct started exposure and all reports belong to those exposures.
+
+The second measure reveals a difference worth investigating. It still doesn't establish the cause of early departure or the number of harmed people. A better report screen could influence the result.
+
+Measure both types of exposure if the question requires it. Pair the rates with feedback from people who leave early, relevant match conditions and information about reporting availability. Use aggregate results rather than publishing personal histories. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].

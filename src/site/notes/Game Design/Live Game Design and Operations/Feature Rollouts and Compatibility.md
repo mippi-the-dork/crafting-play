@@ -29,4 +29,22 @@ Figure out how multiplayer participants share rules if clients differ. Does a ma
 
 Read [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]], [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]], [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]]. Test version combinations before opening a feature to players.
 
+## Freeze rules at a meaningful boundary
+
+Suppose a three-player activity starts at 11:58 using revision 4. At 12:00 revision 5 changes the completion target from 10 contributions to 15. If you apply the new target in the middle of the match, a group expecting to finish may discover more work appeared without warning.
+
+A sensible policy for this activity is to capture the rules at match creation. New matches use revision 5 while existing matches finish on revision 4. If a safety issue requires stopping revision 4 immediately, use a separate defined cancellation and recovery path.
+
+```mermaid
+flowchart TD
+    A["New match request"] --> B["Select supported revision"]
+    B --> C["Store revision with match"]
+    C --> D["Run matching rules"]
+    D --> E["Resolve rewards once"]
+```
+
+This assumes you can keep the old rule implementation available until active matches end. Confirm that with engineering before relying on it.
+
+Canary releases expose a limited population to a change and evaluate its safety before widening release. Betsy Beyer and Steve Davidovic describe this process in *Canary Analysis Service* (2018). Adapt the principle to game-specific guardrails such as save integrity and reward correctness. A safe infrastructure rollout doesn't prove the design is good. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

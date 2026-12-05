@@ -56,4 +56,24 @@ The last operation must be atomic in a real implementation. Checking a key and g
 
 Write a player-facing patch note without promising help to ineligible accounts. Build a config contract and rollback plan using [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]]. Identify which tests can be modeled on paper and which require actual service implementation.
 
+## Extend Harbor Festival with a lost response
+
+Run a separate scenario from the initial 20/20/20 balances. Keep the intended V1 reward of 10 and the original eligibility rules throughout.
+
+| Step | Operation | A | B | C |
+|---|---|---:|---:|---:|
+| 0 | Initial balances | 20 | 20 | 20 |
+| 1 | A day 1 grant commits, response lost | 30 | 20 | 20 |
+| 2 | A retries day 1 | 30 | 20 | 20 |
+| 3 | B day 1 completes, grant fails before commit | 30 | 20 | 20 |
+| 4 | C requests day 1, ineligible | 30 | 20 | 20 |
+| 5 | Event ends, no further normal grants | 30 | 20 | 20 |
+| 6 | B day 1 verified recovery | 30 | 30 | 20 |
+| 7 | A day 1 recovery retry | 30 | 30 | 20 |
+| 8 | C day 2 recovery, no completion evidence | 30 | 30 | 20 |
+
+The two legitimate grants increase total supply from 60 to 80. B has proof of completion without a grant. A has an existing grant, even though the client didn't see the response. C is eligible on day 2 but hasn't completed a delivery, so eligibility alone doesn't authorize recovery.
+
+Create a ledger with account, day, completion evidence, grant key, actual reward and revision. Try a normal retry after the event has ended, then an authorized recovery with evidence. Check both the ledger and balances after every operation. Use [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] to explain why a press or missing response isn't proof of missing ownership.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

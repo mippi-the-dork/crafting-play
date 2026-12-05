@@ -35,4 +35,24 @@ Test a request arriving exactly at cutoff and one accepted before cutoff but res
 
 Build an event using [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]]. Document success, rejection and cancellation with [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]]. Further study: Simon Hade, *Life After Launch: How to Grow Mobile Games with In-Game Events*.
 
+## Give the event a mechanical identity
+
+Suppose the harbor delivery system normally rewards the fastest route. During a festival you could make bridges temporarily unavailable and introduce wind-assisted ferry crossings. Now players decide whether to risk a faster exposed crossing or take the reliable longer route. The new decision is the event's identity. The reward is an incentive to try it.
+
+Before authoring content, identify what changes in the player's loop and what doesn't. If the base route teaches players that a bridge is safe, give the changed bridge a readable warning and an alternate route. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]].
+
+## Treat the cutoff as a gameplay rule
+
+Consider an event from 12:00 to 18:00 UTC. A delivery accepted at 17:58 completes at 18:02. You could allow already accepted deliveries to finish during a declared grace period, or require completion before 18:00. Either can work, but the interface must communicate which one applies.
+
+| Case | Grace period policy example |
+|---|---|
+| Accept at 17:59 | Allowed |
+| Accept at 18:00 | Rejected |
+| Finish at 18:04 with accepted delivery | Allowed |
+| Finish at 18:05, grace ends at 18:05 | Rejected |
+| Claim verified reward later | Use recovery policy |
+
+Test these boundaries using the authoritative game clock rather than relying on a player's device clock. Also check that a suspended event doesn't leave players stranded in the altered level.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

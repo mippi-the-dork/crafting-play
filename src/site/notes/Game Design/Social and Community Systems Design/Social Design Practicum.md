@@ -58,3 +58,22 @@ See [[Game Design/Social and Community Systems Design/Social and Community Syste
 In Harbor Crew, a participant who helps another player doesn't automatically gain a contribution token. That can feel unfair even if the ledger is correct. Compare the existing contribution rule with a fictional alternative where the helper receives recognition separate from the completion reward. Define what counts as accepted help, whether the recipient can revoke permission, and how repeat offers are prevented from farming recognition.
 
 Test the original sequence, a declined offer, repeated offers, a blocked pair and a helper leaving before completion. Keep the completion rule unchanged in this experiment. If players prefer the change, investigate whether they value the recognition or whether the original activity failed to communicate contribution opportunities. See [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]].
+
+## Extend Harbor Crew with a permission conflict
+
+Run a new activity from the original zero-token state. For this exercise, a contribution may be accepted only from an eligible participant who hasn't left. Leaving doesn't erase an accepted contribution. A block cancels pending or active help in either direction between the pair, but doesn't cancel the shared activity.
+
+| Step | Operation | Help between A and B | Contributors | Tokens A/B/C |
+|---|---|---|---|---|
+| 1 | A offers B help | Pending | None | 0/0/0 |
+| 2 | B accepts | Active | None | 0/0/0 |
+| 3 | A contributes | Active | A | 0/0/0 |
+| 4 | B blocks A | None | A | 0/0/0 |
+| 5 | Delayed A help action arrives | None, reject | A | 0/0/0 |
+| 6 | A leaves | None | A | 0/0/0 |
+| 7 | C contributes | None | A, C | 1/0/1 |
+| 8 | B contributes after closure | None | A, C | 1/0/1 |
+
+The accepted contribution from A stays valid despite the block and departure. C completes the repair. A and C receive their earned tokens exactly once. B doesn't have to accept help or interact with A to participate, but the activity closes before B contributes.
+
+Test a block arriving before an acceptance, after an acceptance and during a help action. For simultaneous operations, choose an authoritative order and define which state changes remain committed. Check the permission and grant records separately. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].

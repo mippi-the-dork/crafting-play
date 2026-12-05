@@ -30,3 +30,20 @@ A shared project shouldn't require someone to stay logged in until the final con
 Read [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]], [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]]. Test an expired record and a recipient who changed communication settings after the record was created.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Decide what happens when no one is watching
+
+A player contributes five planks to a bridge project before logging off. Later another player supplies the last required plank and the bridge completes. If the first player needs to be present at completion to receive credit, the system undermines the reason for allowing asynchronous contribution.
+
+Record accepted contributions and the resulting eligibility separately from online presence. If rewards require a claim, state how long the claim remains available. Make it clear whether the completed bridge is visible to everyone or only the relevant community.
+
+| Stored interaction | Validity check when viewed |
+|---|---|
+| Route marker | Location and map revision still make sense |
+| Challenge result | Rules version matches the comparison |
+| Gift | Recipient can receive it and sender is authorized |
+| Project contribution | Accepted record remains eligible |
+
+When a replay or marker becomes obsolete, hiding it may be less confusing than showing a path that no longer exists. Where historical comparisons matter, label the old rules instead of presenting them as current.
+
+Test a contribution, logout, completion by someone else and a later claim. Try duplicate submissions and a privacy change before the interaction is shown. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] to specify what persists.

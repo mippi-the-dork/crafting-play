@@ -30,3 +30,20 @@ Never require a player to negotiate with someone who is harassing them. Give imm
 Use [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|Griefing Prevention and Player Safety]], [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]], [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]]. Run a test where the party leader is the source of the problem. Can other players still find the tools they need?
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Resolve decisions without giving people unlimited power
+
+Four players disagree about whether to continue into an optional encounter. The activity can be skipped without losing the current reward. A majority vote may be fine for choosing a shared route if everyone agreed to that rule when joining.
+
+A vote to remove a player carries different consequences. The target might lose unfinished participation, access to a party or a deserved reward. Treat removal as a separate policy, with explicit reasons, limits and recovery. Don't automatically remove someone because they disagreed with the route choice.
+
+| Conflict | Useful first response |
+|---|---|
+| Route preference | Show choices and time commitment |
+| Strategy mistake | Clarify the shared state and retry |
+| Incompatible time budget | Offer a checkpoint or safe exit |
+| Disruptive communication | Protect the recipient and route serious concerns to review |
+
+Provide alternatives before the conflict escalates. If a party can end at a checkpoint and retain completed rewards, players may not feel trapped in a disagreement over continuing.
+
+Test a split vote, no response before the deadline and someone disconnecting during a vote. Also check that protected players can use mute or block without having to convince the rest of the group. See [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].

@@ -27,4 +27,21 @@ Record affected time and version, eligibility, ownership before and after, excep
 
 Engineering owns durable transactions and recovery mechanisms. Design specifies player-facing outcomes and reward policy. QA and support help verify that the right accounts are helped. See [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
 
+## Recovery when other systems have already reacted
+
+Suppose three accounts received an extra item during a bad revision. One still owns it, one spent it crafting an upgrade and one traded it to another player who paid the normal price.
+
+Removing an item from the first inventory looks straightforward. But the same correction doesn't describe the other situations. Removing a crafted upgrade changes the original owner's loadout. Removing a traded item could punish a buyer who followed the rules.
+
+| Account state | Question for the recovery policy |
+|---|---|
+| Extra item still owned | Can it be left without harming the economy? |
+| Consumed for crafting | Which later recipes and items depend on it? |
+| Traded | What did each participant give up? |
+| Grant missing | Is there verified evidence of eligibility? |
+
+The team may choose to preserve excess items, correct only specific proven cases or take another approved approach. Don't assume a global inventory subtraction is safe. Assess persistent effects before writing the policy.
+
+Use stable correction IDs so a recovery operation can be retried without issuing the same compensation again. Rehearse on representative synthetic account histories and compare the final inventory, transaction records and ownership. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]].
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

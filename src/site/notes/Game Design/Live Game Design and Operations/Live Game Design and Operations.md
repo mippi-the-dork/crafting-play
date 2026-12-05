@@ -37,3 +37,19 @@ Read [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Pro
 
 Live communities introduce relationship and safety concerns beyond update cadence. See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
 
+## Follow one change from idea to recovery
+
+Use Harbor Festival as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.
+
+| Stage | Design deliverable |
+|---|---|
+| Discovery | Problem, affected audience and alternatives |
+| Design | Event rules, reward budget, access and exit |
+| Verification | Boundary cases and expected state changes |
+| Release | Supported versions, readiness and stop conditions |
+| Operation | Evidence, player impact and follow-up decisions |
+| Removal | Treatment of rewards, pending work and expired content |
+
+The feature isn't done when the event starts. It also needs to end correctly.
+
+A student can follow this example through [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]], then use [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] to budget the rewards and [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] to test what happens when the release goes wrong. The same process applies to a small single-player game with downloadable updates. You may not need a live configuration service, but you still need to respect saves, communicate changes and verify existing ownership.

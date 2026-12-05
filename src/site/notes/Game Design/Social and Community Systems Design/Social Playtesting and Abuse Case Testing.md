@@ -28,3 +28,21 @@ Watch strangers, friends and mixed-experience groups. Ask participants separatel
 Read [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]], [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]]. Write expected protective results and owner responsibilities for every safety-related test, not just whether the button fired.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Build a test around a specific promise
+
+Take the promise that declining a help offer doesn't interrupt normal gameplay. A friendly internal test may confirm the decline button closes a popup. But a sender could issue another offer while the recipient is engaged in a movement action, or a pending offer could reappear after reconnect.
+
+| Test condition | Expected evidence |
+|---|---|
+| Decline during movement | Input and movement remain available |
+| Repeated offers | Defined request limits are enforced |
+| Decline then logout | No unwanted active assistance after reconnect |
+| Block during pending offer | Pending interaction ends under policy |
+| Accept then leave | Shared action resolves or cancels safely |
+
+Run these with scripted synthetic accounts in a controlled test environment. Check both the UI and the accepted interaction state. A popup that disappears while permission remains active is a hidden failure.
+
+Write separate notes for design problems, implementation defects and conduct policy questions. A designer can change an incentive or clarify a rule, but shouldn't improvise moderation sanctions for real players.
+
+For playtests with people, describe the scenario in advance, provide a way to stop and avoid asking participants to endure harmful interactions. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].

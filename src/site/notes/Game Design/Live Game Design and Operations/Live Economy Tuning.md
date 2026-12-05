@@ -33,4 +33,19 @@ Check balance distribution, earning routes, item ownership and what people actua
 
 Test changes using [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy Balance and Inflation]]. Preserve earned ownership and plan what happens to temporary currency at cutoff. Read [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] before trying to reverse an unintended grant.
 
+## Model the effect on different inventories
+
+A new shop item costs 120 credits. A regular player begins with 100 and earns a net 10 credits a day. A newcomer begins with 0 and earns the same amount. Assume no other spending and purchases only after each day's earnings.
+
+| Player | Days to afford at 10/day | Days to afford at 20/day |
+|---|---:|---:|
+| Regular | 2 | 1 |
+| Newcomer | 12 | 6 |
+
+Doubling net earnings changes time to access for both groups, but doesn't erase the existing balance difference. If the item is a power upgrade, that gap may matter in competitive play. If it's a cosmetic, it may matter primarily as a reward goal. Don't use the same fix for both without checking why ownership matters.
+
+In an economy with trade, extra currency may also change the asking prices of scarce items. You need information about supply, demand and transaction prices, not just wallet totals. Simulate different earning speeds and spending choices rather than assuming everyone buys the same thing.
+
+Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]] to trace consequences and [[Game Design/Multiplayer Design/Multiplayer Progression\|Multiplayer Progression]] to check advantages that carry into competitive activities. Compare changes to earning rate, item cost and access criteria before selecting an intervention.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

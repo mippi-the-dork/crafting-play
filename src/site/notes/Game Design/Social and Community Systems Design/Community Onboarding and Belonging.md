@@ -25,3 +25,20 @@ Try joining your own prototype on a fresh account, with voice disabled. Can you 
 Read [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|relatedness in PENS]]. Victoria Tran's *Designing Game Communities for Kindness* is further study.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Teach the first social decision
+
+A first-time player enters a cooperative lobby with room labels such as casual, learning and expert. These words are only useful if they tell the player something about the experience they're agreeing to.
+
+Show concrete expectations. A learning room might allow retries, optional guidance and no speed requirement. An expert challenge might state its required equipment and expected mechanics. Avoid implying that a badge guarantees someone's behavior.
+
+| Newcomer question | Design response |
+|---|---|
+| Can I join without voice? | Show available communication methods |
+| Will I slow everyone down? | Explain whether practice and retries are expected |
+| Who gets the reward? | Preview participation and ownership rules |
+| Can I leave? | State the effect on progress and the group |
+
+Don't force players to disclose their experience level publicly to access basic activities. Let them choose a suitable activity and change their mind.
+
+Test the lobby twice with new players. First, let them rely on labels alone. Then include concrete expectations and a practice activity. Compare whether they pick a suitable group and can explain how to leave. See [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]] and [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]].

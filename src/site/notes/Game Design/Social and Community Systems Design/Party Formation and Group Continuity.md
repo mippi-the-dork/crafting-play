@@ -33,3 +33,23 @@ A failed matchmaking attempt shouldn't disband everyone if they intended to stay
 Test host departure during formation, membership changes during a ready check, a rejected invite and a member declining a rematch. See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Treat a ready check as agreement to a proposal
+
+A leader selects a ten-minute exploration mission. All four members confirm. Before the search completes, the leader changes it to a forty-minute competitive activity. The previous ready confirmations no longer describe the activity.
+
+Capture a revision of the proposed activity when a member confirms. Changes to material settings, such as mode, difficulty or expected commitment, invalidate the affected confirmations. Cosmetic settings that don't change the proposal may not need to do so.
+
+```mermaid
+flowchart TD
+    A["Propose activity"] --> B["Collect ready confirmations"]
+    B --> C{"Proposal changed?"}
+    C -->|Yes| A
+    C -->|No| D{"All required ready?"}
+    D -->|No| B
+    D -->|Yes| E["Start matching"]
+```
+
+If a teammate disconnects during the search, define whether the party returns to forming, waits for reconnect or can continue with consent. The party and the matchmaking request are different pieces of state. Don't make one disappear just because the other failed.
+
+Check leader departure, changing the proposal while a confirmation is in flight and cancellation while a match is being offered. See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].

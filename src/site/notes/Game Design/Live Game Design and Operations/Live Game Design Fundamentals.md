@@ -26,4 +26,21 @@ Write the intended outcome, affected players, changed rules, persistent state th
 
 Try writing a brief for a week-long challenge in an existing level. Include a way to play the base game without the event. Use [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] to turn that brief into a release plan.
 
+## Diagnose the problem before scheduling the update
+
+Imagine a cooperative dungeon that loses half its regular players after the third week. The team proposes a new dungeon. That may help if people have exhausted the existing encounters, but it won't fix a queue that takes longer than the amount of time players have available.
+
+| Observation | Possible explanation | Next investigation |
+|---|---|---|
+| Fewer dungeon starts | Players are waiting too long | Queue time and cancelled searches |
+| Many starts, fewer finishes | The final encounter is frustrating | Failure stage and match replays |
+| High completion, fewer repeat visits | The activity has become routine | Interviews about mastery and variety |
+| Rewards remain unclaimed | Players don't understand the claim flow | Watch first-time completion |
+
+The same headline metric leads to four different design briefs. Work through [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] before committing the art team to new content.
+
+Some updates change the reasons to play. Others remove friction between the player and a reason that already exists. A new boss is an extension of the experience. A shorter path back to the boss after a failed attempt is a repair to the experience. Budget and evaluate those differently.
+
+Write two proposals for the dungeon. One should change the encounter with no new assets. The other should repair access without changing its difficulty. State what evidence would make you choose neither.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

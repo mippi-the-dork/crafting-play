@@ -23,4 +23,20 @@ Imagine 80 of 100 experienced players finish an event and 10 of 50 new players f
 
 Write a hypothesis for each group. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] or [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] to investigate. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]].
 
+## When the aggregate tells the wrong story
+
+Imagine comparing completion before and after a tutorial update. All observations come from completed windows. The audience mix changed after the update.
+
+| Group | Before | After |
+|---|---:|---:|
+| New players | 20/100 (20%) | 30/100 (30%) |
+| Experienced players | 720/900 (80%) | 85/100 (85%) |
+| Combined | 740/1000 (74%) | 115/200 (57.5%) |
+
+Both groups improved, but the combined rate fell because the later sample contains a larger proportion of new players. This is an example of Simpson's paradox, where a pattern within groups can reverse when they're combined. It doesn't prove the tutorial caused an improvement.
+
+When you investigate live data, preserve the population snapshot used to evaluate the change. If you define an experienced player by completing the activity being measured, you're using the outcome to determine membership. That can hide failures in the very group you're trying to understand.
+
+A useful segment has a clear design reason. For example, compare players who entered with the required tool equipped versus those who didn't. Avoid slicing the population into dozens of categories until an exciting difference turns up. Use [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] to assess a finding before changing rules.
+
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.

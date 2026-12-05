@@ -36,3 +36,19 @@ Calibrate against held-out match results. Check whether predicted outcomes match
 See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]], [[Game Design/Mathematics for Game Designers/Probability and Random Events\|Probability and Random Events]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]].
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Compare a prediction with actual outcomes
+
+A rating model predicts the chance of winning a match between two teams. Over a set of fictional matches, group predictions by their estimated win probability for a consistent reference side.
+
+| Predicted chance | Matches | Expected wins | Observed wins |
+|---|---:|---:|---:|
+| 50% | 100 | 50 | 52 |
+| 70% | 100 | 70 | 65 |
+| 90% | 100 | 90 | 78 |
+
+The high-probability group won fewer matches than the model expected. That's a reason to investigate whether predictions are overconfident in those conditions, not proof that each individual prediction was bad. Account for uncertainty, sample size and repeated appearances of players or teams.
+
+A well-calibrated model should predict outcomes that line up with observed frequencies over enough comparable matches. It doesn't guarantee that any one match will feel fair. A close score can still come from frustrating gameplay, and a lopsided match can happen even when estimates were reasonable.
+
+Track performance by mode, map, party size and experience where those factors are relevant. Avoid comparing training data with predictions made on that same data as if it were an independent test. Read [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]].

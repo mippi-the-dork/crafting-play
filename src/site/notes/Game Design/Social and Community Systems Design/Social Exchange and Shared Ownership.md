@@ -32,3 +32,22 @@ If the offer changes after confirmation but before commit, the operation must fa
 See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Resource Sources and Sinks]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]]. Test simultaneous withdrawals, declined trades, changed offers, duplicate messages and a departure from a group holding shared resources.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Work through an offer revision
+
+A offers a lens to B in exchange for two gears. Both can inspect the offer before confirming. B changes the offer to one gear. Even if A's confirmation arrived at the service after B made the change, it must not count as acceptance of the new offer.
+
+| Step | Offer revision | Valid confirmations |
+|---|---:|---|
+| A offers lens, B offers 2 gears | 1 | None |
+| A confirms revision 1 | 1 | A |
+| B changes gears to 1 | 2 | None |
+| Old A confirmation arrives | 2 | None |
+| B confirms revision 2 | 2 | B |
+| A confirms revision 2 | 2 | A and B |
+
+At commit, check both participants still own the exact offered items and can transfer them. If B used the last gear in a recipe, the whole exchange fails without transferring the lens. If both still own the items, transfer them together exactly once.
+
+This example treats confirmation as approval, not reservation. A different implementation could reserve items during negotiation, but it needs an expiry and cancellation contract.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] for revision conflicts and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] for the ownership transitions. Check the final inventory after each failed or repeated request, not only whether the trade UI closed.

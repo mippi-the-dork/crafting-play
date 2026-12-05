@@ -24,3 +24,21 @@ Test with fresh accounts, blocked accounts, group leaders, cross-platform partie
 Read [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]], [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Microsoft's Xbox Accessibility Guidelines 119 and 120 provide platform guidance on accessible communication.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Check the same rule from every entry point
+
+A player blocks another player from a profile screen. The social menu correctly prevents direct invitations, but a recent match list still has an invite button and a group browser exposes the blocked player's presence.
+
+The feature isn't finished just because the first screen works. Define a contact policy that every applicable surface uses. The design should make clear what blocking does and doesn't change, including shared matches if those remain possible.
+
+| Surface | Example expected behavior after a block |
+|---|---|
+| Direct messaging | Blocked sender cannot start contact |
+| Recent players | Invitation attempt rejected |
+| Group invitation | Enforce the stated contact rule |
+| Historical messages | Hide or retain under the defined privacy policy |
+| Shared match | Respect communication restrictions |
+
+These are example decisions, not a universal blocking standard. Get the actual policy approved and keep it consistent. Don't expose the reason for a rejected invitation if doing so would reveal unnecessary private information.
+
+Engineering should enforce the rule at the authoritative boundary, so a stale screen can't bypass it. Designers need to define the feedback and recovery behavior. Test after account relogin, a party leadership change and a delayed invitation request. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]].

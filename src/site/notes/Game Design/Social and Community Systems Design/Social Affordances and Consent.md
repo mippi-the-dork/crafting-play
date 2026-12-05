@@ -31,3 +31,21 @@ Test what the requester and recipient see when the request expires, is canceled 
 Further study: Jenova Chen's GDC session *Free-to-Play Summit: Designing to Reduce Toxicity in Online Games* describes consent-based communication as one design approach.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
+
+## Permission has a lifetime
+
+A shared traversal action lets one player boost another onto a ledge. The recipient accepts a boost from A. That doesn't authorize A to move them again later, and it doesn't authorize B to boost them.
+
+Define how long permission is valid and what makes it end. An offer might expire after ten seconds. Moving away before acceptance can cancel it, and an accepted action might still be cancelled before the animation begins. Once a committed animation is underway, define a safe interruption policy instead of promising instantaneous cancellation if that isn't supported.
+
+| Situation | Expected result |
+|---|---|
+| Offer expires | No action starts |
+| Recipient declines | Both remain in control |
+| Offer accepted but recipient leaves | Cancel before committing |
+| Block activated before action | Reject or cancel the pending action |
+| Action completes | Permission ends |
+
+Do not make a generic interact button accept a surprising shared action by default. If a player is trying to pick up an item, it's a problem when the same input accepts an invitation they didn't notice.
+
+Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] to specify the interaction and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] to check what happens when permission changes between clients.
