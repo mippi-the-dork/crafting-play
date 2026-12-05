@@ -28,4 +28,24 @@ Test combinations and boundary conditions. A system that spreads effects endless
 
 Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|systemic design]] for the general principle and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] for agents reacting to shared environmental facts. A designed world can have authored scenes alongside general rules.
 
+## Trace a chain of effects without creating a loop
+
+Consider a small room containing a power switch, a pump and a gate. The pump can drain the room only while powered. The gate opens when the water falls below a defined threshold.
+
+```mermaid
+flowchart TD
+    A["Power supplied"] --> B["Pump runs"]
+    B --> C["Water falls"]
+    C --> D["Gate becomes usable"]
+    D --> E["Update navigation"]
+```
+
+This is a one-way dependency chain. It doesn't yet specify what happens when power is lost. Say the pump stops and the water rises again. If the gate can close, test whether someone already in its doorway is safely handled and whether the return route is available.
+
+Use one authoritative water-level rule. A gate shouldn't maintain its own unrelated timer for draining. Audio and visual effects can be delayed for presentation, but the response to movement or interaction must match the agreed access condition.
+
+If the gate sends a state-change message every frame while open, downstream systems may react repeatedly. Send or consume a state-transition notification under a documented rule, and make redundant updates safe.
+
+Test two sources changing together, a repeated notification and a save during the transition. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

@@ -26,4 +26,23 @@ Maps, compasses and objective markers can supplement environmental navigation. T
 
 Ask a player to return somewhere without coaching. Observe where they look, what they recognize and which wrong turns they make. This helps distinguish an interesting search from unintentionally ambiguous geography.
 
+## Make landmarks useful from several approaches
+
+In a basin, a beacon is visible from the dock and ridge. It disappears behind the mill on the lower path. The mill's chimney becomes a secondary reference there.
+
+Make a sightline table before placing detail art.
+
+| Decision point | Expected reference | If obscured |
+|---|---|---|
+| Dock exit | Beacon silhouette | Direction sign and coastline. |
+| Square junction | Mill chimney | Route markings and local signage. |
+| Ridge descent | Beacon and dock | Distinct descent entrance. |
+| Mill interior exit | Door label and light | Local floor sign. |
+
+Use the actual camera height, field of view and weather. Take screenshots facing likely arrival directions rather than showing every landmark from a privileged editor viewpoint. Record when art or geometry changes remove a useful silhouette.
+
+The reference must answer a question. A lighthouse behind the player can still help them work out which direction leads back to the dock, but it might not tell them where to turn at the next junction.
+
+Run an uncoached return trip after players reach the ridge. Record the points where they stop, rotate the camera or open the map. Keep navigation aids available according to the game's accessibility options. See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

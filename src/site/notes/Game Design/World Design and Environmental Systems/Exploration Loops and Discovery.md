@@ -29,4 +29,24 @@ Players may leave an investigation halfway through. Preserve discovery state app
 
 Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] to examine what players value, [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|landmarks]] for noticing opportunities, and [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]] for the time between discoveries.
 
+## Give the player a reason to investigate before revealing the answer
+
+From the square, the player sees an inactive signal on the ridge. A local notice mentions that the station once guided boats to the dock. The player has enough information to form a possible goal but doesn't yet know what they'll find.
+
+```mermaid
+flowchart TD
+    A["Notice distant signal"] --> B["Choose whether to investigate"]
+    B -->|Now| C["Reach ridge"]
+    B -->|Later| D["Keep a reminder"]
+    D --> B
+    C --> E["Learn about return route"]
+    E --> F["New travel decision"]
+```
+
+The reward can be the knowledge that a repaired bridge connects the ridge to the mill. The player may now prefer a different route without receiving currency or a new item.
+
+Test two variations of the same greybox. In one, reveal an exact destination and reward on the map. In the other, show the initial cue and let the player discover the relationship. Don't change the travel cost or activity at the destination during this comparison.
+
+Watch whether players notice the signal, correctly interpret it and choose to engage. Failure at each stage suggests a different problem. A player who notices and chooses not to investigate isn't the same as a player who never saw the cue. Nels Anderson and Jake Rodkin's GDC 2015 session *Designing for Exploration and Choice in Firewatch* is a useful reference for exploration without relying on combat. See [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

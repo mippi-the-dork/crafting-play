@@ -114,4 +114,58 @@ Use [[Game Design/World Design and Environmental Systems/World Topology and Spat
 
 Build the locations in a greybox if you want to test travel time, hidden routes, landmarks, camera views, player understanding and whether the journey is interesting. The graph only proves the behavior of its defined rules.
 
+## 6. Add a repeating flood window
+
+Keep all baseline rules, including permanent pump activation and bridge repair. Introduce a clock that starts at 0. Every movement and interaction advances the clock by its stated cost. Waiting at any of the six places costs 1 and changes no other facts. These are abstract time units for this variant, not seconds.
+
+Only the Mill-to-Gatehouse tunnel gains a new restriction. The pump must be active and the clock's phase, calculated as elapsed time modulo 6, must be 0, 1 or 2 when the player starts crossing. Phases 3, 4 and 5 block new crossings in both directions. Once a crossing starts, it completes at cost 2 even if the phase changes. The Beacon gate still requires the pump alone.
+
+| Elapsed time in first cycle | Tunnel entry if pump active |
+|---:|---|
+| 0 | Allowed |
+| 1 | Allowed |
+| 2 | Allowed |
+| 3 | Closed |
+| 4 | Closed |
+| 5 | Closed |
+| 6 | Allowed again |
+
+Give players a readable indication of the cycle at both ends. The model doesn't simulate hazards during a crossing. A version that does would need an explicit in-transit state and recovery rule.
+
+### Trace a complete journey
+
+| Action | Elapsed time | Location |
+|---|---:|---|
+| Start | 0 | Dock |
+| Move | 2 | Square |
+| Move | 4 | Mill |
+| Activate pump | 5 | Mill |
+| Wait | 6 | Mill |
+| Move | 8 | Gatehouse |
+| Move | 10 | Beacon |
+| Light beacon | 11 | Beacon |
+| Move | 13 | Gatehouse |
+| Move | 15 | Mill |
+| Move | 17 | Square |
+| Move | 19 | Dock |
+
+The pump becomes active at time 5, when the tunnel is closed for one more unit. Waiting until time 6 allows entry. On the return, time 13 has phase 1, so the tunnel is available.
+
+### Check the expanded state space
+
+Track location, pump, bridge, beacon and phase together. Absolute elapsed time isn't needed in the state identity because all new access rules repeat every six units. Keep accumulated cost separately when searching for a cheapest route.
+
+| Assertion | Baseline | Timed variant |
+|---|---:|---:|
+| Reachable states | 34 | 204 |
+| Reachable states without a path to completion | 0 | 0 |
+| Minimum complete cost | 18 | 19 |
+| Minimum complete cost with bridge repaired | 20 | 21 |
+
+The timed variant can be solved by enumerating the reachable states and using a minimum-cost graph search. The trace shown above is one minimum-cost journey. To reproduce the 21-unit repair route, follow it until returning to the Gatehouse at time 13, then travel to the Ridge, repair the bridge, and return via the Mill and Square.
+
+Try removing waiting from the model or changing which phase allows entry. Recalculate the reachable states and recovery routes rather than assuming the same results. Also try taking the high route when the tunnel closes. A shorter route on a static map isn't necessarily the cheapest route when departure time matters.
+
+See [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Time Weather and Environmental Cycles]], [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental Hazards and Conditions]]. If you build a greybox, measure whether players understand the closing condition, recognize the alternate route and know they can finish a crossing they have already started.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

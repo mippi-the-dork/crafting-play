@@ -28,4 +28,20 @@ Test state changes and arrival from several directions. Include a player who ski
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]], [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement playtesting]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI testing]]. Nicholas Routhier's GDC 2018 session about monitoring and validation of world design data in Assassin's Creed Origins is further reading on validation at production scale.
 
+## Keep three separate test layers
+
+A player says the lower tunnel isn't working. That could mean the route is logically closed, the collision blocks movement or the player doesn't recognize the entrance. Write tests that distinguish those problems.
+
+| Test layer | Example evidence |
+|---|---|
+| Data and rules | Pump inactive closes the tunnel. Pump active opens it. |
+| Physical implementation | Both directions are traversable with supported movement and camera settings. |
+| Player interpretation | Players understand why it was closed and recognize when it opens. |
+
+For a bidirectional route, test both entrances after a state change and after a save reload. Add the cases where the region was unloaded when the change occurred. If the route can close again, test a player on the route at the transition.
+
+An automated reachability check is worthwhile because changes to one world condition can affect several routes. Nicholas Routhier's 2018 GDC presentation on *Assassin's Creed Origins* discusses using recurring automated checks and reports for world data validation. Use automation to catch data regressions, not to claim that the traversal feels good.
+
+When you run the human playtest, keep the original task wording and record the path, time, missed cues and recovery attempts. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] and [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

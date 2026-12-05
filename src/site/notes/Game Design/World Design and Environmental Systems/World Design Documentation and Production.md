@@ -29,4 +29,25 @@ Engineers and technical designers can provide validation and visualization tools
 
 Joel Burgess's *How We Used Iterative Level Design to Ship Skyrim and Fallout 3* (GDC, 2014) is further reading on iterative production at world scale.
 
+## Make a route contract the team can actually maintain
+
+For Tidebreak Basin, give the lower connection a stable identifier, such as Route_Mill_Gatehouse. Use that identifier in design tools and tests rather than treating the display name as its identity.
+
+| Field | Example |
+|---|---|
+| Identifier | Route_Mill_Gatehouse |
+| Endpoints | Mill and Gatehouse |
+| Direction | Both ways |
+| Baseline travel cost | 2 abstract units |
+| Access condition | Pump active |
+| Design owner | World design |
+| Dependencies | Pump state, geometry, gate cue, navigation |
+| Required validation | Both approaches before and after activation |
+
+When a level designer changes the geometry, the route's physical travel time may change while the abstract model still uses cost 2. Record which cost each representation describes. Don't silently replace a tuning model with measured seconds.
+
+When the pump rule changes, the route contract gives quest, AI and environment teams a place to identify affected content. The designer defines the intended rule, engineering owns reliable implementation, and QA helps verify the actual cases. Production needs to know the resulting dependencies before committing the schedule.
+
+Test the workflow on one working region before expanding it. Joel Burgess's GDC 2014 presentation on iterative level design for Skyrim and Fallout 3 provides useful production context. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

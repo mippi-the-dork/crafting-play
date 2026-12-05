@@ -41,4 +41,24 @@ Start with the [[Game Design/World Design and Environmental Systems/World Design
 
 Shared routes can create opportunities to meet without making interaction compulsory. See [[Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology\|Social Spaces and Encounter Topology]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]].
 
+## Compare a bridge connection with a loop
+
+A dock connects to a square, which connects separately to a mill and a ridge. In this model, each line is bidirectional.
+
+```mermaid
+flowchart TD
+    A["Dock"] --- B["Square"]
+    B --- C["Mill"]
+    B --- D["Ridge"]
+    C ---|"Optional bridge"| D
+```
+
+Without the optional bridge, removing the square disconnects the dock, mill and ridge from one another. Adding the mill-to-ridge connection gives those two locations an alternate route, but the dock still depends on the square. The bridge doesn't eliminate every bottleneck.
+
+In graph terminology, an articulation point is a node whose removal increases the number of connected components in an undirected graph. A bridge edge is an edge with the same property when removed. Don't confuse the graph term with a physical bridge. The optional physical bridge in this example is not a bridge edge when all connections shown are usable.
+
+You can use this to locate places where changing one condition might isolate several destinations. Test individual edge closures separately, then combinations that the game actually permits. A connection that's one-way or conditionally available needs a directed or state-dependent model.
+
+See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

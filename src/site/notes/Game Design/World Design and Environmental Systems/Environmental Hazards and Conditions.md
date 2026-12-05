@@ -27,4 +27,21 @@ Decide which agents are affected by the same rules. If NPCs can walk through a h
 
 Test overlapping hazards. A slippery surface and strong wind may be manageable separately but create impossible control demands together. Recovery and alternatives need to remain valid under the conditions the game can actually generate.
 
+## Specify a hazard players can plan around
+
+In Tidebreak Basin, imagine that a low industrial walkway becomes impassable when the water rises. The high path remains usable. Treat this as a route state rather than an arbitrary volume that immediately kills the player.
+
+| Phase | Readable cue | Gameplay rule |
+|---|---|---|
+| Dry | Exposed walkway and dry gauge | Enter and cross normally. |
+| Rising | Audible warning and water approaching the walkway | Crossing still allowed under the stated timing rule. |
+| Flooded | Visible water over the walkway, closed entry | No new crossing. |
+| Draining | Water receding, entry still closed | Wait until the route is confirmed usable. |
+
+For this example, an in-progress crossing is allowed to finish even if the entry closes. That is an explicit gameplay rule, not a simulation of water. If the game instead pushes the player off the walkway, specify safe recovery positions, the cost of failure and how the player anticipates it.
+
+Test each phase from both ends. Can the player see the gauge from the actual decision point, and can they find the high route after turning away? A warning at the destination is too late if the intended decision is made at the entrance.
+
+Use [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Time Weather and Environmental Cycles]] for timing rules and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] to match effects, audio and access.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

@@ -26,4 +26,22 @@ If the player travels at twice the expected speed, they'll see less of the appro
 
 A world-level director can manage pressure, but avoid making every quiet moment a trigger to spawn another encounter. Protect recovery intervals and authored scenes. See [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]] for related design work.
 
+## Test the journey at different movement speeds
+
+A path has a 100-meter approach before a player reaches the place where an encounter begins. The route is flat and movement speed is assumed to remain constant.
+
+| Movement speed | Time to encounter |
+|---:|---:|
+| 2 m/s | 50 s |
+| 5 m/s | 20 s |
+| 10 m/s | 10 s |
+
+If the approach contains a 15-second radio message, the fastest player can reach the encounter before the message finishes. The slower player may have 35 seconds with no further activity after the message.
+
+Decide which part needs to be tied to travel distance, which needs to be tied to time and which can continue during the next activity. If the message contains essential information, protect access to it without unnecessarily blocking the player's movement.
+
+Map a route as a series of opportunities to notice, decide, recover and act. Use distance to place the opportunities, then actual play traces to judge how long they last. The same route can feel different on the return trip once the player understands it.
+
+See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]] and [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI Directors and Encounter Pacing]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

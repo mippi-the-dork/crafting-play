@@ -40,6 +40,23 @@ The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and 
 
 Try [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] to test a small world graph before building geometry.
 
+## Build a small region before building a world
+
+Use Tidebreak Basin as a study project, not a required template for every game. Start with six locations and a route table. Decide what the player can do there, which states change access and what they're supposed to understand at each junction.
+
+| Work to do | Relevant chapter |
+|---|---|
+| Establish the playable purpose of the region | [[Game Design/World Design and Environmental Systems/World Design Fundamentals\|World Design Fundamentals]] |
+| Draw and test connections | [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] |
+| Define access and recovery conditions | [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] |
+| Communicate direction and route state | [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] |
+| Share environmental changes between systems | [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] |
+| Test the rules, geometry and player understanding | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] |
+
+Complete the baseline [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] before trying the repeating flood variant. Once the paper model works, build the routes at actual character scale. Use a rough camera, movement and collision setup so you can test views, crossings and return trips. Save detail work for after you understand how the locations relate.
+
+Expand the world only when the small region demonstrates the experience and production workflow you're after. This doesn't mean every region needs identical activities. You're learning which pieces are reusable and which require their own authored work.
+
 ## Further reading
 
 - Nels Anderson and Jake Rodkin, *Designing for Exploration and Choice in Firewatch* (GDC, 2015).

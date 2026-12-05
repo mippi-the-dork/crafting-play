@@ -28,6 +28,30 @@ If a save records the pump as active, restoring it should restore the applicable
 
 Test save and load immediately before and after a change. Return to old regions from several entrances. Investigate interrupted transitions, incompatible old saves and objects that are absent because their region is unloaded. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming and simulation boundaries]] and [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Workshop Access]] for a smaller persistence example.
 
+## Restore the world from facts, not its appearance
+
+A player activates the mill pump in Tidebreak Basin, saves, reloads and returns through the gatehouse. The four visible changes don't need four independently saved Boolean values.
+
+```mermaid
+flowchart TD
+    A["Load pump state"] --> B["Resolve route access"]
+    B --> C["Update water and gate cues"]
+    C --> D["Update navigation and objectives"]
+    D --> E["Allow normal interaction"]
+```
+
+This is a dependency sketch. The implementation may perform independent updates in parallel, provided the resulting world is ready before normal play resumes.
+
+| Saved fact | Derived behavior when true |
+|---|---|
+| Pump active | Lower tunnel and beacon access available. |
+| Bridge repaired | Mill-to-ridge connection available. |
+| Beacon lit | Objective recorded as lit, effect restored. |
+
+The route table is still authoritative. If a message arrives twice, applying an already-restored fact should not grant the player another reward. The term for an operation that can be repeated without changing its result after the first application is idempotent.
+
+Test a save made just before activation and one made just after it. Restore each with the gatehouse unloaded and enter from the ridge. The gate, objective and navigation results must agree. Work with engineering to define a valid recovery if a save is interrupted during the transition. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore rules]] for defining where persistent facts live and how they recover.

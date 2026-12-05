@@ -24,4 +24,21 @@ If players are meant to master a route and find shortcuts, a compact interconnec
 
 Account for content and testing costs. A highly open region must accommodate arrivals from different directions and at different stages. An authored sequence can assume more about what the player has already learned. Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|scoping]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|world progression]] to decide what variation your game can actually support.
 
+## Compare structures using the same amount of content
+
+Say you have a dock, a mill, a ridge and a beacon. You want players to understand the industrial basin and restore its signal.
+
+| Layout | Connection idea | Likely design pressure |
+|---|---|---|
+| Linear | Dock to mill to ridge to beacon | Easy teaching order, limited return choice. |
+| Hub and spokes | Dock connects to three destinations | Familiar origin, repeated trip through hub. |
+| Interconnected | Dock and square, multiple conditional routes | Meaningful shortcuts, more access-state tests. |
+| Open | Several approaches to the objectives | Flexible order, a greater need to support alternate arrivals. |
+
+Keep the same four locations and compare sketches before building. A hub doesn't need a loading screen. An open region can still contain a carefully sequenced activity once the player enters it.
+
+For a production estimate, list the entrances that can reach each required activity and the progression states the activity must support. That will reveal where you need alternate cues, quest logic or encounter setup. It isn't a promise that effort scales exactly with the number of combinations.
+
+Philippe Bergeron's GDC 2016 presentation *360 Approach for Open World Mission Design* is relevant further reading. Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] to choose a layout that fits how the game is meant to play.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

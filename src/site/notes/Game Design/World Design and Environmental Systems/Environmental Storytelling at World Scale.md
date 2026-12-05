@@ -34,4 +34,20 @@ Decide which facts are authored and which are live state. If the player restores
 Test arriving at the mill before the village and visiting them in the opposite order. If understanding the story depends on a particular order, design that dependency deliberately. See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] and [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]].
 
 
+## Build a story that works in several discovery orders
+
+An abandoned ferry route in a basin has three clues. The player can approach any of them first.
+
+| Place | Evidence | What it establishes |
+|---|---|---|
+| Dock | Ferry moored out of service, departure board changed | The connection is disrupted. |
+| Mill | Broken pump and a dated maintenance notice | A fault explains the rising water. |
+| Ridge | View of the flooded crossing below | The geographic relationship between the fault and the route. |
+
+The essential fact is that the lower route is currently blocked. Communicate that fact at the route itself regardless of clue order. The optional story is why the disruption happened and how the industrial town responded.
+
+After the player restores the pump, change the water reading and access cue. The original maintenance notice can remain because it's historical evidence. Don't erase the past simply because the present changed.
+
+During playtesting, ask players what happened after seeing just the dock, then again after discovering the mill. You're checking whether clues build understanding rather than requiring a particular sequence. Narrative can author the notice, environment art can make the damaged equipment recognizable, and design owns the access change and how it is communicated in play. See [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration Loops and Discovery]] and [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative Agency and Meaningful Choices]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
