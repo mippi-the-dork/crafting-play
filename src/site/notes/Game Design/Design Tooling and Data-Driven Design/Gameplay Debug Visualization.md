@@ -23,4 +23,18 @@ Add filtering, selection and pause or capture controls for crowded scenes. Don't
 
 See [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|gameplay debugging]], [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI debugging]] and [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]] for the mathematics behind some of the spatial displays.
 
+## Compare prediction with recorded behavior
+
+For a jump preview, draw the modeled trajectory and the actual recorded character position as two distinguishable traces. Label each trace with its source and time. If collision stops the character early, mark the collision event instead of silently shortening the prediction to match.
+
+| Overlay | Source |
+|---|---|
+| Predicted arc | Launch values, gravity and reference model assumptions. |
+| Actual positions | Recorded simulation samples. |
+| Collision marker | Actual resolved collision event. |
+| Current character capsule | Collision shape used for the check. |
+
+Disable debug painting temporarily if it obscures the original problem or affects performance. A tool may show accurate geometry but still mislead if it mixes timestamps. See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump trajectories]] and [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] for the idealized motion model.
+
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

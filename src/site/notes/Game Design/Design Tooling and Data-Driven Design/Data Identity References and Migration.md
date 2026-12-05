@@ -22,4 +22,20 @@ Distinguish an optional missing target from an invalid required one. The optiona
 
 Plan migration with engineering and QA. Test an older data file, a renamed display name, a deleted record and a duplicate ID. Don't change shipped save data without an agreed recovery policy. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save state]] and [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|versioned imports]] when these changes extend beyond the editor.
 
+## Test renames separately from replacements
+
+A rename changes a label. A replacement changes the target identity. A migration may change stored fields or redirect old identities under an explicit rule.
+
+```mermaid
+flowchart TD
+    A["Quest reference: brass_key"] --> B["Definition ID: brass_key"]
+    B --> C["Display name: Old Key"]
+    B --> D["New display name: Brass Key"]
+```
+
+The two display names are successive versions, not simultaneous item definitions. The quest keeps referring to the same record. If the old key is removed and a new item created, that is a different operation. Preserve the previous ID as a compatible alias only when the new meaning really is equivalent.
+
+Write a migration fixture with a saved reference to the old definition. Load it after a rename and after a replacement. Check the resulting item and the rest of the save. Don't treat a successful file load as proof that the referenced content still means the same thing.
+
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

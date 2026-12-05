@@ -57,3 +57,5 @@ Plan the work between geometry, movement, encounter systems and art with [[Game 
 The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|camera, movement and traversal study path]] treats player movement and the view as shared requirements for level design.
 
 The [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] study path builds from individual levels to routes, regions and persistent changes. [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] covers the agents that inhabit them.
+
+The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] establishes actions and movement metrics before building a level. [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] combines routing, interaction and resource state.

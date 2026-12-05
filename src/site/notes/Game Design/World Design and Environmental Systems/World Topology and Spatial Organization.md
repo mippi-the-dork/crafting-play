@@ -21,6 +21,16 @@ Topology describes connectivity rather than exact geometry. A graph is a set of 
 
 Draw the connections and label their conditions, direction and expected costs. A route might take two minutes when dry and be unavailable when flooded. Distinguish travel time from risk, resource cost or difficulty. If you combine them into one cost score, explain what that score represents.
 
+A route graph models connections, not geometry. The optional route provides an alternate way back after a shortcut opens.
+
+```mermaid
+flowchart TD
+    A["Start"] --- B["Fork"]
+    B --- C["Main objective"]
+    B --- D["Optional room"]
+    D ---|"Shortcut opened"| C
+```
+
 ## Look for consequences
 
 A bottleneck connects otherwise separate parts of the graph. It can focus an encounter or establish a gate, but if it becomes unavailable the player might lose access to everything beyond it. A loop gives players another way around and may create a useful return route. A dead end can reward curiosity, act as a landmark or create a trap. None is inherently good or bad.

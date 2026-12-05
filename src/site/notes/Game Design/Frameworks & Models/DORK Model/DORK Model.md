@@ -21,6 +21,22 @@ If you want to examine a specific information or feedback problem, the [[Game De
 
 [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|The 3Cs]] applies player expectations to the relationship between motion, view and input interpretation.
 
+Use DORK as four related lenses when examining one design decision. These are not sequential production phases or a score.
+
+```mermaid
+flowchart TD
+    O["A design problem"]
+    O --> D["Deliberate Design: intent"]
+    O --> I["Organic Integration: relationships"]
+    O --> R["Reliable Consistency: expectations"]
+    O --> K["Kairos Moments: timing"]
+    D --> T["Prototype and observe"]
+    I --> T
+    R --> T
+    K --> T
+    T -.->|"Revise the decision"| O
+```
+
 ## 1. **Deliberate Design:**
 
 Every feature needs a reason to exist. A player should be able to understand the possibilities the game offers, act with intent and recognize the response. That does not mean every game needs familiar controls or predictable outcomes. It means unfamiliar rules need a way for players to learn them.

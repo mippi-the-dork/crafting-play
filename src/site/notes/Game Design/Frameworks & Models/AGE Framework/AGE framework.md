@@ -22,6 +22,15 @@ Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to anal
 
 Dillon also develops a formal grammar for describing these relationships in the 2014 paper. You don't need to use that notation for everyday feature design. A small trace like the table above is often enough to start a discussion.
 
+This diagram follows the layer and link distinctions in Dillon's model. It describes relationships, not guaranteed emotional outcomes.
+
+```mermaid
+flowchart TD
+    A["Actions"] -->|"Rules"| G["Gameplay"]
+    G -->|"Goals"| E["Experience"]
+    E -.->|"Informs future choices"| A
+```
+
 ## Core Analytical Functions
 
 Use the framework to analyze an existing game or design a new feature. For analysis, start with the available actions and ask what they allow the player to do. For feature design, you can start with an experience goal and work backward to the activities and actions that might support it.

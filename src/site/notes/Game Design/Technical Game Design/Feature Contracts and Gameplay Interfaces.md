@@ -27,3 +27,18 @@ Separate what the player attempted from what the authoritative system actually d
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] for rule definitions, [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] for communication timing and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] when more than one machine can observe the interaction.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+For the pickup example, the inventory owns the accepted quantity. The world object consumes only what the inventory actually accepted.
+
+```mermaid
+sequenceDiagram
+    participant P as Pickup
+    participant I as Inventory
+    P->>I: Request item and quantity
+    I->>I: Validate and resolve capacity
+    I-->>P: Accepted quantity and reason
+    P->>P: Remove accepted quantity only
+```
+
+Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] when other systems must react to the confirmed transaction.
+

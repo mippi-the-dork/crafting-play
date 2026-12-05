@@ -55,3 +55,5 @@ Use [[Game Design/Game Design Production and Collaboration/Design Reviews and Fe
 [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World design validation]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] provide discipline-specific examples of model checks and player investigation.
 
 [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Regression checks]] establish whether a rule meets specified expectations. Use actual player observation to evaluate whether the rule works for the intended experience.
+
+The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing exercise]] gives you a small prototype with separate rule checks and player observation tasks.

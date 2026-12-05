@@ -33,6 +33,17 @@ Resolved and Abandoned are terminal in this example. A quest can support restart
 
 Separate the state from evidence flags. Two independent flags can produce four evidence combinations without needing four different versions of the Active state. If an optional flag doesn't affect anything, consider whether it's useful to track.
 
+This is the quest status graph from Last Transmission. Evidence and consultation flags can change while the quest stays Active. The state table above remains authoritative.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Offered
+    Offered --> Offered: Decline
+    Offered --> Active: Accept
+    Active --> Resolved: Resolve
+    Active --> Abandoned: Abandon
+```
+
 ## Define conditions and effects
 
 A dependency is a condition that another action or event relies on. If the transmitter requires a cell, the transmission cannot succeed without one. If dialogue is meant to respond to prior evidence, it needs access to the relevant fact. The same state discipline applies to [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy transactions]] with resource and ownership conditions.

@@ -20,4 +20,22 @@ Content changes can invalidate references. Use stable IDs instead of display nam
 
 Test saves before, during and after the transition. Include old versions, missing referenced content, load into the wrong location, interrupted operations and repeated loads. Work with QA and engineering on failure recovery and backups. [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world persistence]] covers the world side and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and migration]] covers the authoring side.
 
+## Walk through a claimed reward
+
+The player earns a unique reward. A save is taken before the grant. Another is taken after the grant. Decide which facts distinguish those cases and how recovery avoids a second grant.
+
+```mermaid
+flowchart TD
+    A["Reward request"] --> B{"Already claimed?"}
+    B -->|"Yes"| C["No new grant"]
+    B -->|"No"| D["Commit grant and claim consistently"]
+    D --> E["Restore committed state on load"]
+    E --> B
+```
+
+This is a conceptual contract, not a storage algorithm. In a real game, engineering needs to handle interruptions and define whether claim and inventory changes are atomic or recoverable by another mechanism. Test save and restore before the request, after success and after an interruption if one is possible.
+
+Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] for request identity and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|migration]] to handle renamed or removed rewards.
+
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

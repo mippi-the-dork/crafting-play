@@ -32,6 +32,18 @@ Invalid commands make no change and still allow the tick to pass. After the comm
 | 4 | Start (rejected, busy) | 0, 0, true |
 | 5 | Recharge (rejected, unlocked) | 0, 0, true |
 
+The lock's end-of-tick states are summarized here. Ready and Charging also depend on the charge value. The transition table, including rejected commands, is the full rule set.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Ready
+    Ready --> Charging: Valid Start
+    Ready --> Ready: Recharge or no change
+    Charging --> Ready: Cancel, no refund
+    Charging --> Unlocked: Countdown completes
+    Unlocked --> Unlocked: Any command
+```
+
 ## Test boundaries
 
 Enumerate every reachable state and all four commands. Check charge bounds, countdown bounds, permanence and that completion can only occur through the countdown. A second Start while busy cannot spend another charge. Verify that from every nonterminal state there is some sequence that unlocks the door. Save and restore all three fields at the end of a tick and check that the next command produces the same result.

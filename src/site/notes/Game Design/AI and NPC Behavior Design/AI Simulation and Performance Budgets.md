@@ -25,4 +25,18 @@ An agent that stops simulating while holding a shared reservation can leave anot
 
 Test high population, rapid travel, changes in simulation detail and load restoration. Compare the player's experience, not just frame time. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|debugging]].
 
+## Define a transition between simulation tiers
+
+A distant guard may advance through a schedule without running the same perception and movement queries as a nearby guard. When the player arrives, agree on where the guard should appear, which facts are preserved and what happens if the expected route is blocked.
+
+| Rule | Example expectation |
+|---|---|
+| Persistent facts | A disabled guard stays disabled. |
+| Time-dependent facts | A scheduled shift advances according to the defined world clock. |
+| Transient facts | A recent sound expires under a documented timing rule. |
+| Physical placement | Restore at a legal position, not inside a locked door. |
+
+Don't assume that two simulation tiers are equivalent merely because the NPC ends up in the same location. Lost information or a skipped interaction can change a quest. Make a test that moves the player across the transition threshold twice while a guard is carrying a relevant object. Compare the resulting state with a run that stays nearby. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state lifecycles]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|persistence]] to decide which differences are intentional.
+
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

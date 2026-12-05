@@ -22,4 +22,23 @@ Show advanced options where they help. Hiding everything behind a basic mode can
 
 Apply [[Game Design/Game UX UI and Accessibility Design/Game UX Fundamentals\|UX fundamentals]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to the editor itself. Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]] before redesigning established workflows.
 
+## Walk through bulk editing before shipping a tool
+
+Imagine selecting five spawn points. Three use a default enemy definition, two use individual overrides. A bulk operation that changes enemy health should tell the author whether it edits the shared definition, replaces all five overrides or creates five new overrides.
+
+```mermaid
+flowchart TD
+    A["Select several objects"] --> B["Show shared and mixed values"]
+    B --> C["Choose field and edit scope"]
+    C --> D["Preview affected objects"]
+    D --> E{"Apply?"}
+    E -->|"Yes"| F["Commit and permit undo"]
+    E -->|"Cancel"| G["Leave data unchanged"]
+```
+
+Keep the selection stable across the operation if possible. Show which fields were modified and don't quietly reset unrelated overrides. A preview that displays new values but doesn't explain their scope can be worse than no preview at all.
+
+Run a usability test with existing content, not a fresh demonstration asset. Ask an author to change one shared setting, preserve two overrides and undo the edit. Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|data identity]] to define what the tool must retain.
+
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

@@ -22,6 +22,19 @@ Each explanation predicts different behavior. The purpose of the next test is to
 
 Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|system dependencies]] to trace which other rules can contribute to the symptom. Use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] if the problem only occurs in particular geometry.
 
+This diagnostic loop starts with a recorded player behavior. It doesn't jump straight to changing a value.
+
+```mermaid
+flowchart TD
+    S["Observed symptom"] --> H["List plausible causes"]
+    H --> E["Choose evidence to collect"]
+    E --> T["Run a focused test"]
+    T --> Q{"Hypothesis supported?"}
+    Q -->|"No or unclear"| H
+    Q -->|"Yes"| C["Try one targeted change"]
+    C --> R["Retest"]
+```
+
 ## Avoid the obvious fix trap
 
 If players miss a jump, increasing jump range might improve completion. But if the problem was that the landing looked unreachable, the change doesn't address the communication issue. It may also allow unintended shortcuts elsewhere.

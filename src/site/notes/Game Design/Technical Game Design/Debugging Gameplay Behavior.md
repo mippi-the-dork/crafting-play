@@ -22,4 +22,22 @@ A debugger lets you inspect live state and step through code or scripts. A log r
 
 If the fault lies in another discipline's implementation, supply a reproducible case and evidence instead of making a workaround in your own system. Avoid logging private player data unnecessarily and avoid heavy diagnostics in normal gameplay. See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI debugging]], [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression checks]].
 
+## Capture the first difference
+
+The expected sequence is input accepted, stamina spent, dodge started, motion resolved. A failing trace shows input accepted, stamina rejected, action never started. At this point there's no value in changing the animation or distance.
+
+```mermaid
+flowchart TD
+    A["Reproduce with known setup"] --> B["Trace request and state"]
+    B --> C["Find first unexpected result"]
+    C --> D["Isolate the responsible rule"]
+    D --> E["Change or report the issue"]
+    E --> F["Rerun original and boundary cases"]
+```
+
+If the stamina value is wrong, trace its owner and the transaction that changed it. Don't bypass the eligibility test just to make dodge work. That could create unlimited dodges or allow motion during another action.
+
+Document the exact input sequence, build, starting state and expected result. Include the relevant trace, not hours of unrelated logs. Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] to retain a small version of the failing case after the fix.
+
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

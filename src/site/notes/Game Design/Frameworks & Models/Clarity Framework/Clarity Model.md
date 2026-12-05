@@ -14,6 +14,19 @@ If you're new to the model, start with its origin and five foundational principl
 
 The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|their shared production contract]] are useful examples of consistent primitives, readable behavior and team-wide change management beyond UI.
 
+A simplified gameplay communication loop for the Clarity Model. The system must communicate enough information for the player to interpret and act. That doesn't mean revealing every hidden state.
+
+```mermaid
+flowchart TD
+    S["Gameplay state"] --> C["Cues: world, sound, UI"]
+    C --> P["Player interpretation"]
+    P --> A["Player action"]
+    A --> R["Rules resolve the action"]
+    R --> S
+```
+
+Test the interpretation rather than assuming a cue is readable. That applies to world interactions as well as menus.
+
 ## Where the Clarity Model Comes From
 
 The inspiration comes from the Clarity Design System, originally developed at VMware for complex enterprise software. It brings design guidance and reusable implementation together so developers can solve recurring interaction problems consistently. Its documentation also emphasizes inclusion, research, collaboration and improvement as product needs change.

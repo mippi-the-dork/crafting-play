@@ -68,3 +68,5 @@ When designing spatial actions, start with [[Game Design/Camera Movement and Tra
 [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Systemic environmental interactions]] takes shared rules into the wider world, while [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game AI]] addresses the agents that act within those rules.
 
 Use [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] to turn rule specifications into reliable behavior. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]] covers the arithmetic, geometry and probability used when describing and tuning these rules.
+
+The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise connects a simple resource and interaction rule to world navigation, UX and playtesting.

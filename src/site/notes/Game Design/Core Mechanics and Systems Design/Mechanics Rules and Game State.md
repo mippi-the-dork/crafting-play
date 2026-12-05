@@ -56,6 +56,17 @@ Other events remain to be specified. What happens if power returns while the gat
 
 Don't confuse visual state with authoritative game state. If a gate appears open while its collision still blocks movement, the player receives two conflicting messages. That may be a bug or a deliberately designed illusion, but it needs to be intentional. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] describes the distinction between simulated reality, presentation and the player's mental model.
 
+A generic action-resolution pattern. Distinguish a rejected request from a committed state change.
+
+```mermaid
+flowchart TD
+    A["Receive action request"] --> B{"Conditions met?"}
+    B -->|"No"| C["Reject and communicate reason"]
+    B -->|"Yes"| D["Resolve effect"]
+    D --> E["Commit state change"]
+    E --> F["Communicate result"]
+```
+
 ## Constraints, continuous values and invariants
 
 Not all mechanics have a small list of states. A character's velocity may vary continuously. Health may be represented by a whole number or a fractional value. Decide what units matter and how often the rule is evaluated.

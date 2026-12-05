@@ -22,6 +22,19 @@ Start with the action the player needs soon. Give them a situation where they ca
 
 Don't assume that completing the tutorial means understanding the mechanic. A player might follow a prompt without knowing why it worked. Test whether they can make the same decision in a new situation without the prompt.
 
+A teaching sequence creates a low-risk place to practice before asking the player to apply the rule under pressure.
+
+```mermaid
+flowchart TD
+    A["Introduce a need"] --> B["Show an available action"]
+    B --> C["Let player try in safety"]
+    C --> D["Communicate outcome"]
+    D --> E["Apply in a new situation"]
+    E --> F{"Understood?"}
+    F -->|"Not yet"| C
+    F -->|"Yes"| G["Combine with another rule"]
+```
+
 ## Support different starting points
 
 Experienced players may want to bypass a basic lesson. New players may need more time, another example or an explanation of conventions the team considers obvious. Design the tutorial so that a skip doesn't silently omit a requirement needed to progress. Make controls, help and accessibility settings available before they are needed.

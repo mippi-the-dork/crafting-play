@@ -25,3 +25,15 @@ Write down what happens when the owner no longer exists. For example, a target r
 [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|game state]] explains the design layer. [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save boundaries]] extend the idea across loading and sessions.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+One owner changes the authoritative fact. Other systems can request changes and consume results without independently rewriting the same state.
+
+```mermaid
+flowchart TD
+    Q["Input or world request"] --> O["State owner"]
+    O --> S["Committed gameplay state"]
+    S --> F["Feedback"]
+    S --> P["Persistence when required"]
+    S --> A["Other gameplay observers"]
+```
+

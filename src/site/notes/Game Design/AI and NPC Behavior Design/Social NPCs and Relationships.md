@@ -25,4 +25,13 @@ Use different levels of behavior detail depending on role. A major companion may
 
 Work with narrative on motivations and dialogue. See [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|character goals]], [[Game Design/Narrative and Quest Design/Dialogue Design\|dialogue design]], [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]].
 
+## Test what the relationship actually changes
+
+A town NPC starts friendly toward the player. If the player steals food, one relationship value decreases. That doesn't tell us whether the NPC refuses a trade, warns a guard or simply speaks differently.
+
+Define the behavior thresholds and how they recover. If trust can move in both directions, a value near the threshold might repeatedly switch dialogue or behavior. One option is to enter distrust below 30 and leave it above 40. This is hysteresis, using separate boundaries to avoid rapid switching. The numbers are examples, not recommended values.
+
+Make the relevant relationship cues observable without exposing every hidden value. Test theft, an attempted repair of the relationship and returning after a long absence. Use [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|NPC knowledge]] to decide whether the NPC witnessed the act. Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] to decide what the resulting choices communicate.
+
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

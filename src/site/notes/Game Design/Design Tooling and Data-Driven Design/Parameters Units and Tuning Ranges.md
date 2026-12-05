@@ -23,4 +23,20 @@ Test zero, negative, minimum, maximum, just outside the allowed bounds and non-f
 
 See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]] for an example of deriving useful parameters, [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] for conversion, and [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|procedural authoring controls]] for parameter dependencies.
 
+## Test the limits of derived parameters
+
+A jump is specified by height h and time to apex t. Under constant acceleration, gravity magnitude is 2h / t² and initial upward speed is 2h / t. With h = 1 meter and t = 0.5 seconds, gravity magnitude is 8 m/s² and launch speed is 4 m/s.
+
+If t approaches zero at the same height, both values grow. A tool might accept a tiny positive number but produce motion that can't be handled well by the simulation. Separate mathematical validity from a useful authoring range.
+
+| Input | Example policy |
+|---|---|
+| Negative height | Reject for an upward jump target. |
+| Zero apex time | Reject under this model. |
+| Very small positive time | Warn or reject based on measured implementation limits. |
+| Valid height and time | Calculate and display derived values. |
+
+Check the preview against the actual movement system before relying on it. The equations assume constant vertical acceleration, no collision and compatible units. See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|simulation boundaries]].
+
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

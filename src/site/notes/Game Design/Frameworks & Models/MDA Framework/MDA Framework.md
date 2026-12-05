@@ -18,6 +18,16 @@ A designer can start with mechanics and reason toward the resulting experience. 
 
 Sections 1 to 3 cover the original three-part framework. Sections 4 onward retain Crafting Play's practical applications and extensions. They aren't extra components of the published MDA model.
 
+A simplified reading of MDA. The designer can modify mechanics, but the player's experience emerges through dynamics. A player may notice the experience first and infer the rules through play.
+
+```mermaid
+flowchart TD
+    M["Mechanics: rules and components"] --> D["Dynamics: behavior in play"]
+    D --> A["Aesthetics: experienced qualities"]
+    A -.->|"Player perspective"| D
+    D -.->|"Infer the rules"| M
+```
+
 ## 1. Mechanics:
 
 Start with the rules, not the intended feeling.

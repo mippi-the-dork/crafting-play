@@ -23,6 +23,16 @@ A rough combat prototype might need a decision about attack commitment. Reviewin
 
 A senior developer's opinion can help identify a risk, but their title doesn't replace evidence. A design review is also not a representative player study. Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] to investigate experience problems with the intended audience.
 
+An effective review separates the evidence from possible solutions. The decision has an owner and a test.
+
+```mermaid
+flowchart TD
+    A["Show current build and intent"] --> B["Record observations"]
+    B --> C["Identify design problem"]
+    C --> D["Compare possible changes"]
+    D --> E["Choose owner and next test"]
+```
+
 ## Leave with a decision
 
 Record which changes are agreed, which require investigation, and which recommendations were declined. For each action, identify an owner and a point at which the team will review the result.

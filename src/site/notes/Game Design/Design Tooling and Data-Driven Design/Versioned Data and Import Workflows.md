@@ -23,4 +23,19 @@ Keep version control on the authoritative data and the importer code. A generate
 
 See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and migration]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing changes]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]]. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|the tooling exercise]] gives a small example of an all-or-nothing import.
 
+## Make the source of truth explicit
+
+Two designers edit equipment data. One adds a new item to the spreadsheet. The other changes a cost in the editor. An import based on an old export might overwrite that cost.
+
+| Choice | Consequence |
+|---|---|
+| Spreadsheet authoritative | Editor edits need to be blocked or exported into the same tracked source before import. |
+| Editor authoritative | Spreadsheet imports are deliberate changes with a preview and conflict checks. |
+| Both can edit | Define a base version, a conflict resolution procedure and ownership of the merged result. |
+
+For a batch that fails validation, check more than the visible table. References, generated assets and cached preview data must remain consistent with the accepted version. If the implementation cannot roll back all of those effects, narrow the promised transaction scope and handle the remaining failures explicitly.
+
+[[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] is a small test of a full-replacement import. Expand it with two versions of the same record to practice conflict handling.
+
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

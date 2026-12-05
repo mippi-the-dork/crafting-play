@@ -32,6 +32,21 @@ Selector
 
 Each sequence must define what happens if the condition changes while an action is running. Retreat might interrupt patrol but should release its reserved destination when canceled.
 
+The example tree prioritizes retreat, then attack, then patrol. Each sequence has its own conditions. Read the tree along with the implementation's execution semantics.
+
+```mermaid
+flowchart TD
+    S["Selector"] --> R["1. Retreat sequence"]
+    S --> A["2. Attack sequence"]
+    S --> P["3. Patrol"]
+    R --> RC["Threatened"]
+    R --> RP["Retreat possible"]
+    R --> RA["Retreat"]
+    A --> AV["Player visible"]
+    A --> AP["Attack available"]
+    A --> AA["Attack"]
+```
+
 ## Build reusable behaviors
 
 A move action can accept a target and travel constraints. A search behavior can accept a remembered location. Shared tasks reduce duplication, but don't hide meaningful differences behind poorly named configuration values.

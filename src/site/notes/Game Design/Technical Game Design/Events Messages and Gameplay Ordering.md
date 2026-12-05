@@ -25,3 +25,19 @@ Avoid a giant chain of events whose only documentation is a collection of arrows
 Use [[Game Design/Combat Design/Damage Health and Survivability\|damage rules]] for the actual combat model, [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for committed changes and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debugging]] when the observed order differs from the expected order.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+The attack request and the confirmed result are separate messages. The health owner commits the change before presentation reacts.
+
+```mermaid
+sequenceDiagram
+    participant A as Attacker
+    participant R as Resolver
+    participant H as Health owner
+    participant F as Feedback
+    A->>R: Attack request
+    R->>R: Validate and calculate result
+    R->>H: Commit damage and death state
+    H-->>R: Confirmed result
+    R-->>F: Announce committed result
+```
+

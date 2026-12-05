@@ -20,6 +20,16 @@ A source, sometimes called a faucet, creates a resource inside the boundary you'
 
 If the vendor has an actual stock of money that is included in the model, the vendor payment is a transfer instead. Write down that assumption before drawing conclusions.
 
+A resource balance changes when the game grants or spends it. Transfers between inventories aren't automatically sources or sinks for the whole economy.
+
+```mermaid
+flowchart TD
+    S["Source: mission reward"] --> B["Player balance"]
+    B --> K["Sink: consumed repair cost"]
+    B --> O["Transfer to another player"]
+    O --> P["Other player balance"]
+```
+
 ## Use a ledger
 
 Start with 100 total gold across all players. A quest creates 40. A vendor removes 15, and a trade fee removes 2. The new shared total is 123.

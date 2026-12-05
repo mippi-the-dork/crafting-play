@@ -38,6 +38,18 @@ Observe fault
 
 This is a model of activity, not a required sequence of UI screens. It tells you where the player might stop thinking, where an effect needs to be communicated and where the loop can branch or end. A failure may send the player to an earlier activity or a different one. Don't rely on a successful run when mapping the loop.
 
+A simple task-level loop for a repair game. The reward is one consequence, not the whole loop.
+
+```mermaid
+flowchart TD
+    A["Choose a broken relay"] --> B["Inspect and diagnose"]
+    B --> C["Choose a repair action"]
+    C --> D["Observe the result"]
+    D -->|"Not fixed"| B
+    D -->|"Fixed"| E["Decide what to do next"]
+    E --> A
+```
+
 ## Separate loop from reward
 
 A reward is a result that a player values. An incentive is a reason to choose a particular action. Neither term means a loop.

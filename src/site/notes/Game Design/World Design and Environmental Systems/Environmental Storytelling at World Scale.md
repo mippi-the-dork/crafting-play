@@ -25,4 +25,13 @@ Repairing the pump might lower water, restore a service and change NPC dialogue.
 
 Work with narrative, environment art and audio. The designer establishes the playable relationships and state changes, while the other disciplines help communicate them through their craft. See [[Game Design/Level and Encounter Design/Environmental Storytelling\|environmental storytelling]], [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world persistence]].
 
+## Give a change more than one place to show up
+
+Imagine a reservoir losing water. A dock has a newly exposed stairway, a mill stops operating and a village has fewer boats carrying supplies. These details can create a connected story if the game establishes the relationship between them.
+
+Decide which facts are authored and which are live state. If the player restores the water supply, the dock access, mill animation and settlement dialogue may need different updates. A single environmental event can have several consequences at different times. Don't leave those consequences to separate scripts that disagree about whether the event happened.
+
+Test arriving at the mill before the village and visiting them in the opposite order. If understanding the story depends on a particular order, design that dependency deliberately. See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] and [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]].
+
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

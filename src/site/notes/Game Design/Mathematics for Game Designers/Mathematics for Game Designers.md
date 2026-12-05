@@ -59,3 +59,5 @@ Try one exercise while using each resource. Draw a vector from an enemy to its t
 - Glenn Fiedler, *Fix Your Timestep!*. An engineering-oriented explanation of simulation step sizes and why time handling affects behavior.
 
 A resource isn't a prerequisite to reading this handbook. If you're new to the subject, start with the example that solves your immediate design problem and come back to the more theoretical material as needed.
+
+The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] suggests when to use these calculations in a first project. The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise uses a small route graph and discrete resource model.

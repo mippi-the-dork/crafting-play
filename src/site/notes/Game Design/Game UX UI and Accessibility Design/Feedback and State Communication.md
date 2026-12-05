@@ -23,6 +23,17 @@ These states are examples, not an implementation template. Some interactions are
 
 Don't play the same success cue when a request is merely received and when the effect is confirmed. A networked game might show a local prediction before the authoritative result arrives. If the prediction is corrected, the player needs a readable result, not silent resource duplication or disappearance.
 
+An action can be eligible, rejected, in progress or resolved. Feedback should reflect the actual state of the request instead of assuming success.
+
+```mermaid
+flowchart TD
+    A["Request"] --> B{"Accepted?"}
+    B -->|"No"| R["Rejection feedback"]
+    B -->|"Yes"| P["In progress feedback"]
+    P -->|"Completed"| S["Confirmed result"]
+    P -->|"Interrupted"| C["Cancellation feedback"]
+```
+
 ## Make feedback match the consequence
 
 An empty weapon click tells the player the shot didn't happen, but it may need a visual or haptic equivalent. A resource spending animation can show which resource changed and by how much. A door's movement, sound and indicator can help the player understand which switch affected it.

@@ -30,3 +30,5 @@ Start with [[Game Design/Technical Game Design/Technical Game Design Fundamental
 [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration]] covers the broader planning and ownership questions. [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] establishes what the rules should do. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] addresses the people who author content using those rules, and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] helps make the behavior measurable.
 
 Technical designers aren't expected to take over the entire engineering department. Agree on ownership, support and review for shared systems. Refer to Epic Games' *Balancing Blueprint and C++* documentation for an engine-specific discussion of implementation boundaries.
+
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] to practice specifying one feature in the context of world navigation and player feedback.

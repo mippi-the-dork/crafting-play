@@ -18,6 +18,20 @@ The authoritative table starts with these records. IDs are case-sensitive nonemp
 
 An import is a full replacement, not a patch. Parse all candidate rows and reject the entire batch if any ID is repeated, a cost is invalid, a required target is missing or a cycle exists. Use exact ID matching. Treat a self-reference as a cycle. Empty tables are valid for this exercise. On success, replace the table. On failure, leave the previous accepted table unchanged.
 
+The importer validates a candidate table before replacing accepted data. In this exercise, failure leaves the complete prior table unchanged.
+
+```mermaid
+flowchart TD
+    A["Candidate table"] --> B{"Valid IDs and costs?"}
+    B -->|"Yes"| C{"References exist?"}
+    C -->|"Yes"| D{"No dependency cycle?"}
+    D -->|"Yes"| E["Replace accepted table"]
+    B -->|"No"| F["Reject entire batch"]
+    C -->|"No"| F
+    D -->|"No"| F
+    F --> G["Keep prior table"]
+```
+
 ## Cases to test
 
 Each case starts from the original table. Unspecified rows remain unchanged.

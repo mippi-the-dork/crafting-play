@@ -22,6 +22,17 @@ The fewest connections from A to D is two, via B or C. The cheapest route is A, 
 
 Breadth-first search visits nodes in order of their distance measured in edges, making it useful for reachability and shortest paths when edge costs are equal. Dijkstra's algorithm finds minimum cost routes with nonnegative edge weights. A* can use a heuristic, an estimate of remaining cost, to guide the search. Its optimality depends on details including the heuristic and how revisiting nodes is handled.
 
+The same weighted graph as the table. Going through B and C costs 5, even though it takes more edges than the two-edge routes.
+
+```mermaid
+flowchart TD
+    A["A"] ---|"2"| B["B"]
+    A ---|"5"| C["C"]
+    B ---|"1"| C
+    B ---|"7"| D["D"]
+    C ---|"2"| D
+```
+
 ## Represent the actual rules
 
 A locked door might require a key. Reaching a room while holding the key is a different state from reaching the same room without it. Add the relevant state to the graph if it changes what transitions are available. For prerequisite chains, directed cycles may mean the unlock requirements can never be satisfied.

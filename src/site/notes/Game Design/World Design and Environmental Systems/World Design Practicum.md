@@ -45,6 +45,19 @@ D --2-- S --2-- M
 
 After repair, M and R connect for cost 1. When the pump is active, M and G connect for cost 2 and G and B connect for cost 2. The table is authoritative.
 
+The complete route graph, including conditional connections. Edge labels are travel costs and access conditions. All open connections are two-way, and the table above is the authority.
+
+```mermaid
+flowchart TD
+    D["Dock"] ---|"2"| S["Square"]
+    S ---|"2"| M["Mill"]
+    S ---|"4"| R["Ridge"]
+    R ---|"2"| G["Gatehouse"]
+    M ---|"2, pump active"| G
+    G ---|"2, pump active"| B["Beacon"]
+    M ---|"1, bridge repaired"| R
+```
+
 ## 2. Define state changes
 
 Track the player's location and three Boolean facts: P (pump active), Q (bridge repaired), L (beacon lit). Initially location D, all facts false.

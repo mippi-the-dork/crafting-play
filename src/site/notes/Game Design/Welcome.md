@@ -8,6 +8,20 @@ Game design is the work of deciding what players can do, what happens when they 
 
 This handbook is for people learning the craft and developers who need to solve a problem in a game they're making. It's not a list of formulas that make games fun. The models give you ways to ask better questions. The examples help you see how those questions apply in practice, and the workbooks help you test your answers.
 
+If you want a more guided path, use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] and the [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]]. This is a suggested practice loop, not a reading order for the whole handbook.
+
+```mermaid
+flowchart TD
+    A["Pick a design problem"] --> B["Learn the relevant idea"]
+    B --> C["Make a small prototype"]
+    C --> D["Watch someone play"]
+    D --> E["Change one thing"]
+    E --> C
+    E --> F["Record what you learned"]
+```
+
+Try the [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise when you're ready to combine several disciplines.
+
 ## Start here if you're new to game design
 
 You don't need to learn every framework at once. Start with a game you know well, or a tiny prototype with one action you can repeat.

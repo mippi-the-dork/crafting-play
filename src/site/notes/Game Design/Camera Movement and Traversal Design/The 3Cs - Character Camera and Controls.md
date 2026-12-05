@@ -44,6 +44,21 @@ The extra speed changes how much space the player needs to stop. It also changes
 
 The designer could reduce braking distance, widen the view, adjust look-ahead or change level geometry. Each choice has a different effect on the experience. Agree what the extra speed is meant to achieve before trying every possible fix.
 
+The interaction loop keeps all three Cs connected. The camera is one source of feedback, alongside sound, haptics and other cues.
+
+```mermaid
+flowchart TD
+    P["Player intention"] --> I["Controls: interpret input"]
+    I --> C["Character: resolve action"]
+    C --> W["World and character state"]
+    W --> V["Camera: frame the action"]
+    V -.->|"If camera-relative"| I
+    W --> F["Other feedback"]
+    V --> J["Player interpretation"]
+    F --> J
+    J --> P
+```
+
 ## Establish a 3Cs baseline early
 
 Make a rough playable build that contains the basic character, camera and control mapping. It doesn't need final art, but the collision, view and response need to be representative enough to answer your questions. A character that plays well only in an empty space hasn't been tested against the game you're making.

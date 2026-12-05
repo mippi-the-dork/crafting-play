@@ -21,6 +21,19 @@ This table is incomplete until priorities, action cancellation and re-entry beha
 
 A transition may trigger an action once when entering, update an action while active and clean up when leaving. Avoid firing an entry action every update.
 
+Visualize the ordinary patrol path first. The disable event overrides all active states, as specified in the table above. Missing transitions still need explicit rules.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Patrol
+    Patrol --> Investigate: Valid sound
+    Patrol --> Chase: Threat confirmed
+    Investigate --> Chase: Threat confirmed
+    Chase --> Search: Threat lost
+    Search --> Return: Search expired
+    Return --> Patrol: Post reached
+```
+
 ## Keep the state model manageable
 
 If stance, awareness, weapon availability and movement mode are independent, representing every combination as one state can produce a large transition graph. Separate concerns when appropriate, but define conflicting permissions.

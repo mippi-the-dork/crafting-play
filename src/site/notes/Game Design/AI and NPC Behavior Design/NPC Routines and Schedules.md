@@ -24,4 +24,13 @@ Define fallback when a workplace is destroyed or occupied. If two NPCs want the 
 
 Test transitions around time boundaries, waiting, travel and save restoration. Use [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|world cycles]], [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|smart objects]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|simulation detail]].
 
+## Plan what happens when a routine is interrupted
+
+A shopkeeper is meant to open a shop in the morning. The player blocks the path between home and shop. Does the NPC wait, choose a different route, skip the task or move to a safe location off-screen when nobody is observing?
+
+Define the intended experience first. A quest contact who must be available to complete an objective has different recovery needs than an optional ambient character. If the shop is closed, communicate why and when another opportunity exists. Avoid making a mandatory quest silently impossible.
+
+Try blocking the route before the NPC leaves home, while they are traveling and after they reach the shop. Check what happens during save and reload. [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] covers the movement rules, and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest dependencies]] helps distinguish a missed appointment from a progression blocker.
+
+
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].

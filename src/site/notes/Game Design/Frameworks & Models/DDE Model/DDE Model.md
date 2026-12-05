@@ -16,6 +16,18 @@ Wolfgang Walk, Daniel Görlich and Mark Barrett proposed Design, Dynamics and Ex
 
 The three aren't production phases. You don't finish Design, then move into Dynamics, and finally start Experience. A designer can test the experience of a rough prototype before the art or code is finished. That experience leads to the next design decision.
 
+The design categories belong to the same layer. Dynamics and experience develop through play, and observed experience can inform changes to the design.
+
+```mermaid
+flowchart TD
+    B["Blueprint"] --> D["Design"]
+    M["Mechanics"] --> D
+    I["Interface"] --> D
+    D --> Y["Dynamics"]
+    Y --> E["Experience"]
+    E -.->|"Evidence for iteration"| D
+```
+
 ## 1. Design
 
 The published framework divides Design into Blueprint, Mechanics and Interface. These are not department names. They tell us different ways a design exists.

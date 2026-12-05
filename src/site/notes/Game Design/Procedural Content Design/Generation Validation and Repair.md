@@ -21,6 +21,18 @@ A repair has to respect the experience, not just remove the error.
 
 Some of these can be automated with a rule model. Others require simulation, engine tests or human review. The validator's abstraction matters. A graph check may not detect a collision problem, and a simulation may not detect an unclear clue.
 
+Generation, validation and repair are separate operations. Bound retries so an impossible constraint doesn't turn into an endless generation loop.
+
+```mermaid
+flowchart TD
+    G["Generate candidate"] --> V{"Valid under rules?"}
+    V -->|"Yes"| A["Accept"]
+    V -->|"No"| B{"Retry or repair allowed?"}
+    B -->|"Yes"| R["Repair or regenerate"]
+    R --> V
+    B -->|"No"| F["Report failure or use valid fallback"]
+```
+
 ## Choose a failure policy
 
 | Policy | What it does | Risk |

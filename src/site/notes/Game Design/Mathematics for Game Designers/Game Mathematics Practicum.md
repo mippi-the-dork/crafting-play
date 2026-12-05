@@ -40,6 +40,20 @@ Assume an eligible target stays still, has 24 health, and no mitigation. The tur
 
 The second shot defeats the target if at least one of the two shots deals 18. The remaining 64% require a third shot. This is a stopping-time model, not merely health divided by expected damage.
 
+There are two independent questions here: whether a target is eligible, and what damage an accepted shot produces. The damage table assumes a stationary eligible target.
+
+```mermaid
+flowchart TD
+    A["Target displacement"] --> B{"Nonzero and within radius?"}
+    B -->|"No"| X["Ineligible"]
+    B -->|"Yes"| C{"Within half-angle?"}
+    C -->|"No"| X
+    C -->|"Yes"| D["Eligible target"]
+    D --> E["Accepted shot"]
+    E -->|"Tickets 0 to 7"| F["8 damage"]
+    E -->|"Tickets 8 to 9"| G["18 damage"]
+```
+
 ## 3. Tune and test
 
 Change the rare bonus weight or the shot interval, one at a time. Recalculate the chances and expected time. If damage changes, the three-shot bound might no longer hold. If the turret rotates or the target moves, the spatial eligibility must be evaluated on the stated schedule. Add those rules before assuming the calculations still apply.

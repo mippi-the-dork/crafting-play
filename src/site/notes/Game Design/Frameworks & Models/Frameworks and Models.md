@@ -100,3 +100,5 @@ The model list below is not a ranking. Follow the one that answers the problem y
 Some of these tools describe player experience, some organize game elements, and some help evaluate a product or process. Their terms don't always mean the same thing. In MDA, aesthetics refers to qualities of experienced play. In the Elemental Tetrad, aesthetics refers to sensory presentation. Both definitions are useful within their own model.
 
 For a first design exercise, choose one model, write a hypothesis, and test it. If the question changes, choose another model rather than forcing the first one to explain everything.
+
+Use the [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] to apply a small number of these lenses to a first prototype, rather than reading every model before making anything.

@@ -37,3 +37,5 @@ For the study path, see [[Game Design/Game Design Production and Collaboration/G
 Agree on a shared [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs baseline]] before level production depends on character and camera behavior.
 
 [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] covers the implementation-facing work, while [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] focuses on workflows and reusable authoring systems.
+
+The [[Game Design/Learning Game Design/Game Design in Practice\|game design role reference]] explains how responsibilities vary across teams and how to show design evidence in a manageable first project.
