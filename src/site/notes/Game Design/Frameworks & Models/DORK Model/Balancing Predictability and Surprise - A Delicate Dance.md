@@ -4,9 +4,9 @@
 
 > **Status: Under Review.** This is supporting guidance for the [[DORK Model]], especially Reliable Consistency and Kairos Moments.
 
-A predictable action can produce a surprising result. A fire source ignites dry wood, the burning wood blocks a route, and smoke draws a guard to the player. Each rule might be familiar, but the situation they create together is new.
+A predictable action can produce a surprising result. A fire source ignites dry wood, the burning wood blocks a route, and smoke draws a guard to the player. Each rule might be familiar, but the situation they create together is new. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|Breath of the Wild case study]] is a practical example of making combinations surprising without requiring every rule to be unpredictable.
 
-Predictability and surprise aren't opposite ends of a single slider. You can have reliable rules and unpredictable outcomes at the same time. That's often what makes a systemic game worth experimenting with.
+Predictability and surprise aren't opposite ends of a single slider. You can have reliable rules and unpredictable outcomes at the same time. That's often what makes a systemic game worth experimenting with. [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness and uncertainty]] examines how predictable rules can produce uncertain decisions and outcomes.
 
 ## What should be predictable?
 

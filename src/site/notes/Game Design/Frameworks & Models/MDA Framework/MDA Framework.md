@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains the original MDA framework and develops practical ways to use it.
 
-You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game.
+You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you tools for tracing those interactions, and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] helps you test the effects of a parameter change.
 
 The #MDA framework gives us three ways to look at that problem. Robin Hunicke, Marc LeBlanc and Robert Zubek presented it in *MDA: A Formal Approach to Game Design and Game Research* (2004).
 

@@ -8,7 +8,7 @@ The player restores power to a station. They hear a generator start, see the lig
 
 Now imagine the same interaction with a large electrical effect and a loud impact sound, but no indication of what received power. The response might feel satisfying for a moment, yet leave the player unable to plan their next action.
 
-Feedback is information the game communicates about a change, action, result or ongoing state. Good feedback gives players the information they need when they need it. It doesn't need to explain every internal detail.
+Feedback is information the game communicates about a change, action, result or ongoing state. Good feedback gives players the information they need when they need it. It doesn't need to explain every internal detail. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] helps explain what happens when this information gives players a different mental model from the state the game actually simulates.
 
 ## Different jobs for feedback
 

@@ -1,0 +1,57 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/teaching-mechanics-through-level-design/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Practical notes on teaching rules through playable situations.
+
+A tutorial can tell the player how to jump. A level can show them why jumping matters. The difference is that one provides information and the other gives the player an opportunity to use it.
+
+If you introduce three mechanics in a room and the player fails, which one haven't they understood?
+
+## Give the rule a context
+
+Suppose the game's security scanner sweeps a corridor at regular intervals. The player needs to learn that a solid barrier blocks its detection. The first situation should allow them to notice the sweep, observe its effect and find an available response.
+
+| Teaching situation | What to investigate |
+|---|---|
+| Observe | Can the player see the scanner and understand the area it affects? |
+| Try | Can they use a barrier to avoid detection with forgiving timing? |
+| Repeat | Can they recognize the same relationship in a different arrangement? |
+| Combine | Can they apply it while carrying an object or managing another threat? |
+| Transfer | Can they recognize the rule without the original tutorial setup? |
+
+This is a useful sequence for some mechanics, not a required five-stage tutorial. Players bring prior knowledge, and some games are built around experimentation. The goal is to provide useful evidence and let players act on it.
+
+## Teach the rule, not a script
+
+A player pressing a highlighted button because the game tells them to may complete the tutorial without understanding the mechanic. Give them another situation where the same action is useful but where the answer isn't explicitly indicated. That's a transfer test.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] supports using consistent signals and interactions. If a solid barrier blocks the scanner in the tutorial, the same kind of barrier should behave consistently later, or the game needs to communicate why this one doesn't.
+
+Show both what works and what doesn't when failure is recoverable. If the first attempt costs the player ten minutes of progress, they'll be less inclined to experiment.
+
+## Manage the first encounter
+
+A teaching room can reduce unrelated demands without removing the mechanic being taught. If a player must understand a switch that changes platform position, you may not need a combat threat active at the same time.
+
+Once they understand the platform rule, ask them to use it in a different arrangement. A moving threat can then change the timing or consequences of that same action. See [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]].
+
+For a puzzle, isolate the relationship between objects rather than implying there's only one legal sequence. For a competitive game, teach abilities and expected interactions, then provide opportunities for practice against opponents with different responses.
+
+## Support different players
+
+Some players already know the convention. Others need more time, clearer signals or an alternative input method. Allowing practice, repeatable prompts and optional assistance can support both without assuming every player begins at the same level.
+
+Don't gate progress on reading a small text prompt or hearing a one-time audio cue. Include enough redundant information to make important rules recognizable across supported accessibility settings.
+
+Test whether the game appropriately handles skipped tutorials, returning players and checkpoint reloads. A tutorial state shouldn't accidentally prevent an otherwise valid action.
+
+## Exercise: design a three-room lesson
+
+Use a mechanic from your prototype. Build a first room where the mechanic can be observed and attempted with little consequence. Build a second where it's useful in a different arrangement, and a third where it interacts with another rule. Observe a new player without speaking. At each room, record what they tried before they succeeded. If they cannot apply the rule in the third room, investigate which earlier evidence they missed.
+
+## Further reading
+
+- Don Norman, *The Design of Everyday Things*, revised edition (2013).
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Robert Yang and collaborators, *The Level Design Book*, process chapters.

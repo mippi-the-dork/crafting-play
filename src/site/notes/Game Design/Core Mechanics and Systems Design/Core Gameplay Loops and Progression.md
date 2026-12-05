@@ -1,0 +1,85 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/core-gameplay-loops-and-progression/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A foundation for identifying gameplay loops, their scale and their relationship to progression.
+
+If you describe an RPG as "fight, loot, level up, repeat," you've described a broad structure. You haven't yet explained what makes fighting interesting or what players think about while they do it. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] examines how spaces and transitions influence the timing of those activities.
+
+A gameplay loop is a recurring pattern of activity and consequences. It might describe a few seconds of interaction, an encounter, a mission or a repeated session. Some games contain loops that aren't primarily about progress, rewards or winning. A player can repeat an activity because it's expressive or enjoyable in itself.
+
+Emmanuel Guardiola's *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016) proposes a way of modeling how players move between activities, including thought and observation that may not directly appear in the game state. He distinguishes this from broad objective, challenge and reward cycles and the input/feedback interaction loop. Choose the scale of the model based on what you need to find out.
+
+## Look at three scales
+
+Imagine a game about repairing remote relay stations.
+
+| Scale | Typical activities | Question to ask |
+|---|---|---|
+| Moment to moment | Look at cable, choose tool, connect, observe response | Is there an interesting or expressive action here? |
+| Encounter or task | Find a broken relay, diagnose failure, restore power, check equipment | Does the sequence give the player useful decisions and variation? |
+| Session or longer | Prepare, travel, recover resources, improve the station, choose next job | Does the player have a reason to pursue another task, or a satisfying reason to stop? |
+
+These scales aren't universal time ranges. A move in a slow strategy game can take minutes. A small puzzle might be the entire experience.
+
+## Map what the player actually does
+
+Write verbs, including actions that don't require input. For example:
+
+```text
+Observe fault
+  -> Choose a likely cause
+  -> Select and use a tool
+  -> Observe result
+  -> Fault fixed? Yes: test the relay
+                  No: reconsider the cause
+  -> Choose the next task or finish
+```
+
+This is a model of activity, not a required sequence of UI screens. It tells you where the player might stop thinking, where an effect needs to be communicated and where the loop can branch or end. A failure may send the player to an earlier activity or a different one. Don't rely on a successful run when mapping the loop.
+
+## Separate loop from reward
+
+A reward is a result that a player values. An incentive is a reason to choose a particular action. Neither term means a loop.
+
+If the repair action is tedious but gives a valuable currency, players might perform it repeatedly. That's evidence that the currency matters to them, not that the action itself is enjoyable. Watch what happens if you give the same reward through a different activity. Are players interested in the activity or only in getting past it?
+
+A reward might be new information, access to a place, a changed relationship or the satisfaction of a good performance. There's no need to attach a currency to every loop.
+
+## Connect progression to decisions
+
+Progression is a change in capability, knowledge, opportunities or state over time. It can alter the loop instead of just increasing the numbers.
+
+| Kind of progression | Relay example | Possible problem |
+|---|---|---|
+| Capability | A tool reaches higher equipment | Early tools become irrelevant |
+| Knowledge | Learn how to diagnose more fault types | Later tasks require information the player never learned |
+| World state | Restored stations reveal more routes | Returning players can't tell what changed |
+| Expression | Customize a repair kit | Choices are cosmetic when players expect mechanical differences |
+| Narrative | Earn the trust of a remote settlement | A relationship advances independently of the player's actions |
+
+A progression system has its own maintenance cost. Don't introduce ten new upgrades if three distinct choices create the intended experience. Use [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] to decide what the player needs to know, and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]] to study what accumulated resources do over time.
+
+## Diagnose a weak loop
+
+| Observation | Possible explanation | First test |
+|---|---|---|
+| Players repeat one repair method | Alternatives are worse or not understood | Show and test a situation that favors each method |
+| Players ignore diagnosis | Trying every tool is cheaper than reasoning | Compare the cost and information from blind attempts |
+| Players stop after the first job | Later jobs aren't distinct or the first is a satisfactory ending | Observe their next decision without assuming stopping is failure |
+| Players avoid a supposedly core feature | It fights for the same attention as another task | Test timing and separation of the activities |
+| The loop works in a prototype but not in a mission | Layout, pacing or other rules change the context | Play the interaction in a representative space |
+
+The [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|hybridization matrix]] can help investigate conflicts between demanding activities. The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|health check]] helps a team decide which hypothesis to investigate first.
+
+## Exercise: remove the middle
+
+Map one recurring activity in a prototype. Temporarily remove one step. If removing resource sorting makes the experience better and nothing meaningful is lost, maybe it isn't a core part of the experience. If removing travel also removes anticipation, route planning and discovery, then travel may be doing work you didn't recognize. Restore the step, change its rules and test again.
+
+Keep the part that serves the player's experience, not the part that makes the loop diagram look tidy.
+
+## Further reading
+
+- Emmanuel Guardiola, *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016), ACE conference proceedings.
+- Carlo Fabricatore, *Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay* (2018).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

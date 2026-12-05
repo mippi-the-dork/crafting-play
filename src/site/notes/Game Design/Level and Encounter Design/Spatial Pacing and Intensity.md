@@ -1,0 +1,65 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-pacing-and-intensity/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working chapter about how the intensity and rhythm of play change across spaces and time.
+
+Imagine a level where every room contains a fight. The first might be exciting. The sixth might be exhausting, or simply become routine. If the game never gives the player room to recover, the most demanding encounter has little contrast with everything around it.
+
+Pacing is how activities and demands unfold over time. Spatial pacing is the part influenced by the arrangement of places, their connections, visibility, travel time and the events occurring within them.
+
+## Break intensity into observable demands
+
+Intensity is not a single number the level designer can accurately assign to every player. A designer can reason about what a situation demands.
+
+| Demand | Example |
+|---|---|
+| Execution | Precise movement during a hazard crossing |
+| Attention | Monitoring several possible threats |
+| Reasoning | Interpreting clues and planning a solution |
+| Resource pressure | Deciding whether to spend the last fuse |
+| Emotional stakes | Leaving an injured character behind |
+| Uncertainty | Entering a room where the threat is not yet known |
+
+A visually quiet room may still be demanding if the player is trying to solve a difficult puzzle. A corridor after combat might give players time to heal, read the map or anticipate the next threat.
+
+## Plan beats, not emotional guarantees
+
+A beat is a distinct change in what the player is doing or attending to. A rough sequence for a relay mission could look like this.
+
+| Beat | Intended activity | Pressure |
+|---|---|---|
+| Approach | Orient to the station and see the relay | Low |
+| Junction | Choose exposed or sheltered route | Moderate decision |
+| Yard | Cross a timed hazard | High execution |
+| Workshop | Recover and inspect equipment | Lower execution |
+| Relay | Apply the acquired knowledge under time pressure | Higher decision |
+| Exit | Verify success and leave | Release |
+
+These labels describe design intent, not measured emotions. In play, the player might spend five minutes in a supposedly low-pressure workshop because the objective is unclear. The pace is partly authored and partly produced by the player.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] to explore experience goals and [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|gameplay loops]] to trace the activities actually happening.
+
+## Authored and adaptive pacing
+
+Authored pacing relies on placement, sequence, triggers and other planned conditions. Adaptive pacing uses game state to change the timing or availability of events. Many games use both.
+
+Michael Booth's 2009 presentation *The AI Systems of Left 4 Dead* describes the game's approach to changing threat populations in response to estimated survivor intensity. The system's internal estimate is not a direct measurement of how a human feels. The relevant lesson is that the game can regulate when threats appear instead of placing every encounter at fixed points.
+
+An adaptive system needs bounds. A recovery period that spawns threats immediately when a player opens the inventory can punish necessary management. An encounter manager must respect available spawn locations, progression and the rules for fair warning.
+
+## Design transitions
+
+A doorway can conceal a threat until the player crosses it. A window can preview a destination. A long climb can give time to reflect or decide, but it may become tedious on the fifth visit. Think about how transitions work on repeat play, on failure and on the return journey.
+
+Avoid prescribing a rest beat at a universal time interval. Test how long the actual activities take, how many interruptions occur and whether the intended change in demand is noticeable.
+
+## Exercise: plot the real sequence
+
+Record a playthrough of a small level. Mark activity changes, pauses, damage, retries and navigation errors against time. Compare those events with the planned beat table. Where did the player spend longer than expected? Was that time spent making interesting decisions or recovering from a problem? Choose one change that affects the transition between two beats.
+
+## Further reading
+
+- Michael Booth, *The AI Systems of Left 4 Dead* (AIIDE 2009).
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Robert Yang and collaborators, *The Level Design Book*, pacing and flow chapters.

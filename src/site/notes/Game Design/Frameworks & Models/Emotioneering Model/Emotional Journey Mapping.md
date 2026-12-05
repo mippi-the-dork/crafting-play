@@ -8,7 +8,7 @@ A journey map gives the team a way to see how a player's experience might change
 
 This is different from writing a story outline. A story outline might say that the player's companion disappears halfway through a chapter. A journey map asks what the player knew about the companion before that happened, what the player was doing when they disappeared, what they can do next, and whether the situation has the intended effect.
 
-It works for narrative, combat, puzzles and systems. Start with a small part of the game, like a single encounter or the first ten minutes of play, before trying to map the whole experience.
+It works for narrative, combat, puzzles and systems. Start with a small part of the game, like a single encounter or the first ten minutes of play, before trying to map the whole experience. A journey map can also help when two systems compete for the player's attention. The [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Hybridization Collision Matrix]] examines those interaction conflicts at the system level.
 
 ## Planning the journey
 

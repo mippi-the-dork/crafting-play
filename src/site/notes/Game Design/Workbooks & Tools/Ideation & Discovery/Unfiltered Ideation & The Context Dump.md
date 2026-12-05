@@ -2,11 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/ideation-and-discovery/unfiltered-ideation-and-the-context-dump/","dg-note-properties":{}}
 ---
 
-In a studio environment, high-level game vision is forged through casual conversation. Developers gather, pitch wild scenarios, debate edge cases, and ask "what if?" long before writing a single spec. Working solo or in small teams, however, often leads to designing in a vacuum. Without that collaborative ping-pong, you end up laying track directly in front of a moving train, building mechanics and tuning systems without a clear, shared map of where the game is actually headed.
+**Status: Under Review.** A working capture and sorting exercise. The brief is a statement of intent, not proof that the design works.
 
-When high-level intent, potential mechanics, and unresolved design questions live exclusively in your head, they remain invisible to collaborators, playtesters, and external tools. Prematurely forcing these loose ideas into rigid documentation or code usually kills creativity or results in scope creep.
+Ideas are cheap to capture and expensive to implement. In a studio, a casual conversation can reveal a great mechanic or a dependency nobody saw coming. On a small team or solo project, you may need to create that conversation yourself. If you're already deciding between genre patterns, the [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] reference can help you describe them without committing to every convention.
 
-This worksheet provides a structured method for **Unfiltered Ideation**, a process designed to extract every loose concept, conditional feature, emotional hook, and unsolved design problem out of your head and onto the page without judgment or self-censorship.
+The trick is to get the ideas out of your head before you decide what to build. A clean spec written too early can make an untested idea look like a commitment.
+
+Use this worksheet to capture raw concepts, then sort them into a brief that tells collaborators what the game is trying to be and what's still unknown.
 
 
 > ### **Worksheet Objectives**
@@ -17,14 +19,14 @@ This worksheet provides a structured method for **Unfiltered Ideation**, a proce
 >     
 > 3. **Establish Project Anchor Points:** Filter raw enthusiasm down into non-negotiable design pillars and explicit out-of-scope guardrails.
 >     
-> 4. **Create a Living Context Brief:** Produce a single, comprehensive source of truth that communicates the overall direction and philosophy of your project to anyone, or anything, assisting in its development.
+> 4. **Create a Living Context Brief:** Produce a single, shared source of truth that communicates the overall direction and philosophy of your project to anyone, or anything, assisting in its development.
 >     
 
 ## Instructions & Mindset
 
 Before proceeding to the exercises, adopt the following rules for this stage:
 
-- **Silence the Producer Mind:** Do not worry about budget, technical complexity, or timeline right now. Feasibility filtering happens later.
+- **Silence the Producer Mind:** During capture, don't filter ideas by budget or technical cost. Flag known risks if they come up. Feasibility checks happen before committing work.
     
 - **Embrace the "Maybes":** If a feature is something you _might_ add down the line, write it down alongside the condition that would trigger it (e.g., _"Maybe add an durability system IF combat feels too forgiving"_).
     
@@ -32,7 +34,7 @@ Before proceeding to the exercises, adopt the following rules for this stage:
 
 ## Phase 1: The Unfiltered Spew (Stream-of-Consciousness Capture)
 
-The objective of this phase is speed and total externalization. You are not writing documentation; you are clearing out working memory. Do not correct grammar, format paragraphs, or evaluate whether an idea is "too hard to program."
+The goal is to capture ideas while they're fresh. Don't stop to polish sentences or turn them into tasks.
 
 ### Execution Rules
 
@@ -40,14 +42,14 @@ The objective of this phase is speed and total externalization. You are not writ
     
 2. **Use High-Speed Capture:** Use voice-to-text on your phone/computer, a recorded audio log, or rapid typing in a raw text file (`.txt` or Scratchpad). Speak or type as fast as you think.
     
-3. **Never Backspace or Edit:** If you contradict yourself, keep going. Record the contradiction (e.g., _"Actually, scratch that, what if it's turn-based instead?"_).
+3. **Never Backspace or Edit:** Resist editing until capture is over. If you contradict yourself, record both thoughts (e.g., _"Actually, scratch that, what if it's turn-based instead?"_).
     
 4. **Log the Hesitations:** If you aren't sure about something, log the _reason_ you are unsure (e.g., _"I want active reload, but it might distract from tactical positioning"_).
     
 
 ### Trigger Prompts for the Capture Session
 
-If you hit a wall during the dump, talk through these five prompt categories in order, hopefully these start the snowball effect of creating the mental vomiting of your ideas:
+If you get stuck, use these four prompt categories to get back into the ideas:
 
 #### 1. Core Fantasy & Emotional Hook
 
@@ -69,7 +71,7 @@ If you hit a wall during the dump, talk through these five prompt categories in 
 
 #### 3. Steals, Inspirations, & Genre Irritations
 
-- What exact moments or mechanics are you stealing from other games?
+- What moments or principles from other games inspire this design? What do you want to learn from them, and how would you adapt those lessons for your project?
     
 - What annoys you about existing games in this genre that this project will fix or do differently?
     
@@ -102,9 +104,9 @@ Review your raw capture and highlight or move statements into the following cate
 
 ## Phase 3: High-Level Vision Anchoring
 
-With your ideas categorized into buckets, Phase 3 condenses that raw material into hard project constraints. This step establishes non-negotiable boundaries that protect your scope, resolve design ties, and prevent feature creep during development.
+With the ideas sorted, propose the game's core fantasy, pillars and scope boundaries. Treat them as working commitments that can change when playtesting or feasibility gives you a good reason.
 
-### 1. The Core Fantasy Statement (1–2 Sentences)
+### 1. The Core Fantasy Statement (1-2 Sentences)
 
 Combine your **Emotional Thesis** and **Signature Beats** into a single statement describing what the game is and how it feels to play.
 
@@ -113,13 +115,13 @@ Combine your **Emotional Thesis** and **Signature Beats** into a single statemen
 - **Example:** _"Project Void is a tactical survival horror game where players experience overwhelming vulnerability by scavenging space stations with failing power, relying on sound cues rather than firepower to survive."_
     
 
-### 2. Establish Design Pillars (3–4 Max)
+### 2. Establish Design Pillars (3-4 Max)
 
-Design pillars are fundamental, non-negotiable rules derived from your raw dump. When faced with two competing design ideas later in development, these pillars determine which choice wins.
+Design pillars help you choose between competing ideas. Start with three or four as a working target, not a universal limit. Each should describe an intended experience or a meaningful constraint.
 
 - **Criteria for a Good Pillar:**
     
-    - It must be specific enough to reject features (e.g., _"Movement is always momentum-based"_ is actionable; _"Gameplay is fun"_ is useless).
+    - It must be specific enough to reject features (e.g., _"Movement is always momentum-based"_ is actionable. _"Gameplay is fun"_ is useless).
         
     - It must reflect the emotional thesis established in Phase 2.
         
@@ -136,33 +138,31 @@ Design pillars are fundamental, non-negotiable rules derived from your raw dump.
 
 Explicitly defining what your project avoids is just as important as defining what it includes. Identify elements common to your genre that you are intentionally excluding to protect scope or vision.
 
-- _Example:_ _"We are NOT making a multiplayer game; all mechanics must support a single-player focus."_
+- _Example:_ _"We are NOT making a multiplayer game. All mechanics must support a single-player focus."_
     
-- _Example:_ _"We are NOT implementing deep crafting; equipment is acquired strictly through combat or exploration."_
+- _Example:_ _"We are NOT implementing deep crafting. equipment is acquired strictly through combat or exploration."_
     
 
 ## Phase 4: The Living Context Brief (Master Template)
 
-The final output of this workbook is the **Living Context Brief**. This document sits at the root of your project repository, serving as the master context source for you, your collaborators, playtesters, and external tooling.
+The final output is the **Living Context Brief**. Keep it somewhere your team can find it, link to it from other design docs and assign an owner. Share only the information appropriate to the audience and tooling.
 
-Copy and fill out the template below using the results from Phases 1–3:
-
-Markdown
+Copy and fill out the template below using the results from Phases 1-3:
 
 ```
 # [Project Working Title] - Living Context Brief
 
 ## 1. High-Level Vision Anchor
 * **Core Fantasy Statement:** [Insert 1-2 sentence fantasy statement]
-* **Target Audience / Mood:** [Target emotional response, e.g., Tense, Methodical, Fast-Paced]
+* **Target Audience / Mood:** [Who is this for? What should it feel like?]
 * **Design Pillars:**
   1. **[Pillar 1 Title]:** [Short description]
   2. **[Pillar 2 Title]:** [Short description]
   3. **[Pillar 3 Title]:** [Short description]
 
 ## 2. Explicit Out-of-Scope Guardrails
-* [Guardrail 1: e.g., No procedural generation; maps are hand-crafted.]
-* [Guardrail 2: e.g., No real-time combat; all encounters are strictly turn-based.]
+* [Guardrail 1: e.g., No procedural generation. Maps are hand-crafted.]
+* [Guardrail 2: e.g., No real-time combat. All encounters are strictly turn-based.]
 * [Guardrail 3: e.g., No cosmetic customization system.]
 
 ## 3. Confirmed Core Loop & Active Features
@@ -186,20 +186,20 @@ Markdown
 
 ## Section 5: Document Lifecycle & Readiness Checklist
 
-A Living Context Brief is not a static design document that gets written once and archived. It functions as active working memory for your project. As prototyping begins and ideas collide with actual playtesting, this document must adapt.
+A Living Context Brief is a record of current intent, not a spec that stays correct forever. Update it as prototypes, playtests and feasibility work change your understanding.
 
   
 ### Living Document Protocol (Keeping It Alive)
 
-1. **The Sandbox Rule:** Every new idea that emerges during development must enter the **Exploration Sandbox** table first. Never move an untested idea directly into the **Confirmed Core Loop** without a clear validation trigger.
+1. **The Sandbox Rule:** Put untested feature ideas in the Exploration Sandbox first. Define what would justify trying them, then distinguish a prototype decision from a production commitment.
     
       
     
-2. **Monthly Scope Audits:** Review Section 2 (Out-of-Scope Guardrails) at the start of every sprint or milestone. If a new system has crept into development without explicitly clearing your design pillars, kill it or force it through the sandbox process.
+2. **Scope Audits:** Review Section 2 at a sprint or milestone boundary. If a feature conflicts with scope or pillars, decide whether to drop it, test it separately or explicitly revise the scope.
     
       
     
-3. **Resolving Blockers:** As design blockers in Section 5 are solved through prototyping, record the winning hypothesis and move the resulting mechanic into Section 3 (Active Features).
+3. **Resolving Blockers:** When evidence resolves a blocker, record the decision, its rationale and who owns it. Promote the mechanic to Section 3 only when the team agrees it's part of the current plan.
     
       
     
@@ -213,8 +213,24 @@ Before using your Living Context Brief to write technical specifications, build 
 |**High-Level Clarity**|Can a collaborator or playtester read Section 1 and immediately explain the game's core hook without asking for clarification?|[ ]|
 |**Pillar Actionability**|Does every Design Pillar pass the "Rejection Test"? (Does it provide enough clarity to actively reject an out-of-scope feature?)|[ ]|
 |**Guardrail Strictness**|Are there at least 3 explicit "NOT doing" rules defined to protect scope?|[ ]|
-|**Conditional Triggers**|Does every feature in the Exploration Sandbox have a clear condition attached to it rather than just a vague "maybe"?|[ ]|
+|**Guardrail Strictness**|Are the important scope exclusions explicit? Three is a useful starting target, not a requirement.|[ ]|
 |**Explicit Bottlenecks**|Are all known "We can't solve X until Y" design dependencies logged with current hypotheses?|[ ]|
+
+### Carry decisions forward between workbooks
+
+Give an important question a short ID so you can find it again when the game changes. You don't need a new document for every question. A table in the Living Context Brief, the design document or the team's task tracker works fine.
+
+| Field | Example |
+|---|---|
+| ID | H-03 |
+| Intent | Make risky movement a deliberate choice while scavenging. |
+| Current hypothesis | Sprinting makes enough noise that players consider alternate routes. |
+| Evidence and build | Prototype A, three players missed the noise feedback. This is an observation, not proof that all players miss it. |
+| Decision and reason | Keep the speed trade-off and try a stronger noise cue before adding more enemies. |
+| Owner and next check | Gameplay designer and audio designer, review the revised cue in the next playtest. |
+| Status | Testing, accepted, rejected or revisit when dependencies change. |
+
+These are illustrative fields, not extra sign-off requirements. Keep earlier decisions and their reasons, even when you change direction. The same ID can follow the question from a prototype into the health check and finally a post-mortem. This is more useful than rewriting the feature's entire history whenever the game changes.
 
 ## Section 6: Next Steps in the Pipeline
 
@@ -246,9 +262,9 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 
 - **Emotional Thesis:** High-stakes tension, methodical stealth through sound management, feeling like a vulnerable mech scavenger.  
     
-- **Signature Beats:** Engine audio cues indicating heat level instead of UI meters; scrambling to extract before enemy radar locks on.
+- **Signature Beats:** Engine audio cues indicating heat level instead of UI meters. Scrambling to extract before enemy radar locks on.
     
-- **Core Loop & Active Features:** Top-down/isometric movement; scavenging scrap; heat/sound emission loop; high-stakes single-player extraction. 
+- **Core Loop & Active Features:** Scavenging, heat and sound management, single-player extraction. Top-down vs isometric framing is still a camera decision to test.
     
 - **Feature Backlog & Conditions:** Part durability system _(Condition: Only apply durability penalties if the player overheats the engine, not on standard wear-and-tear)_.
     
@@ -257,29 +273,27 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 
 ### Step 3: The Resulting Living Context Brief
 
-Markdown
-
 ```
 # Project Rust & Shadow - Living Context Brief
 
 ## 1. High-Level Vision Anchor
 * **Core Fantasy Statement:** Project Rust & Shadow is a single-player tactical survival game where players pilot a rickety scrap mech, balancing noise emission and engine heat while scavenging high-value salvage from hostile zones.
-* **Target Audience / Mood:** Tense, Methodical, Paranoiac.
+* **Target Audience / Mood:** Players who enjoy deliberate stealth and extraction decisions / Tense, methodical, uneasy.
 * **Design Pillars:**
-  1. **Audio as Primary UI:** Engine stress and enemy threats are communicated through positional audio cues rather than heavy HUD elements.
-  2. **Risk-Driven Locomotion:** Every movement choice balances speed against noise signature; fast movement is a tactical liability.
+  1. **Audio as Primary UI:** Engine stress and enemy threats are communicated primarily through sound. Prototype equivalent readable visual cues so important information isn't audio-only.
+  2. **Risk-Driven Locomotion:** Every movement choice balances speed against noise signature. Fast movement is a tactical liability.
   3. **High-Stakes Salvage:** Extraction is always opt-in, but failure means losing collected loot.
 
 ## 2. Explicit Out-of-Scope Guardrails
 * **No Multiplayer / PVP:** The game is strictly a single-player offline experience.
-* **No Tedious Durability:** Parts do not degrade through normal use, only via critical thermal overload.
-* **No Direct Dogfighting:** Mechs are slow and vulnerable; head-on combat is a failure state, not the primary loop.
+* **No Tedious Durability:** Parts don't degrade through normal use. Critical thermal damage is still an experiment.
+* **No Direct Dogfighting:** Mechs are slow and vulnerable. Head-on combat is a failure state, not the primary loop.
 
 ## 3. Confirmed Core Loop & Active Features
 * **Primary Loop:** Deploy into drop zone -> Scavenge scrap while managing heat/sound -> Reach extraction point -> Upgrade mech at home base.
 * **Active Systems:**
   * **Thermal & Acoustic Emission:** Mech movement generates heat and sound, triggering enemy AI alerts.
-  * **Audio-Driven Engine State:** Whines and rattles signal engine stress without on-screen meters.
+  * **Audio-Driven Engine State:** Whines and rattles signal engine stress. Test parallel visual feedback without a cluttered HUD.
 
 ## 4. Exploration Sandbox (Conditional & "Maybe" Features)
 | Feature / System Idea | Conditional Trigger (When do we build this?) | Status |
@@ -291,3 +305,5 @@ Markdown
 * **[Blocker 1]:** Scrap Economy Balance.
   * *Current Hypotheses:* We cannot lock down component upgrade costs until average loot yield per run is benchmarked in greybox testing.
 ```
+
+Before sharing the brief, record the date, version, owner, evidence behind confirmed decisions and next review. If the audience or player fantasy is still unclear, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. For reading game states without relying on a single sensory cue, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].

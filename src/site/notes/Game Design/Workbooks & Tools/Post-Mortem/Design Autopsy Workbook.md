@@ -2,24 +2,26 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/","dg-note-properties":{}}
 ---
 
+**Status: Under Review.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
+
 # How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Forensic Approach
 
-Whether you are a Lead Designer conducting a post-mortem on a shipped title, a solo developer dissecting your last prototype, or an engineer analyzing a market competitor to understand why its mechanics clicked, this workbook is built for your workflow.
+Use this workbook after shipping a game, ending a prototype or studying another team's game. You don't need access to the original developers to learn from a title, but you do need to distinguish what you observed from what you inferred. When studying a level, [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] provides a useful vocabulary for separating observed behavior from interpretation.
 
-When evaluating a finished or released game, most post-mortems fall into the trap of subjective commentary (_"The combat was fun, but the pacing felt off"_). Broad observations don't help you build better games in the future. To extract real value from a shipped project or case study, you must adopt a **forensic mindset**: treating the game as a mechanical engine to be deconstructed, diagnosing exact causes for systemic failures, and cataloging the specific architectures that drove its successes.
+'Combat was fun, but the pacing felt off' is a useful starting point. It isn't a diagnosis. Work from specific observations, identify competing explanations and use the available evidence to decide what to test or carry forward.
 
 The goal of this workbook is twofold:
 
 - **Autopsy:** Pinpoint the precise structural reasons why certain mechanics failed, clashed, or bloated the build.
     
-- **Extraction:** Identify the "load-bearing" design wins and turn them into permanent, reusable design rules for your team's vault.
+- **Extraction:** Identify the mechanics and other design choices that support the experience, then record reusable lessons with their conditions and evidence.
     
 
 ### 2. Dual-Track Setup: Choose Your Subject
 
-This workbook operates on two parallel tracks depending on your current objective:
+Choose one of two tracks based on what you can observe:
 
 - **Track A: Internal Post-Mortem (Your Game)**
     
@@ -27,7 +29,7 @@ This workbook operates on two parallel tracks depending on your current objectiv
     
 - **Track B: External Game Teardown (Market Study)**
     
-    Use this track to reverse-engineer an existing title—whether a smash hit, an underrated indie gem, or a high-profile commercial failure. The focus is on deconstructing another studio's systemic execution to learn from their triumphs and missteps.
+    Use this track to reverse-engineer an existing title, whether a smash hit, an underrated indie gem, or a high-profile commercial failure. The focus is on deconstructing another studio's systemic execution to learn from their triumphs and missteps.
     
 
 ### 3. Prerequisites: What to Bring to This Session
@@ -38,10 +40,12 @@ Before starting Phase 1, select your subject game and gather your reference mate
     
     - _For Track A (Internal):_ Player telemetry, review scores/criticism, post-launch bug logs, and team retrospective notes.
         
-    - _For Track B (External):_ 10–20 hours of hands-on play (or detailed long-form gameplay footage), community review consensus, and breakdown videos/articles.
+    - _For Track B (External):_ Hands-on play or detailed gameplay recordings, a range of player reviews and documented developer material. Record the build, mode, platform and sample limits. Ten to twenty hours can be a useful starting point, not a requirement or a guarantee of coverage.
         
 - **Core Reference:** Keep [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] open as a structural baseline for evaluating genre conventions, motivation drivers, and hybridization matrices.
     
+
+For an internal teardown, bring the original decision records from the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|context brief]], [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|concept stress-test]] and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|health check]]. Follow one question from its initial hypothesis through the actual build and later evidence. This helps separate what was reasonable to believe at the time from what became clear later. For an external teardown, use observed events and public material instead. Don't invent decision records for another team's project.
 
 ### 4. The 3-Step Micro-Framework
 
@@ -51,11 +55,11 @@ Every phase in this workbook uses a standardized 3-step loop:
 |---|---|---|---|---|
 |**Step 1**|**Concept Guardrail**|Read & Understand|Learn the forensic principle and analytical trap to avoid.|A clear lens for evaluating system interaction.|
 |**Step 2**|**Stress-Test Audit**|Analyze & Evaluate|Map observed symptoms onto the audit table and run diagnostics.|An identified design win, collision, or subversion failure.|
-|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the finalized Markdown block directly to your project vault.|Permanent design rules for your knowledge base.|
+|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the finalized Markdown block directly to your project vault.|Reusable design recommendations for your knowledge base.|
 
 ### 5. The 3 Autopsy Classifications
 
-During your analysis, every major system in the subject game will fall into one of three classifications:
+Use these three classifications to organize your findings. A system may fit more than one, or remain unclassified while evidence is incomplete. The rows are working examples, not findings about an actual game.
 
 |**Classification**|**Definition**|**Analytical Focus**|**Team Outcome**|
 |---|---|---|---|
@@ -71,14 +75,14 @@ During your analysis, every major system in the subject game will fall into one 
 
 In architecture, a **load-bearing wall** is one that supports the weight of the entire building above it. Remove it, and the structure collapses. In game design, a **Load-Bearing Mechanic** is a core loop or feedback system that directly supports the player's core power fantasy or psychological motivation.
 
-When analyzing a released game, you must separate **Load-Bearing Mechanics** from **Surface Polish**:
+Separate the contribution of rules, controls, presentation and context where you can. They often work together, and the presentation itself can be load-bearing.
 
->Total Player Retention = Core Fantasy Realization (Load-Bearing Mechanics) + Surface Polish (Visuals, Audio, Narrative)
+> **Working hypothesis:** Core fantasy realization and presentation can both affect player retention. This is a relationship to investigate, not an additive formula or a prediction of retention.
 
 
-A game can have massive AAA budgets, stunning particle effects, and orchestral scores, yet still leave players feeling unengaged if its underlying loops lack systemic weight. Conversely, games with simple retro graphics or low budgets frequently become massive hits because their core mechanics realization is rock-solid.
+A mechanic might look good in isolation but fail in the full game. And an animation, musical cue or narrative choice can be the part that makes the interaction satisfying. Don't assume deeper rules are always more valuable than simpler ones. The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] can help you think about what is lost when mechanics, story, aesthetics or technology are studied in isolation.
 
-When running a forensic teardown, your first job is to isolate the _exact systemic architecture_ that made the game satisfying, stripping away the visual/audio spectacle to see what mechanics were carrying the weight.
+For an internal post-mortem, compare controlled variants if possible. For an external study, describe what happens with the available build and mark proposed causal explanations as hypotheses.
 
 > Review [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] to map the subject game's primary load-bearing mechanics directly to fundamental player motivation drivers (e.g., Mastery, Autonomy, Expression, Destruction).
 
@@ -86,9 +90,9 @@ When running a forensic teardown, your first job is to isolate the _exact system
 
 #### Instructions for the Team
 
-1. Select the top 2–3 mechanics or loops that received the highest praise in playtests, user reviews, or critical reception.
+1. Select two or three mechanics or loops praised in playtests, reviews or your own observed sessions. Include conflicting observations too.
     
-2. Evaluate each feature in total isolation: _If we stripped away all high-end graphics, sound effects, and story context, would this core interaction still be inherently satisfying in a grey box?_
+2. Consider what happens with less presentation or in a greybox test (a rough prototype using placeholder assets). Preserve enough feedback to make the interaction readable. If you can't change the build, frame this as a thought experiment.
     
 3. Map your findings onto the audit table below.
     
@@ -112,7 +116,7 @@ Evaluate your subject game against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, you have identified a **False Positive**. Copying this mechanic into a new project without its massive production budget or polish budget will result in a flat, unengaging loop.
+> - A **YES** marks a possible **False Positive**. Check whether the presentation or progression gate is actually part of the intended experience before labeling it a failure. Record which elements you'd need to reproduce.
 >     
 
 #### Extraction Protocol for Load-Bearing Wins
@@ -123,14 +127,12 @@ When a feature is verified as a true **Load-Bearing Win**, extract its design ru
     
 2. **Identify the Feedback Chain:** Document the exact combination of visual, audio, and gameplay state changes that communicated success to the player.
     
-3. **Formulate the Reusable Rule:** Express the win as a clear, context-free design guideline for your team's permanent vault (e.g., _"High-risk defensive actions must reward immediate offensive action frames, not passive stat buffs"_).
+3. **Formulate the Reusable Rule:** Describe the conditions under which it worked. For example, in a fast melee game, a narrow parry window may feel worthwhile when it opens an immediate counterattack. Other combat designs may need a different payoff.
     
 
 ### Step 3: Spec Sheet Entry
 
 Once Phase 1 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 1: Core Fantasy & Load-Bearing Wins
@@ -157,7 +159,7 @@ When reviewing player feedback, critic reviews, or telemetry drop-off charts, yo
 - _"I hated having to stop the action to manage my inventory."_
     
 
-In forensic design, your job is to look past the surface complaint to find the **Root Cause**. Nine times out of ten, mid-game pacing crashes, combat fatigue, and menu frustration are caused by **Systemic Hybridization Collisions**—instances where two or more genre mechanics are actively fighting for the player's mental processing bandwidth or disrupting game pacing.
+A symptom such as fatigue may come from competing mechanics, tuning, content repetition, bugs or something else. **Systemic Hybridization Collisions** occur when combined systems compete for attention, inputs, screen space or pacing. Test whether the collision explains the observed behavior.
 
 >Surface Symptom ("Boring Mid-Game") ──> Systemic Root Cause (Unseparated Pacing Contradiction)
 
@@ -196,7 +198,7 @@ Evaluate your subject game against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, the game suffered from **Fatal Systemic Friction**. The failure was not a lack of polish—it was a structural flaw in how genre rules were combined.
+> - A **YES** marks suspected **Fatal Systemic Friction**. Compare the interaction under different timing, interface, difficulty or training conditions before deciding the cause. Some games intentionally demand divided attention.
 >     
 
 #### Forensic Autopsy Protocol for Systemic Friction
@@ -207,14 +209,12 @@ When a major collision is diagnosed, run the following 3-part autopsy:
     
 2. **Determine the Failure State:** Did the collision cause players to quit (Choke Point), ignore a system (System Abandonment), or experience cognitive fatigue (Burnout)?
     
-3. **Formulate the Lessons Learned:** Document what rule was broken so your team never attempts this specific mechanical combination without a proper mitigation framework.
+3. **Formulate the Lessons Learned:** Record the conditions where the collision occurred, the proposed mitigation and the remaining uncertainty.
     
 
 ### Step 3: Spec Sheet Entry
 
 Once Phase 2 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 2: Systemic Friction & Collision Autopsy
@@ -232,16 +232,16 @@ Markdown
 
 ### Step 1: Concept Guardrail
 
-Genre conventions exist for a reason: they are **mental shortcuts** that allow players to instantly understand how to interact with your game without reading a manual. When a player sees a red barrel, they expect it to explode; when they press `R`, they expect to reload; when they open a map, they expect orientation icons.
+Genre conventions exist for a reason: they are **mental shortcuts** that allow players to instantly understand how to interact with your game without reading a manual. When a player sees a red barrel, they expect it to explode. when they press `R`, they expect to reload. when they open a map, they expect orientation icons.
 
-Trained designers follow the **80/20 Rule of Innovation**:
+The **80/20 Rule of Innovation** is a planning heuristic. It asks designers to keep enough familiar conventions that the new ideas are readable.
 
-Player Comfort = 80% Standard Scaffolding (Genre Conventions) + 20% Targeted Subversion (Unique Hook)
+Illustrative split: 80% familiar scaffolding and 20% targeted subversion. Those numbers aren't measured proportions or a rule for every game.
 
 
-When a game breaks or subverts a standard convention, it incurs a **Legibility Tax**. If that subversion provides a massive, delightful psychological payoff (e.g., turning reload mechanics into a active timing minigame like _Gears of War_), the tax is worth paying.
+Changing a convention can add learning effort, which this workbook calls a **Legibility Tax**. Active reload in Gears of War, for example, adds timing to a familiar action. That investment may be worthwhile if the new decision is satisfying and the rule is readable.
 
-However, if a game subverts a convention purely to be "different"—or fails to provide clear visual anchors for the new rule—the subversion becomes a **Gratuitous Innovation**. In this phase, you will evaluate the subject game's rule-breaking choices to determine whether they yielded true innovation or merely created legibility tax and player frustration.
+However, if a game subverts a convention purely to be "different", or fails to provide clear visual anchors for the new rule, the subversion becomes a **Gratuitous Innovation**. In this phase, you will evaluate the subject game's rule-breaking choices to determine whether they yielded true innovation or merely created legibility tax and player frustration.
 
 > To analyze how genre conventions can be subverted cleanly without destroying player legibility, consult [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]].
 
@@ -249,7 +249,7 @@ However, if a game subverts a convention purely to be "different"—or fails to 
 
 #### Instructions for the Team
 
-1. List 2–4 instances where the subject game intentionally broke, removed, or inverted standard conventions of its base genre.
+1. List 2-4 instances where the subject game intentionally broke, removed, or inverted standard conventions of its base genre.
     
 2. Evaluate player reception: _Did players praise the change as fresh and innovative, or did they struggle with confusion, orientation loss, or control frustration?_
     
@@ -275,7 +275,7 @@ Evaluate your subject game against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, the game suffered from **Gratuitous Innovation**. The development team paid a heavy legibility cost to subvert a rule that didn't need breaking.
+> - A **YES** marks possible **Gratuitous Innovation**. Look for whether players understand the new rule, can learn it, and value the resulting choices. Don't treat unfamiliarity alone as failure.
 >     
 
 #### Forensic Autopsy Protocol for Subversion Failures
@@ -292,8 +292,6 @@ When a subversion failure is identified, run the following recovery protocol:
 ### Step 3: Spec Sheet Entry
 
 Once Phase 3 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 3: Innovation & Convention Subversion Post-Mortem
@@ -315,7 +313,7 @@ Identifying flaws in a shipped or post-mortem game is only half the exercise. Th
 
 The primary trap during a post-mortem redesign is **Over-Correction**:
 
-Net Design Gain = Eliminated System Friction - Damage to Core Wins
+Compare the friction removed against damage to existing strengths. The comparison is qualitative unless you define compatible measures.
 
 
 If a game’s combat was praised for being visceral and chaotic (Load-Bearing Win), but players hated taking damage while navigating full-screen inventory menus (Systemic Friction), deleting the inventory system entirely or making combat slow and turn-based is an over-correction. You have eliminated the friction, but you destroyed the core fantasy in the process.
@@ -340,8 +338,8 @@ A successful redesign acts as surgical intervention: it isolates the broken syst
 |**Identified Systemic Failure**|**Original Broken Mechanic**|**Proposed Redesign Pass**|**Preserved Load-Bearing Win**|**Expected Outcome**|
 |---|---|---|---|---|
 |**Menu Death during Boss Fights** (Phase 2 Collision)|Full-screen skill tree and stance wheel required in real-time combat.|Convert stance switches to contextual 1-button triggers on dodge/parry.|Fast, fluid, visceral action combat.|Eliminates menu deaths while increasing combat momentum.|
-|**Pacing Crash in Chapter 2** (Phase 2 Collision)|Manual resource mining required to fuel weapon crafting.|Replace manual mining with automated "Supply Drops" awarded via combat performance.|Deep weapon customization and synergy theorycrafting.|Removes tedious harvesting grind while reinforcing the combat loop.|
-|**Spatial Disorientation** (Phase 3 Subversion)|Removed minimap and HUD navigation icons entirely.|Re-introduce a minimalist compass bar with distance pings; keep full minimap off screen.|Organic, immersive environmental discovery.|Restores navigation clarity without cluttering the screen view.|
+|**Pacing Crash in Chapter 2** (Phase 2 Collision)|Manual resource mining required to fuel weapon crafting.|Replace manual mining with automated "Supply Drops" awarded via combat performance.|Deep weapon customization and interaction theorycrafting.|Removes tedious harvesting grind while reinforcing the combat loop.|
+|**Spatial Disorientation** (Phase 3 Subversion)|Removed minimap and HUD navigation icons entirely.|Re-introduce a minimalist compass bar with distance pings. keep full minimap off screen.|Organic, immersive environmental discovery.|Restores navigation clarity without cluttering the screen view.|
 
 #### Red Flag Diagnostic 4.1: The Over-Correction Trap
 
@@ -354,7 +352,7 @@ Evaluate your proposed redesigns against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your fix is an **Over-Correction**. You must adjust the redesign to protect the core fantasy while removing the friction.
+> - A **YES** marks possible **Over-Correction**. Revisit the proposal with the intended fantasy and test whether it preserves the parts of the experience players value.
 >     
 
 #### Redesign Protocols for Phase 4
@@ -363,21 +361,21 @@ When formulating a fix for a systemic failure, apply one of these three surgical
 
 ##### Protocol A: Surgical Isolation (Decouple & Separate)
 
-If two systems fight for the player's immediate attention, do not delete either system—separate them into alternating phases or distinct camera states so they never collide.
+If two systems compete for immediate attention, try time separation or different camera states before deleting either one. Check whether this changes the pacing or removes useful pressure.
 
 - **Redesign Rule:** _When the player enters (State A), System B is paused or converted into an automated background process until (State A) resolves._
     
 
 ##### Protocol B: Cognitive Offloading (Delegate to Code)
 
-If a secondary mechanic forces players to multitask beyond human CPU capacity during high-stress moments, write code logic to automate or streamline the secondary task.
+Try automating or simplifying a secondary task when it competes with the primary one. Keep meaningful player decisions where they're part of the fantasy and expose what the automation does.
 
 - **Redesign Rule:** _Automate (Secondary Task) via contextual AI triggers whenever the player is actively engaged in (Primary High-Urgency Loop)._
     
 
 ##### Protocol C: Re-Anchoring (Provide Visual / Audio Scaffolding)
 
-If a subverted rule caused player confusion, keep the subversion but add clear visual, audio, or tactile feedback anchors so the player instantly understands the new state.
+If a changed convention confuses players, test stronger cues through sight, sound or haptics. Use equivalent channels for information necessary to play.
 
 - **Redesign Rule:** _Whenever (Subverted Rule) triggers, immediately play (High-Contrast Visual/Audio Cue) to anchor player legibility._
     
@@ -385,8 +383,6 @@ If a subverted rule caused player confusion, keep the subversion but add clear v
 ### Step 3: Spec Sheet Entry
 
 Once Phase 4 is complete, copy the code block below into your team's project vault (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 4: Theoretical Redesign & Fix Protocols
@@ -405,17 +401,17 @@ Markdown
 
 ### Step 1: Concept Guardrail
 
-The ultimate goal of a post-mortem or game teardown is not merely to critique the past—it is to build **institutional memory**.
+A post-mortem only earns its time when someone can use what you learned during the next project.
 
-In game development, the most expensive mistake a studio or developer can make is **Design Amnesia**: finishing a project (or moving to a new one) without codifying what was learned, causing the team to repeat the exact same systemic mistakes two years later on a new codebase.
+**Design Amnesia** is when a team loses useful lessons as people, tools and projects change.
 
-To turn hindsight into foresight, you must convert the specific findings of your teardown into **Transferable Design Rules**. A transferable design rule is a concise, context-free imperative that can be pasted into your team's design vault or project wiki and applied directly to future prototypes.
+A **Transferable Design Rule** records the context, observation and recommended action so the next team can test whether it applies.
 
-Institutional Memory = Codified Design Rules / Total Post-Mortem Insights
+Optional process measure: divide the number of actionable, recorded insights by the number reviewed. This measures documentation coverage, not institutional memory itself.
 
 
 
-If an insight cannot be stated as an actionable "If / Then" or "Never / Always" rule, it remains abstract commentary. Phase 5 is about extracting hard rules that will save your team hundreds of hours on your next project.
+An if-then rule can be useful, but a hypothesis, counterexample or unresolved question can be valuable too. Tag each with its evidence and confidence.
 
 > Cross-reference your extracted rules with the [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] to standardize terminology across your team's documentation vault.
 
@@ -425,18 +421,18 @@ If an insight cannot be stated as an actionable "If / Then" or "Never / Always" 
 
 1. Review the outputs from Phase 1 (Load-Bearing Wins), Phase 2 (Systemic Collisions), Phase 3 (Subversion Failures), and Phase 4 (Redesign Passes).
     
-2. Distill each finding down to a universal, context-free design directive.
+2. Distill each finding down to a contextual design recommendation with its evidence.
     
 3. Map your extracted rules onto the audit table below to verify their clarity and future applicability.
     
 
 #### Phase 5 Audit Table (Rule Extraction Matrix)
 
-|**Source Teardown Finding**|**Original Context**|**Universal Design Rule (Vault Directive)**|**Application to Future Projects**|
+|**Source Teardown Finding**|**Original Context**|**Transferable Design Rule (Vault Directive)**|**Application to Future Projects**|
 |---|---|---|---|
-|**Parry Feedback Win** (Phase 1)|High-risk timing window with instant posture reward.|**Rule 1:** Defensive actions with narrow timing windows must yield immediate offensive action frames, never delayed stat buffs.|Standard directive for all future melee/action prototypes.|
-|**Menu Death Collision** (Phase 2)|Player dying while managing inventory in combat.|**Rule 2:** Never require full-screen menu navigation while the player's avatar is vulnerable in real-time combat space.|Mandatory architectural constraint for UI/UX engineering.|
-|**Minimap Subversion** (Phase 3)|Removing minimap caused spatial disorientation.|**Rule 3:** Removing standard navigation HUD elements requires providing spatial compass anchors or high-contrast visual landmarks.|Pre-production checklist item for open-world design.|
+|**Parry Feedback Win** (Phase 1)|High-risk timing window with instant posture reward.|**Rule 1:** In fast melee combat, try giving a narrow parry window an immediate counterattack opportunity.|Test in future melee/action prototypes with similar pacing.|
+|**Menu Death Collision** (Phase 2)|Player dying while managing inventory in combat.|**Rule 2:** Where menu use isn't meant to be a combat risk, protect players from unavoidable damage during full-screen navigation.|UI/UX and gameplay review item.|
+|**Minimap Subversion** (Phase 3)|Removing minimap caused spatial disorientation.|**Rule 3:** When removing navigation HUD elements, test alternate cues, such as landmarks or compass cues.|Pre-production checklist item for open-world design.|
 
 #### Red Flag Diagnostic 5.1: The Design Amnesia Trap
 
@@ -458,7 +454,7 @@ To ensure an extracted design rule is actionable for future projects, structure 
 
 1. **The Condition:** State the context or mechanic being implemented (_"When implementing real-time combat menus..."_).
     
-2. **The Constraint:** State the non-negotiable design limitation (_"...never occupy more than 25% of screen space or obscure the player avatar..."_).
+2. **The Constraint:** State a testable recommendation (e.g., _'Keep the combat avatar and immediate threats visible while using a menu'_). A numeric screen-space target is a prototype choice, not a universal rule.
     
 3. **The Payoff:** State the psychological or usability goal (_"...so that spatial awareness and combat reactivity remain uninterrupted."_).
     
@@ -466,8 +462,6 @@ To ensure an extracted design rule is actionable for future projects, structure 
 ### Step 3: Spec Sheet Entry
 
 Once Phase 5 is complete, copy the code block below into your team's permanent design vault (Obsidian, Notion, or internal wiki).
-
-Markdown
 
 ```
 ### Phase 5: Transferable Design Rules & Vault Extraction
@@ -489,12 +483,10 @@ Markdown
 
 Once you have completed the forensic audits across Phases 1 through 5, copy the Markdown block below into your team's knowledge base or project vault (Obsidian, Notion, or local wiki).
 
-This synthesized **Design Autopsy Brief** consolidates your findings into a single, permanent reference document. It ensures that the load-bearing wins, systemic failure autopsies, proposed redesign fixes, and extracted design rules are cataloged for your current team and future projects.
-
-Markdown
+The **Design Autopsy Brief** is a place to record findings, proposed redesigns and lessons worth revisiting. Keep the source evidence and any dissent attached to it.
 
 ```
-# [Game Title] — Design Autopsy & Teardown Brief
+# [Game Title]: Design Autopsy & Teardown Brief
 
 > **Status:** Post-Mortem / External Teardown Complete  
 > **Subject Game:** [Title & Version/Build Audited]  
@@ -547,9 +539,11 @@ Markdown
 ---
 
 ## 6. Permanent Transferable Design Rules (Vault Directives)
-*Copy these directives directly into your studio's permanent design wiki:*
+*Record these recommendations, evidence and applicability in your studio's design wiki:*
 
 1. **Directive 1 (Combat / Controls):** 
 2. **Directive 2 (UI / UX / Cognitive Load):** 
 3. **Directive 3 (Pacing / Economy):** 
 ```
+
+Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004).

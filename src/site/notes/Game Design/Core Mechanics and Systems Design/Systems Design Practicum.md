@@ -1,0 +1,96 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper prototype and exercises created for Crafting Play. The initial rules have been checked by enumerating their possible action sequences, not validated with players.
+
+Signal Station is a tiny resource-management game. You can play it with pencil and paper, build it in a spreadsheet or implement it in an engine. The point isn't to turn it into a commercial game. It's to practice defining rules, examining their interactions and changing them with a clear design goal. When you have tested these abstract resource decisions, try [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] to design routes and objectives in a space.
+
+## Design brief
+
+You're a technician recovering salvage from a damaged relay station before a storm arrives. The station has three caches. Your suit has limited energy, and you've only got a few actions' worth of time before the station is unsafe. Recover at least six salvage and get out.
+
+The intended experience is having to plan a route, commit to it and reconsider when an action draws down your reserves. There is no combat, movement simulation or random outcome in this first version. That keeps the [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|game state]] small enough to inspect.
+
+## Setup and rules
+
+Write down your starting state. Energy (E) is 6, time (T) is 5 and salvage (S) is 0. Mark the three caches as uncollected and the recharge as unused. There is no spatial travel between caches. Each listed action includes its travel and interaction cost.
+
+| Action | Energy change | Time cost | Salvage gained | Limit |
+|---|---:|---:|---:|---|
+| A: Sheltered cache | -2 | 2 | 2 | Once |
+| B: Exposed cache | -3 | 1 | 3 | Once |
+| C: Deep cache | -2 | 2 | 4 | Once |
+| Recharge | +2, maximum 6 | 1 | 0 | Once |
+| Exit | -1 | 1 | 0 | Ends the game |
+
+On a turn, choose one action. You must have enough energy and time to pay its full costs before it can start. Recharge requires one time but no energy. It adds up to two energy, capped at six, and can only be used once. Mark a cache collected immediately after a successful action.
+
+The player isn't required to keep enough reserves to exit. This is deliberate, so you can investigate what happens when a legal action makes winning impossible. If the player attempts an unavailable action, nothing changes. Exiting ends the game. You win if you've recovered at least six salvage at that point. If you cannot pay for any remaining legal action, or choose to stop without exiting, you lose. Finishing an action with zero time or energy is allowed.
+
+All information is public. The storm is represented by the time counter.
+
+## Play three routes
+
+Record the state after each action. Compare your results against the table.
+
+| Route | Energy after exit | Time after exit | Salvage | Result |
+|---|---:|---:|---:|---|
+| A, C, Exit | 1 | 0 | 6 | Win |
+| B, C, Exit | 0 | 1 | 7 | Win |
+| A, B, Exit | 0 | 1 | 5 | Lose |
+| B, C, Recharge, Exit | 2 | 0 | 7 | Win |
+
+Collecting all three caches consumes five time before you exit. You can't pay the exit's time cost even if you could solve the energy problem.
+
+Notice that the first two successful routes trade different reserves. If the only objective is to win, each is equally successful. If the player values salvage beyond the requirement, the exposed cache becomes more attractive. Extra time and extra energy have no scoring value at present. Don't claim one route is objectively best without defining what best means.
+
+## Trace the system
+
+This is a simple resource economy. The actions consume energy and time, while caches provide salvage. Time has no way to recover and therefore limits the number of actions. Energy has one recovery source. The goal depends on salvage and the ability to exit.
+
+Draw three columns for E, T and S. Add a row per action and record the before and after values. Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|resource flows]] to identify what enters and leaves each stock.
+
+Then make a state diagram showing where choices become unavailable. A player who collected A and B has E=1, T=2 and S=5. They can exit and lose, or recharge and still lack enough time to collect C and exit. It matters that the game distinguishes an available action from a winning action.
+
+## Run a tuning experiment
+
+Change the exposed cache's energy cost from three to four. Keep everything else the same.
+
+Before testing, make a prediction. B, C and Exit now require a total of seven energy. Without recharging, that route won't work. The player can recover energy after a cache, provided they have enough time for the recharge and remaining actions. The sheltered/deep route remains unchanged.
+
+Play each of the previous routes again, recording the first legal action that differs. Compare B, Recharge, C, Exit with B, C, Recharge, Exit. Both are legal in this variant and finish with E=1, T=0 and S=7.
+
+This is a controlled change, not a decision that the original game was poorly balanced. Use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|tuning]] to decide whether the extra cost helps the intended experience.
+
+## Add one rule at a time
+
+| Experiment | What to observe |
+|---|---|
+| Add a hidden cache with a cost revealed by scouting | Does information gathering create a useful decision? |
+| Make salvage beyond six affect the final score | Do players prioritize the same route or find a new strategy? |
+| Grant a small bonus for spare energy at exit | Does a less lucrative cache now serve a different objective? |
+| Change the recharge to a reusable component at several stations | Does the interaction stay readable and does recovery become too easy? |
+| Replace fixed cache rewards with a visible probability distribution | Does uncertainty create planning or make failure feel arbitrary? |
+
+You don't need to implement all five. Pick one based on what is missing from the prototype. See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|decisions]], [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|systemic composition]] and [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|uncertainty]] for ways to evaluate those changes.
+
+## Conduct a playtest
+
+Give the rules to someone who hasn't read this chapter. Don't explain a preferred route. Ask them to think aloud while choosing. Watch whether they account for the cost of exiting, notice the recharge limit and understand what counts as winning.
+
+Record their route, starting and ending resources, any invalid attempts and what they expected to happen. Ask what changed their mind during the game. If every player immediately identifies a winning route and follows it without reconsidering, the prototype may need a more interesting conflict or new information. If they lose because they didn't know exiting costs time, improve communication before changing the rules.
+
+Compare the observations to the intended experience with the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]].
+
+## Optional implementation brief
+
+Build a screen with three cache buttons, recharge and exit. Display the current resource counters, each action's cost and whether it's been used. Invalid actions should explain why they're unavailable. Use a single state update per accepted request. Keep costs and rewards editable so design can change them without rewriting the game.
+
+Write the acceptance tests before building. Include the case where an action uses the last unit of energy, recharge at maximum capacity, attempting the same cache twice and exiting with exactly six salvage. Follow [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|the specification chapter]] to document the rules. The first milestone is a reliable simulation of the paper version, not a finished presentation.
+
+## Reading alongside the exercise
+
+- [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]]
+- [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]]
+- [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]]

@@ -6,7 +6,7 @@
 
 Calling a game a shooter tells you something about how it plays. Calling it horror tells you something about the experience it's trying to create. Calling it an MMO tells you something about the structure of its shared world. Those labels aren't interchangeable. And a single game can be all three.
 
-Genre dissection is the process of separating those characteristics so you can make better design decisions. You're looking at what players actually do, what the rules make possible, what players expect and why the experience matters to them. The labels are useful when they help you ask the right questions.
+Genre dissection is the process of separating those characteristics so you can make better design decisions. You're looking at what players actually do, what the rules make possible, what players expect and why the experience matters to them. The labels are useful when they help you ask the right questions. If you're studying the subject for the first time, the [[Game Design/Welcome\|Welcome page]] provides a route through the basic design concepts and genre analysis. [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]] helps you translate those activities and expectations into rules you can build. The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] shows how to make those activities possible within playable spaces.
 
 ## What is a genre?
 

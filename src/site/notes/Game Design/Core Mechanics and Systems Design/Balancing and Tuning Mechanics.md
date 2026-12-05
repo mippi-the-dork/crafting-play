@@ -1,0 +1,72 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/balancing-and-tuning-mechanics/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes about parameter changes and the tests needed to support them.
+
+Tuning is the work of changing a system's parameters to produce the behavior you're looking for. Balance is the relationship between those systems, options and outcomes relative to the game's goals. Increasing a weapon's damage is tuning. Establishing whether that weapon has a useful role without crowding out the other weapons is a balance question.
+
+Balance doesn't mean everything has the same value. It means the relationships support the experience you're trying to build.
+
+## Establish the goal before changing numbers
+
+A slow weapon can be balanced against a fast weapon without dealing equal damage per shot. The slow weapon might reward timing and positioning. The fast weapon might help against moving enemies. If their roles are distinct, you'll need more than one metric to compare them.
+
+| Goal | Possible measurement | What it misses |
+|---|---|---|
+| Two tools are useful in different situations | Usage by encounter type | Whether players actually understand their roles |
+| An enemy is threatening but readable | Hit rate and reaction timing | Whether its threat supports the intended emotion |
+| Resource choices stay relevant | Reserves and spending by mission phase | Whether players enjoy making those choices |
+| New players learn a mechanic | Independent completion rate | Whether success came from understanding or luck |
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] to establish what you want to learn. A metric should help identify the problem rather than become the design goal by default.
+
+## Do some math first
+
+Consider a weapon that deals 10 damage per shot, fires three shots per second and has a six-shot magazine. For a simplified timing model, define a full firing phase as two seconds and a reload as two seconds. Ignore misses, travel time and interruptions.
+
+```text
+Damage per magazine = 6 × 10 = 60
+Firing-phase damage rate = 60 / 2 = 30 per second
+Sustained damage rate = 60 / (2 + 2) = 15 per second
+```
+
+A second weapon might deal 20 damage per second continuously without reloading. Which is better? In a short window the first weapon may have an advantage. In a longer fight the second can overtake it. Actual shot timing, reload interruption, enemy health and the length of safe firing windows all matter.
+
+The simplified model treats the magazine as a two-second firing phase. If the implementation fires the first shot immediately or starts the reload at a different point, measure the real cycle rather than treating this calculation as exact.
+
+## Test across situations
+
+A parameter is rarely isolated. Increasing damage can reduce the number of attacks an enemy performs before dying, which changes how often the player must defend, how much healing they need and how quickly they earn rewards. A change made for combat can become a change to the economy.
+
+Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|a dependency map]] to trace the effects. Test changes near thresholds. If enemy health is 100, a weapon dealing 24 damage takes five successful hits, while one dealing 25 takes four. That one-point increase matters at this threshold far more than its percentage change suggests.
+
+| Test | What you're investigating |
+|---|---|
+| Very low and very high values | Sensitivity and accidental breakpoints |
+| Typical players | Performance in common situations |
+| Highly skilled players | Exploitable combinations and mastery |
+| New or less skilled players | Access to learning and recovery |
+| Mixed encounters | How options perform outside their ideal context |
+
+## Make changes you can learn from
+
+1. Save the current baseline and record the design question.
+2. Predict how a change will affect specific behavior.
+3. Change one parameter or a clearly identified group of related parameters.
+4. Test the same situations with the revised version.
+5. Record whether the predictions held and what else changed.
+
+Single-variable experiments improve interpretability, but some mechanics depend on interactions between values. If jump height changes, you may need to adjust gravity and air control together. Document the group and the reason rather than pretending each variable is independent.
+
+Avoid treating small playtest samples as proof that a number works for the entire audience. Combine observed behavior, individual feedback and repeatable measurements. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to identify the largest design problem before making another pass.
+
+## Exercise: compare two balance proposals
+
+Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]]. Compare changing the exposed cache's energy cost against reducing its reward. Each change affects a different resource relationship. Predict which viable routes disappear, which remain and which become attractive. Enumerate the routes or simulate them, then ask players why they prefer one. The preferred option may depend on whether they care about collecting surplus salvage or escaping with more energy.
+
+## Further reading
+
+- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).

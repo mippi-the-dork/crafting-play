@@ -4,11 +4,11 @@
 
 # Action
 
-Action games put a lot of weight on how the player executes a decision in real time. Position, timing, aiming and movement can matter as much as the decision itself. That doesn't mean there's no strategy. Deciding whether to close distance on an enemy is already a tactical decision.
+Action games put a lot of weight on how the player executes a decision in real time. Position, timing, aiming and movement can matter as much as the decision itself. That doesn't mean there's no strategy. Deciding whether to close distance on an enemy is already a tactical decision. [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|Spatial metrics]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]] help make execution and positioning matter in practice.
 
 > **Status: Under Review.** This page covers action and six related branches, with examples drawn from particular games and modes. It is a working genre reference, not a definitive taxonomy.
 
-The categories below overlap. Arcade describes a style or heritage of play, Battle Royale describes an elimination format, and Stealth describes a way of approaching obstacles. They can coexist with [[Shooter]], [[Adventure]] or [[Role-playing]]. Read [[Genre Dissection]] for the approach to classifying games in Crafting Play.
+The categories below overlap. Arcade describes a style or heritage of play, Battle Royale describes an elimination format, and Stealth describes a way of approaching obstacles. They can coexist with [[Shooter]], [[Adventure]] or [[Role-playing]]. Read [[Genre Dissection]] for the approach to classifying games in Crafting Play. For a focused example of how routes and timing matter when other players are making decisions too, read [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|the Fortnite case study]].
 
 ### Attribute Breakdown
 

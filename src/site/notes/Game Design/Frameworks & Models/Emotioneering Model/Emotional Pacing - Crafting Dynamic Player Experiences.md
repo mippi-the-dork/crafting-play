@@ -4,9 +4,9 @@
 
 > **Status: Under Review.** This page is Crafting Play guidance for planning, implementing and testing emotional pacing.
 
-A horror encounter that keeps the player under constant threat for forty minutes might stop being frightening well before it ends. That doesn't mean it needs a cutscene or slower enemies. The player may need a recognizable change in the situation, a moment to think, or a new reason to be afraid.
+A horror encounter that keeps the player under constant threat for forty minutes might stop being frightening well before it ends. That doesn't mean it needs a cutscene or slower enemies. The player may need a recognizable change in the situation, a moment to think, or a new reason to be afraid. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] applies this idea to the arrangement of areas and their transitions.
 
-Emotional pacing is the design of the timing, duration, frequency and transitions of emotional experiences throughout play. It's related to encounter pacing and narrative pacing, but they aren't the same thing. An action sequence can be mechanically demanding without being emotionally intense. A quiet conversation can be emotionally demanding without requiring complicated inputs.
+Emotional pacing is the design of the timing, duration, frequency and transitions of emotional experiences throughout play. It's related to encounter pacing and narrative pacing, but they aren't the same thing. An action sequence can be mechanically demanding without being emotionally intense. A quiet conversation can be emotionally demanding without requiring complicated inputs. If a sequence overwhelms the player with simultaneous tasks rather than the intended pressure, use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the Hybridization Collision Matrix]] to isolate that particular problem.
 
 Think of pacing as the relationship between the situations players encounter and how those situations develop over time.
 

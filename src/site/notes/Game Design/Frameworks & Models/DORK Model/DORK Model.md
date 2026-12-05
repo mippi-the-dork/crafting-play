@@ -6,7 +6,7 @@
 
 You can build a mechanic that passes every functional test and still watch players use it in ways you didn't expect. The controls work, the damage numbers are correct, and the AI does what the spec says. But something about the experience is wrong.
 
-DORK is a way to approach that kind of problem. It connects design intent, the relationships between mechanics, the reliability of the game and the timing of important moments. It also accounts for the work the team has to do to get there.
+DORK is a way to approach that kind of problem. It connects design intent, the relationships between mechanics, the reliability of the game and the timing of important moments. It also accounts for the work the team has to do to get there. When you're ready to turn that intent into something testable, use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications and system validation]]. [[Game Design/Level and Encounter Design/Level Design Fundamentals\|Level design fundamentals]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]] provide ways to investigate these questions in a level.
 
 | Principle | The practical question |
 |---|---|

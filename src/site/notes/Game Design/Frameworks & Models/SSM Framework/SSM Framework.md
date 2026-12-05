@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains Thomas Grip's published #SSM framework and applies it to design diagnosis, narrative and adaptive gameplay.
 
-A player walks up to a door, sees a handle, presses interact, and nothing happens. Is the door locked? Is it decorative? Did the input fail? The game knows exactly what happened. The player doesn't.
+A player walks up to a door, sees a handle, presses interact, and nothing happens. Is the door locked? Is it decorative? Did the input fail? The game knows exactly what happened. The player doesn't. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics, rules and game state]] explains how to model the conditions that determine what the door does.
 
 Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article *The SSM Framework of Game Design*. It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
 

@@ -10,7 +10,7 @@ This is one way the [[DORK Model]] supports Organic Integration and Kairos Momen
 
 ## The two-way relationship
 
-A feedback loop connects a player's action to the resulting state of the game, which in turn informs another action. Here, we're interested in how that relationship encourages or challenges creative choices. This isn't the same as the technical distinction between positive and negative feedback loops in systems design. A positive feedback loop amplifies a change, while a negative one counteracts it. Neither term simply means a good or bad response.
+A feedback loop connects a player's action to the resulting state of the game, which in turn informs another action. Here, we're interested in how that relationship encourages or challenges creative choices. This isn't the same as the technical distinction between positive and negative feedback loops in systems design. A positive feedback loop amplifies a change, while a negative one counteracts it. Neither term simply means a good or bad response. The [[Game Design/Theory/Case Studies/Minecraft - Game Theory\|Minecraft case study]] is useful for thinking about the same relationship when creative actions affect other people in a shared space.
 
 Consider a puzzle with several movable objects and switches. The designer intended the player to put a crate on a pressure plate. Instead, the player rolls a heavy barrel onto it. If both objects satisfy the plate's weight rule, the door opens. The game doesn't need special dialogue telling the player how clever they are. The rule itself acknowledges the solution.
 

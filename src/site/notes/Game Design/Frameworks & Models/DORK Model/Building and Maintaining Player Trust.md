@@ -8,7 +8,7 @@ A player learns that dodging through an enemy's attack avoids damage. An hour la
 
 The problem isn't that they took damage. It's that they no longer know whether the knowledge they gained earlier is useful.
 
-Player trust is a player's willingness to rely on the game's rules, signals, commitments and operation. It develops through experience. A difficult game can earn trust when its challenges are understandable, while a forgiving game can lose it if its responses seem arbitrary.
+Player trust is a player's willingness to rely on the game's rules, signals, commitments and operation. It develops through experience. A difficult game can earn trust when its challenges are understandable, while a forgiving game can lose it if its responses seem arbitrary. In multiplayer, that confidence also depends on whether everyone plays under the agreed rules. [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] looks at the limits of design's role in protecting those rules.
 
 ## The social contract
 

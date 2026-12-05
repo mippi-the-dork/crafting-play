@@ -1,0 +1,79 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/mechanic-specifications-and-system-validation/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working chapter on documenting and validating playable rules.
+
+A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested.
+
+The more a feature interacts with other systems, the more important the agreement becomes. You don't have to tell an engineer how to implement every detail. You do have to explain what behavior the game needs to support.
+
+## Start with intent
+
+For a powered gate, the intent might be that the player must decide whether to spend scarce energy on a shortcut. The gate should behave like other powered equipment, and the player should understand the cost before committing.
+
+That gives the team a reason for the rule. It also gives them a way to evaluate alternatives. If spending energy to open the gate never affects another decision, the implementation could be correct and the mechanic could still fail.
+
+Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|the player fantasy]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] to check that the feature serves the game. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] for shared interaction patterns.
+
+## Describe the observable behavior
+
+| Field | Example specification |
+|---|---|
+| Player action | Interact with the closed gate |
+| Requirements | Player within valid interaction range, gate closed, at least two energy units |
+| Cost | Two energy units, paid once on the accepted request |
+| Result | Gate enters Opening and finishes in Open |
+| Duration | One second of game simulation time |
+| Feedback | Show cost before commitment, signal acceptance immediately and show opening motion |
+| Rejection | Insufficient energy leaves the gate and resource amount unchanged and explains why |
+| Repeat input | Ignore additional open requests while Opening or Open |
+| Persistence | Save the gate state, opening progress and whether cost has been paid |
+
+Define whether being powered means continuous power or whether the original payment is sufficient. Unlike the continuously powered gate in the mechanics and state chapter, this version uses a one-time payment. In this specification the gate uses the payment, then continues opening when the player leaves or the rest of the station loses power. That's a design decision, not an assumption that all gates should behave this way.
+
+## Draw the states
+
+```text
+Closed -> Opening -> Open
+          (1 sec)
+```
+
+The first transition requires a valid request and payment. The second happens after one second. The state is Open thereafter. This version has no closing action. If closing is required, define it as another transition with its own collision, interruption and feedback rules.
+
+If two valid requests arrive close together, the game must accept at most one and spend energy once. How the team enforces that behavior is an implementation choice. In a networked game, talk to the relevant engineers about which machine is authoritative and how delayed or repeated requests are handled. Don't write a design document pretending a client-side check is sufficient.
+
+## Acceptance tests
+
+| Starting state | Action | Expected result |
+|---|---|---|
+| Closed, energy 2, in range | Interact | Opening, energy 0 |
+| Closed, energy 1, in range | Interact | Closed, energy 1, rejection signal |
+| Closed, energy 2, out of range | Interact | Closed, energy 2 |
+| Opening, energy 4 | Repeated interact | Opening, energy 4, no second charge |
+| Opening at 0.5 seconds | Save and load | Opening resumes from saved progress, no second charge |
+| Opening at 1 second | Complete transition | Open, no additional charge |
+| Open | Interact | Open, no charge |
+
+Specify whether the gate can be crossed before the animation completes. If the geometry is also blocking the shortcut, collision must agree with the documented traversal state. That detail needs level design and engineering input.
+
+## Test the design separately from implementation
+
+Acceptance tests answer whether the game behaves as specified. Design validation answers whether that behavior produces the intended experience. A gate that correctly charges two energy every time can be irrelevant if energy is plentiful.
+
+Set up a short level where opening the gate saves enough time to be tempting but uses energy that is useful somewhere else. Observe whether players see the choice, understand the cost, try different routes and learn from the consequences. Test with different starting energy amounts.
+
+[[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Iterative prototyping]] and the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] provide more ways to investigate a design hypothesis. [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Tuning]] helps when the behavior works but the relationships between values don't.
+
+## Keep documentation usable during production
+
+A specification needs an owner who can answer design questions. Make approved changes visible to the relevant people. Record which version a test refers to, and distinguish values intended for tuning from behavioral rules that other features rely on. A programmer shouldn't have to infer the intended result from a chat conversation, and a level designer shouldn't have to read source code to know whether a door will remain open after loading.
+
+## Exercise: write a minimum useful spec
+
+Choose an interaction from your prototype. Write its intent in one sentence, its valid inputs and outcomes in a table and its states in a simple diagram. Add five tests, including a failed request, an exact boundary and an interruption. Give it to another person without explaining it. Mark every question they need to ask before they could build it.
+
+## Further reading
+
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*, second edition.
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

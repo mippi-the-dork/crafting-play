@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is an applied design guide for expressing theme through the game as a whole.
 
-A game about loyalty can ask the player to help a friend at a cost to themselves. A game about exploitation can give the player a reason to question a system they've benefited from. The theme comes through in what the game asks players to consider, not just in what its characters say.
+A game about loyalty can ask the player to help a friend at a cost to themselves. A game about exploitation can give the player a reason to question a system they've benefited from. The theme comes through in what the game asks players to consider, not just in what its characters say. [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental storytelling]] explores how spatial evidence can support or contradict those themes.
 
 Thematic consistency is the relationship between the ideas a game explores and the way its mechanics, story, setting, characters and presentation express those ideas. It doesn't require the game to have a clear moral, and it doesn't mean every action needs to carry a symbolic meaning.
 

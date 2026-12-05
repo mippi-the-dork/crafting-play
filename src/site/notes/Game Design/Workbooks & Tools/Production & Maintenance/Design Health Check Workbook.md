@@ -2,15 +2,17 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/","dg-note-properties":{}}
 ---
 
+**Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review date and acceptance test for each change.
+
 # How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Mid-Dev Reality Check
 
-You do not need a formal degree in game design to use this workbook. Whether you are a Lead Designer looking for an objective framework to align your team, a solo developer wearing every hat, or an engineer or artist forced to make design calls without formal training trying to figure out why a build isn't landing, this guide is designed for your workflow.
+Use this workbook when a playable build isn't meeting the intended experience and you need to agree on what to fix next. It's for designers, producers and the people building the game together. Use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] when the rules work but their parameters produce the wrong relationships. [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|Level playtesting]] offers a record of spatial observations and competing explanations.
 
-When a game in active production feels unrewarding, clunky, or overwhelming, the natural instinct for many teams is to **add more content**, more weapons, larger maps, or extra UI meters. In mid-production, this is almost always a mistake. Adding content on top of an unrefined core engine only multiplies your bug debt, slows down build iteration, and masks underlying design flaws.
+More content can help when the loop is working and players need variety. But if players can't read, control or understand the existing loop, more weapons and levels can make iteration slower and the problem harder to isolate. The [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Living Context Brief]] is worth revisiting if a team has lost track of which ideas were experiments and which were committed features.
 
-Without a dedicated designer, cross-disciplinary teams often fall into **subjective design debates** (_"I think this mechanic is cool"_ vs. _"I think it's annoying"_). These arguments usually end in bad compromises where everyone's ideas stay in the build, leading to "Feature Soup."
+Instead of debating whether a mechanic is cool, get the team watching the same playtest and agree what evidence would change your minds.
 
 The mindset of this workbook is **surgical reduction**:
 
@@ -25,18 +27,20 @@ The mindset of this workbook is **surgical reduction**:
 
 Before starting Phase 1, gather your mid-production materials. You do not need formal design documentation, just real observations from your project:
 
-- **A Playable Build:** A vertical slice, prototype, or alpha build playable for at least 10–15 minutes.
+- **A Playable Build:** A prototype, vertical slice or alpha that lets you observe the actions under review. Ten to fifteen minutes may be enough for a short loop, but longer sessions may be needed for pacing or progression.
     
-- **Playtest Observations:** Unfiltered notes, screen recordings, or bug reports from 3–5 playtesters (or your own candid notes during a play session).
+- **Playtest Observations:** Start with three to five testers if that's what you have. Treat the findings as formative observations, not a representative sample. Broaden the sample and test again when the stakes warrant it.
     
 - **The "Pain List":** A list of features players consistently ignore or complain about, alongside the features your engineering and art teams spend the most time bug-fixing.
     
 - **Core Reference:** Keep [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] open if you need to review how genre conventions act as structural scaffolding rather than rigid rules.
     
 
+Before diagnosing a feature, check its earlier [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|concept stress-test]] notes if they exist. Identify which assumptions were tested and which became commitments without a test. Reuse the decision ID from the context brief, add the current build and observed behavior, then record what changed. If the fix creates a new problem, keep that evidence attached to the same decision rather than marking the issue resolved because the task is closed.
+
 ### 3. The 3-Step Micro-Framework
 
-Every phase in this workbook follows a standardized 3-step loop. Work through each phase sequentially with your team, do not skip ahead, as each diagnostic builds directly on the outputs of the previous section.
+Every phase uses the same three steps. Work through the relevant phases in order when possible, but return to earlier questions when a new dependency appears.
 
 |**Step**|**Phase Stage**|**Primary Action**|**Plain-English Meaning**|**Expected Output**|
 |---|---|---|---|---|
@@ -46,13 +50,13 @@ Every phase in this workbook follows a standardized 3-step loop. Work through ea
 
 ### 4. Protocol: The 3 Recovery Action Paths
 
-When an audit table triggers a **Red Flag Warning**, do not panic, ignore it, or try to fix it by adding more UI. Choose one of three explicit recovery actions to resolve the issue:
+A **Red Flag Warning** is a reason to investigate, not an automatic diagnosis. Choose a recovery path after checking the evidence, then test the smallest reversible change that could address the issue.
 
 |**Recovery Path**|**Operational Meaning**|**When to Use It**|**Team Consensus Rule**|
 |---|---|---|---|
-|**Path A: Isolate & Re-tune**|Freeze new feature work; spend 1 sprint strictly fixing control responsiveness, sounds, visual feedback, and game feel for the core mechanic.|When a mechanic is conceptually correct, but feels floaty, unresponsive, or dull to play in live sessions.|_"We will not write new systems until pressing this button feels good in a grey box."_|
-|**Path B: Mechanical Demotion**|Convert a complex, active player task into an automated or passive background system managed by code.|When a secondary feature forces players to multitask too much during high-stress combat moments.|_"If players ignore this menu during combat, the code will handle it automatically."_|
-|**Path C: Surgical Cut**|Completely excise a feature from the build and re-route its resource inputs directly to systems that are already working.|When a feature takes massive programming/art time to maintain but adds almost no fun for the player.|_"If a feature costs 40% of our bug time but delivers 5% of the fun, it gets deleted."_|
+|**Path A: Isolate & Re-tune**|Timebox a pass on the core controls, feedback and feel. Coordinate dependencies with production.|When a mechanic is conceptually correct, but feels floaty, unresponsive, or dull to play in live sessions.|_"We will test the core action before expanding it."_|
+|**Path B: Mechanical Demotion**|Convert a complex, active player task into an automated or passive background system managed by code.|When a secondary feature forces players to multitask too much during high-stress combat moments.|_"If players ignore this menu during combat, test whether automation preserves the intended decisions."_|
+|**Path C: Surgical Cut**|Completely excise a feature from the build and re-route its resource inputs directly to systems that are already working.|When a feature takes massive programming/art time to maintain but adds almost no fun for the player.|_"If a feature absorbs disproportionate time, evaluate value, dependencies and removal cost."_|
 
 
 
@@ -60,7 +64,7 @@ When an audit table triggers a **Red Flag Warning**, do not panic, ignore it, or
 
 ### Step 1: Concept Guardrail
 
-A mechanic can look brilliant on a pitch deck and still feel "dead" when played. In game development, **Game Feel** (or "Juice") is not mere polish, it is the primary language your game uses to communicate with the player's brain.
+A mechanic can look great on paper and still feel wrong in the build. **Game feel** is the experience of controlling and interacting with the game. **Juice** refers to expressive feedback that makes an action easier to read or more satisfying. They're related, but not interchangeable.
 
 Every core interaction relies on a 4-part feedback chain:
 >Input (Button Press) -> Action (Code Execution) -> Feedback (Visual / Audio / Haptics) -> Payoff (Player Satisfaction)
@@ -68,7 +72,7 @@ Every core interaction relies on a 4-part feedback chain:
 
 If any single link in this chain breaks down, non-designer playtesters won't use technical vocabulary. Instead, they will describe the game with broad complaints: _"The controls feel floaty," "Combat feels boring," "I couldn't tell if my weapon was hitting,"_ or _"I didn't realize I was taking damage."_
 
-When a build isn't landing, developers often assume the game needs _more systems_. In reality, the existing core loop is usually suffering from a broken feedback chain. Before adding new mechanics or content, you must audit the physical feedback of your primary 30-second interaction in total isolation.
+Before adding systems, check the primary action in context. A feedback problem is one possibility. Rules, challenge, camera, goals and the value of the outcome can be just as important.
 
 > Review [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] to verify whether your core loop's physical feedback matches the primary psychological driver you established during preproduction.
 
@@ -102,29 +106,29 @@ Evaluate your live build against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your build has triggered **Red Flag 1.1: The Flat Core Loop**. Your core loop lacks responsiveness and physical feedback. Adding more levels, enemies, or narrative to this build will not fix player retention.
+> - A **YES** marks a possible **Flat Core Loop**. Identify which link is failing and test a fix. If the action is readable but the decision is still uninteresting, investigate the rules or payoff rather than adding effects.
 >     
 
 #### Resolution Protocols for Red Flag 1.1
 
 ##### Protocol A: The Juice Sprint (Isolate & Re-tune)
 
-Freeze all work on new levels or secondary features for 1 sprint. Focus 100% of team effort on amplifying the physical feedback of your primary core action:
+Timebox a focused pass with the people needed to fix the action. Coordinate the sprint with production instead of automatically stopping the entire team.
 
-- **Visuals:** Add screen shake, camera lean, muzzle flashes, impact sparks, hit-pause (freeze frames), and clear UI hit-markers.
+- **Visuals:** Try hit pause, impact effects, camera motion or clear UI markers where appropriate. Too much shake and flash can make an action harder to read or uncomfortable. Support reduced-motion options.
     
-- **Audio:** Replace weak placeholder sounds with punchy, distinct audio effects; add clear audio cues for success and failure states.
+- **Audio:** Replace weak placeholder sounds with punchy, distinct audio effects. add clear audio cues for success and failure states.
     
 - **Feel:** Reduce input lag, widen animation cancel windows, and tighten movement stop/start responsiveness.
     
-- **The Grey-Box Test:** Test this action in a blank, untextured grey-box environment. If pressing the button isn't inherently satisfying in a grey box, it isn't ready for the full game.
+- **The Grey-Box Test:** Try the action with basic assets and sufficient feedback. Compare against the full build. Some actions rely on context, sound or pacing to make sense.
     
 
 ##### Protocol B: The Input Streamlining Pass
 
 If playtesters avoid a feature due to menu or control frustration:
 
-- Cut the required button presses or menu clicks in half.
+- Remove unnecessary steps while preserving meaningful choices and preventing accidental actions.
     
 - Convert multi-click sub-menus into a single contextual button press or quick radial wheel (e.g., point at a target and press one button to order a squad, rather than opening a tactical menu).
     
@@ -132,8 +136,6 @@ If playtesters avoid a feature due to menu or control frustration:
 ### Step 3: Spec Sheet Entry
 
 Once Phase 1 is validated and resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 1: Core Loop & Playtest Reception Audit
@@ -152,9 +154,9 @@ Markdown
 
 ### Step 1: Concept Guardrail
 
-If you come from an engineering background, think of the player's brain as a **single-threaded CPU**. If you come from an art or UI background, think of the player's brain as a **focal canvas with limited screen real estate**.
+Think about how much attention each action demands. The brain isn't literally a single-threaded CPU. Players can perform some tasks concurrently, especially once practiced, but competing demands can exceed their available attention.
 
-When you combine multiple genres (e.g., FPS + RTS + Factory Automation), you are asking the player's "human CPU" to process radically different types of cognitive tasks at the exact same time:
+Combining genres can put different demands on the player at the same time. For example, an action-strategy hybrid might combine:
 
 - **Reflexive / Twitch Tasks (Action / FPS):** High urgency, hyper-local focus, immediate muscle memory.
     
@@ -163,9 +165,9 @@ When you combine multiple genres (e.g., FPS + RTS + Factory Automation), you are
 - **Systemic / Logic Tasks (Automation / Simulation):** Low urgency, deep problem-solving, input-to-output optimization.
     
 
-When two or three of these tasks demand immediate attention simultaneously, the player experiences **Cognitive Overload**.
+When those tasks compete for the same inputs, view or attention, players may miss information or abandon one system. The amount of pressure they can handle depends on skill, timing, accessibility and the intended challenge.
 
-Trained designers use this phase to catch systemic friction early; non-designers can use it to settle team deadlocks (_"Why are players ignoring the RTS mechanics we spent three months coding?"_). The problem is rarely that a feature is "bad", it is that the game is asking the player to run two high-stress mental threads at the same second.
+Watch where players stop using a feature and ask what made it hard to use. An unhelpful reward, unclear instruction or incompatible input can look like overload. Test those alternatives too.
 
 > When mechanics from different genres fight for the same mental thread or screen space, consult [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to see pre-cataloged collision types and industry-standard resolution patterns.
 
@@ -185,7 +187,7 @@ Trained designers use this phase to catch systemic friction early; non-designers
 |**Clashing Mechanics**|**Playtest Symptom (What Players Do)**|**Internal Team Argument**|**Real Systemic Friction Type**|
 |---|---|---|---|
 |**FPS Shooting + RTS Squad Command**|Players ignore squad commands completely and play it as a pure FPS.|_"Engineers spent weeks on squad AI, but players never order them during combat!"_|**Attention Split:** The player cannot look down a sniper scope and scan a minimap simultaneously.|
-|**Direct Combat + Base Building**|Players get blown up while sitting motionless in a base-construction menu.|_"Artists want immersive menus; coders say players keep dying while browsing them."_|**Avatar Vulnerability:** The player's physical avatar is undefended while their mind is in a menu.|
+|**Direct Combat + Base Building**|Players get blown up while sitting motionless in a base-construction menu.|_"Artists want immersive menus. coders say players keep dying while browsing them."_|**Avatar Vulnerability:** The player's physical avatar is undefended while their mind is in a menu.|
 |**Action Fighting + Supply Automation**|Players run out of ammo mid-boss fight because a factory belt jammed miles away.|_"The economy is broken because players can't fix factory bottlenecks during boss fights."_|**Pacing Contradiction:** High-urgency survival vs. low-urgency maintenance.|
 
 #### Red Flag Diagnostic 2.1: The Human CPU Bottleneck
@@ -199,30 +201,30 @@ Evaluate your live build against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your build has triggered **Red Flag 2.1: The Human CPU Bottleneck**. Your combined genres are fighting for the same mental thread. Adding more tutorial pop-ups will not fix this; you must change the systemic rules handling the collision.
+> - A **YES** marks a possible **Human CPU Bottleneck**. Check whether the difficulty is intended, then compare changes to timing, input, information and incentives.
 >     
 
 #### Resolution Protocols for Red Flag 2.1 (Objective Team Rules)
 
-When your team is deadlocked on how to fix a clashing feature, do not compromise by adding more UI clutter. Apply one of these three hard rules:
+When mechanics collide, try one of these three approaches. Don't assume the solution needs more UI or that fewer tasks is always better.
 
 ##### Protocol A: Temporal Separation (The "One Thing at a Time" Rule)
 
-Separate conflicting mechanics in time so they never demand high cognitive focus simultaneously.
+Separate conflicting demands in time where doing so preserves the desired pacing and challenge.
 
 - **Systemic Rule:** If System A requires high reflexes (combat) and System B requires deep planning (building/automation), split gameplay into distinct, alternating phases (e.g., _Phase 1: Safe Build/Planning Phase_ $\rightarrow$ _Phase 2: High-Urgency Defense Phase_).
     
 
 ##### Protocol B: Cognitive Offloading (Delegate to Code)
 
-If two systems must occur at the same time, write code to automate or protect the secondary system so the player doesn't have to micromanage it under stress.
+If two tasks must overlap, try automating or protecting the lower-priority task. Keep player agency where the decision matters.
 
 - **Systemic Rule:** When the player enters a top-down strategic view or menu, an **Autopilot AI** automatically takes over their physical character, causing it to duck into cover and enter defensive fire mode until the player returns.
     
 
 ##### Protocol C: HUD Abstraction (Simplify the View)
 
-If secondary sub-menus distract from the primary action view, remove full-screen interfaces and replace them with rapid contextual overlays.
+If full-screen menus distract from the primary action, test a contextual overlay or a safe time to open the menu. Preserve readable targets and accessibility.
 
 - **Systemic Rule:** Replace multi-click menus with a single 3D world ping or a quick radial wheel that executes in under 0.5 seconds without closing the primary 1st/3rd-person camera view.
     
@@ -230,8 +232,6 @@ If secondary sub-menus distract from the primary action view, remove full-screen
 ### Step 3: Spec Sheet Entry
 
 Once Phase 2 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 2: Hybridization Friction & Cognitive Overload
@@ -253,13 +253,13 @@ In mid-production, the most dangerous systems aren't the ones that are obviously
 
 A Parasite Mechanic is a secondary system that consumes a massive portion of your team's programming, art, and QA bandwidth while contributing almost zero noticeable fun, depth, or retention for the player.
 
-> High Maintenance Effort + Low Playtest Value = Parasite Feature
+> High maintenance effort combined with low demonstrated player value is a reason to investigate a possible parasite feature, not a numerical cost-benefit equation.
 
 
 
 Teams usually fall into the **Sunk Cost Trap**: _"We spent three months coding custom physics for destructible base walls, so we can't just throw it away!"_
 
-If an engineer spends 40% of their week fixing edge-case bugs on a feature that playtesters barely notice or actively complain about, that feature is actively starving your core engine of polish. Trained designers use this phase to run cold, objective audits on feature ROI; non-designer teams can use it to break sunk-cost paralysis and cut feature debt safely.
+If an engineer spends 40% of their week fixing one feature, investigate its value, dependencies and actual maintenance cost. That percentage is an example. A feature players rarely notice may still support accessibility, performance or another important system.
 
 >To learn how to evaluate feature cost multipliers, system-dependency risk, and load-bearing mechanics, consult [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]].
 
@@ -279,33 +279,33 @@ If an engineer spends 40% of their week fixing edge-case bugs on a feature that 
 |**Implemented Feature**|**Maintenance & Bug Effort**|**Playtest Value / Fun Output**|**Team Reality / Symptom**|**Feature Classification**|
 |---|---|---|---|---|
 |**Direct Vehicle Combat**|Low (Stable core code)|**High** (Players love it)|Primary driver of player engagement.|**Core Engine (Keep)**|
-|**Factory Conveyor Belts**|**High** (Spline bugs, pathing errors)|Medium (Niche appeal)|Eats 30% of engineering time; causes performance drops.|**High-Debt Supporting**|
-|**Dynamic Weather & Mud**|**High** (Tire physics bugs, GPU load)|**Low** (Players don't care)|Constant physics glitches; zero impact on core tactics.|**Parasite Feature (Cut)**|
+|**Factory Conveyor Belts**|**High** (Spline bugs, pathing errors)|Medium (Niche appeal)|Eats 30% of engineering time. Causes performance drops.|**High-Debt Supporting**|
+|**Dynamic Weather & Mud**|**High** (Tire physics bugs, GPU load)|**Low** (Players don't care)|Constant physics glitches. zero impact on core tactics.|**Parasite Feature (Cut)**|
 |**Manual Ammo Crafting**|Medium (UI & inventory bugs)|**Low** (Annoys players)|Players run out of ammo mid-fight and complain about menus.|**Parasite Feature (Cut)**|
 
 #### Red Flag Diagnostic 3.1: The Parasite Feature Trap
 
 Evaluate your live build against these two pass/fail conditions:
 
-- **Condition A (Maintenance Imbalance):** Is your team spending **more than 30% of sprint time** fixing bugs on secondary or cosmetic systems while your primary core loop still feels unpolished?
+- **Condition A (Maintenance Imbalance):** Is a large share of sprint time (30% as an illustrative review trigger) going toward secondary systems while the core loop needs work?
     
 - **Condition B (The Unread Log):** Is there a complex mechanics pipeline (e.g., crafting trees, weather simulation, diplomacy meters) that playtesters consistently ignore unless forced by a pop-up tutorial?
     
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your build has triggered **Red Flag 3.1: The Parasite Feature Trap**. You are carrying design debt that will slow down your entire production pipeline.
+> - A **YES** marks a possible **Parasite Feature Trap**. Check the opportunity cost, evidence and dependencies before cutting or simplifying anything.
 >     
 
 #### Resolution Protocols for Red Flag 3.1 (Surgical De-Escalation)
 
-When a feature is classified as a Parasite Feature, apply one of these two recovery protocols:
+When a feature's costs outweigh its intended value, examine one of these recovery paths with design, engineering, art and QA:
 
 ##### Protocol A: Surgical Amputation (Delete & Replace with Static Values)
 
-Remove the complex, bug-prone system entirely from code and replace its design purpose with a simple static variable or passive buff.
+Test whether a simpler rule preserves the player's experience and doesn't remove a meaningful choice. Estimate the cut and migration costs first.
 
-- **Example Fix:** Delete the bug-heavy dynamic mud/weather physics system. Replace it with a static +10% speed buff on paved roads and a simple visual particle spray. You gain 100 hours of engineering time back while preserving the visual fantasy.
+- **Example Fix:** Replace a costly dynamic mud system with a fixed +10% road speed modifier and appropriate visual feedback. This is a hypothetical tuning choice. Measure actual time saved and gameplay effects.
     
 
 ##### Protocol B: Systemic Consolidation (Merge Weak Systems)
@@ -318,8 +318,6 @@ If two secondary features are individually weak and fiddly, collapse them into a
 ### Step 3: Spec Sheet Entry
 
 Once Phase 3 is completed, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 3: Design Debt & Parasite Feature Elimination
@@ -348,7 +346,7 @@ Because game systems are interconnected, engineers often object to cuts by sayin
 
 Faced with weeks of refactoring, teams frequently surrender and keep bad mechanics in the build.
 
-The goal of Phase 4 is **safe systemic decoupling**. You do not need to rewrite your entire codebase to delete a bad feature. By using "Stubbing" techniques or reverting custom systems back to industry-standard conventions, you can isolate the bad mechanic, bridge the gap for dependent systems, and safely remove player-facing friction in a single afternoon.
+Phase 4 is about reducing dependencies safely. A stub (a temporary substitute for a system output) can keep a prototype testable. Engineering needs to evaluate save data, networking, interfaces and long-term cleanup before committing the change.
 
 > When replacing a broken custom mechanic with a familiar industry standard, consult [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] to preserve player legibility and control familiarity.
 
@@ -369,7 +367,7 @@ The goal of Phase 4 is **safe systemic decoupling**. You do not need to rewrite 
 |**Target Feature to Cut**|**Connected Dependent Systems**|**Technical Breakage Risk**|**Decoupling / Bridge Solution**|
 |---|---|---|---|
 |**Manual Ammo Crafting Menu**|Weapons System, Loot Drops, Inventory UI|**High** (Guns crash if ammo pool isn't fed by crafting script).|**Stub & Bridge:** Remove the crafting menu. Make enemies drop flat ammo packs directly into the gun's existing ammo counter.|
-|**Custom Vehicle Physics Script**|Vehicle Health, Driving UI, Enemy Pathfinding|**High** (AI relies on custom raycasts to track vehicles).|**Reversion to Standard:** Replace custom physics script with standard engine vehicle controller; pass identical transform data to AI.|
+|**Custom Vehicle Physics Script**|Vehicle Health, Driving UI, Enemy Pathfinding|**High** (AI relies on custom raycasts to track vehicles).|**Reversion to Standard:** Replace custom physics script with standard engine vehicle controller. pass identical transform data to AI.|
 |**Complex Base Power Grid**|Turrets, Shield Generators, Factory Belts|**Medium** (Turrets check power grid state before firing).|**Static Override:** Remove power lines. Hard-code `isPowered = true` on all placed structures.|
 
 #### Red Flag Diagnostic 4.1: Cascade Dependency Risk
@@ -383,32 +381,30 @@ Evaluate your live build against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your project has triggered **Red Flag 4.1: Cascade Dependency Risk**. You are letting legacy code hold your game's design hostage.
+> - A **YES** marks **Cascade Dependency Risk**. Map dependencies and migration cost with engineering before agreeing on the cut.
 >     
 
 #### Resolution Protocols for Red Flag 4.1 (Decoupling Strategies)
 
-Do not attempt a massive full-code refactor during mid-production. Apply one of these two decoupling protocols to execute a clean cut:
+Compare a focused decoupling change against the cost of a larger refactor. Two options to consider:
 
 ##### Protocol A: The Stub & Bridge Method (Hard-Coded Feeders)
 
 Instead of deleting the underlying variables that dependent systems rely on, remove the complex player-facing mechanic and replace its output with a hard-coded "Stub" value.
 
-- **The Rule:** If System B expects a value from System A (e.g., _Turrets require Power from Power Grid_), delete the player-facing Power Grid UI/building mechanic, but leave a simple background script that feeds a constant `Power = 100` to System B. Dependent code stays stable, but the player no longer suffers through a clunky mechanic.
+- **The Rule:** If System B expects a power value from System A, test a temporary constant such as `Power = 100` in an isolated build. Confirm expected units, saves, authoritative state and formerly unpowered cases. Track the stub's owner, expiry and replacement plan.
     
 
 ##### Protocol B: Reversion to Industry Standard
 
-If a custom-coded control scheme, inventory system, or camera transition is creating cascade bugs, scrap the custom solution entirely and drop in a standard, proven template or engine default.
+If a custom controller, inventory or camera creates costly bugs, compare it against a simpler or familiar alternative. Don't replace a system without checking what else depends on its behavior.
 
-- **The Rule:** Replace custom, fragile input/inventory code with standard engine components (e.g., Unity/Unreal default character controllers or standard 2D grid inventory assets). Grounding the game in standard conventions reduces code friction and instantly improves player legibility.
+- **The Rule:** Evaluate maintained engine components or appropriate assets against the project's requirements. Familiar controls and stable interfaces may reduce risk, but migration, licensing, accessibility and edge cases still need testing.
     
 
 ### Step 3: Spec Sheet Entry
 
 Once Phase 4 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 4: The Surgical Cut & Dependency Matrix
@@ -427,7 +423,7 @@ Markdown
 
 ### Step 1: Concept Guardrail
 
-The transition from Vertical Slice to Alpha is where projects either stabilize or quietly die of exhaustion. The primary killer of mid-production builds is **Design Ambiguity**.
+The transition from vertical slice to alpha often exposes gaps in feature decisions and dependencies. If a team keeps changing the rules that other disciplines need to build around, it becomes harder to plan work.
 
 When a core mechanic remains partially designed or subject to ongoing tweaks, it creates a massive production bottleneck across every discipline:
 
@@ -441,7 +437,7 @@ When a core mechanic remains partially designed or subject to ongoing tweaks, it
 >Design Ambiguity ──> Engineering Over-Architecture + Wasted Art Assets ──> Production Choke Point
 
 
-Alpha does not mean "polished and bug-free", it means **Feature Complete**. Once you enter the Alpha Hardening phase, the feature list is locked. No new mechanics, no extra sub-systems, and no "quick little ideas" are allowed into the build. 100% of team bandwidth shifts from _feature creation_ to _balancing, bug fixing, performance optimization, and feel tuning_.
+Agree what alpha means for this project. Many teams use it for a feature-complete milestone, but definitions vary. Freeze or constrain new scope as appropriate, and protect time for tuning, bug fixing, accessibility, performance and content completion.
 
 >For strategies on calculating production velocity, setting hard feature boundaries, and preventing late-stage scope creep, consult [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]].
 
@@ -461,10 +457,10 @@ Alpha does not mean "polished and bug-free", it means **Feature Complete**. Once
 
 |**Feature / System**|**Current Build Status**|**Production Bottleneck Created**|**Playtest Necessity**|**Alpha Scope Action**|
 |---|---|---|---|---|
-|**Primary Vehicle Weapons**|80% Complete|Low (Stable code; needs balancing)|**Critical** (Core combat)|**Lock & Polish**|
+|**Primary Vehicle Weapons**|80% Complete|Low (Stable code. Needs balancing)|**Critical** (Core combat)|**Lock & Polish**|
 |**Secondary Tech Tree Menu**|30% Complete|**High** (UI blocked waiting on final design rules)|Low (Confuses players)|**Quarantine / Cut**|
-|**Destructible Terrain Physics**|50% Complete|**High** (Causes frame drops; blocks level art)|Medium (Nice to have)|**Freeze & Static Replace**|
-|**Custom Emote / Cosmetic System**|0% (Planned)|Medium (Demands 3D animation time)|**Zero** (Cosmetic only)|**Hard Quarantine**|
+|**Destructible Terrain Physics**|50% Complete|**High** (Causes frame drops. Blocks level art)|Medium (Nice to have)|**Freeze & Static Replace**|
+|**Custom Emote / Cosmetic System**|0% (Planned)|Medium (Demands 3D animation time)|Unverified (Cosmetic)|**Hard Quarantine**|
 
 #### Red Flag Diagnostic 5.1: Post-Slice Scope Creep
 
@@ -477,32 +473,30 @@ Evaluate your live project against these two pass/fail conditions:
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your project has triggered **Red Flag 5.1: Post-Slice Scope Creep**. You are suffering from design ambiguity that will delay your launch or burn out your team.
+> - A **YES** marks possible **Post-Slice Scope Creep**. Check what is on the critical path, agree decisions and update the production plan.
 >     
 
 #### Resolution Protocols for Red Flag 5.1 (Alpha Hardening)
 
-To clear production choke points and harden your build for launch, execute these non-negotiable protocols:
+Choose the scope controls appropriate to your milestone with production and the affected leads:
 
 ##### Protocol A: The Hard Feature Freeze
 
-Declare an immediate, absolute freeze on new feature code.
+Declare a feature freeze with a clear exception process for necessary changes.
 
-- **The Rule:** No new systems, sub-menus, or mechanics may be added to the project repository. Any pull request containing a new mechanic is automatically rejected. All task boards are converted strictly to: _Bug Fixes, Performance Optimization, Sound/Juice Polish, and Numerical Balance_.
+- **The Rule:** Route new feature requests through change control. Document the impact, who accepts the trade-off and what work moves or gets removed. Don't automatically block necessary fixes or accessibility work.
     
 
 ##### Protocol B: The Backlog Quarantine
 
-Move all un-implemented or partially built wishlist items into a locked "Post-Launch / Sequel" archive.
+Move uncommitted wishlist items out of the current milestone. Keep the reasons and re-evaluation criteria.
 
-- **The Rule:** If a feature is less than 50% functional in the build today, it is quarantined. If the game cannot function without it, apply **Phase 4: Protocol A (The Stub & Bridge Method)** to replace it with a simple static variable rather than spending 4 weeks trying to finish complex code.
+- **The Rule:** Incomplete features need a finish, cut or defer decision based on dependencies, effort and value. A 50% completion estimate can prompt review, but isn't a universal cutoff. Validate any replacement against the full loop.
     
 
 ### Step 3: Spec Sheet Entry
 
 Once Phase 5 is resolved, copy the code block below into your team's project workspace (Obsidian, Notion, or local notes file).
-
-Markdown
 
 ```
 ### Phase 5: Production Choke Points & Alpha Hardening
@@ -522,9 +516,7 @@ Markdown
 
 Once you have completed the audits and diagnostics in Phases 1 through 5, copy the code block below directly into your project's knowledge base (Obsidian, Notion, or local Markdown vault).
 
-This synthesized document serves as your **Mid-Dev Design Health Brief**, a clear, objective directive that captures all feature cuts, team agreements, stub bridges, and scope boundaries. It acts as an authoritative, single source of truth for your engineering, art, QA, and production leads as you harden your build for Alpha.
-
-Markdown
+The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and scope boundaries. Review it with production and the affected disciplines before turning proposals into committed work.
 
 ```
 # [Project Working Title] - Mid-Dev Design Health Brief
@@ -561,7 +553,7 @@ Markdown
   1. 
   2. 
 - **Simplified Replacement / Static Value Strategy:**
-  - *Example: Removed dynamic mud physics; added static +10% speed buff on paved roads.*
+  - *Example: Removed dynamic mud physics. Added static +10% speed buff on paved roads.*
 
 ---
 
@@ -582,3 +574,5 @@ Markdown
   2. 
 - **Primary Team Focus for Remaining Sprints:** [ ] Bug Fixing | [ ] Game Feel & Juice | [ ] Balance & Tuning
 ```
+
+After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008), for a deeper treatment of control and feedback.

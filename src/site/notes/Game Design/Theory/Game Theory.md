@@ -6,7 +6,7 @@
 
 Imagine two players choosing whether to attack or defend. Each player's best choice depends on what the other does. Game theory gives us tools for describing those decisions, the outcomes and the incentives behind them.
 
-It isn't a synonym for game design theory. Game theory models strategic interaction between decision-makers. Game design also includes level design, game feel, narrative, accessibility and many other problems that a payoff model alone cannot solve.
+It isn't a synonym for game design theory. Game theory models strategic interaction between decision-makers. Game design also includes level design, game feel, narrative, accessibility and many other problems that a payoff model alone cannot solve. If you're looking for general design frameworks rather than strategic models, start with [[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks & Models]]. For single-player decisions and ordinary system optimization without strategic interaction, see [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]].
 
 Start with the definition and basic concepts below, then look at the case studies. For a useful formal starting point, identify the players, their available strategies, the information they have, and the payoffs they assign to possible outcomes. Treat any prediction as conditional on those assumptions, and test the design in play.
 

@@ -10,7 +10,11 @@
 
 A pitch can sound great on paper and fall apart as soon as you try to play it. Imagine aiming a tank cannon while managing an army and trying to fix a factory that supplies your ammo. All three systems may be fun in their own games, but what happens when they ask for the same player's attention at the same time?
 
-Use this workbook after [[Unfiltered Ideation & The Context Dump]]. It helps you turn a feature list into decisions about what to prototype, where systems could conflict and what you need to learn before committing production time. Look for risks, not reasons to kill promising ideas.
+Use this workbook after [[Unfiltered Ideation & The Context Dump]]. It helps you turn a feature list into decisions about what to prototype, where systems could conflict and what you need to learn before committing production time. Look for risks, not reasons to kill promising ideas. The [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|gameplay loop chapter]] provides a way to map the activity you intend to prototype. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] for spatial assumptions that need to be tested with actual movement and camera behavior.
+
+A core loop can be drawn at different scales. "Explore, fight, collect, upgrade" describes a broad loop. "Watch an enemy, choose a target, aim, act, read the result" describes a smaller recurring activity inside it. The latter also includes thinking and observation, which may leave no immediate trace in the game's state. Emmanuel Guardiola's *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016) proposes a way to model that circulation between player actions. It distinguishes this approach from broad objective, challenge and reward cycles, as well as from input and feedback alone.
+
+For this workbook, pick the scale that can answer your question. Use the [[Game Design/Frameworks & Models/Frameworks and Models\|basic design vocabulary]] if the difference between an input, a rule and a player action is unfamiliar.
 
 ### 2. Prerequisites: What to Bring to This Session
 
@@ -21,6 +25,8 @@ Bring the material you've gathered, even if it's messy. [[Game Design/Genre Diss
 - **The Inspiration Triad:** Two or three references that demonstrate the parts you want to explore. For example, *Battlezone II* for vehicle combat mixed with strategy, *Satisfactory* for logistics and *Command & Conquer* for map-level control. The sample pitch used throughout this workbook is hypothetical, not an analysis of how those development teams worked.
 
 - **Reality Constraints:** Team size, skills, target platform and available time. If you're a solo developer or a student pair, that changes the scope of the questions you can afford to answer. A larger team still needs to identify its dependencies.
+
+When a question comes from the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Living Context Brief]], carry its ID, intended experience and current hypothesis into your test. After the test, update the evidence, decision and next check. If a feature gets approved for production, preserve the assumptions it depends on. That way, when the same feature shows up in the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|health check]], the team can see why it was chosen instead of starting the discussion over.
 
 ### 3. The 3-Step Micro-Framework
 
@@ -445,7 +451,7 @@ If two sets each have three systems, there are 3 × 3 = 9 possible cross-set pai
 
 The **Minimum Viable Genre (MVG)** is the smallest prototype that can answer your current question about how the genre elements work together. It might need one unit, one resource and one enemy, or several of each to test the decisions that matter. A greybox test of combat can omit decorative content, but a test of multiplayer coordination needs participants or a meaningful stand-in.
 
-> The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] discusses production risk, dependencies and scope. Count possible interactions to identify risks, not to calculate labor without evidence.
+> The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] discusses production risk, dependencies and scope. Count possible interactions to identify risks, not to calculate labor without evidence.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 

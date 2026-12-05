@@ -1,0 +1,59 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/greyboxing-and-blockouts/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A practical workflow for early playable level construction.
+
+The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well.
+
+Greyboxing, also called whiteboxing or blockout, means building a playable approximation with simple geometry and placeholder elements. The goal is to answer design questions before committing to expensive content. It isn't a promise that the final level will look like the blocks.
+
+## From intent to a playable space
+
+Start with a short brief and a sketch showing relationships between areas. A sketch can tell you that a route connects two objectives. It can't tell you how a corner feels at walking speed or what the camera can see over a wall.
+
+| Step | Output | Question |
+|---|---|---|
+| Brief | Player goal, intended activity, constraints | Why does this space exist? |
+| Layout | Rooms, connections, barriers, major positions | Are alternative routes possible and useful? |
+| Blockout | Playable geometry and placeholder actors | Does the actual game work in this space? |
+| Iteration | Changed geometry or rules with observations | Which change addresses the problem? |
+| Handoff | Stable enough metrics, intent and open issues | What must survive the next production stage? |
+
+This isn't necessarily a linear process. A blockout can reveal that the layout sketch is wrong. A mechanic prototype can change your spatial metrics. Return to the earlier question instead of treating a milestone as proof that the level works.
+
+## Block what matters
+
+Use the actual player controller and representative systems where available. A camera, collision shape and movement speed copied from a different prototype may lead you to the wrong geometry.
+
+Place simple representations of doors, cover, threats and objectives. Use enough lighting or markings to test the intended readability. An entirely uniform grey room may hide a legitimate communication problem or create an artificial one. Keep markings provisional.
+
+A visual placeholder mustn't quietly promise a mechanic that doesn't exist. If a box looks like cover but doesn't block attacks, label that limitation for testers or make the placeholder behave as intended. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]].
+
+## Design for cheap change
+
+Test one encounter with three alternative room sizes before choosing one. Keep dimensions and layout versions recorded. Don't spend a day shaping a staircase if the only thing being tested is whether the player reaches the upper platform with a useful resource reserve.
+
+If you need to test an effect that depends on art, build the smallest representative example of that effect. A stealth area may need a rough lighting pass to test detection rules. A horror sequence may need enough audio to test anticipation. This is still a prototype. The level isn't ready for final art just because one placeholder looks appealing.
+
+## Decide when to move forward
+
+| Evidence | Handoff question |
+|---|---|
+| Key routes are traversable using intended abilities | Are the metrics stable enough for the kit? |
+| Players can interpret objectives and important hazards | Which markings or shapes need to survive art? |
+| Encounters support intended behavior | Which placement and timing relationships must be preserved? |
+| Known edge cases are recorded | Who owns each unresolved issue? |
+| Dependencies are agreed | Which systems or assets are still provisional? |
+
+Passing these questions reduces risk. It doesn't mean the art pass can't change play. Test again when materials, collision, props, lighting and sound are introduced.
+
+## Exercise: two versions, one question
+
+In the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex exercise]], try the direct route through the yard and the covered path around it. Make a rough layout of both, then build two versions of the yard with different approach positions. Keep travel costs and objective rules unchanged. Record why the player chooses one route over another. Don't polish either version until you have an answer worth keeping.
+
+## Further reading
+
+- Robert Yang and collaborators, *The Level Design Book*, layout and blockout chapters.
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

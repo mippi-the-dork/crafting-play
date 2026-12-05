@@ -6,7 +6,7 @@
 
 A persona is a fictional but evidence-informed representation of a group of people whose needs, goals or circumstances matter to your game. It's not a character from the game, and it isn't just a demographic description or a player archetype with a name attached.
 
-Personas help the team remember who it is designing for when making decisions. For example, "make the tutorial accessible" is a broad instruction. A profile of a player returning to the game after a two-week break with limited time to play gives the team a specific situation to consider.
+Personas help the team remember who it is designing for when making decisions. For example, "make the tutorial accessible" is a broad instruction. A profile of a player returning to the game after a two-week break with limited time to play gives the team a specific situation to consider. Use [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] when research challenges a feature the team already likes. A persona should inform the conversation, not settle it.
 
 John Pruitt and Jonathan Grudin discuss personas as a way to bring qualitative and quantitative research into design decisions in *Personas: Practice and Theory* (2003). A persona is useful because it brings evidence together, not because it sounds like a convincing fictional person.
 

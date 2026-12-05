@@ -1,0 +1,67 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/critical-paths-and-optional-exploration/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on routes, objective dependencies and optional content.
+
+A critical path is the sequence of required progression through a game or level. It may include a choice of routes. If two paths lead to the same required destination, neither physical path is necessarily mandatory. The objective is.
+
+Separate the sequence of things the player must accomplish from the spaces they must traverse. It helps you avoid creating a complicated map with a completely rigid sequence of tasks, or a flexible task sequence that cannot actually be reached.
+
+## Draw the connections
+
+Start with nodes representing areas and connections representing movement. A line on a diagram doesn't mean you have solved the geometry, but it does help you find missing connections.
+
+```text
+Start -> Junction -> Yard -> Relay -> Exit
+             |                  ^
+             +-> Service hall -+
+                   |
+                   +-> Optional store
+```
+
+The yard and service hall provide alternative approaches. The store is a detour. The relay is required if the exit depends on its activation.
+
+Make each route do something for the game. A longer but sheltered route and a short exposed route let the player weigh their reserves, risk and goals. If the longer route has no advantage or distinctive experience, the player may have no reason to take it after learning the layout.
+
+See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|resource flows]].
+
+## Graphs and gates
+
+A gate prevents progression until a condition is met. It can be a locked door, a dangerous area, a missing ability or a sequence of events. Some gates are physical, others are objective rules.
+
+| Gate | Example | Test |
+|---|---|---|
+| Item | Require a fuse to operate a lift | Can the player obtain the fuse and return? |
+| Ability | Require climbing to reach a balcony | Can the player identify the capability needed? |
+| State | Restore power before a gate opens | Can the player lose access to the power source? |
+| Information | Decode a clue to choose a path | Is the clue reachable and understandable? |
+
+The map is more than a graph when gates depend on state. A connected layout might still be impossible to finish if a one-use item can be spent on the wrong object. Model reachable combinations of location, inventory and objective progress. See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|state and transitions]].
+
+## Make detours intentional
+
+Optional exploration can offer resources, information, narrative detail or an interesting challenge. Be careful with the word optional. If the player needs the reward to survive the next required encounter, the detour may be functionally mandatory.
+
+Let players understand what sort of commitment they're making. A side room can be a small diversion. A long branch that closes behind them is a larger commitment, and may need warning.
+
+Shortcuts can make a return trip feel different by connecting familiar landmarks, reducing travel and changing where the player can approach from. Test return routes as well as forward routes. A one-way drop can be valuable, but only when its consequences are intentional.
+
+## Check the entire journey
+
+- Can the player reach each required objective from the starting state?
+- Can they recover after choosing an optional route or consuming a resource?
+- Can the game explain why a route is unavailable?
+- Do checkpoint and load states preserve the intended connections?
+- Can a player bypass a required sequence? If so, is that allowed?
+
+A bypass isn't automatically a bug. If the design supports creative solutions, an alternative may be worth keeping. If it leaves the next objective in an impossible state, the dependency needs attention.
+
+## Exercise: remove a connection
+
+Use the map in [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. Remove the connection between the service hall and relay. Which routes remain? Which optional decision disappears? Then add a one-way shortcut and test whether it can strand a player. Write down the changes to objective reachability before building the geometry.
+
+## Further reading
+
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.

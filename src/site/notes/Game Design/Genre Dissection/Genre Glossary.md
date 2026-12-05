@@ -28,12 +28,12 @@ A store's tag system may use all these categories together. That's useful for di
 - **[[Game Design/Genre Dissection/Game Genres/Action#Arcade\|Arcade]]**
     - **Score Attack**: Games focusing on achieving high scores, often with limited lives or time constraints.
     - **Endless Runner**: Continuous forward movement through a course with obstacles and no conventional finishing line. Courses may be authored, procedural or assembled from segments.
-    - **Fast-Paced Action**: Arcade games designed around rapid reflexes and reaction times.
+    - **Fast-Paced Action**: Action that emphasizes rapid movement and execution. It can appear in arcade or non-arcade games.
 
 - **[[Game Design/Genre Dissection/Game Genres/Action#Hack and Slash\|Hack and Slash]]**
     - **Character Action Games**: Stylish combat and character abilities, often featuring combo systems.
-    - **Dungeon Hack**: Hack and slash games set in dungeons or fantasy settings, emphasizing loot collection.
-    - **Wave-Based Combat**: Games where players face waves of enemies, often culminating in a boss fight.
+    - **Dungeon Hack**: Dungeon-based hack-and-slash encounters, often involving equipment and loot.
+    - **Wave-Based Combat**: Combat organized around successive groups of enemies, with or without boss encounters.
 
 - **[[Game Design/Genre Dissection/Game Genres/Action#Stealth\|Stealth]]**
     - **Tactical Stealth**: Careful planning and execution of missions without being detected.
@@ -58,19 +58,19 @@ A store's tag system may use all these categories together. That's useful for di
 ### **[[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]]**
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Point-and-Click\|Point-and-Click]]**
-    - **Narrative-Driven**: Storytelling and character development, with less emphasis on complex puzzles.
+    - **Narrative-Driven**: Point-and-click play in which story discovery and character interactions drive progress more than puzzle complexity.
     - **Puzzle-Centric**: Challenging puzzles as the core gameplay element.
-    - **Comedic**: Humor and often includes satirical or whimsical storylines.
+    - **Comedic**: Uses humorous situations, dialogue and puzzle responses as part of the play.
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Graphic Adventure\|Graphic Adventure]]**
-    - **Cinematic Graphic Adventure**: A story-driven experience with high-quality graphics and cinematic presentation.
+    - **Cinematic Graphic Adventure**: Visually presented adventures using film-like framing, staging, editing or performance. High graphical fidelity is not required.
     - **Exploration-Based**: Exploring environments with less emphasis on challenging puzzles.
-    - **Character-Driven**: Deep character development and interactions.
+    - **Character-Driven**: Character relationships, motivations and interactions drive the adventure.
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Interactive Fiction\|Interactive Fiction]]**
-    - **Choice-Based**: Player choices to drive the narrative, with multiple branching paths and endings.
-    - **Text Puzzles**: Puzzles within the text that players must solve to progress.
-    - **Experimental Narratives**: Unique storytelling methods, often breaking traditional narrative structures.
+    - **Choice-Based**: Written options are a primary means of interaction. Choices can change state, routes or outcomes, but branching endings are not required.
+    - **Text Puzzles**: Puzzles that use language, textual descriptions or parser commands to discover and apply information.
+    - **Experimental Narratives**: Explores unconventional storytelling structures, interfaces or relationships between text and player action.
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]]**
     - **Crafting and Building**: Gathering resources to craft tools, build shelters, and create other survival items.
@@ -79,8 +79,8 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Metroidvania\|Metroidvania]]**
     - **Ability-Based Exploration**: Unlocking new abilities that allow access to previously inaccessible areas.
-    - **Non-linear Exploration**: Built around exploration in an open-ended world where players can choose their path.
-    - **Story-Intensive**: A more in-depth narrative experience in addition to the exploration and ability progression.
+    - **Non-linear Exploration**: Exploration with more than one viable route or order of discovery, including paths that open as the player learns or gains abilities.
+    - **Story-Intensive**: Uses story discovery and character development alongside ability-gated exploration.
 
 - **[[Game Design/Genre Dissection/Game Genres/Adventure#Visual Novel\|Visual Novel]]**
     - **Dating Sim**: Relationship-focused play, often combining choices with character or relationship management. It can overlap with visual novels but is not synonymous with them.
@@ -91,12 +91,12 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Learning Adventures\|Learning Adventures]]**
     - **Historical Adventures**: Exploring historical periods and events.
-    - **Scientific Exploration Adventures**: Learning about different scientific concepts through adventure gameplay.
-    - **Cultural Discovery Adventures**: Explores different cultures and traditions around the world.
+    - **Scientific Exploration Adventures**: Adventures that use scientific observation, experimentation or concepts as an intended learning activity.
+    - **Cultural Discovery Adventures**: Explores specific cultures and traditions through contextual activities. Historical accuracy and representation require review.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Math Games\|Math Games]]**
-    - **Basic Arithmetic Games**: Teaching basic math skills like addition, subtraction, multiplication, and division.
-    - **Problem-Solving Math Games**: Using math to solve complex problems and puzzles.
+    - **Basic Arithmetic Games**: Practice with arithmetic operations, such as addition, subtraction, multiplication and division.
+    - **Problem-Solving Math Games**: Uses mathematical relationships and procedures to reason through problems.
     - **Math Logic Games**: A mix of math skills with logical reasoning and critical thinking.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Language Learning\|Language Learning]]**
@@ -106,12 +106,12 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Science and Nature Exploration\|Science and Nature Exploration]]**
     - **Biology and Ecosystem Games**: Activities for learning about living organisms and their environments.
-    - **Physics and Chemistry Simulations**: Interactive experiments and simulations to understand physical and chemical concepts.
-    - **Astronomy and Space Exploration**: Explores celestial bodies and the universe.
+    - **Physics and Chemistry Simulations**: Modeled experiments that illustrate selected physical or chemical relationships. Fidelity and learning outcomes need separate validation.
+    - **Astronomy and Space Exploration**: Uses space or celestial objects as a learning context. Fictional models should not be mistaken for scientific ones.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#History and Geography Learning\|History and Geography Learning]]**
     - **World History Interactive Learning**: Covers various periods and events in world history.
-    - **Geography and Maps**: Teaching geography through map-based games and quizzes.
+    - **Geography and Maps**: Uses maps and geographical clues to practice location, spatial awareness or place knowledge.
     - **Cultural and Civilization Studies**: Explores different civilizations and their historical impact.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Puzzle-based Learning\|Puzzle-based Learning]]**
@@ -121,13 +121,13 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Interactive Storybooks\|Interactive Storybooks]]**
     - **Narrated Children’s Books**: Digital storybooks with narration for young readers.
-    - **Choose-Your-Own-Adventure Books**: Interactive stories where readers make choices that affect the outcome.
+    - **Choose-Your-Own-Adventure Books**: Interactive stories with choices that can affect the route or outcome.
     - **Educational Comics and Graphic Novels**: A mix of storytelling with educational content in a comic format.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Educational Simulations\|Educational Simulations]]**
     - **Virtual Labs and Experiments**: Simulation of scientific experiments and lab work.
     - **Economic and Business Simulations**: Activities for learning economic principles and business management.
-    - **Environmental and Ecological Simulations**: Understanding and managing environmental ecosystems.
+    - **Environmental and Ecological Simulations**: Models selected ecological relationships and management decisions.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Creativity and Art Education\|Creativity and Art Education]]**
     - **Digital Painting and Drawing**: Activities for learning art skills using digital tools.
@@ -136,30 +136,30 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Health and Lifestyle Education\|Health and Lifestyle Education]]**
     - **Nutrition and Cooking Games**: Activities for learning about healthy eating, cooking, and nutrition.
-    - **Fitness and Exercise Apps**: Physical health, including exercise routines and fitness tracking.
+    - **Fitness and Exercise Apps**: Movement or routine-oriented applications. Scores and activity tracking do not establish fitness or health outcomes.
     - **Mindfulness and Well-being**: Activities intended to support mindfulness or relaxation. Not a claim of clinical benefit.
 
 - **[[Game Design/Genre Dissection/Game Genres/Educational - Informative#Advergame\|Advergame]]**
-    - **Brand Integration Games**: Games that integrate specific brands or products into gameplay.
-    - **Educational Marketing Games**: Game elements to educate players about a product or service.
-    - **Interactive Product Simulators**: Simulation of the use of a product or service in an interactive environment.
+    - **Brand Integration Games**: Games featuring brands or products as part of the experience. Commercial purpose should be disclosed.
+    - **Educational Marketing Games**: Promotional games that communicate product or service information. Distinguish advertising from independently evaluated education.
+    - **Interactive Product Simulators**: Interactive representations of how a product or service works, with clear disclosure of promotional purpose and model limits.
 
 ### **[[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]]**
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Traditional 2D Fighter\|Traditional 2D Fighter]]**
-    - **Combo-Based Fighter**: Executing complex combinations of moves.
+    - **Combo-Based Fighter**: Linked attacks and their timing, resources and positioning form a major part of combat.
     - **Aerial Combat Fighter**: Aerial maneuvers and mid-air combat.
-    - **Counter Strike Fighter**: Timing and executing counter moves.
+    - **Counter Strike Fighter**: Combat with an emphasis on reading an attack and using a timed or situational response.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#3D Fighter\|3D Fighter]]**
-    - **Ring-Out Fighter**: Winning by knocking opponents out of the ring or arena.
+    - **Ring-Out Fighter**: Ring boundaries create a win condition or major advantage by forcing an opponent out of the arena.
     - **Environmental Interaction Fighter**: Elements of the arena or environment as part of combat.
-    - **Free-Movement Fighter**: Players can move freely in a three-dimensional space.
+    - **Free-Movement Fighter**: Players move around opponents within a 3D fighting space, subject to the game’s movement and targeting rules.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Wrestling\|Wrestling]]**
-    - **Pro Wrestling Simulators**: Mimics professional wrestling shows, complete with theatrical moves and storylines.
-    - **Arcade-Style Wrestling**: Simplified and exaggerated wrestling gameplay, focusing on fun and accessibility.
-    - **Realistic Wrestling**: Aims to realistically simulate the sport of wrestling, including techniques and strategies.
+    - **Pro Wrestling Simulators**: Simulates aspects of professional wrestling performance, match rules, wrestler identity and spectacle.
+    - **Arcade-Style Wrestling**: Wrestling with more accessible or exaggerated rules, inputs and feedback than a detailed simulation.
+    - **Realistic Wrestling**: Emphasizes the techniques, rules or presentation of a particular form of wrestling. Athletic wrestling and professional wrestling are different traditions.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Arena Fighting\|Arena Fighting]]**
     - **Large Scale Battle Arena**: Battles in large arenas, often with multiple combatants simultaneously.
@@ -172,7 +172,7 @@ A store's tag system may use all these categories together. That's useful for di
     - **Survival Beat 'em up**: Players must survive against waves of enemies for as long as possible.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Weapon-based Fighting\|Weapon-based Fighting]]**
-    - **Historical Weapons Fighter**: Weapons based on historical periods (e.g., samurai swords, medieval armor).
+    - **Historical Weapons Fighter**: Weapon combat drawing on historical weapons and fighting traditions, with varying degrees of authenticity.
     - **Fantasy Weapons Fighter**: Imaginative and non-traditional weapons (e.g., magic, futuristic weapons).
     - **Dual Wielding Fighter**: Combat with characters wielding two weapons simultaneously.
 
@@ -182,9 +182,9 @@ A store's tag system may use all these categories together. That's useful for di
     - **Cinematic Martial Arts**: Over-the-top, movie-style martial arts combat.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Tactical Fighter\|Tactical Fighter]]**
-    - **Strategic Positioning Fighter**: The importance of positioning and distance in combat.
-    - **Turn-Based Tactical Fighter**: A mix of turn-based strategy elements with fighting game mechanics.
-    - **Resource Management Fighter**: Managing resources like energy or special move meters.
+    - **Strategic Positioning Fighter**: A descriptive emphasis on controlling range, angles and space in combat.
+    - **Turn-Based Tactical Fighter**: A descriptive hybrid in which turn or phase decisions replace some real-time fighting actions. It can overlap with tactical RPGs and strategy.
+    - **Resource Management Fighter**: Combat where limited resources such as meter or stamina create competing attack, defense or movement options.
 
 - **[[Game Design/Genre Dissection/Game Genres/Fighting#Platform Fighter\|Platform Fighter]]**
     - **Multi-Level Platform Fighter**: Combat across various platforms and levels within the arena.
@@ -199,12 +199,12 @@ A store's tag system may use all these categories together. That's useful for di
 ### **[[Game Design/Genre Dissection/Game Genres/Gambling\|Gambling]]**
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Casino Simulation\|Casino Simulation]]**
-    - **Virtual Casino Resorts**: Simulation of the experience of visiting and playing in a full-scale virtual casino.
-    - **Table Games Simulation**: Classic casino table games like blackjack, roulette, and baccarat.
+    - **Virtual Casino Resorts**: Simulated casino environments with digital representations of activities. Distinguish fictional play from commercial wagering.
+    - **Table Games Simulation**: Digital representations of table games such as blackjack, roulette or baccarat, with fictional or other stakes depending on implementation.
     - **High-Stakes Casino Simulation**: A simulated casino format depicting large wagers and risk. Distinguish virtual stakes from actual monetary loss.
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Gacha Games\|Gacha Games]]**
-    - **Character Gacha**: Randomized acquisition of virtual characters using a defined draw system. Currency may be earned or purchased.
+    - **Character Gacha**: Randomized character acquisition. Whether currency is earned or purchased affects consumer risk.
     - **Item Gacha**: Randomized acquisition of virtual items through a draw system.
     - **Cosmetic Gacha**: Randomized acquisition of cosmetic items or appearances through a draw system.
 
@@ -215,13 +215,13 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Slot Machine Games\|Slot Machine Games]]**
     - **Themed Slot Machines**: Slot games featuring specific themes like ancient civilizations, fantasy, or popular culture.
-    - **Progressive Slots Simulation**: A slot-machine simulation with a jackpot that changes according to the game rules.
+    - **Progressive Slots Simulation**: A representation of a slot machine with a prize pool that changes according to defined rules. Not a strategy for gambling.
     - **Classic Slot Simulation**: Simulation of traditional slot machines with basic mechanics and fewer paylines.
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Betting and Wagering Games\|Betting and Wagering Games]]**
-    - **Parimutuel Betting Games**: Bets pooled together, like horse racing bets.
-    - **Fixed-Odds Betting Games**: Betting against odds set by the bookmaker or the game itself.
-    - **Peer-to-Peer Betting**: Players place bets against each other rather than against a house or bookmaker.
+    - **Parimutuel Betting Games**: A wagering format in which outcomes are settled from a shared pool. A fictional simulation should be clearly separated from real stakes.
+    - **Fixed-Odds Betting Games**: A wagering format involving odds specified before a wager. Fictional implementations need to make their stakes and costs clear.
+    - **Peer-to-Peer Betting**: Wagering between participants rather than against a house. Actual stakes introduce separate safety and compliance concerns.
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Card Games with Gambling Elements\|Card Games with Gambling Elements]]**
     - **Blackjack and Variants**: Traditional blackjack and its various forms.
@@ -229,7 +229,7 @@ A store's tag system may use all these categories together. That's useful for di
     - **High-Low Card Games**: Guessing whether the next card will be higher or lower.
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Virtual Lottery Games\|Virtual Lottery Games]]**
-    - **Scratch-off Lottery Simulation**: Simulation of the experience of buying and scratching off lottery tickets.
+    - **Scratch-off Lottery Simulation**: An interface for revealing a lottery-style result. The reveal gesture does not determine a preselected outcome.
     - **Number Draw Lottery**: Selecting numbers and simulating a lottery draw.
     - **Instant Win Games**: Quick-play lottery-style games with immediate outcomes.
 
@@ -239,9 +239,9 @@ A store's tag system may use all these categories together. That's useful for di
     - **Dice Roll Prediction Games**: Predicting the outcome of dice rolls or combinations.
 
 - **[[Game Design/Genre Dissection/Game Genres/Gambling#Sports Betting Simulation\|Sports Betting Simulation]]**
-    - **Fantasy Sports Betting**: Betting within a simulated fantasy sports environment.
+    - **Fantasy Sports Betting**: Wagering based on fantasy sport outcomes. Fantasy team competition without wagering is a distinct format.
     - **Virtual Sports Betting**: Betting on simulated, computer-generated sports events.
-    - **In-game Live Sports Betting**: Live betting options during simulated sports matches.
+    - **In-game Live Sports Betting**: Wagering associated with events while a simulated or real sports match unfolds. Distinguish entirely fictional simulations from real-money services.
 
 ### **[[Game Design/Genre Dissection/Game Genres/Horror\|Horror]]**
 
@@ -251,8 +251,8 @@ A store's tag system may use all these categories together. That's useful for di
     - **Escape Horror**: Puzzles and challenges where the main goal is to escape from a confined setting.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Psychological Horror\|Psychological Horror]]**
-    - **Mind-Bending Horror**: Surreal environments and storylines that challenge the player's perception of reality.
-    - **Fear of the Unknown**: Creating fear through ambiguous threats and uncertain dangers.
+    - **Mind-Bending Horror**: Uses changes in perception, reality or narrative interpretation to create unease.
+    - **Fear of the Unknown**: Uses partial information, uncertain causes or unexplained threats to build anticipation.
     - **Narrative-Driven Psychological Horror**: Story and character development to convey horror.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Paranormal Horror\|Paranormal Horror]]**
@@ -272,44 +272,44 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Lovecraftian Horror\|Lovecraftian Horror]]**
     - **Eldritch Abominations**: Incomprehensible, cosmic entities.
-    - **Madness and Insanity**: Themes of sanity slipping away in the face of unimaginable horrors.
+    - **Madness and Insanity**: A historical cosmic-horror motif involving unreliable perception or the limits of understanding. Mental illness is not itself a source of evil or violence.
     - **Uncovering Forbidden Knowledge**: The discovery of ancient, dangerous knowledge.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Found Footage Horror\|Found Footage Horror]]**
     - **Mockumentary Horror**: Presented in the style of a documentary with horrifying revelations.
-    - **First-Person Camera Horror**: The game is experienced through a first-person camera, often shaky and limited.
+    - **First-Person Camera Horror**: Uses a recorded-camera or lens-mediated viewpoint as part of horror presentation. First-person perspective alone does not make a game found footage.
     - **Investigative Horror**: Investigating mysterious events, often leading to unsettling discoveries.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Slasher Horror\|Slasher Horror]]**
     - **Serial Killer Pursuit**: Evading or confronting a serial killer.
     - **Teen Horror**: Often features younger characters in scenarios reminiscent of slasher films.
-    - **Gore and Violence**: Graphic violence and gore as key elements.
+    - **Gore and Violence**: Uses graphic depictions of bodily harm. Gore is a thematic or presentation choice rather than a mandatory slasher mechanic.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Gothic Horror\|Gothic Horror]]**
-    - **Victorian Horror**: Set in a Victorian setting with themes of decay and aristocratic decline.
+    - **Victorian Horror**: Uses Victorian-era settings or influences, often involving social decay, isolation or the supernatural.
     - **Haunted Mansions and Castles**: Exploration of old, haunted buildings.
     - **Vampires and Werewolves**: Classic Gothic horror creatures like vampires, werewolves, and other beings.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#J-Horror\|J-Horror]] (Japanese Horror)**
-    - **Onryo and Yokai**: Traditional Japanese spirits and monsters.
+    - **Onryo and Yokai**: Draws on specific Japanese traditions of vengeful spirits and other supernatural beings. Their origins and meanings differ.
     - **Urban Legends**: Modern Japanese urban legends and folklore.
-    - **Psychological and Atmospheric**: A slow-building, atmospheric tension typical of Japanese horror.
+    - **Psychological and Atmospheric**: Creates dread through perception, uncertainty, sound, space or pacing. These techniques are not unique to Japanese horror.
 
 - **[[Game Design/Genre Dissection/Game Genres/Horror#Character Horror\|Character Horror]]**
-    - **Iconic Characters:** Centers around memorable antagonists with distinct personalities, appearances, and identities that become the primary source of fear.
-    - **Recurring Encounters:** Emphasizes repeated interactions with the same characters, allowing the player to learn, anticipate, and ultimately dread their unique behaviors and presence.
-    - **Character-Driven Narrative:** Uses the history, motivations, and relationships of its central characters to drive the mystery, world-building, and progression of the story.
+    - **Iconic Characters:** Recognizable threatening characters are a main source of fear, through both distinct appearance and behavior.
+    - **Recurring Encounters:** Repeated encounters let players learn and anticipate a character’s behavior, with room for variation.
+    - **Character-Driven Narrative:** The history, relationships or motivations of central characters drive mysteries and story progression.
 
 ### **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online\|Massively Multiplayer Online]] (MMO)**
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]] (Massively Multiplayer Online Role-Playing Game)**
     - **Fantasy MMORPGs**: Shared online role-playing worlds with fantasy settings, often featuring magic and mythical creatures.
     - **Sci-Fi MMORPGs**: Featuring futuristic settings with advanced technology and space exploration.
-    - **Historical MMORPGs**: Based on historical periods, offering more realistic and historical settings.
-    - **Sandbox MMORPG**: Provides a vast, open world with player-driven content, economy, and storylines.
+    - **Historical MMORPGs**: Persistent online RPGs using historical settings or inspiration. Accuracy varies by implementation.
+    - **Sandbox MMORPG**: Persistent multiplayer role-playing with player-directed activities, shared systems or economies.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMOFPS\|MMOFPS]] (Massively Multiplayer Online First-Person Shooter)**
-    - **Tactical MMOFPS**: Strategic and tactical gameplay in a first-person shooter format.
+    - **Tactical MMOFPS**: Large-scale online first-person combat emphasizing coordination, positioning and information.
     - **Sci-Fi MMOFPS**: Set in futuristic worlds, often with advanced weaponry and vehicles.
     - **Warfare MMOFPS**: Large-scale battles and military combat.
 
@@ -319,13 +319,13 @@ A store's tag system may use all these categories together. That's useful for di
     - **Economic MMO Strategy**: Economic management, trade, and resource allocation on a large scale.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMO Racing Games\|MMO Racing Games]]**
-    - **Arcade-Style MMO Racing**: Fast-paced, action-packed racing.
+    - **Arcade-Style MMO Racing**: Online racing with accessible or stylized handling and persistent shared or social features. Match size alone does not define an MMO.
     - **Simulation MMO Racing**: Shared online racing with an emphasis on vehicle and track behavior. Accuracy varies by implementation.
-    - **Open-World MMO Racing**: A mix of racing with open-world exploration elements.
+    - **Open-World MMO Racing**: A descriptive hybrid connecting shared online driving and exploration with race events.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMO Sports Games\|MMO Sports Games]]**
-    - **Team-Based MMO Sports**: Players control a team in sports like soccer, basketball, or football.
-    - **Individual Skill MMO Sports**: Individual performance in sports like tennis or golf.
+    - **Team-Based MMO Sports**: Online sports with team-based competition and persistent player or social systems. Small matches may be part of a service rather than an MMO.
+    - **Individual Skill MMO Sports**: Online sports emphasizing individual performance alongside persistent social or character systems.
     - **Fantasy League MMO Sports**: Managing fantasy teams based on athletes and results. Can be online without being an MMO.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMO Simulation Games\|MMO Simulation Games]]**
@@ -336,15 +336,15 @@ A store's tag system may use all these categories together. That's useful for di
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMOTCG\|MMOTCG]] (Massively Multiplayer Online Trading Card Game)**
     - **Fantasy-Themed MMOTCG**: Card games set in fantasy universes.
     - **Strategy-Based MMOTCG**: Strategic deck building and card play.
-    - **Collectible MMOTCG**: Collecting and trading digital cards.
+    - **Collectible MMOTCG**: Online card collection and competition, sometimes with trading or persistent social features. Online matchmaking alone is not an MMO.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMO Social Games\|MMO Social Games]]**
     - **Virtual World MMOs**: Creates a virtual space for players to interact socially.
-    - **MMO Party Games**: Mini-games and activities designed for social interaction.
+    - **MMO Party Games**: Short activities within a large shared online social environment.
     - **Role-Playing Social MMOs**: Built around role-playing in social contexts and settings.
 
 - **[[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMO Sandbox Games\|MMO Sandbox Games]]**
-    - **Creative Sandbox MMOs**: Tools and freedom to create and modify the game world.
+    - **Creative Sandbox MMOs**: Shared online construction or creative tools with persistent or player-directed interactions.
     - **Survival Sandbox MMOs**: A mix of sandbox mechanics with survival elements.
     - **Exploration Sandbox MMOs**: Exploring and discovering within a sandbox environment.
 
@@ -358,7 +358,7 @@ A store's tag system may use all these categories together. That's useful for di
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Dance\|Dance]]**
     - **Arcade Dance**: Dance games typically found in arcades, often using dance pads.
     - **VR Dance**: Utilizing virtual reality technology for an immersive dance experience.
-    - **Fitness Dance**: Exercise and fitness routines based on dance moves.
+    - **Fitness Dance**: Dance-based physical activity using motion or directional input. Health benefits require separate evidence.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Music\|Music]]**
     - **Band Simulation**: Games where players simulate playing in a band with different instruments.
@@ -366,9 +366,9 @@ A store's tag system may use all these categories together. That's useful for di
     - **Rhythm-Based Platformer**: Platform games where actions are synchronized with the music.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Beat-matching\|Beat-matching]]**
-    - **Color and Shape Matching**: Matching beats by color or shape recognition.
-    - **Speed Matching**: Games where matching speed increases with progression.
-    - **Freestyle Beat-matching**: Allows more creative freedom in matching beats.
+    - **Color and Shape Matching**: Rhythm cues use visual categories to distinguish timed inputs. Avoid relying on color alone.
+    - **Speed Matching**: Rhythm challenges emphasizing the pace of incoming events or input sequences.
+    - **Freestyle Beat-matching**: Allows flexible performance or improvisation around musical timing.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Rhythm-based Combat\|Rhythm-based Combat]]**
     - **Musical Fighting Games**: Combat actions are timed to the rhythm of the music.
@@ -376,12 +376,12 @@ A store's tag system may use all these categories together. That's useful for di
     - **Adventure Rhythm Combat**: A mix of rhythm mechanics with adventure-style combat.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Instrument Simulation\|Instrument Simulation]]**
-    - **Guitar Simulation**: Simulating playing a guitar, often with a guitar-shaped controller.
+    - **Guitar Simulation**: Adapts guitar performance through simplified controllers or real instrument input. Chart mastery is not equivalent to guitar proficiency.
     - **Drum Simulation**: Games focused on simulating drum playing.
     - **Orchestra Simulation**: Simulating playing various orchestral instruments.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Karaoke Games\|Karaoke Games]]**
-    - **Competitive Karaoke**: Scoring based on pitch accuracy, often in a competitive setting.
+    - **Competitive Karaoke**: Scores selected measurable singing properties, such as pitch and timing, in a competition format.
     - **Party Karaoke**: Casual, party-focused karaoke games, often with a variety of songs.
     - **Singing Challenges**: Games that pose specific singing challenges or tasks.
 
@@ -391,14 +391,14 @@ A store's tag system may use all these categories together. That's useful for di
     - **Rhythm-Based DJ Challenges**: Challenges based on timing and rhythm in DJing.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Music Creation\|Music Creation]]**
-    - **Digital Audio Workstation (DAW) Simulation**: Simulation of the experience of using professional music production software.
+    - **Digital Audio Workstation (DAW) Simulation**: A tool or game that represents parts of digital music production, such as arranging, sequencing and mixing.
     - **Loop-Based Composition**: Creating music by arranging pre-recorded loops and samples.
     - **Interactive Music Creation**: Players can interactively create music in a game environment.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Gesture-based Rhythm Games\|Gesture-based Rhythm Games]]**
     - **Motion-Controlled Rhythm**: Utilizing motion controls to match rhythms.
     - **Touchscreen Rhythm Games**: Rhythm games played by tapping or swiping on a touchscreen.
-    - **Full-Body Rhythm Games**: Using the player's entire body to match the rhythm, often with camera-based systems.
+    - **Full-Body Rhythm Games**: Uses body movement as timed input, often via tracking hardware. Detection does not measure every aspect of performance.
 
 - **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Story-driven Rhythm Games\|Story-driven Rhythm Games]]**
     - **Rhythm-Based Narratives**: Games where the story progresses through rhythm gameplay.
@@ -409,12 +409,12 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Board Game Adaptations\|Board Game Adaptations]]**
     - **Digital Versions of Classic Board Games**: Electronic adaptations of traditional board games like chess or checkers.
-    - **Themed Board Games**: Board games adapted to fit specific themes, like fantasy or science fiction.
-    - **Augmented Reality Board Games**: Board games that use AR technology to enhance gameplay.
+    - **Themed Board Games**: Board games organized around a particular fictional, historical or other theme. Theme does not determine mechanics.
+    - **Augmented Reality Board Games**: Board games using digital overlays registered to real-world spaces or components.
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Card Games\|Card Games]]**
-    - **Collectible Card Games (CCG)**: Games where players collect cards and build decks to compete against others.
-    - **Trick-taking Card Games**: Games like Spades or Bridge, where the objective is to win tricks.
+    - **Collectible Card Games (CCG)**: Card games built around collecting and constructing decks, often for competition.
+    - **Trick-taking Card Games**: Card games organized around rounds of played cards called tricks, with rules determining who wins each trick and how it contributes to the goal.
     - **Cooperative Card Games**: Card games where players work together to achieve common goals.
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Trivia\|Trivia]]**
@@ -429,13 +429,13 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Social Deduction Games\|Social Deduction Games]]**
     - **Bluffing and Deception**: Games where players must bluff or deceive others to win.
-    - **Role Assignment**: Games where each player has a secret role with specific goals.
+    - **Role Assignment**: Games assigning players roles, often with private information or distinctive objectives.
     - **Mystery Solving**: Deducing information based on clues and player interactions.
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Casual Party Games\|Casual Party Games]]**
     - **Icebreaker Games**: Helps players get to know each other in a fun, informal setting.
-    - **Quick Play Games**: Easy to learn and play in short timeframes, suitable for any skill level.
-    - **Interactive Party Games**: Games that involve physical interaction or activities beyond the game board.
+    - **Quick Play Games**: Games designed for short rounds and relatively quick onboarding. Accessibility depends on actual interaction demands.
+    - **Interactive Party Games**: Social games involving physical, verbal, digital or other group interactions beyond a traditional board.
 
 - **[[Game Design/Genre Dissection/Game Genres/Party - Board Games#Word Games\|Word Games]]**
     - **Scrabble-like Games**: Focus on creating words from a set of given letters.
@@ -461,26 +461,26 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Idle Games\|Idle Games]]**
     - **Automated Business Simulators**: Setting up and automating various business operations.
-    - **Resource Management Idle Games**: Players manage resources that accumulate over time, optimizing strategies for growth.
+    - **Resource Management Idle Games**: Managing resources and automatic production, with decisions separated by periods of low input.
     - **Fantasy-Themed Idle Games**: Fantasy elements and settings, often with character and story development.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Incremental Games\|Incremental Games]]**
-    - **Number Growth Games**: Growing numbers exponentially through upgrades and investments.
+    - **Number Growth Games**: Incremental games emphasizing increasing quantities through actions, production or investment. Growth need not be exponential.
     - **Story-Driven Incremental**: A narrative that unfolds as the player progresses.
     - **Science and Technology Incremental**: Themed around scientific discovery and technological advancement.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Clicker Games\|Clicker Games]]**
-    - **Action Clickers**: Requires frequent player interaction through clicking or tapping.
+    - **Action Clickers**: Uses repeated manual input as a central action, often alongside alternative inputs or automation.
     - **Adventure Clickers**: Elements of adventure games, like quests and exploration, with clicker mechanics.
     - **Themed Clickers**: Set around specific themes or concepts, from cooking to space exploration.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Relaxation Games\|Relaxation Games]]**
-    - **Zen and Meditative Games**: Intended to support relaxation through simple gameplay and soothing visuals.
+    - **Zen and Meditative Games**: Low-pressure experiences intended to support calm or reflection. Effects vary between players.
     - **Nature and Scenery Exploration**: Players can explore peaceful and beautiful natural settings.
-    - **Mindfulness and Stress Relief**: Low-pressure activities intended for relaxation or mindfulness.
+    - **Mindfulness and Stress Relief**: Activities intended to support mindfulness or relaxation, not a claim of clinical benefit.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Ambient Games\|Ambient Games]]**
-    - **Audio-Visual Experiences**: A mix of calming visuals with ambient soundscapes.
+    - **Audio-Visual Experiences**: Experiences using sound and imagery as central elements, with varying degrees of player interaction.
     - **Interactive Art**: Players interact with and influence artistic environments or elements.
     - **Dynamic Environments**: Environments that change and evolve, often based on player input or in real-time.
 
@@ -490,14 +490,14 @@ A store's tag system may use all these categories together. That's useful for di
     - **Living Desktops**: Animated and interactive backgrounds for computer screens.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Non-interactive Experiences\|Non-interactive Experiences]]**
-    - **Visual Novels and Storybooks**: Story-led experiences presented primarily through text and images, with interaction ranging from reading to extensive choices.
-    - **Cinematic Experiences**: Movie-like experiences where the player watches rather than interacts.
+    - **Visual Novels and Storybooks**: Primarily story-led experiences with interaction ranging from reading to extensive choices. Not inherently non-interactive.
+    - **Cinematic Experiences**: Authored audiovisual sequences that may be non-interactive or embedded within interactive works.
     - **Virtual Tours**: Guided tours of real or fictional places, experienced passively.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Watching Simulators\|Watching Simulators]]**
     - **Virtual Pet Watching**: Observing the behavior and interactions of virtual pets.
     - **Nature and Wildlife Cams**: Simulated natural environments with wildlife to observe.
-    - **Surveillance Simulators**: Simulating the experience of monitoring cameras or surveillance systems.
+    - **Surveillance Simulators**: Observation or inspection tasks modeled through cameras or other information channels. They may involve active decisions.
 
 - **[[Game Design/Genre Dissection/Game Genres/Passive#Interactive Experiences\|Interactive Experiences]]**
     - **Explorative Interactives**: Players can interact with and explore environments at a leisurely pace.
@@ -508,13 +508,13 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Logic Puzzles\|Logic Puzzles]]**
     - **Deductive Reasoning**: Puzzles that require players to use logical deduction to solve.
-    - **Sequential Logic**: Solving puzzles in a particular order or sequence.
+    - **Sequential Logic**: Reasoning about the order of actions, symbols or events under a set of constraints.
     - **Spatial Logic**: Understanding and manipulating spatial relationships and geometry.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Match-3 Puzzles\|Match-3 Puzzles]]**
     - **Cascading Match-3**: Elements that fall and replace matched items.
     - **Swapping Match-3**: Players swap items to create matches.
-    - **Drag-and-Drop Match-3**: Dragging items to create matches instead of swapping.
+    - **Drag-and-Drop Match-3**: Uses drag input to move pieces into valid matches, according to a specific board rule.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Physics-based Puzzles\|Physics-based Puzzles]]**
     - **Rube Goldberg Machines**: Creating complex contraptions to perform simple tasks.
@@ -527,29 +527,29 @@ A store's tag system may use all these categories together. That's useful for di
     - **Word Association**: Finding connections between different words.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Sudoku\|Sudoku]]**
-    - **Traditional Number Sudoku**: Classic 9x9 grids with numbers.
+    - **Traditional Number Sudoku**: Typically a 9x9 grid in which each digit appears once per row, column and region. Arithmetic is not required.
     - **Thematic Sudoku**: Variants that replace numbers with symbols, colors, or pictures.
     - **Multi-Level Sudoku**: Complex versions with overlapping or interlinked puzzles.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Crossword Puzzles\|Crossword Puzzles]]**
-    - **Cryptic Crosswords**: Clues involve puzzles within themselves.
+    - **Cryptic Crosswords**: Clues often combine a definition with wordplay. Conventions vary by puzzle tradition.
     - **Themed Crosswords**: Crosswords revolving around a particular theme or subject.
     - **Mini Crosswords**: Shorter, quicker versions of traditional crosswords.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Jigsaw Puzzles\|Jigsaw Puzzles]]**
-    - **Photorealistic Jigsaw**: Puzzles based on high-quality photographs.
+    - **Photorealistic Jigsaw**: Piece assembly using photographic imagery. Image quality alone does not determine difficulty.
     - **Illustrative Jigsaw**: Artistic or illustrative designs.
     - **3D Jigsaw Puzzles**: Three-dimensional puzzles, often of buildings or objects.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Tile-matching Puzzles\|Tile-matching Puzzles]]**
     - **Falling Block Tile-Matching**: Involving blocks that fall from the top of the screen.
     - **Rotating Puzzle**: Requires players to rotate tiles or pieces to match.
-    - **Path Creation Tile-Matching**: Creating paths or connections between tiles.
+    - **Path Creation Tile-Matching**: Connects tiles or symbols into valid paths under defined placement and connection rules.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Pattern Recognition Puzzles\|Pattern Recognition Puzzles]]**
     - **Sequence Discovery**: Identifying and continuing patterns.
     - **Shape and Color Patterns**: Recognizing patterns based on shapes or colors.
-    - **Hidden Object Puzzles**: Finding specific items or patterns within a complex image.
+    - **Hidden Object Puzzles**: Locating specified objects within an image or space. May use visual search rather than pattern deduction.
 
 - **[[Game Design/Genre Dissection/Game Genres/Puzzle#Riddle-based Puzzles\|Riddle-based Puzzles]]**
     - **Textual Riddles**: Traditional riddles presented in text form.
@@ -569,7 +569,7 @@ A store's tag system may use all these categories together. That's useful for di
     - **Stunt Racing**: Performing stunts or tricks during races.
 
 - **[[Game Design/Genre Dissection/Game Genres/Racing#Kart Racing\|Kart Racing]]**
-    - **Family-Friendly Kart Racing**: Built to support all ages with a focus on fun and accessibility.
+    - **Family-Friendly Kart Racing**: Kart racing designed for broad participation, often with assists and accessible inputs.
     - **Combat Kart Racing**: Combat elements, allowing players to hinder opponents with various attacks.
     - **Fantasy Tracks**: Races take place on imaginative and unrealistic tracks.
 
@@ -579,19 +579,19 @@ A store's tag system may use all these categories together. That's useful for di
     - **Supercross**: Stadium-based motocross with more technical tracks and obstacles.
 
 - **[[Game Design/Genre Dissection/Game Genres/Racing#Formula 1 Racing\|Formula 1 Racing]]**
-    - **F1 Simulation**: Realistically simulates Formula 1 races, with authentic tracks and cars.
+    - **F1 Simulation**: Represents selected aspects of Formula 1 procedures, vehicles and racing. Fidelity and rule accuracy vary.
     - **Team Management**: Managing a Formula 1 team, including strategy and development.
     - **Historical F1**: Races featuring historical Formula 1 cars and tracks.
 
 - **[[Game Design/Genre Dissection/Game Genres/Racing#Off-road Racing\|Off-road Racing]]**
-    - **Rally Cross**: Short races on mixed-surface tracks, often in closed circuits.
+    - **Rally Cross**: Rallycross-style short circuit races, often on mixed surfaces, distinct from point-to-point rally stages.
     - **Open Terrain Exploration**: Races or challenges taking place in open, free-roam environments.
     - **Extreme Off-road**: Extreme terrains and challenging conditions.
 
 - **[[Game Design/Genre Dissection/Game Genres/Racing#Street Racing\|Street Racing]]**
-    - **Illegal Street Racing**: Unsanctioned races in urban environments.
+    - **Illegal Street Racing**: Fictional unsanctioned urban racing as a setting or premise, not advice about real-world street racing.
     - **Tuner Culture**: Car modification and street racing culture.
-    - **Urban Circuit Racing**: Races that take place on closed city streets or urban environments.
+    - **Urban Circuit Racing**: Racing on defined urban circuits, often with road closures or authored boundaries.
 
 - **[[Game Design/Genre Dissection/Game Genres/Racing#Rally Racing\|Rally Racing]]**
     - **Point-to-Point Rally**: Time trial races over closed public or private roads.
@@ -616,19 +616,19 @@ A store's tag system may use all these categories together. That's useful for di
 ### **[[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG)**
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Western RPG\|Western RPG]]**
-    - **Open World RPG**: Large, open environments with freedom in exploration and character progression.
+    - **Open World RPG**: Role-playing in a relatively open world, often with player-directed exploration and character growth. It is not exclusive to Western RPGs.
     - **Story-Driven RPG**: Narrative and character development, often with complex storylines and deep lore.
     - **Choices and Consequences RPG**: Role-playing with choices that can affect relationships, quests, resources or world state.
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Japanese RPG\|Japanese RPG]] (JRPG)**
     - **Turn-Based JRPG**: Classic style with turn-based combat systems.
-    - **Anime-Styled JRPG**: Anime-inspired art and storylines.
+    - **Anime-Styled JRPG**: Uses anime-influenced visual or storytelling conventions alongside RPG play. Art style alone does not define a JRPG.
     - **Strategic JRPG**: A mix of traditional JRPG elements with more strategic, often grid-based, combat.
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Action RPG\|Action RPG]] (ARPG)**
-    - **Loot-Based ARPG**: Collecting a variety of weapons, armor, and other items.
+    - **Loot-Based ARPG**: Action combat where finding, comparing and equipping items materially affects character builds.
     - **Hack-and-Slash ARPG**: Fast-paced combat against large numbers of enemies.
-    - **Souls-like ARPG**: Characterized by challenging combat, a high level of difficulty, and a focus on learning from death.
+    - **Souls-like ARPG**: Action RPG influenced by Souls combat, recovery and exploration conventions, often involving committed attacks and learning from failure.
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Dungeon Crawler\|Dungeon Crawler]]**
     - **Roguelike Dungeon Crawler**: Dungeon exploration with run variation and run-ending failure. Traditional roguelikes are commonly turn-based and grid-based, while the label is also used more broadly.
@@ -647,14 +647,14 @@ A store's tag system may use all these categories together. That's useful for di
     - **Rogue-like Deckbuilder**: Deck construction and card-based decisions across variable runs, where most or all run-specific changes reset according to the game rules.
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Soulslike\|Soulslike]]**
-    - **Action Souls-like**: Fast-paced, stamina-driven melee combat set in dark fantasy worlds emphasizing dodge-timing and enemy telegraphs.
+    - **Action Souls-like**: Real-time combat drawing on Soulslike conventions such as deliberate attack commitments, readable enemy tells and checkpoint-based recovery. It need not use dark fantasy or stamina.
     - **2D / Metroidvania Souls-like**: A hybrid combining Soulslike combat or recovery conventions with 2D interconnected exploration. Not all 2D Soulslikes are Metroidvanias.
     - **Extraction Souls-like**: A descriptive hybrid combining extraction objectives and risk of gear loss with deliberate combat inspired by Soulslikes.
 
 - **[[Game Design/Genre Dissection/Game Genres/Role-playing#Deckbuilder Roguelike\|Deckbuilder Roguelike]]**
-	- **Standard Intent-Telegraphed Deckbuilder:** Single-character run-based card drafting featuring deterministic enemy intent displays, node-map pathfinding, and passive relic combinations.
-	- **Spatial / Multi-Floor Deckbuilder:** Combines card drafting with tactical unit placement, grid board positioning, or multi-tiered lane defense mechanics.
-	- **Dice / Probability Modification Deckbuilder:** Hybridizes card drafting with randomized dice pools, slot manipulation, or active luck-mitigation mechanics.
+	- **Standard Intent-Telegraphed Deckbuilder:** A descriptive pattern using in-run deck construction, visible enemy intents and often route selection or relics. Intent previews need not reveal every outcome.
+	- **Spatial / Multi-Floor Deckbuilder:** Combines deck decisions with placement on a board, lanes or multiple floors.
+	- **Dice / Probability Modification Deckbuilder:** Combines card construction with dice, probability manipulation or other random resource constraints.
 
 ### **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]]**
 
@@ -670,7 +670,7 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Survival\|Open World Survival]]**
     - **Post-Apocalyptic Survival**: Surviving in a world after a catastrophic event.
-    - **Natural Environment Survival**: Surviving in natural settings with a focus on resource gathering and crafting.
+    - **Natural Environment Survival**: Managing environmental threats and resources in wilderness settings. Crafting may support survival but is not mandatory.
     - **Sci-Fi Survival**: Set in futuristic or alien environments with survival against extraterrestrial elements.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Simulation\|Open World Simulation]]**
@@ -691,12 +691,12 @@ A store's tag system may use all these categories together. That's useful for di
 - **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Exploration\|Open World Exploration]]**
     - **Narrative-Driven Exploration**: Exploration that is guided by a strong story or narrative.
     - **Discovery and Mystery**: Discovering secrets and solving mysteries within a vast world.
-    - **Non-linear Exploration**: Players choose their path and explore the world at their own pace.
+    - **Non-linear Exploration**: Multiple viable routes or orders of discovery, rather than a required single sequence.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Crafting\|Open World Crafting]]**
     - **Resource Gathering and Crafting**: Collecting resources and crafting them into tools, buildings, or other items.
     - **Creative Crafting**: A high degree of freedom in creating and customizing items or structures.
-    - **Survival Crafting**: A mix of crafting with survival elements, where crafting is essential for progression.
+    - **Survival Crafting**: Survival play supported by crafting equipment, shelter or supplies. Crafting need not be the only progression route.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Open World Building\|Open World Building]]**
     - **City and Settlement Building**: Players build and manage cities or settlements.
@@ -711,19 +711,19 @@ A store's tag system may use all these categories together. That's useful for di
 ### **[[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]]**
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#First-Person Shooter\|First-Person Shooter]] (FPS)**
-    - **Military FPS**: Realistic, military-based combat scenarios.
+    - **Military FPS**: A first-person shooter using military settings, equipment or roles. It may be arcade-oriented or simulation-heavy.
     - **Sci-Fi FPS**: Set in futuristic or space environments, often with advanced weaponry and technology.
     - **Horror FPS**: A mix of first-person shooting mechanics with horror elements, creating a tense, frightening experience.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Third-Person Shooter\|Third-Person Shooter]] (TPS)**
     - **Open World TPS**: Large, open environments and a focus on exploration alongside shooting.
-    - **Cinematic TPS**: Story and character, often with high-quality graphics and cinematic cutscenes.
+    - **Cinematic TPS**: Third-person shooting combined with authored staging, narrative or film-like presentation.
     - **Stealth TPS**: Stealth mechanics, allowing players to avoid direct confrontation.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Tactical Shooter\|Tactical Shooter]]**
-    - **Squad-Based Tactical Shooter**: Controlling a squad of characters, each with unique skills.
+    - **Squad-Based Tactical Shooter**: Shooting built around coordinated squad actions, whether the player commands AI teammates or cooperates with other players.
     - **Realistic Tactical Shooter**: Realism in weapons, tactics, and scenarios.
-    - **Strategic Planning Shooter**: Requires pre-mission planning and resource management.
+    - **Strategic Planning Shooter**: A shooter that places substantial weight on planning, equipment or resource decisions before and during encounters.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Arena Shooter\|Arena Shooter]]**
     - **Fast-Paced Arena Shooter**: Quick reflexes and rapid movement.
@@ -743,7 +743,7 @@ A store's tag system may use all these categories together. That's useful for di
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Precision Shooter\|Precision Shooter]]**
     - **Sniping Games**: Long-range shooting accuracy.
     - **Target Shooting**: Hitting static or moving targets with precision.
-    - **One-Shot Kill Shooter**: Games where precision and timing are important for survival.
+    - **One-Shot Kill Shooter**: A shooter design in which a well-placed shot can often resolve an encounter immediately, making exposure and precision important.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Run and Gun\|Run and Gun]]**
     - **Side-Scrolling Run and Gun**: A mix of side-scrolling action with continuous shooting.
@@ -751,24 +751,24 @@ A store's tag system may use all these categories together. That's useful for di
     - **Arcade-Style Run and Gun**: Over-the-top action and simplified controls reminiscent of arcade games.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Bullet Hell - Shoot Em Up\|Bullet Hell - Shoot Em Up]]**
-    - **Vertical Scrolling Shooters**: The action primarily moves vertically upwards.
-    - **Horizontal Scrolling Shooters**: Side-scrolling action where players navigate left or right.
-    - **Pattern-Based Shooters**: Memorizing enemy attack patterns for survival.
+    - **Vertical Scrolling Shooters**: Shooters with vertically scrolling playfields. They may use bullet hell patterns, but the orientation alone does not define bullet hell.
+    - **Horizontal Scrolling Shooters**: Shooters with horizontally scrolling playfields. Not all horizontal shooters are bullet hell games.
+    - **Pattern-Based Shooters**: Enemies and projectiles use patterns that players learn to read, anticipate and navigate.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Twin-Stick Shooter\|Twin-Stick Shooter]]**
-    - **Rogue-like Twin-Stick Shooter**: Elements of randomness and permadeath.
+    - **Rogue-like Twin-Stick Shooter**: Independent movement and aim combined with repeatable runs, variable content and run-ending failure rules.
     - **Arcade Twin-Stick Shooter**: High scores and wave-based progression.
     - **Cooperative Twin-Stick Shooter**: Built to support multiplayer gameplay, often with shared objectives.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Light Gun Shooter\|Light Gun Shooter]]**
-    - **Arcade Rail Shooter**: On-rails shooters typically found in arcade settings.
+    - **Arcade Rail Shooter**: A shooter with a prescribed camera or movement route. Many arcade versions use light guns, but a rail shooter does not require one.
     - **Home Console Light Gun Games**: Built to support home console light gun accessories.
-    - **VR-Based Light Gun Shooter**: Utilizes virtual reality technology for immersive shooting experiences.
+    - **VR-Based Light Gun Shooter**: VR pointing and firing that adapts light gun-style interactions to tracked controllers or other supported inputs.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Top-Down Shooter\|Top-Down Shooter]]**
-    - **Twin-Stick Top-Down Shooter**: Dual joystick controls for movement and shooting.
+    - **Twin-Stick Top-Down Shooter**: Overhead shooting with independent movement and aim using two sticks or equivalent inputs.
     - **Strategy Top-Down Shooter**: A mix of top-down shooting with strategic elements like resource management.
-    - **Rogue-like Top-Down Shooter**: Procedurally generated levels and permadeath mechanics.
+    - **Rogue-like Top-Down Shooter**: Overhead shooting with run variation and run-ending failure. Persistence and generation rules vary.
 
 - **[[Game Design/Genre Dissection/Game Genres/Shooter#Extraction Shooter\|Extraction Shooter]]**
     - **Raid-Based Extraction**: Session-based play where players enter an area, pursue objectives or loot, then leave through extraction conditions. Risk of gear loss varies.
@@ -783,8 +783,8 @@ A store's tag system may use all these categories together. That's useful for di
     - **Pet Raising Simulation**: Nurturing and caring for virtual pets or creatures.
 
 - **[[Game Design/Genre Dissection/Game Genres/Simulation#Vehicle Simulation\|Vehicle Simulation]]**
-    - **Flight Simulation**: Realistically simulates aircraft flying, often with detailed cockpits and physics.
-    - **Driving and Racing Simulation**: Realistically simulating driving mechanics, including vehicle handling and road conditions.
+    - **Flight Simulation**: Models selected aspects of aircraft operation, controls, navigation and flight behavior. Fidelity varies.
+    - **Driving and Racing Simulation**: Models selected aspects of vehicle control, road conditions and handling.
     - **Marine Simulation**: Simulation of naval vessels, including boats, ships, or submarines, often focusing on navigation and maritime activities.
 
 - **[[Game Design/Genre Dissection/Game Genres/Simulation#Construction and Management Simulation\|Construction and Management Simulation]]**
@@ -803,13 +803,13 @@ A store's tag system may use all these categories together. That's useful for di
     - **Rural Life Simulation**: The lifestyle and daily activities associated with rural living and farming.
 
 - **[[Game Design/Genre Dissection/Game Genres/Simulation#God Game\|God Game]]**
-    - **World-Building**: Players have control over an entire world, shaping environments and ecosystems.
+    - **World-Building**: Player-directed creation or modification of environments and modeled worlds.
     - **Population Management**: Managing and guiding a population of followers.
     - **Moral Decision-Making**: Making decisions that affect the game world, often with moral or ethical implications.
 
 - **[[Game Design/Genre Dissection/Game Genres/Simulation#Space Simulation\|Space Simulation]]**
     - **Space Exploration**: Exploring space, discovering new planets, and encountering various space phenomena.
-    - **Space Combat Simulation**: Piloting spacecraft in combat, often with realistic space physics.
+    - **Space Combat Simulation**: Spacecraft combat using a chosen flight model, ranging from simplified to physically modeled motion.
     - **Space Colony Management**: Simulation of managing a space colony, including resource gathering, habitat building, and interstellar trade.
 
 - **[[Game Design/Genre Dissection/Game Genres/Simulation#Immersive Sim\|Immersive Sim]]**
@@ -826,21 +826,21 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Basketball\|Basketball]]**
     - **Arcade-Style Basketball**: Fast-paced, often with exaggerated gameplay and less adherence to traditional rules.
-    - **Pro Basketball Simulation**: Realistic simulation of professional basketball leagues and gameplay.
-    - **Street Basketball**: 3-on-3, half-court basketball games, often played on urban courts.
+    - **Pro Basketball Simulation**: Models selected professional basketball rules, teams and athletic actions.
+    - **Street Basketball**: Basketball played in urban or informal settings, often using smaller teams or half-court rules.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Baseball\|Baseball]]**
     - **MLB Simulation**: Simulation of Major League Baseball with authentic teams, players, and stadiums.
-    - **Fantasy Baseball**: Creating and managing a fantasy baseball team based on real player statistics.
+    - **Fantasy Baseball**: Managing fantasy teams based on actual player statistics. It need not involve wagering.
     - **Arcade Baseball**: Simplified, fast-paced baseball games with emphasis on fun and accessibility.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#American Football\|American Football]]**
-    - **NFL Simulation**: Realistic simulation of National Football League games.
+    - **NFL Simulation**: Models selected rules, plays and systems of professional American football.
     - **College Football**: The unique aspects of college-level American football.
     - **Tactical Football Management**: Managing a football team’s strategies, rosters, and play calling.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Golf\|Golf]]**
-    - **Realistic Golf Simulation**: Accurately simulates golf physics, courses, and professional play.
+    - **Realistic Golf Simulation**: Models selected golf mechanics, course conditions and shot outcomes. Accuracy depends on the chosen model.
     - **Mini Golf**: Fun and creative mini golf courses, often with whimsical themes.
     - **Fantasy Golf**: Adds imaginative elements to golf, such as power-ups or unusual courses.
 
@@ -855,19 +855,19 @@ A store's tag system may use all these categories together. That's useful for di
     - **Arcade Volleyball**: Simplified, action-oriented volleyball with less focus on realistic gameplay.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Hockey\|Hockey]]**
-    - **NHL Simulation**: Realistic simulation of National Hockey League games.
+    - **NHL Simulation**: Models selected professional hockey rules, team play and movement.
     - **Street Hockey**: Casual, street-level hockey games, typically played on non-ice surfaces.
     - **Arcade Hockey**: Fast-paced, action-oriented gameplay with exaggerated physics and rules.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Cricket\|Cricket]]**
     - **Test Match Cricket**: Simulation of the longer, more strategic form of cricket.
-    - **Twenty20 Cricket**: The shorter, more explosive version of the game.
+    - **Twenty20 Cricket**: A limited-overs cricket format with up to twenty overs per side in standard play.
     - **Street Cricket**: Casual form of cricket often played in urban or backyard environments.
 
 - **[[Game Design/Genre Dissection/Game Genres/Sports#Exergame\|Exergame]]**
     - **Fitness and Workout Games**: Physical activity, often using motion sensors or VR.
     - **Dance-Based Exergames**: Dance routines as a form of exercise and entertainment.
-    - **Sports-Training Exergames**: Simulation of various sports activities for training and fitness purposes.
+    - **Sports-Training Exergames**: Movement-based activities inspired by sports practice. Skill transfer or fitness outcomes require evidence.
 
 ### **[[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]]**
 
@@ -878,7 +878,7 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#Turn-Based Strategy\|Turn-Based Strategy]] (TBS)**
     - **Grid-Based TBS**: Utilizes a grid system for movement and combat, emphasizing tactical positioning.
-    - **4X TBS**: A blend of TBS with 'explore, expand, exploit, exterminate' mechanics, often set in space or historical settings.
+    - **4X TBS**: Turn-based play using exploration, expansion, resource development and competition between powers.
     - **Character-Driven TBS**: Individual units or characters with unique abilities, often in a squad-based setup.
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X]] (Explore, Expand, Exploit, Exterminate)**
@@ -887,19 +887,19 @@ A store's tag system may use all these categories together. That's useful for di
     - **Fantasy 4X**: Fantasy settings with mythical creatures, magic, and unique lore-driven mechanics.
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#Grand Strategy\|Grand Strategy]]**
-    - **World Domination Grand Strategy**: Controlling a nation or empire with the goal of global dominance.
+    - **World Domination Grand Strategy**: Large-scale political or military control with territorial dominance as an important goal, although victory rules vary.
     - **Political Intrigue Strategy**: Diplomacy, political maneuvering, and backdoor dealings.
     - **Economic and Resource Management**: Managing a nation's economy, resources, and trade policies.
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#Tower Defense\|Tower Defense]]**
-    - **Maze Tower Defense**: Players create mazes with towers to strategically direct and eliminate enemies.
+    - **Maze Tower Defense**: Players influence enemy routes through defensive placement, subject to pathfinding and blocking rules.
     - **Survival Tower Defense**: Enduring waves of enemies with increasing difficulty.
     - **Offensive Tower Defense**: Elements of attacking or invading while defending.
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#MOBA\|MOBA]] (Multiplayer Online Battle Arena)**
-    - **Hero-Based MOBA**: Each player controls a single powerful character with unique abilities.
-    - **Objective-Focused MOBA**: In addition to combat, players must complete specific objectives on the map.
-    - **Hybrid MOBA**: Combines elements of MOBAs with other genres, such as shooters or RPGs.
+    - **Hero-Based MOBA**: Players primarily control distinctive heroes with abilities and match-specific roles.
+    - **Objective-Focused MOBA**: Team competition structured around map objectives as well as combat.
+    - **Hybrid MOBA**: Combines MOBA conventions with systems from another genre, such as shooters or RPGs.
 
 - **[[Game Design/Genre Dissection/Game Genres/Strategy#Autobattler\|Autobattler]]**
     - **Tactical Auto Chess**: Formation, unit selection and trait combinations in automated tactical battles.
@@ -910,8 +910,8 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Digital Board Games\|Digital Board Games]]**
     - **Classic Board Game Digital Versions**: Digital adaptations of traditional board games like chess or checkers.
-    - **Themed Board Games**: Board games adapted to fit specific themes, like fantasy or science fiction.
-    - **Augmented Reality Board Games**: Board games that use AR technology to enhance gameplay.
+    - **Themed Board Games**: Board games organized around a particular fictional, historical or other theme. Theme does not determine mechanics.
+    - **Augmented Reality Board Games**: Board games using digital overlays registered to real-world spaces or components.
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Tabletop RPG Adaptations\|Tabletop RPG Adaptations]]**
     - **Fantasy RPG Adaptations**: Digital adaptations of fantasy tabletop RPGs like Dungeons & Dragons.
@@ -930,17 +930,17 @@ A store's tag system may use all these categories together. That's useful for di
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Turn-based Strategy Board Games\|Turn-based Strategy Board Games]]**
     - **Historical Strategy Games**: Focus on historical settings and events.
-    - **Abstract Strategy Games**: Games that rely more on strategy than on luck or a strong theme.
+    - **Abstract Strategy Games**: Strategy games that often use relatively abstract rules, spatial relationships or low thematic dependence. Chance may still be present.
     - **War and Conflict Games**: Board games that simulate warfare or conflict scenarios.
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Multiplayer Board Game Simulations\|Multiplayer Board Game Simulations]]**
     - **Competitive Multiplayer**: Digital board games designed for player vs. player competition.
-    - **Massively Multiplayer Board Games**: Large-scale board games supporting many players simultaneously.
+    - **Massively Multiplayer Board Games**: A descriptive label for board-like games with large shared multiplayer participation. Ordinary online matchmaking is not enough to establish this.
     - **Online Social Board Games**: Board games that emphasize social interaction and community building.
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Classic Tabletop Game Adaptations\|Classic Tabletop Game Adaptations]]**
     - **Ancient and Traditional Game Adaptations**: Digital versions of ancient or traditional games like Go or Chess.
-    - **Family-Friendly Game Adaptations**: Adaptations of games that are suitable for players of all ages.
+    - **Family-Friendly Game Adaptations**: Adaptations designed for broad age and skill participation, with accessibility assessed through actual interaction.
     - **Party Game Adaptations**: Digital adaptations of popular party games, often with a focus on group fun.
 
 - **[[Game Design/Genre Dissection/Game Genres/Tabletop#Cooperative Board Games\|Cooperative Board Games]]**

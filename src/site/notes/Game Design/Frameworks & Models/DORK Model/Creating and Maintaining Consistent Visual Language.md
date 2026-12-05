@@ -4,7 +4,7 @@
 
 **Status: Under Review.** Additional game-specific visual breakdowns are planned.
 
-Visual language is the set of patterns a game uses to communicate meaning through what the player sees. A silhouette tells you what an enemy might do. A material suggests whether a surface can be climbed. An icon tells you which resource you're spending. Players learn these patterns through repeated encounters, so changing them without a reason can cause mistakes even when the art looks great.
+Visual language is the set of patterns a game uses to communicate meaning through what the player sees. A silhouette tells you what an enemy might do. A material suggests whether a surface can be climbed. An icon tells you which resource you're spending. Players learn these patterns through repeated encounters, so changing them without a reason can cause mistakes even when the art looks great. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] explains how these patterns also help players interpret a space.
 
 This is where the [[DORK Model]] principle of Reliable Consistency and the [[Clarity Model]] overlap. The former asks whether the rules and expectations hold up. The latter gives you a way to build and maintain a shared communication system across the whole game.
 

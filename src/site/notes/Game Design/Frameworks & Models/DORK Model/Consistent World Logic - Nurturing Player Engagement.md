@@ -8,7 +8,7 @@ A player burns a wooden barricade to reach a room. Later, they find another barr
 
 From the player's perspective, those possibilities may look exactly alike.
 
-Consistent world logic means the game establishes relationships between objects, states, actions and consequences that players can learn and use. It doesn't require realistic physics or a complete simulation. A world where plants glow in the presence of magic can be internally consistent if the game follows its own rules.
+Consistent world logic means the game establishes relationships between objects, states, actions and consequences that players can learn and use. It doesn't require realistic physics or a complete simulation. A world where plants glow in the presence of magic can be internally consistent if the game follows its own rules. See [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|systemic design and emergence]] for ways to build and test interactions between shared rules. [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental storytelling]] explores how those rules and changes can also communicate what has happened in a place.
 
 ## The rule, the state and the player's understanding
 

@@ -8,7 +8,7 @@ You can make a room look frightening, fill it with disturbing sounds and put a m
 
 That isn't automatically a bad experience. It just may not be the one you wanted.
 
-Start with what the player is doing and why it matters. Emotional design works through the conditions created by gameplay as much as through the way those conditions are presented.
+Start with what the player is doing and why it matters. Emotional design works through the conditions created by gameplay as much as through the way those conditions are presented. Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|the Player Fantasy Motivation Framework]] to connect the role or experience players seek to the situations in which those feelings might occur.
 
 ## Connecting the objective to the activity
 

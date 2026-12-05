@@ -1,0 +1,70 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-metrics-and-gameplay-geometry/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
+
+A two-meter doorway isn't automatically a good doorway. A character may fit through it while the camera clips the wall. Two players may need to pass each other. An enemy may be taller than the character. Measure what has to work, not just what looks right.
+
+Level design metrics are the dimensions and other measurable relationships that let gameplay work reliably in a space. Treat them as a shared design contract, not a universal standard.
+
+## Measure the playable character
+
+| Metric | Why it matters |
+|---|---|
+| Collision width and height | Minimum clear space, including crouching if supported |
+| Step and slope limits | Which surfaces can be traversed without a special action |
+| Movement speed and acceleration | Travel time and distance needed to stop or change direction |
+| Jump envelope | Reachable distance and height at different starting speeds |
+| Camera position and field of view | What is visible, especially around obstacles |
+| Interaction reach | Distance and angles at which an action is available |
+| AI traversal and attack reach | Whether threats can actually use the space as intended |
+
+Don't use an asset's rendered size as a substitute for its collision bounds. Test the character, camera and any equipment that affects movement together.
+
+## Distances have consequences
+
+If a character travels at a constant five meters per second, crossing a twenty-meter straight corridor takes four seconds. That's an estimate. Acceleration, braking, turning, surface effects and obstructions can change the real duration.
+
+For a simple jump model with constant gravity, no air control, starting and ending at the same height, and horizontal speed held at four meters per second, a measured airborne time of 0.8 seconds gives a horizontal range of 3.2 meters. That theoretical distance isn't a safe gap width. Collision shape, takeoff timing, landing constraints and control forgiveness affect the reachable envelope.
+
+Build a test range with gaps and elevations in known increments. Test at low and high approach speeds. Record what most players can do reliably, as well as the physical maximum. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] for input buffering and coyote time.
+
+## Gameplay geometry
+
+The shape of the space affects both motion and information.
+
+- Cover blocks a defined threat or line of sight. Decorative objects don't necessarily provide it.
+- A chokepoint narrows available movement or engagement options. Its effect depends on abilities and objectives.
+- A sightline is a view between positions. Camera visibility and attack line of sight may use different tests.
+- High ground can improve visibility or allow attacks from a different angle, but may expose the player or limit escape routes.
+- A traversal gate requires a capability, item or state before the player can pass.
+
+Check these in context. A wall that provides cover from an enemy straight ahead may expose the player to an enemy on a balcony.
+
+## Establish a metrics gym
+
+Build a small test map containing repeatable representative spaces. Keep it separate from finished production content.
+
+| Fixture | Example test |
+|---|---|
+| Doors and corridors | Move through, turn, pass another agent and reverse. |
+| Ramps, steps and ledges | Traverse at different speeds and approach angles. |
+| Cover | Check standing, crouched and camera sightlines. |
+| Jumps | Test minimum comfortable and maximum possible gaps. |
+| Interactables | Approach from several angles and inspect prompts and responses. |
+| Navigation | Test each relevant AI type and movement mode. |
+
+Record the game build and parameter set. A movement tuning change may invalidate a measured jump distance, so recheck affected spaces before assuming the old metrics still hold.
+
+A modular construction kit should use dimensions that work with the metrics. Joel Burgess and Nathan Purkeypile's 2013 presentation on building modular levels for Skyrim is useful reading on the collaboration between level design and environment art. A grid that supports asset reuse isn't automatically the correct unit of every gameplay decision.
+
+## Exercise: prove a doorway
+
+Build three door frames around the dimensions of your actual character, not a default engine mannequin. Test camera behavior, movement and AI. If the widest door solves a problem but ruins the sense of confinement, test a new camera position or room layout before deciding which constraint to change.
+
+## Further reading
+
+- Robert Yang and collaborators, *The Level Design Book*, metrics and modular kit design chapters.
+- Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).

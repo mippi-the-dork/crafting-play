@@ -20,7 +20,7 @@ A genre creates some expectations, but the particular game establishes the actua
 | Locus of empowerment | Is success meant to come from execution, decisions, resources, teamwork or a combination? | Random bonuses overwhelm a challenge meant to test learned skill |
 | Fantasy consistency | Do common actions and outcomes support the intended role or experience? | A promised commander fantasy gives the player little authority over the battle |
 
-The fantasy fulfillment gap is the difference between the promised experience and what players actually get to do. You might pitch a game about exploration and discover that most players spend their time selling inventory. That isn't proof the inventory system is bad. It means you need to decide whether this activity serves the promise.
+The fantasy fulfillment gap is the difference between the promised experience and what players actually get to do. You might pitch a game about exploration and discover that most players spend their time selling inventory. That isn't proof the inventory system is bad. It means you need to decide whether this activity serves the promise. A session using the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help you investigate that mismatch while the build is still changing.
 
 ## Motivation mapping: SDT and player clusters
 

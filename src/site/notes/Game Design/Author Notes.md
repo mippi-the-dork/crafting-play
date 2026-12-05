@@ -4,7 +4,7 @@
 
 ### **A Note on AI & Formatting**
 
-This handbook is a massive undertaking, and to keep the writing momentum going while I navigate the learning curve of Obsidian, I occasionally use AI to assist with text formatting and initial summaries/introductions. This helps keep the project approachable for a single author. While I personally review and edit everything to catch inaccuracies, you will undoubtedly spot a few AI-isms, expect to see a fair share of "in the vast landscape of" or "rich tapestry of" floating around. I plan to clean up those quirky phrases down the road, but for now, the priority is getting the core design knowledge out of my head and onto the page.
+Crafting Play is a large undertaking, and I use AI to help with formatting, drafting, research organization and editing. This makes it easier for me to keep the project moving as a single author. I still need to review the material for accuracy, context and whether it reflects the design knowledge I want to share. Some pages are more developed than others, and I'm continuing to revise them as the handbook grows.
 
 
 ### **Project Status & Roadmap**
@@ -31,7 +31,7 @@ For context on my 20+ years of experience across game design, studio direction, 
 
 - **[1-Page Executive Summary](https://docs.google.com/document/d/1VoYU8fTloOpUbW_P8mwk3JpFLm9dfbxwkrNeXt7KGpI/edit?usp=sharing):** A tight, high-impact one-pager highlighting core competencies, key AAA studios, and primary technical leadership achievements.
     
-- **[Standard Professional Resume](https://docs.google.com/document/d/1oVgAJUeEF941NNbGgxRFeCruZvCl1257gEkQUj8cdNc/edit?usp=sharing):** A comprehensive, traditional bulleted breakdown covering every project, system architecture, and operational lead role across my career.
+- **[Standard Professional Resume](https://docs.google.com/document/d/1oVgAJUeEF941NNbGgxRFeCruZvCl1257gEkQUj8cdNc/edit?usp=sharing):** A detailed, traditional bulleted breakdown covering every project, system architecture, and operational lead role across my career.
     
 - **[Narrative Career Retrospective](https://docs.google.com/document/d/1ruukkPF-2elZ6Bz93nV7lcHIayzNikTjs2UOe8TYmag/edit?usp=sharing):** A human, story-driven long-form document detailing what I remember most from every job, the challenges faced, and why I love what I do.
 
@@ -49,7 +49,7 @@ In lieu of a traditional portfolio, my work lives in the shipped titles, the liv
 
 ### Free Unreal Engine Content and Plugins
 
-Here are some random tools, plugins, widgets, and other assets that I give away for free. Use them however you want, MIT license. It'd be cool if you reached out and let me know if anything was particularly useful, issues you've ran into, or ways you'd like to see these things improve. 
+Here are some random tools, plugins, widgets, and other assets that I give away for free. Use them however you want, MIT license. It'd be cool if you reached out and let me know if anything was particularly useful, issues you've run into, or ways you'd like to see these things improve. 
 
 I can't guarantee support, which is why they are free. 
 
@@ -77,6 +77,6 @@ I can't guarantee support, which is why they are free.
   
 	- https://github.com/mippi-the-dork/Stem
 
- - **Index** - An Unreal Engine 5.8 plugin that add persistent manual hierarchy ordering in the standard World Outliner. Allowing you to customize the order of actors and folders. 
+ - **Index** - An Unreal Engine 5.8 plugin that adds persistent manual hierarchy ordering in the standard World Outliner, allowing you to customize the order of actors and folders. 
    
 	 - https://github.com/mippi-the-dork/Index

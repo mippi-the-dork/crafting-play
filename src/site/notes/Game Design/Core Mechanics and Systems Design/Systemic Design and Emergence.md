@@ -1,0 +1,77 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systemic-design-and-emergence/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working chapter about shared rules and the behavior that develops between them.
+
+Systemic design is about building rules that can work together across different situations. Rather than scripting every possible solution to a problem, you define interactions that the player can recognize, combine and test. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] applies those shared rules to specific spatial situations.
+
+Take an electrical hazard. You could script a special event where a single generator redirects power to a door. Or you could define a power source, conductors, receivers and a rule for how a connected circuit behaves. The second approach gives you a set of building blocks. It doesn't automatically make a better game. It gives you different possibilities and a different set of production problems.
+
+## Properties and shared rules
+
+| Element | Properties | Behavior |
+|---|---|---|
+| Generator | Available charge, active state | Supplies power to a connected circuit |
+| Cable | Connected endpoints, intact state | Transmits power when intact |
+| Door motor | Demand, powered state | Permits opening while receiving adequate power |
+| Alarm | Demand, powered state | Signals danger when its trigger is active and power is available |
+| Breaker | Closed or open, capacity | Interrupts a circuit when open or overloaded |
+
+The rules need answers to questions like which consumers receive power if their combined demand exceeds supply. Without that rule, the interaction is underspecified. A designer can start with a simple priority order or an all-or-nothing circuit, then change it if the resulting decisions aren't interesting.
+
+A useful rule is easy to apply to new content. A new motor with a different power demand should use the same power rules unless there's a good reason to give it an exception. This follows the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model's approach to shared primitives]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|consistent world logic]].
+
+## Emergence
+
+Emergence is behavior arising from interacting parts that isn't individually prescribed by those parts. A player might disable two machines by removing a shared cable, then restore one using a backup generator. The mission didn't need to specify that exact sequence. The rules allowed it.
+
+Jesper Juul distinguishes games organized around emergence from games structured around authored progression. Many games combine the two. A mission can have a scripted objective with several solutions made possible by shared gameplay rules. And authored sequences can still produce interesting play.
+
+Emergent behavior isn't just random behavior. A deterministic set of rules can produce complicated outcomes. Nor is every unintended outcome an asset. A player discovering a clever shortcut might be doing something worth protecting. A player permanently losing access to a required objective because they disconnected an irreversible component is a different problem.
+
+## Draw the dependencies
+
+Before building the full system, map the parts.
+
+```text
+Generator -> Circuit -> Door motor -> Traversal
+                    -> Alarm -> Enemy response
+Breaker   -> Circuit
+Player    -> Breaker
+```
+
+Follow every connection in both directions as a design question. What can affect this component? What does this component affect? If the player disables the generator, can they silently cross the room? Does the door still open? Can enemies respond to the outage?
+
+An arrow describes a dependency here, not an order of execution. If event ordering matters, define it in the [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specification]].
+
+## Test combinations, not just components
+
+| Combination | What to check |
+|---|---|
+| Door receives power during interaction | Does opening start immediately, wait for another input or cancel? |
+| Circuit overloads while an alarm is active | Does the alarm stop, retry or enter another state? |
+| Player disconnects a cable during a mission event | Can the mission continue or recover? |
+| Power restored to multiple receivers | Is the allocation stable and consistent with the intended rule? |
+| Save and load mid-transition | Are states restored without duplicating rewards, losing connections or repeating events? |
+
+The number of possible combinations can grow much faster than the number of components. Pick the interactions that overlap in time, touch shared resources, affect objectives or are easy to trigger repeatedly. That gives QA and design useful priorities before trying every permutation.
+
+Dormans uses diagrams and simulation to examine how game mechanics interact and how complex patterns can develop. Simulations can help narrow the possibilities. They won't tell you on their own which behavior players will understand or enjoy.
+
+## When bespoke rules are worth it
+
+Shared rules are especially helpful when designers need to create many situations with the same vocabulary. A scripted set piece can be a better choice when timing, spectacle, story or tight control over a sequence is the primary goal. The team should understand which parts are reusable and which are specific to the scene.
+
+Separating the two approaches helps avoid building a generic system for an interaction that will happen once. It also helps prevent level designers from maintaining dozens of slightly different versions of a rule. See [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|the scope and execution blueprint]].
+
+## Exercise: compose before adding
+
+Create three paper objects that share one rule. Make a fourth object that interacts with two of them. Write down five outcomes the rules allow and try to achieve an objective in two different ways without adding another rule. Mark the outcomes that should be supported, those that are harmless and those that can break the game.
+
+## Further reading
+
+- Jesper Juul, *The Open and the Closed: Games of Emergence and Games of Progression* (2002), Computer Games and Digital Cultures conference proceedings.
+- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+- Joris Dormans, *Integrating Emergence and Progression* (2011), DiGRA conference proceedings.
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

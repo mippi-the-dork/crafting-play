@@ -6,7 +6,7 @@
 
 Before a playtest, decide what you want to learn. If you're testing whether players feel attached to a companion, recording how many of them complete the mission is probably not enough.
 
-A success metric is an operational measure of something you care about. You need to define what it measures, who it applies to, how you'll collect it and what decision it can inform. Some useful evidence isn't numerical at all.
+A success metric is an operational measure of something you care about. You need to define what it measures, who it applies to, how you'll collect it and what decision it can inform. Some useful evidence isn't numerical at all. This is why the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] asks you to record evidence and competing explanations, rather than turning a single change in the completion rate into a design conclusion. For examples of measures used to compare mechanic variants, see [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]].
 
 Start with [[Defining Emotional Objectives in Game Design]]. An objective describes the experience you want to create. A metric is one way to investigate whether that experience occurred.
 

@@ -6,9 +6,9 @@
 
 The player presses a button to vault a low wall. Instead, their character opens a nearby door. Both actions use the same button, the game recognizes the input correctly, and neither feature has a bug when tested on its own.
 
-The problem is the relationship between the player's intent and the action the game chooses.
+The problem is the relationship between the player's intent and the action the game chooses. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] distinguishes the action itself from the activities formed by combining actions and rules. A control mapping is one part of that relationship, not the whole mechanic.
 
-An intuitive control scheme is one players can understand, learn and use to carry out their intended actions. Familiarity helps, but not every control needs to follow a convention. If an unfamiliar control makes an activity more expressive or appropriate for the game, the design can teach it.
+An intuitive control scheme is one players can understand, learn and use to carry out their intended actions. Familiarity helps, but not every control needs to follow a convention. If an unfamiliar control makes an activity more expressive or appropriate for the game, the design can teach it. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game feel and responsiveness]] explains how timing, motion and input handling affect the result of that mapping.
 
 ## Understanding player expectations
 

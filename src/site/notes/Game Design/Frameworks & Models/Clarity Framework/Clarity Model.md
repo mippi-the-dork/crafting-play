@@ -8,7 +8,7 @@ Imagine a game with three different doors. One opens when you approach it, one n
 
 You could add an interaction prompt to solve the immediate problem. But what happens when the level design team adds another fifty doors? What happens when the same power dependency affects an elevator? If every team invents a different solution, players have to keep relearning how the game works.
 
-That's the kind of problem the Clarity Model is meant to address. It isn't just a way to make individual features readable. It's a way to design a game whose spaces, systems, interactions and feedback teach a consistent language over time.
+That's the kind of problem the Clarity Model is meant to address. It isn't just a way to make individual features readable. It's a way to design a game whose spaces, systems, interactions and feedback teach a consistent language over time. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] connects these shared patterns to reusable gameplay rules, while [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] connects the patterns to moment-to-moment play. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|teaching mechanics through levels]] show how this shared vocabulary works in the spaces themselves.
 
 If you're new to the model, start with its origin and five foundational principles. The information channels and four pillars explain how those ideas show up in play. The later pattern workflow, case studies and audits are a reference for applying them to real features.
 

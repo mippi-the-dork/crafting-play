@@ -2,3 +2,53 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/fortnite-game-theory/","dg-note-properties":{}}
 ---
 
+> **Status: Under Review.** First draft. This study focuses on the Battle Royale format, rather than treating every Fortnite mode as the same game. Rules, items and match structure can change by season.
+
+# Fortnite
+
+Fortnite Battle Royale asks players to survive a match while moving through an area constrained by a closing Storm. Loot, combat, movement, cover and player decisions affect whether they reach the end. Build-enabled and Zero Build modes can present different ways to respond to danger. Compare the fixed objective structure covered in the [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]].
+
+Epic's official Battle Royale description identifies survival through the Storm and competition to become the last remaining player or winning group. Specific player counts, item availability and timing rules vary. See [[Action#Battle Royale]].
+
+## Strategic decisions under incomplete information
+
+A player may know the next safe area, their own equipment and nearby terrain, but may not know who else intends to travel through the same space. The value of a route depends in part on whether opponents use it, occupy its exits or encounter other threats.
+
+An early rotation can reduce environmental exposure but cost a good position or opportunity to gather resources. A late rotation may preserve those opportunities but leave less time to respond. Treat these as trade-offs, not universal tactical advice.
+
+## Worked example: Competing routes
+
+Consider two fictional remaining players who can enter a safe area through a direct route or a longer detour. Neither knows the other's choice. Higher utility means a better local survival opportunity, not a measured win rate.
+
+| A / B | Direct | Detour |
+|---|---:|---:|
+| Direct | (1, 1) | (4, 2) |
+| Detour | (2, 4) | (0, 0) |
+
+If B takes Direct, A prefers Detour (2 rather than 1). If B takes Detour, A prefers Direct (4 rather than 0). The same is true for B. There are two pure-strategy Nash equilibria: one takes Direct and the other takes Detour. Both can't guarantee the better direct-route payoff without knowing the other choice.
+
+This is an anti-coordination model. It illustrates how shared routes may create congestion, conflict and opportunities to avoid it. Neither equilibrium establishes a best real Fortnite route.
+
+## Competitive and cooperative incentives
+
+In a solo match, an individual winner is exclusive. With more than two players, assigning each winner +1 and each loser -1 doesn't sum to zero, although a different normalization can make terminal payoffs constant sum. The result depends on what the model counts.
+
+Squads introduce shared goals, information and resource allocation. Players may gain by reviving or protecting a teammate, but those decisions also cost time and exposure. Team coordination is not identical to the formal definition of cooperative game theory. See [[Zero-Sum and Non-Zero-Sum Games]].
+
+## Design exercise
+
+Create a small map with three entry points and a closing safe region. Vary route length, cover and what players know.
+
+| Test | What to observe |
+|---|---|
+| Threat of the Storm | Whether players have enough warning to plan |
+| Route balance | Whether multiple routes remain viable under different conditions |
+| Resource incentives | Whether searching or moving produces a meaningful choice |
+| Counterplay | Whether players can respond when a route becomes occupied |
+| Team play | Whether supporting allies creates useful contributions |
+
+Use [[Clarity Model]] to examine spatial threat communication and [[The Hybridization Collision Matrix]] when comparing survival, combat and building structures.
+
+### References
+
+Epic Games, official *Fortnite Battle Royale* mode description. The route model is a fictional example, not match data.

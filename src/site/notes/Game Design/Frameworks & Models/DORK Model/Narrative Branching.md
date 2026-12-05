@@ -4,13 +4,13 @@
 
 **Status: Under Review.** This is a foundation for designing and implementing branching stories. More shipped-game case studies and production examples are planned.
 
-Narrative branching is the use of player actions and game state to determine which narrative content plays out. It can be as small as a changed line of dialogue or as large as an entirely different quest, location or ending.
+Narrative branching is the use of player actions and game state to determine which narrative content plays out. It can be as small as a changed line of dialogue or as large as an entirely different quest, location or ending. When choices change access to a place, use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths and optional exploration]] to check spatial dependencies.
 
 Within the [[DORK Model]], branching is a tool for Deliberate Design and Organic Integration. Decide what the player should be able to influence, what should be authored, and how the game remembers the difference. If you're promising choices, players need to encounter the consequences of those choices.
 
 ## Decide what the player can influence
 
-Not every decision needs to change the ending. Some choices are about expressing who the character is. Others affect relationships, resources, objectives or which events happen. A linear story can still support agency in how the player approaches its challenges. See [[Prioritizing Player Agency]].
+Not every decision needs to change the ending. Some choices are about expressing who the character is. Others affect relationships, resources, objectives or which events happen. A linear story can still support agency in how the player approaches its challenges. See [[Prioritizing Player Agency]]. Use [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|thematic consistency]] to ask whether a choice expresses the ideas the story explores, and not just whether another branch can be afforded.
 
 | Choice type | Example |
 |---|---|

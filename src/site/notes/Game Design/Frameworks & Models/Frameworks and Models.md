@@ -2,117 +2,101 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/frameworks-and-models/","dg-note-properties":{}}
 ---
 
-Game design frameworks and models provide structured methodologies to guide the development of engaging and meaningful gaming experiences. These frameworks serve as systematic approaches to navigate the complexities of game creation, fostering creativity, and ensuring player satisfaction. Here's a high-level overview of the general methodology for applying and using game design frameworks:
+> **Status: Overview.** This page helps you choose a framework or model for a design question. The individual pages explain the original ideas, their limits and practical applications.
+
+If you're new to game design, the [[Game Design/Welcome\|Welcome page]] has a short study route. Use the table below when you already have a design question.
+
+A framework is a structured way to look at a problem. A model is a representation of how some part of the game or experience works. The distinction isn't always sharp, and different authors use the terms differently. For a hands-on introduction to the rules themselves, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]] before choosing a model.
+
+Suppose players keep dying while managing their inventory during combat. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] can help you trace the behavior back to the rules. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] helps examine whether players understand the current threat and their available actions. [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] helps investigate whether the inventory and combat systems compete for attention at the wrong time. The models aren't competing answers. They ask different questions about the same problem.
 
 ## Understanding the Foundations:
 
-**Purpose Clarification:**
- - Define the overarching purpose of the game, whether it's for entertainment, education, or a combination.
- - Clearly articulate the target audience and their preferences to align design choices with player expectations.
- 
-**Identifying Core Elements:**
- - Break down the game into fundamental components, such as mechanics, dynamics, and aesthetics.
- - Establish the core elements that will define the player's experience and interactions.
+Start with intent. Who does the game serve, what do they get to do, and what should the experience be like? If the goal is education, define what a learner should be able to do afterward, not just how many levels they finish. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] helps identify the intended experience. [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE]] gives you a way to trace verbs, rules and goals to that experience.
+
+Separate the rule from the way it behaves. A stamina cost is a design decision. Players saving stamina for a dodge is a possible result of that decision. Their experience of tension is something to investigate, not something the designer can guarantee.
+
+### The basic vocabulary used throughout Crafting Play
+
+Imagine a locked gate that opens when a player restores power. Keep the input, rule, result and experience separate.
+
+| Term | Working meaning | Gate example |
+|---|---|---|
+| Input | A signal from a device or other control method. | A button press at the control panel. |
+| Player action or verb | An activity the player can perform. | Interact, restore power, open a gate. |
+| Rule | A condition or relationship that determines what may happen. | The gate can only open if it has power and is unlocked. |
+| Mechanic | The designed rules or processes that enable an interaction. | Power restoration and the gate's state transitions. |
+| Game state | Information describing the current situation. | Power on, gate locked, player nearby. |
+| Feedback | Information about the state or result of an action. | A lever moves, lights change and the gate rattles. |
+| Dynamics | Behavior or patterns that arise as rules interact during play. | Players restore power, backtrack and choose which route to open first. |
+| Core loop | A recurring pattern of player activities and system responses. | Explore, identify an obstacle, solve it, reach a new area, explore again. |
+| Affordance and signifier | A possible action, and a cue that suggests that action. | The lever can be pulled. Its shape and position suggest where to interact. |
+| Mental model | What the player believes about how the game works. | The player expects powered machinery to operate. |
+| Agency | The capacity to act with meaningful effects. | The player chooses which route to open based on what lies beyond it. |
+| Game feel | The experienced quality of controlling and interacting with the game. | The input response, timing, animation, sound and resistance of the lever. |
+
+These are working terms for Crafting Play, not definitions shared word for word by every researcher. Carlo Fabricatore's *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (2007) considers mechanics from the perspective of the activities players carry out with them. His *Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay* (2018) also considers why the activity matters to the person playing. The same gate can be a navigation obstacle, a tactical advantage or a meaningful story event.
+
+For a more detailed breakdown of player actions, look at the [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]]. To examine what players learn from states and signals, see the [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]]. The [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] covers genre-specific vocabulary rather than general design terms.
 
 ## Iterative Design Process:
 
-**Prototyping:**
- - Begin with rapid prototyping to test basic concepts and mechanics.
- - Iterate on prototypes to refine gameplay, ensuring a balance between challenge and engagement.
- 
-**User Testing:**
- - Conduct user testing to gather feedback on early versions.
- - Analyze player responses to identify areas of improvement and address potential issues.
+Prototypes answer questions. A rough room can test whether players understand a jump. A paper model can test an economy. Neither requires a finished game.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]] to define what you're testing, and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to decide what observations would support or challenge your hypothesis. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] connects that work to pre-production scope.
 
 ## Player-Centric Approach:
 
-**Player Empathy:**
- - Emphasize player empathy to understand user perspectives and preferences.
- - Design mechanics and experiences that resonate with the emotional and cognitive aspects of players.
- 
-**Accessibility:**
- - Prioritize accessibility to ensure the game is inclusive to players of diverse abilities.
- - Incorporate universal design principles for a broad and welcoming player experience.
+Player empathy means understanding someone else's goals and constraints before assuming your own preferences are shared. It doesn't mean accepting every feature request. [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] explains how to work through that distinction.
+
+Accessibility belongs in the design process. If important information is provided only through color, a player who can't distinguish those colors may never get to engage with the intended challenge. Test equivalent signals and appropriate input options. The [[Game Design/Frameworks & Models/DORK Model/Creating and Maintaining Consistent Visual Language\|Visual Language]] guide and Clarity Model offer places to start.
 
 ## Integration of Story and Gameplay:
 
-**Narrative Alignment:**
- - Integrate a cohesive narrative that complements gameplay mechanics.
- - Ensure that story elements enhance the overall player experience without disrupting the flow.
- 
-**Emotional Impact:**
- - Use visuals, audio, and narrative depth to evoke specific emotions in players.
- - Strive for player immersion, creating an emotional connection that enhances the overall experience.
+Mechanics, story, presentation and technology influence one another. If the story says the character is running out of food but the rules give them an unlimited supply, ask which behavior supports the intended experience. [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|The Elemental Tetrad]] helps frame that discussion.
+
+The [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] guide and [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] cover ways to connect characters, situations and player decisions. Not every game needs a branching story, and more branches aren't automatically more agency.
 
 ## Continuous Improvement:
 
-**Iterative Feedback Loops:**
- - Establish feedback loops throughout the development process, incorporating user input and playtesting results.
- - Continuously refine and enhance the game based on evolving insights and player preferences.
- 
-**Adaptability:**
- - Anticipate and embrace emerging technologies and trends.
- - Design games with adaptability in mind to accommodate advancements in the gaming landscape.
+Record the version you tested, the question you asked and what you observed. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when players encounter problems in a playable build. Update the decision and its evidence when a new test changes your understanding.
+
+New technology matters when it solves a real design or production problem. Don't choose a framework just because it makes a planned feature sound justified.
 
 ## Ethical Considerations:
 
-**Player Well-being:**
-- Prioritize player well-being by considering the potential impact of game mechanics on mental health.
-- Implement features that promote a positive gaming environment.
+Consider the effect of mechanics and rewards on different players, including accessibility, autonomy, spending pressure and social behavior. A longer session isn't automatically a better experience. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] and [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]] examine motivation from distinct perspectives. Neither should be used to justify manipulating players or to diagnose an individual.
 
-**Inclusivity and Diversity:**
- - Embrace inclusivity and diversity in characters, narratives, and gameplay mechanics.
- - Ensure representation that resonates with a wide range of players.
+Work with the people affected by a design and the specialists who can evaluate its risks. [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] shows how a design problem may require security, moderation, QA and engineering support as well.
 
 ## Community Engagement:
 
-**Stakeholder Collaboration:**
- - Collaborate with stakeholders, including developers, educators, and players, to align the game with intended goals.
- - Involve the community in the design process to enhance relevance and contextual understanding.
- 
-**Community Feedback:**
- - Create avenues for open communication with the gaming community.
- - Gather feedback to understand player sentiments and incorporate valuable insights into future iterations.
+Include players, developers and other stakeholders when their knowledge can answer a question. For an educational game, ask educators and learners what success looks like. For multiplayer, compare direct observations with community feedback. Player reports are a valuable source of questions, not proof of cause or representative opinion.
 
 ## Future-Forward Thinking:
 
-**Embracing Innovation:**
- - Stay informed about emerging technologies and trends in the gaming industry.
- - Explore innovative approaches, such as virtual reality or artificial intelligence, to enhance the educational potential of serious games.
- 
-**Lifelong Learning:**
- - Recognize the role of serious games in promoting lifelong learning.
- - Design games that extend beyond traditional educational settings, fostering continuous skill development and critical thinking.
+Virtual reality, AI and other technologies can support new interactions or learning opportunities when they serve a design goal. Prototype their role and evaluate limitations before investing in them. For a serious game, the [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] can help evaluate the game and its educational content. Assess whether players actually learn or transfer the intended skill separately.
 
-In conclusion, adopting a game design framework involves a holistic and iterative approach, prioritizing player-centric design, ethical considerations, community engagement, and adaptability to ensure a dynamic and impactful gaming experience. The continuous evolution of game design frameworks reflects a commitment to excellence, creativity, and the ever-changing landscape of player expectations.
+## Choose the model that fits the question
 
+The model list below is not a ranking. Follow the one that answers the problem you have.
 
+| Framework or model | Useful design question | Origin |
+|---|---|---|
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] | What do the rules produce in play, and how does that experience feel? | Robin Hunicke, Marc LeBlanc and Robert Zubek |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | What can the player do, what activities do rules and goals form, and what experience might result? | Roberto Dillon |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] | Do mechanics, story, aesthetics and technology support each other? | Jesse Schell |
+| [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] | How does the designed artifact behave during play, and what experience unfolds over time? | Wolfgang Walk, Daniel Görlich and Mark Barrett |
+| [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] | How can a team categorize mechanics and anticipated dynamics for design work? | Rogério Junior and Frutuoso Silva |
+| [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] | What is actually simulated, what is presented, and what does the player think is happening? | Thomas Grip |
+| [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] | Are our decisions deliberate, integrated, reliable and timed to support meaningful moments? | Mippi, original Crafting Play model |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] | Can players learn a consistent game language, and can the team reuse the patterns that support it? | Crafting Play adaptation of the Clarity Design System |
+| [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] | What emotional and motivational responses might the mechanics support? | Roberto Dillon |
+| [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] | How can characters, relationships and situations support emotional depth and role identification? | David E. Freeman, with Crafting Play applications |
+| [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] | Does playing support feelings of competence, autonomy and relatedness? | Ryan, Rigby and Przybylski, game research grounded in Self-Determination Theory |
+| [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] | What proposed motivational drives and incentives shape behavior? | Yu-kai Chou |
+| [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] | How can we assess gameplay, educational content and the balance between them? | Kim Martinez, María Isabel Menéndez-Menéndez and Andres Bustillo |
 
-Here is a list of Frameworks and Models explored in "Mippi's Handbook to Crafting Play":
+Some of these tools describe player experience, some organize game elements, and some help evaluate a product or process. Their terms don't always mean the same thing. In MDA, aesthetics refers to qualities of experienced play. In the Elemental Tetrad, aesthetics refers to sensory presentation. Both definitions are useful within their own model.
 
-- [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] - Roberto Dillon's approach to analyzing possible emotional and motivational responses to game mechanics.
-	
-- [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] - Dillon's Actions, Gameplay and Experience framework traces player verbs through rules, resulting activities and goals to possible experiences.
-	
-- [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] - Adapts Clarity Design System thinking to games through shared design metrics, consistent interaction patterns, readable rules, intentional information access and production governance.
-	
-- [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] - Walk, Görlich and Barrett distinguish the design a team creates, behavior during play and the player's experience over time.
-	
-- [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] - Mippi's original Crafting Play model for deliberate design, integrated systems, reliability and timing.
-	
-- [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] - David E. Freeman's techniques for emotional depth and role identification, with Crafting Play's applied emotional design guidance.
-	
-- [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] - Gaming Educational Balanced, a published rubric for assessing gameplay, educational content and their balance.
-	
-- [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] - Excels in crafting games, emphasizing mechanics, dynamics, and aesthetics for engaging player experiences.
-	
-- [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] - Junior and Silva redefine MDA's mechanics, dynamics and aesthetics, with named categories for describing design decisions and behaviors.
-	
-- [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] - Thomas Grip separates the game simulation, its story and presentation, and the player's mental model.
-	
-- [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] - Examines eight proposed motivational drives, incentives and the experience across different phases of play. Useful for analyzing both ongoing and finite games.
-	
-- [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] - Examines perceived autonomy, competence and relatedness in play through Self-Determination Theory. Useful for diagnosing player motivation and need satisfaction.
-	
-- [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] - Excels at holistic creative direction and system balancing across the four interdependent pillars of mechanics, story, aesthetics, and technology.
-
+For a first design exercise, choose one model, write a hypothesis, and test it. If the question changes, choose another model rather than forcing the first one to explain everything.

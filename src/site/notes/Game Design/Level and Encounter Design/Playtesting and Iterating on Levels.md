@@ -1,0 +1,62 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/playtesting-and-iterating-on-levels/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working introduction to testing and improving levels. A deeper section on playtest methodology is planned.
+
+The level designer knows the way through the level. They know which ledges are climbable, where enemies appear and which doors don't open. That knowledge makes them a poor substitute for a player encountering the level for the first time.
+
+You still need to play your own levels. You also need to watch other people play them.
+
+## Choose the question
+
+| Question | Useful observation |
+|---|---|
+| Can the player navigate? | Route choices, wrong turns, hesitation, map use |
+| Can they traverse the space? | Failed jumps, collisions, recovery attempts, camera obstruction |
+| Can they understand the encounter? | What they look at, when they react and which tools they use |
+| Do routes present distinct decisions? | Route selection and reasoning within different resource states |
+| Does the sequence support the intended pace? | Activity changes, delays, downtime and repeated attempts |
+| Is the level reliable? | Completion, reset behavior, bypasses and broken objective states |
+
+Don't turn every observation into a problem. Taking a detour can be successful exploration. Standing still can be thoughtful planning. Record what the player was trying to do before deciding that the time was wasted.
+
+## Test with a consistent starting condition
+
+Record the build, starting location, available abilities, resources, difficulty and any relevant game state. A tester who knows the objective from a prior run isn't equivalent to a first-time player. Keep both observations, but label them.
+
+Avoid coaching when evaluating communication. If someone asks which door opens, note the question. If they become permanently stuck, offer help and record when you did. You can still learn about later encounters after the intervention.
+
+Ask players to describe what they thought happened after the run. Avoid leading questions such as, "Was that door confusing?" Ask what they were trying to achieve and which information they used.
+
+## Diagnose, then change
+
+A player repeatedly misses a jump. Here are several possible causes.
+
+| Observation | Hypothesis | Test |
+|---|---|---|
+| Jump starts late | Input or motion timing | Test the controller in the metrics gym |
+| Player stops short | Gap exceeds reliable movement envelope | Measure takeoff and landing positions |
+| Player aims for wrong ledge | Destination is poorly communicated | Adjust sightline or cue without changing geometry |
+| Camera clips on approach | Space conflicts with camera | Test wall placement and camera settings |
+| Same jump works elsewhere | Context changes approach speed or pressure | Reproduce conditions in a representative test room |
+
+Changing jump height might fix one failed jump and create problems in fifty other rooms. Use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|tuning]] to understand the dependencies.
+
+## Keep useful evidence
+
+Record the location, game state, observable behavior, interpretation and next test separately. A heatmap can show where players spend time, but not why. Repeated deaths in one location can indicate a readability problem, an intended challenge or a bad checkpoint. Review the footage and ask players about their decisions.
+
+Include accessibility in the test plan. Check important choices with supported options, different inputs and reduced visual or sound cues. Test failure recovery and unusual approach directions. Automated tests can help detect broken path or state dependencies, but they won't determine whether an encounter feels good.
+
+## Exercise: compare a revision
+
+Test the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] blockout with a new player. Record where they hesitate and which route they choose. Select one problem, make one identifiable change and test the new version under comparable conditions with a fresh player. Compare the observations without declaring that a small sample represents every player.
+
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to record the decision and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to capture what the team learned.
+
+## Further reading
+
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
+- Robert Yang and collaborators, *The Level Design Book*, process and learning chapters.
+- Don Norman, *The Design of Everyday Things*, revised edition (2013).

@@ -8,7 +8,7 @@ The player presses jump and nothing appears to happen. They press it again. The 
 
 Was the first input ignored? Was it buffered? Did the character jump because of the second input? The player needs to understand enough of the response to make their next decision.
 
-Clear action feedback is the information the game provides about a player's action request, its execution and its consequences. It connects what the player wanted to do with what actually happened.
+Clear action feedback is the information the game provides about a player's action request, its execution and its consequences. It connects what the player wanted to do with what actually happened. The [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|action design chapter]] breaks this sequence into input, intent, permission, execution and consequences.
 
 This isn't just a matter of making every action feel immediate. Some actions have a wind-up, a commitment window, a travel time or a delayed result. A charged attack should take time if charging is part of the mechanic. The player still needs to understand that the request was accepted and what stage of the action they're in.
 

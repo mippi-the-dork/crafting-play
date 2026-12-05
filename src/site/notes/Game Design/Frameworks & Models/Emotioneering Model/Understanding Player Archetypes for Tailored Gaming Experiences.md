@@ -8,7 +8,7 @@ Two players can spend the same amount of time playing an RPG and care about comp
 
 A player archetype is a shorthand description of a recurring pattern of interests, goals or play behavior. It helps a team talk about the kinds of experience it wants to support without trying to describe every individual player.
 
-An archetype isn't an identity. Someone can spend an afternoon building a base, race a friend to a goal that evening, and spend the next day collecting items. Their interests can change depending on the game, the people they're playing with, their experience and the time available to them.
+An archetype isn't an identity. Someone can spend an afternoon building a base, race a friend to a goal that evening, and spend the next day collecting items. Their interests can change depending on the game, the people they're playing with, their experience and the time available to them. When making decisions about a specific audience, [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] shows how to check whether those patterns apply to the people actually playing your game.
 
 ## Where player archetypes come from
 

@@ -2,87 +2,132 @@
 {"dg-publish":true,"permalink":"/game-design/welcome/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-Forget the fluff. Game design isn't just about having a great idea. It's about understanding why players stay, why they get frustrated, and what makes a mechanic click. Whether you are building your first indie project or looking to sharpen your development workflow, this handbook breaks down the actual mechanics, frameworks, and psychology behind game creation.
+> **Status: Overview.** Crafting Play is a living handbook. It will grow over time, and you can use the material here now without reading it cover to cover.
 
-We will skip the vague advice and dive straight into the practical models, from classic MDA to hybrid frameworks like DORK, giving you a concrete roadmap to build, balance, and polish your game.
+Game design is the work of deciding what players can do, what happens when they do it, and why that experience matters. If you've ever watched someone play your prototype and thought, "That's not how I expected them to use it," you're already looking at a design problem.
 
-Let's get to work.
+This handbook is for people learning the craft and developers who need to solve a problem in a game they're making. It's not a list of formulas that make games fun. The models give you ways to ask better questions. The examples help you see how those questions apply in practice, and the workbooks help you test your answers.
 
+## Start here if you're new to game design
 
-Table of Contents:
+You don't need to learn every framework at once. Start with a game you know well, or a tiny prototype with one action you can repeat.
 
-- [[Game Design/Welcome\|Welcome]] - This is the page you're on currently.
-	
-	- [[Game Design/Frameworks & Models/Frameworks and Models\| Frameworks & Models]] - A collection of Game Design Frameworks & Models to provide practical tools for analyzing, communicating, and solving design problems through structured principles, decision-making frameworks, and proven design methodologies.
-	
-		- [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] - Roberto Dillon's approach to analyzing possible emotional and motivational responses to game mechanics.
-		
-		- [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] - Dillon's Actions, Gameplay and Experience framework traces player verbs through rules, resulting activities and goals to possible experiences.
-		
-		- [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] - Adapts Clarity Design System thinking to games through shared design metrics, consistent interaction patterns, readable rules, intentional information access and production governance.
-		
-		- [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] - Walk, Görlich and Barrett distinguish the design a team creates, behavior during play and the player's experience over time.
-		
-		- [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] - Mippi's original Crafting Play model for deliberate design, integrated systems, reliability and timing.
-		
-		- [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] - David E. Freeman's techniques for emotional depth and role identification, with Crafting Play's applied emotional design guidance.
-		
-		- [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] - Gaming Educational Balanced, a published rubric for assessing gameplay, educational content and their balance.
-		
-		- [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] - Excels in crafting games, emphasizing mechanics, dynamics, and aesthetics for engaging player experiences.
-		
-		- [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] - Junior and Silva redefine MDA's mechanics, dynamics and aesthetics, with named categories for describing design decisions and behaviors.
-		
-		- [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] - Thomas Grip separates the game simulation, its story and presentation, and the player's mental model.
-		  
-		- [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] - Examines eight proposed motivational drives, incentives and the experience across different phases of play. Useful for analyzing both ongoing and finite games.
-		  
-		- [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] - Examines perceived autonomy, competence and relatedness in play through Self-Determination Theory. Useful for diagnosing player motivation and need satisfaction.
-		  
-		- [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] - Excels at holistic creative direction and system balancing across the four interdependent pillars of mechanics, story, aesthetics, and technology.
-	
-	-  [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] - Design reference for analyzing games through their core experiences, mechanics, player motivations, and genre structures, helping designers understand, communicate, and intentionally shape the identity of a game.
-	  
-		- [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] - An alphabetical glossary of Genres, Sub-Genres, and Sub-Sub-Genres that link to deeper larger pages on the genres and the specifics of them.
-		  
-		- [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] - Explores the psychological fantasies and intrinsic motivations that drive player engagement, helping designers understand **why** players are drawn to different game experiences beyond genre alone.
-		  
-		- [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] - A design tool for exploring how different genres, mechanics, and player experiences naturally complement, reinforce, or conflict with one another, helping designers create more cohesive hybrid game concepts.
-		  
-		- [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] - Provides a practical framework for evaluating the complexity, production scope, and implementation challenges of different genres, helping designers make informed decisions about feasibility, team requirements, and project scale.
-		  
-		- [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] - Helps designers identify established genre conventions and intentionally reinforce or challenge player expectations to create experiences that feel both familiar and memorable.
-	
-	- [[Game Design/Theory/Game Theory\|Game Theory]] - Explores the fundamental principles behind how games create meaningful player experiences, providing frameworks for understanding mechanics, systems, decision-making, and the relationship between player actions and outcomes.
-	  
-		- [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance\|Game Theory in Video Game Design - An Overview of Importance]] - Explores how applying mathematical game theory helps designers construct balanced decision spaces, anticipate player choices, and foster deep strategic engagement.
-		  
-		- [[Game Design/Theory/Brief History of Game Theory in Game Design\|Brief History of Game Theory in Game Design]] - Traces the evolution of game theory from classic economic models to its foundational role in modern digital game balance, AI, and systems design.
-		  
-		- [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] - Examines how stable decision states, where no player benefits from changing their strategy unilaterally, can be used to prevent dominant meta-strategies and maintain competitive balance.
-		  
-		- [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] - Breaks down how pure competition (where one player's gain is another's loss) differs from mutual-gain mechanics, shaping player incentives and social dynamics.
-		  
-		- [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] - Analyzes the design mechanics behind team-aligned play versus self-interested competition, illustrating how trust, betrayal, and shared goals influence player behavior.
-		  
-		- [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] - Details how recurring interactions across multiple rounds foster evolving strategies, reputation building, and long-term alliance dynamics like Tit-for-Tat.
-		  
-		- [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] - Deconstructs commercial and critical hits to demonstrate how core game-theoretic principles directly power memorable mechanics, emergent play, and lasting retention.
-		  
-	- Workbooks & Tools
-		- Ideation & Discovery
-			- [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] - Provides a step-by-step framework to extract raw game concepts, conditional mechanics, and unresolved design questions into a structured Living Context Brief, preventing developers from building features in a vacuum without a clear high-level vision.
-		  
-		- Pre-Production
-			- [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] - Guides teams through preproduction by establishing core mechanical scaffolding, motivation drivers, and scoping boundaries to prevent design debt before writing code.
-		  
-		- Production & Maintenance
-			- [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] - Serves as a mid-production diagnostic tool to untangle design debt, resolve genre collision friction, and trim feature bloat on a playable build.
-		  
-		- Post-Mortem
-			- [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] - Provides a forensic post-mortem framework to isolate load-bearing wins, diagnose systemic failures, and extract transferable design rules for future projects.
-			  
-	- Analysis Papers
-		- [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]] - Examines the psychological and mechanical roots of player exploits, demonstrating how server authority, structural checks, and intentional incentive design can mitigate cheating beyond software anti-cheat.
-	  
-	- [[Game Design/Author Notes\|Author Notes]] - Some general notes from the author, Mippi The Dork, regarding this knowledge repository. 
+| Step | Read | Try it |
+|---|---|---|
+| 1. Describe play | [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] | Pick one rule, describe the behavior it produces and explain the experience it might support. |
+| 2. Identify intent | [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] | Write down the experience the player is seeking. What do they get to do that supports it? |
+| 3. Understand the rules | [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE]] | Trace an action through the rules and goals that turn it into gameplay. |
+| 4. Make it readable | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] | Find one moment when a player has to guess what the game is doing. Change the cue or rule and test it. |
+| 5. Test an idea | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] | Choose one assumption that could sink your design. Make the smallest playable test you can. |
+| 6. Observe and revise | [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]] | Watch someone play without coaching. Record what they did, what they expected, and what you want to test next. |
+
+For example, make a room with a locked door and a switch. What tells the player they can use the switch? How do they know it changed the door? What happens if they try the door first? A model helps explain why the interaction works or fails. The prototype helps you check your explanation.
+
+Once you have a small prototype, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]]. Its chapters build on those first six steps, and the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] gives you a small game you can play and tune without an engine. Next, [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] shows how to put those mechanics to work in a playable space.
+
+## Find the topic you need
+
+If you're trying to solve a problem right now, start wherever it makes sense. These are routes into the handbook, not a mandatory curriculum.
+
+| I'm trying to... | Good starting points |
+|---|---|
+| Understand game systems and player choices | [[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks & Models]], [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE]], [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] |
+| Work on game feel, controls or readability | [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Intuitive Controls]], [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Action Feedback]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] |
+| Design spaces, encounters and pacing | [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]], [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|World Logic]], [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing]], [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Hybridization]] |
+| Design narrative, characters or meaningful choices | [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]], [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]], [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]] |
+| Understand why someone plays | [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]], [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player Motivations]], [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy]] |
+| Study competition, cooperation or strategic balance | [[Game Design/Theory/Game Theory\|Game Theory]], [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
+| Plan progression and incentives | [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]], [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]], [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] |
+| Scope a game or diagnose a build | [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Scoping Blueprint]], [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]], [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] |
+| Learn from another game or a finished project | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
+
+The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] now has a dedicated study path. Narrative design, economy design and other disciplines have connections throughout the current material, with deeper coverage still being developed. These routes are starting points, not a full curriculum for each discipline.
+
+## Table of Contents
+
+### Core Mechanics & Systems Design
+
+[[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]] is a study path for designing actions, connecting rules, creating meaningful decisions, managing resources, tuning mechanics and testing them in a prototype. Start with [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics, Rules and Game State]] or try the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Systems Design Practicum]] to see how the ideas work together.
+
+### Level & Encounter Design
+
+[[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] is the study path for building playable spaces, from [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] and [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|blockouts]] to [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]]. The [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex practicum]] gives you a small original level to plan, prototype and test.
+
+### Frameworks & Models
+
+[[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks & Models]] is the reference for choosing a model based on your design question. Some are published research frameworks, some practitioner techniques, and others are Crafting Play's own models or adaptations.
+
+| Framework or model | What it helps you examine |
+|---|---|
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] | What do the rules produce in play, and how does that experience feel? |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] | What can the player do, what activities do rules and goals form, and what experience might result? |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] | Do mechanics, story, aesthetics and technology support each other? |
+| [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] | How does the designed artifact behave during play, and what experience unfolds over time? |
+| [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] | How can a team categorize mechanics and anticipated dynamics for design work? |
+| [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] | What is actually simulated, what is presented, and what does the player think is happening? |
+| [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] | Are our decisions deliberate, integrated, reliable and timed to support meaningful moments? |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] | Can players learn a consistent game language, and can the team reuse the patterns that support it? |
+| [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] | What emotional and motivational responses might the mechanics support? |
+| [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] | How can characters, relationships and situations support emotional depth and role identification? |
+| [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] | Does playing support feelings of competence, autonomy and relatedness? |
+| [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] | What proposed motivational drives and incentives shape behavior? |
+| [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] | How can we assess gameplay, educational content and the balance between them? |
+
+### Genre Dissection
+
+- [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] - Separate what players do, how play is structured and what experience is intended.
+- [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] - Look up a genre, subgenre or descriptive label.
+- [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] - Describe the experience players are seeking and how the design might support it.
+- [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] - Diagnose what happens when genre patterns compete for the same attention, inputs or resources.
+- [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] - Assess scope, dependencies, feasibility and what to prototype.
+- [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] - Decide which conventions to keep, adapt or challenge.
+
+Individual genre pages and the glossary give you examples and points of comparison. They aren't rules about what your game is allowed to be.
+
+### Game Theory
+
+- [[Game Design/Theory/Game Theory\|Game Theory]] - Start with strategic interaction and the limits of formal models.
+- [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance\|Game Theory in Video Game Design - An Overview of Importance]] - Define the players, strategies, information and payoffs in a model.
+- [[Game Design/Theory/Brief History of Game Theory in Game Design\|Brief History of Game Theory in Game Design]] - Understand the history of the mathematical field and its use in games.
+- [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] - Study strategy profiles where nobody can benefit by changing their strategy alone. Equilibrium is not fairness.
+- [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] - Compare outcomes with a fixed payoff total to outcomes where total payoffs can vary.
+- [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] - Understand formal coalitional models and individual strategic choices. Teammates cooperating is not the same distinction.
+- [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] - Study how future interactions affect the choices available today.
+- [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] - Find twelve applied studies and distinguish strategic analysis from the rest of game design.
+
+Game theory is the formal study of strategic interaction. It isn't another name for general game design. The case studies include both fully developed working analyses and first drafts.
+
+### Workbooks & Tools
+
+- [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Unfiltered Ideation & The Context Dump]] - Capture ideas, conditional features and unresolved questions in a living brief.
+- [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] - Identify the core loop, risky assumptions and prototype priorities before production.
+- [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] - Investigate problems in a playable build and agree on tests, changes and production trade-offs.
+- [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] - Study a released game or closed milestone and document lessons with their evidence.
+
+Use these in the order that fits your project. If you're already in production, you can start with the health check. If you're studying a shipped game, start with the autopsy.
+
+### Analysis Papers
+
+- [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]] - Explore incentives, player behavior, rules and the responsibilities shared with security, engineering and moderation.
+
+### Author Notes
+
+- [[Game Design/Author Notes\|Author Notes]] - About the author, the project, AI-assisted writing and tools for developers.
+
+## How to use the handbook
+
+The links inside each page are there to help you follow a question, including across different subjects. You can also use the navigation tree or search for a specific term.
+
+The status near the top of a page tells you where the material is in its development:
+
+| Status | What to expect |
+|---|---|
+| Planned | A topic is identified but the material is still to come. |
+| Overview | A useful high-level introduction. |
+| In Development | Substantive material that is actively being expanded or revised. |
+| Under Review | Material being checked for accuracy, readability or author approval. This includes some first drafts. |
+| Established | Material reviewed within its current scope, still open to future improvement. |
+
+A short overview isn't necessarily less useful than a longer page. A first draft isn't the same as a verified reference. Where a model is attributed to another author, the source names and titles help you find the original work. Crafting Play's examples and adaptations are identified separately.
+
+For each concept, try to explain it in your own words, find an example in a game, and test the idea on something small. If you disagree with a model, identify the assumption you disagree with and find a case where it breaks.

@@ -1,0 +1,100 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original level design exercise for Crafting Play. Its paper rules and route calculations have been checked. It has not been validated with human playtests or a playable engine build.
+
+Relay Annex builds on [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]], but the problem changes. Instead of choosing abstract cache actions, you're designing a small space with routes, an objective, a hazard and a detour. It's a new scenario with its own rules. Don't carry over Signal Station's resource values.
+
+## Design brief
+
+A technician enters a damaged station to restore a relay before the storm arrives. They can cross an exposed yard or travel through a protected service hall. The optional storage room contains salvage. The technician must activate the relay and reach the exit.
+
+The intended experience is choosing a route based on time, energy and the optional goal. In the paper version, the exposed crossing has a fixed energy cost. In the blockout version, you'll investigate ways of turning that cost into an observable spatial challenge.
+
+## Paper layout
+
+```text
+         Y
+       /   \
+E --- J     R ---> X
+       \   /
+         H
+         |
+         S
+```
+
+The spatial drawing is schematic. The table defines the actual graph: E connects to J, J to Y and H, Y and H to R, H to S, and R to X. All connections are bidirectional except R to X, which ends the game. No other connections exist.
+
+Start at E with 10 time units, 5 energy units, relay inactive and salvage uncollected. The maximum energy is 5. Travel costs apply in either direction where permitted.
+
+| Connection | Time cost | Energy cost |
+|---|---:|---:|
+| E to J | 1 | 0 |
+| J to Y | 1 | 0 |
+| Y to R | 2 | 3 |
+| J to H | 2 | 0 |
+| H to R | 2 | 1 |
+| H to S | 1 | 0 |
+| R to X | 1 | 1 |
+
+At R, activating the relay costs one time unit and no energy. It can only happen once and remains active when you leave. At S, collecting the optional salvage costs one time unit and no energy. It can only happen once. The exit is available only after relay activation. Entering X wins and ends play. Salvage is a separate optional achievement, not a win requirement.
+
+Choose a legal action and pay its full costs before changing state. If you can't pay, nothing changes. You may end an action with zero time or energy. If you cannot reach the exit, you lose. For a paper session, stop when a player chooses to give up or cannot perform another legal action. All rules and costs are public.
+
+## Verify the routes
+
+| Route | Time remaining | Energy remaining | Salvage | Result |
+|---|---:|---:|---|---|
+| E, J, Y, R, Activate, X | 4 | 1 | No | Win |
+| E, J, H, R, Activate, X | 3 | 3 | No | Win |
+| E, J, H, S, Collect, H, R, Activate, X | 0 | 3 | Yes | Win |
+| E, J, Y, R, Activate, H, S, Collect, H, R, X | Impossible | Impossible | N/A | Cannot pay all required costs |
+
+The exposed route saves one time but consumes two more energy than the hall route. Neither is strictly better if reserves are considered separately. If the only goal is to win, both succeed. The store is accessible from the sheltered route within the budget. The return trip after reaching the relay from the yard cannot be completed within the original time budget.
+
+Try to find other legal winning sequences and identify actions that are permitted but make victory impossible. A route graph alone doesn't establish solvability because travel consumes resources and the exit depends on objective state.
+
+## Build the blockout
+
+Use the character and camera from a prototype or an engine's basic controller. You can also draw it on graph paper with tokens if you don't have an engine yet.
+
+| Area | Function |
+|---|---|
+| Entry | Establish the station and give the player a view or indication of the relay |
+| Junction | Communicate the two approaches and their differences |
+| Yard | Exposed route with a readable hazard and at least one opportunity to observe it |
+| Service hall | Longer, sheltered route with more corners or distance |
+| Store | An optional branch that returns to the hall |
+| Relay | Required interaction and clear feedback when activated |
+| Exit | Confirm the objective and allow completion |
+
+Measure the controller before choosing dimensions. A starting target of twenty meters for a major crossing is simply a test value. Adjust the space to fit actual movement, camera and interaction behavior. See [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]].
+
+For the first digital version, represent each graph connection with its paper cost, charged once on crossing a clearly marked boundary in either allowed direction. A player should know the cost before committing, and invalid requests shouldn't charge resources. The paper time counter is an action budget, not elapsed real time. This keeps the digital rules comparable to the paper version.
+
+Once that version works, test a second version in which the yard contains a visible scanner that only detects exposed players during its sweep. Decide whether detection consumes energy, time or both. Remove the original fixed energy charge if the scanner is replacing it. Define the scanner's states, warning and recovery before implementing it. The original paper route results no longer apply to this variant.
+
+## Run the first tests
+
+| Test | Expected |
+|---|---|
+| Reach junction | Both routes can be located and compared |
+| Attempt exit with inactive relay | Rejected without resource deduction |
+| Activate twice | Second request does not spend time |
+| Collect salvage twice | Second request does not spend time or duplicate salvage |
+| Finish with exactly zero time | Victory if the exit is reached with active relay |
+| Attempt unpaid travel | No movement or resource change |
+| Return from store | The hall remains accessible if the costs can be paid |
+
+In a playtest, observe the first choice at the junction, whether the yard threat is understood, whether the player can identify the relay and whether the detour is understood as optional. Record their route and state changes.
+
+## Change the layout, not the numbers
+
+Keep the graph costs and rules the same. In one blockout, let the player see the yard before reaching the junction. In another, hide it around a corner until they approach the entrance. Compare what players know when they choose. Next, test a layout where the store entrance is easy to recognize from the hall against one where it requires exploration.
+
+If players always choose the same route, don't automatically make it more expensive. First find out whether they noticed the alternatives and understood the costs. If the alternatives are clear but one has no useful role, return to [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]].
+
+## Deliver the exercise
+
+Save a layout, the progression graph, a metrics record, a short encounter specification, an annotated playtest record and at least one before-and-after blockout. Use [[Game Design/Level and Encounter Design/Level Design Documentation\|level design documentation]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] as guides. The goal is a playable level you can explain and improve, not a polished environment.

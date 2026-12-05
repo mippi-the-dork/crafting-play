@@ -10,7 +10,7 @@ In the [[DORK Model]], progression transparency supports Deliberate Design and R
 
 ## Ways players progress
 
-Progression isn't always a number going up. It might be a new capability, a changed world, knowledge of how a mechanic works or a social achievement.
+Progression isn't always a number going up. It might be a new capability, a changed world, knowledge of how a mechanic works or a social achievement. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] can help trace how a new capability changes activities and goals, rather than treating a higher rank as an experience in itself. [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core gameplay loops and progression]] looks at how changes in capability can affect repeated activities over time.
 
 | Mechanism | What can change | What the player may need to know |
 |---|---|---|

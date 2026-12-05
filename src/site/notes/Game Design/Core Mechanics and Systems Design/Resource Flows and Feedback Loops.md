@@ -1,0 +1,84 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/resource-flows-and-feedback-loops/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on resource behavior, with simplified numerical examples.
+
+Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool.
+
+Don't start by picking a number for the maximum stamina. Start by asking what decisions stamina is supposed to create.
+
+## Stocks, flows and limits
+
+A stock is an amount held at a particular moment, like energy in a battery or items in an inventory. A flow is an amount entering or leaving the stock over time. A source adds a resource to the part of the system you're modeling. A sink removes it. A transfer moves it between stocks. A conversion trades one resource for another.
+
+| Element | Relay station example |
+|---|---|
+| Stock | Battery charge (0 to 100 units) |
+| Source | Solar panel charging the battery |
+| Sink | Running the relay consumes charge |
+| Transfer | Moving charge to a portable battery |
+| Conversion | Spending spare parts to install extra battery capacity |
+| Limit | The battery cannot hold more than 100 units |
+
+Decide what your model includes. Transferring power out of a battery is an outflow from that battery, but it isn't a sink from the larger model if the charge goes into another battery.
+
+## Model how the amount changes
+
+Suppose a battery starts with 60 units, the panel provides 8 units per second and the relay consumes 12 units per second while active. With both operating together, the net change is minus 4 units per second. In this simplified example the battery reaches zero after 15 seconds.
+
+```text
+Change = actual inflow - actual outflow
+Next stock = current stock + change
+```
+
+The word "actual" matters. Before committing a discrete action, check that the resource is available. Define what happens when a continuous consumer reaches zero, when a source fills the battery and when several consumers compete for the last charge. A clamp can enforce a numerical boundary, but it doesn't tell you whether an action was allowed or which consumer had priority.
+
+If rates vary, the simple 15-second calculation no longer holds. Write down units beside every rate. Mixing units per frame and units per second is an easy way to break the intended behavior.
+
+## Reinforcing and balancing feedback
+
+Feedback in systems thinking describes a chain of effects that leads back to influence its starting condition. This is different from [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|the visual and audio response to an action]].
+
+A reinforcing loop amplifies change through its own effects. Winning battles might grant resources, which buy stronger equipment, which makes winning battles more likely. A balancing loop pushes against a change. An overworked battery might heat up, reducing its output and allowing it to cool.
+
+```text
+Reinforcing:
+More resources -> more equipment -> more winning -> more resources
+
+Balancing:
+Higher heat -> stronger throttling -> lower power output -> less heat generated
+```
+
+The second loop needs a way for the heat to dissipate. If the battery never cools, reducing heat generation alone won't bring it back down. And just because a loop counteracts change doesn't mean the result is stable. Delays, response strength and interactions with other loops can cause oscillation or other unwanted behavior.
+
+Neither type is inherently good or bad. A growth loop might create the power fantasy you want. It might also let a winning player pull so far ahead that the opposing player has no practical way back. A balancing loop might create tense recoveries or make good performance feel pointless.
+
+## Delays change behavior
+
+If the battery responds instantly to heat, the player can make a simple decision about power. If the temperature keeps rising for a while after switching off a load, the player has to plan ahead. A delayed warning after the actual threshold has been crossed makes that planning harder.
+
+Expose enough of the relevant state to support the intended decision. A forecast, a trend indicator or a change in sound can be more useful than another number. See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|progression transparency]] and [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|clear feedback]].
+
+## Inspect the economy over time
+
+Use a small table or spreadsheet before tuning the whole build. Simulate resource earnings and expenses for representative player behaviors, including someone who refuses to spend, repeatedly farms the easiest source or reaches a new area with very few resources left. Track actual resource amounts, not just averages.
+
+| Symptom | Investigation |
+|---|---|
+| Everyone stockpiles currency | Are purchases useful, affordable and safe to commit to? |
+| Players grind the same activity | Is its return per unit of time too high relative to alternatives? |
+| Players frequently run out | Is supply insufficient, are rules unclear or is there no recovery path? |
+| A minor lead becomes an enormous one | Does winning increase the rate at which advantages are earned? |
+
+The right response depends on the intended experience. Don't add a resource drain just because numbers are getting large. Investigate what the abundance changes about decisions.
+
+## Exercise: trace a resource
+
+Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] and list every place energy enters and leaves the system. Walk through one winning route and one losing route with a ledger. Add a rule where every recovered salvage unit improves the energy recovery rate. Predict which decisions change before testing it. Look for a feedback loop, not just an extra reward.
+
+## Further reading
+
+- Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
+- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

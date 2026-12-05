@@ -6,7 +6,7 @@
 
 If you're pitching an online survival game with destructible buildings, you've already committed to more than a set of design ideas. Somebody has to build the destruction, save the world state, handle replication, make the assets and test what happens when players destroy things in an order nobody anticipated.
 
-Genre conventions help you identify those commitments early. The Blueprint takes the desired experience and turns it into a set of questions about inputs, implementation and content production. It's the practical companion to [[Genre Dissection]] and [[The Hybridization Collision Matrix]].
+Genre conventions help you identify those commitments early. The Blueprint takes the desired experience and turns it into a set of questions about inputs, implementation and content production. It's the practical companion to [[Genre Dissection]] and [[The Hybridization Collision Matrix]]. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to establish the observable behavior of a reusable feature before estimating its production cost. [[Game Design/Level and Encounter Design/Level Design Documentation\|Level design documentation]] identifies the space-specific constraints and dependencies a team needs to agree on.
 
 ## Three budgets
 

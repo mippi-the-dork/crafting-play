@@ -1,0 +1,53 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-and-encounter-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This section introduces the practical work of level and encounter design. More specialized coverage of individual genres, multiplayer maps, procedural spaces and production workflows is planned.
+
+A mechanic doesn't exist in a vacuum. A jump that feels great in a test room may be frustrating in a narrow corridor. A slow weapon that works in an open arena may become useless in a maze of tight corners. Changing the space can change the game without touching a single weapon or movement parameter.
+
+That's the job of level design. You're arranging the world so that players can use the game's rules, communicate their intentions through play, face appropriate challenges and experience the things the game is supposed to deliver.
+
+## What you're designing
+
+| Area | Design question |
+|---|---|
+| Space | What can the player reach, see, hear or interact with from here? |
+| Movement | Which routes are available and what makes choosing one consequential? |
+| Encounter | What situation asks the player to respond, and how can they respond? |
+| Progress | What changes as the player moves through the space? |
+| Communication | How does the player understand their surroundings and available actions? |
+| Production | Can the team build, populate, test and maintain this space? |
+
+The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems section]] provides the foundation. The rules define what is possible. Level design creates situations where those possibilities become relevant.
+
+## Study path
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Level and Encounter Design/Level Design Fundamentals\|Level Design Fundamentals]] | Define the purpose of a playable space and its relationship to the rest of the game. |
+| [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|Spatial Metrics and Gameplay Geometry]] | Measure movement, scale, sightlines, interaction reach and traversal tolerances. |
+| [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|Greyboxing and Blockouts]] | Build a cheap, playable approximation of an idea and test it before expensive production. |
+| [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] | Guide players through a space without making them depend on a single cue. |
+| [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]] | Plan routes, gates, shortcuts, objectives and recovery from detours. |
+| [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter Design and Composition]] | Combine terrain, threats, resources and objectives into playable situations. |
+| [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]] | Arrange moments of pressure, relief, discovery and anticipation. |
+| [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]] | Teach rules through situations that let players apply and transfer their knowledge. |
+| [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]] | Use a space and its changes to support the story players discover or create. |
+| [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]] | Communicate intent, layout, dependencies, constraints and acceptance conditions. |
+| [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|Playtesting and Iterating on Levels]] | Observe navigation, decisions, failure and pacing in a playable build. |
+| [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practicum]] | Design, test and revise a small original station map. |
+
+## Where to begin
+
+If you've never made a level, don't start with an entire city. Take a single action and give it a reason to exist in a space. Build two routes to the same destination with different costs. Ask a friend to play without telling them which one to take. Watch where they look and why they commit.
+
+If you've already built a prototype, start with the chapter closest to the problem you're seeing. A navigation issue might not be a layout issue. It could be a misleading interaction cue, a camera limit or an objective that hasn't been communicated. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|health check]] to separate the symptoms from possible causes.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] provide useful ways of checking whether the space follows the game's shared language and supports its intended experience. The [[Game Design/Genre Dissection/Genre Dissection\|genre section]] helps you identify what a particular audience expects to do in a level. None of those tools prescribes a particular layout.
+
+## Further reading
+
+- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Robert Yang and collaborators, *The Level Design Book*, introduction and process chapters.
+- Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).

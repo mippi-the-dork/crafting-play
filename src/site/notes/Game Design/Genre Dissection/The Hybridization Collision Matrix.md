@@ -10,7 +10,7 @@ The Collision Matrix helps you examine those interactions before building a larg
 
 ## Anatomy of a collision
 
-A cosmetic blend changes the setting, presentation or fictional role without necessarily changing the underlying activity. A systemic hybrid combines rules that affect what the player can do, how they decide and what happens next. The distinction isn't always sharp.
+A cosmetic blend changes the setting, presentation or fictional role without necessarily changing the underlying activity. A systemic hybrid combines rules that affect what the player can do, how they decide and what happens next. The distinction isn't always sharp. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you ways to examine what each set of rules affects and how the combinations behave.
 
 A collision is a situation where two systems undermine each other's intended behavior. A survival horror game may need players to conserve ammunition, while an RPG reward system may encourage them to kill every enemy for loot. That isn't proof the genres can't coexist. It tells you where to design and test the interaction.
 

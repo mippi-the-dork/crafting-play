@@ -1,0 +1,68 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-documentation/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working reference for communicating level design intent and production requirements.
+
+A level document should help a team make a playable space. It isn't a novel describing a perfect walkthrough. The player can arrive from another direction, skip a fight or spend ten minutes looking for a route. Document the conditions that matter rather than pretending you can predict every action.
+
+## Start with the brief
+
+| Field | Example from Relay Annex |
+|---|---|
+| Player goal | Restore the relay and escape |
+| Intended experience | Choose between a quick exposed crossing and a sheltered detour |
+| Core rules | Timed travel, energy costs, relay activation and exit conditions |
+| Required areas | Entry, junction, alternate approaches, relay and exit |
+| Optional content | Storage room with salvage |
+| Dependencies | Hazard communication, resource counters, interactable relay, objective state |
+| Scope constraints | One short prototype, no final art, no live AI required |
+
+This is the minimum information needed to start deciding what to build. Use [[Game Design/Level and Encounter Design/Level Design Fundamentals\|level design fundamentals]] to identify the purpose and [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|the Concept Stress-Test]] to identify risky assumptions.
+
+## Use different artifacts for different questions
+
+A layout drawing shows where areas connect and how space is organized. A progression graph shows which actions and states are required. An encounter sheet describes behavior within a space. A metrics sheet records geometry and gameplay constraints. A beat plan describes intended changes in activities over time.
+
+Don't force all of that into a single drawing. A map crowded with twenty annotations becomes hard to use. Separate the documents when it helps, but use shared names and IDs so the team knows which area each item refers to.
+
+| Artifact | Include |
+|---|---|
+| Layout | Area labels, scale if applicable, entrances, connections and barriers |
+| Critical-path graph | Required objectives, conditions, branches and return routes |
+| Encounter details | Entry conditions, pressure, options, resolution and reset behavior |
+| Metrics | Dimensions, units, test conditions and ownership |
+| Beat plan | Expected activity, transitions and intended pressure changes |
+| Issue record | Evidence, proposed change, owner and verification step |
+
+## Agree on what must survive production
+
+A blockout can change as art is introduced. Specify functional relationships, not just coordinates. If the player must be able to see the relay from the junction, describe that requirement and where it should be tested. If a wall needs to block the scanner, identify the rule and relevant collision or detection test.
+
+An environment artist may find a better visual solution without changing the gameplay requirement. If a geometry change affects the intended behavior, discuss and test the change rather than treating either the blockout or art as untouchable.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] for shared interactions. Level documents should refer to those definitions, not create a slightly different version of the same door for each room.
+
+## Acceptance criteria and open questions
+
+| Test | Expected |
+|---|---|
+| Enter the junction | Both intended route options are available and their costs can be understood |
+| Complete either valid path | Relay can be reached and activated |
+| Visit optional store | Can return to the main route if enough resources remain |
+| Attempt exit before activation | Exit remains unavailable and explains the condition |
+| Load a checkpoint | Relevant objective and resource states are preserved |
+
+These are behavior checks. Observe actual play separately to find out whether the choices are useful and whether the space supports the intended experience.
+
+Record which questions are still open. A provisional width isn't an approved metric. A rough estimate of travel duration isn't a performance target. Make the distinction visible so other people don't build expensive work on an untested assumption.
+
+## Exercise: hand off a small space
+
+Write a one-page brief and draw the layout of one room. Include three functional requirements and five acceptance tests. Give it to someone else to build a blockout. Where their version differs from yours, determine whether it breaks the intended behavior or simply represents a valid alternative.
+
+## Further reading
+
+- Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
+- Robert Yang and collaborators, *The Level Design Book*, process chapters.
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

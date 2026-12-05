@@ -1,0 +1,57 @@
+---
+{"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/wayfinding-and-environmental-communication/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes about helping players understand and navigate a space.
+
+A player walks past the door you spent two weeks building, follows a brightly lit corridor and ends up in a storage room with nothing useful inside. Your first instinct might be to add a waypoint to the door. Before doing that, look at what the level is already telling them.
+
+Wayfinding is the process of determining where you are, where you want to go and how to get there. Navigation is the actual movement through the space. A player can know where they want to go without knowing how to reach it.
+
+## Give the player a spatial vocabulary
+
+Kevin Lynch studied how people organize their impressions of cities in *The Image of the City* (1960). His categories offer a useful starting point for thinking about game spaces, although a game level isn't a city and these aren't rules for every level.
+
+| Element | Application to a game |
+|---|---|
+| Paths | Recognizable routes such as streets, tunnels or walkways |
+| Edges | Boundaries that separate or connect areas, such as cliffs or canal walls |
+| Districts | Areas with a distinct identity, such as a maintenance wing |
+| Nodes | Places where journeys meet or change direction, such as a junction |
+| Landmarks | Recognizable reference points, such as a tall antenna visible from several locations |
+
+A landmark can help orient a player without being their destination. A tall tower visible from every angle might tell them which side of the district they're on. Two identical towers can create ambiguity unless the surrounding context distinguishes them.
+
+## Communicate before the decision
+
+Place information where the player makes a choice, not thirty meters after it. At a fork, the player might see an objective through a window, hear machinery from one direction or recognize a route from an earlier visit.
+
+| Cue | Possible use | Potential failure |
+|---|---|---|
+| Geometry | A wide opening suggests a traversable route | A decorative opening looks usable |
+| Light | Draw attention to an important area | Brightness points to something irrelevant |
+| Sound | Suggest machinery, danger or an activity nearby | Direction is unclear or audio is disabled |
+| Signage | Identify a destination or function | Text is unreadable or inconsistent |
+| Motion | Help an active object stand out | Multiple moving objects compete for attention |
+
+An affordance is an action that is possible in a particular relationship between player and environment. A signifier communicates that possibility. A handle can suggest a door opens, but the rules decide whether the player can actually open it. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]].
+
+Avoid using color as the only distinction for important routes or hazards. Shape, icon, text, contrast, sound and layout can support one another. Test with supported accessibility settings and different camera positions.
+
+## Guidance and exploration
+
+Not every level should lead the player directly to the goal. Finding a route can be the point of a puzzle or an exploration game. The difference is whether the player has useful information to reason with.
+
+A player who searches for a hidden path because they noticed a draft or a partially obstructed passage is engaged in a different problem from a player circling a room because a visible door inexplicably doesn't open.
+
+Use a map, objective marker or hint system when it serves the game. There's no special merit in making people navigate without assistance. Make optional assistance meaningful and test whether its location, orientation and update timing match the actual world state.
+
+## Exercise: find the junction
+
+Build a junction with three exits. Choose a destination and give a player only the information they'd normally have. Watch where they stop, turn the camera or change direction. Ask what they thought was reachable after they play. Change one cue or sightline, then test with somebody who hasn't seen the first version.
+
+## Further reading
+
+- Kevin Lynch, *The Image of the City* (1960).
+- Don Norman, *The Design of Everyday Things*, revised edition (2013).
+- Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.
