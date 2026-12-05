@@ -26,6 +26,16 @@ Use half-open ranges for the example: startup is 0 to just before 200 ms, active
 
 At a fixed 60 simulation steps per second, a 12-step startup lasts 0.2 seconds. A six-step active phase lasts 0.1 seconds. The example's 350 ms recovery is 21 steps. If your simulation isn't fixed at that rate, don't treat rendered frames as simulation time. Be explicit about the clock.
 
+The three phase durations add up to 650 ms. This chart compares their lengths. The timeline above describes their order and exact boundaries.
+
+```mermaid
+xychart-beta
+    title "Attack phase duration"
+    x-axis ["Startup", "Active", "Recovery"]
+    y-axis "Milliseconds" 0 --> 400
+    bar [200, 100, 350]
+```
+
 ## Design input and cancellation
 
 Input buffering stores an otherwise early request for a short period so it can execute when legal. Cancelling ends one action early to begin another permitted action. These are distinct. Buffering a dodge doesn't mean the current attack has already been cancelled.
@@ -50,3 +60,10 @@ Specify a quick attack and a slower hit with at least one different commitment. 
 [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input buffering and forgiving mechanics]] provides examples of how to state timing windows, action priorities and consumption rules.
 
 [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay timing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates]] help specify the timing rules before testing the actual feel of the attack.
+
+## Keep the animation landmarks and clocks aligned
+
+If an attack resolves contact 200 ms after acceptance and the animation is retimed, first decide whether that contact time follows playback or remains a fixed gameplay landmark. If animation playback doubles, a marker originally at 200 ms could occur at 100 ms. If gameplay still resolves at 200 ms, the pose might suggest an early hit.
+
+Don't assume a marker owns gameplay just because it is easy to author. Make the rule explicit, including interruptions, repeats and changed playback rates. Test with the actual collision and animation pose. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for the motion contract and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for hit stop and feedback clocks.
+

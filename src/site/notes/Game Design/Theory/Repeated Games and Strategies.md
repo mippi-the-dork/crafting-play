@@ -47,6 +47,24 @@ For d = 0.6, continuing cooperation is worth 7.5. A one-time deviation followed 
 
 Other history-dependent strategies include always cooperating, always defecting, and tit-for-tat (begin by cooperating, then copy the opponent's previous move). Tit-for-tat can respond to exploitation without requiring permanent punishment, but accidental mistakes can trigger alternating retaliation. Test what happens when observations are noisy or players disconnect.
 
+The discounted payoff comparison uses the same matrix and perfect-monitoring assumptions. The bars show continued sharing, the line shows a one-time deviation followed by keeping. Each value is a hypothetical total over an infinite horizon, not data about players.
+
+| Discount factor d | Continue sharing | Deviate once |
+|---:|---:|---:|
+| 0 | 3 | 5 |
+| 0.25 | 4 | 5.3333 |
+| 0.5 | 6 | 6 |
+| 0.75 | 12 | 8 |
+
+```mermaid
+xychart-beta
+    title "Discounted payoffs"
+    x-axis "Discount factor" [0, 0.25, 0.5, 0.75]
+    y-axis "Payoff" 0 --> 14
+    bar [3, 4, 6, 12]
+    line [5, 5.3333, 6, 8]
+```
+
 The threshold above belongs to this payoff matrix. Don't use it as a universal tuning target.
 
 ### Impact on Player Behavior
@@ -202,6 +220,8 @@ For a prototype, run the same two-player supply-sharing problem under two condit
 | B | Several encounters with the same recognizable partner | Whether past behavior affects later choice, and when cooperation breaks |
 
 Keep rewards and task rules fixed. If you add a reputation score or persistent resources at the same time, you won't know which variable caused the change. Record the expected horizon, what each player can observe, and the differences between player reports and the payoff prediction. Use that evidence to decide what to change next. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] provides a way to record assumptions and tests.
+
+In actual multiplayer design, cooperation depends on communication, state and context as well as the payoff model. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]].
 
 ## Further Reading
 

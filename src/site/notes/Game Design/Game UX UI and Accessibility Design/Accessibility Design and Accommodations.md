@@ -32,6 +32,8 @@ Test with disabled players who have relevant access needs and compensate them ap
 
 For specific work, see [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]], [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]].
 
+Communication tools and protective controls need to remain accessible in a social activity. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide*.

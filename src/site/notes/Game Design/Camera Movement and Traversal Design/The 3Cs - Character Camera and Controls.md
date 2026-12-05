@@ -101,6 +101,12 @@ What's important is that a change to one C has a clear route to the people whose
 
 Start with [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|Character Design for Play]], [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera Design Fundamentals]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]]. Then work through [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] to compare a character change, a camera change and an input interpretation change against the same test conditions.
 
+## Read game feel as a combined result
+
+If the character changes direction immediately but the camera takes a long time to follow, the player may perceive the controller as delayed. If the controls select an intended target but animation contacts another, the player loses trust in the rule. Testing a single C in isolation is useful for diagnosis, not final approval.
+
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] as the diagnostic starting point. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects the character's authored performance to legal motion and action timing. [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] applies the same 3Cs reasoning to vehicles, where travel direction and facing often diverge. Keep a shared test scene across disciplines rather than relying on separate approval clips.
+
 ## Further reading
 
 - Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.

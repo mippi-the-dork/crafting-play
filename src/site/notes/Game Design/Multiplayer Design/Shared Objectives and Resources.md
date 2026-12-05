@@ -37,3 +37,6 @@ Specify which requests are accepted, what the rejected player sees and whether a
 A shared quest has similar problems. Who receives credit if a player joins after a checkpoint? Can a player trigger the next phase while another is still exploring? Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state design]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to define these rules.
 
 Test a teammate who spends everything early, as well as one who refuses to spend at all. A team resource may need personal limits, a recovery option or a different incentive. [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]] covers the underlying model, and [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Multiplayer Design Practicum]] provides a small example to work through.
+
+Shared targets and resources create different dependencies between people. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]].
+

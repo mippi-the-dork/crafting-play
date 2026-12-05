@@ -47,6 +47,27 @@ Momentum is mass times velocity in physics. Designers often use the word informa
 
 Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level integration]] to translate stopping and turning into content constraints. In [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]], a higher speed changes the landing range and the view distance needed for advance warning.
 
+## Compare time to stop and distance to stop
+
+Under ideal constant braking magnitude 8 m/s², stopping from speed v takes v / 8 seconds and covers v squared / 16 meters. No reaction delay, surface changes or speed-dependent braking are included.
+
+| Initial speed (m/s) | Time (s) | Distance (m) |
+|---:|---:|---:|
+| 2 | 0.25 | 0.25 |
+| 4 | 0.5 | 1 |
+| 6 | 0.75 | 2.25 |
+| 8 | 1 | 4 |
+
+```mermaid
+xychart-beta
+    title "Ideal braking distance"
+    x-axis "Initial speed (m/s)" [2, 4, 6, 8]
+    y-axis "Distance (m)" 0 --> 5
+    line [0.25, 1, 2.25, 4]
+```
+
+Doubling speed quadruples stopping distance under these assumptions. A change that seems minor in a wide movement gym may break a short ledge or make a narrow corner difficult. Check actual achieved acceleration and collision behavior with [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]]. For driving, see [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]].
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|Kinematics]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|time steps]] establish reference equations for testing acceleration, braking and their numerical implementation.

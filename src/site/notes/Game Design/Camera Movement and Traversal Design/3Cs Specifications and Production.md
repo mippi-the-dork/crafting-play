@@ -51,6 +51,14 @@ Use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertic
 
 A major change to any C is a gameplay change with production consequences. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep it visible. Leave unresolved questions with an owner and a decision date instead of making every content author guess.
 
+## Share a feel capture with the specification
+
+For important actions, keep a short capture with an input trace and synchronized gameplay markers alongside the numbers. A timing table should distinguish request arrival, acceptance, movement onset, contact, visual or audible confirmation and next-action eligibility. Record build, mode, device, settings, frame rate conditions and test geometry.
+
+The capture isn't the authoritative source for movement parameters. Use it to show the agreed player experience and compare future revisions. If a changed animation makes an approved movement controller look sluggish, the evidence helps distinguish presentation from the controller's actual behavior.
+
+Set owners for the gameplay state, animation event, camera behavior and cue implementation. Do the review with temporary assets early enough to reject a feel target that won't fit the project. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]].
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|tuning parameters]] to keep the character, camera and control interfaces understandable across disciplines.

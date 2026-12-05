@@ -71,6 +71,22 @@ Choose a single verb, such as push. Build or sketch three situations that give i
 
 When a verb needs more value, try changing what it interacts with before adding another verb.
 
+## Tune interaction reach as a relationship
+
+A prompt should not flash on and off because the player stands on the edge of a distance threshold. Separate entry from retention if that helps the intended interaction. In an illustrative design, a target becomes focused when distance is at most 1.5 m and retains focus until distance exceeds 1.7 m. This difference is called hysteresis. It prevents frequent switching around a boundary.
+
+Focus is not permission. If the action must be within 1.5 m when committed, a retained target at 1.6 m can still be visible but the action must be shown as out of reach. Recheck obstruction and state as well.
+
+| Distance | New focus? | Existing focus kept? | Action within range? |
+|---:|---|---|---|
+| 1.4 m | Yes | Yes | Yes |
+| 1.5 m | Yes | Yes | Yes |
+| 1.6 m | No | Yes | No |
+| 1.7 m | No | Yes | No |
+| 1.8 m | No | No | No |
+
+This table ignores obstacles and other permissions. Add target identity, focus ownership and cancellation to the test. If a moving object leaves reach after the press but before contact, specify whether the game cancels, follows or commits to the original position. Use [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal Affordances and Environmental Communication]] for readable targeting.
+
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008).

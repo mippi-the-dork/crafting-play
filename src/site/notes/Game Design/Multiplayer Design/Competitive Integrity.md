@@ -30,3 +30,6 @@ The design team can identify what a system permits, set the intended rules and s
 Give players enough information to understand the outcome, without exposing information that would compromise other participants or security. A match record can show the rules version, objective scores and whether a result was voided. It doesn't have to expose private reports or technical detection methods.
 
 The [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|cheating prevention chapter]] looks at prevention from the design side. [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] addresses conflicting views of shared state, and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|player trust]] covers the consistency of expectations and feedback.
+
+Fair outcomes and safe social interactions are related but different goals. See [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
+

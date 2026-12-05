@@ -58,3 +58,6 @@ Use [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Ga
 
 Scheduled events and mixed client versions introduce extra session lifecycle requirements. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] and [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]].
 
+
+A party may survive several sessions. Define who can stay together and how a group can end an unwanted interaction in [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
+

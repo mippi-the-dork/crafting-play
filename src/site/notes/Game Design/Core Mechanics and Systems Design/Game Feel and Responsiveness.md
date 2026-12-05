@@ -64,6 +64,47 @@ Take one action and record input, detection, acceptance, movement onset and the 
 
 For the next pass, use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] to compare the variants.
 
+## Diagnose the response before changing the feel
+
+Separate physical input, the game's interpretation of that input, the state change and the feedback that reaches the player. A pose beginning late and a legal action beginning late feel similar, but fixing them requires different work.
+
+| Time | Example events in one recorded trial |
+|---:|---|
+| 0 ms | Input event arrives at the game |
+| 16 ms | Simulation accepts the action and updates movement |
+| 32 ms | First rendered response is visible in a capture |
+| 120 ms | Authored impact becomes eligible |
+| 136 ms | Confirmed impact becomes visible |
+
+These numbers are fictional timestamps from one common clock, not a target latency budget. The action begins 16 ms after the recorded input event, while impact is intentionally later. Physical button press and display scanout can add time outside the software trace.
+
+```mermaid
+flowchart TD
+    A["Input arrives"] --> B["Interpret and accept"]
+    B --> C["Update gameplay state"]
+    C --> D["Render and present"]
+    D --> E["Player senses response"]
+    E --> A
+```
+
+Measure the exact event you intend to tune. A high-speed camera recording the physical switch and display can help estimate end-to-end response, while instrumented events isolate stages inside the game. Comparing a capture at one refresh rate to a game event stamped on another clock requires a common time reference. Test several repetitions and record the range, not just the best result.
+
+## Define a feel target for each verb
+
+"Snappy" isn't a specification. For a light tool, define immediate acknowledgment, fast redirection and short recovery. For a heavy tool, preserve anticipation, committed motion and a readable return to control. A deliberately slow action can feel responsive if the player can tell their input mattered and when it will resolve.
+
+| Layer | Useful question | Potential change |
+|---|---|---|
+| Control | Did I get the action I intended? | Mapping, priority, buffer or dead zone |
+| Motion | Does it travel and stop as expected? | Acceleration, braking, turn limits |
+| Contact | Does the world react consistently? | Collision rules, timing, target selection |
+| Presentation | Can I sense the result and relative force? | Pose, sound, haptics, effects |
+| Next decision | Am I able to continue when expected? | Recovery or cancel permission |
+
+Give the team a testable target and a small repeatable scene rather than a request to add more juice. Juice is informal shorthand for exaggerated or satisfying presentation. It can help communicate a mechanic, but can't repair broken eligibility. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for synchronization and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] for isolating timing from presentation.
+
+For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Minds for Responsive Gameplay* looks at input allowances that support intended actions.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008).

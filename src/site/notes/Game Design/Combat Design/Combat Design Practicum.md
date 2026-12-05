@@ -61,6 +61,19 @@ All valid actions take the same single beat. Heavy and Strike differ in resource
 
 Win, Defeat and Timeout are terminal. No more actions may be accepted. Guard only protects this beat and isn't persistent. No other passive effects occur.
 
+The beat trace emphasizes the ordering rule. Winning skips retaliation. A rejected request never advances the beat.
+
+```mermaid
+flowchart TD
+    A["Show next threat"] --> B{"Valid action?"}
+    B -->|No| A
+    B -->|Yes| C["Apply costs and effects"]
+    C --> D{"Target at zero?"}
+    D -->|Yes| W["Win"]
+    D -->|No| P["Resolve scheduled pulse"]
+    P --> F["Finish beat and check outcome"]
+```
+
 ## Worked route A: conserve stamina and reposition
 
 The table shows the state after each accepted action and its corresponding threat resolution.
@@ -74,6 +87,17 @@ The table shows the state after each accepted action and its corresponding threa
 | 5 | S | Near | 3 | 0 | 0 | 1 | Win |
 
 The first Bolt is useful because the near pulse cannot reach the Far band. The player moves into Near during the far pulse, then commits to three strikes. They trade two integrity points for progress on beat four. The final blow ends the drill before the next pulse.
+
+The route A trace includes the initial state at beat zero. Bars show target integrity and the line shows player integrity. The target reaches zero on beat five before its pulse can resolve.
+
+```mermaid
+xychart-beta
+    title "Route A integrity"
+    x-axis "Completed beats" [0, 1, 2, 3, 4, 5]
+    y-axis "Integrity" 0 --> 8
+    bar [7, 6, 6, 4, 2, 0]
+    line [5, 5, 5, 5, 3, 3]
+```
 
 ## Worked route B: defend and recover
 

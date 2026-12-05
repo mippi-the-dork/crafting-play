@@ -691,3 +691,8 @@ Shared components need clear ownership and a way to handle exceptions. [[Game De
 [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI affordances]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] illustrate shared interaction contracts that can keep players and NPCs consistent across the world.
 
 [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable gameplay components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|authored data]] are ways to implement a shared design vocabulary. [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-facing tool UX]] extends the Clarity lens to production workflows.
+
+## Apply the information contract to feel
+
+A readable action can still feel wrong if confirmation follows much later than the state change, or the animation implies a permission the rules haven't granted. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] separates the input path, gameplay result and sensory feedback. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] addresses the corresponding production contract. The same information must remain meaningful with secondary cues reduced or disabled, rather than making a particular visual effect responsible for the entire signal.
+

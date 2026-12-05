@@ -244,6 +244,19 @@ Community strategy guides, challenges and discussions help players discover what
 
 As players learn, what counts as an interesting tactical decision may change. Progression and complexity can support learning when introduced at the right time. Revisit your model using playtest observations and analytics, and check whether changes in behavior reflect incentives, understanding, skill or something you haven't modeled yet.
 
+For a finite pure-strategy payoff table, test each possible unilateral change by a player while the other strategies stay fixed. A mixed-strategy analysis needs expected payoffs instead.
+
+```mermaid
+flowchart TD
+    A["Choose a strategy profile"] --> B["Hold others fixed"]
+    B --> C["Test one player's alternatives"]
+    C --> D{"Better payoff possible?"}
+    D -->|Yes| X["Not an equilibrium"]
+    D -->|No| E{"All players checked?"}
+    E -->|No| B
+    E -->|Yes| F["Nash equilibrium"]
+```
+
 ## Try it yourself
 
 Return to the dungeon coordination table. Suppose you want players to choose Left more often.
@@ -260,3 +273,6 @@ Return to the dungeon coordination table. Suppose you want players to choose Lef
 - Nash, John (1951). *Non-Cooperative Games*. Annals of Mathematics, 54(2), 286-295.
 
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
+
+Use payoff models to examine social incentives, not to predict friendship. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
+

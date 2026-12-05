@@ -22,6 +22,18 @@ This is an illustrative list. Decide which modes the game actually needs. Specif
 
 Assistance might offer a wider target-selection cone, keep an interactable in view or allow a player to recenter with a button. Aim assistance that changes target selection or aiming outcome is a related control feature, but isn't the same as camera positioning.
 
+Example arbitration for a follow camera that lets the player override automatic orientation. Exact priorities and transition conditions are authored rules.
+
+```mermaid
+flowchart TD
+    A["Requested camera change"] --> B{"Player override allowed?"}
+    B -->|Yes| C["Use player orientation"]
+    B -->|No| D["Apply active mode"]
+    C --> E["Resolve legal pose"]
+    D --> E
+    E --> F["Present and communicate mode"]
+```
+
 ## Avoid a fight for control
 
 A player who just moved the camera probably has a reason to look somewhere. Follow behavior can wait until input is neutral for an agreed interval, or the player explicitly requests recentering. When the player resumes look control, cancel or suspend automatic orientation if the design calls for it.
@@ -31,6 +43,22 @@ Specify a priority policy. For example, prevent a physically invalid camera pose
 A cinematic can deliberately take control away. Make the handoff readable and define the character's behavior during it. If the player is still able to move, ensure the camera doesn't unexpectedly change the movement basis. A skip or cancel needs to restore a valid view and input context.
 
 See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] for direction mapping and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion comfort]] for alternatives to forced camera motion.
+
+## Make camera return time predictable
+
+A fixed-duration blend uses a start pose, end pose and duration. A following camera can instead move a fraction of the remaining distance over time. These create different expectations. The first can arrive in a specified time if the target is static, while the second may keep lagging behind a moving target.
+
+For a scalar example, suppose a camera offset of 8 m decreases by half every 0.2 s while the target stands still. At 0.2, 0.4, 0.6 and 0.8 s the remaining offsets are 4, 2, 1 and 0.5 m. Actual orientation requires an appropriate rotation interpolation and collision checks.
+
+```mermaid
+xychart-beta
+    title "Remaining camera offset"
+    x-axis "Seconds" [0, 0.2, 0.4, 0.6, 0.8]
+    y-axis "Meters" 0 --> 8
+    line [8, 4, 2, 1, 0.5]
+```
+
+This illustrates a decay, not recommended camera distances. If the player resumes control during the return, decide whether to cancel, blend out or maintain assistance under the active policy. For full-turn orientation changes, avoid interpolating through an unintended long rotation. See [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation Easing and Smoothing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

@@ -16,6 +16,16 @@ For a constant rate r and interval dt, the change is r × dt.
 
 Keep fractional accumulation if the game uses integer display or integer health. Rounding 0.2 to zero every update would eliminate healing. Specify when and how whole units are applied.
 
+The amount per update decreases at higher update rates, but the total remains 12 health in one second under the stated assumptions.
+
+```mermaid
+xychart-beta
+    title "Health per update"
+    x-axis ["30 Hz", "60 Hz", "120 Hz"]
+    y-axis "Health" 0 --> 0.5
+    bar [0.4, 0.2, 0.1]
+```
+
 ## Discrete events are different
 
 A turret fires every 0.25 seconds. If the simulation advances by 0.6 seconds and it started just after a shot, two scheduled shots are crossed, at 0.25 and 0.5. There's 0.1 seconds of elapsed time toward the next shot. The designer needs to decide whether to process all overdue shots, cap catch-up, delay them or use another rule. Each choice affects gameplay.

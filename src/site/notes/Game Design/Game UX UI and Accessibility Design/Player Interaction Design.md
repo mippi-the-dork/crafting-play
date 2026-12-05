@@ -30,6 +30,16 @@ For interactions that change over time, show when the action is available and wh
 
 See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|Designing Player Actions and Interactions]], [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]].
 
+When another player is affected, include the recipient permission and final transaction state in the contract. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]].
+
+## Show the selected target before committing
+
+The visible highlight, label and action prompt should describe the same candidate. If the player presses the button during a focus change, use a documented selection snapshot or revalidation policy. Don't let the UI display a lever while the server opens the nearby door.
+
+A held action needs a clear contract as well. Show progress when that progress matters, distinguish completion from cancellation and return the player to a readable state. A hold can be used to express commitment, but sustained input should have an alternative where possible. Test toggle or press alternatives without accidentally changing the action's cost or timing.
+
+Consider the range of input and attention needs when deciding how the player confirms the target. A small reticle can help in a precision game but may be a poor default for reading a crowded inventory or a room full of interactive props. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|interaction range and ownership]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
+
 ## Further reading
 
 - Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).

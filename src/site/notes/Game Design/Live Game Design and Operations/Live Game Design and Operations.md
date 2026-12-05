@@ -34,3 +34,6 @@ flowchart TD
 ```
 
 Read [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|core loops]], [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]] and [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production]] alongside this section. Live games add deployed versions, persistent player state, support obligations and decisions made under incomplete evidence.
+
+Live communities introduce relationship and safety concerns beyond update cadence. See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
+

@@ -25,6 +25,18 @@ A rating model can also represent uncertainty. A new player with a moderate esti
 
 No single rating removes all of these trade-offs.
 
+Estimate skill, choose eligible candidate matches, then communicate the outcome. A displayed rank can be useful to players without being the only matchmaking input.
+
+```mermaid
+flowchart TD
+    A["Match request"] --> B["Filter hard constraints"]
+    B --> C["Compare candidates"]
+    C --> D{"Suitable match?"}
+    D -->|Yes| E["Form match"]
+    D -->|No| F["Continue search"]
+    F --> B
+```
+
 ## Decide how constraints relax
 
 Suppose a prototype begins searching within 100 rating points of a player. After a long wait, it may expand to 200. That's not automatically the right policy. Define how far the search can expand, which connection limits remain fixed and what the player sees if no suitable match exists. The rating scale and values depend on the model.
@@ -34,6 +46,8 @@ In cooperative play, the issue might be experience rather than adversarial skill
 Measure queue time and match quality together. Segment results by time of day, region, role, group size and player experience where data permits. A short aggregate queue can hide a role that waits far longer. Win rate alone doesn't tell you whether the match was readable, fair or enjoyable.
 
 See [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+Separate eligibility and search from the performance estimate itself. [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] work through those decisions.
 
 ## Further reading
 

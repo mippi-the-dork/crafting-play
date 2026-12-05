@@ -26,3 +26,6 @@ Work with community, support, localization and accessibility specialists. Design
 Read [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|Live Balance Changes and Player Trust]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]]. Valve's Steamworks *Events and Announcements Tools* documentation offers an example of publishing and classifying updates.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+Community communication is different from individual reports and investigations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
+

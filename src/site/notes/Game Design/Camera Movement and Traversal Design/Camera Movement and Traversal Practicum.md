@@ -73,6 +73,16 @@ Suppose design raises the maximum speed to 6 m/s, with the same 10 m/s² braking
 
 Faster isn't just farther. The geometry and the intended landing space need another review.
 
+A side-view plot of the ideal jump, using alternating rows of the table above. Horizontal samples are 0.8 m apart. The gap and landing-zone dimensions remain defined by the layout table. The curve alone does not tell us whether the player can see or reach the landing in the actual controller.
+
+```mermaid
+xychart-beta
+    title "Switchback jump"
+    x-axis "Horizontal position (m)" [3.6, 4.4, 5.2, 6.0, 6.8]
+    y-axis "Height (m)" 0 --> 1
+    line [0, 0.6, 0.8, 0.6, 0]
+```
+
 ## 2. Establish the camera
 
 Use an ideal side-view orthographic camera showing a six-meter-wide horizontal interval with no obstruction, no smoothing and sufficient vertical coverage for the entire jump. Ignore screen resolution and object size. A marker is geometrically visible if its x coordinate lies within the interval, including its edges.

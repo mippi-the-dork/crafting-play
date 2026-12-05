@@ -20,6 +20,17 @@ The goal is Inside true. Movement to the key and door also needs an action or ex
 
 Assign action costs that reflect the intended selection, such as effort or time. A planner may choose a more expensive route if the cheaper one is unavailable. Heuristics and search limits affect which plans it can find.
 
+A dependency trace for the key example, not a complete navigation or plan search. Movement is represented explicitly so the action requirements can be met.
+
+```mermaid
+flowchart TD
+    A["Move to key"] --> B["Take key"]
+    B --> C["Move to door"]
+    C --> D["Unlock door"]
+    D --> E["Pass door"]
+    E --> F["Inside: goal reached"]
+```
+
 ## Handle the real world changing
 
 A valid plan at selection time may become invalid during execution. If another agent takes the key first, recheck the action requirements and decide whether to replan, wait or choose another goal. Don't assume an intended effect happens merely because the action was selected.

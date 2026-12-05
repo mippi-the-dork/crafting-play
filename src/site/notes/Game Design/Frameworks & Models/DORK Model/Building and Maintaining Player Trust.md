@@ -85,3 +85,6 @@ Use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback
 
 In a live game, the promises established by previous versions matter when rules change. See [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|Live Balance Changes and Player Trust]] and [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]].
 
+
+Trust between people also depends on reliable permission, protection and review rules. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
+

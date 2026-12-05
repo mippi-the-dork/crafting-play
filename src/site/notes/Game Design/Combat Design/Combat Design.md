@@ -40,6 +40,10 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 Combat isn't mandatory for games. These chapters deal with fictional game mechanics, not real fighting or weapon training. Some ideas, such as timing, readable pressure and counterplay, also apply to racing, sports and nonviolent encounters.
 
+## Study the feel of contact
+
+Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for impact vocabulary and hit stop. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects animation landmarks with collision and committed actions, while [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] separates the result of an input from its presentation.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).

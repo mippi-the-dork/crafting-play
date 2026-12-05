@@ -39,6 +39,42 @@ The designer doesn't need to implement every part of the audio or animation syst
 
 Build a single fictional attack with temporary shapes. Confirm the collision rules and accepted timing first. Then add one feedback element at a time. Ask players whether the contact feels clearer, stronger or merely noisier. Record input, contact and reaction times to separate perceived delays from actual ones.
 
+## Design the impact vocabulary
+
+A hit reaction communicates more than damage. It can tell the player whether the attack was blocked, glanced off armor, staggered a target or broke its guard. Start by writing what needs to be understood, then work out how to communicate it.
+
+| Result | Possible presentation | Rule to preserve |
+|---|---|---|
+| Miss | Follow-through, movement sound | No accepted contact |
+| Block | Defensive sound, guarded pose | Protection rule applied |
+| Light hit | Brief pose change and contact cue | Actual damage resolved |
+| Stagger | Readable interruption and stronger reaction | Stagger permission and duration |
+| Guard break | Distinct cue and recovery opening | New defensive state is real |
+
+Don't let the intensity of the effect imply a stagger if the enemy is still able to attack. Player-facing meaning comes before spectacle.
+
+## Decide which clock hit stop affects
+
+Suppose an attack contacts at 200 ms and normally becomes ready again at 400 ms. Consider an illustrative 50 ms hit stop at contact. If only presentation pauses, readiness is still 400 ms on the gameplay clock. If the attack's gameplay clock also pauses for 50 ms, readiness moves to 450 ms of wall time under this simple model. The opponent, input buffer and other actors might use different clocks.
+
+| Policy | Readiness (wall time) |
+|---|---:|
+| No stop | 400 ms |
+| Presentation stop only | 400 ms |
+| Attack gameplay clock paused | 450 ms |
+
+```mermaid
+xychart-beta
+    title "Time until next action"
+    x-axis ["None", "Visual", "Gameplay"]
+    y-axis "Milliseconds" 0 --> 500
+    bar [400, 400, 450]
+```
+
+The values are not prescriptions. An animation pause might make the pose imply the action is still locked even when the rules allow a new input. Decide whether a new command interrupts the visual hold, whether the buffer lifetime uses wall or gameplay time, whether repeated impacts extend the pause and how cues behave when targets die. In multiplayer, don't silently freeze everyone because one local player landed a hit.
+
+Masahiro Sakurai's *Eight Hit Stop Techniques* is a useful further-study example of deliberately authored hit stop. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for the rule and clock boundaries.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).

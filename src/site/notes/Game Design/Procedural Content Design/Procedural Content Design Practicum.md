@@ -98,6 +98,16 @@ Policy B selects an initial candidate ID uniformly from 0 to 26. If invalid, adv
 
 ID 21 now receives 17 of the 27 possible starting IDs, or about 63%. Policy B always returns a valid candidate under the baseline contract, but it heavily favors one mission. Repeated valid output isn't necessarily good variety.
 
+Under Policy B, candidate 21 receives 17 of the 27 equally likely starting IDs. A deterministic repair policy can create a strong selection bias even when the input IDs are uniform. The table above gives the exact counts.
+
+```mermaid
+xychart-beta
+    title "Policy B selection counts"
+    x-axis "Accepted ID" [0, 1, 4, 21, 23, 24, 26]
+    y-axis "Starting IDs" 0 --> 20
+    bar [1, 1, 3, 17, 2, 1, 2]
+```
+
 ## Change one parameter
 
 Lower the pressure budget from 5 to 4. The accepted list becomes IDs 1, 23, 24 and 26. The authored beacon still appears, but three valid missions disappear.

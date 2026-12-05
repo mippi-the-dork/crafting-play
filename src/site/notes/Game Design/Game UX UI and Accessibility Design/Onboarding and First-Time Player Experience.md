@@ -43,6 +43,8 @@ Test the complete first-time path, including startup, input choices, settings, p
 
 See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]], [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]].
 
+Teaching someone the game does not automatically teach them community expectations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]].
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).

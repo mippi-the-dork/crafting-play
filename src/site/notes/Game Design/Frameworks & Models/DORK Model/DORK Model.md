@@ -639,3 +639,10 @@ The point isn't to apply four fixes at once. The questions help you identify whe
 When a design change affects established player expectations, [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] helps the team track the consequences across features rather than changing one interaction in isolation.
 
 [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]] help establish trustworthy NPC behavior without making agents omniscient.
+
+## Use the lenses when tuning feel
+
+A player says an action feels heavy. Deliberate Design asks whether the commitment serves the intended decision. Organic Integration asks how the motion, view, rules and feedback fit. Reliable Consistency asks whether the same input has predictable results in comparable states. Kairos Moments asks whether the timing of contact, confirmation and returning control supports that moment. These are related lenses, not mandatory tuning phases.
+
+[[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] gives you the diagnostic stages and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] provides a controlled example that separates eligibility from confirmation delay.
+

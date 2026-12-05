@@ -34,3 +34,6 @@ See [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gat
 
 For live seasons, consider which progress persists and how players rejoin friends. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
 
+
+Persistent group roles and appreciation signals should not become mandatory progression gates. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
+

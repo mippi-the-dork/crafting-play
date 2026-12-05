@@ -32,6 +32,8 @@ Test at least two compositions that can actually complete the same objective. Th
 
 Use [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|character builds]] for the relationship between abilities and roles, and [[Game Design/Multiplayer Design/Asymmetric Gameplay\|Asymmetric Gameplay]] when roles have different information or controls.
 
+Responsibilities should create meaningful choices for each person, including the person being helped. Read [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]].
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

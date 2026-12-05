@@ -30,6 +30,8 @@ Provide control over incoming messages, including mute and block where appropria
 
 See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|the Clarity model]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] and [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|player safety]].
 
+Communication also depends on who can contact whom and whether newcomers understand local expectations. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]].
+
 ## Further reading
 
 - Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).

@@ -21,6 +21,19 @@ A camera's intended position may be inside a wall or behind an obstruction. Defi
 
 Define which geometry can obstruct the camera and which can fade. A transparent fence may block the camera physically if it has collision, yet not block the player's perception of an enemy. A decorative plant may hide the character visually without blocking movement.
 
+A camera update first resolves a legal position, then evaluates useful framing. The actual implementation may combine checks, but both requirements need to hold.
+
+```mermaid
+flowchart TD
+    A["Desired camera pose"] --> B{"Legal pose?"}
+    B -->|No| C["Find legal fallback"]
+    B -->|Yes| D["Check subject visibility"]
+    C --> D
+    D --> E{"Useful framing?"}
+    E -->|Yes| F["Present view"]
+    E -->|No| G["Evaluate alternate framing"]
+```
+
 ## Don't use one ray as proof of visibility
 
 A line to the character's chest might be clear while the feet and landing surface are hidden. A ray to the camera center may miss a nearby corner that intersects the view's near plane. Engineering can evaluate sweeps, multiple samples or other solutions. The design needs to define which subjects must remain visible and what acceptable fallback behavior looks like.

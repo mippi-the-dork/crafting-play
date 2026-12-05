@@ -45,6 +45,31 @@ A lock-on state might turn a character toward a target while movement remains ca
 
 Use [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]] for bindings, remapping and conflicts, and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving input]] for timing. Controls need to work on the supported devices and accommodate different physical needs, including alternative inputs for actions that demand simultaneous buttons or precise movements.
 
+## Compare response curves before chasing sensitivity
+
+Suppose normalized stick magnitude x is between 0 and 1 after dead-zone processing. A linear curve maps output to x. A squared curve maps output to x times x, giving less response near center while still reaching 1 at the edge. Direction is retained separately. Neither is universally better.
+
+| Stick magnitude | Linear | Squared |
+|---:|---:|---:|
+| 0 | 0 | 0 |
+| 0.25 | 0.25 | 0.0625 |
+| 0.5 | 0.5 | 0.25 |
+| 0.75 | 0.75 | 0.5625 |
+| 1 | 1 | 1 |
+
+```mermaid
+xychart-beta
+    title "Stick response"
+    x-axis "Magnitude" [0, 0.25, 0.5, 0.75, 1]
+    y-axis "Normalized output" 0 --> 1
+    line [0, 0.25, 0.5, 0.75, 1]
+    bar [0, 0.0625, 0.25, 0.5625, 1]
+```
+
+The line is linear response, the bars are the squared response at the same input magnitudes. This isn't time smoothing. A curve changes output for an input value, while smoothing changes how output follows input over time.
+
+Test small aiming corrections, full-speed turns and rapid reversals separately. A stick might represent angular speed, while a mouse ordinarily provides displacement over a sample interval. Don't apply the same time scaling to both without checking units. See [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for an application to steering.
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vector normalization]] and [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] help distinguish input magnitude from requested world movement.

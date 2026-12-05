@@ -45,6 +45,8 @@ Test spawn advantage, ties, time limits, overtime, surrender, score ownership an
 
 Use [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrity]] for contested outcomes and [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|matchmaking]] for participant grouping.
 
+The way a game recognizes participation can affect how teammates and opponents treat each other. See [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

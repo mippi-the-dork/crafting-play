@@ -169,3 +169,6 @@ Design the match population, elimination and reset rules independently of servic
 **PlanetSide Arena (2019)**: A historical large-scale session shooter project with battle royale elements. It is a comparison, not a currently playable service claim.
 
 **World of Warcraft: Plunderstorm (2024 original event)**: A battle royale mode within an MMO service. Match rules and persistent MMO character systems are distinct.
+
+Persistent worlds support relationships even when players are not online together. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Asynchronous Social Play\|Asynchronous Social Play]].
+

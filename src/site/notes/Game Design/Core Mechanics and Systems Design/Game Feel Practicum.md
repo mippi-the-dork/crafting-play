@@ -1,0 +1,94 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter with practical examples and test cases.
+
+## Signal Bench
+
+This exercise separates action eligibility from response timing and presentation. Imagine a repair tool with a moving indicator and one activation button. The tool only accepts an activation during a short window. You can run the experiment on paper first, then build a prototype with temporary shapes.
+
+## 1. Establish the rules
+
+Time is measured in fixed 20 ms simulation ticks. Tick 0 is the beginning of one trial. One press can be made at any integer tick from 0 through 8. The action is legal on ticks 4, 5 and 6 inclusive. Starting a new trial resets everything. A valid activation resolves once, consumes the request and marks the trial successful. There is no other way to succeed.
+
+The press is processed at its named tick, before the eligibility check. A buffered request is valid through the inclusive expiry tick. At each tick, discard the request if the current tick exceeds expiry, then consume it if eligible. A request that expires or cannot reach a legal tick never resolves. There is no automatic repeat.
+
+Compare four variants.
+
+| Variant | Buffer lifetime | Presentation delay after acceptance |
+|---|---:|---:|
+| A | 0 ticks | 0 ticks |
+| B | 3 ticks | 0 ticks |
+| C | 0 ticks | 2 ticks |
+| D | 3 ticks | 2 ticks |
+
+A buffer lifetime of zero means the request is only valid on its press tick. A lifetime of three means it is valid on press tick through press tick + 3, inclusive. The presentation delay affects the visible confirmation only. It does not change eligibility or actual success. The simulation can continue beyond the legal window to display a confirmation.
+
+```mermaid
+flowchart TD
+    P["Press"] --> E{"Request still valid?"}
+    E -->|No| X["Discard"]
+    E -->|Yes| L{"Action legal now?"}
+    L -->|No| W["Wait one tick"]
+    W --> E
+    L -->|Yes| A["Resolve once and consume"]
+    A --> F["Confirm after delay"]
+```
+
+## 2. Compare the accepted presses
+
+| Press tick | A or C accepted tick | B or D accepted tick |
+|---:|---:|---:|
+| 0 | None | None |
+| 1 | None | 4 |
+| 2 | None | 4 |
+| 3 | None | 4 |
+| 4 | 4 | 4 |
+| 5 | 5 | 5 |
+| 6 | 6 | 6 |
+| 7 | None | None |
+| 8 | None | None |
+
+A and C accept three of the nine distinct press times. B and D accept six. That's the number of eligible press times, not a prediction of player success rates. No probability distribution over inputs was specified.
+
+```mermaid
+xychart-beta
+    title "Accepted press times"
+    x-axis ["A", "B", "C", "D"]
+    y-axis "Count out of 9" 0 --> 9
+    bar [3, 6, 3, 6]
+```
+
+For D, pressing at tick 2 gives an accepted activation at tick 4 and confirmation at tick 6. In the simulated clock, that's 40 ms until the state changes and 80 ms until confirmation from the press. Hardware and display latency aren't represented here. For B, the same request changes state at tick 4 and confirms at tick 4.
+
+## 3. Make it playable
+
+Create a simple moving indicator that shows when the action is legal, a button and one success indicator. Add an immediate neutral cue when the request is received, if you want to study acknowledgment separately. That cue must not claim the repair succeeded. Record it as a separate timestamp.
+
+Keep geometry, window width, input mapping, frame rate conditions and cue content the same across variants. Give the player practice and vary the order of variants to reduce learning and order effects. Ask what they were trying to do before asking which version they prefer.
+
+| Observation | Possible interpretation |
+|---|---|
+| More early presses work in B and D | Buffer admits the early requests |
+| C seems delayed despite identical eligibility to A | Confirmation timing may affect perceived response |
+| D seems less trustworthy than B | The state change and cue may feel disconnected |
+| Player cannot tell when a request expires | A missing pending or rejected cue may be responsible |
+
+Those are hypotheses, not results. Record actual accepted press times, missed attempts, repeated attempts, response ratings and comments. A player's preference may differ by intended challenge.
+
+## 4. Test the boundaries
+
+| Case | Expected |
+|---|---|
+| B press at 1 | Accepted at 4, exact expiry boundary |
+| B press at 0 | Expires before 4 |
+| A press at 3 | No acceptance |
+| A press at 6 | Accepted on final legal tick |
+| B press at 7 | No future legal tick |
+| C press at 6 | Accepted at 6, confirmation at 8 |
+| D press at 2 | Accepted at 4, confirmation at 6, no repeat |
+
+Extend the exercise by specifying a cancellation rule, an input device change or a second competing action. Define the rule before adding tests. This base model doesn't describe continuous input, multiple simultaneous presses, animation canceling or concurrency.
+
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] to move from this toy model into a real prototype. For longer movement and combat exercises, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] and [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]].

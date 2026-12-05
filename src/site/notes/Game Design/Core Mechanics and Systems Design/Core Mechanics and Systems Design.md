@@ -70,3 +70,8 @@ When designing spatial actions, start with [[Game Design/Camera Movement and Tra
 Use [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] to turn rule specifications into reliable behavior. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]] covers the arithmetic, geometry and probability used when describing and tuning these rules.
 
 The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise connects a simple resource and interaction rule to world navigation, UX and playtesting.
+
+## Study game feel in practice
+
+Start with [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], then use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] to compare action eligibility and feedback timing under controlled rules. The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] extend the practical work into motion, contact and production.
+

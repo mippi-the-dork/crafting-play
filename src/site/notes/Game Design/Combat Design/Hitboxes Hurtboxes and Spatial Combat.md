@@ -21,6 +21,19 @@ A hitbox is a region used to detect an attack's potential contact. A hurtbox is 
 
 Collision and damage aren't the same thing. A contact may produce a block, a deflection, an immune response or no valid hit. Define the distinction before adding hit reactions.
 
+A contact test identifies a possible hit, not a guaranteed damage event. The simplified trace separates geometry, eligibility and the authoritative effect.
+
+```mermaid
+flowchart TD
+    A["Attack active"] --> B{"Shape contacts target?"}
+    B -->|No| X["No hit"]
+    B -->|Yes| C{"Eligible and unobstructed?"}
+    C -->|No| X
+    C -->|Yes| D{"Contact limit allows?"}
+    D -->|No| X
+    D -->|Yes| E["Resolve and confirm effect"]
+```
+
 ## Make reach match the action
 
 A hypothetical attack reaches 2 meters from its origin. A target's center is 2.4 meters away and its hurt region extends 0.5 meters toward the attacker. Under a simple aligned distance model, the nearest point is 1.9 meters away. Contact is possible even though the target's center is beyond the attack range.
@@ -53,3 +66,10 @@ Create a test room with marked distances and three target shapes. Record success
 Check the [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera collision and occlusion]] rules separately from character collision and attack tests.
 
 [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry and intersection tests]] develops the shape calculations. [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Debug visualization]] helps compare the actual hit test with the intended volume.
+
+## Review contact while the pose changes
+
+Capture the collision shape and the rendered pose during startup, contact, recovery and transitions. If the weapon extends during a blend but its gameplay shape remains attached to the old position, the attacking player and target may read different threats. A rapidly moving hitbox may also pass through a small target between samples if the implementation only tests discrete overlaps. Work with engineering on appropriate sweeps or other detection methods.
+
+Make the intended reach independent of incidental cosmetic animation where appropriate, but keep the visual contact understandable. Test crouched, airborne and interrupted targets, as well as the edge of the collision volumes. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]].
+

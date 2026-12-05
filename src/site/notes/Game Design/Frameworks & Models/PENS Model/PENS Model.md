@@ -235,6 +235,8 @@ There isn't a one-to-one mapping between the eight Octalysis drives and the thre
 | Relatedness | Did you feel connected to or accepted by others during play? | What makes contribution visible and participation welcoming? |
 | Intrinsic motivation | Was doing the activity itself enjoyable? | What remains enjoyable if the external reward is removed? |
 
+Relatedness is not a requirement that all players talk or group. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] for practical social participation choices.
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.

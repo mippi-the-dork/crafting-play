@@ -20,6 +20,16 @@ Let health deficit H and threat T range from 0 to 1. These are authored inputs, 
 
 If H = 0.75 and T = 0.5, scores are Heal 0.60, Retreat 0.525, Defend 0.225. Heal wins if eligible. If no item is available, exclude Heal rather than accidentally choosing an impossible action because its score is high.
 
+Scores from the example above, assuming all actions are eligible. These are authored scores. They are not probabilities.
+
+```mermaid
+xychart-beta
+    title "Utility score"
+    x-axis ["Heal", "Retreat", "Defend"]
+    y-axis "Score" 0 --> 1
+    bar [0.6, 0.525, 0.225]
+```
+
 ## Avoid unstable choices
 
 Scores that cross back and forth can cause an agent to constantly switch actions. Consider a minimum commitment period, a switching cost or a threshold difference before interrupting. Define an override for urgent changes.

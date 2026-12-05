@@ -51,6 +51,16 @@ Charge and Gather are accepted even if you're at the cap. They just provide no e
 
 The group wins if Delivered is at least 2 and Calibrated is Yes at the end of round 4. Otherwise it loses. There is no early win and no further action after the end. This paper version waits for both players to lock. It doesn't define a timeout policy. If you later implement it, repeated or late requests must not resolve a role twice or advance the round again.
 
+The round resolves the Operator first and the Courier second. The second request sees the updated state. This is why the order matters to the worked plans.
+
+```mermaid
+flowchart TD
+    A["Choose both requests"] --> B["Resolve Operator"]
+    B --> C["Update shared state"]
+    C --> D["Resolve Courier"]
+    D --> E["Record end of round"]
+```
+
 ## Two successful plans
 
 | Round | Plan A Operator / Courier | Battery | Cargo | Delivered | Calibrated |

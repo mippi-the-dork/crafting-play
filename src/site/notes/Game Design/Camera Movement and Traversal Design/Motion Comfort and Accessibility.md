@@ -35,6 +35,14 @@ Use scenes with repeated movement, rapid direction changes, obstacles and transi
 
 Work with UX, accessibility and engineering on the specific hardware and implementation needs. Virtual reality and other immersive displays need specialist comfort and input design beyond the scope of this chapter.
 
+## Preserve meaning when players reduce effects
+
+Test with screen shake disabled, camera bob removed, motion blur reduced, vibration off and audio muted where relevant, separately and in combination. A camera shake effect that carries the only indication of a guard break may become an access barrier when disabled.
+
+If reducing a camera effect also changes actual aim, treat that as a gameplay rule and discuss it with the accessibility and technical owners. Prefer a design where controllable presentation motion is separate from the information and authority required to play. Don't ask a participant to tolerate an uncomfortable effect to finish a test.
+
+Microsoft's *Xbox Accessibility Guidelines* 117 (Visual distractions and motion settings) and 110 (Haptic feedback) offer useful checks. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for preserving readable motion and impact.
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 When testing a wider world, include long travel, [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|navigation]] and region transitions rather than just a movement gym.

@@ -14,6 +14,24 @@ The dot product takes two vectors and returns a scalar. In 2D, for a = (ax, ay) 
 | Perpendicular | 0 |
 | Opposite direction | -1 |
 
+For normalized directions, the dot product is cosine of the angle. The sample at 45 degrees is the cone boundary in the next example. Values are rounded for display.
+
+| Angle (degrees) | Dot product |
+|---:|---:|
+| 0 | 1 |
+| 45 | 0.7071 |
+| 90 | 0 |
+| 135 | -0.7071 |
+| 180 | -1 |
+
+```mermaid
+xychart-beta
+    title "Directional alignment"
+    x-axis "Angle (degrees)" [0, 45, 90, 135, 180]
+    y-axis "Dot product" -1 --> 1
+    line [1, 0.7071, 0, -0.7071, -1]
+```
+
 ## Test a cone
 
 For a half-angle of 45 degrees, cos(45°) is approximately 0.7071. Use the unrounded threshold in the actual calculation. Normalize the forward vector and the displacement to the target, and check whether their dot product is at least cos(45°).

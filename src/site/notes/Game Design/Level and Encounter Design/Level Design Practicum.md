@@ -42,6 +42,19 @@ At R, activating the relay costs one time unit and no energy. It can only happen
 
 Choose a legal action and pay its full costs before changing state. If you can't pay, nothing changes. You may end an action with zero time or energy. If you cannot reach the exit, you lose. For a paper session, stop when a player chooses to give up or cannot perform another legal action. All rules and costs are public.
 
+The graph represents the same seven places and legal connections as the paper layout. It is not a scale drawing. Time and energy costs remain in the table.
+
+```mermaid
+flowchart TD
+    E["Entry"] --- J["Junction"]
+    J --- Y["Yard"]
+    J --- H["Service hall"]
+    Y --- R["Relay"]
+    H --- R
+    H --- S["Store"]
+    R -->|Active relay| X["Exit"]
+```
+
 ## Verify the routes
 
 | Route | Time remaining | Energy remaining | Salvage | Result |

@@ -36,4 +36,18 @@ Keep versioned tuning values with each test result and rerun relevant cases afte
 
 The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] practicum shows a controlled comparison where changing camera framing affects advance information while leaving the jump physics unchanged.
 
+## Build a diagnostic course, not just a nice test level
+
+Use temporary geometry with known distances and visible markers. Include a start and stop lane, slalom, narrow landing, slope, repeated direction changes and a moving obstacle. Preserve a saved baseline of the controller, camera, bindings and geometry.
+
+| Station | Main measurement | Observe in play |
+|---|---|---|
+| Straight lane | Time to speed, stopping distance | Overshoot or unexpected drift |
+| Slalom | Turn response and missed gates | Overcorrection |
+| Near a wall | Camera recovery and collision contacts | Visibility and aiming problems |
+| Ledge | Takeoff and landing position | Unreadable margin |
+| Interrupted traversal | State and input handoff | Lost control or stale requests |
+
+Capture enough repetitions to see variation across players and devices. Watch their hands or record input traces with permission when investigating control problems. Don't interpret a slower completion time by itself as worse game feel. A heavy character may be intentionally slow. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to isolate timing effects, and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for a vehicle-specific course.
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].

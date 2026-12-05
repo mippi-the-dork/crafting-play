@@ -1,0 +1,63 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/animation-and-gameplay-integration/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter with practical examples and test cases.
+
+You press dodge and the animation begins to crouch, but the character hasn't moved or become protected yet. The pose looks great. The dodge still fails. Design and animation need to agree on what the player can actually do during that pose.
+
+## Separate the motion from the rule
+
+| Approach | What drives movement | Design trade-off |
+|---|---|---|
+| Controller-driven motion | Gameplay calculates displacement, animation follows | Responsive changes, but poses can slide or lose contact |
+| Root motion | Authored animation provides displacement, subject to gameplay constraints | Strong authored weight and timing, harder to redirect |
+| Hybrid | Controller and authored motion each own defined phases or axes | Can combine strengths, needs explicit handoffs |
+
+Root motion is displacement extracted from animation, often from the skeleton's root bone. It does not guarantee that the movement is legal. A collision sweep, moving target, network correction or action interruption can prevent the intended endpoint. Agree which system owns the gameplay position, which owns the visual pose and how you reconcile a disagreement.
+
+Motion warping adjusts authored motion to meet a specific target within a defined window. For example, a vault animation designed around a particular rail can be adapted to another eligible rail. It doesn't make every rail vaultable. Validate the target, path, distance, height and final pose with the movement and collision rules. Epic Games' *Motion Warping in Unreal Engine* illustrates an engine implementation of this approach.
+
+## Agree on gameplay landmarks
+
+Imagine a committed shove. These times are fictional, intended to start a conversation between design, animation and engineering.
+
+| Time from acceptance | Signal or rule |
+|---:|---|
+| 0 ms | Request accepted, anticipation begins |
+| 120 ms | Character steps into the action |
+| 200 ms | Contact evaluated once |
+| 280 ms | Follow-through begins yielding to next pose |
+| 400 ms | Movement available |
+
+A montage marker or animation event can help synchronize the effect. But if the pose is blended out before the marker, the game still needs a defined result. If the shove was canceled before 200 ms, no contact should be evaluated. If contact already resolved, a late cancellation doesn't undo it unless the rules explicitly support reversal. Use a unique action instance so that retries, blending transitions and overlapping events cannot accidentally resolve the same contact twice.
+
+```mermaid
+flowchart TD
+    A["Accepted action"] --> B["Anticipation and motion"]
+    B --> C{"Canceled before contact?"}
+    C -->|Yes| X["Return without contact"]
+    C -->|No| D["Evaluate contact once"]
+    D --> E["Recovery and handoff"]
+```
+
+The contact event must agree with the perceived contact point, not just the length of the clip. See [[Game Design/Combat Design/Attack Timing and Commitment\|attack phases]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|the spatial combat contract]].
+
+## Make transitions part of the mechanic
+
+| Situation | Question to settle |
+|---|---|
+| Sprint into abrupt stop | Does braking determine the pose, or does the stop animation commit movement? |
+| Turn during startup | Can facing change, and how far? |
+| Interrupt a mantle | Where can the character legally return? |
+| Get hit while attacking | Which action owns the next transition? |
+| Alter playback speed | Which gameplay windows move with playback, and which remain fixed? |
+| Lose an animation asset | Does the temporary fallback preserve gameplay rules? |
+
+A good-looking transition in an animation preview may fail when the player changes direction three times in half a second. Test the actual controller with partial stick input, repeated transitions, different character sizes, slopes and collisions. Capture both the collision shape and the render pose when diagnosing foot sliding or contact errors.
+
+Prototype gameplay landmarks with temporary shapes before asking animation to author large sets. Animation owns the performance and technical animation works with engineering on the implementation. Design owns the intended availability, commitment and observable result. The teams need to agree on those boundaries rather than treat animation as polish added after the mechanic is built.
+
+Further study: Jonathan Cooper, *Game Anim: Video Game Animation Explained* (second edition). Travis McIntosh, *Animation and Player Control in Uncharted: Drake's Fortune and Uncharted II: Among Thieves* (GDC). Paul McComas and Jason Sanmiya, *Animation Warping for Responsiveness in FIFA Soccer* (GDC 2010).
+
+See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion States and Transitions]], [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].

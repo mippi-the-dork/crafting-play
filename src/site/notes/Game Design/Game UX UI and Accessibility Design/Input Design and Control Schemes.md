@@ -34,6 +34,20 @@ Consider dead zones, sensitivity and inversion when analog input is involved. A 
 
 Work with input engineering and accessibility specialists on implementation and hardware support. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]], [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]].
 
+## Test input during context changes
+
+Actions and physical bindings are separate, but the mapping needs a clear lifecycle. Imagine the player holds sprint, opens a radial menu, then releases sprint while the menu is open. Returning to gameplay shouldn't leave the sprint logically held because the release was routed to a different context.
+
+| Test | What to verify |
+|---|---|
+| Binding reassigned while held | Old action is released or canceled according to policy |
+| Device disconnect | No stuck command, readable recovery |
+| Toggle changed to hold | State is explicitly reconciled |
+| Menu closes with button held | No unintended action from a stale press |
+| Input device changes mid-action | Prompt and permissions remain accurate |
+
+Relevant accessibility guidance includes Microsoft *Xbox Accessibility Guidelines* 107 (Input). Use [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for reference frames and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]] for how requests survive timing changes.
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 107 (Input).

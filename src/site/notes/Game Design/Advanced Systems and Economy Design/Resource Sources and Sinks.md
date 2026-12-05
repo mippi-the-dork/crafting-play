@@ -63,6 +63,8 @@ A sink can be optional and still useful. If players want what it provides, it ca
 
 List every gold source and sink in one small daily loop. For three player profiles, record starting balance, earnings, costs and ending balance for five sessions. If the surplus climbs, investigate whether it weakens a desired decision before proposing another sink. See [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]].
 
+When a balance belongs to a group, access and authority affect the resource rules. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]].
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

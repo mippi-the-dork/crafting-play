@@ -20,6 +20,17 @@ Griefing generally describes deliberately disrupting another person's play. But 
 
 These changes have costs. Removing friendly collision might also remove intentional formation play. Disabling friendly fire changes the risk of attacking into a crowded space. Test the change against the experience you want rather than applying one rule to every mode.
 
+The design can prevent opportunities for harm and give players a recovery path. Review and enforcement are separate from immediate protection.
+
+```mermaid
+flowchart TD
+    A["Player interaction"] --> B{"Rules permit it?"}
+    B -->|No| X["Prevent action"]
+    B -->|Yes| C["Resolve interaction"]
+    C --> D["Offer protective controls"]
+    D --> E["Route reports for review"]
+```
+
 ## Don't make the affected player do all the work
 
 A mute button helps with unwanted communication. It doesn't fix a player destroying a teammate's mission progress. Give the person a practical way to continue playing or leave safely. Explain what the available tools do, including whether a block affects future communication, invitations or matchmaking.
@@ -29,6 +40,8 @@ Reporting is a separate function from muting or blocking. A report supplies info
 Test protections without asking participants to endure real harmful behavior. Use scripted, consented scenarios and accounts with dummy data. Test accidental misuse as well as deliberate abuse. If one protection makes newcomers more vulnerable, revisit the design.
 
 See [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social Systems and Player Behavior]], [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] and [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]].
+
+Design protective defaults before implementing reporting. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]] for the interaction boundaries and review flow.
 
 ## Further reading
 

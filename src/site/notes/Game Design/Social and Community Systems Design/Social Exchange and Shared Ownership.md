@@ -1,0 +1,34 @@
+---
+{"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-exchange-and-shared-ownership/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter with practical examples and study activities.
+
+A shared inventory is a social contract as well as an economy. If anyone can take every item, the group needs to understand that's possible. If the game promises a personal reward, don't put it in a container that another person can empty.
+
+## Make ownership explicit
+
+| Item type | Possible rule |
+|---|---|
+| Personal earned item | Only owner can spend or transfer |
+| Group stock | Authorized members withdraw within limits |
+| Loan | Return, expiration and ownership stated |
+| Trade | Both sides confirm final offer |
+| Shared project | Contributions assigned to project, not a single member |
+
+A trade offer needs a stable revision. If someone changes the contents, both confirmations should become invalid. Engineering owns the authoritative transaction and duplicate-request protection. Design specifies the cases and the messages people see.
+
+```mermaid
+flowchart TD
+    A["Offer version"] --> B["Both sides review"]
+    B --> C{"Offer unchanged?"}
+    C -->|No| A
+    C -->|Yes| D["Both confirm"]
+    D --> E["Validate and commit once"]
+```
+
+If the offer changes after confirmation but before commit, the operation must fail or use the exact approved version under a defined rule. Neither side should lose an item if the transfer cannot complete.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Resource Sources and Sinks]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]]. Test simultaneous withdrawals, declined trades, changed offers, duplicate messages and a departure from a group holding shared resources.
+
+See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.

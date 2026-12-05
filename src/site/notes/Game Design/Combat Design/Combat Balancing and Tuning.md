@@ -20,6 +20,16 @@ Imagine an attack has a 0.2-second startup, resolves one hit of 18 damage at 0.2
 
 The numbers assume no misses, protection, delays or changes in legal action availability. They describe successful hits, not whether the player can safely complete recovery before the opening ends. That distinction matters when comparing commitment.
 
+The two opening lengths are separate test conditions. A and B are the first and second actions described above. The bars show damage resolved before each opening ends, not damage per second.
+
+```mermaid
+xychart-beta
+    title "Damage in short openings"
+    x-axis ["A 0.4s", "B 0.4s", "A 0.55s", "B 0.55s"]
+    y-axis "Damage" 0 --> 40
+    bar [18, 0, 18, 30]
+```
+
 ## Use actual thresholds
 
 Damage, stun duration, range and resource costs often create breakpoints. If an enemy requires five hits at one value and four at another, a small change can have a large effect on the player's exposures to attack.

@@ -39,4 +39,6 @@ A graph can reveal missing reverse routes and unreachable objectives. It cannot 
 
 Start with the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise for a small weighted graph with changing access. For authored and generated graph validation, see [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation and repair]].
 
+Shared routes can create opportunities to meet without making interaction compulsory. See [[Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology\|Social Spaces and Encounter Topology]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

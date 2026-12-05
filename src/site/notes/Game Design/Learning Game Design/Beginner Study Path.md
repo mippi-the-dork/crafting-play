@@ -59,3 +59,6 @@ See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 
 If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].
 
+
+To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
+

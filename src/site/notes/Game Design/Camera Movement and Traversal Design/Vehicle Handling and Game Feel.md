@@ -1,0 +1,68 @@
+---
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/vehicle-handling-and-game-feel/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter with practical examples and test cases.
+
+Driving isn't just character movement at a higher speed. The player steers a vehicle that has a heading, a velocity, a turning limit and some relationship to the surface. A heavy truck, an arcade kart and a spacecraft may all move fast, but they offer different kinds of control.
+
+## Choose the experience first
+
+| Intended handling | What the player learns |
+|---|---|
+| Direct arcade steering | Read the road, choose a line and make quick corrections |
+| Momentum-driven driving | Plan braking, manage grip and recover from a slide |
+| Simulation-oriented handling | Understand weight transfer, tire behavior and vehicle setup |
+| Assisted traversal vehicle | Navigate a route with low control overhead |
+
+These aren't mutually exclusive genres. A game can exaggerate drift while simplifying the rest of the vehicle. The important thing is whether the response supports the decisions you want the player to make.
+
+## Treat the three Cs as a vehicle contract
+
+Character is now the controlled vehicle. Define acceleration, maximum speed, braking, steering response, traction, reversal, slopes, airborne behavior and recovery. Controls interpret throttle, brake and steering (including digital alternatives). Camera frames the relevant road ahead while making speed, heading and sideways motion readable. It may track vehicle heading, travel direction or a blend, but the player should be able to predict when it changes.
+
+A vehicle may point in one direction while moving in another. Slip angle describes the difference between a direction of motion and a relevant heading, such as the direction a tire points. Intentional drift should be readable through vehicle rotation, effect cues and road motion, not just a steering input that seems to stop working.
+
+## A simple turning model
+
+For a low-speed, no-slip planar bicycle model, represent the vehicle with one rear and one front wheel separated by wheelbase L. If the front steering angle is delta, the rear axle follows a circle with radius R = L / tan(delta). This is a kinematic approximation, not a complete tire or suspension simulation.
+
+Suppose wheelbase is 2.5 m and steering angle is 30 degrees. The radius is about 4.33 m. At fixed speed v, the radial acceleration required to follow that circle is v squared divided by R. These values describe the demand imposed by a path, not the available grip.
+
+| Speed (m/s) | Required radial acceleration (m/s²) |
+|---:|---:|
+| 4 | 3.70 |
+| 8 | 14.78 |
+| 12 | 33.26 |
+
+```mermaid
+xychart-beta
+    title "Turning demand"
+    x-axis "Speed (m/s)" [4, 8, 12]
+    y-axis "Radial acceleration (m/s2)" 0 --> 36
+    line [3.70, 14.78, 33.26]
+```
+
+The same steering geometry demands much more acceleration at higher speed. If a fictional handling model limits radial acceleration to 8 m/s², this radius can only be held up to about 5.89 m/s in steady motion. A design could reduce allowed steering at higher speeds, reduce speed, or allow the vehicle to slide. Each choice changes the decisions. Don't infer real-world tire safety or actual traction limits from this example.
+
+## Tune steering and braking together
+
+| Symptom | First thing to isolate |
+|---|---|
+| Overcorrects on straights | Steering curve, dead zone and high-speed steering gain |
+| Won't turn into a corner | Steering authority, grip, speed at turn-in and camera preview |
+| Spins on exit | Throttle response, lateral grip and recovery assistance |
+| Feels slow despite high speed | Road scale, peripheral motion, camera position and audio |
+| Recovers unpredictably after contact | Collision response, reset conditions and control handoff |
+
+A speed-sensitive steering curve can make small inputs more usable at high speed. A digital steering input might need a rate-limited response rather than instantly requesting full angle. Decide how braking and steering affect each other before trying to solve handling solely with stronger camera effects.
+
+## Make a handling gym
+
+Build a straight braking lane, a constant-radius turn, a slalom, a tight hairpin, an off-camber section and a surface change. Add one route where a collision or missed turn is recoverable. Track speed at turn-in, path deviation, recovery time and missed gates. Ask players how they intended to approach each turn, because a faster lap isn't automatically a better handling experience.
+
+For an arcade game, test a beginner assist and an expert setting with the same course. Make the assist's effect understandable. Avoid inventing a hidden performance penalty if the setting was intended to remove an accessibility barrier.
+
+Read Matthew Harris's GDC session *Vehicle Feel Masterclass: Balancing Arcade Accessibility with Simulation Depth* for further study. It covers handling experience beyond physics, including camera and assistance.
+
+Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] for speed transitions, [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|Camera Assistance and Player Control]] for camera authority, [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for steering response, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] for test design and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]] for comfort settings.

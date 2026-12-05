@@ -26,6 +26,8 @@ Social identity isn't just a profile badge. It's how a person participates, what
 
 Don't assume players will naturally teach one another the social expectations. Show available actions and their consequences, establish behavior rules and give people straightforward controls over interactions. [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|Griefing Prevention and Player Safety]] covers the cases where interactions go wrong.
 
+For a more detailed look at how people form and maintain relationships, read [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]].
+
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).

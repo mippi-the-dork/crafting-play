@@ -39,4 +39,18 @@ If t approaches zero at the same height, both values grow. A tool might accept a
 Check the preview against the actual movement system before relying on it. The equations assume constant vertical acceleration, no collision and compatible units. See [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|simulation boundaries]].
 
 
+## Make feel parameters usable by the people tuning them
+
+A designer should be able to tell whether a value is seconds, milliseconds, meters per second or a normalized gain. Expose an understandable control and document dependent values instead of asking a designer to reverse-engineer an opaque multiplier.
+
+| Parameter | Test case |
+|---|---|
+| Input buffer lifetime | Zero and maximum, inclusive expiry |
+| Camera response half-life | Small and large values, moving target |
+| Attack contact time | Retimed animation and interruptions |
+| Brake acceleration | Faster travel and short stopping lane |
+| Secondary feedback intensity | Zero and maximum, information still readable |
+
+Save named baseline presets for controlled comparisons. Store the changed fields and build alongside the test results. A prototype's useful range is not necessarily the safe range for a shipped game. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

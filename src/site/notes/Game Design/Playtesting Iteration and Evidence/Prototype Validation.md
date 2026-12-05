@@ -42,6 +42,12 @@ Record which assumption the test supported, contradicted or left unresolved. The
 
 Choose one idea from a design brief. List its highest-risk assumptions. Pick the one that would change your decision to build the feature. Sketch two prototypes that could address it, then choose the cheaper one that preserves the relevant behavior. State what you cannot learn from that version before testing it.
 
+## Validate the feel problem separately from the mechanic
+
+If a prototype tests whether an action is useful, keep the controls and feedback readable enough that failure can be attributed to the design question. If the prototype tests responsiveness, freeze the surrounding rules and vary one response stage at a time. A robust mechanic with temporary presentation may still need targeted feel experiments.
+
+[[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] shows how to separate action eligibility and confirmation delay. Record actual events before asking participants about preference. Do not infer that a timing change caused a subjective rating difference when variants also changed geometry, sound or input mapping.
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

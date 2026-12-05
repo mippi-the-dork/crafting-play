@@ -32,4 +32,17 @@ Animation changes, camera modes and control contexts need to agree about when a 
 
 Keep a record of accepted or rejected transition events. It's useful when QA reports that a character occasionally gets stuck after a ledge grab. See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]], [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|climbing and mantling]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs specifications]].
 
+## Specify what happens halfway through a transition
+
+A transition is not necessarily an atomic switch from walking to sprinting. The character can be in a visual blend while gameplay already uses sprint rules. Make that distinction explicit. Decide what happens if a new input arrives during acceleration, if ground disappears during a stop animation or if a stun interrupts a turn.
+
+| Layer | Example ownership |
+|---|---|
+| Gameplay | Current movement permission and speed limit |
+| Controller | Legal trajectory and collision result |
+| Animation | Pose, blend and foot placement |
+| Camera | View and transition behavior |
+
+An animation transition can be interrupted without reverting the gameplay state. Conversely, a gameplay interruption can require a new pose immediately. Document the fallback when the authored transition cannot finish. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for root motion, warping and event ownership.
+
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
