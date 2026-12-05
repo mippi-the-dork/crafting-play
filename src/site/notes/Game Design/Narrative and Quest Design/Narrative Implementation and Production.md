@@ -1,0 +1,48 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-implementation-and-production/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to the production handoff from narrative intent to playable content.
+
+The narrative designer shouldn't have to rebuild the interaction framework every time a new character needs to speak. And the programmer shouldn't need to infer the quest's intended emotional payoff from a list of variables.
+
+Agree on a shared content model and establish who owns each decision. The exact division varies by studio.
+
+## Production responsibilities
+
+| Discipline | Typical responsibility |
+|---|---|
+| Narrative design and writing | Narrative intent, character and story content, conditions and responses. |
+| Quest and level design | Playable sequence, objectives, space, interaction placement and execution. |
+| Engineering and technical design | Runtime systems, authoring tools, persistence and shared behavior. |
+| UI and UX | Objective, choice and feedback presentation. |
+| Animation, cinematics and audio | Performance, staging, timing, sound and interruptible presentation. |
+| Localization | Translation in context, terminology and language-specific requirements. |
+| QA | Reproduction, coverage and verification of behavior. |
+
+Designers may implement quests or own tools on a particular project. The point is to avoid unclear ownership, not to forbid people from working across disciplines.
+
+## Agree on the runtime contract
+
+The quest needs a single authoritative state. The journal, radio prompt and acknowledgments should refer to that state rather than keeping unrelated copies of completion flags.
+
+For [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], sending a message must validate the Active state, recipient and remaining cell, consume the cell and store the result as one logical transition. A rejected action doesn't make partial changes. Saving during or after the action must not cause the game to consume a second cell on load.
+
+The implementation details depend on the engine and save system. Work with engineering to define a safe commit point and recovery behavior. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest state]] describes the design side of that contract.
+
+## Authoring tools and content cost
+
+An authoring tool may let a writer set dialogue conditions without touching low-level code. Tools such as ink separate authorable branching story content from an integrating game's runtime responsibilities. A tool can help represent branches and variables, but it doesn't automatically solve duplicated rewards, contradictory quest state or missing translations.
+
+Start by implementing one small quest through the complete workflow. Can someone add an objective, edit a line, test a branch, identify missing content and see the resulting state? If routine edits require a programmer every time, investigate which reusable operations should live in the tools.
+
+## Plan for editorial changes
+
+Stable line IDs, speaker metadata, conditions and context notes are useful before voice recording and translation. Changing a recorded line may require several departments to do work again. Allow revisions when they're needed, but understand their cost.
+
+Test placeholders for behavior before treating the final assets as proof that the experience works. Validate the implemented interactions with [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]].
+
+## Further reading
+
+- Steve Ince, *Writing for Video Games* (2006).
+- inkle, *Writing with Ink* and *Running Your Ink*.

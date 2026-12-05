@@ -1,0 +1,53 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/observing-player-behavior/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working reference for recording what happens in a playtest.
+
+A player walks into a room, stops for six seconds, checks the inventory and leaves. That's an observation. "They were bored" is an interpretation. They may have been planning, looking for a resource or waiting for the game to respond.
+
+Write down what happened before deciding why.
+
+## Record the sequence
+
+| Field | Example |
+|---|---|
+| Participant and build | P03, Relay Annex version A |
+| Context and state | At junction, 9 time and 5 energy |
+| Observable behavior | Opens rules sheet, reads yard line, chooses yard |
+| Player statement | "I thought that meant three time." |
+| Moderator intervention | None |
+| Possible explanation | Cost columns may be confused |
+| Next evidence | Check explanation of route costs and compare cue version |
+
+This is an invented example. Keep timestamps or action order when they help reproduce the situation. A useful record tells another designer what happened and what questions remain.
+
+## Moderate without designing for the player
+
+Introduce the session as an evaluation of the design, not of the participant. Give them the same starting conditions and task instructions. Unless the procedure calls for a demonstration, don't point at the correct door or explain which route is best.
+
+If a participant looks at you for help, try a neutral prompt such as "What would you normally do here?" Don't ask it every time they hesitate. Repeated prompting can make the experience artificial.
+
+Decide in advance when to intervene. If a mandatory task blocks the rest of the session, let the participant attempt it for a reasonable time, then offer a standard prompt or move them to a later state. Record assisted completion separately from independent completion.
+
+## Think aloud or watch silently?
+
+Thinking aloud asks participants to verbalize what they're attending to or considering during a task. It can help reveal how they interpret a puzzling interaction. But speaking can change timing, attention and the experience itself. It may be a poor fit for a fast combat sequence or a scene that depends on atmosphere.
+
+A retrospective discussion after the task can preserve the original play more closely, but the participant may forget details or explain decisions differently after the fact. A short replay can help them recall the moment. Choose the method to match the question.
+
+## Observe action and context together
+
+A player who fires ten times at a closed door may be investigating the rules rather than ignoring instructions. Look at whether the game gave them a reason to expect the action would work. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|game state]].
+
+Record both successes and failures. Unexpected valid solutions may reveal useful systemic interactions. Don't define every deviation from the intended walkthrough as a mistake.
+
+## Exercise: two sets of notes
+
+Watch a consenting player use a small prototype. Write observations on one side of a page and explanations on the other. After the session, compare your explanations with the player's account. Mark any claim that you cannot support. Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnosing symptoms]] to turn the remaining questions into a test.
+
+## Further reading
+
+- Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in *Games User Research*.
+- Tom Knoll, *The think-aloud protocol* (2018), in *Games User Research*.
+- Steve Bromley, *How To Be A Games User Researcher* (2021).

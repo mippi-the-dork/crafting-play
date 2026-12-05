@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes about parameter changes and the tests needed to support them.
 
-Tuning is the work of changing a system's parameters to produce the behavior you're looking for. Balance is the relationship between those systems, options and outcomes relative to the game's goals. Increasing a weapon's damage is tuning. Establishing whether that weapon has a useful role without crowding out the other weapons is a balance question.
+Tuning is the work of changing a system's parameters to produce the behavior you're looking for. Balance is the relationship between those systems, options and outcomes relative to the game's goals. Increasing a weapon's damage is tuning. Establishing whether that weapon has a useful role without crowding out the other weapons is a balance question. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] helps you determine which parameter changes actually contributed to an observed effect.
 
 Balance doesn't mean everything has the same value. It means the relationships support the experience you're trying to build.
 

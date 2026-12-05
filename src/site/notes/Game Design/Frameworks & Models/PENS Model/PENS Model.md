@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains published research on need satisfaction in games, with Crafting Play design applications and informal audit prompts.
 
-PENS stands for Player Experience of Need Satisfaction. It's a way to understand why playing a game can feel personally satisfying, even when the tasks themselves are difficult. A player might spend an hour failing a boss fight and still want another attempt because each attempt teaches them something. Another player might win a fight without ever feeling responsible for the outcome.
+PENS stands for Player Experience of Need Satisfaction. It's a way to understand why playing a game can feel personally satisfying, even when the tasks themselves are difficult. A player might spend an hour failing a boss fight and still want another attempt because each attempt teaches them something. Another player might win a fight without ever feeling responsible for the outcome. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] is a useful companion when interpreting measures of player experience.
 
 Those are different experiences. The number of wins won't tell you which one happened.
 

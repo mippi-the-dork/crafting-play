@@ -1,0 +1,47 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/player-identity-and-role/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on the player's relationship to their character and role.
+
+The player might control a defined character with established beliefs, a customizable avatar or a whole group of agents. Each arrangement changes what kind of choices make sense and what players expect the game to recognize.
+
+The player isn't necessarily the protagonist. A strategy player may direct several characters. A mystery game might put the player in the role of investigator without giving them control over every event. Define the relationship before designing dialogue options and consequences.
+
+## What belongs to whom?
+
+| Question | Defined protagonist | Player-created role |
+|---|---|---|
+| Who establishes the character's history? | Mostly the authors | The player, within available options |
+| What can change? | Actions, relationships or selected beliefs | Many aspects of expression and identity |
+| What limits the choices? | Character commitments and situation | World rules, role constraints and scope |
+| What needs communication? | Why the character acts this way | What the chosen identity actually affects |
+
+These aren't strict categories. Many games combine them. A defined protagonist may permit extensive role expression through actions without allowing the player to rewrite their past.
+
+## Support the role mechanically
+
+A game tells the player they're a field technician. What makes playing a technician different from playing a fighter? Giving the player diagnostic tools, repair decisions and responsibility for the equipment can support that role. A costume and job title may establish context, but the verbs make the role playable.
+
+Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy and motivation]] and [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions]] to connect identity to actual behavior. Ask which activities help players express the role rather than just watch it.
+
+## Character knowledge and player knowledge
+
+A player may know something their character doesn't. The character may know the layout of their workplace while the player has never seen it. That difference matters when choosing what information to provide.
+
+Decide whether knowledge gates depend on an actual game state or on the player's ability to deduce the answer. If the player guesses a code before finding a note, is that valid? If you block the code until the note is read, explain why in the fiction or rules.
+
+## Role boundaries
+
+A player should be able to form reasonable expectations about what they can express. Don't offer an option labeled "refuse" when the character immediately agrees without acknowledging the decision. If the story requires acceptance, frame the available choice as how they respond emotionally rather than whether they'll proceed.
+
+[[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative agency]] explains the difference between expressiveness, consequence and scope.
+
+## Exercise: define the role
+
+Choose a scenario with one mandatory objective. Write three possible player roles and three actions that would make each role distinct. Then decide which information and commitments belong to the character and which decisions belong to the player.
+
+## Further reading
+
+- Janet H. Murray, *Hamlet on the Holodeck* (1997).
+- Steve Ince, *Writing for Video Games* (2006).

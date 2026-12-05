@@ -1,0 +1,53 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/player-interviews-and-feedback/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Practical notes on interviews, self-reports and feedback.
+
+A player tells you that the game needs more ammunition. That doesn't necessarily mean increasing ammunition is the right fix. Maybe they couldn't tell that a weak point existed. Maybe they spent twenty rounds because the hit feedback was unclear. Their experience matters, even if their proposed solution isn't the one you should build. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] gives examples of post-session questions about goals, alternatives and expected story consequences.
+
+An interview helps you understand what the player noticed, expected, tried and valued.
+
+## Ask about a specific moment
+
+| Leading or vague question | Better question |
+|---|---|
+| Was the warning too hard to see? | What information did you notice before entering the yard? |
+| Did you like the combat? | Which moment in the fight stood out, and what happened? |
+| Would a minimap fix it? | How did you decide which direction to go? |
+| Was the door frustrating? | What did you expect when you interacted with the door? |
+| Was that mechanic fun? | What were you trying to accomplish, and what made you want to keep going or stop? |
+
+Start with open questions and use follow-ups for detail. When comparing variants, use the same prompts in each session. Avoid praising one kind of answer more than another.
+
+Ask about likes and dislikes without implying that players need to justify them. People's reasons can differ, and not every player is interested in the same experience.
+
+## Separate experience, interpretation and solution
+
+A statement like "I didn't understand why the relay wouldn't activate" is useful reported experience. "The button should be bigger" is a suggested solution. Both belong in the notes, but they play different roles in deciding what to change.
+
+Ask when the issue happened, what the participant expected and what information they had available. Compare that account with the recorded behavior. A player's description and their behavior can disagree for several reasons, including memory, ambiguous questions and the meaning they assign to an action. Don't assume either is automatically false.
+
+## Surveys and ratings
+
+A short questionnaire can collect comparable responses, particularly when you have a clearly defined construct and the same wording across sessions. A single rating of fun or difficulty is a rough self-report, not a direct measurement of every aspect of play.
+
+Existing research instruments have specific questions, scoring and use conditions. Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman discuss psychological perspectives on experience in *User Experience in Digital Games*. That work is a reminder that cognition, emotion and motivation can be related but distinct, not a reason to invent one combined experience score.
+
+Don't modify a published questionnaire and claim its original validation still applies. If you make your own simple question, label it as such. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+## Feedback after public release
+
+Forum posts, reviews and support tickets can reveal serious issues or new hypotheses. They aren't a random sample of every player. People with especially strong experiences may be more likely to respond, and platform context matters.
+
+Record what version and mode the feedback refers to. Look for reproducible patterns and compare with other evidence, while respecting players who are affected even if their issue is uncommon.
+
+## Exercise: interview before fixing
+
+After someone plays a prototype, ask them to describe one specific moment of confusion, satisfaction or surprise. Ask what they expected before it occurred and what they learned afterward. Write down their proposed fix separately. Form two competing explanations of the experience and choose one follow-up test instead of immediately implementing their suggestion.
+
+## Further reading
+
+- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Steve Bromley, *Interviewing players* (2018), in *Games User Research*.
+- Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008), in *Human-Computer Interaction*.

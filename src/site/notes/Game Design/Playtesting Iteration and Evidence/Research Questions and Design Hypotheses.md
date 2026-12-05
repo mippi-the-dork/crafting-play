@@ -1,0 +1,60 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/research-questions-and-design-hypotheses/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on turning design uncertainty into a testable question.
+
+"We need to playtest the level" isn't a useful research question. You could run ten sessions and come away with forty unrelated observations without knowing what to change. A narrative hypothesis might concern what players believe a choice will accomplish. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] offers ways to investigate that belief.
+
+Start with a decision the team needs to make. Maybe you're deciding whether the exposed crossing needs a stronger warning, a different layout or a cheaper energy cost.
+
+## From intent to evidence
+
+| Piece | Relay Annex example |
+|---|---|
+| Intent | The player weighs time against energy when choosing a route. |
+| Assumption | Players recognize both costs before commitment. |
+| Research question | Can first-time players describe the trade-off at the junction? |
+| Hypothesis | Presenting costs beside the route names will improve their understanding. |
+| Prediction | More participants will identify both costs without help. |
+| Evidence | First route choice, explanation, invalid requests and moderator help. |
+| Decision | Keep the change, revise the presentation or investigate another cause. |
+
+A hypothesis is a provisional explanation or prediction that evidence could challenge. You can ask an exploratory question without having a specific hypothesis yet. If you don't know why players get lost, an observational session may give you candidates to test.
+
+## Make the terms observable
+
+"Players understand the rules" is too broad. Decide what behavior would indicate understanding. In Relay Annex, a player might correctly explain that the yard is faster but consumes more energy before they commit to it. They might also recognize that the exit requires the relay.
+
+That evidence supports a particular claim about comprehension. It doesn't prove they'll remember it ten minutes later, or that the decision is satisfying. Test transfer if remembering and applying rules later matters. See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|teaching mechanics]].
+
+## Choose useful criteria before testing
+
+A target is a decision rule, not a universal truth. For a formative session, you might decide to investigate any reproducible blocker of a mandatory objective. For a larger evaluation, the team might agree on a completion threshold, an uncertainty interval and which participants count in the denominator.
+
+Avoid changing the target after seeing the result just to make a candidate look successful. You can change a design goal in response to new evidence, but record that as a new decision.
+
+| Question | Evidence that could change your mind |
+|---|---|
+| Does the route cue help? | Players still choose based on an incorrect understanding of costs. |
+| Is energy too scarce? | Players understand the route but consistently cannot reach the exit with reserves. |
+| Is the gate state unclear? | Players can explain the condition but can't tell whether activation has occurred. |
+
+These questions need different fixes. [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosis]] helps keep them separate.
+
+## Record the limits
+
+Write down which build, task, player types and situations are in scope. A test of a first-time tutorial doesn't tell you how expert players will use the mechanic during a long campaign. A paper prototype can't establish camera comfort or reaction timing.
+
+For the next round, note what finding would make you revise the hypothesis. This is useful even if the first test is small and informal.
+
+## Exercise: convert an opinion into a test
+
+Take a statement like "the combat feels slow." Ask what decision is at stake. Is the team considering faster movement, shorter recovery or a change to enemy positioning? Define one observable prediction for each explanation, then choose the smallest test that can distinguish them.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to select a test that actually represents the question.
+
+## Further reading
+
+- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).

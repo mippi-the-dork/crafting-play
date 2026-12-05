@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working introduction to the relationship between spatial design and narrative.
 
-A room can tell a story before anybody speaks. A workbench with tools left halfway through a repair suggests something different from one that's been emptied and cleaned. A barricade facing inward tells the player that somebody was worried about what was inside, provided the space makes that interpretation plausible.
+A room can tell a story before anybody speaks. A workbench with tools left halfway through a repair suggests something different from one that's been emptied and cleaned. A barricade facing inward tells the player that somebody was worried about what was inside, provided the space makes that interpretation plausible. [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative pacing]] helps decide which story facts need to reach the player during traversal and which can remain discoveries.
 
 Environmental storytelling uses the world and its arrangement to communicate events, relationships or circumstances. It can be authored, produced through play or a mixture of both.
 

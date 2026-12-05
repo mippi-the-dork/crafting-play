@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is supporting guidance for Mippi's original [[DORK Model]], particularly Deliberate Design, Reliable Consistency and the timing of Kairos Moments.
 
-A player learns that dodging through an enemy's attack avoids damage. An hour later, an apparently identical attack hits them in the middle of a dodge. They don't know whether the timing was different, the enemy had a different ability or the game simply ignored its own rules.
+A player learns that dodging through an enemy's attack avoids damage. An hour later, an apparently identical attack hits them in the middle of a dodge. They don't know whether the timing was different, the enemy had a different ability or the game simply ignored its own rules. [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosis]] helps determine whether the problem comes from the rule, its implementation or the way the game communicates it.
 
 The problem isn't that they took damage. It's that they no longer know whether the knowledge they gained earlier is useful.
 

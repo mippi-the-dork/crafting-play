@@ -1,0 +1,51 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-iteration-and-evidence/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This section introduces playtesting, iteration and evidence in game development. Advanced research methods, specialized multiplayer testing and production case studies will grow over time.
+
+Watching someone play your game can be painful. You've spent a week building a mechanic, explained it carefully in a tutorial, and the first player who tries it does something completely different. Good. You've learned something you couldn't learn from another week of designing on paper. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] applies these methods to comprehension, perceived agency and emotional response, with separate functional state tests.
+
+Playtesting is not about getting someone to agree that your game is fun. It's a way of finding out what happens when people interact with it, what they understand, what gets in their way and whether the design is producing the experience you intended.
+
+## Three different questions
+
+| Question | Example | Appropriate evidence |
+|---|---|---|
+| Does it function? | Does the relay activate and stay active after loading? | Acceptance tests, QA reproduction and game state |
+| Can players use it? | Can a new player recognize the relay and figure out how to activate it? | Observation, task performance and interviews |
+| Does it serve the design? | Does choosing a route before activating the relay create an interesting decision? | Playtesting, behavior, player accounts and comparisons between variants |
+
+These questions overlap but aren't interchangeable. A feature may pass QA and still fail as a design. A player may understand the rules and dislike the experience. Sometimes a deliberate challenge should remain difficult even when a usability issue needs fixing.
+
+The [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specification chapter]] establishes the difference between functional acceptance and design validation. This section explores the second part in more depth.
+
+## Study path
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]] | Choose a kind of test appropriate to the build and design question. |
+| [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]] | Convert an assumption into a question, prediction and decision. |
+| [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]] | Select the cheapest representative test of the riskiest assumption. |
+| [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting and Selecting Playtesters]] | Recruit useful participants, support access and understand sampling limits. |
+| [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] | Record behavior without coaching or treating interpretation as fact. |
+| [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] | Ask neutral questions and distinguish a player's experience from their proposed solution. |
+| [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]] | Develop competing explanations and design tests that distinguish them. |
+| [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry and Gameplay Analytics]] | Define, collect and interpret events with meaningful denominators. |
+| [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] | Compare counts, rates and uncertainty without overstating results. |
+| [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] | Compare alternatives fairly and manage confounds, order effects and test validity. |
+| [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] | Find barriers in the game's actual interactions and test with relevant players. |
+| [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|Prioritizing Design Changes]] | Decide what to fix, defer, investigate or leave alone. |
+| [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practicum]] | Run a small original research cycle using Relay Annex. |
+
+## How the work fits together
+
+The four workbooks support different points in development. Use [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|the Context Dump]] to capture assumptions and unknowns, [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] to choose what to prototype, [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to investigate a playable build and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to record what was learned. You don't need four separate meetings for every small design change.
+
+The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] and [[Game Design/Level and Encounter Design/Level and Encounter Design\|level and encounter design]] sections provide concrete material to test. Their practica are intentionally small enough to run a session without an engine. As you study, keep a question, an observation and a proposed next step for each design experiment. Don't turn every observation into a feature request.
+
+## Further reading
+
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

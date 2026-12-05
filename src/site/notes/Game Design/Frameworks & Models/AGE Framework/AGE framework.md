@@ -6,7 +6,7 @@
 
 A player can jump, dash and climb. Those are actions. Using them to navigate a room full of hazards is gameplay. The feeling of getting through a difficult room after several attempts is part of the player's experience.
 
-The important difference is that a list of actions doesn't tell us what players do with them. And knowing what they do doesn't automatically tell us how they'll feel about it. If you need to work out how an individual action behaves, start with [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions and interactions]].
+The important difference is that a list of actions doesn't tell us what players do with them. And knowing what they do doesn't automatically tell us how they'll feel about it. If you need to work out how an individual action behaves, start with [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions and interactions]]. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|interviews]] offer different evidence about actions, activities and experience.
 
 Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, *Towards the Definition of a Framework and Grammar for Game Analysis and Design*, explicitly connects the layers through rules and goals. It also uses his [[6-11 Framework]] to describe experience.
 

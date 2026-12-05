@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is a working guide to player research and persona development. The example profiles are fictional, not results from a real study.
 
-A persona is a fictional but evidence-informed representation of a group of people whose needs, goals or circumstances matter to your game. It's not a character from the game, and it isn't just a demographic description or a player archetype with a name attached.
+A persona is a fictional but evidence-informed representation of a group of people whose needs, goals or circumstances matter to your game. It's not a character from the game, and it isn't just a demographic description or a player archetype with a name attached. [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting players]] explains how to select participants based on relevant experience and needs.
 
 Personas help the team remember who it is designing for when making decisions. For example, "make the tutorial accessible" is a broad instruction. A profile of a player returning to the game after a two-week break with limited time to play gives the team a specific situation to consider. Use [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] when research challenges a feature the team already likes. A persona should inform the conversation, not settle it.
 

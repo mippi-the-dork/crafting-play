@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page combines research on agency in games with Crafting Play guidance for designing meaningful actions and choices.
 
-Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle.
+Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle. When a choice affects a story, [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] helps distinguish what the player controls from what the game promises will happen.
 
 Player agency concerns the player's ability to act with intent and make a meaningful difference within the game. It's broader than branching narrative. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] offers a way to trace actions into the activities and goals that make those actions meaningful. [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful decisions and trade-offs]] provides practical tests for whether alternatives matter. [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical paths and optional exploration]] considers how required progression and route choices affect what players can do.
 

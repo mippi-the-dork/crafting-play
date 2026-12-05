@@ -1,0 +1,52 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/diagnosing-symptoms-and-root-causes/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working approach to design diagnosis, not a formal guarantee of finding a single root cause.
+
+A tester dies at the same doorway four times. You could lower enemy damage. That may stop the deaths, but it might also remove the only interesting decision in the room. First find out what causes the failures.
+
+A symptom is the behavior or experience you notice. A cause is a condition or relationship that contributes to it. In games, several causes may interact. You don't always need to identify one ultimate root cause before making a useful improvement.
+
+## Work backwards from the moment
+
+| Observation | Possible explanation | Discriminating test |
+|---|---|---|
+| Player dies before reacting | Warning is unclear | Change the warning without altering damage |
+| Player reacts but still dies | Timing window is too short | Measure response and increase warning duration |
+| Player uses a valid defense but dies | Rule or collision doesn't work as intended | Reproduce the defense with a functional test |
+| Player avoids the doorway entirely | Route or objective isn't understood | Ask them to locate the goal and inspect sightlines |
+| Player reaches the doorway with no healing | Earlier encounters consume too many resources | Compare different starting resource states |
+
+Each explanation predicts different behavior. The purpose of the next test is to make those predictions more distinguishable.
+
+Use [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|system dependencies]] to trace which other rules can contribute to the symptom. Use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] if the problem only occurs in particular geometry.
+
+## Avoid the obvious fix trap
+
+If players miss a jump, increasing jump range might improve completion. But if the problem was that the landing looked unreachable, the change doesn't address the communication issue. It may also allow unintended shortcuts elsewhere.
+
+Try to reproduce the condition without changing the game. Inspect the input, state and feedback. Then change the smallest relevant part and observe whether the predicted behavior changes. A bigger change may be worth it when several elements are inseparable, but record what changed.
+
+## Triangulate evidence
+
+Triangulation means checking a question from different types of evidence. A player report, video recording and event log can support different parts of the explanation.
+
+Suppose the player says a gate ignored their input. The recording shows they pressed interact, and the event log reports a rejection due to insufficient energy. That supports the hypothesis that rejection feedback was unclear. It doesn't prove the cost itself was a good design. That's a separate question.
+
+When evidence conflicts, investigate why. The log might be missing an event or the recorded input might belong to a different action.
+
+## Consider whether the behavior is a problem
+
+An unexpected route may be a satisfying use of the rules. A difficult puzzle may ask for exactly the reasoning players are attempting. Judge the behavior against its intended purpose, avoid removing meaningful challenge, and consider whether the issue blocks access to that challenge.
+
+The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] provides questions about intent and consistency. The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] provides a structure for recording evidence, trade-offs and follow-up.
+
+## Exercise: five possible causes
+
+Pick one observed difficulty. List five possible contributing conditions without proposing solutions yet. For each, predict something you would see if it were true. Choose the cheapest test that would help distinguish at least two of them. Record a remaining alternative explanation even if the first change helps.
+
+## Further reading
+
+- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.

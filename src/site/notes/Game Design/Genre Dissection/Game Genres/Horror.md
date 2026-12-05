@@ -6,7 +6,7 @@
 
 **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
-Horror describes the experience a game is trying to create, not a single mechanical format. Fear, dread, disgust, anxiety and vulnerability can come from a shooter, an adventure, a survival game or even a management game. The threat might be physical, psychological or social. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] helps create changes in anticipation, pressure and opportunities for recovery.
+Horror describes the experience a game is trying to create, not a single mechanical format. Fear, dread, disgust, anxiety and vulnerability can come from a shooter, an adventure, a survival game or even a management game. The threat might be physical, psychological or social. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] helps create changes in anticipation, pressure and opportunities for recovery. [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative pacing]] distinguishes story tension from mechanical intensity, especially when a quiet moment can be more unsettling than an encounter.
 
 Decide what the player fears losing and what they can do about it. A threat that always kills immediately can become less frightening once the player understands the restart cost. A threat with readable but incomplete information lets players imagine consequences and make decisions under pressure. Use [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] to vary anticipation, exposure and recovery. Constant alarm can turn into background noise.
 

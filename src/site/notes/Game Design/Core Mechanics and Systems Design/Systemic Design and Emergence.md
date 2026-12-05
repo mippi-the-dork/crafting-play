@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working chapter about shared rules and the behavior that develops between them.
 
-Systemic design is about building rules that can work together across different situations. Rather than scripting every possible solution to a problem, you define interactions that the player can recognize, combine and test. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] applies those shared rules to specific spatial situations.
+Systemic design is about building rules that can work together across different situations. Rather than scripting every possible solution to a problem, you define interactions that the player can recognize, combine and test. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] applies those shared rules to specific spatial situations. [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic storytelling]] looks at how these interactions can produce stories that no one authored as a fixed sequence.
 
 Take an electrical hazard. You could script a special event where a single generator redirects power to a door. Or you could define a power source, conductors, receivers and a rule for how a connected circuit behaves. The second approach gives you a set of building blocks. It doesn't automatically make a better game. It gives you different possibilities and a different set of production problems.
 

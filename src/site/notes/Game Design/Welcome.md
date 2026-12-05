@@ -23,7 +23,7 @@ You don't need to learn every framework at once. Start with a game you know well
 
 For example, make a room with a locked door and a switch. What tells the player they can use the switch? How do they know it changed the door? What happens if they try the door first? A model helps explain why the interaction works or fails. The prototype helps you check your explanation.
 
-Once you have a small prototype, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]]. Its chapters build on those first six steps, and the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] gives you a small game you can play and tune without an engine. Next, [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] shows how to put those mechanics to work in a playable space.
+Once you have a small prototype, work through [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]]. Its chapters build on those first six steps, and the [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station practicum]] gives you a small game you can play and tune without an engine. Next, [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] shows how to put those mechanics to work in a playable space. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|Playtesting, Iteration and Evidence]] to test what you have built and decide what to change.
 
 ## Find the topic you need
 
@@ -34,14 +34,14 @@ If you're trying to solve a problem right now, start wherever it makes sense. Th
 | Understand game systems and player choices | [[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks & Models]], [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE]], [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] |
 | Work on game feel, controls or readability | [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|Intuitive Controls]], [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Action Feedback]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] |
 | Design spaces, encounters and pacing | [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]], [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|World Logic]], [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing]], [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Hybridization]] |
-| Design narrative, characters or meaningful choices | [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]], [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]], [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]] |
+| Design narrative, characters or meaningful choices | [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]], [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]], [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]], [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]] |
 | Understand why someone plays | [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]], [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player Motivations]], [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy]] |
 | Study competition, cooperation or strategic balance | [[Game Design/Theory/Game Theory\|Game Theory]], [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
 | Plan progression and incentives | [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]], [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]], [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating and Fair Play]] |
 | Scope a game or diagnose a build | [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Scoping Blueprint]], [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]], [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] |
 | Learn from another game or a finished project | [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]], [[Game Design/Theory/Analysis of Successful Game Designs\|Case Studies]] |
 
-The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] now has a dedicated study path. Narrative design, economy design and other disciplines have connections throughout the current material, with deeper coverage still being developed. These routes are starting points, not a full curriculum for each discipline.
+The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] now has a dedicated study path. [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and quest design]] also has a dedicated study path. Economy design and other disciplines have connections throughout the current material, with deeper coverage still being developed. These routes are starting points, not a full curriculum for each discipline.
 
 ## Table of Contents
 
@@ -52,6 +52,14 @@ The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level d
 ### Level & Encounter Design
 
 [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] is the study path for building playable spaces, from [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] and [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|blockouts]] to [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]]. The [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex practicum]] gives you a small original level to plan, prototype and test.
+
+### Playtesting, Iteration & Evidence
+
+[[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|Playtesting, Iteration and Evidence]] shows how to turn assumptions into questions, observe players and make evidence-informed changes. Start with [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|playtesting fundamentals]], [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] or the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Relay Annex practice study]].
+
+### Narrative & Quest Design
+
+[[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]] introduces playable stories, player roles, objectives, quest states, dialogue, branching and narrative production. Start with [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|narrative fundamentals]] or build [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], an original quest prototype.
 
 ### Frameworks & Models
 
@@ -112,7 +120,7 @@ Use these in the order that fits your project. If you're already in production, 
 
 ### Author Notes
 
-- [[Game Design/Author Notes\|Author Notes]] - About the author, the project, AI-assisted writing and tools for developers.
+- [[Game Design/Author Notes\|Author Notes]] - About the author, the project, and free tools for developers.
 
 ## How to use the handbook
 

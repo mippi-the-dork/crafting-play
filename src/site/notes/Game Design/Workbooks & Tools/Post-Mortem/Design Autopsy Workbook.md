@@ -8,7 +8,7 @@
 
 ### 1. Purpose & Mindset: The Forensic Approach
 
-Use this workbook after shipping a game, ending a prototype or studying another team's game. You don't need access to the original developers to learn from a title, but you do need to distinguish what you observed from what you inferred. When studying a level, [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] provides a useful vocabulary for separating observed behavior from interpretation.
+Use this workbook after shipping a game, ending a prototype or studying another team's game. You don't need access to the original developers to learn from a title, but you do need to distinguish what you observed from what you inferred. When studying a level, [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|level playtesting]] provides a useful vocabulary for separating observed behavior from interpretation. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] can help you assess what a project’s recorded results actually support. When examining narrative scope, [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|narrative production]] provides a way to examine content dependencies and shared tooling.
 
 'Combat was fun, but the pacing felt off' is a useful starting point. It isn't a diagnosis. Work from specific observations, identify competing explanations and use the available evidence to decide what to test or carry forward.
 

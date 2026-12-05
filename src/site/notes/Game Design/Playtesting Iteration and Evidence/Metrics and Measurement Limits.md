@@ -1,0 +1,52 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/metrics-and-measurement-limits/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to interpreting quantitative evidence. Examples are invented and not industry benchmarks.
+
+Numbers are useful when they describe something you care about. They become dangerous when you start treating the number as the experience.
+
+A high completion rate might mean a tutorial teaches the game well. It might also mean that the tutorial automatically completes itself. Before celebrating the number, ask what was required of the player.
+
+## Define what you're measuring
+
+A metric is a defined measurement, not a judgment by itself. Include the population or sample, unit, denominator, observation window and rules for handling missing or repeated observations.
+
+| Metric | Definition in a particular test |
+|---|---|
+| Independent completion | Eligible first-time sessions ending in success without moderator help, divided by eligible first-time sessions |
+| Assisted completion | Sessions ending in success after a specified intervention, divided by eligible sessions |
+| Time to completion | Elapsed time from defined start to success, among sessions that complete |
+| Rejection frequency | Invalid requests per opportunity or per session, with the unit made explicit |
+| Route comprehension | Participants who accurately describe both costs and the exit condition, divided by those assessed |
+
+Don't silently remove people who didn't complete the task when reporting completion. For completion time, explain that the values exclude failures and may therefore represent a different mix of players between versions. Missing observations need their own accounting.
+
+## Read distributions, not just averages
+
+Five players finish a task in 20, 22, 24, 26 and 108 seconds. The mean is 40 seconds. The median, the middle value when sorted, is 24 seconds. The range is 20 to 108.
+
+All three are correct. The mean is affected by the long session. The median describes a typical observed middle but hides the exceptional difficulty. Look at individual values or distributions when a few severe issues matter.
+
+## Small samples and uncertainty
+
+Suppose three of six participants complete a task in one version and five of six complete it in another. The observed rates are 50% and about 83%. That's an increase of roughly 33 percentage points in this sample, not proof that the population completion rate increased by that amount.
+
+Even in a hypothetical independent random sample, the uncertainty for a proportion based on six observations is large. A 95% Wilson interval for 5 successes in 6 trials is roughly 44% to 97%. This is an interval calculated by a procedure designed to cover the true proportion in about 95% of repeated samples under its assumptions. It isn't a 95% probability claim about the particular fixed population value. It also cannot repair biased recruitment, missing data or dependence among observations.
+
+For exploratory sessions, report actual counts and context. If an important decision needs reliable quantitative inference, plan the sample and statistical method before collecting results with a qualified researcher.
+
+## A metric is not the target experience
+
+A change that increases time spent in a level may improve exploration or make wayfinding worse. Lowering difficulty may improve completion while removing a satisfying challenge. Increased retention isn't evidence of improved well-being, and pressure to return can harm the player experience.
+
+Select measures that relate to the design intent and monitor trade-offs. The [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] page focuses on emotional objectives. [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry]] explains how to collect the underlying events.
+
+## Exercise: compare two summaries
+
+Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the practicum]]. Report independent completion counts, assisted completion and route comprehension separately. Write one statement supported by those data and one stronger statement that is not. Then identify what additional information would make the stronger statement testable.
+
+## Further reading
+
+- NIST/SEMATECH, *e-Handbook of Statistical Methods*, confidence intervals for proportions and exploratory data analysis.
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).

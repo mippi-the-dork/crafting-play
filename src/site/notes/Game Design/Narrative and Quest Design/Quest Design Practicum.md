@@ -1,0 +1,102 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/quest-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original practice project. Build this quest on paper or with simple prototype tools before adding production assets.
+
+## Last Transmission
+
+You're a technician at a remote communications station. The station is losing power. One usable power cell remains, enough for one transmission. You can warn a nearby settlement about the outage or send the fault report to a repair crew.
+
+The station has a maintenance manifest and an engineer who can explain the situation. Neither is required to use the radio. Your decision is about who receives the message, not whether you can discover a hidden correct answer.
+
+There is no running timer in this exercise. The limited cell creates the constraint. The distant outcome isn't simulated.
+
+## Build the state
+
+| Field | Starting value | Allowed values |
+|---|---|---|
+| Quest state | Offered | Offered, Active, Resolved, Abandoned |
+| Cells | 1 | 0, 1 |
+| Evidence inspected | False | False, True |
+| Engineer consulted | False | False, True |
+| Recipient | None | None, Settlement, Repair Crew |
+
+The flags represent information the player has received. They don't change which recipient is available. Only one of the two recipients can receive a transmission in this quest.
+
+## Action contract
+
+| Action | Condition | Effect |
+|---|---|---|
+| Accept | Offered | Move to Active. |
+| Decline | Offered | Remain Offered, no change. |
+| Inspect manifest | Active, evidence flag False | Set evidence flag True. Show manifest fact. |
+| Consult engineer | Active, engineer flag False | Set engineer flag True. Show engineer's explanation. |
+| Send to settlement | Active, one cell | Consume cell, store Settlement, move to Resolved. |
+| Send to crew | Active, one cell | Consume cell, store Repair Crew, move to Resolved. |
+| Abandon | Active | Move to Abandoned, retain cell and flags. |
+
+Any invalid action is rejected without changing state. Repeated optional interactions may display the already-known fact without recording it again. Resolved and Abandoned are terminal states, which means progression actions are no longer available. A new exercise starts from the initial state.
+
+## Present the information
+
+| Moment | Suggested content |
+|---|---|
+| Offer | "The station's losing power. We have one cell left, enough for one transmission." |
+| Active objective | Choose who receives the final transmission. |
+| Radio option 1 | Warn the settlement. |
+| Radio option 2 | Send the fault report to the repair crew. |
+| Manifest fact | The settlement has only one backup generator. |
+| Engineer fact | The crew can use the report to plan a repair, but their arrival isn't guaranteed. |
+| Settlement resolution | "The settlement received the warning." |
+| Crew resolution | "The crew received the fault report." |
+| Abandon | "No message sent." |
+
+When the player reaches a terminal state, the prototype can also show optional context acknowledgments. If the evidence flag is True, record that the player read about the backup generator. If the engineer flag is True, record that the engineer explained the value and limits of the fault report. Don't disclose either fact if its flag is False. Keep those lines separate from the recipient confirmation.
+
+## Check the combinations
+
+Optional interactions can occur in either order. Four Active flag combinations exist. Each combination can lead to either recipient or abandonment.
+
+| Flags | Settlement | Repair Crew | Abandoned |
+|---|---|---|---|
+| Neither | S00 | C00 | A00 |
+| Manifest only | S10 | C10 | A10 |
+| Engineer only | S01 | C01 | A01 |
+| Both | S11 | C11 | A11 |
+
+Count one Offered state, four Active states, eight Resolved states and four Abandoned states. That's 17 distinct reachable states in this model, not 17 different story scenes. Different action sequences can reach the same state.
+
+## Acceptance tests
+
+| Test | Sequence | Expected |
+|---|---|---|
+| T01 | Decline, accept | Active, one cell, no flags. |
+| T02 | Accept, send settlement | S00, zero cells, no optional acknowledgments. |
+| T03 | Accept, manifest, send crew | C10, zero cells, manifest acknowledgment only. |
+| T04 | Accept, engineer, send settlement | S01, zero cells, engineer acknowledgment only. |
+| T05 | Accept, engineer, manifest, send crew | C11, zero cells, both acknowledgments. |
+| T06 | Accept, manifest, engineer, send crew | Same state and feedback as T05. |
+| T07 | Accept, abandon, send settlement | A00, one cell, no transmission. |
+| T08 | Accept, send crew, send settlement | C00, zero cells, no second transmission. |
+| T09 | Accept, manifest, manifest | Active, one cell, evidence recorded once. |
+| T10 | Send crew before acceptance | Offered, one cell, no recipient. |
+| T11 | Accept, both optional actions, abandon | A11, one cell, both flags retained, no message. |
+| T12 | Accept, consult engineer, save and load, send settlement | S01, zero cells, engineer acknowledgment only. |
+| T13 | Load a saved resolved quest, attempt another send | Original recipient and zero cells unchanged. |
+
+Complete the remaining matrix combinations yourself. Check that an invalid recipient and a repeated accept are rejected. If you implement save and load, save each reachable state and verify that the restored state has the same valid actions and feedback.
+
+## Test the experience
+
+Ask a participant to play without an explanation beyond the offer. Observe whether they understand the resource limit, discover the optional information and recognize that the radio choices are mutually exclusive. Afterward, ask why they chose the recipient and what they believe happened.
+
+If they think the repair crew has already fixed the station, the feedback is communicating more than the state supports. If they look for a way to charge the cell, check whether the presentation implies that refilling is an option.
+
+Change one part of the presentation, then test it again. Use [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]] as guides for recording the observations. For the implementation specification, compare [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state]].
+
+## Extend the prototype
+
+Choose one extension after the base version works. Add an explicit confirmation step, a new recipient with different information needs, or an actual time constraint. Update the transition model and tests before writing new content.
+
+A third recipient changes the consequence matrix. A timer changes when actions are valid. A confirmation step may change the interaction without changing the durable quest state. Treat each as a different design problem.

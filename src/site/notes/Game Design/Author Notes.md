@@ -2,81 +2,72 @@
 {"dg-publish":true,"permalink":"/game-design/author-notes/","dg-note-properties":{}}
 ---
 
-### **A Note on AI & Formatting**
+## Why I Started Crafting Play
 
-Crafting Play is a large undertaking, and I use AI to help with formatting, drafting, research organization and editing. This makes it easier for me to keep the project moving as a single author. I still need to review the material for accuracy, context and whether it reflects the design knowledge I want to share. Some pages are more developed than others, and I'm continuing to revise them as the handbook grows.
+I started Crafting Play in 2021, toward the tail end of COVID. I've spent more than 25 years working in game development, and a big part of that time has been spent helping other developers learn the craft, solve design problems and make better games.
 
+I wanted a place where I could share that knowledge outside of a particular studio or project. Game design is a broad discipline. You can learn a lot from books, talks and courses, but there's also a lot you pick up by building things, watching people play them and figuring out why they didn't work the way you expected.
 
-### **Project Status & Roadmap**
+Crafting Play is my attempt to bring some of that knowledge together in a way that someone new to the industry can actually use. It's also a reference for experienced developers who need to work through a specific design problem.
 
-_Crafting Play_ is a living document that I started in 2022. In its current scope, it is projected to take a few years to reach its full ~1,100-page completion (unless the scope expands, which I hope it won't!).
+## A Living Document
 
-I aim to publish new content regularly, often multiple pages a day. Rather than writing strictly from start to finish, I tend to hop around the handbook wherever my interest is piqued on a given day.
+This isn't a finished book, and I don't expect it to stay the same. Some pages are detailed guides, while others are introductions to subjects I intend to expand over time. I'll continue to update existing material and publish new content regularly.
 
-If there is a specific topic or framework you are eager to see fleshed out sooner, reach out to me directly on the **Unreal Source Discord**. Let me know what you need, and I will gladly move it up my priority list.
+You don't need to read the whole thing in order. Follow the links between topics, explore the frameworks that interest you, and try things out in your own prototypes. The point is to learn how to think through design problems, not memorize a set of rules.
+
+If there's something you'd like me to cover, a mistake you've spotted or a different perspective you think is worth exploring, reach out. I'd love to hear about it.
+
+## About Me
+
+Most of my career has involved game design, development, technical problem-solving and leading teams. I also spend a lot of time helping developers through Unreal Source.
+
+For more about my work, projects and tools, visit [my personal website](https://mippi-the-dork.github.io/).
 
 - **Discord Username:** `mippithedork`
-    
 - **Display Name:** ミピ
-    
 - **Community:** [Unreal Source Discord](https://discord.gg/unrealsource)
-    
 - **LinkedIn:** [Mippi The Dork](https://www.linkedin.com/in/mippithedork)
-    
-- Github: [mippi-the-dork (mippithedork)](https://github.com/mippi-the-dork)
+- **GitHub:** [mippi-the-dork](https://github.com/mippi-the-dork)
 
-### **Resume 2026**
+## Unreal Engine Plugins and Tools
 
-For context on my 20+ years of experience across game design, studio direction, systems architecture, and live-entertainment real-time tech, you can check out the three versions of my resume below:
+I make tools for Unreal Engine to solve problems I run into during development, particularly the small things that slow down designers and other developers working in the editor. I share them on GitHub, and some are also available through Fab.
 
-- **[1-Page Executive Summary](https://docs.google.com/document/d/1VoYU8fTloOpUbW_P8mwk3JpFLm9dfbxwkrNeXt7KGpI/edit?usp=sharing):** A tight, high-impact one-pager highlighting core competencies, key AAA studios, and primary technical leadership achievements.
-    
-- **[Standard Professional Resume](https://docs.google.com/document/d/1oVgAJUeEF941NNbGgxRFeCruZvCl1257gEkQUj8cdNc/edit?usp=sharing):** A detailed, traditional bulleted breakdown covering every project, system architecture, and operational lead role across my career.
-    
-- **[Narrative Career Retrospective](https://docs.google.com/document/d/1ruukkPF-2elZ6Bz93nV7lcHIayzNikTjs2UOe8TYmag/edit?usp=sharing):** A human, story-driven long-form document detailing what I remember most from every job, the challenges faced, and why I love what I do.
+Check the individual repositories for engine compatibility, installation instructions and licensing. I can't guarantee support for every project, but if something helps you, or you run into an issue, I'd love to know.
 
+### Released Plugins
 
-### **A Note Regarding Portfolios**
+| Plugin | What it does | GitHub | Fab |
+|---|---|---|---|
+| **Hue** | Customize the appearance of Blueprint nodes. | [GitHub](https://github.com/mippi-the-dork/Hue) | Not listed |
+| **Prune** | Save and apply Details panel presets. | [GitHub](https://github.com/mippi-the-dork/Prune) | Not listed |
+| **Latch** | Lock actor hierarchies in the World Outliner. | [GitHub](https://github.com/mippi-the-dork/Latch) | [Fab](https://www.fab.com/listings/280bc637-782a-45a3-a949-9423e745bf34) |
+| **Digit** | More control over numeric value scrubbing. | [GitHub](https://github.com/mippi-the-dork/Digit) | Not listed |
+| **Lux** | Add an adjustable headlamp to the editor viewport. | [GitHub](https://github.com/mippi-the-dork/Lux) | [Fab](https://www.fab.com/listings/1e650e52-7265-44db-a8a5-65b8343df176) |
+| **Focus** | Manage visibility, solo, selection locking and edit protection from the Outliner. | [GitHub](https://github.com/mippi-the-dork/Focus) | [Fab](https://www.fab.com/listings/d60d5b75-0adc-41fb-b177-dc90dcd5948d) |
+| **Surface** | Access component properties from an actor’s Details panel. | [GitHub](https://github.com/mippi-the-dork/Surface) | [Fab](https://www.fab.com/listings/227598e2-fe87-460a-a572-3791ce9bfb08) |
+| **Origin** | Adjust assembly pivots and work with actor hierarchies. | [GitHub](https://github.com/mippi-the-dork/Origin) | [Fab](https://www.fab.com/listings/d3d0fb3a-bbe1-493e-840a-a533a6f16466) |
+| **Stem** | Add hierarchy guides and path highlighting to the World Outliner. | [GitHub](https://github.com/mippi-the-dork/Stem) | [Fab](https://www.fab.com/listings/ed18af37-20f9-4523-94d5-d795091c1185) |
+| **Chroma** | Organize actors and folders visually with named colors. | [GitHub](https://github.com/mippi-the-dork/Chroma) | [Fab](https://www.fab.com/listings/37e1c2d1-f16e-4e44-befb-55e0451f412f) |
+| **Link** | Synchronize editor viewports. | [GitHub](https://github.com/mippi-the-dork/Link) | [Fab](https://www.fab.com/listings/ca9e33a3-4d43-4f6d-8deb-ef113e629cb1) |
+| **Index** | Set persistent manual ordering in the World Outliner. | [GitHub](https://github.com/mippi-the-dork/Index) | [Fab](https://www.fab.com/listings/9d36184a-d4dc-4049-850f-8ce28b74a560) |
+| **Sweep** | Clean up Blueprint variable Get nodes. | [GitHub](https://github.com/mippi-the-dork/Sweep) | [Fab](https://www.fab.com/listings/49c1d420-458d-4e4f-8ede-b994f561e459) |
+| **Portal** | Use named reroutes in Blueprints. | [GitHub](https://github.com/mippi-the-dork/Portal) | Not listed |
+| **Central** | Access statistics nodes in Blueprints. | [GitHub](https://github.com/mippi-the-dork/Central) | Not listed |
 
-If you’re looking for a traditional, polished online portfolio site, you won’t find one here, and there’s a very practical reason for that! For the past 20-plus years, I’ve been so deeply in the trenches doing the actual work, architecting systems, and directing studio teams that maintaining a static portfolio site always took a backseat to shipping projects.
+### Public Work in Progress
 
-Historically, almost every step of my career has been driven entirely by word-of-mouth. Former colleagues, team members I’ve mentored, and industry peers reaching out with new opportunities to say, _"Hey, we've got a complex problem, come help us solve it."_
+These projects are still being developed. Their features may change, and they may not be ready for production use.
 
-With the recent massive industry-wide layoffs, actively navigating the broader market is a relatively new space for me. While inbound opportunities still come my way regularly, I’m taking the time to be very intentional about finding the _right_ next move: a position where I can make the highest possible impact, support a great team, and do work that is genuinely fulfilling.
-
-In lieu of a traditional portfolio, my work lives in the shipped titles, the live performance systems built for millions of fans, the 125k-member Unreal Engine community I help lead, the 350+ pages of design frameworks written here on _Crafting Play_ so far, and the recommendations of the people I’ve built games alongside over two decades.
-
-
-### Free Unreal Engine Content and Plugins
-
-Here are some random tools, plugins, widgets, and other assets that I give away for free. Use them however you want, MIT license. It'd be cool if you reached out and let me know if anything was particularly useful, issues you've run into, or ways you'd like to see these things improve. 
-
-I can't guarantee support, which is why they are free. 
-
-- **Lux** - An Unreal Engine 5.8 Editor plugin that adds a toggleable headlamp to the editor viewport, making dark levels easier to navigate and inspect. Adjust intensity, radius, and color directly from the viewport toolbar, with settings retained between levels.
-  
-	- https://github.com/mippi-the-dork/Lux
-
-- **Surface** - An Unreal Engine 5.8 Editor plugin that brings component properties directly into an Actor’s Details panel, with component filters, grouped favorites, and quick Actor/component selection.
-  
-	- https://github.com/mippi-the-dork/Surface
-
-- **Focus** - An Unreal Engine editor plugin that adds visibility, Solo, selection locking, and edit protection to the World Outliner, with settings saved across editor sessions.
-  
-	- https://github.com/mippi-the-dork/Focus
-
-- **Origin** - An Unreal Engine 5.8 plugin that adds adjustable assembly pivots and one-click hierarchy selection for Unreal Engine. Reposition pivots without moving child actors.
-  
-	- https://github.com/mippi-the-dork/Origin
-
-- **Chroma** - An Unreal Engine 5.8 plugin that adds color organization for Unreal Engine: named actor and folder colors, Outliner icon tinting, matching selection, colored outlines, and viewport visualization.
-  
-	- https://github.com/mippi-the-dork/Chroma
-
-- **Stem** - An Unreal Engine 5.8 plugin that adds hierarchy guides for Unreal Engine's World Outliner, with selected and hovered path highlighting and adjustable line brightness and thickness.
-  
-	- https://github.com/mippi-the-dork/Stem
-
- - **Index** - An Unreal Engine 5.8 plugin that adds persistent manual hierarchy ordering in the standard World Outliner, allowing you to customize the order of actors and folders. 
-   
-	 - https://github.com/mippi-the-dork/Index
+| Plugin | What it does | Project |
+|---|---|---|
+| **Omni** | Tools for working with advanced navigation links. | [GitHub](https://github.com/mippi-the-dork/Omni) |
+| **Metric** | Viewport tools for spatial measurement and validation. | [GitHub](https://github.com/mippi-the-dork/Metric) |
+| **Orbit** | Gravity field tools. | [GitHub](https://github.com/mippi-the-dork/Orbit) |
+| **Probe** | Editor tools for automating quality assurance. | [GitHub](https://github.com/mippi-the-dork/Probe) |
+| **Strand** | Spline editing tools. | [GitHub](https://github.com/mippi-the-dork/Strand) |
+| **Aid** | Spatial notes and connections between actors. | [GitHub](https://github.com/mippi-the-dork/Aid) |
+| **Glint** | Lens flare tools. | [GitHub](https://github.com/mippi-the-dork/Glint) |
+| **Barrage** | Tools for bullet-hell projectiles. | [GitHub](https://github.com/mippi-the-dork/Barrage) |
+| **Prism** | Procedural texture tools. | [GitHub](https://github.com/mippi-the-dork/Prism) |

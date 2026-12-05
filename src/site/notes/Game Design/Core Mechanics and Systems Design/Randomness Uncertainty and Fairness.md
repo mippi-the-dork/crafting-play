@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on uncertainty, probability and player perception.
 
-Randomness is one way to create uncertainty. It isn't the only one. A player can be uncertain about an opponent's intentions, an unexplored room, their own execution or the consequences of a story decision even if the game itself uses no random numbers.
+Randomness is one way to create uncertainty. It isn't the only one. A player can be uncertain about an opponent's intentions, an unexplored room, their own execution or the consequences of a story decision even if the game itself uses no random numbers. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] helps interpret observed outcomes without confusing small samples with the underlying distribution.
 
 The designer's job is to decide which uncertainty serves the experience and which just makes it harder to understand what's going on.
 

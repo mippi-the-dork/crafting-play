@@ -1,0 +1,42 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-and-quest-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This section introduces the craft of making narrative playable. More specialized work on cinematic design, worldbuilding, procedural missions and long-form interactive stories is planned.
+
+A character tells the player that the town is running out of power. The player spends the next hour collecting decorative items and shooting enemies that will respawn anyway. The story says there's an emergency. The game doesn't give the player a reason to act like there is one.
+
+Narrative design is where those two parts meet. It isn't just deciding what happens in the story. It's deciding what the player can do about it, what information they receive, how the world responds and how the narrative survives the things they'll actually do.
+
+## Study path
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|Narrative Design Fundamentals]] | Connect story, rules, space and the player's activity. |
+| [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player Identity and Role]] | Establish who the player is, what they can express and what the game expects of them. |
+| [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative Agency and Meaningful Choices]] | Design consequential decisions without promising unlimited freedom. |
+| [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|Character Goals and Motivations]] | Make character behavior understandable and playable. |
+| [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest and Mission Design]] | Turn a situation into an objective, actions and consequences. |
+| [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] | Model progression, optional states and recovery. |
+| [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]] | Give players enough information to act and adapt. |
+| [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and Reactive Narratives]] | Structure alternatives and responses within production scope. |
+| [[Game Design/Narrative and Quest Design/Dialogue Design\|Dialogue Design]] | Design conversation as an interaction, not a transcript. |
+| [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative Pacing]] | Arrange revelations, choices and moments of reflection. |
+| [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]] | Use world state and rules to support player-created stories. |
+| [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|Narrative Design Documentation]] | Communicate intent, state, content and dependencies. |
+| [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|Narrative Implementation and Production]] | Coordinate story, scripting, localization, art, audio and QA. |
+| [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative Playtesting]] | Investigate comprehension, agency, character and emotional response. |
+| [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Quest Design Practicum]] | Build and test an original state-driven quest. |
+
+## How to use this section
+
+Start with [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|the fundamentals]] if you're learning the discipline. If you're already implementing a quest, [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication\|objective communication]] are more immediate starting points. If players understand the objective but don't care about it, investigate [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|character motivations]] and [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] before adding more dialogue.
+
+This section builds on the [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]], and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting]] foundations. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] offers ways to think about emotional relationships. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] help you connect intent, reliable rules and communication. Use those models as tools rather than requirements for every story.
+
+## Further reading
+
+- Steve Ince, *Writing for Video Games* (2006).
+- Janet H. Murray, *Hamlet on the Holodeck* (1997).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004).
+- Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.

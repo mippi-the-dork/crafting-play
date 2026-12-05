@@ -1,0 +1,52 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/objective-design-and-communication/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** A working guide to communicating goals without removing the player's problem to solve.
+
+"Investigate the station" might sound atmospheric, but if the player doesn't know what they're trying to discover, they'll spend their time guessing what the designer wants.
+
+An objective tells the player what they're trying to achieve. It doesn't always need to tell them exactly how to achieve it.
+
+## Goal, task and condition
+
+| Piece | Example |
+|---|---|
+| Goal | Get an urgent message out before power fails. |
+| Task | Contact either the settlement or the repair crew. |
+| Completion condition | A valid transmission succeeds and consumes the cell. |
+| Constraint | Only one transmission is available. |
+| Optional information | Inspect the manifest and consult the engineer. |
+
+The stated task should reflect the actual completion condition. If either recipient resolves the quest, don't word the objective as "Warn the settlement" unless the game is intentionally presenting a character's request rather than the player's available goals.
+
+## Give information when it matters
+
+At the point of commitment, the player should recognize the cost, available options and relevant consequences. A warning that arrives after consuming a unique item isn't useful for deciding whether to spend it.
+
+That doesn't require revealing every outcome. A mystery can withhold the answer while giving the player enough information to investigate. A surprise can be meaningful when the underlying rules remain understandable. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|uncertainty]].
+
+## Track progress accurately
+
+An objective display, journal, character response, environmental cue or map marker can communicate progression. Choose channels that fit the game and support accessibility.
+
+If the objective changes, record the new goal and remove obsolete instructions. Consider the player who returns after a week. They need to understand what has happened and what remains without relying on a line of dialogue they heard once.
+
+| Situation | Useful response |
+|---|---|
+| Task unavailable | Explain the relevant unmet condition. |
+| Optional clue discovered | Record what was found without implying it's mandatory. |
+| Objective achieved | Acknowledge the result and update the active goal. |
+| Quest abandoned | Remove active instructions and communicate consequences. |
+| Player returns | Provide a reliable record of the current objective. |
+
+## Exercise
+
+Write three versions of the same objective: a broad goal, a precise actionable task and a hint. Give each to a different player with the same prototype. Observe how they interpret the task, and decide how much information the game should offer by default or on request.
+
+See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for spatial cues and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] for checking different information channels.
+
+## Further reading
+
+- Steve Ince, *Writing for Video Games* (2006).
+- Don Norman, *The Design of Everyday Things*, revised edition (2013).

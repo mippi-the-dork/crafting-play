@@ -1,0 +1,45 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-design-fundamentals/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to narrative design as a playable discipline.
+
+Games can tell stories with dialogue, but dialogue isn't the whole job. The player who breaks into a shelter, uses the last battery to power its radio and sends a message has participated in a story even if no character speaks.
+
+Narrative design shapes how story information, character actions, game rules and player decisions work together. Writing develops the language, characters and story material. Quest design arranges playable tasks and their consequences. There's plenty of overlap between those roles, especially on small teams.
+
+## Separate the parts
+
+| Part | Example |
+|---|---|
+| Situation | A storm disrupts the station's communications. |
+| Character goal | The technician wants to warn people before the next outage. |
+| Player activity | Find the transmitter, inspect evidence and choose a recipient. |
+| Rules | One transmission is available before the power runs out. |
+| Presentation | A battery gauge, radio chatter and a response from the recipient. |
+| Consequence | The world acknowledges the chosen message and changes accordingly. |
+
+The situation can be authored. The resulting experience depends on what players do and what the game recognizes. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Game state]] is part of narrative design because it determines which responses make sense.
+
+## Story versus delivery
+
+A story can unfold in a fixed sequence while gameplay allows flexible approaches. A conversation can branch while the broader story remains unchanged. A simulation can produce incidents the team didn't script individually. None is automatically better.
+
+A linear story benefits from reliable timing and a controlled sequence of information. Branches can support different outcomes but require more content and testing. Systemic stories can offer surprising experiences but need shared rules that produce recognizable consequences.
+
+Henry Jenkins's essay *Game Design as Narrative Architecture* (2004) discusses how spaces can support stories. The player may learn from the arrangement of objects or from an event they cause. See [[Game Design/Level and Encounter Design/Environmental Storytelling\|environmental storytelling]].
+
+## Work with the game you are making
+
+If the game rewards exploration, a story that constantly demands speed may create a conflict. If it's meant to be a tense escape, a long optional conversation may undermine that urgency. Not every discrepancy needs removal. Sometimes the tension between a character's goals and the player's freedom is intentional. Decide what the game communicates about it.
+
+A story beat should have a job. It might establish stakes, explain a rule, change a relationship, reveal a new goal or give a player time to process an outcome. If it has no effect on understanding or experience, consider delivering it elsewhere.
+
+## Exercise: tell a story through rules
+
+Design a situation where a character has to give up one thing to get another. Write a short playable sequence using three actions and one consequential state change. Remove all dialogue, then ask whether someone can still understand what happened. Add only the information they need to understand the situation.
+
+## Further reading
+
+- Steve Ince, *Writing for Video Games* (2006).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004).

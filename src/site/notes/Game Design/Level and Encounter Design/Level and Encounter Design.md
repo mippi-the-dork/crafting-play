@@ -4,9 +4,9 @@
 
 > **Status: In Development.** This section introduces the practical work of level and encounter design. More specialized coverage of individual genres, multiplayer maps, procedural spaces and production workflows is planned.
 
-A mechanic doesn't exist in a vacuum. A jump that feels great in a test room may be frustrating in a narrow corridor. A slow weapon that works in an open arena may become useless in a maze of tight corners. Changing the space can change the game without touching a single weapon or movement parameter.
+A mechanic doesn't exist in a vacuum. A jump that feels great in a test room may be frustrating in a narrow corridor. A slow weapon that works in an open arena may become useless in a maze of tight corners. Changing the space can change the game without touching a single weapon or movement parameter. The [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative and quest design section]] expands on the relationship between playable space, story delivery and mission progression.
 
-That's the job of level design. You're arranging the world so that players can use the game's rules, communicate their intentions through play, face appropriate challenges and experience the things the game is supposed to deliver.
+That's the job of level design. You're arranging the world so that players can use the game's rules, communicate their intentions through play, face appropriate challenges and experience the things the game is supposed to deliver. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting section]] helps you test whether those situations are doing their job.
 
 ## What you're designing
 

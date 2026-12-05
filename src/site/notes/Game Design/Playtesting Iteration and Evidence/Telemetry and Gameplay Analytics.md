@@ -1,0 +1,64 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/telemetry-and-gameplay-analytics/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on designing useful gameplay event records and interpreting them in context.
+
+Telemetry is data recorded by the game about what happens during play. Analytics is the process of examining that data to answer a question. A dashboard showing ten million events doesn't tell you anything useful unless you know what those events mean, when they're recorded and which players they represent.
+
+Start with the design question, then ask what information you need.
+
+## Design an event contract
+
+Suppose you're investigating players who try to leave Relay Annex before activating the relay. Record actions and relevant state transitions rather than logging everything.
+
+| Event | When to record it | Useful properties |
+|---|---|---|
+| SessionStarted | A new play session starts | Session ID, build, variant, starting state |
+| RouteChosen | Player commits to an approach | Route ID, time and energy before commitment |
+| TravelRejected | A movement request fails | Origin, destination, reason, remaining resources |
+| RelayActivated | Activation succeeds | Time and energy remaining |
+| ExitAttempted | Player requests exit | Relay state, outcome and rejection reason if relevant |
+| SessionEnded | Session concludes if detectable | End reason, result, final state |
+
+This is an example contract, not an engine-specific API. Agree on what constitutes a session and a committed choice. Record event IDs if duplicates are possible, a sequence number if ordering matters and a timestamp with defined units. Keep identifiers consistent across builds or document schema changes.
+
+A failed request and a successful transition aren't the same event. Don't count one as the other.
+
+## Follow the denominator
+
+Suppose 100 eligible first-time sessions start, 80 reach the junction, 60 activate the relay and 42 finish. The overall completion rate is 42 out of 100, or 42%. Among sessions that activated the relay, 42 out of 60 finished, or 70%.
+
+A session funnel describes the ordered stages of progression. Here the counts refer to unique sessions reaching each stage in the defined order. If events can repeat, decide whether to count first occurrences or attempts. If there are alternate paths, ensure the funnel doesn't silently exclude them.
+
+Neither of those completion rates explains why the other sessions ended. A player may quit voluntarily, lose all resources, disconnect or hit a defect. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+## Verify the data before trusting the dashboard
+
+Run a known route and compare the events against the game's visible state. Test rejection, replay, checkpoint load, application interruption, duplicated delivery and missing data. An app that closes unexpectedly may never send SessionEnded.
+
+The absence of a completion event is not proof that a player deliberately abandoned the game. Account for incomplete observation windows and recording failures.
+
+| Symptom | Possible data problem |
+|---|---|
+| More players complete than start | Duplicate events or inconsistent filters |
+| Every session has the same duration | Default timestamp or unit error |
+| A route has no failures | Rejections aren't instrumented |
+| A release appears to increase completion | Events were redefined between builds |
+
+Coordinate implementation with engineering and analytics. Design should establish which questions the events need to answer, not invent a storage system without the people who maintain it.
+
+## Don't collect everything by default
+
+Collect only data needed for a specified purpose. Avoid unnecessary personal information, raw chat, device identifiers or precise location. Follow the team's consent, privacy, security and retention practices. Aggregate results where possible. Don't assume an internal identifier is anonymous.
+
+Analytics can identify patterns to investigate. It should be paired with [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observations]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player accounts]] when you need to understand how a design produced them.
+
+## Exercise: instrument a paper game
+
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
+
+## Further reading
+
+- Anders Drachen and Shawn Connor, *Game Analytics for Games User Research* (2018), in *Games User Research*.
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).

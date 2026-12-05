@@ -1,0 +1,114 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
+
+This exercise takes the paper version of [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] and gives you a concrete research question. You don't need an engine, a research lab or a large audience to practice the process. You do need a consistent procedure and an honest account of what the evidence can tell you.
+
+## The design question
+
+Players must choose between the exposed yard and the protected hall. Both paths can reach the relay and exit. The yard saves one time unit on the direct route but costs two more energy units than the hall. The hall also connects to the optional store.
+
+We want to know whether presenting the route costs at the junction helps first-time players understand the trade-off and the requirement to activate the relay before exiting.
+
+The hypothesis is that a concise decision-point cue improves comprehension without changing the game rules. Independent completion is a secondary measure, not proof of a better experience.
+
+## Prepare two versions
+
+Use the exact paper rules from Relay Annex. Start at Entry with 10 time, 5 energy, an inactive relay and no salvage. Both versions use the same layout, costs, legal actions, win condition and publicly available rules.
+
+| Version | Material |
+|---|---|
+| A | Original map, full travel cost table and rules |
+| B | The same map and rules, with the route comparison below available at the junction before choosing a route |
+
+Copy this cue onto a separate card for version B. It shows the cost from the junction to the relay, not the full cost to exit.
+
+| Route from junction to relay | Time | Energy |
+|---|---:|---:|
+| Yard | 3 | 3 |
+| Hall | 4 | 1 |
+
+The hall connects to the optional store. Activate the relay before exiting. Activation costs 1 time. Exiting costs 1 time and 1 energy.
+
+Do not change the graph, costs or state transitions. For version A, don't hide information already present in the original rules. You're testing a difference in presentation, not whether one group can succeed without the necessary rules.
+
+## Run a session
+
+Recruit consenting first-time players. You can run a few exploratory sessions if that's all you have access to. Don't treat them as a representative sample. If comparing the versions with separate fresh participants, decide assignment in advance without matching a version to your preferred player. See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|recruitment]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
+
+1. Introduce the session, the voluntary nature of participation and how you will use the notes. Ask permission before recording anything.
+2. Provide the same task in both versions. "Restore the relay and get out. You can recover salvage if you want."
+3. At the first arrival at the junction, give version B its comparison card. Give no extra instruction to version A.
+4. Ask both groups the same neutral questions before the first route choice. "What options do you see? What do you expect each to cost? What needs to happen before you can exit?" Record answers without correcting them.
+5. Let the player continue. Record choices, resource state and invalid actions. If they ask for help, offer a standard prompt such as "You can consult the rules provided." Note any help and whether it changes their behavior.
+6. End when the player wins, has no legal action left, chooses to stop or reaches a predefined session limit. Agree on that limit before testing. Mark incomplete observations separately.
+7. Ask why they chose their route, what surprised them and what they would do differently.
+
+The questions at the junction may prompt participants to look for costs more carefully than they normally would. They are part of this procedure, so the comparison is about comprehension under that procedure. A follow-up could use silent observation to investigate unprompted behavior.
+
+## Define the record
+
+For this exercise, comprehension means correctly identifying the two route costs from the junction to the relay (both time and energy) and the activation requirement. Record partial answers too, even though the illustrative dataset uses a simple yes/no score.
+
+An independent win means the participant reaches the exit with an active relay and no moderator help beyond the standardized instructions and assessment questions. An assisted win occurs after extra moderator help. A failed session ends without a win. Incomplete sessions due to interruption or missing records need separate labels.
+
+| Field | Record |
+|---|---|
+| Participant ID | P01, P02, etc., no unnecessary personal details |
+| Build and variant | A or B, paper rules version |
+| Initial understanding | Correct, partial or incorrect answer and what was said |
+| First route | Yard, hall or other action |
+| Event sequence | Action, location, time, energy, objective state |
+| Intervention | What was said and at which action |
+| Outcome | Independent win, assisted win, loss or incomplete |
+| Interview notes | Participant's own description and possible explanations |
+
+Use [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|telemetry]] to translate the event sequence into a log if building a digital version.
+
+## Analyze the invented example
+
+These twelve rows are synthetic. No person was recruited and no playtest actually occurred.
+
+| ID | Version | Correct understanding | First approach | Outcome | Invalid requests |
+|---|---|---|---|---|---:|
+| P01 | A | Yes | Yard | Independent win | 0 |
+| P02 | A | No | Hall | Independent win | 1 |
+| P03 | A | No | Hall | Assisted win | 2 |
+| P04 | A | No | Yard | Loss | 2 |
+| P05 | A | Yes | Hall | Independent win | 0 |
+| P06 | A | No | Yard | Loss | 1 |
+| P07 | B | Yes | Hall | Independent win | 0 |
+| P08 | B | Yes | Yard | Independent win | 0 |
+| P09 | B | Yes | Hall | Independent win | 1 |
+| P10 | B | No | Yard | Loss | 1 |
+| P11 | B | Yes | Yard | Independent win | 0 |
+| P12 | B | Yes | Hall | Independent win | 0 |
+
+| Measure | A | B |
+|---|---:|---:|
+| Correct understanding | 2 of 6 | 5 of 6 |
+| Independent wins | 3 of 6 | 5 of 6 |
+| Assisted wins | 1 of 6 | 0 of 6 |
+| Losses | 2 of 6 | 1 of 6 |
+| Invalid requests, total | 6 | 2 |
+| First approach, hall | 3 of 6 | 3 of 6 |
+
+Version B has more correct answers and independent wins in this invented example. The number choosing the hall is unchanged. That's useful because comprehension doesn't require everyone to make the same choice. One participant in A succeeds despite an incorrect initial explanation, and one in B still fails.
+
+The sample is far too small to make a confident population claim. The synthetic rows do not establish any real preference, causal effect or player behavior. They are a way to practice interpreting mixed outcomes and examining exceptions. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+## Make a decision
+
+If you observed a similar pattern in a real exploratory test, inspect the incorrect answers and the action records. Did players confuse time and energy, forget the cost to exit or misunderstand the activation condition? If the comparison card helped them compare routes but not interpret the relay's state, the next change might be a clearer activation cue.
+
+Record the decision using the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]]. Record the observed problem, proposed explanation, evidence limits, owner and next test. Keep the baseline available. Repeat with fresh players after changing the presentation.
+
+For a follow-up, run the same process in a playable blockout. Test whether players recognize both route entrances and understand the cue under actual movement and camera conditions. The paper results won't answer those questions.
+
+## Deliver your study
+
+Save the test brief, both versions, consent and recording procedure, anonymized or appropriately de-identified notes, observations, result table and decision record. Do not include private participant information in a public portfolio. If you lack real participants, analyze the synthetic dataset and label your work as a practice analysis rather than a conducted study.
+
+Use [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to reflect on what your procedure could not establish and what you would change in another round.

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
 
-Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech.
+Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech. The [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative and quest design study path]] puts those emotional techniques alongside playable objectives, character actions and consequences.
 
 Emotional design is about the situations we create, what players can do about them and what those actions mean. Freeman's work explores techniques including giving supporting characters depth, making their relationships matter to the player, and deepening the player's identification with a role. His book is the source to consult for the original techniques. The broader planning, UX, analytics and production practices on this page are Crafting Play guidance.
 

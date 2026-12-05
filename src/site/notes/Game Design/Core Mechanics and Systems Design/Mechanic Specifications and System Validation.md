@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working chapter on documenting and validating playable rules.
 
-A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested.
+A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to investigate whether the specified behavior supports the intended experience.
 
 The more a feature interacts with other systems, the more important the agreement becomes. You don't have to tell an engineer how to implement every detail. You do have to explain what behavior the game needs to support.
 

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on routes, objective dependencies and optional content.
 
-A critical path is the sequence of required progression through a game or level. It may include a choice of routes. If two paths lead to the same required destination, neither physical path is necessarily mandatory. The objective is.
+A critical path is the sequence of required progression through a game or level. It may include a choice of routes. If two paths lead to the same required destination, neither physical path is necessarily mandatory. The objective is. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest states and dependencies]] explains how to separate required progression from optional discoveries so an alternate route does not accidentally block a mission.
 
 Separate the sequence of things the player must accomplish from the spaces they must traverse. It helps you avoid creating a complicated map with a completely rigid sequence of tasks, or a flexible task sequence that cannot actually be reached.
 

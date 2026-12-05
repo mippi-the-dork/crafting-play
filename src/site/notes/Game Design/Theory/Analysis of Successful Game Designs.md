@@ -4,7 +4,7 @@
 
 **Status: Under Review.** The case studies are working analyses, not claims about the developers' original intent or proof of what caused a game's commercial success.
 
-Pick a game you know well. What decisions do you make repeatedly? What changes when someone else makes a decision? And what makes you want to try again? Those questions are related, but they don't all belong to the same field of study.
+Pick a game you know well. What decisions do you make repeatedly? What changes when someone else makes a decision? And what makes you want to try again? Those questions are related, but they don't all belong to the same field of study. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting fundamentals]] distinguishes observed play from conclusions drawn about the design.
 
 [[Game Design/Theory/Game Theory\|Game Theory]] provides tools for analyzing strategic interaction, where the outcome depends on the choices of multiple decision-makers. It doesn't explain every reason a game works. Use the right tool for the design problem.
 

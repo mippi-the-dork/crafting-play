@@ -1,0 +1,55 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/experimental-design-and-controlled-iteration/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working notes on comparing design variants and learning from controlled changes.
+
+If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another.
+
+Controlled iteration is about making comparisons that help explain the result. You don't need a large formal experiment for every prototype. You do need to know how much your comparison can tell you.
+
+## Establish a baseline and a candidate
+
+A baseline is the version you are comparing against. A candidate is the version with a proposed change. Record the design question, versions, starting conditions, differences and measures before testing.
+
+| Element | Relay Annex example |
+|---|---|
+| Baseline A | Original rules table |
+| Candidate B | Same rules table plus a concise route comparison at the junction |
+| Outcome of interest | Correct understanding of route costs and exit requirement |
+| Other outcomes | Independent completion, help, rejection and reported route preference |
+| Held constant | Graph, starting resources, costs, objective and task instructions |
+
+Both versions contain the same rules. The candidate presents already available information at the decision point. The test doesn't change the balance.
+
+## Between-participant and within-participant tests
+
+In a between-participant design, each participant experiences one version. Random assignment, when feasible, helps reduce systematic differences between groups. It doesn't guarantee they will be identical, particularly when the sample is small.
+
+In a within-participant design, each participant experiences multiple versions. This can help compare preferences and reduce some differences between people. It introduces learning, fatigue and carryover effects. Counterbalancing the order can help with some order effects, but it cannot make a player forget a puzzle they already solved.
+
+For first-time comprehension, use fresh participants when possible. For comparing practiced movement, repeated tests can be useful if you consider learning and fatigue.
+
+## Confounds and interaction effects
+
+A confound is a factor that makes it difficult to attribute a difference to the change you're studying. If version B is only played by experts and version A only by beginners, experience and version are tangled together.
+
+An interaction effect is different. A wider doorway might help controller players but make little difference for mouse users. The effect of geometry depends on another factor. You may need a structured experiment that tests combinations rather than changing only one parameter forever.
+
+In online multiplayer tests, players sharing a match can affect one another. Randomizing individual players into different versions may contaminate the comparison if their behavior changes their opponents' experiences. Choose the unit of assignment and analysis to match the structure of the game.
+
+## Don't overclaim
+
+Random assignment, appropriate sample size, comparable measurement and reliable implementation help support causal conclusions. A small informal comparison can still identify a promising design change, but it doesn't automatically establish causality or generalize to every player.
+
+Predefine the main outcome and what will inform the decision. Avoid repeatedly checking results and stopping as soon as the numbers look good. Monitor unintended harm and stop for safety or serious defects when needed.
+
+## Exercise: compare a cue
+
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
+
+## Further reading
+
+- NIST/SEMATECH, *e-Handbook of Statistical Methods*, experimental design chapters.
+- Ronny Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing* (2020).
+- Steve Bromley, *How To Be A Games User Researcher* (2021).

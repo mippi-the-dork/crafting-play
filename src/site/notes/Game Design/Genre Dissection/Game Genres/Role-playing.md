@@ -6,7 +6,7 @@
 
 **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
-Role-playing games (RPGs) let players inhabit and develop characters whose abilities, choices or relationships affect what happens. Character statistics, equipment, narrative decisions and party composition are common ways of supporting that experience. Not every RPG has branching dialogue, combat or a level system.
+Role-playing games (RPGs) let players inhabit and develop characters whose abilities, choices or relationships affect what happens. Character statistics, equipment, narrative decisions and party composition are common ways of supporting that experience. Not every RPG has branching dialogue, combat or a level system. [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and reactive narratives]] addresses the content and state costs of supporting different character choices.
 
 Character progression is more interesting when it changes the decisions a player can make. A skill that opens a new path or changes how combat works can give a build its own identity. A series of upgrades that only increases damage can still support a power fantasy, but the encounters need to change alongside it. See [[Progression Transparency]].
 

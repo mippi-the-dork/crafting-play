@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working chapter with original examples and exercises.
 
-A player choosing between two buttons isn't necessarily making an interesting decision. If one button always produces a better result at the same cost, the other is just a trap for someone who hasn't figured out the game yet.
+A player choosing between two buttons isn't necessarily making an interesting decision. If one button always produces a better result at the same cost, the other is just a trap for someone who hasn't figured out the game yet. [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative agency]] examines trade-offs where the consequences are expressed through characters and story rather than numerical rewards alone.
 
 A meaningful decision changes something the player cares about. That might be the likelihood of surviving, the story they want to tell, the amount of time they spend or the kind of character they want to play. The game doesn't need to judge every choice by the same standard.
 

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A practical workflow for early playable level construction.
 
-The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well.
+The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps decide which parts of the experience need representative fidelity.
 
 Greyboxing, also called whiteboxing or blockout, means building a playable approximation with simple geometry and placeholder elements. The goal is to answer design questions before committing to expensive content. It isn't a promise that the final level will look like the blocks.
 

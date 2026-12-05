@@ -1,0 +1,48 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/prototype-validation/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on matching prototypes to the evidence a design decision requires.
+
+A prototype is a way to answer a question. If you're testing whether a resource system creates interesting choices, a paper game might be enough. If you want to know whether aiming a weapon feels responsive, you need a playable implementation of the input, camera and motion. A beautiful mockup of the weapon won't answer that.
+
+Stephanie Houde and Charles Hill distinguish questions about a product's purpose, appearance and interaction, and implementation in *What Do Prototypes Prototype?* (1997). That distinction is useful because prototypes don't all need the same qualities.
+
+## Match the prototype to the risk
+
+| Risk | Prototype | What remains unknown |
+|---|---|---|
+| The rules don't produce a meaningful decision | Paper game or spreadsheet | Timing, controls, presentation |
+| A movement mechanic isn't enjoyable | Small playable controller gym | Level pacing and progression |
+| A level's routes aren't readable | Representative blockout | Final art, lighting and detailed sound |
+| Enemy behavior can't support the encounter | Small representative AI test | Large-scale performance and other contexts |
+| The story goal isn't understood | Dialogue and objective mockup | Full performance, pacing and final visuals |
+
+You can combine prototypes once their relationships matter. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] paper exercise isolates resource rules, while [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] adds location and route decisions. Neither proves the feel of a real-time controller.
+
+## Give the test enough fidelity
+
+Fidelity means how closely a prototype represents a relevant part of the intended game. A rough model can be high fidelity in movement rules and low fidelity in appearance. If a scanner's warning is central to the question, give it clear, representative timing and visual or audio feedback even in an unfinished room.
+
+Don't let a missing feature accidentally dominate the test. If the prototype can't save progress, avoid drawing conclusions about long-session retention from it. Document limitations before showing it to people.
+
+## Acceptance before experience
+
+Verify the prototype behaves as specified. A route that charges twice on entry changes the experiment because the player isn't experiencing the intended cost. Functional verification should catch that before testing a resource choice. See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic validation]].
+
+Then test the intended experience. Does the player know why they have to spend energy? Are there meaningful alternatives? Do they reconsider when their reserves fall? Those are design questions, not assertions a unit test can resolve.
+
+## Decide what to keep
+
+A prototype can support a concept while revealing that the current implementation is wrong. It can show that a particular approach has a high cost and uncertain value without proving the entire concept is bad.
+
+Record which assumption the test supported, contradicted or left unresolved. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] offers a place to track those assumptions and dependencies. If new questions arise, select the next test rather than expanding the prototype until it becomes a production feature by accident.
+
+## Exercise: build the smallest test
+
+Choose one idea from a design brief. List its highest-risk assumptions. Pick the one that would change your decision to build the feature. Sketch two prototypes that could address it, then choose the cheaper one that preserves the relevant behavior. State what you cannot learn from that version before testing it.
+
+## Further reading
+
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
+- Steve Bromley, *How To Be A Games User Researcher* (2021).

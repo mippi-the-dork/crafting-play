@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is a working guide to evaluating player experience after release. The example data is fictional and intended to demonstrate a design investigation.
 
-After launch, the team gets to see how people play the game outside the controlled conditions of development. Some players will take routes nobody on the team anticipated. Others will arrive with expectations shaped by streams, reviews, friends or experiences with similar games.
+After launch, the team gets to see how people play the game outside the controlled conditions of development. Some players will take routes nobody on the team anticipated. Others will arrive with expectations shaped by streams, reviews, friends or experiences with similar games. [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry and analytics]] helps distinguish recorded behavior from explanations of that behavior.
 
 Post-launch assessment is the process of comparing what happens in the released game with what the team intended to happen. Sales, concurrent player counts and retention can describe the game's commercial or participation outcomes. They won't independently tell you whether an encounter is frightening, a relationship is meaningful or the controls are understandable. In online games, the player experience is also affected by whether the rules are enforced fairly. [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|Cheating & How Game Design Can Help Prevent It]] discusses exposure to cheating and why ban counts alone are insufficient.
 

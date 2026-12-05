@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-A core emotion is a feeling you want players to experience repeatedly or at particularly important moments in a game. It's a design target, not a promise that every player will feel the same way.
+A core emotion is a feeling you want players to experience repeatedly or at particularly important moments in a game. It's a design target, not a promise that every player will feel the same way. [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Interviews]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] help distinguish intended emotion from what players report.
 
 Start with what the player does, what they know, and what's at stake. If you're building a survival horror game, you might want to create dread during exploration, fear when enemies appear and relief when the player reaches a safe room. Each of those objectives has implications for the encounter, the player's abilities and the way the environment communicates danger. For a mechanic-based vocabulary of possible responses, compare the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]]. Neither a list of terms nor a planned feeling establishes how a real player responds.
 

@@ -1,0 +1,55 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-fundamentals/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to playtesting in game production.
+
+A friend plays your prototype for twenty minutes and says it's great. A QA tester reports that the exit gate never opens after a failed objective. A playtester you don't know walks past the gate three times and eventually quits. All three reports might matter, but they're answering different questions. For story-driven prototypes, [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] distinguishes whether a quest works from whether players understand or care about it.
+
+Playtesting puts a version of the game into someone's hands to learn about play. Games user research is a broader discipline that investigates players and their experiences using a range of methods. Design teams can do useful formative testing themselves, and dedicated researchers can help them design stronger studies and interpret the evidence.
+
+## What kind of test do you need?
+
+| Method | Useful for | Limitation |
+|---|---|---|
+| Designer playthrough | Quick iteration and reproducing known problems | Designer already knows the rules and intended route |
+| Functional QA | Defects, edge cases, regression and acceptance criteria | Correct behavior doesn't establish a good experience |
+| Moderated session | Understand what people notice, try and expect | Moderator and setting can influence behavior |
+| Unmoderated session | Observe play with fewer moderator effects | Less context when a participant struggles |
+| Survey or interview | Experiences, motivations and reasons as reported by players | Memory and wording affect answers |
+| Telemetry analysis | Frequency and distribution of recorded behavior | Events alone don't explain why |
+| Market research | Audience, appeal and positioning | Doesn't establish that a mechanic actually works |
+
+A single session can use several methods. Be clear about the question each answer supports. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]].
+
+## Formative and evaluative work
+
+Formative research helps you improve a design while it is being developed. You may observe three people misread a cue and have enough evidence to investigate that particular problem. Later, you might run a more structured evaluation against defined goals to decide whether a build is ready for a milestone. These purposes aren't separated by rigid production stages.
+
+Don't call the game finished just because one round found no major issues. The build, tasks, players and setting define what you actually tested.
+
+## Make the session useful
+
+Before the session, agree on the question, build, starting conditions, tasks, recording plan and decision you expect to make. Pilot the session with someone who isn't part of the real sample. Check that the instructions are understandable, the build works and the evidence can actually be captured.
+
+During the session, watch before intervening. If you need to help the player to continue, record how and when. Afterward, compare observations and identify unresolved questions before proposing a fix.
+
+See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|interviews]] for the practical session techniques.
+
+## Enjoyment and usability
+
+A player can struggle with a deliberate puzzle and enjoy solving it. Another may finish the puzzle while feeling that the solution was arbitrary. Completion isn't a measurement of enjoyment by itself.
+
+Penelope Sweetser and Peta Wyeth's *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005) proposes criteria involving attention, challenge, skill, control, goals, feedback, immersion and social interaction. The original investigation used expert reviews of two real-time strategy games. It's a useful set of prompts for studying experience, not a universal questionnaire that proves a game is fun.
+
+Observe whether an obstacle is part of the intended play or whether it prevents the player from participating. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objectives]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] help separate those questions.
+
+## Exercise: one build, three tests
+
+Choose a mechanic. Write one functional test, one usability question and one experience question. For a gate, the functional test might check activation and persistence. The usability test might ask whether a first-time player knows why it's locked. The experience question might ask whether paying to open it creates a useful decision. Try to answer each with different evidence.
+
+## Further reading
+
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).

@@ -4,7 +4,7 @@
 
 **Status: Under Review.** This is a Crafting Play framework for connecting intended player experience to genre, mechanics and session design. Its categories, matrices and scorecards are local design tools, informed by research but not validated psychological measurements.
 
-A player who wants to feel like a resourceful survivor might enjoy being underpowered, scraping together supplies and finding a way out of danger. A player who wants to feel like a legendary warrior might enjoy cutting through a room full of enemies. Both could be playing the same underlying combat system.
+A player who wants to feel like a resourceful survivor might enjoy being underpowered, scraping together supplies and finding a way out of danger. A player who wants to feel like a legendary warrior might enjoy cutting through a room full of enemies. Both could be playing the same underlying combat system. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] develops how a fantasy becomes a set of authored and expressive opportunities during play.
 
 The player fantasy is the experience or role the player imagines inhabiting through play. It doesn't have to be a fictional character. Organizing a train network, solving a difficult puzzle or competing against skilled opponents can all be fantasies of capability, identity or achievement.
 

@@ -4,7 +4,7 @@
 
 **Status: Under Review.** This page is a foundation for player research and design decisions. More research methods and case studies are planned.
 
-Player-centric design means making design decisions with a working understanding of the people who are going to play the game. It doesn't mean designing a game by committee or giving players everything they ask for.
+Player-centric design means making design decisions with a working understanding of the people who are going to play the game. It doesn't mean designing a game by committee or giving players everything they ask for. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] help you develop that understanding without asking players to design the solution.
 
 Under Deliberate Design in the [[DORK Model]], the intended experience gives you direction and player research helps you find out whether you're getting there. If the two disagree, you need to understand why before deciding what to change.
 

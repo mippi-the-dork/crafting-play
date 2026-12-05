@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working introduction to testing and improving levels. A deeper section on playtest methodology is planned.
 
-The level designer knows the way through the level. They know which ledges are climbable, where enemies appear and which doors don't open. That knowledge makes them a poor substitute for a player encountering the level for the first time.
+The level designer knows the way through the level. They know which ledges are climbable, where enemies appear and which doors don't open. That knowledge makes them a poor substitute for a player encountering the level for the first time. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting section]] expands the methods for observation, participant choice, experimental comparisons and evidence interpretation.
 
 You still need to play your own levels. You also need to watch other people play them.
 

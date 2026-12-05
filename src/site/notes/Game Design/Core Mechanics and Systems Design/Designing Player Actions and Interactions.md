@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working guide to designing player verbs, interactions and their constraints.
 
-The fact that a game lets you jump doesn't tell you what jumping is for. You might jump to navigate gaps, avoid an attack, reach a resource, express yourself or gain a positional advantage. The mechanic needs to be designed around the activity it enables.
+The fact that a game lets you jump doesn't tell you what jumping is for. You might jump to navigate gaps, avoid an attack, reach a resource, express yourself or gain a positional advantage. The mechanic needs to be designed around the activity it enables. [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest design]] uses the same interaction contracts to turn narrative situations into things the player can actually do.
 
 Start with verbs players can understand, then figure out what those verbs do in the game. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics, Rules and Game State]] explains the difference between a verb, a request and the rules that determine the outcome.
 

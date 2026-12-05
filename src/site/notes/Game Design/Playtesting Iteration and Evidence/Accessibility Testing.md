@@ -1,0 +1,54 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/accessibility-testing/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working introduction to identifying access barriers in game design. It is not a substitute for specialist accessibility review or applicable platform requirements.
+
+A player can't react to a warning they can't perceive. They can't execute a required action if its input demands are incompatible with the way they play. Neither problem tells you whether the intended challenge is interesting.
+
+Accessibility testing investigates barriers that prevent people from perceiving, understanding or interacting with the game. Difficulty and accessibility overlap, but they aren't the same thing. A difficult puzzle can be accessible if a player has the information and tools needed to attempt it.
+
+## Look at the actual gameplay task
+
+| Barrier | Example | Test direction |
+|---|---|---|
+| Perception | Threat state communicated only by color | Try alternate signifiers and verify the state can be distinguished |
+| Hearing | Required clue exists only in audio | Provide an equivalent cue and test comprehension |
+| Motor interaction | Hold an input while repeatedly pressing another | Test the supported remapping and alternative interaction |
+| Reading and cognition | Objective changes with no persistent record | Test whether a player can review and act on the current goal |
+| Motion | Camera effects obscure motion or make play uncomfortable | Offer appropriate settings and verify the experience with those settings |
+| Timing | Required action has an inflexible window | Test supported timing options against the design intent |
+
+These are example directions, not a claim that one accommodation serves everyone. Ask people how they actually play and which barriers matter to them.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] helps establish consistent communication. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game feel]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] offer more concrete examples of interaction and spatial barriers.
+
+## Use guidance, then test with players
+
+Microsoft's *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide* provide practical starting points for different barriers and interaction areas. Review the relevant guidance early and again as features develop.
+
+A checklist can help discover missing support. It cannot establish that a particular person can complete a task with their preferred setup. Recruit people with relevant lived experience and support their participation. A simulation of a disability or a nondisabled tester turning off sound can help find some issues, but isn't a replacement for lived experience.
+
+Don't ask participants to disable assistive technology or perform a task in a way that creates unnecessary discomfort. Let them stop, take breaks or request adjustments. See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|participant recruitment]].
+
+## Test mechanics with accessibility settings
+
+A remapped control might work during regular movement but fail in a tutorial prompt. Reduced screen shake may remove a cue that was the only evidence of an impact. A larger interface could hide an important objective marker. Accessibility options touch game rules and feedback, not just settings menus.
+
+Test settings during representative encounters, transitions, save/load, failure and recovery. Check that necessary cues remain available. Coordinate with QA and specialists on platform requirements and functional regression.
+
+## Keep findings actionable and private
+
+Record the barrier, task, conditions, impact and a proposed next test. Don't include medical details or diagnoses unless there is a necessary and appropriately consented reason. Describe a change in terms of the supported interaction.
+
+A rare observed blocker can deserve immediate attention if it prevents access to a required action. Don't use the frequency of complaints as the only priority. See [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|prioritization]].
+
+## Exercise: examine one required task
+
+Choose an important interaction. List the information a player must perceive, the decisions they must make and the inputs they must perform. Examine whether any requirement relies on a single channel or input pattern. Design an alternative that preserves the intended challenge and test it with relevant players when possible.
+
+## Further reading
+
+- Microsoft, *Xbox Accessibility Guidelines* (living developer guidance).
+- Microsoft, *Gaming and Disability Player Experience Guide* (living developer guidance).
+- Steve Bromley, *How To Be A Games User Researcher* (2021).

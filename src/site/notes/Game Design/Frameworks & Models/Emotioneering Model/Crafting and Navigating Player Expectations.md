@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This is Crafting Play's guide to understanding, establishing and deliberately changing player expectations.
 
-A player approaches a waist-high obstacle in an action game and presses jump. The character doesn't jump. The player tries again, then looks for another route.
+A player approaches a waist-high obstacle in an action game and presses jump. The character doesn't jump. The player tries again, then looks for another route. [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player interviews]] can help you understand what someone expected before their action.
 
 Perhaps jumping isn't part of the game. If so, the problem doesn't necessarily lie in the controls. The player formed an expectation about what they could do, and the game didn't give them a good reason to understand otherwise.
 
