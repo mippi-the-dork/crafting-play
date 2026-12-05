@@ -104,3 +104,42 @@ Then run the original version with two people who haven't read the successful pl
 Record the actual shared state, locked choices, accepted or rejected actions and any confusion about the resolution order. If the exercise is too easily solved by one participant, try designing an information split as a separate variant. Don't report the state counts for the original game as counts for the variant.
 
 Use [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]], [[Game Design/Multiplayer Design/Asymmetric Gameplay\|Asymmetric Gameplay]], [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]], [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]].
+
+## Compare both resolution orders
+
+Try the Courier-first variant described above before looking at these results. The original plans both fail in round 2 under the changed rule. Plan A has no battery available when the Courier attempts delivery. Plan B hasn't calibrated the station yet. In each case the Operator still resolves normally afterward.
+
+A successful Courier-first plan uses the spare cargo capacity.
+
+| Round | Operator / Courier | Battery | Cargo | Delivered | Calibrated |
+|---:|---|---:|---:|---:|---|
+| 1 | C / G | 3 | 1 | 0 | No |
+| 2 | K / G | 2 | 2 | 0 | Yes |
+| 3 | C / D | 3 | 1 | 1 | Yes |
+| 4 | W / D | 2 | 0 | 2 | Yes |
+
+Notice round 3. The Courier spends one battery before the Operator charges. Under the original order, the charge caps the battery first and the delivery then reduces it to 2. Both versions win with this plan but produce different terminal battery values.
+
+| Rounds resolved | Unique states, Courier first | All accepted histories | All histories |
+|---:|---:|---:|---:|
+| 0 | 1 | 1 | 1 |
+| 1 | 6 | 6 | 9 |
+| 2 | 12 | 32 | 81 |
+| 3 | 19 | 172 | 729 |
+| 4 | 26 | 950 | 6561 |
+
+There are 18 winning histories with rejected requests allowed, including 8 where every request is accepted. Three terminal states meet the win condition. Compared with the original 54 and 26, simply reversing the order changes which requests can succeed. It doesn't establish that one version is more fun.
+
+## Add a timeout as a separate variant
+
+Return to the original Operator-first rule. Suppose each role can lock one request for the active round. Accept the first valid lock resolved strictly before the authoritative deadline for each role. A valid lock here means a recognized request for the current session, round and role, not a guarantee that the action can succeed when resolved. At the deadline, substitute Wait for each missing lock. Once the round resolves, reject old requests using the session, round and role identifiers. This changes the original paper game's waiting policy.
+
+| Case | Expected behavior |
+|---|---|
+| Operator locks C, Courier times out | Resolve C / W once |
+| Courier's G arrives after resolution | Reject as belonging to a completed round |
+| Duplicate accepted lock arrives | Preserve the original locked action |
+| Both time out | Resolve W / W and advance once |
+| Final round closes | Reject further requests |
+
+Test the timeout while a player is disconnected and while both players are connected but decide slowly. Check if waiting deliberately can reveal information or change the already locked action. See [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]].

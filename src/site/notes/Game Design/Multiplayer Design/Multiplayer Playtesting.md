@@ -43,3 +43,24 @@ Use [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Pl
 
 Friendly internal tests are not enough to validate social systems. Use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]] to broaden the evidence.
 
+## Build a test matrix instead of changing everything at once
+
+You're testing a coordinated rescue action. The intended rule gives a helper one second to start after a teammate requests rescue. You want to know whether the timing is hard to understand, hard to execute or unreliable over a network.
+
+| Test | Change | Observe |
+|---|---|---|
+| A | Paper or local baseline | Do people understand who acts next? |
+| B | Online, clean connection | Does the implemented timing match the rule? |
+| C | Controlled delay | Can both players recognize pending and confirmed actions? |
+| D | Delay variation and loss | Do corrections and retries remain understandable? |
+| E | Helper disconnects | Can the trapped player recover? |
+
+Keep the encounter and rule constant initially. Use multiple representative connection profiles agreed with engineering and record the actual conditions, including direction of added delay, rather than describing every test as high ping. Epic's *Network Emulation* documentation describes a way to simulate network conditions in Unreal Engine. An emulated test is useful but doesn't replace representative real-device and live-network testing.
+
+## Record an event from both perspectives
+
+If a player claims an item and sees it vanish, record the action on their screen, the other player's screen and the authoritative outcome. If the two clients disagree temporarily, capture whether the disagreement resolves and what each player can infer.
+
+For group-level questions, report group-level observations. If you have four teams of three, that's four team outcomes, not twelve independent team outcomes. Individual opinions are still valuable, but interactions within a team affect them.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] to build repeatable edge cases, and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to separate what someone did from why you think they did it.

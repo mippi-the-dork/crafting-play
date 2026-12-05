@@ -50,6 +50,28 @@ Tom Cadwell's GDC session on teamplay and counterplay discusses the importance o
 
 Take a solo prototype. Add a second participant and identify three rules whose meaning changes. Keep one rule shared, one individual and one that requires an agreement or resolution policy. Play the result before adding another feature.
 
+## Choose the scale of interaction deliberately
+
+A four-player mission doesn't automatically have four times the decision space of a solo mission. A puzzle with one usable console still gives one person control of the console. If every other player waits for that person, increasing the group size may make the puzzle worse.
+
+Consider a room with three pressure valves. In a solo version, the player visits each valve in sequence. In a cooperative version, you could place each valve in a different room and ask players to coordinate pressure while watching their local gauges. In a competitive version, you could let opposing teams contest the valves and decide which ones to defend. Each version uses similar objects but changes the relationships, information and timing.
+
+| Design dimension | Example decisions |
+|---|---|
+| Space | Shared camera, independent viewpoints or remote information |
+| Time | Simultaneous actions, alternating turns or asynchronous requests |
+| Goals | Common objective, conflicting objectives or both |
+| Influence | Can players move, damage, help or obstruct each other? |
+| Persistence | Does an outcome belong to a person, party, session or world? |
+
+## Separate intent from the resolution rule
+
+Two players press the same switch. One intends to open a door while the other intends to close it. If the switch simply toggles on every request, two accepted requests return the door to its initial state. Neither player may understand what happened.
+
+An alternative is to let each person explicitly request Open or Close, then resolve conflicting requests according to a defined rule. Another option is a single-use interaction that locks once the door begins moving. Test both against the intended activity.
+
+For a first prototype, record the player's action, intended effect, accepted effect and information shown to everyone affected. This helps distinguish an unclear rule from a technical fault. Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] before expanding a shared object's behavior.
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

@@ -43,6 +43,23 @@ See [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social 
 
 Design protective defaults before implementing reporting. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]] for the interaction boundaries and review flow.
 
+## Reduce the power to trap someone
+
+A cooperative game lets players place barricades. Blocking a corridor can be useful during an enemy attack. If the same barricade prevents teammates from reaching the extraction point and only its owner can remove it, the game gives that owner control over everyone else's ability to finish.
+
+Start by deciding which strategic uses of the barricade need to survive. You might allow teammates to open a passage, prohibit placement on required exit paths, or provide a safe alternate route. Each option changes how players defend the space.
+
+| Protection | What to test |
+|---|---|
+| Prevent placement on required paths | Can players still create useful defenses? |
+| Allow teammate removal | Can someone destroy a legitimate defense too easily? |
+| Provide alternate exit | Is the route discoverable and accessible? |
+| Recover at checkpoint | Are prior earned outcomes protected? |
+
+The key is to reduce the effect of the disruptive action without requiring the affected player to prove why it happened. A blocked passage can have the same mechanical consequence whether it was an accident or intentional.
+
+A game with destructive friendly abilities needs clear allowances and recovery, not a generic promise that every teammate will behave. Define safe test scenarios with synthetic accounts and review the rules with the people responsible for player safety. See [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
+
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).

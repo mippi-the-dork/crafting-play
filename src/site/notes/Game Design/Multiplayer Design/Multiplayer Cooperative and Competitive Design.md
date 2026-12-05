@@ -39,6 +39,29 @@ Multiplayer isn't an engineering feature you add when the single-player game is 
 
 For designing relationships, voluntary cooperation and community safety, study [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] or try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
 
+## Follow a mechanic through three perspectives
+
+Imagine a character with a dash that can move through a doorway before enemies reach it. In a solo game, you might tune the dash around the player's movement, collision and recovery time. In a multiplayer game, ask what that dash means to a teammate and an opponent as well.
+
+| Perspective | Questions |
+|---|---|
+| Acting player | Can I aim and commit to the dash reliably? |
+| Teammate | Can I recognize the opening and follow without being blocked? |
+| Opponent | Can I read the setup and make a reasonable response? |
+| Shared world | What happens if two characters try to occupy the doorway? |
+
+The dash doesn't have to offer identical opportunities to every role. It needs to support the intended relationships and the rules of the contest. A cooperative game could permit teammates to pass through each other during the dash. A competitive mode may need a contestable path and a predictable collision outcome. Those are decisions about the game, not just movement implementation details.
+
+Use this progression when learning the discipline:
+
+1. Prototype the interaction with two people and establish what each can influence.
+2. Add the constraints of the actual team size, map, roles and rewards.
+3. Decide which state needs to be shared and which belongs to an individual.
+4. Introduce realistic timing, connection conditions and interruption cases.
+5. Test whether people can still understand and enjoy the original interaction.
+
+Start with [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Multiplayer Design Fundamentals]], use [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Relay Pair]] to exercise shared rules, then use [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] to investigate the implemented experience. Competitive and cooperative rules aren't separate from the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs]]. A readable opponent, responsive local input and a camera that shows useful information all affect what choices players can make.
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

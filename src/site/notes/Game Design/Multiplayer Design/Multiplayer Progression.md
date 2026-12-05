@@ -37,3 +37,23 @@ For live seasons, consider which progress persists and how players rejoin friend
 
 Persistent group roles and appreciation signals should not become mandatory progression gates. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
 
+## Build different paths into the same session
+
+A two-player adventure requires a grappling tool to reach a cliff route. A veteran owns the tool. Their friend hasn't unlocked it yet. You could stop the friend from joining, let them borrow the tool while in the session, or give the team a slower route that needs no grapple.
+
+| Approach | Main trade-off |
+|---|---|
+| Personal unlock required | Clear progression gate, friends may be separated |
+| Temporary loan | Shared access now, extra teaching and inventory rules |
+| Alternate route | Everyone can participate, unlock has a different value |
+| Veteran carries the friend | Fast access, fewer decisions for the newcomer |
+
+Choose which part of progression matters in that activity. If earning the grapple is meant to teach a skill, temporary access needs appropriate onboarding. If ownership is merely a gate to prevent an overwhelming encounter, a guided route may accomplish the same goal.
+
+Define what happens when the session ends. Loaned tools may expire without affecting permanent inventory. A player who earned a tool normally during the session should retain that ownership even when the temporary loan expires.
+
+## Avoid scaling the decisions away
+
+Suppose an enemy has 120 health. Increasing party size from two to four while doubling health from 120 to 240 preserves an ideal damage-per-player requirement if every player's damage and uptime are identical. But actual encounters aren't that simple. Four players may have more opportunities to interrupt attacks, revive allies or cover separate paths. They may also compete for space.
+
+Consider enemy behavior, target selection and recovery as well as health scaling. Test whether newly joined players gain useful roles instead of only making enemies take longer to defeat. See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]], [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]].

@@ -61,3 +61,26 @@ Scheduled events and mixed client versions introduce extra session lifecycle req
 
 A party may survive several sessions. Define who can stay together and how a group can end an unwanted interaction in [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
 
+## Specify interruption without guessing intent
+
+A player disconnects during a four-person cooperative rescue. The team reaches a checkpoint while that player's character is gone. If a reconnect simply recreates the player at their original position, the character might appear behind a gate that is now permanently closed.
+
+Define what state belongs to the session and what can be restored for the participant. The character may need to return at a safe checkpoint using their last authoritative equipment state. Record already earned rewards separately so a second join doesn't issue them again.
+
+| Event | Example cooperative policy |
+|---|---|
+| Disconnect | Reserve seat for 60 seconds |
+| Rejoin before expiry | Restore at supported safe location |
+| Grace expires | Release seat and offer a substitute |
+| Original player returns after expiry | Follow normal join rules, no duplicate seat |
+| Session resolves while absent | Award only verified eligible participation |
+
+These are hypothetical values. A competitive mode may need a very different policy. For this example, accept rejoin requests resolved strictly before the expiry time. At expiry, release the seat before resolving a competing rejoin. A later request follows ordinary join rules. A different game might choose a different boundary, but it must be explicit.
+
+## Separate ending the match from ending the party
+
+A player can finish a match and still want to stay with their friends. Another may want to leave without being placed into the next queue. Don't use one automatic transition for both decisions.
+
+Test result submission, voluntary rematch and returning to a party after a match is voided. The transition into rewards needs its own failure handling. A client disconnecting on the results screen should not be the thing that determines whether its already earned reward persists.
+
+Use [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] to write the boundaries.

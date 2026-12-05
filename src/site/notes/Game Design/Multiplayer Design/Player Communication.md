@@ -32,6 +32,27 @@ See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|the Clari
 
 Communication also depends on who can contact whom and whether newcomers understand local expectations. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]].
 
+## Design communication as a small grammar
+
+A player pings a doorway. The group needs to know whether they want to move through it, defend it or warn others about something beyond it. Context can suggest a default message, but the system shouldn't make the player guess what everyone else heard.
+
+| Message | Required information | Lifetime |
+|---|---|---|
+| Move here | Target position and sender | Until timeout or cancellation |
+| Defend | Target area and intended role | While relevant to the objective |
+| Danger | Source or location of the threat | Short, unless renewed |
+| Need help | Requested task and requester | Until resolved or cancelled |
+
+Give the messages recognizable shapes, text or appropriately distinct sounds. Don't rely only on differences in color. Provide controls for repeated pings and optional contact. If a player mutes a teammate's nonessential messages, make sure important game-authored objective information remains available independently.
+
+## Decide which information actually needs conversation
+
+A cooperative repair mechanic requires two players to act within one second. If both can see that their counterpart is ready, the mechanic can rely on the shared timing decision instead of forcing someone to count aloud. If the game is about describing different information, automatic sharing could remove the challenge.
+
+Prototype the communication rule alongside the mechanic. A marker that becomes obsolete after a moving target changes position should expire or update under a clear rule. Don't leave a warning pointing to a location that's no longer useful.
+
+Playtest with voice disabled, then with voice enabled. Look for what each participant understands, who initiates decisions and how quickly a misunderstood message can be corrected. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] to check the communication contract.
+
 ## Further reading
 
 - Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).

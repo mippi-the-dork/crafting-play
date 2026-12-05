@@ -28,6 +28,23 @@ Don't assume players will naturally teach one another the social expectations. S
 
 For a more detailed look at how people form and maintain relationships, read [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]].
 
+## Look at what a reward asks from the whole group
+
+Imagine a community project where six members each need to contribute one task every day. If one member misses a day, the entire group loses its bonus. The design creates an incentive to pressure that member even if they were simply busy.
+
+Compare it with a weekly target of 24 contributions across the group. Let each person contribute at most six, with no required daily attendance. The group can complete the target with four active contributors, and any individual can take time away. It still requires participation, but no specific person must appear every day.
+
+| Rule | What the group might optimize |
+|---|---|
+| Everyone must attend | Getting every member online |
+| Flexible shared target | Finding enough useful contributions |
+| No contribution limits | Relying on the most active members |
+| Personal goals plus shared target | Individual autonomy and shared progress |
+
+This is a fictional example, not a recommendation for activity quotas. Set targets based on actual play time, desired cooperation and realistic participation. Don't penalize players for having different availability.
+
+Social systems also affect who feels comfortable joining an established group. Let newcomers understand expectations before committing, and give groups ways to continue when people leave. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]], [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]].
+
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).

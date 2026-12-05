@@ -34,6 +34,28 @@ Use [[Game Design/Advanced Systems and Economy Design/Character Builds and Speci
 
 Responsibilities should create meaningful choices for each person, including the person being helped. Read [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]].
 
+## Design coverage instead of counting classes
+
+A three-player team must interrupt a machine, remove a hazard and transport cargo. One class can interrupt and clear hazards. Another can transport cargo and clear hazards. A third specializes in transporting quickly.
+
+| Class | Interrupt | Clear hazard | Transport |
+|---|---|---|---|
+| Mechanic | Yes | Yes | No |
+| Ranger | No | Yes | Yes |
+| Courier | No | No | Yes |
+
+Mechanic, Ranger and Courier cover all three responsibilities. Mechanic, Ranger and another Ranger can also cover them if duplicate classes are permitted. Ranger, Courier and another Courier cannot interrupt the machine under these rules. This is an access problem, not a question of damage output.
+
+A required capability can create a meaningful team-building decision, but it can also create a queue bottleneck. If no one wants to play the Mechanic, the team can't enter the encounter. You could introduce a slower universal interruption tool, an alternate objective route or a different class with that capability. Each affects the Mechanic's value.
+
+## Check composition at encounter scale
+
+A class may be useful in one room and have nothing to do in another. Map phases of the encounter against the responsibilities that matter. In a boss fight, a scout might identify a weak point during setup, then have a different responsibility during the damage phase.
+
+Design role swaps around a specific constraint. Can players change responsibilities at any time, only at checkpoints or only between matches? What happens to a limited resource or active effect when someone changes role?
+
+Test compositions that have overlapping strengths and those without the obvious specialist. Have someone leave during a phase that depends on them. See [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchmaking and Skill Differences]] for team formation and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] for shared budgets.
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

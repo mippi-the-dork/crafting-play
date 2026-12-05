@@ -39,6 +39,41 @@ Include duplicate requests, delayed requests, disconnects during a reward grant,
 
 See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]], [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]], [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]].
 
+## Separate immediate feel from confirmed consequences
+
+A responsive melee game can play the swing animation as soon as the local input is accepted. Whether the swing damages a remote opponent may need to be resolved by an authoritative simulation. Those are different moments.
+
+| Interaction | Immediate feedback example | Confirmed consequence |
+|---|---|---|
+| Movement | Local movement and camera response | Authoritative position and correction |
+| Attack | Swing animation and input feedback | Damage, target reaction and result |
+| Item pickup | Request or pending indicator | Ownership and inventory change |
+| Objective claim | Capture attempt progress | Score recorded once |
+
+The local feedback shouldn't promise an outcome that the game might reject. Decide with engineering how to represent a correction. For example, play the attack's ordinary swing sound locally but reserve a distinct hit confirmation for the accepted damage result. The exact approach depends on the game's networking model and feel goals.
+
+## Understand the timing budget
+
+Consider a deliberately simplified server-authoritative action. The client sends a request at time 0. One-way travel to the server takes 40 ms, processing takes 10 ms and the return trip takes 50 ms. Confirmation arrives at 100 ms, before any extra display delay. If the next rendered frame adds 8 ms, the player sees it at 108 ms.
+
+```mermaid
+flowchart TD
+    A["Input at 0 ms"] --> B["Server receives at 40 ms"]
+    B --> C["Resolve at 50 ms"]
+    C --> D["Client receives at 100 ms"]
+    D --> E["Display at 108 ms"]
+```
+
+These are fictional values, not a latency target. Real paths can be asymmetric, processing may wait for simulation updates and local prediction can change the time at which the player sees an expected result. A simulation running 60 updates per second has a nominal interval of about 16.7 ms, but that doesn't establish the entire input-to-display delay. It also doesn't mean replication messages arrive at 60 updates per second.
+
+Lag compensation may evaluate a past state under defined limits rather than the state visible to the server at receipt time. This can change how a hit feels to both the shooter and the target. Matt deWet and David Straily discuss competing timing perspectives in *Peeking into VALORANT's Netcode* (Riot Games, 2020). Their game's solutions aren't universal defaults.
+
+## Write network acceptance criteria
+
+For each feature, agree on the expected behavior with engineering. Identify which result is authoritative, what the player sees before confirmation, how rejected requests recover and what happens if the connection disappears halfway through. Test clean connections, delay, variation and packet loss using agreed profiles. Epic's *Network Emulation* documentation describes tools for simulating lag and packet loss in Unreal Engine.
+
+Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for timing rules and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] for local control response. Designers should describe the experience and verify it with engineering, not promise that every machine sees everything at exactly the same time.
+
 ## Further reading
 
 - Epic Games, *Networking Overview for Unreal Engine* and *Networking and Multiplayer in Unreal Engine*, versioned product documentation. Useful for seeing how one engine approaches these concepts.

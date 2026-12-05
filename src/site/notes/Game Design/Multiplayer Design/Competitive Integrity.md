@@ -33,3 +33,23 @@ The [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It\|cheat
 
 Fair outcomes and safe social interactions are related but different goals. See [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
 
+## Define which result survives an interruption
+
+Imagine a two-round match. The first round ends with A leading 4 to 2. During round two, the service fails before a result can be confirmed. The first round score exists in the authoritative record, but the complete match does not.
+
+| Policy | Consequence |
+|---|---|
+| Resume from verified checkpoint | Retains prior progress if restoration is reliable |
+| Replay the interrupted round | Preserves first round, may change later decisions |
+| Void the match | No competitive result, even though some progress was valid |
+| Award based on current score | Risks rewarding an incomplete contest |
+
+You need to choose a policy in advance. If the system can't distinguish service failure from voluntary departure reliably, don't infer misconduct solely from the missing connection. Match outcome policy and account enforcement policy can be different.
+
+## Test the deciding instant
+
+A timed contest accepts scoring actions before an authoritative cutoff. At 9.990 seconds a valid score request is resolved, at 10.000 seconds the window closes. If the rule is end exclusive, an otherwise valid score resolved exactly at 10.000 doesn't count. If the game uses action initiation instead, it needs a different definition and evidence of when initiation occurred.
+
+Specify the basis for evaluation before testing. Check a simultaneous score from each team, a delayed result, a repeated score request and a client displaying a result before it is confirmed. Where outcomes are irreversible, work with engineering to make the transition from active match to final record unambiguous.
+
+Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] to define the timing contract. Review the player-facing explanation in [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].

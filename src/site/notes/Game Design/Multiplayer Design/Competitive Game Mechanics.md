@@ -47,6 +47,29 @@ Use [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrit
 
 The way a game recognizes participation can affect how teammates and opponents treat each other. See [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
 
+## Start with counterplay across the whole encounter
+
+A grenade that covers a doorway for three seconds might have no reasonable response for someone already standing in that doorway. It can still support good competition if the throw has a readable setup, the defender has an alternate route and the attacker's supply is limited. If the map offers only that doorway and the grenade is always available, the same mechanic might shut down the contest.
+
+Counterplay can happen before, during or after an action.
+
+| Opportunity | Example |
+|---|---|
+| Before | Recognize where an opponent is setting up and take another route |
+| During | Dodge a readable projectile or interrupt a vulnerable action |
+| After | Exploit a missed attack during its recovery |
+| Between encounters | Change equipment or coordinate around an opponent's strategy |
+
+Tom Cadwell's *Counterplay and Teamplay in Multiplayer Game Design* (GDC 2013) is useful for evaluating the experiences of participants other than the acting player. Apply it to map layout, ability timing and the incentives around the mechanic, not merely damage values.
+
+## Test whether the leading strategy ends the contest
+
+A score-control mode awards one point per second while a team occupies a capture point. Team A leads 10 to 6 with three seconds left. If B can earn at most one point per second and A cannot lose points, B cannot tie or win even with perfect play. The remaining time is no longer a meaningful contest under these assumptions.
+
+Possible responses include ending the round early when the result becomes mathematically certain, allowing a declared comeback objective or changing the scoring structure so both teams have useful decisions near the end. Each changes pacing and strategy. A comeback rule shouldn't make early success irrelevant.
+
+Try a second version where reaching a target score ends play immediately. Check how control, risk and defensive strategy change when the match has no fixed end time. Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] to define what players can reasonably infer about the result.
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

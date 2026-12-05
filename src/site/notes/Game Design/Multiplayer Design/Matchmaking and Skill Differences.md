@@ -49,6 +49,28 @@ See [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrit
 
 Separate eligibility and search from the performance estimate itself. [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] work through those decisions.
 
+## Think in distributions rather than one average
+
+Suppose a fictional queue handles 100 completed search attempts. Eighty find a match in 10 seconds, fifteen in 60 seconds and five in 180 seconds.
+
+| Wait | Attempts |
+|---|---:|
+| 10 seconds | 80 |
+| 60 seconds | 15 |
+| 180 seconds | 5 |
+
+The mean wait is 26 seconds, while the median is 10 seconds. Under the nearest-rank percentile method, the 95th percentile is 60 seconds and the 99th is 180 seconds. A report that says players typically wait 26 seconds doesn't describe either the majority experience or the worst waits.
+
+If those five long waits are for the same role, investigate role demand before widening skill tolerances for everyone. Include cancelled searches in the measurement plan. Excluding people who gave up can make a queue appear healthier than it is.
+
+## Look at the match after it's formed
+
+Two equally rated teams may have different experience with a map or different ways to coordinate. A party of friends can communicate efficiently but may also be trying unusual strategies. Don't apply a blanket skill adjustment to premade groups without checking the actual game.
+
+Measure the outcomes you care about separately. Estimated win probability, actual results, completion, connection quality and player feedback answer different questions. A match that ends 50 to 49 isn't automatically enjoyable or fair if one side spent most of the time unable to act.
+
+The specialized chapters on [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] and [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] cover estimate quality and candidate selection. Use the results to investigate an actual design problem rather than treating a target win rate as a reason to manipulate individual outcomes.
+
 ## Further reading
 
 - Ralf Herbrich, Tom Minka and Thore Graepel, *TrueSkill: A Bayesian Skill Rating System*, Advances in Neural Information Processing Systems 19 (2007 proceedings publication).

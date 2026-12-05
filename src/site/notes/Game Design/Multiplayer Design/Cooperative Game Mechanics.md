@@ -44,6 +44,30 @@ See [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team rol
 
 When designing dependencies, give each participant agency and a way to recover. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
 
+## Design cooperation at more than one scale
+
+Players can coordinate a single action, an encounter strategy or an entire expedition. You don't need every second of movement to require permission from someone else. Constant coordination can become exhausting and leave little room for individual mastery.
+
+A bridge repair might involve three layers:
+
+| Scale | Example decision |
+|---|---|
+| Individual | Choose which support to repair |
+| Moment-to-moment teamplay | One person redirects pressure while another repairs |
+| Encounter planning | Decide which route to make safe first |
+
+Give people moments of independence between dependencies. That lets a teammate explore, practice an ability or prepare the next action without bringing the group to a stop.
+
+## Make recovery interesting
+
+Imagine a four-player rescue encounter. A player falls into a pit and can be pulled up by a teammate. If the rescue requires the remaining three people to hold buttons indefinitely, one mistake removes four people's gameplay until they solve a binary problem.
+
+Instead, a rescue rope could require one player to secure a point, while the trapped player can climb or stabilize the rope and other teammates deal with nearby threats. Provide a fallback if the rescuer leaves. The recovery creates new choices without requiring the team to deliberately make mistakes to unlock the interesting part of the game.
+
+Check whether the recovery is worth using. If restarting the encounter is always faster and safer, the feature may never become relevant. If recovery is too cheap, it may remove the intended risk.
+
+Use [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] to examine responsibilities and [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] to establish how players return to useful play. In a test, record the number of meaningful decisions available to each participant during both success and recovery. Don't treat an equal action count as proof that everyone had equal agency.
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

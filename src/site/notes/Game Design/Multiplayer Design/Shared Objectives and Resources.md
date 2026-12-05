@@ -40,3 +40,34 @@ Test a teammate who spends everything early, as well as one who refuses to spend
 
 Shared targets and resources create different dependencies between people. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]].
 
+## Reserve resources without trapping them
+
+Suppose a team has five energy. A repair requires three and a scan requires two. Each action needs a short setup, so the game reserves resources before consuming them. Available energy equals total unspent energy minus outstanding reservations.
+
+| Step | Total unspent | Reserved | Available |
+|---|---:|---:|---:|
+| Initial | 5 | 0 | 5 |
+| A reserves repair | 5 | 3 | 2 |
+| B reserves scan | 5 | 5 | 0 |
+| A cancels before commit | 5 | 2 | 3 |
+| B completes scan | 3 | 0 | 3 |
+
+Nothing disappeared when A cancelled. The reservation was released. B's completion consumed two exactly once.
+
+A reservation blocks someone else from using part of the pool, so define what happens when it expires, the player disconnects or the action is interrupted. A client shouldn't be able to keep a resource indefinitely just by holding an interaction open. Work with engineering on the authoritative state and transaction rules.
+
+```mermaid
+flowchart TD
+    A["Request resource"] --> B{"Available?"}
+    B -->|No| C["Reject and explain"]
+    B -->|Yes| D["Reserve"]
+    D --> E{"Action commits?"}
+    E -->|Yes| F["Consume reservation"]
+    E -->|No| G["Release reservation"]
+```
+
+## Don't confuse shared contribution with shared ownership
+
+If a player supplies material to a group objective, decide whether that material still belongs to the individual or becomes part of the project. A player leaving after a contribution shouldn't be able to receive the same material back and leave the project progress unchanged unless duplication is intentional.
+
+Test the resource ledger after cancellation, completion, repeated requests and simultaneous attempts. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]].

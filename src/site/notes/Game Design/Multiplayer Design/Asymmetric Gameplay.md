@@ -40,6 +40,29 @@ Now swap roles. Ask what each person found interesting and what felt like waitin
 
 Use [[Game Design/Multiplayer Design/Team Composition and Player Roles\|role design]], [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to develop the next version.
 
+## Map the differences before tuning them
+
+In an attack-and-defend game, the attacker may have more mobility while the defender has stronger information and a shorter route to the objective. Increasing the defender's damage won't necessarily help if the real problem is that defending requires watching too many entrances at once.
+
+| Lever | Attacker example | Defender example |
+|---|---|---|
+| Information | Scouts possible entrances | Receives alarms from known areas |
+| Access | Chooses approach | Controls gates and routes |
+| Time | Must act before deadline | Can deny progress until deadline |
+| Resources | Limited breach equipment | Limited defensive repairs |
+
+Changing one lever can change several parts of the experience. An extra entrance affects defender attention, attacker movement and the value of information tools. Test the interaction rather than comparing isolated ability strength.
+
+## Make a role-swapped result meaningful
+
+Suppose two teams play both sides of a capture mode under the same conditions, and captures are the scoring unit. Team A captures three objectives as attacker. Team B captures two as attacker. The result is A 3, B 2, assuming only attacker captures count and all objectives are equivalent.
+
+Now imagine A had four minutes to attack and B had two. The comparison no longer controls for attack time. If you want a time-based tie-breaker, specify how completed and incomplete objectives are scored and which time matters before the match starts.
+
+A swap doesn't automatically remove asymmetry. A team may learn the map during the first round or benefit from seeing the other team's strategy. Alternate starting roles during tests and reset resources unless carryover is part of the intended design.
+
+For cooperative asymmetry, have people exchange roles without giving them a different objective. Ask each whether the other role had information they needed and if both roles could contribute to recovery. See [[Game Design/Multiplayer Design/Player Communication\|Player Communication]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]].
+
 ## Further reading
 
 - Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).
