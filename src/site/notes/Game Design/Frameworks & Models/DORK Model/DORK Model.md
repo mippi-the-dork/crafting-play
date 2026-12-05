@@ -2,508 +2,625 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/dork-model/","dg-note-properties":{}}
 ---
 
-The DORK Game Design Model encapsulates a comprehensive philosophy for crafting compelling player experiences in the ever-evolving landscape of game development. Comprising four fundamental principles—Deliberate Design, Organic Integration, Reliable Consistency, and Kairos Moments—this framework provides a flexible guide for developers navigating the complexities of game design.
+> **Status: In Development.** The DORK Model is an original Crafting Play framework created by Mippi. This page explains its four principles and how to put them to work.
 
-Deliberate Design ensures a seamless alignment of design decisions with user expectations, fostering intentional player actions and prioritizing user-centric decision-making. Organic Integration promotes natural player progression, challenges, and emergent gameplay, fostering an iterative and adaptable design process. Reliable Consistency focuses on maintaining a steadfast user experience and dependable team collaboration, emphasizing continuous learning, reliable tools, and consistent player interactions.
+You can build a mechanic that passes every functional test and still watch players use it in ways you didn't expect. The controls work, the damage numbers are correct, and the AI does what the spec says. But something about the experience is wrong.
 
-Kairos Moments introduce strategic timing into game design, aligning narrative elements and mechanics for maximum impact. It enables player influence on dynamic experiences, encourages effective time utilization, and balances practicality with a pursuit of excellence.
+DORK is a way to approach that kind of problem. It connects design intent, the relationships between mechanics, the reliability of the game and the timing of important moments. It also accounts for the work the team has to do to get there.
 
-Within the DORK model, these principles converge to empower developers, ensuring a harmonious blend of deliberate choices, organic growth, reliable consistency, and strategic timing. The ultimate aim is to craft games that resonate with players, offering meaningful and enjoyable experiences across diverse genres.
+| Principle | The practical question |
+|---|---|
+| Deliberate Design | Does this decision serve a clear purpose, and can the player act on it? |
+| Organic Integration | Does the feature fit the rest of the game, or are we forcing the pieces together? |
+| Reliable Consistency | Can people trust the way the game and the team operate? |
+| Kairos Moments | Is this the right moment for an action, event or change to happen? |
 
+You can use these questions alongside [[MDA Framework]], which separates rules, behavior and experience. DORK puts more emphasis on design judgment, expectations, timing and production practices. Treat it as a design lens, not a proven prediction of player behavior. The four principles can be used independently or together, depending on the problem.
+
+If you want to examine a specific information or feedback problem, the [[Clarity Model]] has a narrower focus. [[PENS Model]] looks at player motivation and experienced psychological needs from a different perspective.
 
 ## 1. **Deliberate Design:**
+
+Every feature needs a reason to exist. A player should be able to understand the possibilities the game offers, act with intent and recognize the response. That does not mean every game needs familiar controls or predictable outcomes. It means unfamiliar rules need a way for players to learn them.
 
 ### 1.1 Matching Expectations:
 
 #### Aligning Design Decisions with User Expectations:
 ##### [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]]:
-- Prioritize user satisfaction by aligning design choices with player expectations.
-- Understanding the target audience is fundamental. It involves analyzing player demographics, preferences, and the gaming conventions they are familiar with. For example, if creating a mobile game for casual players, the control scheme and overall gameplay should align with what is commonly accepted and expected in casual gaming.
-##### [[Navigating Genre Conventions \|Genre Conventions]]:
-- Adhere to established conventions within the game's genre for a familiar player experience.
-- Different game genres come with certain expectations. For instance, in a role-playing game (RPG), players often expect character progression, quests, and immersive storytelling. Straying too far from these genre conventions can lead to players feeling disoriented or disconnected.
-##### [[Creating and Maintaining Consistent Visual Language \|Consistent Visual Language]]:
-- Implement a visual style that resonates with the game's theme and meets player expectations.
-- Visual elements play a crucial role in setting expectations. If the game promises a dark and mysterious atmosphere, the visuals should consistently reflect this tone. Consistency in visual language helps in creating a coherent and immersive experience, aligning with what players anticipate.
+
+Start by identifying who you are designing for and which experience you want to support. A mobile racing game might benefit from familiar touch controls, but neither age nor platform tells you what every player wants. Observe the audience using the controls before committing to them.
+
+##### [[Navigating Genre Conventions\|Genre Conventions]]:
+
+Players bring expectations from other games. In an RPG, character development or taking on a role may matter more than a specific quest structure. You can deliberately break a familiar convention, but make sure the player has a way to understand the new rule. [[The Convention Subversion Framework]] covers that trade-off.
+
+##### [[Creating and Maintaining Consistent Visual Language\|Consistent Visual Language]]:
+
+Visual language is the pattern of cues that tells the player what an object means or what it can do. A dark visual style may serve a mysterious atmosphere, but interactable objects and dangers still need to be distinguishable. Test the cues with someone who has not been taught them.
 
 #### Reducing Confusion by Implementing Design Elements:
 
-##### [[Creating Intuitive Controls - A Deliberate Approach \|Intuitive Controls]]:
-- Design controls that are easy to understand and align with players' expectations.
-- Intuitive controls ensure that players can navigate the game world effortlessly. This includes mapping actions to buttons or gestures in a way that feels natural. For example, in a racing game, using the steering wheel motion for controlling the vehicle aligns with players' real-world expectations.
-##### [[Crafting Clarity - The Art of Clear Feedback Mechanisms \|Clear Feedback Mechanisms]]:
-- Provide immediate and clear feedback to players about their actions and the game state.
-- Players should easily understand the consequences of their actions. Visual and auditory feedback, such as indicating successful completion of a task or alerting about potential dangers, helps in creating a seamless and comprehensible gaming experience.
+##### [[Creating Intuitive Controls - A Deliberate Approach\|Intuitive Controls]]:
+
+A control is easier to learn when its relationship to the action makes sense. Steering a vehicle with a wheel can help, but existing habits, device access and the handling model also matter. Test the mapping rather than assuming the real-world analogy solves it.
+
+##### [[Crafting Clarity - The Art of Clear Feedback Mechanisms\|Clear Feedback Mechanisms]]:
+
+After a player acts, they need enough feedback to know what changed. That might be a sound, animation, icon, haptic response or combination. If the action was rejected, communicate why when the game calls for it.
+
 ##### [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]]:
-- Communicate game progression clearly, aligning with players' expectations.
-- Players should have a clear understanding of their progress within the game. Whether it's leveling up, completing missions, or unlocking new features, transparent progression aligns with players' expectations and motivates continued engagement.
-##### [[Consistent World Logic - Nurturing Player Engagement \|Consistent World Logic]]:
-- Maintain a logical and consistent world that aligns with players' mental models.
-- The game world should follow internal logic that makes sense to players. If certain actions lead to specific outcomes, this consistency builds a sense of trust and understanding. Deviations without clear reasons can lead to confusion and frustration.
+
+Show the player what progress has been made and what remains when it matters. A mission progress indicator or an unlock requirement can support planning. Hidden rewards and discoveries may be more effective when the player does not know every detail.
+
+##### [[Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic]]:
+
+If an object reacts to fire in one room and not in the next, players need a way to understand that difference. The world can contain exceptions, mysteries and surprises. The rules need enough consistency to let players learn from their actions.
 
 #### User-Centric Design Iterations:
 
 ##### **Feedback Integration:**
-- Actively incorporate player feedback into design iterations.
-- User testing, surveys, and community engagement are essential for gathering insights. Regularly integrating this feedback ensures that the game continually evolves to meet player expectations, fostering a user-centric design approach.
-##### [[Aligning Player Expectations Through Iterative Prototyping \|Iterative Prototyping]]:
-- Use iterative prototyping to refine features based on user feedback and expectations.
-- Building prototypes and obtaining user feedback in early stages allows for course correction. This iterative process ensures that the final game aligns closely with player expectations, reducing the likelihood of confusion during actual gameplay.
+
+Collect observations, interviews and community reports. A repeated complaint can tell you where to investigate, but it does not necessarily tell you how to fix the problem. Decide what to test.
+
+##### [[Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]]:
+
+Prototype the uncertain part before committing to production. If players expect an attack to interrupt an enemy and it does not, test whether the problem is a rule, a cue or the expectation set by earlier encounters.
 
 ### 1.2 Intentional Player Actions:
 #### Enabling Players to Take Actions with Deliberate Intent:
 
-##### [[Mastering Clear Action Feedback \|Clear Action Feedback]]:
-- Provide immediate and discernible feedback for player actions.
-- When players perform an action, the game should respond promptly with visual or auditory cues. This feedback reinforces a sense of agency, allowing players to feel in control and understand the consequences of their actions.
+##### [[Mastering Clear Action Feedback\|Clear Action Feedback]]:
+
+When a player presses attack, tell them whether the input was accepted. Then communicate what the attack actually did. A sword swinging through an enemy with no hit reaction makes it hard to distinguish a miss, armor or invulnerability. Feedback supports control without having to reveal every hidden rule.
+
 ##### **Intuitive Control Mapping:**
-- Map controls in a way that aligns with players' natural expectations.
-- Controls should be designed intuitively, considering the context of the game. For example, if a game involves jumping, the control for this action should be logical and easy for the player to grasp, enhancing the overall intentional action.
+
+Inputs should match the action and the context. A jump on a familiar face button can reduce training time, but a game with a grappling hook may need a different arrangement. Test it on each supported device and give players remapping options where possible.
+
 ##### **Consistent Rule Application:**
-- Apply consistent rules governing player actions throughout the game.
-- Players should be able to anticipate how their actions will be interpreted by the game. Consistency in rule application ensures that players can deliberately plan their strategies, creating a cohesive and understandable gameplay experience.
+
+If a heavy attack breaks a shield on one enemy, don't silently change that relationship for another enemy with the same shield. A different shield design or a visible defensive stance can explain an exception. Consistency is what lets players plan from prior experience.
 
 #### Allowing Flexibility for Subverting Expectations:
 
 ##### **Creative Player Choices:**
-- Encourage players to make creative and unexpected choices.
-- While maintaining consistency, the game should allow room for players to explore unconventional strategies or solutions. This flexibility enables creative expression and adds depth to the gameplay experience.
+
+Leave room for solutions you didn't write into the walkthrough. If a player lures enemies onto a pressure plate instead of fighting them, ask whether the systems support that solution and whether it damages another part of the design. Useful improvisation is different from a broken rule.
+
 ##### [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]]:
-- Incorporate narrative choices that allow for unexpected outcomes.
-- In narrative-driven games, player choices can subvert expectations and lead to diverse story arcs. Allowing for meaningful branching paths based on player decisions enhances replayability and keeps the narrative fresh and engaging.
+
+A narrative choice can deliberately challenge an expectation, but its outcome should follow from the world and its characters. Branches can reconverge without erasing all consequences. You don't need a separate ending for every choice. Track the changes that matter.
+
 ##### **Dynamic World Reactions:**
-- Design a world that dynamically responds to player actions.
-- The game world should react dynamically to player decisions, fostering a sense of immersion and responsiveness. This dynamic nature allows for unexpected consequences and outcomes, enhancing the overall depth of player interaction.
+
+Let decisions alter a system or relationship when doing so supports the experience. A destroyed bridge might change patrol routes or cut off supplies. Check what happens if the player returns later, saves, or approaches from the other side.
 
 #### Social Contract and Creative Subversion:
 
-##### [[Building and Maintaining Player Trust \|Maintaining Player Trust]]:
-- Ensure that subverting expectations does not break the player's trust.
-- While encouraging creativity, it's crucial to maintain a social contract with the player. Subversions should be engaging and surprising without violating the established rules or causing frustration. Building and preserving player trust is paramount.
-##### [[Balancing Predictability and Surprise - A Delicate Dance \|Balancing Predictability and Surprise]]:
-- Strike a balance between predictability and surprising elements.
-- The game should offer a mix of predictable and surprising moments. Too much predictability can lead to monotony, while constant surprises might be overwhelming. Striking this balance ensures that players remain engaged and excited about the evolving gameplay.
-##### [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]]:
-- Provide feedback that acknowledges and rewards creative player choices.
-- When players subvert expectations in a positive and creative manner, the game should recognize and reward these choices. Positive reinforcement encourages players to explore and experiment while contributing to the overall enjoyment of the experience.
+##### [[Building and Maintaining Player Trust\|Maintaining Player Trust]]:
 
-### 1.3 Fostering Enjoyment and Fun:
+The player is constantly building a mental model of the game, a working idea of how things behave. If a surprise breaks that model, give them a way to revise it. An unexplained failure can teach the player to stop trusting their own decisions.
+
+##### [[Balancing Predictability and Surprise - A Delicate Dance\|Balancing Predictability and Surprise]]:
+
+Predictability gives the player material to plan around. Surprise makes them reconsider that plan. A familiar enemy appearing in a new formation can change the challenge without changing the rules. You can also make a deliberately unreliable narrator part of the fiction, as long as the experience supports it.
+
+##### [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]]:
+
+Respond to unconventional solutions when they actually work. The reward might be a shorter route, a new reaction from an NPC or simply a clear confirmation of success. Don't reward every deviation with extra currency. That can make the reward system more important than the choice.
+
+### 1.3 Designing for Enjoyment and Fun:
 #### Prioritizing User Enjoyment:
 
 ##### **Engaging Game Mechanics:**
-- Design game mechanics that are inherently enjoyable and rewarding.
-- Mechanics should provide a sense of satisfaction and enjoyment, whether it's mastering a skill, solving a puzzle, or overcoming challenges. Engaging mechanics contribute significantly to the overall enjoyment of the gameplay.
+
+Identify the interaction you want players to enjoy and make it playable. For a jumping game, test the takeoff, airborne control and landing before adding a dozen obstacle types. Whether mastering a move, solving a puzzle or overcoming an enemy is enjoyable depends on what happens in play.
+
 ##### **Player-Centric Feedback:**
--Implement feedback systems that enhance player enjoyment.
-- Construct feedback mechanisms that acknowledge player achievements, progress, or skill improvement. Positive feedback reinforces a sense of accomplishment, directly contributing to the enjoyment of the gaming experience.
+
+Feedback can make achievements and improvement visible. A clear timing grade after a difficult move tells the player more than a generic celebration. If the system rewards a mistake more strongly than a skilled action, investigate the relationship between the rule and the presentation.
+
 ##### **Balanced Difficulty Curve:**
-- Establish a difficulty curve that maintains a balance between challenge and accessibility.
-- Gradually increasing difficulty ensures that players are consistently engaged without feeling overwhelmed. Striking the right balance contributes to a sense of achievement, making the game enjoyable for players of varying skill levels.
+
+A difficulty curve is the way demands change across play. It doesn't have to rise steadily. Players may need space to practice, recover or explore after a demanding encounter. Consider difficulty settings, assist options and the actual skill demands separately from accessibility.
 
 #### Minimizing Friction as a Barrier to Fun:
 
 ##### **Accessible User Interface (UI):**
-- Design an intuitive and accessible UI to reduce navigation friction.
-- A user-friendly interface minimizes confusion, allowing players to easily access game features and information. Streamlined UI contributes to a smoother, more enjoyable gaming experience.
-##### **Seamless Onboarding:**
-- Create a seamless onboarding process to reduce entry barriers.
-- Ensure that new players can quickly understand the game's core mechanics and objectives. A well-crafted onboarding experience minimizes the learning curve, enabling players to find enjoyment in the game from the start.
-##### **Eliminating Punishing Mechanics:**
-- Avoid punitive mechanics that hinder player enjoyment.
-- Identify and eliminate mechanics that disproportionately penalize players for mistakes. While challenge is essential, punitive elements that cause frustration should be carefully evaluated and adjusted to enhance overall fun.
 
-#### Enjoyment as a Holistic Experience:
+UI should make the next relevant action or piece of information easy to find. Count the steps required to equip an item and watch where players hesitate. Check contrast, text size, alternate cues and input access with UX and accessibility specialists. Don't confuse a clean-looking screen with a usable one.
+
+##### **Clear Onboarding:**
+
+Onboarding teaches a player how to begin using the rules. Introduce a mechanic in a situation where trying it makes sense. Then remove the prompt and see whether the player knows when to use it again. The second test often tells you more than a completed tutorial.
+
+##### **Eliminating Punishing Mechanics:**
+
+Punishment is not inherently bad design. Losing resources, time or progress can create meaningful stakes. Investigate punishments that do not teach anything, are hard to anticipate, or cost more than the design needs. Preserve intentional challenge.
+
+#### Enjoyment Across the Game:
 
 ##### **Narrative Engagement:**
-- Integrate narrative elements that contribute to player enjoyment.
-- A compelling story and well-developed characters add an emotional layer to the gaming experience. Narrative engagement enhances overall enjoyment, making players more invested in the game world.
+
+Give the player a reason to care about an action beyond the immediate reward when that serves the game. Characters, goals and consequences can change the meaning of a familiar interaction. A narrative moment doesn't have to stop play to work.
+
 ##### **Dynamic Player Agency:**
-- Provide players with a sense of agency and meaningful choices.
-- Allowing players to influence the narrative or game world fosters a sense of ownership. Dynamic agency ensures that player decisions impact the unfolding story, adding layers of enjoyment and replayability.
+
+Agency isn't the number of options on screen. It is the player's ability to act with meaningful effects. If two approaches produce different risks or consequences, the decision may matter even if both reach the same destination. See [[Prioritizing Player Agency]].
+
 ##### **Rewarding Exploration:**
-- Incentivize exploration by rewarding players with enjoyable discoveries.
-- Hidden secrets, easter eggs, or rewarding exploration with new content enhance the joy of discovery. Creating a world where exploration is not only encouraged but consistently rewarding contributes to player enjoyment.
+
+A secret, shortcut, unfamiliar encounter or bit of world history can be its own reward. Decide what exploration is meant to offer. If every corner contains a collectible, the player may start clearing a checklist instead of wondering what is around the corner.
+
 ### 1.4 User-Centric Decision Making:
 #### Embracing User-Centric Design:
 
 ##### **Player-Centric Design Principles:**
-- Prioritize design decisions that enhance player satisfaction and engagement.
-- Develop a deep understanding of player preferences, behaviors, and expectations. Design choices should align with player-centric principles, ensuring that the gaming experience is tailored to meet the needs and desires of the target audience.
+
+Define the experience and audience before choosing the feature. What behavior do we want to support? What would make that behavior difficult or unappealing? Don't interpret player-centric design as a requirement to please everyone or implement every request.
+
 ##### **Empathy-Driven Design:**
-- Foster empathy to create experiences that resonate with players emotionally.
-- Understand the player's perspective, preferences, and emotions. Design choices driven by empathy lead to more meaningful and relatable gaming experiences, enhancing player satisfaction and connection with the game.
+
+Put yourself in the situation of someone encountering the game for the first time. You know which lever opens the gate because you built the level. A player may think it activates a machine. Observe that interpretation and examine the cues that led to it.
+
 ##### **Usability Testing:**
-- Conduct regular usability testing to identify and address user experience issues.
-- Actively involve players in testing scenarios to gather real-time feedback on user interactions, difficulties, and preferences. Usability testing is integral to refining design choices, ensuring they align with user expectations.
+
+Give participants a task with a clear starting state and let them attempt it without coaching. Record misunderstandings, hesitation, mistakes and workarounds. Usability testing answers questions about comprehension and interaction. It doesn't establish whether the underlying game is fun by itself.
 
 #### Gathering Player Feedback:
 
 ##### **Continuous Feedback Loops:**
-- Establish mechanisms for ongoing player feedback throughout development.
-- Implement systems that facilitate the continuous collection of player opinions, suggestions, and concerns. Regular feedback loops provide valuable insights that can inform iterative design adjustments, enhancing overall satisfaction.
+
+Set up a repeatable way to turn observations into questions, decisions and retests. A report that a weapon feels weak might reflect damage, hit feedback, range or an animation delay. Investigate those possibilities before committing to a buff.
+
 ##### **Community Engagement:**
-- Foster a community that actively engages with the development process.
-- Create spaces for players to share feedback, ideas, and experiences. Actively participate in community discussions to understand player sentiment and gather qualitative insights that contribute to informed design decisions.
+
+Community discussions can reveal scenarios the team hasn't encountered. A public forum can overrepresent experienced or frustrated players, though. Combine reports with playtests and other evidence, and work with community managers on moderation and expectations.
+
 ##### **Surveys and Analytics:**
-- Utilize surveys and analytics tools to gather quantitative data on player preferences.
-- Implement surveys to gather structured feedback and leverage analytics tools to understand player behavior. This data-driven approach provides a comprehensive understanding of player preferences, aiding in strategic decision-making.
+
+Surveys capture what players say they think or feel. Analytics record selected behaviors in a particular build. A high quit rate at a mission could reflect difficulty, a bug, session length or something outside the game. Use [[Defining Success Metrics]] to choose measurements that address the actual question.
 
 #### Adaptive Design:
 
 ##### **Agile Development Practices:**
-- Embrace agile methodologies to facilitate iterative design and rapid adaptations.
-- Agile practices, such as sprints and iterative development cycles, allow for quick adjustments based on player feedback. This adaptive approach ensures that design decisions remain aligned with player expectations throughout the development process.
+
+Short development cycles can give a team opportunities to change course, but no particular process guarantees good design. Use a prototype, review or sprint to answer a specific question. Don't let the schedule turn a feature that hasn't been validated into a permanent commitment.
+
 ##### **Responsive Design Teams:**
-- Cultivate a responsive design team that actively incorporates player feedback.
-- Foster a collaborative and responsive environment where designers, developers, and other team members are receptive to player input. A dynamic team adapts design choices based on continuous feedback, ensuring a user-centric approach.
+
+Make it clear who owns a feedback issue and which disciplines need to be involved. Design can identify a readability problem, but animation or audio may own the best solution. Share a test that lets everyone judge whether the change worked.
+
 ##### **Transparency in Development:**
-- Maintain transparency about design decisions and the development process.
-- Keep players informed about the reasoning behind design choices, upcoming features, and adaptations. Transparent communication fosters trust and encourages players to actively engage in the user-centric decision-making process.
+
+Communicate the intent behind important decisions when it helps players understand the game. A proposed feature is not a release commitment. Keep uncertainty visible and coordinate public messages with the people responsible for them.
 
 ## 2. **Organic Integration:**
+
+A feature can work perfectly on its own and fight the rest of the game. Look at the interaction between systems, pacing and player goals. See [[The Hybridization Collision Matrix]] for a way to investigate those conflicts. On the development side, iteration allows good ideas to change instead of forcing an early plan to remain fixed.
 
 ### 2.1 Player Discoverability and Progression:
 
 #### Facilitating Organic Discovery:
 
 ##### **Guided Exploration:**
-- Foster exploration through seamless integration of game elements.
-- Design environments that guide players naturally, ensuring they discover elements organically. Integrated cues, such as environmental storytelling and subtle visual/audio hints, promote exploration without explicit guidance.
+
+Guide with the world where you can. A lit doorway, the sound of machinery or evidence of recent movement might suggest a route without a waypoint. Test whether players notice the cue and whether alternative sensory cues are needed.
+
 ##### **Emergent Storytelling:**
-- Allow narrative elements to emerge organically from player actions.
-- Design a dynamic narrative that unfolds based on player choices and interactions. This organic approach ensures that the story evolves naturally, adapting to the player's decisions and creating a personalized experience.
+
+Emergent storytelling comes from events players encounter or cause through the rules. A rescue that succeeds because a bridge collapses behind the pursuers can become a story worth telling. Authored dialogue and set pieces can support those events, but aren't the same thing.
+
 ##### **Nonlinear Discovery Paths:**
-- Provide multiple, non-linear paths for players to discover game elements.
-- Create diverse routes and optional areas within the game world. This approach allows players to choose their path of exploration, promoting replayability and ensuring that each playthrough offers a unique discovery experience.
+
+Offer optional routes when their differences are useful. One path might expose a threat early while another conceals it but costs more time. Give the player enough information to distinguish the options. Nonlinear routes don't automatically produce a different experience on every run.
 
 #### Balancing Progression:
 
 ##### **Dynamic Challenge Scaling:**
-- Dynamically adjust challenge difficulty based on player performance.
-- Implement systems that adapt the difficulty level to the player's skill, ensuring a challenging yet not overly frustrating experience. This dynamic scaling maintains engagement without hindering progression.
+
+Adaptive difficulty changes demands in response to some measure of performance. It can help if players are stuck, but it can also undermine mastery or make the rules feel inconsistent. Decide which adaptation is appropriate, its limits, and what the player should know about it.
+
 ##### **Organic Skill Growth:**
-- Align skill progression with the natural development of player abilities.
-- Design a progression system that mirrors the organic growth of player skills. Challenges and obstacles should become progressively more complex as players become more proficient, creating a seamless integration of skill development and game advancement.
+
+Introduce a new demand after players have practiced its component skills. A later platforming sequence might combine wall jumps and moving hazards the player has already learned separately. Watch for the players who don't understand the connection between the exercises.
+
 ##### **Living Game World:**
-- Create a living, breathing game world that evolves organically.
-- Develop systems where the game world reacts to player actions and evolves over time. This living environment enhances immersion, making the world feel dynamic and responsive to player choices.
+
+World changes can make a location worth revisiting. NPC schedules, changing resources or the consequences of a previous mission can all contribute. A full simulation is optional. Choose the smallest set of behaviors that supports the experience.
 
 #### Feedback and Iteration:
 
 ##### **Player-Generated Content:**
-- Allow players to contribute to the game world through organic interactions.
-- Design systems that enable players to create content, influencing the game world through their actions. This player-generated content adds depth and diversity, contributing to the organic evolution of the overall experience.
+
+Players can shape a world through building, customization, authored levels or shared content. Decide what the systems allow and what happens when content conflicts with other players or rules. Shared content needs moderation, compatibility and support appropriate to its scope.
+
 ##### **Iterative World Design:**
-- Embrace an iterative approach to continuously refine the game world.
-- Regularly update the game world based on player feedback and evolving design goals. An iterative design process ensures that the world remains dynamic, adapting to player preferences and creating an ever-evolving player experience.
+
+Watch how people navigate a prototype before polishing the environment. Move a landmark, adjust a route or change the cue that sends players toward a goal. Compare the next test. A level can be visually finished and still be unclear.
+
 ##### **Balancing Exploration and Structure:**
-- Strike a balance between free-form exploration and maintaining a structured game world.
-- Design environments that offer freedom for exploration while maintaining a coherent and structured world. This balance ensures that players can explore organically while still following a compelling and engaging progression.
+
+Structure gives exploration direction. Freedom gives the player room to choose. A recognizable landmark, safe return route or optional side area can support both. Test whether the player knows enough to decide without prescribing every move.
 
 ### 2.2 Challenges and Emergent Gameplay:
+
+When two systems interact, don't assume the only useful outcome is the one you originally designed. [[MDA Framework]] distinguishes rules from the behavior that emerges when people play with them.
 #### Organic Challenges:
 
 ##### **Mechanics-Driven Challenges:**
-- Align challenges with the fundamental mechanics of the game.
-- Design challenges that directly relate to the core mechanics, ensuring that players engage in activities inherent to the game's systems. This approach fosters a natural connection between challenges and gameplay, making them an integral part of the overall experience.
+
+Build challenges around interactions the game is asking players to learn. If a game is about movement, a difficult fight might test positioning rather than require a new inventory minigame. A challenge that never uses the central mechanics may be intentional, but needs a reason.
+
 ##### **Contextualized Obstacles:**
-- Integrate challenges seamlessly into the game world.
-- Ensure challenges make contextual sense within the narrative and the environment. This contextualization provides players with a sense of immersion, as challenges feel like organic extensions of the world they inhabit.
+
+Place an obstacle where it makes sense in the world and the play sequence. A collapsed bridge can create a traversal problem and tell the player something about the setting. A mechanically identical invisible barrier might be harder to understand.
+
 ##### **Player-Driven Difficulty:**
-- Allow player choices to influence the difficulty of challenges.
-- Implement systems where player decisions impact the complexity of challenges. This player-driven approach ensures that challenges adapt to individual playstyles, providing a personalized and organic difficulty curve.
+
+Let players influence how demanding an encounter is through choices such as route, equipment or timing. A dangerous shortcut may save time but expose them to a strong enemy. That trade-off works only if the options and consequences are legible enough to choose.
 
 #### Embracing Emergent Gameplay:
 
 ##### **Dynamic System Interactions:**
-- Create systems that interact dynamically, giving rise to emergent scenarios.
-- Design game elements with behaviors that can interact in unforeseen ways. The emergent nature of these interactions leads to spontaneous and unscripted gameplay scenarios, enhancing replayability and player engagement.
+
+Systems that share state can produce useful combinations. Fire spreads to flammable objects, which can change cover, enemy movement or available routes. Test edge cases as well as intended uses. A single unexpected interaction may become a new tactic or a serious exploit.
+
 ##### **Adaptable AI and NPCs:**
-- Develop AI and NPCs with adaptive behaviors.
-- Create non-player entities that respond organically to player actions and the game environment. This adaptability ensures that encounters with AI and NPCs yield diverse and emergent outcomes, contributing to a more dynamic and unpredictable gameplay experience.
+
+AI can respond to changed conditions through rules, state and perception. A guard that investigates a missing ally creates another problem for a stealth player. Build responses the player can learn and anticipate where the design requires it. More complex AI isn't automatically better AI.
+
 ##### **Player-Environment Interaction:**
-- Enable players to influence and shape the game world through interactions.
-- Design environments that respond to player actions, allowing them to have a meaningful impact on the world. This player-environment interaction fosters emergent gameplay as the consequences of actions unfold in unexpected ways.
+
+Let actions change the properties of the environment if those changes produce useful decisions. Destroying a barricade can open a path for both sides. Check navigation, collision, state persistence and feedback with the relevant disciplines.
 
 #### Dynamic Iteration :
 
 ##### **Iterative Challenge Design:**
-- Continuously refine and balance challenges based on player feedback.
-- Regularly update and adjust challenges in response to player experiences and feedback. An iterative approach ensures that challenges remain engaging, adapting to player preferences and evolving skill levels.
+
+Test what players actually struggle with, not only whether they succeed. If they keep failing a dodge, the warning might be unreadable or the input window might be too tight. Change one candidate cause at a time when practical.
+
 ##### **Dynamic Difficulty Adjustment:**
-- Implement systems for dynamic difficulty scaling based on player performance.
-- Allow the game to adjust difficulty dynamically, ensuring that challenges remain challenging but not overly frustrating. This dynamic difficulty adaptation creates a more fluid and organic gaming experience.
+
+Dynamic difficulty adjustment is one possible response to variation in performance. It differs from authored progression, player-selected difficulty and difficulty choices made through play. Test the adaptation itself, including unusual cases such as players deliberately performing poorly.
+
 ##### **Player Stories and Experiences:**
-- Encourage players to share emergent gameplay stories.
-- Design systems that allow players to create and share their unique gameplay experiences. This player-driven narrative contributes to the richness of the game's community and encourages an organic exchange of stories.
+
+A good emergent encounter can give a player something worth recounting. Replays, screenshots or shareable encounters may help if they fit the project. Make sharing optional and consider privacy and moderation rather than assuming players want to broadcast their play.
 
 ### 2.3 Natural Design Processes:
 
 #### Encouraging Organic Design Processes:
 
 ##### **Iterative Ideation:**
-- Foster an iterative and organic ideation process.
-- Encourage designers to explore ideas iteratively, allowing concepts to evolve naturally over time. This approach facilitates the organic growth of innovative and well-developed game elements.
+
+An early idea should be allowed to change. Keep the problem and the intended experience visible while exploring different solutions. A new prototype that solves the same problem more simply might deserve to replace the original implementation.
+
 ##### **Collaborative Evolution:**
-- Promote collaboration for the evolution of design concepts.
-- Facilitate a collaborative environment where team members contribute to the evolution of design concepts. This collaborative evolution ensures that ideas benefit from diverse perspectives, leading to more comprehensive and refined outcomes.
+
+Invite the people who will implement and support a feature into its design discussion. An animator might identify a readable pose that removes the need for another UI icon. The designer still needs to evaluate whether the change solves the player-facing problem.
+
 ##### **Adaptive Prototyping:**
-- Embrace adaptive prototyping for organic development.
-- Implement a prototyping process that adapts to the evolving nature of game design. This allows for the exploration of different mechanics, features, and ideas, ensuring that the design process remains flexible and responsive to emerging concepts.
+
+Build the prototype around the uncertainty you need to resolve. A greybox can test spatial movement, a paper exercise can test an economy and a rough sequence can test pacing. Change the prototype when the next question requires something different.
 
 #### Naturalness and Coherence in Art:
 
 ##### **Organic Aesthetic Development:**
-- Develop game aesthetics organically.
-- Encourage artists to explore and refine visual styles iteratively, allowing the game's aesthetic to naturally emerge. This approach ensures that the visual elements align with the overall design, contributing to a cohesive and immersive player experience.
+
+Art direction sets visual goals. Design communicates what the player needs to understand and do. Explore styles together in the context of play, rather than expecting a set of attractive standalone assets to make a readable scene.
+
 ##### **Storytelling Integration:**
-- Integrate storytelling organically into visual design.
-- Ensure that visual elements naturally contribute to the narrative, creating a seamless connection between art and storytelling. This integration promotes a sense of naturalness in the visual representation of the game world.
+
+Work with art and narrative to make the environment carry story information. An abandoned tool or damaged door can show what happened earlier. Check whether the clue is visible when players approach from likely routes.
 
 #### Coherent Communication:
 
 ##### **Clear and Organic Communication:**
-- Foster clear and organic communication within the team.
-- Cultivate an environment where team members communicate ideas in a clear and natural manner. Effective communication ensures that design concepts, feedback, and updates are shared seamlessly, contributing to a cohesive development process.
+
+Write a design decision in terms of behavior, constraints and expected results. Rather than asking for a 'more polished dodge', specify whether the issue is movement distance, input acceptance, readability or recovery.
+
 ##### **Transparent Decision-Making:**
-- Ensure transparency in decision-making processes.
-- Promote openness in decision-making, allowing team members to understand the rationale behind design choices. Transparent decision-making fosters a sense of coherence in the development process, aligning the team towards common goals.
+
+Record why a decision was made, what evidence supported it and which alternatives were considered. Then someone revisiting it can tell whether its assumptions still apply. This is especially useful when the people who made the original decision have moved to other work.
 
 #### Embracing Collaboration:
 
 ##### **Cross-Disciplinary Collaboration:**
-- Facilitate collaboration across different disciplines.
-- Break down silos between disciplines (design, art, programming) to encourage cross-disciplinary collaboration. This collaborative approach ensures that each aspect of the game naturally complements the others, resulting in a coherent and integrated final product.
-##### **Team Synergy:**
-- Promote synergy within the development team.
-- Cultivate an environment where team members work cohesively towards shared objectives. Team synergy ensures that individual efforts contribute organically to the overall success of the project, creating a sense of unity in the development process.
+
+Agree on shared interfaces between disciplines. If a destructible wall changes paths, design needs the intended behavior, art needs the available visual states, and engineering needs to understand collision and navigation requirements.
+
+##### **Team Coordination:**
+
+Coordination means everybody knows what they are responsible for and how their work affects the other parts. A shorter recovery animation may affect combat tuning, animation transitions and network behavior. Review the change together.
 
 ### 2.4 Structured yet Organic:
 ##### **Structural Balance:**
-- Establish a structural framework that balances order and organic evolution.
-- Create a framework that provides a foundational structure for the game's design while allowing for flexibility and evolution. Striking a balance ensures that the game maintains coherence and consistency, resembling the harmony found in nature's structured yet ever-evolving systems.
+
+Design pillars and constraints exist to protect the experience, not to freeze every early idea. A project can have stable rules at the point where systems depend on them while leaving other areas open to experiment.
+
 ##### **Flexibility in Design Evolution:**
-- Allow for organic evolution within the established structure.
-- Design the framework to accommodate organic growth and changes. This flexibility ensures that the game can evolve naturally over time, responding to emerging ideas, player feedback, and the dynamic nature of game development.
+
+Make changes where the evidence points rather than trying to make every feature infinitely flexible. When a change affects another system's assumptions, identify the dependency and migration or retest needed.
+
 ##### **Natural Flow in Gameplay:**
-- Emphasize a natural feel in both gameplay and overall design.
-- Design gameplay mechanics and overall game elements to provide a natural and intuitive experience for players. This natural flow enhances player engagement and immersion, creating an environment that feels harmonious and cohesive.
+
+Look at the transition from one activity to another. If players spend more time fighting menus than planning an attack, they may be dealing with unnecessary interaction friction. But a deliberate planning pause might be the desired rhythm in another game.
+
 ##### **Evolving Design Principles:**
-- Allow design principles to evolve organically.
-- Instead of rigidly adhering to static design principles, embrace an approach where design principles can evolve organically. This allows for continuous improvement and adaptation to changing player preferences and industry trends.
+
+Principles can change when the game you are actually building turns out to differ from the original concept. Record why a pillar or constraint changed and review its effects on decisions already made. Don't revise principles merely to justify a problematic feature.
+
 ##### **Nature-Inspired Coherence:**
-- Resemble the harmony of nature in design coherence.
-- Take inspiration from the harmonious and interconnected aspects of nature to inform the overall design coherence. This can involve studying natural systems, patterns, and rhythms to infuse a sense of organic unity into the game's structure and aesthetics.
+
+Nature can suggest patterns worth exploring, such as branching paths, layered rhythms or interdependent resource cycles. Translate the pattern into an actual rule or readable structure. Natural systems can be complicated, unstable and difficult to interpret, so nature itself isn't proof of good design.
+
 ##### **Guided Evolution:**
-- Provide guidance for the organic evolution of the design.
-- While allowing for organic growth, establish guidelines that provide direction for the evolving design. This ensures that the game's evolution remains aligned with the initial vision and goals, preventing divergent paths that could compromise coherence.
+
+Set boundaries for experiments. Define what an iteration is meant to preserve and what can change. If a prototype starts developing a different player fantasy, discuss whether that is a useful change of direction or a distraction.
+
 ##### **Adaptability to Emergent Gameplay:**
-- Adapt to emergent gameplay within the established structure.
-- Design the framework to be adaptable to emergent gameplay scenarios. This involves anticipating and accommodating unexpected player interactions and behaviors, allowing the game to respond organically while maintaining a sense of order.
+
+Observe unexpected strategies before fixing them. An unintended traversal technique might open interesting choices, or it might bypass every important obstacle. Decide whether to retain, constrain or correct it based on how it affects the intended game.
 
 ### 2.5 Early Failure as a Natural Aspect:
 
 ##### **Cultural Embrace of Failure:**
-- Promote a culture where early failure is accepted as a natural aspect of design iteration.
-- Foster an environment where team members understand that encountering failures in the early stages of design is not only acceptable but expected. This cultural shift encourages open communication about failures and sets the stage for continuous improvement.
+
+A prototype that disproves an idea can save the team a great deal of work. Make it safe to report those results. That doesn't mean every failure is useful. A test needs a question and a reliable way to observe the outcome.
+
 ##### **Learning Opportunities:**
-- View failures as opportunities for organic growth and improvement.
-- Emphasize that failures are valuable learning opportunities. Encourage the team to analyze and learn from early failures, using them as stepping stones for iterative improvements. This mindset shift transforms failures into organic catalysts for growth.
+
+After a failed test, identify what the evidence actually tells you. A movement prototype might fail because the idea isn't compelling or because the input was broken. Separate the design result from implementation problems before abandoning the idea.
+
 ##### **Iterative Design Mindset:**
-- Instill an iterative design mindset.
-- Embrace the notion that design is an iterative process, and failures are natural checkpoints in that process. Encourage the team to iterate on ideas, learn from failures, and progressively refine the design based on insights gained from each iteration.
+
+Treat design as a cycle of questions and tests, not a series of permanent decisions. Keep versions where useful. A good result in one encounter may fail in a different context, so check the intended range of use.
+
 ##### **Risk-Taking Culture:**
-- Cultivate a culture that values calculated risk-taking.
-- Acknowledge that innovative design often involves risks, and some of these risks may lead to failures. Promote a culture where team members feel empowered to take calculated risks, knowing that failures are part of the organic journey toward groundbreaking ideas.
+
+Take risks where the potential learning or experience justifies them. Define the timebox, what you need to know and when you'll stop. Keep expensive production dependencies out of an experiment until you understand them.
+
 ##### **Communication Transparency:**
-- Facilitate transparent communication about failures.
-- Create an environment where team members feel comfortable communicating about failures openly. Transparent communication allows the team to collectively understand the reasons behind failures and collaboratively strategize solutions, fostering a shared sense of responsibility.
+
+Report the failed scenario, expected result, actual result and uncertainty. Avoid assigning blame to the person who built the test. A clear report makes it easier for somebody else to reproduce or challenge the result.
+
 ##### **Celebrating Growth from Failure:**
-- Celebrate the growth and improvements resulting from failure.
-- Shift the focus from the failure itself to the subsequent growth and improvements. Celebrate instances where failures have led to positive changes, reinforcing the idea that failures are integral to the organic development process.
+
+Recognize when an experiment changed a team's understanding of the problem. The value is the learning and the better decision, not the failure itself. Don't turn repeated avoidable mistakes into a celebration.
+
 ##### **Continuous Improvement Loop:**
-- Establish a continuous improvement loop fueled by early failures.
-- Design a process where early failures trigger a continuous improvement loop. This loop involves analyzing failures, implementing changes, and using the insights gained to inform subsequent iterations. The goal is to create a system where failures contribute to organic and ongoing improvement.
+
+Use the [[Design Health Check Workbook]] to turn a recurring issue into a hypothesis, candidate fix and test. When a change creates another problem, record that relationship. The goal is to learn, not merely to keep iterating forever.
 
 ## 3. **Reliable Consistency:**
+
+Reliability is about the player and the team. If a door behaves one way in one encounter and differently in the next, the player needs a reason they can understand. If a designer cannot reproduce a bug in a build, the team needs reliable tools and processes. Design defines the player-facing requirements. Engineering, QA, production and support own their respective decisions with design.
 
 ### 3.1 Player-Centric Assurance:
 
 #### Consistent User Experience & Usability
 
 ##### Consistent User Experience:
-- Prioritize a consistent user experience, ensuring expected actions result in reliable outcomes.
-- Emphasize delivering a consistent experience. Design mechanics and interactions aligning with user expectations, reducing variability for a reliable game experience.
+
+Reliability means the player can learn how the interaction works and use that knowledge somewhere else. Random outcomes, changing conditions and intentional exceptions can be part of a consistent system. The rules governing them still need to make sense.
+
 ##### Usability Testing:
-- Employ usability testing to identify and address potential points of confusion or frustration for players.
-- Integrate usability testing to gather insights into player interactions. Refine design elements based on feedback, enhancing overall usability for a smoother player experience.
+
+Test a task across different contexts, not only the best-case version. If an inventory tooltip works when the player is safe but becomes unreadable under combat pressure, the problem may be context rather than the tooltip itself.
 
 #### Responsive Updates & Anticipation
 
 ##### Responsive Updates:
-- Regularly update and optimize game mechanics based on player feedback to enhance reliability.
-- Establish a feedback loop through updates. Analyze player feedback to improve reliability, optimize mechanics, and enhance the gaming experience.
+
+Review proposed updates against what players currently know and depend on. An update that fixes an issue for beginners could remove an established expert technique. Decide whether the change is intentional and communicate it when necessary.
+
 ##### Anticipating User Expectations:
-- Anticipate user expectations and design with foresight.
-- Proactively consider user expectations when designing game mechanics. Ensure the game responds in line with anticipated user interactions for a reliable and user-friendly experience.
+
+Look at the expectations established by the controls, genre, earlier encounters and presentation. A player may expect a second jump after seeing a familiar animation. If that assumption is incorrect, decide whether the cue or the rule should change.
 
 #### Feedback Management & Support
 
 ##### Feedback Channels:
-- Establish reliable channels for gathering player feedback and ensure a consistent dialogue with the player community.
-- Create communication channels for player feedback. Actively engage with players, addressing concerns promptly, reinforcing a reliable relationship.
+
+Give players a clear route for reporting issues. Ask for information that makes a report actionable, such as platform, build and reproduction steps. The design team should receive relevant findings without having to monitor every channel.
+
 ##### Customer Support Reliability:
-- Provide reliable customer support to address player inquiries, issues, and concerns promptly.
-- Establish a robust customer support system for efficient issue resolution, reinforcing player trust and contributing to a positive player experience.
+
+Support owns the process for helping players resolve issues. Design can supply intended behavior and known edge cases, and engineering can investigate defects. An issue should have a route to the right owner without requiring the player to diagnose it.
+
 ##### Transparency in Communication:
-- Maintain transparency with players regarding updates, patches, and changes to foster a reliable relationship.
-- Keep players informed about game evolution. Transparency builds trust by providing clear information, ensuring confidence in the gaming experience's reliability.
+
+Explain relevant rules, corrections and known problems. If a change has not been approved or tested, communicate uncertainty rather than announcing it as a promise.
 
 ### 3.2 Development Team Dependability:
 ##### Effective Communication and Collaboration:
-- Foster effective communication and dependable collaboration within the development team.
-- Prioritize open communication channels and collaborative practices within the team. Regular and transparent communication ensures that team members are on the same page, reducing the chances of misunderstandings and fostering a dependable working environment.
+
+Agree on intended behavior and ownership before splitting a system across disciplines. Put important decisions where affected people can find them. A verbal agreement that never reaches the implementation team is not a reliable handoff.
+
 ##### Version Control Systems and Project Management Tools:
-- Implement version control systems and project management tools to ensure a reliable and organized development process.
-- Utilize version control systems such as Git and project management tools like Jira or Trello. These tools enhance collaboration, organization, and traceability in the development process. They contribute to the reliability of tracking changes, managing tasks, and coordinating efforts among team members.
+
+Version control records changes and helps teams collaborate. Git and project management tools such as Jira or Trello serve different purposes. Choose tools with the team responsible for the pipeline, and agree on how to track work, changes and the build under test.
+
 ##### Cultivation of a Culture of Accountability:
-- Encourage a culture of accountability, where each team member is reliable in meeting deadlines and fulfilling responsibilities.
-- Instill a sense of responsibility and accountability within the team. Encourage individuals to meet deadlines, fulfill assigned tasks, and take ownership of their responsibilities. A culture of accountability ensures a dependable workflow, contributing to the overall reliability of the development process.
+
+Accountability means owning an agreed outcome and raising problems before they become surprises. It does not mean pretending an uncertain estimate is a guaranteed deadline. Production helps manage schedule and risk while each discipline owns its decisions.
+
 ### 3.3 Continuous Learning and Adaptation:
 ##### Learning Culture Implementation:
-- Implement assured learning processes that encourage skill development and innovation.
-- Integrate structured learning processes into the development workflow. These processes should focus on skill development and innovation, providing team members with opportunities to enhance their capabilities continually. Assured learning processes contribute to the team's adaptability and growth.
+
+Give people time and opportunities to learn the skills the project needs. A designer may need to understand how a state machine works without becoming responsible for maintaining the engine. Share knowledge that reduces dependencies and makes collaboration easier.
+
 ##### Cutting-Edge Training Program:
-- Establish a reliable training program for team members to stay updated on the latest tools, technologies, and industry best practices.
-- Develop a systematic and reliable training program that ensures team members are well-versed in the latest tools, technologies, and industry best practices. Regular training sessions keep the team informed and equipped to apply cutting-edge knowledge to their work.
+
+Training should solve a real problem. A short session on the team's encounter tools may save more time than teaching everyone a new technology. Decide where deeper specialization is valuable and where working knowledge is enough.
+
 ##### Cultivating Adaptive Mindsets:
-- Embrace an adaptive mindset, promoting the reliable exploration of new concepts while learning from both successes and failures.
-- Encourage a mindset that embraces change and innovation. Team members should be open to exploring new concepts reliably, understanding that both successes and failures contribute to the learning process. An adaptive mindset ensures that the team can effectively respond to evolving industry trends and challenges.
+
+Be willing to revise an approach when it stops serving the project. New tools and methods deserve evaluation against the team's actual constraints. Stability can be more valuable than switching to something newer.
 
 ### 3.4 Reliable Tools and Practices:
 ##### Strategic Tool Selection:
-- Choosing development tools strategically for reliability and minimizing unexpected issues.
-- Evaluate and select tools that align with the project's requirements, emphasizing reliability to minimize unexpected challenges during development.
+
+Tools should help the team build, test and maintain the work. Evaluate a candidate against the tasks people actually do, including restore, collaboration and failure cases. Engineering or tools specialists own technical decisions with input from the people using them.
+
 ##### Proactive Software Maintenance:
-- Regularly update and maintain software and hardware to ensure a reliable development environment.
-- Implement proactive maintenance schedules to keep software and hardware up-to-date, reducing the risk of unforeseen issues and ensuring a stable development environment.
+
+Software and hardware need maintenance, but updating everything as soon as a new version appears can break a production pipeline. Plan updates with the responsible teams. Test compatibility on a safe branch or environment and keep a rollback route.
+
 ##### Coding Standards and Best Practices:
-- Establish coding standards and best practices for creating reliable and maintainable code.
-- Define coding standards to promote consistency and best practices that enhance code reliability. This ensures the creation of maintainable code throughout the development process.
+
+Engineering owns code standards and implementation practices. Designers working in visual scripting or data tools also benefit from naming conventions, understandable graphs and documented assumptions. Agree on standards appropriate to the work.
+
 ##### Version Control Implementation:
-- Implementing robust version control systems for reliable code management.
-- Integrate version control systems to track changes, collaborate effectively, and maintain a reliable codebase throughout the development lifecycle.
+
+Record changes in version control and understand the team's branching, review and recovery procedures. Binary assets may need different collaboration practices from text files. Don't rely on a shared folder as a substitute for a tested recovery process.
+
 ##### Test-Driven Development:
-- Utilize Test-Driven Development for reliable code development.
-- Embrace TDD methodologies to ensure the reliability of code by writing tests before implementing functionality, reducing the likelihood of defects.
+
+Test-driven development means writing a test of expected behavior before implementing the code that satisfies it. It is one engineering practice, not a way to prove that a mechanic is fun. Design can help specify observable acceptance criteria, and engineering chooses the appropriate testing approach.
+
 ##### Continuous Integration:
-- Implementing continuous integration practices for reliable and efficient development workflows.
-- Integrate continuous integration processes to automatically validate code changes, ensuring reliability and efficiency in the development workflow.
+
+Continuous integration runs agreed checks when changes are integrated into a project. A successful build doesn't prove the game design works. Automated checks can verify specific behavior, while QA and playtests investigate other parts of the experience.
+
 ##### Tool and Technology Training:
-- Provide ongoing training on tools and technologies for reliable utilization.
-- Facilitate training sessions to keep the development team updated on the effective and reliable use of tools and technologies.
+
+Teach people how to use the tools in the actual pipeline. Include how to verify a result, report a bug and recover from a mistake. Update instructions when the tools change rather than relying on an old recording that no longer applies.
 
 ### 3.5 Consistent Player-Team Interaction:
 ##### Reliable Player Feedback Channels:
-- Establish reliable channels for gathering player feedback.
-- Create accessible and consistent channels for players to provide feedback, ensuring a reliable flow of information from the player community.
+
+Choose a few maintained feedback channels and explain their purpose. A bug report form, community discussion and research session collect different kinds of information. A consistent channel makes follow-up easier.
+
 ##### Prompt Customer Support:
-- Provide reliable customer support for timely issue resolution.
-- Set up a responsive customer support system to address player inquiries, issues, and concerns promptly, reinforcing a reliable player experience.
+
+Support and production should agree on priorities and escalation routes. A broad outage calls for a different response from a balance suggestion. The team should avoid promising response times it can't support.
+
 ##### Transparent Communication Practices:
-- Maintain transparency with players regarding updates and changes.
-- Communicate updates, patches, and changes transparently to players, fostering trust through reliable and open communication.
+
+Tell players what changed, which known issues remain and where they can get help. Keep public statements consistent with the build and the team's approved plans.
+
 ##### Community Engagement Platforms:
-- Establish reliable platforms for community engagement.
-- Utilize consistent platforms, such as forums and social media, to engage with the player community, ensuring a reliable space for interaction.
+
+Maintain community spaces appropriate to the game and the audience. Forums, social media and official communities can support discussion, but each needs rules, moderation and ownership. A player should not need inside connections to report a problem.
+
 ##### Feedback Integration into Development:
-- Integrate player feedback into the development process consistently.
-- Establish processes to consistently integrate player feedback into development decisions, ensuring a reliable feedback loop between players and the development team.
+
+Translate feedback into issues, questions or opportunities. Record evidence and which part of the team should investigate it. Decide what to act on according to impact and the design goals, rather than the volume of a discussion alone.
+
 ##### Iterative Transparency in Development:
-- Maintain transparency throughout the development process.
-- Provide ongoing updates to players about the development process, reinforcing a reliable and transparent relationship between the development team and the player community.
+
+A work-in-progress update can help players understand why a decision changed. Be clear about what is still experimental, what is committed and what has shipped. Coordinate with the people responsible for external communication.
 
 ### 3.6 Dependable Update Releases:
 ##### Scheduled Release Planning:
-- Develop a reliable schedule for game updates and releases.
-- Plan updates and releases on a dependable schedule, providing players with a predictable timeline for new content and improvements.
+
+Plan releases around readiness, dependencies and the team's ability to support them. A predictable schedule can help players plan, but a date should not override important stability, security or accessibility issues.
+
 ##### Rigorous Update Testing:
-- Ensure thorough testing of updates to maintain stability.
-- Conduct rigorous testing of updates to identify and address potential issues, maintaining the stability and reliability of the game.
+
+Test updates against the intended behavior and affected systems. Check regression cases, save compatibility and what happens when the player encounters existing state. QA and engineering determine suitable test coverage with design. Plan a rollback or recovery path.
+
 ##### Transparent Release Communication:
-- Communicate release schedules and changes transparently.
-- Keep players informed about release schedules, changes, and the reasoning behind them. Transparent communication builds player trust and manages expectations.
+
+Publish clear notes that match the actual changes. Explain player-facing effects that may not be obvious, especially if established strategies or controls change. Communicate dates and availability only when the appropriate teams have confirmed them.
+
 ##### Player-Informed Release Planning:
-- Incorporate player feedback into release planning.
-- Gather and consider player feedback when planning updates, ensuring that new content and changes align with player preferences and expectations.
+
+Use player feedback to identify problems and opportunities for future releases. Consider how often the issue occurs, its impact, the affected players and the cost of a change. Not every highly requested feature serves the same game.
+
 ##### Proactive Issue Resolution:
-- Proactively address issues that arise post-release.
-- Monitor player feedback and promptly address any issues that arise after an update, demonstrating a commitment to reliable issue resolution.
+
+Watch for problems following a release and route them to the appropriate owners. A design regression may need a tuning fix, while a crash or data loss needs engineering and QA. Escalate according to impact and communicate known workarounds when appropriate.
+
 ##### Adaptive Release Strategies:
-- Adapt release strategies based on player response.
-- Be open to adjusting release strategies based on player feedback and response, demonstrating adaptability and responsiveness to player needs.
+
+If a release produces unexpected behavior, investigate and adjust the plan. Consider targeted fixes, feature flags or rollback where technically appropriate. Production, engineering, QA and publishing coordinate the decision rather than leaving it to design alone.
 
 ## 4. **Kairos Moments:**
+
+Kairos is used here to mean choosing the right moment, not just a particular time on a clock. A new ability can work well once the player understands what problem it solves, and fail if introduced before that problem is apparent. Timing can be authored, triggered by game state or chosen by the player. See [[Emotional Pacing - Crafting Dynamic Player Experiences]].
 
 ### **4.1 Strategic Timing in Design:**
 
 ##### Narrative Choreography:
- - Implement a narrative choreography that orchestrates key story beats at opportune moments.
- - Align pivotal plot twists, character developments, and emotional climaxes with strategic points in the player's journey, creating a resonant and impactful narrative experience.
+
+Choose story beats based on what the player has experienced and what they already know. A betrayal lands differently if the player has spent time relying on the character. Check whether the scene is competing with combat or other demands.
+
 ##### Gameplay Rhythm:
- - Establish a gameplay rhythm that integrates moments of intensity and calm.
- - Use Kairos to modulate the pacing of gameplay, ensuring that high-stakes challenges are strategically interspersed with moments of exploration or reflection. This rhythm enhances player engagement and emotional investment.
+
+Alternate demands and recovery when that serves the experience. A few seconds after a tough encounter might give the player time to reload, explore, or process what happened. Do not insert downtime simply because a pacing diagram says you need it.
+
 ##### Cinematic Synchronization:
- - Synchronize cinematic sequences with gameplay to maximize emotional impact.
- - Design cinematic moments that seamlessly transition from gameplay, enhancing immersion. Ensure that these sequences are strategically placed to complement the narrative flow and elevate the overall player experience.
+
+Decide when a cinematic takes control, what the player loses access to, and how control returns. A scene can lose its effect if it interrupts an action the player had a reason to finish. Coordinate camera, animation and audio with the responsible teams.
 
 ### **4.2 Contextual Decision-Making:**
 
 ##### Narrative Alignment:
- - Align contextual decisions with narrative arcs to amplify their significance.
- - Contextual choices should organically tie into the overarching story, providing players with a sense of agency and influencing the direction of the narrative. This alignment enhances the contextual relevance of Kairos moments.
+
+Make a choice matter to the situation rather than adding a choice just because the scene needs interaction. The player does not need immediate proof of every consequence, but they need the opportunity to understand the stakes.
+
 ##### Adaptive Dialogue Systems:
- - Implement adaptive dialogue systems that respond to player choices dynamically.
- - Create branching dialogue paths that align with the player's decisions, leading to Kairos moments shaped by the individual narrative choices. This player-centric approach ensures a personalized and contextually rich experience.
+
+Use conditions, flags or branching dialogue to respond to previous choices when it serves character or story. Track what the game knows. An NPC responding to something that did not happen undercuts trust. [[Narrative Branching]] covers the structure.
+
 ##### Strategic Challenges:
- - Introduce challenges that demand contextual decision-making for optimal outcomes.
- - Design gameplay challenges where strategic decisions significantly impact the difficulty or outcome. This integration ensures that player choices extend beyond the narrative, influencing gameplay and contributing to Kairos moments.
+
+Make the timing of a choice part of its value. Closing a gate early might protect an ally but block reinforcements. The decision is meaningful if the possible consequences are understandable and differ.
 
 ### **4.3 Player-Driven Kairos:**
 
 ##### Decision Impact on Narrative Flow:
- - Design decisions that actively shape the unfolding narrative in real-time.
- - Ensure that player decisions have immediate and tangible consequences, allowing them to witness the dynamic evolution of the story. This approach empowers players to craft their own Kairos moments through their actions.
+
+Player decisions can change what happens immediately or much later. The timing of the consequences is part of the design. Show enough feedback to help the player understand the relationship when it matters.
+
 ##### Dynamic Environments:
- - Create environments that react to player decisions, influencing Kairos moments.
- - Develop a living game world where the ecosystem responds to player choices. This could range from environmental changes based on player actions to NPCs adapting their behavior, creating emergent Kairos experiences.
+
+Let the world respond where the design benefits. An altered patrol route or changed relationship can create an opportunity the player chooses to act on. A fully simulated ecosystem is not necessary if a small set of rules produces the right situations.
+
 ##### Customizable Endings:
- - Implement multiple, player-influenced endings to the game.
- - Provide a variety of conclusion scenarios based on player decisions throughout the game. This not only enhances replayability but also ensures that the climax of the narrative is a unique Kairos moment shaped by the player's journey.
+
+Multiple endings can express the consequences of choices across the game. They are optional, not a requirement for meaningful player-driven moments. Test whether different outcomes are supported by the preceding state and story.
 
 ### **4.4 Effective Time Utilization:**
 
 ##### Iterative Kairos Planning:
- - Incorporate Kairos moments into iterative design planning.
- - Use agile development methodologies to iteratively plan and refine Kairos moments based on player feedback. This adaptive approach ensures that the timing and impact of these moments can be adjusted throughout the development process.
+
+Identify the conditions that make a moment work. Test the sequence, then change its placement, warning or trigger based on evidence. A prototype can reveal that the player is not ready for a beat that reads well on paper.
+
 ##### Flexible Development Timelines:
- - Maintain flexibility in development timelines for optimal Kairos integration.
- - Acknowledge that the timing of Kairos moments may need adjustments based on evolving design goals. Allow for flexibility in development timelines to accommodate refinements that enhance the effectiveness of these moments.
+
+Allow room for iteration where the effect is uncertain. Production and the team decide how much time can be spent. If you cannot build the original sequence, test a smaller version that retains the intended experience.
+
 ##### Dynamic Release Strategies:
- - Align Kairos moments with strategic release planning.
- - Consider the timing of significant game updates and releases to coincide with Kairos moments, maximizing player anticipation and excitement. This strategic alignment ensures that Kairos extends beyond the game itself to the overall player experience.
+
+The timing of a content release can affect what players know and expect. Coordinate with production, publishing, community and support. Do not promise a release or modify the schedule without checking readiness.
 
 ### **4.5 Striving for Excellence:**
 
 ##### Iterative Excellence Refinement:
- - Integrate a cycle of iterative refinement to enhance the excellence of Kairos moments.
- - Regularly evaluate player feedback and iterate on Kairos moments to elevate their impact and emotional resonance. This commitment to ongoing improvement ensures that these moments consistently strive for excellence.
+
+Test whether the intended moment actually works. Refine the cause, not merely the visual or audio effects. A player who did not understand why a character left may need a different setup rather than a longer cinematic.
+
 ##### Balancing Ambition and Feasibility:
- - Balance ambitious Kairos design with practical development considerations.
- - While aiming for ambitious and groundbreaking Kairos moments, acknowledge the constraints of development resources and timelines. Strive for excellence within the realm of feasibility to create impactful moments that enhance rather than hinder the overall gaming experience.
+
+Find the smallest implementation that supports the intended impact. Design owns the experience goal. Work with the other departments on feasibility and cost. A dramatic moment that never ships cannot serve the player.
+
 ##### Player-Centric Excellence:
- - Place player experience at the forefront of Kairos design decisions.
- - Prioritize player emotions, engagement, and satisfaction when crafting Kairos moments. The pursuit of excellence should be centered around delivering memorable and player-centric experiences that resonate long after the gameplay concludes.
 
+Evaluate what the player knows, can do and experiences at the moment. Use observed behavior and player reports. The size of the production effort does not establish the value of the moment.
+ 
+## Applying DORK to a design problem
 
-The DORK model, encompassing Deliberate Design, Organic Integration, Reliable Consistency, and Kairos Moments, forms a robust framework for crafting exceptional gaming experiences. Deliberate Design focuses on player-centric decision-making, intuitive controls, and fostering enjoyment. Organic Integration seamlessly blends game elements, adapts challenges, and encourages emergent gameplay. Reliable Consistency ensures a consistent user experience, dependable development processes, and transparent player-team interaction. Kairos Moments introduces strategic timing, contextual decision-making, player-driven narratives, and a pursuit of excellence, elevating gaming experiences to emotionally resonant and memorable heights. Together, these principles guide developers in creating cohesive, engaging, and reliable games that transcend traditional boundaries, offering players a captivating journey through the world of gaming.
+Imagine you're building an action game with a heavy enemy that can be interrupted by a well-timed counter. In the first playtest, several players keep attacking during the windup, then complain that the enemy hits them through their attack. The combat rules may be working exactly as implemented. The experience is still failing.
+
+| Principle | Question to investigate | Candidate test |
+|---|---|---|
+| Deliberate Design | Do players know when an enemy is vulnerable to an interrupt? | Compare a revised windup and feedback cue with the original. Ask players to explain what happened after an attempt. |
+| Organic Integration | Does the counter work with stamina, weapon recovery and encounter layout? | Try the same enemy in a narrow space and a larger arena, with different weapons and stamina states. |
+| Reliable Consistency | Does the cue communicate the same rule every time? | Reproduce the counter from different positions and game states. Check whether the rules and feedback agree. |
+| Kairos Moments | Has the player had a chance to learn the counter before facing pressure from other enemies? | Introduce the enemy in a controlled encounter, then combine it with another threat. Observe whether players transfer what they learned. |
+
+The point isn't to apply four fixes at once. The questions help you identify where the problem might be, choose a change and see whether it makes a difference. The [[Concept Stress-Test Workbook]] is useful before building the feature, and the [[Design Health Check Workbook]] can help investigate it in an existing build.

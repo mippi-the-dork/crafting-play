@@ -2,598 +2,683 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotioneering-model/","dg-note-properties":{}}
 ---
 
-The Emotioneering Model is a groundbreaking approach that transcends traditional game design paradigms by placing emotions at the forefront of the creative process. Developed by esteemed game designer Chris Bateman, and expanded further by David Freeman, Emotioneering represents a paradigm shift, recognizing that games, at their essence, are powerful emotional experiences.
+> **Status: Under Review.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
 
-In a world where interactive entertainment has evolved into a beautiful relationship of narratives, characters, and immersive worlds, Emotioneering emerges as a guiding philosophy, inviting game designers to embark on a journey where emotional resonance becomes the heartbeat of their creations.
+Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech.
 
-At its core, Emotioneering recognizes that the magic of gaming lies not only in pixels and polygons but in the emotional tapestry woven between players and their interactive adventures. By meticulously defining and shaping emotional objectives, the Emotioneering Model empowers designers to craft games that transcend mere entertainment, transforming into emotionally charged, transformative experiences.
+Emotional design is about the situations we create, what players can do about them and what those actions mean. Freeman's work explores techniques including giving supporting characters depth, making their relationships matter to the player, and deepening the player's identification with a role. His book is the source to consult for the original techniques. The broader planning, UX, analytics and production practices on this page are Crafting Play guidance.
 
-This model is not a rigid framework but a dynamic guide, adapting to the ever-evolving landscape of player expectations, cultural nuances, and technological possibilities. It's a call to designers to become architects of emotions, sculpting narratives that resonate, characters that inspire, and gameplay that elicits a spectrum of feelings.
+Use this approach with [[MDA Framework]] when tracing rules to experiences, and with [[6-11 Framework]] when exploring possible emotional and motivational responses. An emotional goal is a hypothesis. Players aren't obliged to feel what we wrote in the design document.
 
-As we delve into the layers of Emotioneering, each facet unveils a realm of possibilities — from defining emotional arcs to player agency, character empathy, and thematic consistency. This model beckons creators to think beyond pixels and scores, urging them to consider the emotional imprints their games leave on the players' hearts and minds.
+## A practical example of emotional complexity
 
-This is a short journey through the Emotioneering Model, where game design becomes an art form that not only entertains but elevates, leaving an indelible mark on the evolving landscape of interactive storytelling. Let the emotions flow, for in their currents, we discover the true magic of gaming.
+In Chapter 2.15 of Freeman's book, he discusses situations where players can feel conflicted, including situations involving a friend or an enemy they have mixed feelings about. This gives us more to work with than simply aiming for happiness or sadness.
 
+Here's an original design exercise. A rival who previously sabotaged your equipment is injured during a mission. You can use your remaining medical kit on them, keep it for your own squad, or try to reach help. The rival has also provided useful information in an earlier encounter. We have reasons to care about them and reasons not to trust them.
+
+| Design element | What it contributes |
+|---|---|
+| Earlier actions | Establish competing reasons to trust or distrust the rival |
+| Limited supplies | Make helping someone a choice with a cost |
+| Available alternatives | Let the player respond in more than one way |
+| Later consequences | Communicate the effect of the decision on the situation or relationship |
+
+We don't need to tell the player that they are conflicted. The situation gives them the opportunity to weigh competing concerns. In a playtest, ask what each option meant to them and whether they understood its likely cost. If everyone keeps the kit because they don't know the rival exists until this scene, the issue may be setup, not the size of the reward.
+
+This is Crafting Play's example, inspired by Freeman's discussion of emotional complexity, not a technique or scene copied from the book.
 
 ## 1. [[Defining Emotional Objectives in Game Design \|Define Emotional Objectives]]:
 
+Write down the intended experience before choosing the dramatic scene or the mechanic that will carry it.
+
 ### 1.1 [[Identifying Core Emotions \|Identify Core Emotions]]:
 
-#### **[[Primary and Secondary Emotions \|Primary Emotions]]:**
- - Clearly identify the core emotions you want players to feel during different phases of the game.
- - This could include joy, fear, excitement, sadness, surprise, or a combination.
- - These primary emotions serve as the foundational pillars of the player's emotional experience. They help shape the overall tone and atmosphere of the game.
-#### **[[Primary and Secondary Emotions \|Secondary Emotions]]:**
- - Explore nuances within each primary emotion.
- - Within "joy," consider sub-emotions like triumph, relief, or amusement.
- - Delving into secondary emotions adds depth and complexity to the player's emotional journey. It allows for a more nuanced and rich emotional landscape.
-#### **[[Considerations in Identifying Core Emotions \|Considerations]]:**
- - Assess the game's narrative, themes, and objectives to ensure that the chosen core and secondary emotions align with the overall vision.
- - Anticipate how players might connect with and interpret these emotions within the context of the game world.
- - Recognize that the emphasis on specific emotions may evolve as the game progresses, requiring a dynamic approach to emotional design.
-#### [[Integration with Gameplay - Enhancing Emotional Engagement \|Integration with Gameplay]]:
- - Explore ways to integrate core emotions seamlessly into gameplay mechanics. For example, if the core emotion is fear, consider implementing survival or stealth elements that heighten tension.
- - Identify points in the game where player actions directly influence the intensity or manifestation of core emotions.
-#### [[Visual and Audio Representation in Emotional Design \|Visual and Audio Representation]]:
- - Consider how visual elements such as color schemes, lighting, and environmental design can evoke the desired emotions.
- - Collaborate with audio designers to create a sonic atmosphere that complements and enhances the emotional objectives.
-#### [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience \|Consistency Across Design Elements]]:
- - Ensure that the chosen core emotions align with the narrative arc, character development, and thematic elements of the game. 
- - Implement feedback systems that inform players of the emotional consequences of their choices or progress.
+Name the feeling in ordinary language and describe the situation that might produce it.
 
-By meticulously identifying core emotions, game designers lay the groundwork for a cohesive and impactful emotional experience. This process sets the stage for subsequent decisions related to narrative progression, character interactions, and overall player engagement.
+#### **[[Primary and Secondary Emotions \|Primary Emotions]]:**
+
+Pick the main emotional target for a particular moment. Fear, joy, sadness, surprise and excitement describe different possibilities. A horror encounter may aim for apprehension before the threat appears, rather than a constant state of panic.
+
+#### **[[Primary and Secondary Emotions \|Secondary Emotions]]:**
+
+Describe related feelings that add specificity. Relief after an escape feels different from amusement at an unexpected animation. Primary and secondary here are planning labels, not a claim that every emotion belongs to a fixed psychological hierarchy.
+
+#### **[[Considerations in Identifying Core Emotions \|Considerations]]:**
+
+Ask why the experience matters to this player and this character, how it connects to the theme, and what might make the intended response unlikely. An audience can interpret the same act in different ways.
+
+#### [[Integration with Gameplay - Enhancing Emotional Engagement \|Integration with Gameplay]]:
+
+Find a player action that can carry the feeling. A threat with a predictable patrol path can invite stealth and create tension as the player decides when to move. A cutscene about danger doesn't give the player that decision.
+
+#### [[Visual and Audio Representation in Emotional Design \|Visual and Audio Representation]]:
+
+Work with art and audio to establish information and tone. A flickering light can limit the player's confidence about a space, while a distant sound can suggest a threat. Meaning depends on context, not a universal color or musical formula.
+
+#### [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience \|Consistency Across Design Elements]]:
+
+Check how character behavior, rules, environment and feedback reinforce or intentionally challenge the intended experience. If the narrative says a companion is vulnerable but the simulation never allows anything to threaten them, discuss whether the difference is deliberate.
 
 ### 1.2 [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]]:
 
-- Map out the emotional highs and lows throughout the game's narrative. Consider how the emotional tone should evolve from the beginning to the end.
-- Identify points where player choices will influence emotional trajectories. Determine if the game will allow for multiple emotional paths.
+Draw a timeline of what might happen across a mission or session. Include quiet moments, optional paths, setbacks and repeated attempts. Don't assume all players take the same route or reach a beat at the same time.
 
 ### 1.3 [[Forging Emotional Bonds - Player Empathy and Connection \|Player Empathy and Connection]]:
 
-- Define characters or situations that players can emotionally connect with. This could involve relatable characters, compelling backstories, or morally challenging decisions.
-- Consider how much control players have over shaping the emotional experiences. Empower players to make decisions that resonate emotionally.
+Give characters needs, contradictions and opportunities for interaction. Let a relationship develop through repeated behavior before asking the player to make a sacrifice. Control over a choice is not control over a person's emotional response.
 
 ### 1.4 Alignment with Theme and Genre:
 
-#### [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]]:
-- Clearly articulate the central themes of the game's narrative, setting, and overall experience.
-- Understand the emotional tones and associations that naturally align with the chosen themes.
-#### [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]]:
-- Evaluate the expectations and conventions of the game's genre. Different genres evoke distinct emotions, and understanding this is essential.
-- Develop an emotional palette that suits the genre. For example, horror games may emphasize fear and suspense, while adventure games might focus on excitement and curiosity.
-#### **Narrative Integration:**
-- Ensure that the emotions conveyed by characters align with the overall emotional tone of the game.
-- Integrate emotional beats into the narrative that resonate with the chosen theme and genre. Consider the emotional highs and lows that fit the pacing of the story.
-#### **Visual and Audio Consistency:**
- - Align visual aesthetics with the intended emotional experience. The art style, color palette, and environmental design should reinforce the thematic and emotional elements.
- - Utilize audio elements, including music, ambient sounds, and voice acting, to enhance emotional resonance and consistency.
-#### [[Crafting and Navigating Player Expectations \|Player Expectations]]:
- - Acknowledge and leverage player expectations associated with the chosen genre. Subverting expectations can be a powerful emotional tool if done intentionally.
- - Consider how cultural elements associated with the theme and genre can impact emotional responses. Ensure sensitivity to diverse player backgrounds.
-#### **World-building and Atmosphere:**
-- Design the game world to reflect the emotional atmosphere of the theme and genre. Consistency in world-building contributes to player immersion.
-- Incorporate details, such as lighting, weather, and environmental storytelling, to reinforce the emotional tone.
-#### **[[Emotional Pacing - Crafting Dynamic Player Experiences \|Emotional Pacing]]:**
-- Ensure that emotional moments are strategically placed within the narrative to maintain thematic consistency. Avoid abrupt shifts that may disrupt the overall emotional experience.
-- Integrate emotional pacing into gameplay elements, ensuring that mechanics and challenges align with the emotional journey.
-#### **Player Agency and Theme:**
- - Design player choices that contribute to the theme and emotional objectives. Choices should align with the overarching narrative and thematic elements.
- - Ensure that player choices have consequences that resonate with the intended emotional impact and fit within the theme.
-#### **Iterative Theme Evaluation:**
-- Continuously evaluate the alignment of emotional objectives with the theme and genre throughout the development process.
-- Incorporate feedback from playtesting sessions to refine and adjust emotional elements for better alignment.
-#### **Cross-functional Collaboration:**
-- Foster collaboration between narrative designers, artists, audio designers, and gameplay developers to ensure a unified approach to theme and emotional consistency.
-- Establish effective communication channels for sharing updates and insights related to theme and emotional alignment.
+Theme is the idea the work explores. Genre sets expectations about familiar structures and experiences. Neither dictates an emotion by itself.
 
-By aligning emotional objectives with the theme and genre, game designers create a harmonious and compelling experience for players. Thematic consistency enhances player immersion, making the emotional journey a seamless and integral part of the overall game design.
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]]:
+
+If the theme is responsibility, a mechanic that lets players choose between saving resources and helping a character can express it. Look for the theme in actions as well as dialogue.
+
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]]:
+
+Horror often relies on uncertainty and threat, while adventure may invite discovery. Those are design tendencies, not genre requirements. Use [[Navigating Genre Conventions]] to identify which expectations the game needs to establish or challenge.
+
+#### **Narrative Integration:**
+
+A character's response to an event can change how the player interprets it. Let narrative beats make sense in the context of what the player has done, and leave room for conflicting feelings.
+
+#### **Visual and Audio Consistency:**
+
+Choose an art and audio direction that supports the scene and gives useful gameplay information. Intentional contrast can be powerful: cheerful music in a disturbing location may make the player uneasy.
+
+#### [[Crafting and Navigating Player Expectations \|Player Expectations]]:
+
+Identify the expectation before subverting it. The player must understand enough of the pattern for a deviation to carry meaning. Check interpretation across cultures and levels of genre familiarity.
+
+#### **World-building and Atmosphere:**
+
+World-building and environmental storytelling can imply what happened before the player arrived. A neglected room beside a carefully maintained one can communicate grief or duty without an exposition dump.
+
+#### **[[Emotional Pacing - Crafting Dynamic Player Experiences \|Emotional Pacing]]:**
+
+Decide when the game asks for attention, action or reflection. A tense encounter immediately followed by another may work for a chase, but obscure an important revelation. Timing depends on the intent.
+
+#### **Player Agency and Theme:**
+
+Give players choices that express the theme. A rescue that costs time or resources can create a conflict between safety and responsibility. If the choice has no effect, frame it as expression rather than promising a branching outcome.
+
+#### **Iterative Theme Evaluation:**
+
+Test whether people understand the theme in the playable sequence, not only in the script. Ask them what they think the scene is about before explaining the intended meaning.
+
+#### **Cross-functional Collaboration:**
+
+Design describes the desired behavior and experience. Narrative, art, audio and engineering contribute their own solutions. Agree on the problem before prescribing each department's implementation.
 
 ### 1.5 Quantifiable Emotional Metrics:
 
-#### [[Defining Success Metrics \|Define Success Metrics]]:
-- **Quantifiable Criteria:** Establish measurable parameters that indicate the level of emotional engagement achieved. These could be numerical or qualitative metrics.
-- **Examples of Metrics:** Consider tracking player sentiment through surveys, measuring emotional intensity during key moments, or assessing the duration of emotional peaks.
-#### **Feedback Mechanisms:**
-- Implement systems within the game that provide real-time feedback on the player's emotional state.
-- Design UI elements that visually represent emotional metrics, such as mood indicators or emotion-specific gauges.
-- Explore ways to involve players in expressing their emotional experiences through in-game mechanisms or post-game surveys.
-#### **Iterative Evaluation:**
-- Establish a schedule for regularly evaluating the defined emotional metrics throughout the game's development.
-- Conduct playtesting sessions to gather player feedback and observe emotional responses. Use this data to refine and adjust emotional objectives.
-#### **Adaptability:**
-- Be open to adjusting emotional objectives based on evolving game dynamics, player feedback, or shifts in the development process.
-- Ensure that the game design remains adaptable to changes in emotional engagement requirements, allowing for continuous improvement.
-#### **Integration with Gameplay Analytics:**
- - Leverage gameplay analytics to extract insights into player behavior and emotional patterns.
- - Explore correlations between specific game events, player choices, and emotional responses to identify patterns that contribute to emotional engagement.
-#### [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]]:
-- Analyze post-launch player reviews and reactions to assess whether the intended emotional objectives were achieved.
-- Consider the enduring emotional impact on players over time, as sustained emotional engagement contributes to player retention.
-#### **Benchmarking Against Objectives:**
-- Compare the quantifiable emotional metrics against the initially defined success criteria.
-- Look for trends or patterns in emotional engagement data to inform future game design decisions.
-#### **Continuous Improvement:**
-- Establish a continuous refinement cycle where emotional metrics are consistently reviewed and updated based on ongoing player experiences.
-- Foster collaboration between designers, developers, and data analysts to ensure a holistic approach to assessing emotional engagement.
+A metric measures something specific. Emotion is not directly observable through a playtime counter or facial expression alone. Distinguish ratings players give you, observations, and behavioral indicators.
 
-By incorporating quantifiable emotional metrics, game designers gain insights into the effectiveness of their emotional objectives. This data-driven approach facilitates continuous improvement and ensures that emotional engagement remains a dynamic and integral aspect of the overall game design process.
+#### [[Defining Success Metrics \|Define Success Metrics]]:
+
+Define a question and the evidence that could answer it. For example, after a companion's departure, ask players to describe what the relationship meant. A rating of concern can supplement the answer, but cannot establish an exact intensity of feeling.
+
+#### **Feedback Mechanisms:**
+
+Feedback about fictional character moods can be a useful mechanic. Don't confuse a character mood meter with a measurement of a real player's emotional state. Invite optional self-report after a relevant moment and review consent if collecting sensitive information.
+
+#### **Iterative Evaluation:**
+
+Repeat a comparable test after a targeted change. Combine open-ended responses and structured ratings with observed choices. Strong results in one encounter don't prove the whole game has the intended tone.
+
+#### **Adaptability:**
+
+Change an objective when the original experience no longer serves the game or the audience. Document the reason so the team isn't tuning toward an obsolete target.
+
+#### **Integration with Gameplay Analytics:**
+
+Telemetry can tell us which routes people chose, when they paused or where they stopped. It cannot tell us why without other evidence. Pair relevant event logs with interviews or observation, and collect only what is needed.
+
+#### [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]]:
+
+Review feedback, support tickets and opt-in surveys alongside behavior. Reviews are self-selected and may emphasize unusually strong reactions. Don't infer retention caused by emotion just because the two appear together.
+
+#### **Benchmarking Against Objectives:**
+
+Compare observations against a documented target and baseline. A stronger concern rating might support a change in the companion sequence, but a lower completion rate might reveal an unintended obstacle.
+
+#### **Continuous Improvement:**
+
+Review the most informative evidence with the people responsible for the feature. Record which design change you plan to make and which test will tell you whether it helped.
 
 ### 1.6 Consistent Player Experience:
-- Plan for smooth transitions between different emotional states. Avoid jarring shifts that may disrupt the player's immersion.
-- Ensure that the chosen emotions align with visual aesthetics, audio design, and gameplay mechanics for a cohesive player experience.
+
+Consistency means that the player can understand how the experiences fit together. A sudden shift can be appropriate if the context supports it. Examine whether an apparent inconsistency comes from the story, timing, controls or feedback.
 
 ### 1.7 Emotionally Resonant Moments:
-- Identify specific moments in the game where emotional impact is crucial. These could be major plot twists, character revelations, or climactic events.
-- Consider how to sustain emotional engagement over the course of the entire game, avoiding emotional fatigue.
+
+A major reveal needs setup. Give the player something to understand, care about or anticipate before the payoff. Consider whether they can miss the setup, repeat the scene after failure or arrive with a different relationship history.
 
 ### 1.8 Emotional Archetypes:
-- Explore archetypal stories and experiences that resonate emotionally with a broad audience. Integrate universal emotional themes that players can connect with on a deep level.
-- Acknowledge cultural differences in emotional expression and ensure that the emotional content is sensitive to diverse player backgrounds.
+
+Familiar story patterns such as rivalry, loss and reconciliation can provide useful starting points. Their meaning varies across people and contexts. Avoid assuming a character's demographic identity tells you how someone will react.
 
 ### 1.9 Iterative Refinement:
-- Regularly revisit and refine emotional objectives based on playtesting feedback and evolving game dynamics.
-- Be open to adjusting emotional objectives as the game progresses through development, remaining responsive to player reactions and industry trends.
+
+Adjust the experience based on actual observations, rather than changing it to match every preference. Compare an alternate version to the original when feasible.
 
 ### 1.10 Documentation and Communication:
-- Clearly document emotional objectives, providing a reference for the entire development team. Use visuals, charts, and examples to convey the intended emotional experiences.
-- Establish effective communication channels within the team to ensure that everyone understands and works towards achieving the defined emotional objectives.
 
-
-Defining Emotional Objectives is a multifaceted process that requires a deep understanding of the desired player experience. It involves a strategic combination of storytelling, character design, player agency, and thematic consistency. By meticulously detailing emotional objectives, game designers set the stage for creating an immersive and emotionally resonant gaming experience. This foundational step influences subsequent decisions across narrative design, gameplay mechanics, and audio-visual elements. Continuous refinement and adaptability ensure that the game's emotional impact remains a dynamic and integral aspect of the overall design process.
+Record the intended beat, player action, system state, information the player receives, possible variants and the test question. A small diagram or a playable reference can communicate this better than a list of adjectives.
 
 ## 2. **Understand Your Audience:**
 
+An audience profile helps you decide what to test. It cannot predict every person's motivations.
+
 ### **2.1 Player Persona:**
 
-Create detailed player personas to gain a comprehensive understanding of the target audience, including their preferences, expectations, and emotional triggers.
+A persona is a research-informed fictional profile used to communicate common needs or behaviors. It should remain provisional and should not replace research with actual players.
 
 #### **Research and Data Gathering:**
-   - Collect demographic information such as age, gender, location, and cultural background of the target audience.
-   - Understand the lifestyle, interests, hobbies, and values of potential players.
-   - Analyze the gaming preferences, habits, and behaviors of the audience.
+
+Recruit relevant participants, ask about play context, experience, habits, interests and access needs. Gather demographic information only where relevant and appropriate. Don't infer preferences from demographics alone.
+
 #### **Interviews and Surveys:**
-   - Conduct interviews or surveys with existing and potential players to gather direct insights into their preferences.
-   - Explore emotional responses to different game elements, genres, and themes.
+
+Ask for examples of actual experiences: What did you do? What did you expect? What made you stop? Avoid asking leading questions such as 'Wasn't that scene sad?'
+
 #### [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]]:
-   - Identify key categories within the target audience based on common characteristics and behaviors.
-   - Craft detailed personas representing archetypal players within each category. Include names, backgrounds, and fictionalized details for a human touch.
-   - Define emotional triggers for each persona by considering their personal experiences and preferences.
+
+Group recurring patterns and record which observations support them. Give personas a recognizable context and separate fictional details from evidence. Include conflicting cases rather than forcing all players into one profile.
 
 #### **Empathy Mapping:**
 
-Understand the emotional landscape of players by mapping out their motivations, goals, and challenges to design games that effectively connect with their emotions.
+An empathy map organizes what a player says, does, thinks and may feel. The last two categories often require inference, so label them as such. Use it to find questions for research rather than to assign emotions to people.
 
 ##### **Components of Empathy Mapping:**
 
-**Persona Identification:**
-- Begin by identifying distinct player archetypes or personas within the target audience.
-- Include demographic information such as age, gender, occupation, and cultural background.
+| Component | What to record | Example for a fictional stealth-game learner |
+|---|---|---|
+| Persona identification | Relevant experience and context | New to stealth games, plays short sessions |
+| Goals and motivations | What the player is trying to accomplish | Reach the exit without being spotted |
+| Pain points and challenges | A specific observed obstacle | Cannot tell whether an enemy heard the footstep |
+| Emotional responses | Reported or hypothesized feelings | Says the warning was confusing, possible frustration |
+| Touchpoints and interactions | Where the response occurred | First patrol, after using a door |
+| Contextual factors | Setting, access or session constraints | Playing with sound muted |
+| Empathy statements | A provisional player-centered need | I need to know whether I have been detected |
+| Player experience journey | The sequence, including alternate routes | Enter, observe, move, miss warning, get caught |
+| Iteration and refinement | Evidence to gather next | Test a visual signal alongside the audio cue |
 
-**Goals and Motivations:**
- - Determine the primary goals players aim to achieve within the gaming experience.
- - Explore intrinsic motivations, such as the desire for achievement, exploration, or social interaction.
-
-**Pain Points and Challenges:**
- - Identify challenges and obstacles that players may encounter during gameplay.
- - Pinpoint moments of frustration or potential disengagement within the gaming experience.
-
-**Emotional Responses:**
-- Map out positive emotional responses players seek, such as joy, excitement, and a sense of accomplishment.
-- Understand potential negative emotions, including frustration, disappointment, or fear.
-
-**Touchpoints and Interactions:**
- - Identify key touchpoints where players interact emotionally with the game, including moments of decision-making or discovery.
- - Explore how players emotionally respond to different game mechanics, narrative elements, and visual/audio cues.
- 
-**Contextual Factors:**
- - Consider the context in which players engage with the game, whether it's a solitary experience or a social activity.
- - Recognize external factors that may impact players' emotional states, such as real-world events or social dynamics.
- 
-**Empathy Statements:**
- - Develop empathy statements that capture the feelings, thoughts, and aspirations of each player persona.
- - Encourage the design team to adopt the perspective of players, fostering a deeper understanding of their emotional journey.
- 
-**Player Experience Journey:**
- - Create a visual representation of the player experience journey, indicating emotional highs and lows.
- - Align the player experience journey with the narrative arc of the game, ensuring a cohesive emotional flow.
-
-**Iteration and Refinement:**
- - Incorporate insights from playtesting and user feedback to refine and iterate on the empathy map.
- - Update the empathy map based on changes in player behavior or emerging trends.
+The example is invented for teaching. In a real study, separate direct quotations from interpretation and do not record private details unnecessarily.
 
 ##### **Benefits of Empathy Mapping:**
 
-- By visualizing players' emotions and experiences, designers can create player-centric game elements that align with players' emotional needs.
-- Empathy mapping enables designers to target specific emotional responses, ensuring that game experiences are emotionally resonant.
-- The visual representation provides a holistic understanding of the player journey, helping designers consider the entire emotional landscape.
-- Empathy maps serve as a communication tool, fostering collaboration among diverse team members, including designers, writers, and artists.
-
-Empathy mapping is a valuable tool in game design that goes beyond demographic data to capture the essence of players' emotional experiences. It empowers designers to create games that not only meet players' expectations but also forge a deep emotional connection, enhancing overall player satisfaction and engagement.
+The map makes a problem visible to people who weren't at the playtest. It links a specific action to the surrounding context, exposes assumptions and helps the team decide what to investigate. It doesn't measure emotional experience on its own.
 
 #### **Behavioral Patterns:**
- - Analyze patterns in how players approach games, including play styles, session durations, and frequency of play.
- - Understand how players make decisions within games and the emotional impact of those decisions.
+
+Look for patterns in approaches, session length, choices and quitting points. Consider alternative explanations for the same behavior, such as interruption, accessibility or prior experience.
+
 #### **Prioritize Emotional Factors:**
- - Prioritize emotions based on their significance to the target audience. Identify primary emotions that players seek in a gaming experience.
- - Assess the preferred intensity of emotional experiences, considering whether players prefer subtle emotions or intense, immersive feelings.
+
+Ask which experience players came for and which they found. A player may want sustained tension in one session and a relaxed social experience in another.
 
 #### **Integration with Game Design:**
 
- Integrating empathy mapping with game design involves seamlessly incorporating the insights gained from empathy maps into the overall design process. Here are some best practices for effectively integrating empathy mapping with game design:
+Convert useful observations into design questions and prototype work rather than adding a persona document to every task.
 
 ##### **Cross-Functional Collaboration:**
- - Encourage collaboration among different disciplines within the game development team, including designers, writers, artists, and developers.
- - Ensure that insights from empathy mapping sessions are shared and understood across the entire team.
-##### **Early Involvement in Design Process:**
- - Conduct empathy mapping sessions early in the game design process to inform the initial concept and direction of the game.
- - Allow the emotional insights to influence key decisions related to narrative, characters, and gameplay mechanics.
-##### **Align with Design Goals:**
- - Ensure that the identified player emotions align with the overarching design goals and objectives of the game.
- - Use empathy mapping to refine and clarify design goals, making them more player-centric.
-##### **Iterative Refinement:**
- - Treat empathy mapping as an iterative process that evolves alongside the game design.
- - Regularly revisit and update the empathy map based on playtesting feedback and changing player dynamics.
-##### **Influence Narrative and Characters:**
- - Integrate emotional insights into the creation of game narratives and character arcs.
- - Design characters and story elements that resonate with players' emotional needs and motivations.
-##### **Inform Gameplay Mechanics:**
- - Leverage empathy mapping to inform the design of gameplay mechanics that evoke specific emotions.
- - Consider how player interactions with the game systems contribute to the desired emotional experience.
-##### **Visual and Audio Design:**
- - Align visual and audio design elements with the emotional journey mapped out in the empathy map.
- - Use visuals and soundscapes to enhance emotional highs and lows within the game.
-##### **Player-Driven Design:**
-- Empower players to influence the emotional trajectory of the game through meaningful choices and interactions.
-- Design systems that respond dynamically to player decisions, fostering a personalized emotional experience.
-##### **Regular Playtesting:**
- - Integrate empathy-driven design elements into playtesting sessions to evaluate their impact on player experience.
- - Gather feedback on whether the game is effectively eliciting the intended emotional responses.
-##### **Adaptability to Player Feedback:**
- - Stay adaptable to player feedback and be willing to make adjustments to the game based on real-world player experiences.
- - Consider ongoing empathy mapping as a tool for continuous improvement.
-##### **Consistent Emotional Tone:**
- - Maintain a consistent emotional tone throughout the game to ensure a cohesive and immersive player experience.
- - Avoid abrupt shifts in emotional states that may disrupt player engagement.
-##### **Communication and Documentation:**
- - Document insights from empathy mapping sessions comprehensively, providing a reference for the entire team.
- - Use visuals, charts, and examples to communicate emotional objectives effectively within the development team.
-##### **Educate Team Members:**
- - Ensure that all team members understand the importance of empathy mapping and how it contributes to a player-centric design approach.
- - Conduct training sessions or workshops to educate team members on empathy-driven design principles.
 
-By integrating empathy mapping into the game design process, teams can create more emotionally resonant and player-focused experiences. It's not just about understanding players; it's about infusing that understanding into every facet of the game, from narrative to gameplay, ultimately leading to a more immersive and satisfying player journey.
+Invite design, narrative, UX, art, audio and engineering to examine the same evidence. Agree on the desired change without dictating each discipline's solution.
+
+##### **Early Involvement in Design Process:**
+
+Use the map early to identify which core interaction needs testing. Validate major assumptions before building expensive scenes.
+
+##### **Align with Design Goals:**
+
+Compare a stated player need with the game's actual goal. A difficult survival game may intentionally deny safety, but it should still let players understand the risk.
+
+##### **Iterative Refinement:**
+
+Version the map as evidence changes. Note who was represented in each test, and which questions remain open.
+
+##### **Influence Narrative and Characters:**
+
+If players don't understand why an NPC acts a certain way, test a short interaction that makes their goal apparent. Don't assume a longer backstory solves the issue.
+
+##### **Inform Gameplay Mechanics:**
+
+Use the stealth example to test a clearer detection-state signal. Compare failure explanations and behavior before changing enemy difficulty.
+
+##### **Visual and Audio Design:**
+
+Ask art and audio to explore ways to signal detection while maintaining the tone. Provide a non-audio equivalent for an essential sound cue.
+
+##### **Player-Driven Design:**
+
+Let the player choose how to approach a situation where appropriate. Record how much the outcome changes and which choices express a role rather than branch the story.
+
+##### **Regular Playtesting:**
+
+Include representative players and ask them to describe what happened in their own words. Record when and why they changed their approach.
+
+##### **Adaptability to Player Feedback:**
+
+Respond to the problem behind a suggestion. A request to remove patrols might be about unpredictability rather than the presence of enemies.
+
+##### **Consistent Emotional Tone:**
+
+Check whether changes in tone are intentional and supported by the situation. Contrast is useful, but repeated unplanned interruptions can obscure a beat.
+
+##### **Communication and Documentation:**
+
+Keep the map, observations, test build and resulting design decision accessible to the team. Mark evidence separately from hypotheses.
+
+##### **Educate Team Members:**
+
+Walk the team through one example and explain how an observed obstacle becomes a test question. Don't require every discipline to adopt the same research terminology.
 
 #### **Iterative Refinement:**
- - Establish feedback mechanisms to continuously refine player personas based on playtesting results and evolving player demographics.
- - Be open to adjusting personas as the gaming landscape evolves and new player segments emerge.
-#### **Cross-functional Collaboration:**
- - Share player personas with the entire development team, including designers, writers, artists, and developers.
- - Encourage collaboration to gather insights from various perspectives and disciplines, ensuring a holistic understanding of the audience.
-#### **Documentation and Accessibility:**
- - Maintain a central repository of player personas that is easily accessible to all team members.
- - Update personas regularly to reflect changes in player preferences, ensuring ongoing relevance.
 
-By creating detailed player personas, game designers can tailor emotional experiences to align with the preferences and expectations of the target audience. This player-centric approach enhances the resonance of the game, fostering a deeper connection with players and increasing the overall emotional impact.
+Revisit personas when testing reveals new behavior or a neglected audience. A new preference doesn't necessarily mean you need a new persona.
+
+#### **Cross-functional Collaboration:**
+
+Share the profile with relevant disciplines and ask what assumptions it makes about their work. Let research and UX specialists help interpret the evidence.
+
+#### **Documentation and Accessibility:**
+
+Use a shared, accessible location and a named owner for the profiles. Archive older versions so you can understand what changed.
 
 ### 2.2 [[Exploring and Identifying Player Motivations and Goals \|Player Motivations and Goals]]:
 
-- Explore the underlying motivations and goals that drive players to engage with games.
-- Identify whether players are seeking escapism, competition, social interaction, narrative immersion, or other specific experiences.
+Players may seek competition, discovery, social connection, mastery, escape or story. [[PENS Model]] and [[6-11 Framework]] offer different ways to discuss those motivations. Do not treat either as a complete classification of individuals.
+
 ### **2.3 Gaming Habits and Preferences:**
 
-- Investigate players' gaming habits, including the platforms they prefer, play session durations, and frequency of play.
-- Understand genre preferences, preferred game mechanics, and features that resonate with the audience.
+Check platforms, session lengths, familiarity and genre habits. A game that relies on long uninterrupted scenes may not fit a player who can only play in short sessions.
+
 ### **2.4 Social Dynamics:**
 
-- Examine the social aspects of gaming for your target audience.
-- Understand whether players prefer solitary experiences, cooperative gameplay, competitive multiplayer, or a combination of social interactions.
+Understand whether people play alone, with friends or with strangers. A cooperative mechanic can create different experiences in a trusted group and in a public match.
+
 ### **2.5 Accessibility Considerations:**
- 
- - Assess the accessibility needs and preferences of your audience.
- - Consider factors such as diverse skill levels, gaming devices, and potential physical or cognitive limitations.
+
+Recruit for accessibility needs and varied experience levels. Consider input, reading, hearing, vision and cognitive demands. Don't assume difficulty is the same as inaccessibility.
+
 ### **2.6 Cultural and Demographic Factors:**
 
-- Recognize the cultural backgrounds and demographic diversity within your target audience.
-- Adapt game content, characters, and themes to be inclusive and respectful of various cultural perspectives.
+Test culturally specific cues and representations with people who know the context. Avoid treating broad demographic categories as predictors of emotion.
+
 ### **2.7 Player Feedback and Reviews:**
 
-- Analyze player feedback from previous games, industry forums, and reviews.
-- Look for recurring themes, both positive and negative, to understand player sentiments and expectations.
+Look at recurring feedback in relevant games and compare it with your own tests. Online reviews don't necessarily represent the intended audience or the reasons other players stopped.
+
 ### **2.8 Market Trends and Competitor Analysis:**
 
-- Stay informed about current market trends in the gaming industry.
-- Analyze successful games within your genre to identify patterns and innovations that appeal to your target audience.
+Study competing games for solutions to comparable problems. Popularity does not establish which design decision worked, or whether it fits your project.
+
 ### **2.9 Technology Adoption:**
 
-- Consider the technological preferences and capabilities of your audience.
-- Understand whether players are early adopters of new technologies or if they prefer more traditional gaming experiences.
+Check the devices and controls your audience actually has. Novel hardware may enable new interactions but narrow access and increase support costs.
+
 ### **2.10 Emotional Resonance:**
 
-- Dive deeper into the emotional aspects by exploring what emotions players seek in gaming.
-- Identify specific emotional needs or desires that players want fulfilled during their gaming experiences.
+Ask players which moments they remember and why. An understated interaction may matter more than an expensive cinematic. Observe differences between audiences.
+
 ### **2.11 Community Engagement:**
 
-- Examine the level of engagement within gaming communities related to your genre.
-- Understand how players communicate, share experiences, and form communities around shared interests.
+Study how players communicate, share strategies and find groups. Don't assume a visible community speaks for everyone, and include safety and moderation in social feature planning.
+
 ### 2.12 [[Understanding Player Archetypes for Tailored Gaming Experiences \|Player Archetypes]]:
 
- - Define different player archetypes within your target audience.
- - Recognize that players may have varied playstyles, motivations, and preferences, requiring tailored approaches.
-
-By expanding the understanding of your audience beyond traditional player personas, you can create a more nuanced and informed approach to game design. Each of these aspects contributes to a holistic view of the player base, ensuring that your game resonates with a diverse audience and addresses their unique needs and expectations.
+Archetypes describe useful recurring behaviors, not immutable player types. A person can seek different experiences across games or even across sessions.
 
 ## 3. **Narrative Design:**
 
-### **Story Arc:**
-- Carefully design the pacing of emotional moments throughout the narrative. Consider the timing and intensity of emotional peaks and lows to evoke a dynamic and engaging experience.
-- Plan smooth transitions between story beats to maintain a cohesive emotional flow. Avoid abrupt shifts that may disrupt the player's connection to the narrative.
-### **Character Development:**
- - Craft detailed backstories for characters, highlighting their motivations, fears, and desires. These elements contribute to character depth and emotional resonance.
- - Allow characters to undergo meaningful development or transformation as the story progresses. Emotional arcs for characters should align with the overall emotional journey of the game.
-### [[Prioritizing Player Agency \|Player Agency]]:
- - Design narrative choices that have a tangible impact on the emotional trajectory of the story. Players should feel that their decisions matter and shape the emotional outcomes.
- - Introduce moral or ethical dilemmas that force players to make emotionally charged decisions. This adds complexity to the narrative and engages players on a deeper level.
- - Consider incorporating multiple narrative endings based on player choices. Each ending should evoke distinct emotions, providing a sense of agency in shaping the story's conclusion.
+Story gives context to decisions and consequences. Narrative and gameplay can support each other without every outcome being authored as a separate cutscene.
 
-Narrative design plays a pivotal role in eliciting emotions within a game. By carefully structuring the story arc, developing compelling characters, and integrating player agency, game designers can create a narrative that resonates emotionally with players. This alignment between narrative elements and emotional objectives ensures a cohesive and immersive storytelling experience.
+### **Story Arc:**
+
+Map the main beats and the range of player routes through them. A quiet moment can give a major revelation space to register. Test the sequence in play, not solely as a screenplay.
+
+### **Character Development:**
+
+Define what a character wants, what they fear, what they do under pressure and how that changes. An NPC can reveal more through a contradictory action than through an explanation of their entire history.
+
+### [[Prioritizing Player Agency \|Player Agency]]:
+
+Give choices a consequence where the experience calls for it. A moral dilemma works best when the alternatives are understood enough to matter. Multiple endings are one option, not a requirement. See [[Narrative Branching]] for the cost and structure of branching.
 
 ## 4. **Gameplay Mechanics:**
 
-### **Emotion-Driven Gameplay:**
-- Ensure that gameplay mechanics seamlessly contribute to the emotional tone established by the narrative. The mechanics should reinforce and enhance the intended emotional experiences.
-- Design mechanics that dynamically adapt based on the emotional context. For example, intensify challenges during emotionally charged moments or introduce supportive mechanics during scenes of solace.
-### **Player Choices:**
-- Integrate decision points within gameplay that elicit emotional responses. These choices should not only affect the immediate gameplay but also contribute to the overarching emotional narrative.
-- Communicate the potential emotional consequences of player choices. Players should be aware that their decisions may influence the emotional journey and character relationships.
-### **Interactive Emotional Feedback:**
-- Implement haptic feedback and audio cues that align with the emotional tone. Subtle touches, such as changes in music or controller vibrations, can amplify emotional engagement.
-- Use visual elements in gameplay to convey emotional states. This could include changes in color palettes, character animations, or environmental details that reflect the prevailing emotions.
+Rules can create an emotional situation even when there is no spoken dialogue.
 
-Gameplay mechanics serve as the interactive foundation for emotional engagement. By aligning mechanics with emotional objectives and empowering players with meaningful choices, game designers create an immersive gameplay experience that resonates emotionally. This synergy between narrative, mechanics, and player agency enhances the overall emotional impact of the game.
+### **Emotion-Driven Gameplay:**
+
+For fear, try a threat that forces the player to choose when to move. For pride, consider a skill that can be learned and expressed. Test how the mechanics actually change behavior rather than assigning a feeling to each verb.
+
+### **Player Choices:**
+
+A meaningful choice should affect something players value, whether that is resources, relationships, risk or expression. Check that the consequences are readable and proportionate.
+
+### **Interactive Emotional Feedback:**
+
+Let the world and characters respond to what happened. A companion's change in behavior can communicate a relationship shift. Make the feedback understandable without telling the real player how they must feel.
 
 ## 5. **Aesthetics and Atmosphere:**
 
-### **Visual Design:**
- - Leverage the psychology of colors to evoke specific emotions. For instance, warm colors like red and orange can convey intensity or passion, while cool colors like blue and green may evoke calmness or mystery.
- - Integrate visual elements and symbols that resonate with the desired emotional experiences. Consistent visual motifs contribute to a cohesive emotional atmosphere.
-### **Audio Design:**
- - Compose a soundtrack that aligns with the emotional arcs of the narrative. Music can serve as a powerful emotional cue, enhancing the player's connection to the story and characters.
-- Implement spatial audio techniques to create a three-dimensional soundscape. This adds depth to the emotional experience, allowing players to feel immersed in the game world.
-### **Environmental Storytelling:**
-- Populate the game environment with details that reflect the emotional tone. The surroundings, objects, and architecture should contribute to the overall emotional narrative.
-- Introduce dynamic changes in the environment to mirror shifts in emotional intensity. Weather, lighting, and ambient effects can influence the player's emotional state.
+Presentation shapes what players notice and how they interpret a situation. It also carries gameplay information.
 
-Aesthetics and Atmosphere play a pivotal role in shaping the emotional landscape of a game. By thoughtfully integrating visual and auditory elements that complement the narrative and gameplay, designers create a holistic and emotionally resonant gaming experience. The synergy between aesthetics and other design elements contributes to a cohesive and impactful emotional journey for players.
+### **Visual Design:**
+
+Work with art to use lighting, composition, scale, movement and color to establish a mood. Preserve visibility of important interactions. Color preferences and associations vary.
+
+### **Audio Design:**
+
+Work with audio to decide what the player needs to hear, what the sound implies and when silence is useful. Offer alternative signals for important information. A louder score isn't a guarantee of greater emotion.
+
+### **Environmental Storytelling:**
+
+Use objects, damage, placement and traces of prior activity to tell a story the player can discover. Make sure important clues can be found and interpreted within the intended route.
 
 ## 6. **Player Feedback and Rewards:**
 
-### **Feedback Systems:** 
-  - Design visual elements such as animations, color changes, or on-screen effects to reflect the player's emotional state or the impact of their choices. These cues serve as immediate feedback, reinforcing the connection between actions and emotions.
- - Utilize sound effects or voice cues that correspond to emotional moments. The auditory feedback enhances the immersive quality of emotional experiences, providing an additional layer of reinforcement.
-### **Reward Structure:**
- - Craft in-game rewards that align with the emotional engagement you seek. These rewards could include narrative advancements, character interactions, or unlocking new emotional dimensions within the game.
- - Acknowledge and celebrate player achievements tied to emotional experiences. This could involve in-game accolades, virtual rewards, or narrative acknowledgments that resonate with the player's emotional journey.
-### **Dynamic Feedback:**
- - Implement dynamic feedback systems that adapt to the player's emotional responses. For example, if a player consistently engages with emotionally charged moments, the game might respond by intensifying subsequent emotional beats.
- - Ensure that feedback and rewards consistently reinforce the desired emotional objectives. Consistency fosters a sense of agency and connection between the player's choices and the emotional outcomes.
+Feedback communicates what changed. Rewards give a reason to value an outcome. Neither should be treated as a direct readout of the player's emotions.
 
-Player Feedback and Rewards serve as integral components in the Emotioneering Model, creating a symbiotic relationship between player actions, emotional experiences, and the intrinsic motivation derived from rewards. Thoughtful implementation of feedback mechanisms and emotionally aligned rewards enhances player immersion and investment in the game's narrative and world.
+### **Feedback Systems:**
+
+Show the result of an action promptly enough for the player to associate it with what they did. [[Mastering Clear Action Feedback]] explains the relationship between action, outcome and feedback.
+
+### **Reward Structure:**
+
+Choose rewards that support the intended experience. A relationship scene may be more appropriate than experience points after a rescue. Avoid rewarding behavior that contradicts the theme.
+
+### **Dynamic Feedback:**
+
+Feedback can respond to game state, player choices and accessibility settings. Do not claim to detect a real player's emotional state from behavior alone.
 
 ## 7. **User Experience (UX):**
 
-### **Seamless Immersion:**
- - Strive for a seamless integration of game mechanics, narrative elements, and aesthetics. A cohesive design ensures that players are fully immersed in the emotional fabric of the game without disjointed experiences.
- - Pay attention to transitions between different game elements. Smooth transitions contribute to sustained immersion, preventing disruptions that could hinder emotional engagement.
-### **Accessibility:**
- - Acknowledge and accommodate diverse player preferences for emotional engagement. Consider that different players may resonate with distinct emotional experiences, and design the game to cater to a broad spectrum of emotional responses.
- - Ensure that emotional elements are accessible to players with varying abilities and preferences. This inclusivity extends to considerations such as customizable settings, subtitles, and alternative pathways for emotional interactions.
-### **Adaptive Design:**
- - Implement adaptive systems that respond to individual player behaviors and emotional cues. An adaptive UX ensures that the game evolves based on the player's emotional journey, creating a personalized and resonant experience.
- - Empower players to shape their immersive experience. Provide options for players to adjust emotional intensities, narrative paths, or visual settings, allowing for a tailored emotional journey.
+UX encompasses how players understand, control and navigate the experience.
 
-User Experience plays a pivotal role in the Emotioneering Model, as it governs the overall quality of player interaction and emotional resonance. A well-crafted UX ensures that players seamlessly navigate the emotional landscape of the game, fostering a deep and meaningful connection with the interactive experience.
+### **Uninterrupted Immersion:**
+
+Reduce friction that doesn't serve the design. A tense inventory decision may be intended, while a confusing menu layout is not. [[Clarity Model]] provides more ways to examine information problems.
+
+### **Accessibility:**
+
+Support access to the intended experience through alternative inputs, captions, readable text and configurable effects. Test these options instead of assuming emotional intensity requires a particular sensory effect.
+
+### **Adaptive Design:**
+
+Adjust challenge or support based on relevant performance if it serves the game. Provide clear options for players to control adaptations. Don't assume the system knows their emotional needs.
 
 ## 8. **Testing and Iteration:**
 
-### **Player Testing:**
- - Ensure playtests involve a diverse group of players, representing various demographics and gaming backgrounds. This diversity provides comprehensive insights into how different players respond emotionally to the game.
- - Combine quantitative data with qualitative insights. Observational feedback, such as facial expressions, body language, and verbal commentary, offers nuanced perspectives on players' emotional experiences.
- - Conduct multiple rounds of playtesting at different stages of development. Early testing helps identify foundational emotional responses, while later tests refine and enhance emotional engagement as the game evolves.
-### **Iterative Design:**
- - Use playtest feedback to make iterative adjustments to emotional elements. This includes narrative tweaks, gameplay refinements, and enhancements to visual and audio cues.
- - Embrace an agile development approach that allows for swift responses to player feedback. Regular iterations ensure that the game continually aligns with evolving emotional objectives and player expectations.
-### **Quantitative Metrics:**
- - Establish quantifiable metrics for emotional engagement. These could include measures of player sentiment, emotional intensity, and the duration of emotional peaks. Analyze these metrics to gauge the effectiveness of emotional design elements.
- - Compare emotional metrics across different iterations of the game. Identify patterns and trends to inform decisions about which emotional elements resonate most strongly with players.
+The goal is to learn what actually happened in play and why.
 
-Testing and Iteration serve as the dynamic core of the Emotioneering Model, enabling continuous refinement and enhancement of the game's emotional impact. By integrating player feedback and embracing an iterative design process, game developers can iteratively shape an emotionally compelling and resonant gaming experience.
+### **Player Testing:**
+
+Observe players without explaining the intended emotional outcome beforehand. Ask neutral questions afterward. Record the sequence and conditions so that the finding can be reproduced.
+
+### **Iterative Design:**
+
+Compare one targeted change against the earlier build. If a scene is confusing, first investigate the missing information rather than amplifying its drama.
+
+### **Quantitative Metrics:**
+
+Use structured self-report where appropriate and combine it with observations. A completion count, replay or session length can support an interpretation, but cannot establish a specific emotion.
 
 ## 9. **Community and Social Elements:**
 
-### **Shared Experiences:**
- - Seamlessly integrate social media features into the game to enable players to share their emotional experiences. This could involve sharing screenshots, videos, or personalized anecdotes related to in-game emotional moments.
- - Implement in-game social features that facilitate communication and interaction among players. This could include shared challenges, cooperative gameplay, or virtual spaces where players can express and discuss their emotional journeys.
-### **Community Building:**
- - Foster direct interaction between developers and players. Engage with the community through forums, live streams, or Q&A sessions to understand their emotional responses and gather valuable insights.
- - Encourage players to contribute user-generated content that reflects their emotional experiences within the game. This could include fan art, fan fiction, or community-driven events centered around emotional themes.
-### **Emotional Events:**
- - Organize in-game challenges or events that evoke specific emotions and encourage players to participate collectively. This shared experience strengthens the emotional connection among community members.
- - Explore opportunities for real-world connections among players who share common emotional bonds through the game. This could involve meet-ups, conventions, or collaborative projects initiated by the community.
-### **Continuous Engagement:**
- - Provide regular content updates that introduce new emotional dimensions to the game. This keeps the community engaged and excited about ongoing emotional experiences.
- - Establish feedback loops within the community, allowing players to share their emotional insights and suggestions directly with the development team. This collaborative approach empowers players to contribute to the evolution of emotional elements in the game.
+Other people can become part of the experience. That adds benefits, unpredictability and responsibility.
 
-Community and Social Elements enrich the overall emotional landscape of a game by extending the emotional journey beyond individual gameplay experiences. Building a strong, supportive community enhances the shared emotional narrative, turning it into a collective and enduring adventure.
+### **Shared Experiences:**
+
+Provide opportunities for cooperation, shared discovery or friendly competition if they fit the game. Avoid assuming everyone wants to share publicly.
+
+### **Community Building:**
+
+Give people ways to form groups, communicate and manage unwanted interaction. Community and moderation teams help establish reporting, safety and escalation.
+
+### **Emotional Events:**
+
+A shared event can create anticipation or collective accomplishment. Consider time zones, accessibility, opt-out and whether someone who misses the event is disadvantaged.
+
+### **Continuous Engagement:**
+
+Give people reasons to return because the experience is worthwhile, not because they fear losing progress. Monitor whether social systems are rewarding exclusion or harmful behavior.
 
 ## 10. **Post-Launch Support:**
 
-### **Emotional Updates:**
-- Introduce expansions or updates that expand upon the emotional palette of the game. This could involve adding new story arcs, characters, or gameplay elements that bring fresh emotional experiences to existing players.
-- Align post-launch updates with seasonal or thematic emotional experiences. This keeps the game relevant and allows players to revisit and rediscover emotional nuances during different times of the year.
-### **Responsive Development:**
- - Prioritize development based on player feedback related to emotional engagement. Implement features or adjustments that directly respond to the community's evolving emotional expectations.
- - Leverage player surveys and analytics to gather post-launch emotional insights. Use this data to refine and adapt emotional elements, ensuring they resonate effectively with the player base.
-### **Community Involvement:**
- - Involve the community in shaping post-launch emotional content. This could include community-driven events, contests, or collaborative initiatives that contribute to the ongoing emotional richness of the game.
- - Maintain a transparent and collaborative relationship with the community post-launch. Regularly communicate development plans, emotional objectives, and the rationale behind specific decisions to foster a sense of shared ownership.
-### **Long-Term Emotional Engagement:**
- - Plan and introduce long-term emotional story arcs that unfold gradually over multiple post-launch updates. This creates a sustained emotional narrative that captivates players over an extended period.
- - Establish a calendar of emotional events tied to real-world occasions or community milestones. This ensures a consistent flow of emotional engagement and maintains player interest in the long run.
+A change after launch can affect an established relationship between players and the game. Keep track of what players have learned to expect.
 
-Post-Launch Support is a critical phase in the Emotioneering Model, ensuring that the emotional journey within the game remains dynamic, responsive, and continuously aligned with player expectations. By actively supporting and evolving emotional elements post-launch, developers can foster lasting connections with their player community.
+### **Emotional Updates:**
+
+New content can change a character, tone or relationship. Check how the update fits earlier choices and what a returning player needs to understand.
+
+### **Responsive Development:**
+
+Triage reports, distinguish bugs from design disagreements and identify the test that will inform a response. Don't turn the loudest feedback into a rule change without examining its effect on others.
+
+### **Community Involvement:**
+
+Invite useful feedback without promising to implement every request. Explain changes and limitations through the appropriate community channels.
+
+### **Long-Term Emotional Engagement:**
+
+Provide meaningful reasons to revisit the experience where appropriate. Some games are complete after one playthrough. Long-term retention isn't the only measure of a successful emotional experience.
 
 ## 11. Important Notes
+
+Treat this as a set of design questions rather than a required checklist for every genre or project.
+
 ### Flexibility:
-- Understand that the framework should not be rigid but adaptable. Different genres, diverse target audiences, and unique game visions may require adjustments to the emotional design framework.
-- Consider the specific context of the game—its narrative, mechanics, and overall thematic elements. Flexibility ensures that emotional considerations seamlessly integrate with the distinctive features of each game.
+
+Adapt the method to the intended experience. A word puzzle may only need a few specific emotional targets, while a narrative RPG may need a detailed relationship map.
+
 ### Collaboration:
-- Recognize the collaborative nature of game development. Involve professionals from various fields such as writers, artists, psychologists, and other experts. Their diverse insights contribute to enhancing the emotional depth of the game.
-- Each collaborator brings a unique perspective to the emotional design process. Writers can enrich storytelling, artists can amplify visual emotiveness, and psychologists can provide valuable insights into player behavior and emotional responses.
 
-With flexibility and fostering collaboration, game designers can harness the full potential of the Emotioneering Model. This approach ensures that the emotional aspects of the game are not only well-crafted but also resonate authentically with the intended audience, leading to a more impactful and immersive gaming experience.
+Design and narrative establish intent with the creative lead. Art, audio, UX, engineering, research and accessibility specialists contribute their expertise. Bring in qualified subject experts when dealing with sensitive material.
 
+## Implementing Emotioneering:
 
-## Implementing Emotioneering: 
+Use the following checklist when the corresponding feature is relevant. Record test evidence and unresolved questions rather than checking items solely because they exist in the spec.
 
 ### Identify Core Emotions:
-   - [ ] List primary emotions (e.g., joy, fear, excitement) for different game phases.
-   - [ ] Explore nuances within each primary emotion (e.g., triumph, relief).
+
+- [ ] Name the intended feeling for each important beat.
+- [ ] Describe related or conflicting feelings that might arise.
+
 ### Emotional Journey Mapping:
-   - [ ] Plot emotional arcs from the beginning to the end of the game.
-   - [ ] Identify player-driven emotional trajectories.
-   - [ ] Consider pacing to align with narrative beats.
-   - [ ] Map emotional transitions between key story points.
+
+- [ ] Sketch the emotional changes across the sequence.
+- [ ] Include alternate player routes and timing.
+- [ ] Include quiet, intense and transitional moments.
+- [ ] Check the map against playtest observations.
+
 ### Player Empathy and Connection:
-   - [ ] Define relatable characters or situations for emotional connection.
-   - [ ] Empower players with control over emotional experiences.
-   - [ ] Create character backstories that resonate emotionally.
-   - [ ] Implement moral choices influencing player empathy.
+
+- [ ] Give characters or situations a reason to matter.
+- [ ] Identify where the player can act on that relationship.
+- [ ] Establish relevant character history.
+- [ ] Test how choices affect understanding and attachment.
+
 ### Alignment with Theme and Genre:
-   - [ ] Ensure emotional consistency with the game's theme and genre.
-   - [ ] Consider genre-specific emotions relevant to the gaming experience.
-   - [ ] Align environmental design with emotional tone.
-   - [ ] Evaluate genre expectations for emotional impact.
+
+- [ ] Describe how the theme appears in rules and story.
+- [ ] Identify relevant genre expectations.
+- [ ] Check environmental cues and tone.
+- [ ] Test intentional deviations from expectations.
+
 ### Quantifiable Emotional Metrics:
-   - [ ] Establish measurable success criteria for emotional engagement.
-   - [ ] Implement feedback mechanisms to gauge player reactions.
-   - [ ] Utilize analytics tools to track emotional intensity.
-   - [ ] Collect player surveys on emotional experiences.
+
+- [ ] Define an observable question and evaluation method.
+- [ ] Collect appropriate player self-report.
+- [ ] Use telemetry only as behavioral evidence.
+- [ ] Compare player responses with the stated target.
+
 ### Consistent Player Experience:
-   - [ ] Plan smooth transitions between different emotional states.
-   - [ ] Ensure consistency across visual, audio, and gameplay elements.
-   - [ ] Test emotional pacing for optimal player immersion.
-   - [ ] Iterate on inconsistencies identified in playtesting.
+
+- [ ] Plan transitions, including intentional contrast.
+- [ ] Check the relationship between rules and presentation.
+- [ ] Test the pacing of a playable sequence.
+- [ ] Investigate inconsistencies before changing them.
+
 ### Emotionally Resonant Moments:
-   - [ ] Identify key emotional beats crucial for player engagement.
-   - [ ] Plan for sustained emotional impact to avoid fatigue.
-   - [ ] Integrate emotional foreshadowing for impactful moments.
-   - [ ] Test player responses to emotional climaxes.
+
+- [ ] Identify the moments that need setup and payoff.
+- [ ] Check the buildup and opportunities for reflection.
+- [ ] Make relevant foreshadowing discoverable.
+- [ ] Test what players actually remember.
+
 ### Emotional Archetypes:
-   - [ ] Explore archetypal stories and experiences for broad audience resonance.
-   - [ ] Acknowledge cultural differences in emotional expression.
-   - [ ] Incorporate universally relatable emotional themes.
-   - [ ] Research cultural preferences for emotional storytelling.
+
+- [ ] Identify relevant story patterns.
+- [ ] Consult people familiar with cultural context.
+- [ ] Avoid claims of universal emotional response.
+- [ ] Research what different players interpret.
+
 ### Player Persona:
-   - [ ] Create detailed player personas with preferences, expectations, and emotional triggers.
-   - [ ] Validate personas through player interviews or surveys.
-   - [ ] Update personas based on emerging player trends.
-   - [ ] Consider personas in decision-making throughout development.
+
+- [ ] Create provisional research-informed personas.
+- [ ] Validate assumptions with representative players.
+- [ ] Revise profiles when evidence changes.
+- [ ] Use profiles to choose test questions, not to stereotype.
+
 ### Story Arc:
-   - [ ] Develop a compelling narrative with emotional highs and lows.
-   - [ ] Map emotional peaks and valleys to plot structure.
-   - [ ] Integrate character arcs with overarching emotional tone.
-   - [ ] Iterate on story elements based on player feedback.
+
+- [ ] Map story beats to likely player actions.
+- [ ] Include highs, lows and alternate routes.
+- [ ] Check character arcs against what players do.
+- [ ] Revise based on observed understanding.
+
 ### Character Development:
-   - [ ] Create relatable and emotionally resonant characters.
-   - [ ] Develop character arcs that evoke varied emotions.
-   - [ ] Implement character growth aligned with player emotional investment.
-   - [ ] Introduce character conflicts for emotional tension.
+
+- [ ] Define character goals, fears and relationships.
+- [ ] Design changes in behavior over time.
+- [ ] Connect important actions to the relationship.
+- [ ] Use conflict only where it serves the experience.
+
 ### Player Agency:
-   - [ ] Allow players to influence the story and characters.
-   - [ ] Provide meaningful choices impacting emotional outcomes.
-   - [ ] Design branching narratives based on player decisions.
-   - [ ] Test player reactions to diverse narrative paths.
+
+- [ ] Identify where the player can influence events.
+- [ ] Make meaningful consequences understandable.
+- [ ] Scope branching and expressive choices appropriately.
+- [ ] Test alternate paths.
+
 ### Emotion-Driven Gameplay:
-   - [ ] Design mechanics aligned with desired emotional experiences.
-   - [ ] Implement gameplay elements that evoke specific emotions.
-   - [ ] Integrate emotional consequences for player actions.
-   - [ ] Iterate on mechanics to enhance emotional impact.
+
+- [ ] Find a rule that supports the desired experience.
+- [ ] Prototype the interaction.
+- [ ] Observe its effect on behavior.
+- [ ] Revise based on evidence.
+
 ### Player Choices:
-   - [ ] Incorporate meaningful choices impacting the emotional journey.
-   - [ ] Ensure choices align with player-character emotional alignment.
-   - [ ] Integrate narrative consequences for player decisions.
-   - [ ] Balance choices to maintain emotional engagement.
+
+- [ ] Make the alternatives and stakes understandable.
+- [ ] Check that choices fit the intended role or allow expression.
+- [ ] Communicate consequences.
+- [ ] Evaluate whether choices remain meaningful.
+
 ### Visual Design:
-   - [ ] Use colors, imagery, and art style to evoke specific emotions.
-   - [ ] Test visual elements for emotional resonance.
-   - [ ] Iterate on visual design based on player feedback.
-   - [ ] Collaborate with artists to align visuals with emotional objectives.
+
+- [ ] Describe the visual information and mood required.
+- [ ] Test readability and interpretation.
+- [ ] Compare alternative treatments.
+- [ ] Work with art on the solution.
+
 ### Audio Design:
-   - [ ] Compose a soundtrack and sound effects enhancing emotional immersion.
-   - [ ] Test audio elements for emotional impact.
-   - [ ] Iterate on audio design based on player responses.
-   - [ ] Sync audio cues with key emotional moments.
+
+- [ ] Describe the audio information and mood required.
+- [ ] Test interpretation, including sound-off play.
+- [ ] Provide alternative cues for essential information.
+- [ ] Work with audio on timing and mix.
+
 ### Feedback Systems:
-   - [ ] Implement cues to reinforce emotional responses.
-   - [ ] Test feedback systems for clarity and impact.
-   - [ ] Iterate on feedback based on player understanding.
-   - [ ] Utilize player feedback to refine emotional cues.
+
+- [ ] Communicate the consequence of the action.
+- [ ] Test player understanding.
+- [ ] Tune timing and presentation.
+- [ ] Investigate unexpected reactions.
+
 ### Reward Structure:
-   - [ ] Provide in-game rewards aligned with emotional engagement.
-   - [ ] Test reward systems for motivational impact.
-   - [ ] Iterate on rewards based on player preferences.
-   - [ ] Align rewards with emotional achievements.
-### Seamless Immersion:
-   - [ ] Ensure cohesive and immersive game mechanics, narrative, and aesthetics.
-   - [ ] Test game elements for immersion-breaking issues.
-   - [ ] Iterate on elements causing player dissonance.
-   - [ ] Collaborate with developers to align gameplay with emotional objectives.
+
+- [ ] Tie rewards to the relevant experience.
+- [ ] Test the behavior they encourage.
+- [ ] Check for unwanted incentives.
+- [ ] Review whether rewards support the theme.
+
+### Uninterrupted Immersion:
+
+- [ ] Check whether rules, story and presentation support the intended experience.
+- [ ] Investigate interruptions and avoidable friction.
+- [ ] Test changes rather than assuming all friction is bad.
+- [ ] Coordinate with implementation owners.
+
 ### Accessibility:
-   - [ ] Consider diverse player preferences for emotional engagement.
-   - [ ] Test emotional impact across various player demographics.
-   - [ ] Iterate on accessibility features based on player feedback.
-   - [ ] Collaborate with accessibility experts for optimal emotional inclusivity.
+
+- [ ] Identify access needs and barriers.
+- [ ] Test with representative participants.
+- [ ] Review input, presentation and cognitive demands.
+- [ ] Consult accessibility specialists.
+
 ### Player Testing:
-   - [ ] Conduct playtests to gather feedback on emotional engagement.
-   - [ ] Include diverse player groups in testing.
-   - [ ] Use player feedback to refine emotional elements.
-   - [ ] Iterate on emotional aspects based on testing insights.
+
+- [ ] Observe representative players.
+- [ ] Ask neutral questions.
+- [ ] Compare self-report with observations.
+- [ ] Record the next hypothesis and test.
+
 ### Iterative Design:
-   - [ ] Continuously refine the game based on player responses.
-   - [ ] Regularly revisit emotional objectives throughout development.
-   - [ ] Adapt emotional elements based on evolving player expectations.
-   - [ ] Collaborate with the development team for integrated iteration.
+
+- [ ] Choose one change worth testing.
+- [ ] Revisit the emotional objective as evidence changes.
+- [ ] Record assumptions and trade-offs.
+- [ ] Coordinate changes with relevant disciplines.
+
 ### Shared Experiences:
-   - [ ] Encourage players to share emotional moments with others.
-   - [ ] Integrate social sharing features for emotional highlights.
-   - [ ] Create in-game events fostering shared emotional experiences.
-   - [ ] Monitor and respond to player communities sharing emotional stories.
+
+- [ ] Provide optional opportunities for shared experiences.
+- [ ] Consider privacy and sharing controls.
+- [ ] Test group experiences and timing.
+- [ ] Review reports of unwanted interaction.
+
 ### Community Building:
-   - [ ] Foster a supportive and engaged player community.
-   - [ ] Implement community engagement strategies tied to emotions.
-   - [ ] Encourage player discussions around emotional experiences.
-   - [ ] Address community concerns impacting emotional enjoyment.
+
+- [ ] Provide useful, safe social tools.
+- [ ] Plan moderation and reporting.
+- [ ] Listen to players who do not participate publicly.
+- [ ] Respond to harassment and exclusion.
+
 ### Emotional Updates:
-  - [ ] Provide additional content maintaining emotional resonance.
-  - [ ] Test new content for emotional alignment with the base game.
-  - [ ] Collaborate with the community for content suggestions.
-  - [ ] Monitor player reactions to updates and adjust future content.
+
+- [ ] Check new content against existing story and tone.
+- [ ] Test returning and new player routes.
+- [ ] Gather appropriate community feedback.
+- [ ] Review outcomes after release.
+
 ### Responsive Development:
-  - [ ] Address player feedback and adapt the game to evolving emotional expectations.
-  - [ ] Regularly review player feedback channels for emotional insights.
-  - [ ] Collaborate with community managers for emotional sentiment analysis.
-  - [ ] Prioritize emotional impact in development decisions.
+
+- [ ] Triage and investigate player feedback.
+- [ ] Review the evidence before changing a rule.
+- [ ] Coordinate with community and support teams.
+- [ ] Explain decisions where appropriate.
+
 ### **Flexibility:**
-  - [ ] Tailor the framework based on the genre, target audience, and overall vision.
-  - [ ] Regularly reassess the framework's relevance in changing contexts.
-  - [ ] Adapt emotional objectives to emerging industry trends.
-  - [ ] Consider feedback from various departments for framework adjustments.
+
+- [ ] Adapt the questions to the type of game.
+- [ ] Reassess assumptions when context changes.
+- [ ] Avoid treating trends as a design requirement.
+- [ ] Record trade-offs across disciplines.
+
 ### **Collaboration:**
-  - [ ] Involve writers, artists, psychologists, and other experts to enhance emotional depth.
-  - [ ] Facilitate interdisciplinary collaboration on emotional elements.
-  - [ ] Host regular cross-functional meetings to align on emotional goals.
-  - [ ] Encourage ongoing collaboration for dynamic emotional storytelling.
 
-By following this comprehensive list of actions, game designers can effectively implement the Emotioneering model, ensuring an emotionally engaging and indelible impact on players with this approach to game design.
+- [ ] Involve the right specialists for the problem.
+- [ ] Agree on the intended experience.
+- [ ] Share evidence and decision ownership.
+- [ ] Consult qualified experts on sensitive material.
 
+## Further Reading
 
+- Freeman, David E. (2003, copyright 2004). *Creating Emotion in Games: The Craft and Art of Emotioneering*. New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.
+- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*. A K Peters. A different framework for analyzing emotions and motivations in games.
+- Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press. A practical approach to player experience goals, prototyping and testing.

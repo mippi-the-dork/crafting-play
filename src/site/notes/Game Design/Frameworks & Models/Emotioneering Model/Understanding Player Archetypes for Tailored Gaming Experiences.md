@@ -2,105 +2,82 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/understanding-player-archetypes-for-tailored-gaming-experiences/","dg-note-properties":{}}
 ---
 
-In the dynamic landscape of game design, acknowledging the diverse preferences and playstyles of players is essential. Player archetypes provide a valuable framework for categorizing and understanding the varied motivations that drive individuals to engage with games. This nuanced approach enables game developers to tailor experiences that resonate with specific player segments, ultimately enhancing player satisfaction and engagement.
+> **Status: Under Review.** This page combines published player motivation research with Crafting Play's working archetypes. The fourteen examples below are design prompts, not a validated classification or a personality test.
 
-## **Defining Player Archetypes:**
+Two players can spend the same amount of time playing an RPG and care about completely different things. One wants to finish every quest. The other wants to find out what happens if they ignore the quests and explore the wilderness. If you give them both a bigger quest checklist, you've probably only solved one person's problem.
 
-Player archetypes refer to distinct categories that encapsulate different playstyles, motivations, and preferences within a target audience. Recognizing these archetypes allows developers to move beyond a one-size-fits-all approach and delve into the intricacies of player behavior.
+A player archetype is a shorthand description of a recurring pattern of interests, goals or play behavior. It helps a team talk about the kinds of experience it wants to support without trying to describe every individual player.
 
-### **Examples of Player Archetypes:**
+An archetype isn't an identity. Someone can spend an afternoon building a base, race a friend to a goal that evening, and spend the next day collecting items. Their interests can change depending on the game, the people they're playing with, their experience and the time available to them.
 
-**The Achiever:**
- - _Playstyle:_ Focuses on completing objectives, earning achievements.
- - _Motivations:_ Progression, competition, accomplishment.
- - _Preferences:_ RPGs, competitive multiplayer games.
+## Where player archetypes come from
 
-**The Explorer:**
- - _Playstyle:_ Enjoys discovering and uncovering hidden elements in the game world.
- - _Motivations:_ Exploration, finding secrets, and uncovering lore.
- - _Preferences:_ Open-world games, exploration-focused titles.
+Richard Bartle's 1996 article *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs* describes Achievers, Explorers, Socializers and Killers in the context of multiplayer text-based worlds (Multi-User Dungeons, or MUDs). His two axes distinguish acting on something from interacting with it, and interest in the world from interest in other players.
 
-**The Socializer:**
- - _Playstyle:_ Enjoys interacting with other players, forming connections.
- - _Motivations:_ Socializing, teamwork, community.
- - _Preferences:_ MMOs, multiplayer games, co-op experiences.
+| Bartle's type | Acts or interacts | Focus |
+| --- | --- | --- |
+| Achiever | Acting | The world |
+| Explorer | Interacting | The world |
+| Socializer | Interacting | Other players |
+| Killer | Acting | Other players |
 
-**The Killer (Competitor):**
- - _Playstyle:_ Thrives on competition and player vs. player interactions.
- - _Motivations:_ Winning, dominance, challenge.
- - _Preferences:_ Competitive games, PvP-focused titles.
+Bartle's Killer category includes an interest in imposing oneself on other players. It isn't automatically equivalent to someone who likes fair competition. A player who enjoys testing their skill against a well-matched opponent isn't necessarily interested in dominating or disrupting other people.
 
-**The Storyteller:**
- - _Playstyle:_ Engages deeply with the game's narrative and lore.
- - _Motivations:_ Immersion, storytelling, character development.
- - _Preferences:_ Narrative-driven games, RPGs with rich lore.
+Nick Yee's 2006 study of online game motivations found ten motivation subcomponents grouped into achievement, social and immersion. It offers another way to think about overlapping motives rather than treating a player as one exclusive type. Both works have particular research contexts. Neither establishes a universal classification for every genre.
 
-**The Collector:**
- - _Playstyle:_ Focuses on gathering and collecting in-game items.
- - _Motivations:_ Completionism, acquiring rare or unique items.
- - _Preferences:_ Collectible-focused games, RPGs with extensive item systems.
+See [[Exploring and Identifying Player Motivations and Goals]] for ways to identify motives through research, and [[PENS Model]] for a different question about what makes participation feel satisfying.
 
-**The Strategist:**
- - _Playstyle:_ Prefers methodical planning and strategic decision-making.
- - _Motivations:_ Tactical challenges, outsmarting opponents.
- - _Preferences:_ Turn-based strategy games, real-time strategy (RTS) titles.
+## Practical archetypes
 
-**The Casual Player:**
- - _Playstyle:_ Enjoys a relaxed and laid-back gaming experience.
- - _Motivations:_ Entertainment, stress relief.
- - _Preferences:_ Casual games, mobile games, easygoing gameplay.
+The first four examples draw loosely from Bartle's labels. The rest are additional working categories for design discussions. Some describe goals, others describe ways of playing or the circumstances under which people play. They aren't fourteen separate psychological types.
 
-**The Speedrunner:**
- - _Playstyle:_ Focuses on completing games as quickly as possible.
- - _Motivations:_ Setting and breaking speedrunning records.
- - _Preferences:_ Games with speedrunning potential, platformers.
+| Archetype | What they may value | Design opportunities | What can get in the way |
+| --- | --- | --- | --- |
+| Achiever | Making progress and meeting a goal. | Challenges, milestones, meaningful unlocks. | Goals whose difficulty or requirements are unclear. |
+| Explorer | Finding new places, systems or information. | Optional routes, secrets, discovery through experimentation. | Overly prescriptive navigation or unexplained boundaries. |
+| Socializer | Spending time with people and forming connections. | Shared spaces, communication, voluntary group activities. | Hostility, poor communication tools or compulsory competition. |
+| Killer (Competitor) | Influencing or defeating others, or testing skill in competition. | Fair matches, clear stakes, meaningful counterplay. | Imbalanced competition or mechanics that reward harassment. |
+| Storyteller | Experiencing or creating compelling stories. | Character development, expressive activities, meaningful narrative choices. | Story and mechanics that work against each other. |
+| Collector | Acquiring and organizing items they find interesting. | Collections, display options, discoverable items. | Unclear availability or pressure to purchase or play on a schedule. |
+| Strategist | Planning and understanding trade-offs. | Interacting systems, anticipation, meaningful information. | Dominant strategies or decisions made without usable information. |
+| Casual Player | Enjoying accessible, flexible play, sometimes with limited time or energy. | Readable onboarding, save and resume, adjustable commitment. | Long compulsory sessions or needless complexity. |
+| Speedrunner | Finishing a route or game quickly under agreed rules. | Consistent mechanics, route planning, time tracking where appropriate. | Unpredictable interruptions, unreliable resets or inaccessible timing information. |
+| Role-Player | Expressing a character or acting within a chosen role. | Character customization, coherent world rules, choices. | Being forced to act against an established role without a meaningful reason. |
+| Tech Enthusiast | Understanding, modifying or experimenting with technology and systems. | Modding support where viable, debug-friendly tools, systemic interactions. | Unclear rules or restrictions that prevent useful experimentation. |
+| Completionist | Meeting a defined set of completion goals. | Clear completion criteria, revisitable content, progress information. | Unannounced missable requirements or contradictory completion rules. |
+| Loyal Fan | Returning to a familiar world, franchise or community. | A recognizable identity, continuity and respectful changes. | Breaking established expectations without preparation or explanation. |
+| Collaborator | Achieving something together and contributing to a shared effort. | Complementary roles, shared objectives, visible contributions. | One person doing all the meaningful work or forced dependencies. |
 
-**The Role-Player:**
-- _Playstyle:_ Immerses themselves in the role of their in-game character.
-- _Motivations:_ Creating narratives, character development, role-playing.
-- _Preferences:_ RPGs with robust character customization, storytelling focus.
+These aren't genre assignments. A Strategist can enjoy a fast action game, a casual player can enjoy complicated systems, and a Role-Player can care about competitive performance. Don't confuse time commitment or skill level with motive.
 
-**The Tech Enthusiast:**
-- _Playstyle:_ Enjoys exploring and understanding the technical aspects of games.
-- _Motivations:_ Experimentation, modding, understanding game mechanics.
-- _Preferences:_ Games with modding support, technical complexity.
+Consider the distinction between a Collector and a Completionist. A Collector may be interested in particular artifacts, while a Completionist might want to finish a defined list regardless of the items it contains. Both players could visit every dungeon, but their reasons for doing so might be different.
 
-**The Completionist:**
-- _Playstyle:_ Strives to achieve 100% completion in games.
-- _Motivations:_ Thoroughness, unlocking all achievements, perfectionism.
-- _Preferences:_ Games with extensive content, collectibles, and achievements.
+## Designing for the interests you want to support
 
-**The Loyal Fan:**
-- _Playstyle:_ Devoted to a specific game, franchise, or developer.
-- _Motivations:_ Loyalty, connection to a specific game world.
-- _Preferences:_ Games within a favorite franchise, loyal to specific developers.
+You don't need to satisfy all fourteen archetypes in every game. Decide who the game is for, what activities express its identity and what production effort you can justify. See [[The Player Fantasy Motivation Framework]] and [[The Genre Execution and Scoping Blueprint]].
 
-**The Collaborator:**
-- _Playstyle:_ Enjoys cooperative gameplay and team-based experiences.
-- _Motivations:_ Teamwork, collaboration, shared victories.
-- _Preferences:_ Cooperative multiplayer games, team-based shooters.
+Imagine a co-op expedition game where players investigate ruins, recover artifacts and return safely.
 
-## **Tailored Approaches for Varied Player Archetypes:**
+- An Explorer wants interesting discoveries and enough information to form their own route.
+- A Strategist wants decisions about which tools to bring and when to use them.
+- A Collaborator wants opportunities to make a meaningful contribution to the team.
+- An Achiever wants a goal worth working toward.
 
-### **Understanding Motivations:**
+Those interests can be supported by the same expedition rather than four separate game modes. Give players different useful tools, a choice of routes, recognizable discoveries and a shared objective. But account for conflict between goals. A player looking for every secret might delay another player who has to leave soon. An optional objective, a clear extraction plan and a way to discuss intentions can help without forcing a specific playstyle.
 
-Different player archetypes are motivated by distinct factors. Developers should align game features and mechanics with the motivations specific to each archetype. For example, providing challenging achievements for Achievers or rich narrative elements for Storytellers.
+For social features, factor in moderation, accessibility, matchmaking and the cost of maintaining the system. Adding chat or multiplayer to a single-player game just to support an archetype isn't automatically worthwhile.
 
-### **Flexible Gameplay Design:**
+Progression should follow the intended experience. A new tool can provide room for strategy, exploration or expression. Giving every activity a reward currency can create paperwork instead of meaningful choice. See [[Octalysis Framework]] and [[Prioritizing Player Agency]].
 
-Tailor gameplay mechanics to accommodate various playstyles. A game can offer both linear challenges for Competitors and open-ended exploration for Explorers, ensuring a broad appeal.
+## Research and iteration
 
-### **Social Integration:**
+Identify behavior in a specific situation before assigning a motive. A player who visits every room might be curious, looking for a required item or following a checklist. Ask them what they were trying to accomplish and why.
 
-Recognizing the Socializer archetype emphasizes the importance of integrating social features. Implementing multiplayer modes, in-game communication, or community-building tools enhances the experience for this player segment.
+Build [[Creating Detailed Personas\|player personas]] from recurring research findings when a representative profile will help the team make decisions. When there isn't evidence yet, mark the profile as a hypothesis.
 
-### **Personalized Progression Paths:**
+During a playtest, record the player's goals, experience with the genre, what opportunities they noticed, what they actually did and why they say they did it. Review the results by context and by the interests the game aims to support. Don't use the archetypes as a way to exclude inconvenient feedback.
 
-Consider offering multiple progression paths to cater to diverse playstyles. Whether it's character customization for Achievers or branching storylines for Storytellers, providing choices enhances player agency.
+## Further reading
 
-### **Player Feedback and Iteration:**
-
-Regularly gather feedback from players to refine and adjust game elements. This iterative process ensures that the gaming experience remains responsive to the preferences and expectations of different player archetypes.
-
-
-Understanding player archetypes is not just a theoretical exercise; it's a practical strategy to create games that resonate deeply with diverse audiences. By acknowledging and embracing the varied motivations and playstyles of players, developers can craft experiences that transcend generic design, fostering a deeper connection between the game and its audience.
+- Bartle, Richard A. *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*. Journal of MUD Research, 1996.
+- Yee, Nick. *Motivations for Play in Online Games*. CyberPsychology & Behavior, 2006.

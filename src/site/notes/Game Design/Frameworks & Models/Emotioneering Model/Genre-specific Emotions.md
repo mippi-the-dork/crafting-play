@@ -2,133 +2,107 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/genre-specific-emotions/","dg-note-properties":{}}
 ---
 
-In the intricate tapestry of game design, the interplay between genre, theme, and emotions forms the foundation of a compelling player experience. This document navigates the nuanced landscape of genre-specific emotions, emphasizing the importance of aligning these emotions with the chosen theme and genre. By evaluating genre expectations, developing emotional palettes, and implementing best practices, game designers can craft immersive experiences that resonate with players.
+> **Status: Under Review.** The emotion examples on this page are working design prompts. They describe possible experiences associated with genres and forms of play, not a universal taxonomy of player emotions.
 
-## **Key Considerations:**
+A racing game can be tense, relaxing or hilarious. A horror game can be frightening, exciting or funny. Genre gives players some idea of what they'll be doing, but it doesn't prescribe how every player will feel.
 
-### **Evaluate Genre Expectations:**
+The useful question is which activities and expectations give you an opportunity to create a particular experience.
 
-Understanding the expectations and conventions inherent to a game's genre is paramount for eliciting the desired emotional responses. Different genres carry distinct emotional signatures, and designers must evaluate these expectations to create experiences that resonate authentically.
+## Genre expectations and the emotional palette
 
-### **Developing an Emotional Palette:**
+Players bring knowledge from other games to a new one. A veteran of survival horror may expect ammunition to be limited, enemies to be dangerous and exploration to involve risk. A person who hasn't played that kind of game may not have those expectations at all.
 
-Crafting an emotional palette that resonates with players is a nuanced task, and it becomes even more intricate when considering the diverse array of gaming genres. Each genre comes with its own set of expectations and conventions, influencing the emotional landscape of the gaming experience. Let's explore an exhaustive list of genres and the emotions that can be emphasized within each, providing game designers with a comprehensive toolkit for creating emotionally impactful games.
+An emotional palette is a working collection of feelings you want to explore or contrast across play. It helps the team discuss emotional variety before building an encounter, level or feature.
 
-## Typical Emotional Palettes by Genre
-#### Action:
-- **Emotions:** Excitement, Adrenaline, Triumph
-- **Example:** Games like #Devil_May_Cry and #Bayonetta emphasize fast-paced action, fostering a sense of exhilaration and accomplishment.
-#### Adventure:
-- **Emotions:** Curiosity, Wonder, Satisfaction
-- **Example:** #The_Legend_of_Zelda series excels in creating a sense of adventure, with vast exploration and discovery contributing to feelings of curiosity and wonder.
-#### Role-playing Game (RPG):
-- **Emotions:** Empathy, Accomplishment, Immersion
-- **Example:** The #Mass_Effect series allows players to emotionally invest in their characters, fostering a deep connection and a sense of accomplishment in shaping the narrative.
-#### Strategy:
-- **Emotions:** Planning, Satisfaction, Tactical Brilliance
-- **Example:** In games like #Civilization VI, strategic decision-making and planning contribute to a sense of satisfaction and the thrill of outsmarting opponents.
-#### Simulation:
-- **Emotions:** Realism, Creativity, Fulfillment
-- **Example:** #The_Sims series allows players to simulate real-life scenarios, fostering a connection to the virtual world and a sense of fulfillment in managing simulated lives.
-#### Horror:
-- **Emotions:** Fear, Suspense, Dread
-- **Example:** The #Resident_Evil series is a hallmark of horror games, leveraging scarcity, ominous environments, and relentless adversaries to evoke fear and tension.
-#### Sports:
-- **Emotions:** Competition, Triumph, Rivalry
-- **Example:** #FIFA series captures the emotional essence of sports with intense competition, the thrill of scoring goals, and the satisfaction of winning.
-#### Fighting:
-- **Emotions:** Intensity, Mastery, Competition
-- **Example:** #Street_Fighter and #Mortal_Kombat series provide a platform for intense, one-on-one combat, evoking emotions of mastery and competition.
-#### Puzzle:
-- **Emotions:** Challenge, Satisfaction, Problem-solving
-- **Example:** #Portal challenges players with intricate puzzles, providing a sense of accomplishment and satisfaction upon solving each challenge.
-#### Simulation:
-- **Emotions:** Realism, Creativity, Fulfillment
-- **Example:** #Cities_Skylines allows players to build and manage a city, offering a realistic simulation experience with a sense of creativity and fulfillment.
-### Survival:
-- **Emotions:** Tension, Resourcefulness, Anxiety
-- **Example:** The survival game genre, exemplified by titles like #The_Forest, elicits emotions of tension and anxiety as players navigate hostile environments with limited resources.
-#### Stealth:
-- **Emotions:** Tact, Suspense, Evasion
-- **Example:** Games like #Metal_Gear_Solid emphasize stealth, invoking emotions of suspense and tactical decision-making as players navigate through covert missions.
-#### Open World:
-- **Emotions:** Freedom, Exploration, Immersion
-- **Example:** #The_Witcher 3: Wild Hunt, as an open-world RPG, offers a vast and immersive world that elicits emotions of freedom and exploration.
-#### Racing:
-- **Emotions:** Speed, Competition, Elation
-- **Example:** Racing games like #Forza_Horizon evoke the emotions of speed and competition, leading to moments of elation upon victory.
-#### Educational:
-- **Emotions:** Learning, Discovery, Achievement
-- **Example:** Games like #Kerbal_Space_Program, while educational, evoke emotions of learning and achievement as players explore space and solve scientific challenges.
-#### Music/Rhythm:
-- **Emotions:** Rhythm, Euphoria, Flow
-- **Example:** Games like #Beat_Saber immerse players in rhythmic gameplay, evoking emotions of euphoria and a sense of flow.
-#### Mystery/Investigation:
-- **Emotions:** Intrigue, Curiosity, Revelation
-- **Example:** Detective-based games like #L_A_Noire involve players in solving mysteries, evoking emotions of intrigue and satisfaction upon uncovering the truth.
-#### Comedy/Parody:
-- **Emotions:** Humor, Amusement, Satire
-- **Example:** Games like #South_Park: The Stick of Truth leverage comedy, offering players humorous experiences and satirical commentary.
-#### Interactive Drama:
-- **Emotions:** Empathy, Connection, Introspection
-- **Example:** Titles like #Heavy_Rain engage players in interactive storytelling, evoking emotions of empathy and introspection as they navigate complex narratives.
-#### Virtual Reality (VR):
-- **Emotions:** Immersion, Presence, Awe
-- **Example:** VR games like #Half-Life_Alyx provide an immersive experience, evoking emotions of presence and awe within virtual environments.
+Don't confuse that palette with a list of mechanics, actions or themes. Competition is a relationship between participants, problem-solving is an activity, and immersion is an aspect of experience. Those things can contribute to emotions, but aren't emotion names in themselves. Excitement, relief, regret and satisfaction are more specific descriptions of how a situation might feel.
 
-## **Best Practices:**
+See [[Genre Dissection]], [[The Player Fantasy Motivation Framework]] and [[Primary and Secondary Emotions]] for different ways of describing these relationships.
 
-### **Genre-Theme Alignment:**
+## Common emotional palettes by genre and form of play
 
-Ensuring a seamless alignment between genre-specific emotions and the overarching theme of the game is crucial for creating a cohesive and immersive experience. This involves integrating the emotional palette of a specific genre with the narrative, setting, and thematic elements of the game.
+These examples are starting points for design. Some labels describe genres, others describe structures, modes of interaction or presentation technologies. They can overlap. For example, a VR survival game can also be an open-world puzzle adventure.
 
-#### Fantasy-Adventure:
-- **Genre Emotions:** Wonder, Excitement, Heroism
-- **Theme Integration:** In a fantasy-themed adventure game, the emotional palette can align with the exploration of magical realms, epic quests, and the hero's journey. Players may experience a sense of wonder and excitement as they delve into fantastical landscapes.
-#### Sci-Fi-Exploration:
-- **Genre Emotions:** Awe, Curiosity, Futurism
-- **Theme Integration:** For a sci-fi exploration game, the emotional palette can align with the vastness of space, futuristic technologies, and the thrill of discovery. Players may feel a sense of awe and curiosity as they explore unknown planets and encounter advanced civilizations.
-#### Historical-Strategy:
-- **Genre Emotions:** Strategy, Decision-Making, Immersion
-- **Theme Integration:** In a historical strategy game, the emotional palette aligns with the challenges of leading civilizations through pivotal moments in history. Players may experience a sense of immersion as they make strategic decisions that impact the course of historical events.
-#### Mystery-Noir:
-- **Genre Emotions:** Intrigue, Suspense, Detective Work
-- **Theme Integration:** For a mystery-noir game, the emotional palette can blend elements of intrigue and suspense with the exploration of dark, crime-ridden settings. Players may feel immersed in detective work, uncovering secrets and solving complex cases.
-#### Comedy-Adventure:
-- **Genre Emotions:** Humor, Amusement, Lightheartedness
-- **Theme Integration:** In a comedy-adventure game, the emotional palette aligns with humor and lighthearted storytelling. Players may experience amusement and joy as they navigate comical situations and engage with humorous characters.
-#### Horror-Survival:
-- **Genre Emotions:** Fear, Tension, Survival
-- **Theme Integration:** In a horror-survival game, the emotional palette can align with fear-inducing environments and the struggle for survival. Players may experience heightened tension as they navigate through dark and ominous settings, encountering terrifying adversaries.
-#### Dystopian-Action:
-- **Genre Emotions:** Dystopia, Rebellion, Intensity
-- **Theme Integration:** For a dystopian-action game, the emotional palette aligns with the intensity of rebellious narratives and dystopian landscapes. Players may feel a sense of urgency and rebellion as they navigate through oppressive regimes and fight for freedom.
-#### Romantic-Visual Novel:
-- **Genre Emotions:** Romance, Connection, Emotional Depth
-- **Theme Integration:** In a romantic visual novel, the emotional palette aligns with themes of love and emotional depth. Players may experience a sense of connection and intimacy as they navigate romantic relationships and make meaningful choices.
+| Genre or form of play | Activities or qualities | Possible emotional targets | Game examples |
+| --- | --- | --- | --- |
+| [[Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | #Devil_May_Cry, #Bayonetta |
+| [[Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | #The_Legend_of_Zelda |
+| [[Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | #Mass_Effect |
+| [[Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | #Civilization VI |
+| [[Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | #The_Sims, #Cities_Skylines |
+| [[Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | #Resident_Evil |
+| [[Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | #FIFA series |
+| [[Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | #Street_Fighter, #Mortal_Kombat |
+| [[Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | #Portal |
+| Survival | Managing resources and coping with environmental or other threats. | Tension, anxiety, relief, accomplishment. | #The_Forest |
+| Stealth | Reading threats, concealment, timing and planning. | Suspense, anticipation, relief, pride. | #Metal_Gear_Solid |
+| [[Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | #The_Witcher 3: Wild Hunt |
+| [[Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | #Forza_Horizon |
+| [[Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | #Kerbal_Space_Program |
+| [[Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | #Beat_Saber |
+| Mystery/Investigation | Interpreting clues, making deductions and testing explanations. | Intrigue, doubt, surprise, satisfaction. | #L_A_Noire |
+| Comedy/Parody | Humor, absurdity, contrast, satire and subversion. | Amusement, surprise, embarrassment. | #South_Park: The Stick of Truth |
+| Interactive Drama | Interpersonal situations, decisions and narrative consequences. | Empathy or concern, regret, affection, unease. | #Heavy_Rain |
+| Virtual Reality (VR) | Embodied interaction, spatial presence and perception. | Awe, curiosity, anxiety, surprise. | #Half-Life_Alyx |
 
-### **Player Agency in Emotional Design:**
+VR is a medium and interaction context, not a genre. Open world is primarily a structure, while education describes a purpose that can span genres. They're included because they suggest useful design conditions. None of these categories guarantees the listed feelings.
 
-Within the rich fabric of emotional design, player agency emerges as a fundamental thread, intricately stitching a unique and personalized experience for each player. Central to this concept is the provision of meaningful opportunities for players to exert agency in navigating and shaping the emotional landscape of the game. 
+Genre examples also change across entries, modes and players. A competitive racing mode and an open-world drive in the same game can produce different experiences. Use the table to ask questions, not to decide which emotions a game is allowed to explore.
 
-The incorporation of player choices and interactions becomes a canvas upon which the emotional palette is painted, allowing individuals to influence and mold their own emotional journey. By aligning these choices with genre-specific emotions, game designers empower players to not only passively experience a predefined emotional narrative but actively engage in the co-creation of their emotional experiences. This interactive aspect not only deepens player immersion but also fosters a sense of ownership over the emotional nuances of the game, creating a more profound and resonant connection between the player and the virtual world they inhabit. 
+## Combining genre and theme
 
-In essence, player agency becomes a potent tool for elevating emotional engagement, transforming the gaming experience from a passive encounter to an interactive emotional odyssey where every decision shapes the contours of the emotional landscape.
+Theme describes the ideas a game explores. Genre provides patterns of play through which those ideas can be expressed. See [[Thematic Consistency]].
 
-### **Subverting Genre Expectations Intentionally:**
+| Combination | Possible focus | Design opportunity |
+| --- | --- | --- |
+| Fantasy-Adventure | Wonder, excitement and responsibility. | Let exploration reveal an unusual world and give discoveries meaningful consequences. |
+| Sci-Fi-Exploration | Awe, curiosity and uncertainty about unfamiliar technology. | Give players things to investigate and rules they can discover through experimentation. |
+| Historical-Strategy | Tension, satisfaction and concern about consequences. | Make decisions about resources, people and priorities meaningful within a historical context. |
+| Mystery-Noir | Intrigue, suspense and moral ambiguity. | Let the player investigate competing explanations and deal with incomplete information. |
+| Comedy-Adventure | Amusement, surprise and joy. | Make unexpected situations playable through responsive characters, timing and interactions. |
+| Horror-Survival | Dread, urgency, fear and relief. | Use vulnerability and scarce resources to create choices about confrontation, avoidance and recovery. |
+| Dystopian-Action | Anger, urgency, resolve and uncertainty. | Express the constraints of an oppressive system through actions, environments and consequences. |
+| Romantic-Visual Novel | Affection, tension, connection and regret. | Establish relationships through conversation and meaningful decisions, respecting player boundaries. |
 
-In the delicate balance of adhering to genre conventions and innovative game design, intentional subversion of expectations emerges as a potent and strategic approach. Here are five illustrative examples where games deliberately defy genre norms, creating memorable and impactful experiences:
+The combination can suggest emotional opportunities, but it doesn't determine a theme or a mechanic for you.
 
-#### Emotional Rollercoaster in #Spec_Ops : The Line (Yager Development):
-   In the military shooter genre, players often expect a straightforward narrative focused on heroism and triumph. #Spec_Ops : The Line intentionally subverts these expectations by immersing players in a morally ambiguous story that explores the psychological toll of war. The game confronts players with difficult choices, forcing them to question the conventional notions of heroism prevalent in the genre. By challenging established norms, #Spec_Ops : The Line elicits a powerful emotional response, subverting expectations to deliver a thought-provoking and emotionally intense experience.
-#### Genre-Bending in #Bloodborne (FromSoftware):
-   #Bloodborne is known for its seamless blending of genres, defying traditional categorization. While it falls within the action RPG genre, its deliberate departure from conventional fantasy settings and its emphasis on cosmic horror subvert the expectations of both RPG and horror genres. By introducing Lovecraftian elements and a gothic atmosphere, #Bloodborne creates an experience that surprises players with its unique thematic blend, challenging preconceived notions of what an action RPG should be.
-#### Twisted Humor in #Portal (Valve Corporation):
-   The puzzle-platformer genre isn't typically associated with humor, especially dark or twisted comedy. #Portal takes a bold step by infusing the game with witty and darkly humorous elements. GLaDOS, the AI antagonist, delivers lines that subvert the serious tone often found in puzzle games. This intentional subversion not only adds entertainment value but also enhances the overall experience by catching players off guard, transforming a seemingly straightforward genre into a source of unexpected amusement.
-#### Narrative Deconstruction in #Undertale (Toby Fox): 
-   #Undertale intentionally subverts traditional RPG expectations, particularly in its approach to combat and morality. Players accustomed to combat-centric RPGs are surprised by the game's emphasis on non-violent solutions and the consequences of their choices. By deconstructing established RPG tropes, #Undertale challenges players to rethink their approach, leading to unexpected and emotionally resonant outcomes.
-#### Genre-Defying Narratives in #Her_Story (Sam Barlow):
-   Traditional narrative-driven games often follow a linear storytelling format. #Her_Story subverts this convention by presenting a fragmented, non-linear narrative. Players piece together the story by watching video clips, challenging the linear storytelling expectations of the mystery genre. This intentional subversion not only adds an element of discovery but also engages players in an unconventional and thought-provoking storytelling experience.
+For a horror-survival encounter, fear may come from not knowing where the threat is. Tension may come from making a decision with limited supplies. Relief may come from reaching a place where the player can recover. These are three different situations that can exist within the same space.
 
+## Player agency and emotion
 
-Understanding and exploring genre-specific emotions in the context of alignment with theme and genre is a nuanced yet essential aspect of game design. By carefully considering genre expectations, crafting emotional palettes, and allowing for player agency, designers can create games that not only adhere to genre conventions but also deliver emotionally resonant and memorable experiences.
+Players can participate in shaping the situations that give emotions meaning. A strategy player who chooses to save a valuable unit at the cost of an objective may experience different feelings from one who accepts the loss. A detective might be satisfied by their deduction or disappointed when their favored theory is disproved.
+
+This doesn't mean the player needs unlimited choices or control over every event. A tightly authored game can support meaningful decisions about how to act and how to interpret a situation. See [[Prioritizing Player Agency]] and [[Integration with Gameplay - Enhancing Emotional Engagement]].
+
+## Subverting genre expectations
+
+Sometimes the emotion you're looking for comes from an expectation that doesn't hold. In *Schematically Disruptive Game Design* (2011), Peter Howell discusses a proposed approach to challenging learned expectations in games, particularly in horror. This supports thinking about prior knowledge as something the design can work with, rather than simply meeting or discarding it.
+
+| Game | Familiar expectation | What to examine |
+| --- | --- | --- |
+| #Spec_Ops: The Line | A military shooter offers victories through familiar combat. | The game asks players to question familiar acts of combat through their context and consequences, including authored events the player can't avoid while progressing. |
+| #Bloodborne | An action RPG offers recognizable progression, exploration and combat. | Gothic horror develops into increasingly cosmic imagery and threats, changing how familiar situations are understood. The genres coexist rather than excluding each other. |
+| #Portal | A puzzle asks players to learn a rule and solve a spatial problem. | GLaDOS's dark humor and the changing meaning of the test environment create an emotional context alongside puzzle-solving. |
+| #Undertale | An RPG encounter often encourages defeating opponents. | Alternatives to violence and the game's treatment of choices give players reasons to question familiar combat expectations. |
+| #Her_Story | A mystery presents evidence that needs to be assembled into an explanation. | The player's search through video clips determines the order of discoveries rather than following one authored sequence. |
+
+Subversion isn't automatically innovative, and mixing genres isn't automatically subversion. A familiar mechanic used in an unfamiliar setting may remain familiar in play.
+
+Define what expectation you're working with, how players learn it, what changes and what understanding or activity replaces it. If the player never formed the expectation, the surprise might not mean anything. If the exception makes a reliable rule impossible to learn, the result might be confusion rather than surprise.
+
+See [[The Convention Subversion Framework]], [[Balancing Predictability and Surprise - A Delicate Dance]] and [[The Hybridization Collision Matrix]] for related design problems.
+
+## Choosing what to test
+
+1. Identify the activity that defines the experience, rather than starting with a broad genre label.
+2. Describe why that activity could support the intended emotion.
+3. Prototype the conditions that give the situation meaning, including the available choices and consequences.
+4. Test with players who have different levels of familiarity with the conventions.
+5. Ask what they expected, did and felt, without assuming the genre determines their answer.
+
+If the player describes the intended fear as frustration, inspect the mechanics and communication before changing the theme. If a game intended to evoke dread instead produces curiosity and meaningful experimentation, investigate whether that experience is worth supporting.
+
+## Further reading
+
+- Howell, Peter. *Schematically Disruptive Game Design*. DiGRA, 2011.
+- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.

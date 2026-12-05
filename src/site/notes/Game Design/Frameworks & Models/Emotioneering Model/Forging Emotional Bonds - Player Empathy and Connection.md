@@ -2,58 +2,94 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/forging-emotional-bonds-player-empathy-and-connection/","dg-note-properties":{}}
 ---
 
-In the intricate tapestry of game design, the threads of player empathy and connection are woven delicately to create an emotional masterpiece. Understanding the player's emotional journey involves not only defining relatable characters and situations but also empowering players to shape their emotional experiences.
+> **Status: Under Review.** This is a working Crafting Play guide to establishing player connection through game design. For David E. Freeman's original techniques, consult his Emotioneering book.
 
-#### _Defining Emotional Anchors:_
+A companion says they trust you. Then, the first time you get into trouble, they run straight past you without helping. Which version of the character is the player going to believe?
 
-Central to player empathy is the creation of characters or situations that serve as emotional anchors. These elements become conduits through which players immerse themselves in the game's emotional landscape. Consider  #The_Witcher 3: Wild Hunt (CD Projekt), where the protagonist, Geralt of Rivia, is intricately crafted with layers of complexity. Players emotionally invest in Geralt's journey, forging a strong empathetic bond as they navigate his moral dilemmas and personal struggles.
+What characters do in play matters at least as much as what they say. If a relationship is important to the experience, the game should create opportunities for the player to understand it, participate in it and notice when it changes.
 
-#### _Compelling Backstories:_
+## Empathy, attachment and identification
 
-Backstories add depth to characters, transforming them from pixels on a screen to entities with rich histories. In #Mass_Effect (BioWare), the backstory of Commander Shepard, the player-controlled protagonist, shapes not only the character's identity but also influences how players emotionally connect with the narrative. By allowing players to customize Shepard's backstory, the game fosters a personalized connection, amplifying emotional engagement.
+Empathy can involve understanding someone else's perspective or sharing something of what they feel. Attachment describes a bond with someone or something. Identification is the experience of relating to a character or taking on a role. These can overlap, but a player doesn't have to identify with a character to care about them, agree with them or enjoy spending time with them.
 
-#### _Morally Challenging Decisions:_
+Don't confuse player empathy with the designer's empathy for the player. The latter involves understanding the needs and circumstances of your audience. See [[Creating Detailed Personas]]. This page is about the relationships and situations players experience within the game.
 
-Moral ambiguity has the power to elicit profound emotional responses. Games like #Telltales_The_Walking_Dead thrive on presenting players with morally challenging decisions. By forcing players to grapple with choices that have emotional consequences, the game cultivates a sense of agency and investment in the unfolding narrative.
+David E. Freeman's *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004) discusses techniques for giving characters depth, developing relationships and deepening role identification. The following practices apply those broad concerns to gameplay and production.
 
-#### _Additional Examples:_
+## Emotional anchors
 
-#Life_is_Strange  (Dontnod Entertainment): This narrative-driven game explores the emotional journey of Max Caulfield, a photography student with time-manipulating abilities. The game's strength lies in its portrayal of relatable characters and the impact of player choices on their fates.
+An emotional anchor is a character, relationship, place, object or situation the player comes to care about. It gives later developments meaning.
 
-#Red_Dead_Redemption_2 (Rockstar Games): In this Western epic, the camaraderie within the Van der Linde gang is a poignant example of player empathy. The game's emotional resonance stems from the relationships forged with the gang members, particularly Arthur Morgan.
+A home base might become important because the player has repaired it, returned to it after dangerous expeditions and shared it with someone. If it is threatened later, the player already has a reason to care. You don't need to explain all of that in a cinematic.
 
-#Journey (thatgamecompany): With minimalistic storytelling and a focus on emotional connection between players, "Journey" demonstrates the power of shared experiences. The absence of traditional dialogue and the reliance on non-verbal communication heightens the emotional impact.
+In #The_Witcher 3: Wild Hunt, Geralt's established relationships and decisions provide opportunities to understand his priorities, even when players don't agree with him. The anchor might be a relationship rather than the protagonist.
 
-### **Best Practices for Player Empathy and Connection:**
+Look for opportunities to establish these connections through ordinary play. A teammate who consistently helps at the right time can be more meaningful than a character who delivers several monologues about loyalty.
 
-- **Character Workshops:** Conduct collaborative workshops involving writers, artists, and game designers to collectively define characters and their emotional arcs.
+### Backstory
 
-- **Player Agency:** Provide meaningful choices that impact not only gameplay but also the emotional journey. Empower players to make decisions that align with their personal values.
+A backstory explains why a character behaves as they do. It doesn't need to be delivered all at once. Give players chances to recognize the connection between the character's history, current goals and actions.
 
-- **User Testing:** Regularly test early versions of the game with real players to gauge their emotional responses. Iterate based on feedback to enhance emotional connection.
+In #Mass_Effect (BioWare), players select aspects of Commander Shepard's background, including their pre-service history and psychological profile. These choices give context to the role and can affect particular conversations or encounters. A player's ability to define parts of a role can support identification, but customization alone doesn't ensure attachment.
 
-- **Dynamic Dialogues:** Implement dynamic dialogue systems that adapt to player choices, ensuring that characters respond authentically to player decisions, deepening emotional connections.
+You can let a backstory's meaning develop through discoveries, dialogue and consequences. Distinguish established history from the player's influence over the character's future. Not every character requires a dynamic biography or elaborate branching dialogue system.
 
-- **Interactive Backstories:** Design characters with evolving backstories that dynamically respond to player choices, ensuring a personalized connection.
+## Choices, vulnerability and consequences
 
-- **Empathy Workshops:** Organize workshops where developers step into the shoes of their characters, fostering a deeper understanding of emotional perspectives.
+An emotional decision works when the player has a reason to care about competing outcomes. A choice between saving two strangers the player has never met may be difficult in theory, but its impact depends on what the game has established about them and what the player understands.
 
-- **Player-Driven Relationships:** Enable players to form meaningful relationships within the game world, reinforcing emotional connections through impactful interactions.
+#Telltales_The_Walking_Dead presents interpersonal conflicts and choices under pressure. It's useful to study the context available at the moment of decision, the later acknowledgment of the choice, and the difference between apparent agency and actual consequences.
 
-- **Post-Launch Engagement:** Continue the emotional journey post-launch with additional content that deepens character narratives and offers new emotional experiences.
+Meaningful choice doesn't require complete control over the story. A game can present an unavoidable loss and still let players decide how to respond. Be honest about what the game allows the player to affect. See [[Prioritizing Player Agency]] and [[Narrative Branching]].
 
-- **Expressive Animation:** Invest in expressive character animations that convey a range of emotions, enhancing the player's ability to connect on a non-verbal level.
+### Example: building a companion relationship
 
-### **Considerations in Player Empathy and Connection:**
+Imagine a companion who accompanies the player through the first few expeditions of a survival game. Before the companion is separated from the player, the team wants to establish mutual trust.
 
-- **Diversity and Representation:** Ensure diversity in characters and situations to broaden the spectrum of players who can emotionally connect with the game.
+| Interaction | Design purpose | Implementation consideration |
+| --- | --- | --- |
+| They offer the player a needed resource. | Show that the character recognizes the player's situation. | Trigger assistance when it is useful, not when the inventory is full. |
+| They ask for help with a task. | Let the player make a contribution to the relationship. | Provide a specific action with a readable result. |
+| They remember a significant choice. | Establish continuity between encounters. | Record a small number of meaningful states and define fallback reactions. |
+| The player can disagree with them. | Allow the relationship to contain uncertainty and differences. | Let dialogue and behavior reflect the disagreement without pretending every choice creates a branch. |
+| They become unavailable later. | Give the player a chance to notice the absence. | Make the change understandable rather than resembling an AI or spawning bug. |
 
-- **Avoid Stereotypes:** Steer clear of clichés and stereotypes. Characters should resonate authentically, avoiding one-dimensional portrayals.
+Don't add a relationship meter just because you need to track a state internally. The player may learn more from behavior, dialogue and recurring interactions than from an approval value. If the game uses a meter, make its purpose and consequences clear.
 
-- **Player Empowerment:** Balance vulnerability with empowerment. Allow players to influence the emotional tone without compromising the integrity of the narrative.
+## Other examples to study
 
-- **Cultural Sensitivity:** Acknowledge cultural nuances to ensure that characters and situations resonate authentically across diverse player backgrounds.
+These examples describe design opportunities, not verified player reactions.
 
-- **Dynamic Dialogue Trees:** Implement dialogue trees that adapt based on player choices, allowing for nuanced conversations that reflect the player's emotional stance.
+- #Life_is_Strange (Dontnod Entertainment) uses Max Caulfield's relationships, time manipulation and choices to change the context in which players understand events.
+- #Red_Dead_Redemption_2 (Rockstar Games) gives players opportunities to spend time with Arthur Morgan's companions through camp activities, conversations and missions.
+- #Journey (thatgamecompany) allows two travelers to share movement and communicate through simple non-verbal signals. Cooperation and shared travel can create a connection without conventional dialogue.
 
-In the realm of game design, player empathy and connection are the bedrock of emotional engagement. By defining characters, crafting compelling backstories, and presenting morally challenging decisions, game designers can forge an emotional bond that transcends the virtual world. As players navigate the emotional landscapes, the resonance of these connections lingers, creating a gaming experience that is not just played but felt.
+Relatedness in the [[PENS Model]] is another useful lens for felt connection. It isn't the same as attachment to a fictional character, and a particular companion system doesn't guarantee that a player will experience relatedness.
+
+## Production considerations
+
+| Work | What the team needs to establish |
+| --- | --- |
+| Character workshops | The character's goals, relationships, behavior and emotional purpose. Writers, gameplay designers and art can agree on the parts they each own. |
+| Dynamic dialogue and dialogue trees | Which states matter, how history is acknowledged, and what happens when content runs out or repeats. |
+| Player-driven relationships | Which actions can affect the relationship, whether outcomes are meaningful, and which boundaries protect the authored character. |
+| Expressive animation and audio | How posture, motion, timing, sound and performance communicate changes without relying on a single channel. |
+| Perspective-taking workshops | Explore why the character acts as they do, but treat assumptions about real experiences as hypotheses. Consult appropriate expertise and perspectives. |
+| Post-launch work | Address actual issues or expand a story when it serves the game, rather than assuming a completed relationship needs ongoing content. |
+
+Avoid stereotypes, including ones based on culture, disability or background. Include a range of perspectives when developing and evaluating characters. A person doesn't need to share a character's identity to care about them, and a shared identity doesn't guarantee connection.
+
+Respect player boundaries. A character can be vulnerable, difficult or morally ambiguous without a game pushing players toward unwanted intimacy, shame or obligation. Give players appropriate ways to handle difficult content.
+
+## Testing attachment and empathy
+
+Don't measure attachment by how many times someone chooses to rescue a companion. They may have rescued them for an achievement, a tactical benefit, curiosity or fear of making a mistake.
+
+Ask what the player understood about the character, what mattered about the decision and whether they noticed how the character responded. If they felt a different kind of connection than the team expected, investigate why.
+
+See [[Defining Success Metrics]] for evidence collection and [[Emotional Journey Mapping]] for identifying which earlier interactions make later moments meaningful.
+
+## Further reading
+
+- Freeman, David E. *Creating Emotion in Games: The Craft and Art of Emotioneering*. New Riders, published 2003, copyright 2004.
+- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.

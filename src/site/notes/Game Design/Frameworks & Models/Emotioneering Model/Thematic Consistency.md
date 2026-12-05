@@ -2,56 +2,72 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/thematic-consistency/","dg-note-properties":{}}
 ---
 
-In the dynamic realm of game design, achieving thematic consistency is a crucial endeavor that shapes the player's emotional journey and overall gaming experience. Thematic consistency involves the seamless integration of central themes throughout a game's narrative, setting, and gameplay elements. This not only ensures coherence but also elevates the player's immersion, fostering a deep connection with the game world. This document delves into the key aspects of thematic consistency, emphasizing its alignment with themes and genres.
+> **Status: Under Review.** This is an applied design guide for expressing theme through the game as a whole.
 
-## Articulating Central Themes
+A game about loyalty can ask the player to help a friend at a cost to themselves. A game about exploitation can give the player a reason to question a system they've benefited from. The theme comes through in what the game asks players to consider, not just in what its characters say.
 
-The foundation of thematic consistency lies in the clear articulation of a game's central themes. These themes serve as the narrative backbone, guiding the player through a cohesive and meaningful story. Whether exploring the depths of survival, navigating moral dilemmas, or unraveling epic adventures, a game's themes provide a roadmap for design decisions.
+Thematic consistency is the relationship between the ideas a game explores and the way its mechanics, story, setting, characters and presentation express those ideas. It doesn't require the game to have a clear moral, and it doesn't mean every action needs to carry a symbolic meaning.
 
-### #The_Last_of_Us (Naughty Dog):
+## Theme, genre, tone and emotion
 
-- _Themes:_ Loss, survival, and the enduring human spirit.
-- _Thematic Consistency:_ Every narrative twist and character arc in #The_Last_of_Us contributes to the exploration of these themes, ensuring a harmonious and emotionally resonant experience.
+These terms describe different design concerns.
 
-### #Red_Dead_Redemption_2 (Rockstar Games):
+| Term | Question | Example |
+| --- | --- | --- |
+| Theme | What recurring idea or question does the game explore? | What do people owe each other when resources are scarce? |
+| Setting | Where and under what circumstances does it take place? | A remote station suffering a prolonged power failure. |
+| Genre | What patterns of play and expectations inform the experience? | Survival horror. |
+| Tone | What attitude or quality does the presentation convey? | Bleak, intimate, occasionally hopeful. |
+| Emotional objective | What feeling might a particular situation support? | Concern for a companion, tension when deciding whether to share supplies. |
 
- - _Themes:_ Morality, loyalty, and the changing American frontier.
- - _Thematic Consistency:_ The transformative journey of Arthur Morgan aligns seamlessly with the game's central themes, creating a cohesive narrative experience.
+Theme isn't another word for plot. A story about restoring power may explore trust or responsibility, depending on the circumstances, the characters and the decisions the player makes.
 
-## Emotional Tones and Associations
+See [[Genre-specific Emotions]] for the difference between genre conventions and emotional goals, and [[Defining Emotional Objectives in Game Design]] for making an intended feeling specific enough to test.
 
-Understanding the emotional tones and associations that naturally align with chosen themes is pivotal for crafting a compelling and resonant game. Each theme carries inherent emotional implications, and a designer's ability to tap into these nuances enhances the player's emotional engagement.
+## Articulating the theme
 
-### Best Practices:
+Write a question or a short statement that describes what the game explores. "Survival" is a broad topic. "How far will you go to protect someone when resources are running out?" gives the team a more useful direction.
 
-**Holistic Design Workshops:**
- - _Definition:_ Collaborative sessions where narrative designers, artists, and sound engineers align their creative visions with the emotional objectives.
- - _Application:_ Conduct workshops to ensure that emotional tones associated with central themes are consistently represented across all design elements.
- 
-**Player Feedback Loops:**
- - _Definition:_ Implementing in-game systems that provide players with feedback on the emotional impact of their choices.
- - _Application:_ Use feedback systems to gauge the effectiveness of emotional tones, allowing iterative refinement for enhanced thematic consistency.
+| Design element | Ways to express that question |
+| --- | --- |
+| Character | A companion who has saved the player, but needs help later. |
+| Resources | A limited supply that creates a real trade-off rather than a cosmetic choice. |
+| Quest or encounter | A situation where the player can help, seek another solution or prioritize their own safety. |
+| Consequences | Changes in the world and relationship that reflect what happened. |
+| Presentation | Environmental evidence and performances that help communicate why the situation matters. |
 
-## Alignment with Genre
+This can give the team a shared direction without requiring every feature to explore the same question. A traversal mechanic might simply need to work reliably. If it does interact with the theme, make sure the relationship is intentional.
 
-Thematic consistency gains further significance when viewed through the lens of a game's genre. Different genres carry unique expectations and conventions, and aligning thematic elements with genre-specific attributes enhances the overall coherence of the gaming experience.
+The [[Elemental Tetrad Model]] can help look across mechanics, story, aesthetics and technology. [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] is useful when evaluating whether their implementation works together.
 
-**Horror Genre:**
- - _Thematic Elements:_ Fear, suspense, and the unknown.
- - _Thematic Consistency:_ Games like #Silent_Hill and #Resident_Evil maintain consistency by integrating dark settings, eerie soundscapes, and narratives that amplify the horror experience.
+## Theme and tone can change
 
-**Adventure Genre:**
- - _Thematic Elements:_ Exploration, discovery, and heroism.
- - _Thematic Consistency:_ #The_Legend_of_Zelda series consistently aligns with adventure themes through vast worlds, epic quests, and a sense of heroism.
+A game about loss doesn't need to be sad all the time. Humor, affection and ordinary routines can help establish what a player or character stands to lose. A game about heroism can include fear, doubt or failure without abandoning its theme.
 
-### Best Practices:
+Some games explore conflicting ideas rather than one clear message. If you want the player to question an action, the mechanics might make an action useful while the narrative exposes its cost. The contrast has to be meaningful in play, not just explained after the fact.
 
-**Consistency Across Design Elements:**
-- _Definition:_ Ensuring coherence between visual and audio elements, aligning them with the identified core emotions.
-- _Application:_ Consistently apply thematic elements across design aspects, considering genre-specific nuances for a cohesive gaming experience.
+| Game | Possible thematic reading |
+| --- | --- |
+| #The_Last_of_Us (Naughty Dog) | Loss, survival, attachment and responsibility. Study the tension between protecting oneself and protecting someone else. |
+| #Red_Dead_Redemption_2 (Rockstar Games) | Loyalty, moral responsibility and a changing way of life. Study how relationships and the player's actions complicate those ideas. |
+| #Silent_Hill | The horror setting and interpretation of events can support uncertainty, guilt or dread in particular entries. |
+| #Resident_Evil | Threats, vulnerability and survival can provide a framework for tension, though the series' tone and mechanics vary across entries. |
+| #The_Legend_of_Zelda | Exploration, responsibility and heroism recur across many entries, often through different activities and worlds. |
 
-**Iterative Prototyping:**
- - _Definition:_ Regularly iterating on prototypes, ensuring that each design element seamlessly contributes to the overarching emotional experience.
- - _Application:_ During prototyping, evaluate how thematic consistency aligns with genre expectations, refining elements to meet both thematic and genre-specific criteria.
+These are possible interpretations, not statements about every entry in a franchise or proof of a developer's intention.
 
-Thematic consistency is the linchpin that binds a game's narrative, characters, and themes into a cohesive and immersive experience. By clearly articulating central themes, understanding associated emotional tones, and aligning with genre expectations, game designers can create worlds that resonate profoundly with players. It is through this unity of design that games transcend mere entertainment, becoming immersive emotional experiences that leave a lasting impact on players' hearts and minds.
+## Working with genre expectations
+
+A survival horror game gives players certain expectations about threats, resources and the ability to overcome danger. A fantasy adventure might emphasize exploration and growth. Those expectations don't dictate its theme.
+
+You can use a familiar convention to develop an unfamiliar idea. A tactical game might ask players to consider the consequences of their orders rather than treating victory as the only measure of success. An adventure game might explore responsibility through a character who depends on the player's discoveries.
+
+If the design deliberately breaks a convention, consider what expectation the player needs to bring to the moment and what new understanding replaces it. See [[The Convention Subversion Framework]] and [[Navigating Genre Conventions]].
+
+## Reviewing theme in production
+
+Agree on the main ideas in an early design workshop, then examine a representative playable sequence together. Narrative, level design, gameplay, art and audio each contribute different parts of the experience. Don't make any one discipline responsible for resolving an inconsistency created elsewhere.
+
+Ask what the player is repeatedly encouraged to do. Compare that with the ideas the game explores. Check which consequences are visible and which require an explanation. When players interpret the situation differently from the team, establish whether the interpretation is supported by the game or caused by missing information.
+
+See [[Feedback Loop for Creative Choices]] for making consequences readable and [[Defining Success Metrics]] for recording the team's findings. The objective is to understand whether the playable experience supports the intended theme, not to test whether every player gives the team an approved interpretation.

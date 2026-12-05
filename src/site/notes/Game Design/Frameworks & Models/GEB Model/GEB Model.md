@@ -2,536 +2,625 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/geb-model/geb-model/","dg-note-properties":{}}
 ---
 
-The Game Experience and Behavior (GEB) framework is a comprehensive model designed for the development of serious games, integrating principles from game design, user experience, and education. With a focus on creating engaging and effective educational experiences, the GEB framework emphasizes the seamless integration of game elements, learning objectives, and user experience to achieve a harmonious balance in serious game development. The framework provides guiding principles, ensuring usability, engagement, and the alignment of serious games with specific educational goals, ultimately fostering the creation of purposeful and impactful learning experiences. 
+> **Status: Under Review.** The published Gaming Educational Balanced (GEB) Model was proposed by Kim Martinez, María Isabel Menéndez-Menéndez and Andres Bustillo in 2022. This page explains the published rubric and then develops practical serious-game design guidance around it.
+
+A serious game can be fun to play and still teach the wrong thing. Imagine a game that asks players to manage a wetland. If draining every pond earns the highest score, the game is teaching something through its rules, whether or not that was the designer's intention.
+
+GEB gives evaluators a structured way to look at both gameplay and educational content. It builds on [[MDA Framework]] and the Four Pillars of Educational Games (4PEG). It is an evaluation rubric that can also guide design, not a replacement for measuring learning.
+
+## The published GEB scoring model
+
+The authors divide the 100 available points between three areas. The following is an overview of the weights in their paper (Table 1), not a reproduction of the detailed scoring rubric.
+
+| Area | Feature | Maximum points |
+|---|---|---:|
+| Game overview | Mechanics | 10 |
+| Game overview | Dynamics | 10 |
+| Game overview | Aesthetics | 10 |
+| Game overview | Technology and UX | 10 |
+| Educational content | Instructional strategies | 10 |
+| Educational content | Backstory and production | 6 |
+| Educational content | Realism | 6 |
+| Educational content | AI and adaptivity | 6 |
+| Educational content | Interaction | 6 |
+| Educational content | Feedback and debriefing | 6 |
+| Overall balance | Learning and fun | 10 |
+| Overall balance | Can learn vs. must learn | 10 |
+| Total | | 100 |
+
+Game overview and educational content each account for 40 points. Balance accounts for 20. The rubric distinguishes learning that players need to progress from optional learning they encounter along the way. A history game might require the player to understand supply routes to win, while letting them read optional documents about the period.
+
+Use the paper's scoring instructions if you need comparable GEB results. The published metric was tested with three serious games and a limited group of evaluators. A high rating is not proof of learning, transfer to real-world tasks or suitability for every audience. Follow up with independent assessment.
+
+### Worked evaluation example
+
+Suppose a hypothetical educational game receives 28 of 40 points for game overview, 18 of 40 for educational content, and 12 of 20 for balance. Its total is 58 of 100. These are invented aggregate ratings to illustrate the arithmetic, not a validated assessment or a scored version of an existing game.
+
+| Area | Example subtotal | What to investigate |
+|---|---:|---|
+| Game overview | 28/40 | Which controls, rules or experiences are working? |
+| Educational content | 18/40 | Are practice, guidance and feedback supporting the target skill? |
+| Overall balance | 12/20 | Is the learner using the target skill to succeed or just completing unrelated actions? |
+
+The score tells you where to look, not whether people learned something. Examine the actual item ratings, agree on the evidence behind them and prioritize the weakest relevant area. If reviewers disagree, record why rather than averaging away the difference. Test whether players can apply the skill on a new task.
+
+The sections below are Crafting Play's applied design guidance. They retain the original subjects of this page, but they are not presented as Martinez and colleagues' published rubric or a prescribed development process.
 
 ## 1. Overview:
 
+Before choosing mechanics, define what the player ought to be able to do or explain after playing.
+
 ### 1.1 Objective:
 
-The overview sets the stage by providing a clear understanding of the purpose and scope of the GEB framework.
+The evaluation problem is twofold. Does the game work as a game, and does it give learners a reasonable opportunity to learn the intended material?
+
 #### Integration of Disciplines:
 
-- The GEB framework integrates principles from game design, user experience, and education, acknowledging the interdisciplinary nature of serious game development.
+Design defines the decisions and feedback. Educators define suitable learning goals and help test assessment. UX identifies barriers to interaction. Bring subject experts in before the rules are baked into the prototype.
+
 #### Focus on Serious Games:
 
-- Emphasizes game design principles for educational purposes, distinguishing serious games from purely entertainment-focused games.
+Serious games serve a purpose beyond entertainment, including training, awareness and education. They do not all need a classroom setting or a conventional instructional structure.
 
 ### 1.2 Importance of Integration:
 
-The integration of game design, educational principles, and user experience is crucial for creating effective serious games.
-#### Synergistic Impact:
+Treat play and learning as related design problems, rather than building a complete game and adding a quiz at the end.
 
-- Recognizes that collaborative integration enhances the overall effectiveness and engagement of serious games.
-#### Holistic Approach:
+#### Combined Effects:
 
-- Encourages a holistic approach, emphasizing the interconnectedness of game design, education, and user experience.
+If a water-management mechanic rewards reducing waste, the decision, outcome and lesson reinforce one another. If the system rewards collecting unrelated coins, the team has two competing objectives.
+
+#### Whole-Game Approach:
+
+Review rules, learner needs, presentation and assessment together. A prototype may have accurate content but controls that prevent learners from demonstrating what they know.
 
 ### 1.3 Alignment with Educational Goals:
 
-The GEB framework underscores the alignment of serious games with specific educational goals and outcomes.
+State what learners should be able to do in terms you can observe.
+
 #### Learning Objectives:
 
-- Calls for clear definition, ensuring explicit educational goals to contribute to intended learning outcomes.
+For example, given three water sources, select the safest one and explain the relevant evidence. Avoid 'understand water safety' without defining what counts as understanding.
+
 #### Instructional Design Principles:
 
-- Highlights the application of sound instructional design principles for optimized learning and comprehension.
+Instructional design is the planning of learning activities and feedback. Work from the task learners need to perform. Give them examples, guided practice and opportunities to try without help.
 
 ### 1.4 Application to Serious Games:
 
-The GEB framework is specifically designed for serious games, emphasizing their unique role in providing educational experiences.
+Different purposes require different tests. A safety-training simulation and an awareness game should not automatically be judged by the same learning outcome.
+
 #### Context of Serious Games:
 
-- Acknowledges the context of serious games, serving a dual purpose of entertainment and education.
+Entertainment can help someone stay with a difficult task, but fun is not the only possible value. A rehearsal of an emergency may need to be uncomfortable or demanding.
+
 #### Balancing Act:
 
-- Emphasizes a balancing act between game elements, educational content, and user experience for engaging and meaningful experiences.
+If players can win without applying the lesson, inspect the reward structure. If the lesson interrupts all play, try teaching it through the decisions themselves.
 
 ### 1.5 Guiding Principles:
 
-The overview introduces guiding principles steering the design and development of serious games within the GEB framework.
+Use these practical questions alongside the published GEB rubric.
+
 #### Usability and Engagement:
 
-- Emphasizes usability and engagement as guiding principles for a user-friendly and captivating learning experience.
-#### Seamless Integration:
+Watch a learner attempt an unfamiliar task without a designer explaining it. If they cannot find the controls, you have a usability problem, not necessarily a learning problem.
 
-- Advocates for seamless integration of learning objectives into the game environment, making educational content integral to the overall gaming experience.
+#### Integration Without Interruptions:
 
+Put useful knowledge inside the decisions that matter. A circuit puzzle can teach polarity through the behavior of its components rather than requiring a disconnected multiple-choice screen.
 
 ## 2. Components of the GEB Framework:
 
+The following categories organize design work. They are not the formal GEB scoring categories listed above.
+
 ### 2.1 Game Design Principles:
+
+Start with what players do, what changes in the game and what the experience feels like. [[MDA Framework]] provides a useful way to separate those layers.
 
 #### Player Experience:
 
-- **Definition:** Focus on creating an immersive and enjoyable experience for players.
-- **Explanation:** In serious games, the player experience guides learners through a seamless blend of challenge and enjoyment, aligning with educational goals.
+Decide whether the intended experience is investigation, rehearsal, experimentation or something else. Enjoyment is one useful signal, not a substitute for evidence of learning.
 
 #### Game Mechanics:
 
-- **Definition:** Define the rules, challenges, and interactions within the game.
-- **Explanation:** Crafting game mechanics involves tailoring them to align with learning objectives, providing a structured and rewarding gameplay experience.
+A mechanic is a rule or interaction the player can use. In a resource-management game, water availability should change the player's options in a way that is consistent with the intended lesson.
 
 #### Narrative and Storytelling:
 
-- **Definition:** Develop a compelling narrative to engage players and provide context for learning.
-- **Explanation:** The narrative in serious games engages players emotionally and scaffolds the delivery of educational content, ensuring a cohesive integration.
+A story can give a decision a reason to matter. It can also distract from a technical exercise. Use [[Narrative Branching]] if choices need to produce different outcomes.
 
 ### 2.2 Educational Principles:
 
+Define the content, how learners will practice it and what evidence will count.
+
 #### Learning Objectives:
 
-- **Definition:** Clearly define the educational goals and outcomes.
-- **Explanation:** Articulating learning objectives guides every element's alignment with desired educational outcomes for meaningful and measurable impact.
+Write goals that identify a task, conditions and a standard. A learner who memorizes a label may not know how to use the idea on a new problem.
 
 #### Instructional Design:
 
-- **Definition:** Apply sound instructional design principles to facilitate learning.
-- **Explanation:** Beyond traditional settings, instructional design creates intuitive, adaptive, and engaging learning experiences for diverse audiences.
+Plan examples and practice around the difficulty of the target skill. Expert learners may need less guidance. Avoid unnecessary repetition when someone can already demonstrate mastery.
 
 #### Assessment Strategies:
 
-- **Definition:** Implement effective methods for evaluating player progress and understanding.
-- **Explanation:** Assessments in serious games go beyond conventional methods, providing insights into both gameplay performance and knowledge acquisition.
+Separate assessment inside the game from assessment outside it. High scores may measure reflexes, prior knowledge or familiarity with the interface.
 
 ### 2.3 User Experience (UX) Principles:
 
+User experience includes how people understand and operate the game, not just how menus look.
+
 #### Usability:
 
-- **Definition:** Ensure the game is user-friendly and easy to navigate.
-- **Explanation:** Paramount in serious game design, usability ensures a positive user experience, minimizing barriers to entry.
+Check navigation, readability, error recovery and input. If a learner cannot return to a previous instruction, an assessment may measure memory for menus rather than the target skill.
 
 #### Engagement:
 
-- **Definition:** Design features to capture and maintain the player's interest.
-- **Explanation:** Player engagement is essential, involving challenges, rewards, and an overall design that keeps learners actively involved in the educational experience.
+Observe persistence, experimentation and the reasons people stop. Compare that with what learners say. Long sessions can also mean they got stuck.
 
 #### Feedback and Rewards:
 
-- **Definition:** Provide timely and meaningful feedback to enhance the learning experience.
-- **Explanation:** Integral to the GEB framework, feedback and rewards serve as motivational elements and indicators of progress.
+Tell players what changed and why when they make a mistake. Rewards should reflect relevant progress rather than reward clicking through material. See [[Mastering Clear Action Feedback]].
 
 ### 2.4 Integration of Game, Education, and User Experience:
 
+The three concerns can conflict. A realistic simulation may add complexity that isn't necessary for a beginner's task.
+
 #### Balancing Act:
 
-- **Definition:** Achieve a harmonious balance between game elements, educational content, and user experience.
-- **Explanation:** Views game elements, education, and user experience as interconnected facets of a holistic design for a cohesive and effective learning environment.
+Prototype a simpler interaction and a more detailed one. Compare which teaches the intended relation without blocking participation.
 
-#### Seamless Integration:
+#### Integration Without Interruptions:
 
-- **Definition:** Integrate learning seamlessly into the game environment without sacrificing enjoyment.
-- **Explanation:** Advocates for seamless integration, presenting learning content in ways that enhance the overall narrative and gameplay organically.
+A learner should have a reason to use the content in play. Optional background detail can stay optional, but essential knowledge should influence a meaningful decision.
 
 ## 3. GEB Model in Action:
 
+This is an applied production workflow, not the published authors' mandated sequence.
+
 ### 3.1 Conceptualization:
+
+Resolve the target learning problem before estimating the size of the game.
 
 #### Define Purpose:
 
-- Clearly articulating the purpose of the serious game sets the foundation for its design. Whether the goal is to teach specific skills, reinforce knowledge, or foster critical thinking, a well-defined purpose guides subsequent decisions and ensures alignment with educational objectives.
+Decide whether the goal is factual recall, procedural practice, judgment, awareness or transfer. That choice determines what the prototype needs to demonstrate.
 
 #### Identify Target Audience:
 
-- Understanding the characteristics and needs of the target audience is a crucial step in conceptualization. This knowledge informs decisions related to game mechanics, narrative complexity, and overall design, tailoring the serious game to the preferences and learning styles of the intended players.
+Find out what players already know, how much time they have, where they will play and what accessibility support they need. Do not sort learners into fixed visual or auditory types.
 
 ### 3.2 Design:
 
+Build the smallest playable version of the learning problem.
+
 #### Game Mechanics Design:
 
-- Developing engaging and challenging game mechanics within the GEB framework involves a nuanced approach. These mechanics should not only entertain but also reinforce learning objectives. Innovative mechanics can introduce educational content in ways that stimulate curiosity and critical thinking, promoting effective learning through interaction.
+Turn the target skill into a rule the learner can investigate. For a bridge-building task, combine materials under a load and see where the structure fails. Confirm the simplified physics with an expert.
 
 #### Narrative Design:
 
-- Crafting a compelling storyline within the GEB framework goes beyond traditional narratives. The narrative should serve as a dynamic backdrop that responds to player choices and integrates seamlessly with educational content. The goal is to create a narrative that not only engages emotionally but also reinforces key concepts and skills.
+If a narrative is useful, let the player understand why a bridge needs to stand and who depends on it. Don't promise that a dramatic story automatically improves recall.
 
 #### Interactive Elements:
 
-- Incorporating interactive elements within the GEB framework is essential for maintaining player engagement. These elements go beyond traditional interactions, encouraging exploration, problem-solving, and active participation. Interactive components should align with learning objectives, creating a symbiotic relationship between gameplay and education.
+Let learners try different configurations and observe the consequences. Interaction is valuable when it provides relevant information, not simply because it increases the number of clicks.
 
 ### 3.3 Development:
 
+A prototype should answer a question, not just look like a finished feature.
+
 #### Prototyping:
 
-- Building and testing prototypes is a critical step in the development process within the GEB framework. Prototypes allow designers to assess functionality, user experience, and the seamless integration of educational content. Early testing helps identify potential issues and refine the serious game for optimal learning impact.
+Greybox the bridge with simple shapes and a load indicator. Test whether learners can connect the change they made to the failure they observe.
 
 #### Iterative Refinement:
 
-- The GEB framework embraces an iterative development process. Continuous refinement based on user feedback, testing results, and evolving educational requirements ensures that the serious game remains adaptive and effective. Iterative cycles enable designers to address challenges, enhance user experience, and fine-tune educational content.
+Test one revision against the previous version where practical. Separate failures in controls, rules and subject understanding. [[Concept Stress-Test Workbook]] offers a method for recording design risks and decisions.
 
 ### 3.4 Implementation:
 
+Turn proven prototype behavior into a supported implementation.
+
 #### Integration of Learning Content:
 
-- Implementing educational content within the GEB framework requires careful consideration. Learning material should be seamlessly integrated into the game's mechanics and narrative, avoiding disruptions to the player experience. This integration ensures that educational elements are not isolated but naturally contribute to the overall gaming experience.
+Check that representations and outcomes stay accurate as content expands. Have subject experts review exceptional cases, not only the tutorial.
 
 #### User Interface (UI) Design:
 
-- Creating an intuitive and visually appealing user interface (UI) is paramount in the GEB framework. The UI should enhance navigation, provide clear feedback, and contribute to the overall user experience. A well-designed UI facilitates player engagement and ensures that educational content is easily accessible.
+Show which inputs are available, which state changed and how to recover. UX, engineering and accessibility specialists help establish the interface and its implementation. See [[Clarity Model]].
 
 ### 3.5 Evaluation:
 
+Evaluate playability and learning separately. Both matter.
+
 #### Assessment of Learning:
 
-- **Explanation:** Evaluating the effectiveness of the serious game within the GEB framework involves assessing both gameplay performance and knowledge acquisition. Effective assessments measure not only the completion of tasks but also the application of learning objectives. This comprehensive evaluation informs designers about the impact of the serious game on educational outcomes.
+Use a baseline and an assessment aligned with the objective. Where transfer matters, test an unfamiliar problem rather than asking learners to repeat the game's exact solution.
 
 #### User Feedback:
 
-- **Explanation:** Collecting user feedback is a continuous process within the GEB framework. Player insights provide valuable information about their experiences, preferences, and challenges encountered during gameplay. User feedback serves as a crucial guide for refining the serious game, addressing user concerns, and enhancing overall satisfaction.
+Observe confusion and ask open questions about choices. A player who says the game is easy may still be missing the point. Record the evidence and uncertainty.
 
 ### 3.6 Deployment:
 
+Deployment is part of the design context, especially when a school or workplace controls how the game is used.
+
 #### Distribution:
 
-- **Explanation:** Deploying the serious game through appropriate channels is a strategic decision within the GEB framework. Considerations include accessibility, reach, and the target audience. Distribution channels should align with the educational goals, ensuring that the serious game reaches its intended audience effectively.
+Check device availability, install permissions, session lengths, accessibility and whether an internet connection is available. Choose distribution with those constraints in mind.
 
 #### Post-Launch Support:
 
-- **Explanation:** Providing post-launch support is an ongoing commitment within the GEB framework. Continuous updates, patches, and additional content address issues, incorporate user feedback, and keep the serious game relevant. Post-launch support contributes to the longevity and sustained impact of the serious game.
+Assign responsibility for updating subject content, compatibility and support. Changes to rules may invalidate an old assessment, so version the tests and note what changed.
 
 ## 4. Key Considerations:
 
+Use the following concerns to examine the product, not as guarantees of an effective serious game.
+
 ### 4.1 Adaptability:
 
-- #### *Rationale:* 
-	- Design the serious game to be adaptable to different learning styles, preferences, and educational contexts.
+Adapt tasks to what the learner already knows and to barriers that have nothing to do with the skill.
 
-- #### *Components:*
-	- Recognize and accommodate diverse learning styles, such as visual, auditory, kinesthetic, and more. This ensures that the serious game caters to a broad spectrum of learners, making the educational experience inclusive.
-	- Implement content delivery mechanisms that allow for flexibility. This includes options for self-paced learning, varied difficulty levels, and adaptive pathways, providing learners with choices that align with their individual needs.
+#### *Rationale:*
+
+The goal is an appropriate challenge and accessible ways of participating.
+
+#### *Components:*
+
+Offer adjustable pacing, repeatable instructions, multiple useful representations and graduated difficulty. Match the presentation to the content and accessibility needs, not to an unsupported learning-style classification.
 
 ### 4.2 Motivation:
 
-- #### *Rationale:* 
-	- Incorporate motivational elements to encourage sustained engagement and foster a positive learning experience.
+Motivation matters because practice requires a reason to keep trying.
 
-- #### *Components:*
-	- Integrate elements that tap into intrinsic motivation, such as a sense of accomplishment, curiosity, and autonomy. Aligning educational objectives with inherent motivators enhances engagement and encourages learners to actively participate.
-	- Implement reward systems inspired by game mechanics, such as achievements, points, or badges. These serve as tangible indicators of progress and accomplishment, motivating learners to persist in their educational journey.
+#### *Rationale:*
+
+Distinguish interest in learning the task from interest in earning an unrelated reward.
+
+#### *Components:*
+
+Offer meaningful choices, feedback that shows progress and opportunities for mastery. Badges can record milestones, but a badge count does not establish competence. [[PENS Model]] examines autonomy, competence and relatedness.
 
 ### 4.3 Accessibility:
 
-- #### *Rationale:* 
-	- Ensure accessibility for diverse audiences, considering factors such as language, age, abilities, and varying technological access.
+An inaccessible game can prevent a learner from demonstrating knowledge.
 
-- #### *Components:*
-	- Provide support for multiple languages to cater to learners with different linguistic backgrounds. This inclusivity promotes accessibility on a global scale, breaking down language barriers.
-	- Apply universal design principles to create an interface and interaction model that is accessible to individuals with varying abilities. This includes considerations for users with disabilities, ensuring an inclusive learning environment.
-	- Strive for low technology barriers to ensure that the serious game can be accessed on a range of devices and network conditions. This promotes accessibility for users with diverse technological resources.
+#### *Rationale:*
 
-These key considerations within the GEB framework collectively contribute to the creation of serious games that are not only effective in delivering educational content but also sensitive to the diverse needs, motivations, and contexts of learners. The emphasis on adaptability, motivation, and accessibility ensures a comprehensive and inclusive approach to serious game design.
+Identify the likely barriers at the beginning of the project.
 
+#### *Components:*
+
+Test input alternatives, text size, contrast, captions, language and device requirements with representative users. Clarify whether time limits are part of the target skill or an avoidable obstacle.
 
 ## 5. Continuous Improvement:
 
-Emphasizing the importance of continuous improvement within the GEB framework underscores the dynamic and iterative nature of serious game design. This principle permeates every stage of development, from conceptualization to deployment, fostering a commitment to refinement and enhancement based on feedback, assessment results, and emerging educational trends.
+Use a repeatable process to find the next problem worth solving.
 
-- ### **Iterative Design Cycles:**
-	- The GEB framework champions iterative design cycles, where each iteration builds upon the insights gained from previous stages. Designers systematically gather feedback, assess learning outcomes, and identify areas for improvement. The iterative approach allows for the incorporation of refinements that enhance both the game's educational efficacy and user experience.
+### **Iterative Design Cycles:**
 
-- ### **User Feedback Integration:**
-	- User feedback holds a central role in the continuous improvement process. The GEB framework encourages designers to actively seek and integrate feedback from players, educators, and other stakeholders. By valuing user perspectives, designers can pinpoint strengths, address weaknesses, and make informed decisions to elevate the overall quality of the serious game.
+Pick a hypothesis, change the relevant interaction, test it, and record the outcome. Don't change every feature between comparable tests.
 
-- ### **Assessment-Driven Enhancements:**
-	- Assessment results provide valuable insights into the effectiveness of the serious game in achieving its educational objectives. Within the GEB framework, designers analyze assessment data to identify areas of success and areas requiring enhancement. This data-driven approach ensures that improvements are strategically targeted, aligning with the overarching goals of the serious game.
+### **User Feedback Integration:**
 
-- ### **Adaptation to Educational Trends:**
-	- Recognizing that educational landscapes are subject to change, the GEB framework encourages adaptability to emerging trends. Designers stay informed about evolving educational practices, technologies, and methodologies. This proactive approach enables the integration of innovative elements that resonate with current educational needs, keeping the serious game relevant and impactful.
+Collect reports from learners and educators, but distinguish requests for features from problems in the current design.
 
-In summary, the commitment to continuous improvement in the GEB framework is not merely a post-development consideration but an inherent and ongoing ethos. It signifies a dedication to creating serious games that not only meet the immediate needs of learners but also evolve in response to the ever-changing dynamics of education, ensuring a sustained and meaningful impact over time.
+### **Assessment-Driven Enhancements:**
 
+If scores improved but independent performance did not, investigate what the scoring system is rewarding before adjusting the lesson.
+
+### **Adaptation to Educational Trends:**
+
+Adopt new teaching methods or technologies when evidence supports a specific need. Avoid rebuilding a working activity simply because a new platform exists.
 
 ## 6. GEB Integration with Educational Practices:
 
+The term pedagogy means the practice and study of teaching. A designer does not need to invent it from scratch.
+
 ### 6.1 Pedagogical Alignment:
+
+Use the teaching method that serves the skill, then build an interaction around it.
 
 #### **Scaffolding:**
 
-- The GEB framework embraces the concept of scaffolding, incorporating supportive structures that guide players through the learning process. These scaffolds are carefully designed to meet learners at their current skill levels and gradually lead them to more complex challenges.
-- Examples include tutorial levels, in-game hints, and progressively unlocking advanced features. These scaffolds provide a supportive learning environment without overwhelming players.
+Scaffolding is temporary support that helps a learner attempt a task they could not yet do alone. Introduce a worked example, then a partially assisted attempt, then an independent problem. Remove the help as competence grows.
 
 #### **Feedback Loops:**
 
-- Timely and constructive feedback is integrated into the GEB framework, aligning with the principles of effective pedagogy. Players receive feedback on their actions, decisions, and overall performance, fostering a continuous learning cycle.
-- The feedback loops are designed to be informative, encouraging, and specific, guiding players toward a deeper understanding of the educational content. Positive reinforcement enhances motivation and engagement.
+Make the result of an action observable. A circuit should show where current cannot flow or a connection is wrong. Let the learner revise and try again. Feedback is not merely a reward animation.
 
 #### **Cognitive Load Management:**
 
-- Considering cognitive load is crucial in educational game design. The GEB framework carefully manages the cognitive load by balancing challenge and comprehension. It ensures that the complexity of the game aligns with the cognitive abilities of the players, preventing cognitive overload.
-- Strategic use of narrative elements, visual aids, and interactive components helps manage cognitive load effectively. The goal is to create an immersive learning experience that optimizes cognitive resources for meaningful engagement.
+Working memory has limits. An elaborate HUD can consume attention needed for reasoning about the task. Reduce unrelated information while keeping the difficulty inherent to the skill. Test the effect, don't assume every simplification helps.
 
 ### 6.2 Differentiated Instruction:
 
+Learners arrive with different knowledge, language, access needs and practice history.
+
 #### **Varied Abilities:**
 
-- Recognizing that learners possess diverse abilities, the GEB framework implements design elements that cater to a range of skill levels. Game mechanics and challenges are crafted with adaptability in mind, allowing players with different abilities to find appropriately challenging tasks.
-- Adaptive difficulty settings, adjustable skill levels, and optional side quests are examples of how the framework accommodates variations in players' abilities.
+Offer task variants and adjustable input or pacing. Keep assessments comparable where required and document any accommodations that change what is measured.
 
 #### **Preferences and Prior Knowledge:**
 
-- The GEB model acknowledges differences in learning preferences and prior knowledge. It offers multiple avenues for approaching educational content, allowing players to choose the learning style that best suits them.
-- For instance, visual learners might engage with content through interactive simulations, while those who prefer narrative might explore educational concepts through storyline integration. The framework leverages player preferences to enhance engagement.
+A preference for a diagram is not proof that someone learns better from diagrams. Pashler and colleagues (2008) found little support for matching teaching to fixed style categories. Use diagrams where spatial relationships matter, audio where sound matters, and alternatives where access requires them.
 
 #### 3. **Adaptive Learning Paths:**
 
-- To address diverse needs, the GEB framework incorporates adaptive learning paths. Players are not confined to a one-size-fits-all progression; instead, the game dynamically adjusts based on individual performance and preferences.
-- Branching narratives, optional quests, and adaptive challenges contribute to a personalized learning journey, ensuring that each player can explore and master educational content in a way that resonates with their unique learning profile.
-
-In summary, the GEB framework's pedagogical alignment and differentiated instruction strategies are intricately woven into the fabric of game design. By embracing these principles, the framework creates a robust and adaptable educational experience that caters to the individual needs and characteristics of diverse learners.
+Adapt the next exercise based on evidence of performance. Allow a route back to earlier material and avoid placing learners on a permanent track after one mistake.
 
 ## 7. Evolving Educational Trends:
 
+Evaluate new technology against the learning task and cost, rather than assuming novelty improves learning.
+
 ### 7.1 Technology Integration:
+
+Different devices change what a player can see and do.
 
 #### 1. **Augmented Reality (AR) and Virtual Reality (VR):**
 
-- The GEB framework is designed to seamlessly integrate emerging technologies such as AR and VR to enhance the educational experience. Leveraging these immersive technologies provides opportunities for learners to engage with content in novel and experiential ways.
-- For instance, AR can be employed to overlay educational information onto the real world, offering contextual learning experiences. VR, on the other hand, can transport learners to simulated environments that bring abstract concepts to life.
+AR overlays information on the physical environment. VR presents a simulated environment. Either may support spatial or procedural practice, but also introduces hardware costs, comfort issues and accessibility barriers. Compare with a simple screen-based prototype.
 
 #### 2. **Gamified Learning Platforms:**
 
-- Recognizing the trend toward gamified learning platforms, the GEB framework incorporates game design elements into educational contexts. Gamification techniques, including point systems, achievements, and leaderboards, are strategically applied to motivate and reward learners.
-- By integrating gamification, the framework taps into the inherent appeal of games, making educational content more engaging and fostering a sense of accomplishment.
+Gamification adds game elements to another activity. A serious game is a playable experience with another purpose. Points and badges may track practice without necessarily making the lesson effective.
 
 #### 3. **Mobile Learning:**
 
-- The GEB model acknowledges the prevalence of mobile devices in modern education. Design considerations within the framework ensure that serious games are mobile-friendly, allowing learners to access educational content anytime, anywhere.
-- Mobile learning facilitates flexibility, enabling learners to seamlessly transition between formal and informal learning environments. The GEB framework leverages this trend to promote continuous and accessible learning experiences.
+Short sessions, touch controls, interrupted connectivity and small screens affect mobile learning. Save state and avoid losing progress when the app is interrupted.
 
 ### 7.2 Data-Informed Design:
 
+Decide what question the data should answer before collecting it.
+
 #### 1. **Learning Analytics:**
 
-- Embracing data-informed design, the GEB framework leverages learning analytics to gather insights into player behavior, progress, and engagement. Analyzing this data enables designers to make informed decisions about the effectiveness of educational content.
-- Learning analytics may involve tracking player interactions, assessing completion rates, and identifying patterns in learner behavior. The goal is to refine and optimize the serious game based on evidence-backed insights.
+Track relevant choices, attempts and independent results with appropriate consent. Completion rates alone do not measure learning. Keep records proportionate and protect learner privacy.
 
 #### 2. **Personalization Algorithms:**
 
-- The GEB framework employs personalization algorithms to tailor educational experiences to individual learners. These algorithms analyze learner preferences, performance, and learning styles to dynamically adapt content and challenges.
-- By personalizing learning paths, the framework ensures that each player receives content in a manner that aligns with their unique needs and preferences. This personalized approach enhances engagement and promotes effective learning.
+A personalization system might offer an easier exercise after repeated mistakes. It cannot reliably infer a fixed learning style or a private emotional state from clicks. Give learners a way to override an inappropriate recommendation.
 
 #### 3. **Iterative Design with User Feedback:**
 
-- Data-informed design within the GEB framework involves an iterative process where user feedback plays a pivotal role. Continuous feedback loops, surveys, and user testing contribute to refining and optimizing the serious game.
-- User feedback is not only solicited but actively incorporated into subsequent design iterations. This iterative approach ensures that the serious game evolves in response to both user preferences and emerging trends in educational game design.
-
-In summary, the GEB model for game design stays at the forefront of evolving educational trends by embracing emerging technologies and leveraging data-informed design. The framework adapts to the changing landscape of education, providing learners with innovative and effective educational experiences.
+Combine telemetry, observation and learner feedback. Make the next design decision explicit and record what evidence would change your mind.
 
 ## 8. Ethical Considerations in Serious Game Design:
 
+These are Crafting Play design and production considerations, not additional published GEB score categories.
+
 ### 8.1 Player Well-being:
+
+Education may involve captive audiences, such as students required to use the software. Participation should not be treated as proof of enthusiasm.
 
 #### 1. **Balanced Engagement:**
 
-- The GEB framework places a high priority on creating a balanced and healthy engagement model for players. It recognizes the importance of avoiding excessive or addictive gameplay patterns that could negatively impact a player's well-being.
-- Design elements are implemented to encourage moderate and mindful gameplay, fostering an environment where players can enjoy the educational experience without compromising their mental or physical health.
+Offer sensible stopping points and avoid penalties for taking a break. Mandatory sessions should have appropriate length and evidence-based goals.
 
 #### 2. **Consideration of Emotional Impact:**
 
-- Ethical game design within the GEB framework involves a thoughtful consideration of the emotional impact on players. Serious games may address challenging or sensitive topics, and the framework ensures that these are approached with empathy and sensitivity.
-- Player emotions are taken into account during the design process, and mechanisms are in place to provide support or guidance if the content elicits strong emotional responses. This ethical approach aims to create a positive and supportive learning environment.
+Sensitive situations need content review and support from qualified people. Give learners context and ways to pause or opt out where appropriate. A serious game is not automatically a treatment.
 
 #### 3. **Transparent Design Choices:**
 
-- The GEB model advocates for transparent design choices, ensuring that players are informed about the educational goals, mechanics, and potential challenges of the serious game. This transparency contributes to the player's agency and allows them to make informed decisions about their engagement.
-- By providing clear information about the serious game's purpose and mechanics, players can align their expectations and choices with their personal well-being goals.
+Explain purpose, data use and assessment rules. If a score affects grades or workplace evaluation, the learner should know what is being measured.
 
 ### 8.2 Inclusivity and Diversity:
 
+Review accessibility and representation as practical requirements, not as a single checkbox.
+
 #### 1. **Representation in Content:**
 
-- The GEB framework places a strong emphasis on inclusivity in content creation. It acknowledges and celebrates the diversity of players, ensuring that educational content is representative of different cultures, backgrounds, and perspectives.
-- Inclusivity extends to character representation, narratives, and scenarios, promoting an environment where all players can see themselves reflected in the serious game. This intentional approach fosters a sense of belonging and engagement.
+Consult people with relevant lived experience and subject knowledge. Avoid presenting one character as representative of an entire group.
 
 #### 2. **Accessibility Considerations:**
 
-- Ethical game design within the GEB model incorporates accessibility features to ensure that the serious game is inclusive for players with diverse abilities. Design choices consider factors such as visual and auditory impairments, motor skills, and cognitive differences.
-- By implementing accessible design principles, the GEB framework aims to break down barriers to learning, providing an equitable experience for all players. This commitment to accessibility aligns with ethical considerations of fairness and inclusivity.
+Check whether all learners can access instructions, operate the game and demonstrate the target skill. Include assistive technology and alternate input in tests where appropriate.
 
 #### 3. **Culturally Sensitive Design:**
 
-- Recognizing the global reach of serious games, the GEB model encourages culturally sensitive design. This involves understanding and respecting cultural nuances, avoiding stereotypes, and adapting content to be culturally relevant and respectful.
-- Cultural sensitivity ensures that the serious game is welcoming and relevant to players from various cultural backgrounds. It promotes a positive learning experience by avoiding unintentional biases or misrepresentations.
-
-In summary, the GEB model for game design integrates ethical considerations related to player well-being, inclusivity, and diversity. The framework prioritizes the creation of educational experiences that are not only effective but also ethically sound, fostering a positive and inclusive learning environment.
-
+Localize meaning, examples and context, not only text. Verify assumptions about institutions, measurements, language and cultural conventions before release.
 
 ## 9. Case Studies and Best Practices:
 
+Look at both the quality of the experience and evidence for the intended educational result.
+
 ### 9.1 Exemplary Implementations:
+
+The published GEB study evaluated Sym, Actual Sunlight and Neverending Nightmares to investigate games addressing mental illness. These are useful starting points for comparing the rubric's categories, not proof that playing the games improves mental health.
 
 #### Iterative Design Strategies:
 
-- The GEB framework places a strong emphasis on examining case studies of successful serious games. Designers analyze the iterative processes, innovative strategies, and design choices that contributed to the success of these implementations.
-- By dissecting exemplary implementations, designers within the GEB model gain insights into effective player engagement, educational impact, and the seamless integration of game mechanics with educational content. This knowledge informs their own design decisions.
+Compare successive builds and identify what changed, what was observed and whether the lesson was retained. A polished final product rarely reveals which iteration solved the problem.
 
 #### Innovative Approaches:
 
-- Best practices in serious game design are crucial components within the GEB framework. These practices encompass a wide range of design considerations, from user interface design to narrative structures and assessment strategies.
-- Designers leverage innovative approaches identified in case studies to introduce novel elements into their own serious games. The goal is not replication but drawing inspiration from successful implementations to enhance the overall effectiveness and engagement of their designs.
+When a technique works in one setting, ask what conditions made it useful. A novel simulation might be effective for spatial reasoning but unnecessary for vocabulary practice.
 
 #### Alignment with Learning Objectives:
 
-- Case studies are particularly valuable when they showcase successful alignment with learning objectives. The GEB model emphasizes the importance of understanding how educational goals were effectively integrated into the game design.
-- Designers examine how these cases achieve a harmonious balance between gameplay elements and learning outcomes. This examination helps refine their approach to ensure that serious games within the GEB framework are not only engaging but also meet educational objectives.
+Examine what the game asks learners to do to progress. Then compare that with an independent task. Look for unintended shortcuts.
 
 ### 9.2 Learning from Failures:
 
+An unsuccessful result is useful if you can identify what failed.
+
 #### Post-Mortem Analysis:
 
- - The GEB framework encourages a post-mortem analysis of serious games that may not have met intended outcomes. Learning from failures involves a detailed examination of design choices, player interactions, and educational impact.
-- Designers within the GEB model engage in reflective practices, identifying aspects that could be improved or redesigned in subsequent iterations. This iterative process ensures that failures become valuable learning opportunities for enhancing future serious game designs.
+Review the original goal, scope, assumptions, playtest evidence and observed outcome. [[Design Autopsy Workbook]] provides a postmortem structure.
 
 #### Adapting to Player Feedback:
 
-- Failure, in the context of the GEB framework, is seen as an opportunity for improvement. Player feedback plays a crucial role in understanding where a serious game fell short of expectations.
-- By actively seeking and incorporating player feedback, designers within the GEB model adapt their designs to address shortcomings. This responsive approach ensures that serious games evolve based on real-world player experiences, contributing to continuous improvement.
+If learners ask for fewer instructions, determine whether they are already proficient or whether the instructions are poorly timed. Test both explanations.
 
 #### Refinement of Assessment Strategies:
 
-- Failures in achieving desired educational outcomes often highlight shortcomings in assessment strategies. The GEB model emphasizes the importance of refining these strategies based on empirical evidence and observed player performance.
-- Designers assess whether the failure was rooted in ineffective assessment methods and work towards implementing more accurate, insightful, and meaningful ways to measure player learning and progress.
-
-In summary, the GEB model for game design actively engages with case studies and best practices to inform design decisions and draws valuable lessons from failures. This adaptive and reflective approach contributes to the ongoing evolution and refinement of serious games within the GEB framework.
+Check whether an assessment measures the desired skill, whether it can be gamed, and whether input or reading demands distort the result.
 
 ## 10. Community Engagement and Collaboration:
 
+Educators, learners and developers may have different definitions of success. Resolve the differences before promising outcomes.
+
 ### 10.1 Stakeholder Collaboration:
+
+Assign a named decision owner for the intended game experience and for the learning objectives.
 
 #### Educator Involvement:
 
-- Within the GEB framework, educators are integral stakeholders in serious game design. Collaboration with educators ensures that the game aligns with educational objectives, curriculum requirements, and pedagogical principles.
-- Engaging educators from the early stages of design allows the GEB model to incorporate their expertise, ensuring that the serious game not only meets academic standards but also enhances the overall learning experience.
+Educators help define suitable tasks and interpret assessment. They should participate early, especially when the game will be used alongside a curriculum.
 
 #### Subject Matter Expert Consultation:
 
-- Subject matter experts play a crucial role in ensuring the accuracy and relevance of educational content within serious games. The GEB framework emphasizes collaboration with these experts to guarantee that the game reflects current knowledge and industry standards.
-- Whether designing a game for science, history, or any other subject, involving subject matter experts ensures that the serious game is a credible and effective educational tool.
+Ask subject experts to review rules and outcomes, not simply factual text. A technically accurate glossary cannot rescue a misleading simulation.
 
 #### Learner-Centric Design:
 
-- Recognizing learners as key stakeholders, the GEB model promotes learner-centric design. This involves gathering insights from the target audience to understand their preferences, learning styles, and expectations.
-- By actively involving learners in the design process, the GEB framework tailors serious games to the needs and interests of the intended audience, resulting in a more engaging and impactful educational experience.
+Observe representative learners, including people who struggle with the task. Test with them instead of inventing personas based on age or background.
 
 ### 10.2 Community Feedback:
 
+Support channels need a plan for triage, consent and response.
+
 #### Open Channels for Feedback:
 
-- The GEB model establishes open channels for community feedback, creating platforms for educators, parents, and players to express their opinions and observations. This feedback loop is crucial for understanding the real-world impact of serious games.
-- Designers within the GEB framework actively seek and value community input, recognizing it as an essential component for continuous improvement. This collaborative approach ensures that serious games remain responsive to the evolving needs of the educational community.
+Provide suitable routes for educators, families and learners to report problems. Protect children and sensitive information in the process.
+
 #### Impact Assessment:
 
-- Community feedback contributes to the assessment of the impact of serious games on learners. The GEB framework considers not only quantitative data but also qualitative insights from the community to evaluate the effectiveness of the educational experience.
- - By incorporating community feedback into impact assessments, the GEB model establishes a more holistic understanding of how serious games influence learning outcomes and educational practices.
+Pair feedback from the community with appropriate learning assessments. Positive comments are useful but cannot establish an educational effect on their own.
+
 #### Contextual Relevance:
 
-- The GEB framework places importance on ensuring that serious games are contextually relevant to the communities they serve. Collaboration with local communities helps designers understand specific cultural nuances, language preferences, and contextual challenges.
-- Through community engagement, the GEB model ensures that serious games are not only educationally effective but also resonate with the diverse backgrounds and experiences of the learners.
-
-In summary, the GEB model actively fosters collaboration with stakeholders and encourages community engagement, recognizing their invaluable contributions to the design, implementation, and assessment of serious games. This collaborative approach ensures that serious games within the GEB framework are not isolated endeavors but meaningful contributions to the broader educational community.
+Adapt local examples, language and implementation constraints with the communities involved. Keep the intended learning principle intact where possible.
 
 ## 11. Future Directions and Adaptability:
 
+These are possible future development directions, not a prediction of what all educational games will become.
+
 ### 11.1 Emerging Technologies:
+
+Choose the lowest-cost technology that can answer the design question.
 
 #### AI Integration:
 
-- Within the GEB framework, designers explore the integration of artificial intelligence (AI) to enhance the adaptability and responsiveness of serious games. AI can personalize learning experiences, dynamically adjust challenges based on individual progress, and provide real-time feedback, contributing to a more tailored and effective educational journey.
+AI may offer practice variations or hints, but generated material can be wrong. Use expert-reviewed content, validation and a fallback when the system cannot provide trustworthy feedback.
 
 #### Extended Reality (XR):
 
-- The GEB model embraces extended reality (XR) technologies, including virtual reality (VR) and augmented reality (AR). By incorporating immersive experiences, serious games can transport learners to virtual environments, enabling hands-on exploration and experiential learning. XR adds a layer of engagement and interactivity that aligns with the GEB framework's emphasis on creating compelling and memorable educational experiences.
+XR includes AR and VR. It may support rehearsal where physical practice is impractical. Compare fidelity, accessibility and transfer with less expensive alternatives before committing.
 
 #### Gamified Learning Platforms:
 
-- Recognizing the potential of gamification, the GEB framework explores how gamified learning platforms can be integrated into serious games. Gamification elements, such as point systems, badges, and leaderboards, can enhance motivation and participation. The framework encourages thoughtful implementation to ensure that gamification aligns with educational objectives and does not compromise the integrity of the learning experience.
+Platforms can schedule practice, record milestones and support spaced review. Avoid ranking learners by behavior unrelated to mastery.
 
 ### 11.2 Lifelong Learning:
 
+Learning can happen in professional training, hobbies and daily life as well as schools.
+
 #### Continuous Skill Development:
 
-- The GEB model extends the focus of serious games beyond traditional educational settings to support continuous skill development. Recognizing that learning is a lifelong journey, serious games within the GEB framework aim to provide opportunities for individuals to acquire and refine skills at any stage of life. This aligns with the evolving landscape of work and the need for ongoing learning to adapt to changing demands.
+Offer progressively demanding tasks with chances to revisit earlier skills. Where possible, check retention after a meaningful interval.
 
 #### Critical Thinking Emphasis:
 
-- Lifelong learning within the GEB framework emphasizes the cultivation of critical thinking skills. Serious games are designed to challenge learners, promote problem-solving, and encourage analytical reasoning. By fostering a mindset of continuous inquiry and exploration, serious games become catalysts for intellectual growth throughout an individual's lifespan.
+Give learners conflicting evidence, alternative explanations and decisions with consequences. Ask them to justify their choices instead of simply matching an answer.
 
 #### Beyond Formal Education:
 
-- The GEB model acknowledges that the impact of serious games extends beyond formal education. These games serve as valuable tools for self-directed learning, professional development, and personal enrichment. The framework encourages designers to create serious games that resonate with diverse audiences and cater to a spectrum of learning needs, promoting accessibility and inclusivity in the lifelong learning journey.
-
-
-In summary, the GEB framework's forward-looking perspective on emerging technologies and its commitment to lifelong learning position serious games as dynamic instruments for educational advancement. The model anticipates future directions in educational technology and emphasizes adaptability to meet the evolving needs of learners in an ever-changing world. This ensures that serious games developed within the GEB framework remain relevant, impactful, and transformative across various educational contexts and timeframes.
+Design for the context in which the learner will use the knowledge. A workplace rehearsal, hobby simulation and public-awareness game require different objectives and constraints.
 
 ## Implementing the GEB:
 
-Implementing the GEB (Game Experience and Behavior) model for game design involves a series of actionable steps to ensure a comprehensive and effective serious game.
+Use the following checklist as an applied design review. It does not replace the GEB scoring guide or independent evaluation.
 
 #### Understand the GEB Framework:
-- [ ]  Familiarize yourself with the principles and components of the GEB framework, including game design, educational principles, and user experience considerations.
+
+- [ ] Locate the published rubric and distinguish its scoring categories from local design practices.
 
 #### Define Purpose and Learning Objectives:
-- [ ]  Clearly articulate the purpose of the serious game, whether for education, training, or personal development.
-- [ ]  Define specific and measurable learning objectives that align with the educational goals.
+
+- [ ] Define the purpose and an observable learning objective.
+- [ ] Choose an independent assessment of that objective.
 
 #### Identify Target Audience:
-- [ ]  Understand the characteristics, preferences, and needs of the intended players or learners.
-- [ ]  Consider diverse audiences and ensure inclusivity in the design.
+
+- [ ] Identify prior knowledge, access needs and play context.
+- [ ] Recruit representative learners for tests.
 
 #### Integrate Pedagogical Principles:
-- [ ]  Align game design with established pedagogical principles, including scaffolding, feedback loops, and cognitive load management.
-- [ ]  Incorporate differentiated instruction to cater to diverse learning needs.
+
+- [ ] Plan useful support, practice and feedback.
+- [ ] Provide appropriate task variations without fixed learning-style labels.
 
 #### Balance Game Elements:
-- [ ]  Achieve a harmonious balance between game elements, educational content, and user experience.
-- [ ]  Ensure that learning objectives are seamlessly integrated into the game environment without compromising enjoyment.
+
+- [ ] Check whether essential learning affects progress.
+- [ ] Assess playability and learning separately.
 
 #### Create Engaging Game Mechanics:
-- [ ]  Develop game mechanics that are challenging, interactive, and align with the identified learning objectives.
-- [ ]  Explore innovative approaches to keep players engaged and motivated.
+
+- [ ] Prototype a mechanic tied to the target task.
+- [ ] Compare alternatives using observed behavior.
 
 #### Craft Compelling Narrative:
-- [ ]  Create a compelling storyline that supports the educational content and engages players emotionally.
-- [ ]  Use narrative elements to provide context for learning and enhance the overall game experience.
+
+- [ ] Give learning tasks appropriate narrative context.
+- [ ] Check that the story does not obscure the relevant decisions.
 
 #### Design User-Friendly Interface:
-- [ ]  Ensure the user interface (UI) is intuitive, visually appealing, and easy to navigate.
-- [ ]  Conduct user testing to refine and optimize the UI for accessibility and usability.
+
+- [ ] Test navigation, input, feedback and recovery.
+- [ ] Consult UX and accessibility specialists where needed.
 
 #### Utilize Data-Informed Design:
-- [ ]  Implement analytics and user data collection to inform design decisions.
-- [ ]  Regularly analyze data to understand player behavior, preferences, and areas for improvement.
+
+- [ ] Define the evidence needed before collecting data.
+- [ ] Review consent, privacy and interpretation of results.
 
 #### Emphasize Player Well-being:
-- [ ]  Prioritize player well-being in the design, considering factors such as screen time, mental health, and accessibility.
-- [ ]  Incorporate features that promote a positive and healthy gaming experience.
+
+- [ ] Provide reasonable stopping points and appropriate content support.
+- [ ] Avoid penalizing breaks or treating mandatory participation as engagement.
 
 #### Encourage Inclusivity and Diversity:
-- [ ]  Design with inclusivity in mind, considering varied backgrounds, abilities, and experiences.
-- [ ]  Ensure representation and diversity in characters, narratives, and educational content.
+
+- [ ] Review representation, context and access with relevant users.
+- [ ] Check that accommodations preserve the intended learning task where possible.
 
 #### Learn from Case Studies and Failures:
-- [ ]  Study successful case studies in serious game design for insights and best practices.
-- [ ]  Embrace a growth mindset and learn from failures, using them as opportunities for improvement.
+
+- [ ] Compare documented examples and their limitations.
+- [ ] Record what failed and which evidence supports the diagnosis.
 
 #### Collaborate with Stakeholders:
-- [ ]  Involve educators, subject matter experts, and learners in the design process.
-- [ ]  Collaborate to ensure the serious game aligns with educational goals and remains contextually relevant.
+
+- [ ] Include educators, subject experts and learners early.
+- [ ] Assign decision ownership.
 
 #### Engage with the Community:
-- [ ]  Create channels for open communication and gather feedback from the community, including educators, parents, and players.
-- [ ]  Consider community insights for continuous improvement and real-world impact.
+
+- [ ] Create safe feedback channels and a triage process.
+- [ ] Recheck the product with learners after changes.
 
 #### Anticipate Emerging Technologies:
-- [ ]  Stay informed about emerging technologies, including AI, XR, and gamified learning platforms.
-- [ ]  Explore how these technologies can enhance the educational potential of serious games.
+
+- [ ] Test a new technology against an existing alternative.
+- [ ] Check its implementation and support cost.
 
 #### Promote Lifelong Learning:
-- [ ]  Design serious games that facilitate continuous skill development and critical thinking.
-- [ ]  Consider scenarios beyond formal education, addressing the needs of individuals engaging in lifelong learning.
+
+- [ ] Plan practice and transfer beyond the current activity.
+- [ ] Consider the context outside formal education.
 
 #### Commit to Continuous Improvement:
-- [ ]  Emphasize the importance of continuous improvement based on feedback, assessment results, and evolving educational trends.
-- [ ]  Regularly update and refine the serious game to maintain relevance and effectiveness.
 
+- [ ] Review play and learning outcomes after changes.
+- [ ] Record decisions, content versions and follow-up tests.
 
-By following these actionable steps, you can effectively implement the GEB model for game design, creating serious games that not only engage players but also provide meaningful and transformative learning experiences.
+## Further Reading
+
+- Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). *A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*. Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.
+- Rooney, Pauline (2012). *A Theoretical Framework for Serious Game Design: Exploring Pedagogy, Play and Fidelity and their Implications for the Design Process*. International Journal of Game-Based Learning, 2(4), 41-60. A separate framework covering teaching, play and how closely a simulation represents its intended subject.
+- Pashler, Harold, Mark McDaniel, Doug Rohrer, and Robert Bjork (2008). *Learning Styles: Concepts and Evidence*. Psychological Science in the Public Interest, 9(3), 105-119. A review of the evidence required to justify matching instruction to learning-style categories.
+- Dillon, Roberto (2013). *Serious Games and Fun: An Analysis*. International Journal of Innovative Research and Development, 2(5), 1046-1063. An application of the [[6-11 Framework]] to serious game examples.

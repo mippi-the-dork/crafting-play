@@ -2,26 +2,47 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/defining-emotional-objectives-in-game-design/","dg-note-properties":{}}
 ---
 
-# Identifying Core Emotions and Crafting Emotional Journeys
+> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-In the initial phase of Defining Emotional Objectives, game designers embark on a nuanced journey to Identify Core Emotions. This involves recognizing primary emotions and delving into secondary emotions to add depth to the player's experience. 
+An emotional objective describes what you want the player to feel, when you want that experience to occur, and the circumstances that might support it. Write it so the people building the game can use it to make decisions.
 
-Games like #The_Last_of_Us strategically invoke fear and compassion to shape player experiences. Following this, Emotional Journey Mapping comes into play, where designers meticulously plot emotional arcs throughout the game's narrative. This process identifies moments where player choices significantly influence emotional trajectories, exemplified by #Life_is_Strange with its climactic highs and poignant lows. Player Empathy and Connection represent a crucial aspect, ensuring that characters and situations are defined for players to emotionally connect with. 
+"Make the player sad" isn't enough. A more useful objective might be "When the player returns to the safehouse, they should recognize the companion's absence and feel the loss of their relationship." Now level design, narrative, art and audio can work out what needs to change between visits.
 
-Alignment with Theme and Genre ensures thematic consistency, integrating emotions into the narrative and visuals. Games like #Bioshock_Infinite align emotional beats with the overarching narrative, ensuring thematic consistency.
+## Identifying core emotions and crafting emotional journeys
 
-# Incorporating Quantifiable Emotional Metrics and Post-Launch Assessment
+Start with [[Identifying Core Emotions]], then use [[Emotional Journey Mapping]] to see how those objectives develop as the game progresses. Ask what the player brings to each moment, what they do, what the game communicates and how the consequences change the next moment.
 
-The second major category involves the incorporation of Quantifiable Emotional Metrics. Defining Success Metrics requires establishing measurable parameters, with #Celeste using player completion times and sentiment analysis as examples. Feedback Mechanisms are implemented to provide real-time feedback, seen in #Hellblade: Senua's Sacrifice using cues to represent emotional states. Iterative Evaluation requires regular assessments through playtesting sessions, as seen in #Oxenfree, which adjusts elements based on player feedback. 
+In #The_Last_of_Us, threat and attachment coexist. #Life_is_Strange illustrates how relationships and choices can give later events emotional weight. #Bioshock_Infinite offers material for examining how setting, story and repeated imagery shape the meaning of gameplay. These are interpretations for study, not claims about internal design documents.
 
-Adaptability is a key tenet, requiring designers to remain open to adjusting emotional objectives based on evolving game dynamics, as exemplified by #Stardew_Valley. Integration with Gameplay Analytics involves leveraging insights into player behavior and emotional patterns, as seen in #Fortnite. The third category is Post-Launch Assessment. Analyzing Player Reactions involves assessing post-launch player reviews and reactions, with #No_Mans_Sky conducting assessments and addressing feedback. 
+Use [[Forging Emotional Bonds - Player Empathy and Connection]], [[Thematic Consistency]] and [[Genre-specific Emotions]] to develop the supporting design.
 
-Benchmarking Against Objectives requires comparing emotional metrics against success criteria, an approach taken by #Overwatch through player surveys. Continuous Improvement ensures a refinement cycle, with #League_of_Legends adapting metrics through regular updates.
+## A working emotional objective
 
-# Creating a Consistent Player Experience and Iterative Refinement
+| Field | Example |
+| --- | --- |
+| Moment | The first return to a previously safe home. |
+| Target | Unease followed by concern for the missing companion. |
+| Required context | The player remembers the companion using the space. |
+| Player action | Investigate signs of a sudden departure. |
+| Signals | An unfamiliar sound, an empty chair and an interrupted routine. |
+| Unintended response | Frustration because the player can't locate the objective. |
+| Test | Observe exploration, then ask what the player expected and what the changes meant to them. |
+| Owner | Level design owns navigation, narrative owns story context, audio and art own their respective signals. |
 
-The final category involves creating a Consistent Player Experience. This necessitates the identification of emotionally resonant moments to avoid fatigue, as seen in #Final_Fantasy_X. Exploring emotional archetypes is crucial, integrating universal themes and acknowledging cultural differences, seen in #Journey_to_the_Savage_Planet.
+## Metrics and post-launch assessment
 
-Iterative Refinement is continuous, as exemplified by #Hollow_Knight, which regularly refines emotional objectives based on feedback. Documentation and Communication conclude the journey, with designers required to clearly document emotional objectives and establish effective communication channels for a unified team approach. #Minecraft provides a case in point, documenting objectives through visual style guides to foster shared understanding among developers.
+A metric isn't the emotional objective. Completion time, retry count and paths taken tell us something about behavior. Player reports help us understand how those experiences felt.
 
-In conclusion, the process of Defining Emotional Objectives is a multifaceted journey that lays the groundwork for an immersive and emotionally resonant gaming experience. This strategic approach permeates narrative design, gameplay mechanics, and audio-visual elements. Continuous refinement and adaptability ensure that the game's emotional impact remains dynamic, creating an integral aspect of the overall design process.
+#Celeste is a useful example for considering repeated attempts, mastery and the meaning of failure. A completion time alone doesn't tell you whether someone felt pride or frustration. #Hellblade: Senua's Sacrifice offers a way to study audiovisual cues and subjective experience. #Oxenfree provides a context for testing dialogue timing, while #Stardew_Valley illustrates how player goals can develop as new activities become available.
+
+For games with ongoing updates, such as #Fortnite, #No_Mans_Sky, #Overwatch and #League_of_Legends, behaviors, feedback and player circumstances can change between versions. Treat them as examples of contexts where evaluating reactions over time matters, not evidence that any particular studio used a specific emotion metric or survey method.
+
+Set a benchmark relative to the initial objectives, track unintended responses and revisit changes after release. See [[Defining Success Metrics]] and [[Post-Launch Assessment]].
+
+## Consistency, pacing and team ownership
+
+Give emotionally demanding moments space. #Final_Fantasy_X offers examples of emotional shifts across a longer narrative, while #Journey_to_the_Savage_Planet uses humor and discovery to shape its tone. Players may interpret emotional archetypes or humor differently depending on cultural context.
+
+Use mechanics as well as presentation. #Hollow_Knight is useful for studying how exploration, tension, isolation and relief can change across interconnected areas. #Minecraft is useful for looking at how consistent visual language and rules give players room to find their own meaning through play. Neither example establishes how the original studio documented or revised emotional objectives.
+
+Write the objective into the feature or encounter brief. Assign ownership for the relevant work, build a prototype and use feedback to revise it. See [[Emotional Pacing - Crafting Dynamic Player Experiences]] for placing changes in emotional intensity across the game.

@@ -2,718 +2,671 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/clarity-framework/clarity-model/","dg-note-properties":{}}
 ---
 
-In interactive game design, a central systemic challenge is bridging the gap between designer intent and player perception. While structural frameworks construct mechanical loops and psychological models engineer emotional payoffs, the **Clarity Model** governs the _communication conduit_ connecting the internal game state directly to the player's mental model.
+> **Status: Under Review.** The Clarity Model is Crafting Play's game-design adaptation of ideas behind the Clarity Design System. The four pillars, gameplay patterns and production practices below extend those ideas into interactive worlds. They're a practical working model, not a framework published or validated by the Clarity Design System team.
 
-The Clarity Model asserts that a video game operates as a real-time, multi-sensory communication engine. Every element within a game, 3D spatial geometry, lighting contrast, character silhouettes, animation startup frames, hitboxes, audio stingers, camera behaviors, and systemic rules—functions as a real-time information display.
+Imagine a game with three different doors. One opens when you approach it, one needs a key, and one is locked until the power comes back on. They all look identical. When the player walks up to the third door, it does nothing.
 
-Signal Generation -> Transmission Channel -> Player Perception -> Mental Model Update
+You could add an interaction prompt to solve the immediate problem. But what happens when the level design team adds another fifty doors? What happens when the same power dependency affects an elevator? If every team invents a different solution, players have to keep relearning how the game works.
 
-### Game Design as Information Architecture
+That's the kind of problem the Clarity Model is meant to address. It isn't just a way to make individual features readable. It's a way to design a game whose spaces, systems, interactions and feedback teach a consistent language over time.
 
-Rather than treating communication as a superficial HUD or UI overlay, the Clarity Model treats the game world and its mechanics as the primary information system. Communication is engineered natively through four core game pillars:
+If you're new to the model, start with its origin and five foundational principles. The information channels and four pillars explain how those ideas show up in play. The later pattern workflow, case studies and audits are a reference for applying them to real features.
 
-- **Spatial & Geometry Architecture:** Establishing clear shape language, visual signifiers, and traversal affordances natively inside 3D world spaces (e.g., focal lighting directing pathfinding or distinct silhouette language identifying enemy factions).
-    
-- **Combat & Animation Legibility:** Designing readable startup frames, wind-up animation telegraphs, active hit windows, recovery windows, and visual/audio threat boundaries that communicate combat intent before damage resolves.
-    
-- **Deterministic Feedback Loops:** Ensuring every physical player verb receives immediate multi-sensory confirmation (tactile haptics, frame freeze, camera impulses, audio stingers) so state updates register instantly in the player's mind.
-    
+## Where the Clarity Model Comes From
 
-### The Paradigm: Access & Denial of Information by Design
+The inspiration comes from the Clarity Design System, originally developed at VMware for complex enterprise software. It brings design guidance and reusable implementation together so developers can solve recurring interaction problems consistently. Its documentation also emphasizes inclusion, research, collaboration and improvement as product needs change.
 
-The foundational ontology of the Clarity Model centers on the deliberate curation of **Information Access vs. Information Denial**. Clarity does not mean flooding the player with raw data; it means structuring communication so that information access and information denial are always intentional choices that serve the core gameplay loop:
+The interesting part for a game designer isn't its collection of buttons, data grids and Angular components. It's the thinking that went into making them. Rather than treating every screen as a separate problem, a design system looks for shared problems, develops patterns that solve them, and makes those patterns available to the people building the product.
 
-- **Intentional Denial of Information (Intrinsic Gameplay Challenge):** Deliberately restricting player awareness—such as fog of war, unmapped terrain, hidden enemy positions, phase transitions, or telegraphed attack delays. This denial generates curiosity, tension, tactical risk-taking, and strategic depth.
-    
-- **Unintentional Denial of Information (Extraneous Systemic Friction):** Accidental communication breakdowns—such as camouflaged environmental hazards, unreadable character silhouettes, ambiguous collision boundaries, audio masking, hidden stat penalties, or laggy feedback. This denial generates acute frustration, unfair deaths, and cognitive fatigue.
-    
-- **Access by Design (Systemic Readability):** Delivering critical state information precisely when needed through standardized visual signifiers, high-contrast focal lighting, telegraphed threat vectors, and multi-sensory feedback loops.
-    
+The Clarity Model takes a similar approach to games. A player learns a language of actions, rules, spaces, consequences and feedback. Each feature that follows that language gives the player something they can use in other parts of the game.
 
-### The Four Primary Information Channels
+The goal isn't to make every game behave like enterprise software. In software, reducing the difficulty of completing a routine task is often desirable. In games, performing the task may be the challenge. We want to make the intended challenge available to the player, not remove it.
 
-To achieve comprehensive readability, the Clarity Model evaluates information transmission across four distinct structural channels:
+### Translating the design-system philosophy into games
 
-|**Information Channel**|**Native Game Domain**|**Scope & Systemic Description**|**Communication Goal**|
-|---|---|---|---|
-|**Diegetic / Environmental**|Level Design & Lighting|Spatial layouts, sightlines, navigation paths, traversal affordances, and hazard boundaries|Instant spatial legibility through contrast, leading lines, and standardized affordance cues|
-|**Actor & Combat**|Character & Animation Systems|Enemy silhouettes, startup/wind-up telegraphs, attack vectors, hitboxes, and faction identification|Rapid visual parsing and predictable timing windows during high-stress combat|
-|**Systemic & Mechanical**|Rules & Mechanics|Resource pools, stance/shield states, cooldown timers, buff/debuff statuses, and victory conditions|Immediate, unambiguous transparency regarding underlying rules and state transitions|
-|**Audiovisual & Haptic**|Audio, Camera & Juice|Hit-stop, directional camera shake, audio priority mixing, and controller haptics|Immediate multi-sensory confirmation of action execution and impact weight|
+The following are Crafting Play's extrapolations, not a list of official Clarity Design System game-design principles. They draw on its documentation of design tokens, density settings, components, accessibility, action states, alerts and shared design guidance.
 
-### Core Analytical Functions
+| Idea in software design | Game design equivalent | Example beyond the HUD |
+|---|---|---|
+| Global and alias design tokens | Shared metrics, named gameplay parameters and semantic roles | Level geometry is built around the player's established step and jump capabilities. |
+| Reusable interaction patterns and components | Shared rules and reusable implementations for recurring player interactions | A powered device has familiar operating states whether it's a door, elevator or machine. |
+| Semantic consistency | The same meaning is communicated consistently, even when its presentation changes. | Electrical hazards share recognizable signals without needing identical meshes or colors. |
+| Action availability and progress | A player can distinguish an available action, an action in progress and one that cannot happen. | A character tries to open a gate, hears the mechanism engage, then sees the gate move. |
+| Information hierarchy | Signals compete according to what a person needs to do next. | An approaching enemy's warning sound remains identifiable beneath ambient machinery. |
+| Accessible presentation | Important meaning isn't dependent on a single sensory cue when alternatives can support it. | A charged hazard has a distinct shape, motion or sound as well as color. |
+| Shared implementation and guidance | Design rules can be reused and tested across features. | Designers author doors from shared interaction states, with room for distinct art and behavior. |
+| Density settings | Deliberate management of simultaneous decisions, signals and opportunities | High-intensity combat preserves the readability of threats and safe routes even as pressure increases. |
+| Governance and contribution | Shared review of features and patterns, with justified exceptions | A new hazard is checked against existing rules and design pillars before introducing another status effect. |
+| Research and iteration | Repeated player problems inform changes to the pattern rather than isolated fixes. | Playtests reveal players misread locked doors. The team revises the lock-state convention across affected features. |
 
-1. **Systemic Design Standardization:** Applies communication rigor across 3D spaces, audio mixing, animation frame timing, and mechanical rules—ensuring the game communicates with a unified, predictable vocabulary.
-    
-2. **Cognitive Ergonomics & Curation:** Isolates and systematically removes _extraneous load_ (unintentional information denial), reserving mental capacity for _intrinsic load_ (intentional information denial, mastery, tactical decision-making, and execution).
-    
-3. **Traceable Playtest Diagnostics:** Provides a structured diagnostic process to determine whether playtest failures stem from player skill deficiencies or communication breakdowns (e.g., an unreadable attack animation, an invisible collision wall, or an ambiguous audio cue).
-    
+In a game, the most important interface might be a character's pose, the geometry of a room, the physics of an object or the cost of an action. The UI is still part of the model, but it isn't the center of it.
+
+## Five Foundational Design Principles
+
+The previous table describes the architectural connections to the source design system. The five principles below explain how to use that thinking in game development. They support the four clarity pillars later in this page. The principles guide the way we build the game, while the pillars give us perspectives for reviewing the result.
+
+### 1. Build a cognitive contract through shared systemic primitives
+
+Teach a rule once. Let players use it elsewhere.
+
+A cognitive contract is a design convention that lets the player form a reasonable expectation based on previous experience. It isn't a promise that nothing will ever change. It's a promise that learning the game is useful.
+
+Clarity Design System's token architecture offers a useful analogy. Global tokens define shared values. Alias tokens give values a particular purpose, such as an interactive background in an active state. A designer can refer to the purpose rather than independently select a raw color on every screen.
+
+Games can benefit from a similar distinction. Some design metrics establish how the world works, while other values describe particular applications of those metrics.
+
+| Type of game design primitive | Examples | Why it matters |
+|---|---|---|
+| Shared spatial metrics | Character clearance, reachable ledge height, jump distance, step height | Level designers can build spaces around known capabilities. |
+| Shared timing and game feel | Input buffering, movement acceleration, interaction hold times, camera response | Related actions feel familiar and behave predictably. |
+| Semantic role | Climbable surface, conductive material, danger, available action, blocked action | The game can communicate the same meaning through different assets or effects. |
+| Contextual variant | Heavy attack recovery, alternate movement mode, character-specific reach | Variation supports the experience without silently contradicting the base rule. |
+
+These are game-specific analogues, not the software design system's actual tokens. Some become named data parameters, some become shared rules, and others are conventions that need documentation rather than code. Not every value should be global or fixed.
+
+Consider a traversal prototype. The team agrees on a default step height and jump reach based on the character's movement. Level designers use those measurements in greybox layouts. A climbable ledge has an agreed semantic meaning and can use different visual materials in a forest and a factory. If a new ability increases reach, the team defines how the player learns about that change and reviews affected routes.
+
+Don't confuse a global baseline with a non-negotiable number. A designer should be able to tune jump height during prototyping. Once large amounts of content depend on it, changing the baseline becomes a cross-feature decision rather than a local tweak. Record the units, purpose, default, allowed variations and affected content for any shared metric with significant dependencies.
+
+The systemic material rules in games like *The Legend of Zelda: Breath of the Wild* and *Dishonored* are useful illustrations of players learning relationships they can apply in different situations. They aren't evidence that either developer used this framework. A shared set of properties, such as conductivity or flammability, can create new interactions when combined with other systems. An authored exception can still be valuable when it supports a memorable encounter. Make it understandable, not necessarily predictable in advance.
+
+[[Consistent World Logic - Nurturing Player Engagement]] covers world behavior more directly. [[DORK Model]] can help examine whether a convention actually holds across the rest of a design.
+
+### 2. Communicate semantic meaning through multiple channels
+
+In software, status is more than a color. Clarity's guidance pairs visual distinctions with meaningful labels, icons and other cues. Its chart accessibility guidance specifically discourages reliance on color alone.
+
+In games, the same distinction is often communicated through the world. An enemy preparing an especially dangerous attack might change its pose, create a distinct sound and alter its movement. The player doesn't need to read a flashing warning every time, but they do need a reliable way to recognize the attack when identifying it is part of the challenge.
+
+Define the meaning first. Then choose which channels can communicate it.
+
+| Semantic state | Potential visual or spatial cue | Potential nonvisual or alternate cue |
+|---|---|---|
+| Action available | Reachable handle, recognizable active position | Interaction sound or accessible prompt |
+| Action in progress | Visible mechanism moving | Repeating mechanism sound or progress announcement |
+| Action blocked | Mechanical lock, obstructed movement | Distinct rejection sound or text description |
+| Imminent threat | Weapon pose, localized hazard shape | Directional warning audio or haptic cue |
+| Outcome confirmed | Object changes state, target reacts | Success sound, haptics or appropriate status notification |
+
+The examples are choices, not a mandatory list of effects. Multiple cues can reinforce each other, but adding more signals without a priority system creates a new problem. An enemy with an unmistakable animation may not need three different flashes.
+
+Accessibility belongs in the original design of the feature. For information the player needs, test multiple ways of communicating it and support relevant alternatives. Don't assume that everyone sees color the same way, hears directional audio or can use vibration. Remapping, scalable interface density and adjustable effects can support different access needs. Alternate channels should communicate equivalent actionable knowledge where possible without nullifying intentional detection or challenge rules.
+
+### 3. Treat density as a design variable
+
+Clarity Design System provides default, regular and compact layout density settings. Its documentation defines shared spacing values appropriate to each mode. Its tree-view guidance also considers whether interaction targets are comfortably reachable. This is a useful analogy for games, though density in a game is not just a spacing setting.
+
+A room may require a player to track enemy movement, read telegraphs, navigate projectiles and manage ammunition at the same time. Each task may be manageable alone. In combination, the encounter can become difficult for reasons that have little to do with the intended tactical problem.
+
+Evaluate density in several dimensions rather than using a single arbitrary number.
+
+| Dimension | Question at peak intensity |
+|---|---|
+| Decision density | How many competing decisions require attention in the same window? |
+| Spatial density | Are actors, threats, usable objects and safe routes distinguishable? |
+| Temporal density | Do important events overlap in a way that makes the intended response possible? |
+| Sensory density | Do effects, animation, audio and camera movement interfere with useful cues? |
+| Systemic density | Are the relevant costs, states and rule interactions understandable enough to act? |
+
+High density isn't inherently bad. A bullet-hell game can be built around identifying and navigating dense projectile patterns, and a grand strategy game can reward management of interacting systems. The design question is whether the player can focus on the complexity the game is intended to provide.
+
+Protect the equivalent of interactive targets. In combat those might be readable attack cues, a target's weak point, the safe space between projectiles, or the opportunity to counter. In a puzzle they may be the objects needed to form and test a plan.
+
+Consider a boss fight with a sweep attack, summoned enemies and floor hazards. Broadly reducing enemy count might make the encounter easier without addressing the problem. Instead, test whether the sweep cue survives the busiest effects, whether safe routes remain visible and whether overlapping threats demand incompatible responses. Keep the meaningful pressure. Reduce unrelated interference or stagger events when that serves the encounter.
+
+Vary intensity through a level or session where appropriate. Lower-demand moments can let players recover, plan and understand what happened. Don't assume every low-density section is a safe zone or that every high-density encounter must be followed by a rest. Pacing follows the intended experience.
+
+### 4. Build modular gameplay components with shared ownership
+
+The Clarity Design System brings designers and developers together through documented components and design guidance. The game-design equivalent is a library of reusable, well-understood gameplay building blocks.
+
+A level designer placing a lever shouldn't have to rebuild the same interaction handling from scratch for every room. A shared component can define its states, permissions, outputs and feedback hooks. The level designer can then focus on how the lever contributes to the puzzle rather than implementing the entire lever system.
+
+A reusable component is not just a prefab with an attractive mesh. It needs a contract that explains what it expects and what it provides. Here is an example for an interactive lever.
+
+| Part of the contract | Example |
+|---|---|
+| Player interaction | Request activation when the lever is available. |
+| State | Available, operating, engaged, disabled. |
+| Inputs and outputs | Configuration for its initial state and dependencies, plus an event when engagement changes. |
+| Edge cases | Define repeated input, interrupted operation, power loss, save/load and simultaneous use if relevant. |
+| Presentation hooks | Animation, audio and access-friendly feedback can represent the state without independently deciding it. |
+| Configuration and variation | Designers can connect different devices, set appropriate behavior and use different visual themes. |
+| Acceptance criteria | The interaction behaves consistently and communicates its relevant state in representative use cases. |
+
+Design owns the intended behavior, constraints and acceptance criteria. Engineering owns implementation architecture, technical reliability and the mechanisms that keep shared behavior consistent. Art, animation, audio, UX and accessibility specialists contribute to how the behavior can be perceived. The responsibilities overlap, but a level designer shouldn't be required to solve replication, performance or animation synchronization problems every time they author an encounter.
+
+A shared implementation can reduce duplication. It can also become too rigid or too complicated if a team abstracts every possible variation before discovering what content needs. Prototype the useful behavior first. Standardize patterns that are understood and recur enough to justify the cost.
+
+### 5. Govern the design language and practice design by subtraction
+
+Clarity's documented design guidance and contribution process give teams a place to discuss recurring problems and changes to shared patterns. Its public roadmap describes balancing shared standards with flexibility and consideration of requests. A game can adopt the same attitude toward its feature set.
+
+When someone proposes a new mechanic, enemy behavior, resource or interaction, ask what problem it solves. Could an existing building block be configured or combined to create the desired experience? Does the new feature reinforce a design pillar or introduce a competing convention? What cost does it impose on learning, production, balance and maintenance?
+
+Not every new mechanic is a problem. Some add real strategic depth or express an important fantasy. The objective is to avoid accidental complexity, not reduce the game to the smallest possible set of verbs.
+
+For example, if three resources all serve the same function in combat, consider whether one would provide the same meaningful decision with less overhead. If one tracks exposure, another governs immediate action and the third controls long-term preparation, the differences may be worth preserving.
+
+Maintain a shared record of core metrics, interaction patterns and their exceptions. Revisit it during feature reviews and vertical-slice milestones. When a shared behavior changes, identify affected content, test dependencies, and coordinate the migration rather than allowing incompatible versions to accumulate unnoticed. A one-off experiment can remain local until evidence supports making it part of the common language.
+
+[[The Genre Execution and Scoping Blueprint]] and [[Concept Stress-Test Workbook]] provide complementary ways to consider the purpose and cost of a feature before committing to it.
+
+## Game Design as Information Architecture
+
+Start with what the player is trying to do. What do they need to know to form an intention? What can they discover? What is deliberately unknown? What happens when they act? And how will they learn from the result?
+
+This applies to the structure of a whole activity. Imagine getting through a security checkpoint. The player may need to identify an entrance, discover why it's locked, decide how to restore power, recognize a change elsewhere in the level, then return and open the gate. The information needs to make sense across that sequence, not just at the moment they press interact.
+
+The world itself is an interface. Lighting can lead the eye, a silhouette can suggest an enemy's role, an animation can communicate an attack, and a sound can confirm that a door unlocked. The player also learns from what the system actually allows them to do. A metal gate that visibly opens after a circuit is restored communicates more than a notification alone.
+
+[[SSM Framework]] describes the relationship between the actual game, its presentation and the player's mental model. Clarity focuses on how the team intentionally designs the relationships between them, including how recurring patterns let players carry what they've learned into new situations.
+
+**Clarity isn't the same as full transparency.** A horror game can hide a creature from the player while communicating that something is nearby. A puzzle can hide its solution while making the rules of interaction understandable. The goal is to make uncertainty an intentional part of the design.
+
+## Access and Denial of Information by Design
+
+| Information decision | Example | What to check |
+|---|---|---|
+| Intentional access | A damaged bridge has visible gaps and a warning sound. | Can the player recognize the relevant danger before committing? |
+| Intentional denial | Fog of war hides enemy positions. | Does the player know what is unknown and have meaningful ways to respond? |
+| Unintentional denial | Enemy attacks disappear beneath friendly particle effects. | Does the missing information prevent a decision the design expects? |
+
+Intentional uncertainty can serve exploration, tension and deduction. Accidental ambiguity can waste the player's effort on something the game didn't intend to challenge. Neither description tells us how much information to reveal without considering the design goal.
+
+## The Four Primary Information Channels
+
+The channels below describe where signals tend to originate. The four pillars that follow describe what the player needs to understand. The two groupings overlap. A single interaction may involve several channels and pillars. Treat the pillars as design review perspectives, not independent departments or isolated features.
+
+| Channel | Common sources | Example |
+|---|---|---|
+| Environmental (diegetic) | Level geometry, lighting, surfaces and spatial cues | A lit landing suggests a possible route. |
+| Actor and combat | Character shape, animation, movement and effects | A raised weapon signals a possible strike. |
+| Systemic and mechanical | Rules, timers, resources, state displays and objectives | A meter indicates recovery of an ability. |
+| Audiovisual and haptic | Sound, camera, effects and touch-based feedback | A sound and reaction confirm an impact. |
+
+Diegetic means the information exists within the game's fictional world. A light on a machine can be diegetic. A HUD status icon is generally outside that world. Both can be useful.
+
+## Core Analytical Functions
+
+Use the model for three jobs:
+
+- Establish repeatable signal conventions so a player can carry knowledge between encounters.
+- Separate meaningful uncertainty and challenge from difficulty caused by poor communication.
+- Diagnose observed failures before changing mechanics, art or input.
+
+These functions involve multiple disciplines. The designer identifies the information requirements and desired behavior. Work with the people responsible for implementation, animation, audio, UX, art and accessibility to test solutions.
+
+There is a fourth job that matters particularly in production: establish reusable interaction patterns. That's the design-system thinking that connects the other three jobs. A fix for one encounter is useful. A tested pattern that works across a family of encounters can save rework and help players understand new content.
+
+### Build a shared language, not a list of effects
+
+A pattern is a repeatable approach to a recurring design problem. It isn't limited to a visual asset. It describes an interaction, the rules that govern it, how the relevant states are communicated and where variations are appropriate.
+
+For example, a game might establish an electrical hazard pattern. It defines when electrical objects are dangerous, how power changes their state, how a player recognizes the danger, and which actions let them manage it. A floor trap, damaged cable and electrified door can look different while still sharing meaningful conventions.
+
+Start small. Establish the patterns that recur often or create the largest problems when players misunderstand them. Document their purpose, not just what they look like. A shared color is useful only if the meaning behind it stays understandable. And team members should know when not to reuse a pattern.
+
 
 ## The Four Pillars of Game Clarity
 
-To evaluate and implement comprehensive communication rigor, the Clarity Model structures game UX across four foundational pillars. Each pillar governs a native domain of game design, ensuring that **Information Access** and **Information Denial** are executed by design to foster engagement rather than generate extraneous cognitive friction.
+### 2.1 Pillar 1: Visual and Spatial Clarity (Level and Environmental Readability)
 
-Information Access by Design  --->  Targeted Gameplay State & Strategy
-Unintentional Info Denial    --->  Extraneous Cognitive Friction & Player Burnout
+Players need to recognize relevant spaces, objects and relationships in time to act. Geometry, lighting, contrast, silhouettes, effects and camera placement influence how readily they can do that.
 
+A stairway that leads somewhere important doesn't need an enormous glowing arrow. The composition of a room, a visible destination or the arrangement of objects may make the path readable. A hazard buried in background clutter might need a stronger boundary.
 
-### 2.1 Pillar 1: Visual & Spatial Clarity (Level & Environmental Readability)
+Consider three things when designing a space:
 
-- **Game Design Domain:** Level design, focal lighting, color contrast, particle density (VFX), and environment geometry.
-    
-- **Systemic Scope:** Ensuring that 3D world geometry, lighting, character models, particle effects, and spatial layouts grant immediate visual access to navigation paths, interactive affordances, and combat threats.
-    
-- **Information Architecture Dynamic:**
-    
-    - **Access by Design:** High-luminance focal points for objectives, high-contrast threat indicators, distinct enemy silhouettes, and standardized visual accents on traversal paths.
-        
-    - **Prevented Unintentional Denial:** Eliminating accidental camouflage bugs, visual clutter during high-density particle effects (VFX noise), and ambiguous hazard boundaries.
-        
-- **Core Principles:**
-    
-    - **Silhouette & Shape Language:** Characters, weapons, and hazards feature distinct, recognizable silhouettes that communicate function, attack type, and faction (threat vs. ally) on the first frame of visibility.
-        
-    - **Luminance & Color Contrast:** Key objectives and traversal routes use lighting and saturated accents to pop against desaturated environmental backgrounds (e.g., standardized climbable ledges in environmental traversal).
-        
-    - **VFX Noise Management:** Particle effects and special abilities are throttled based on combat priority, preventing screen clutter during high-density multiplayer or boss encounters.
-        
+- **Shape and silhouette.** Separate functional shapes when a distinction matters, such as friend and foe or solid and breakable surfaces.
+- **Contrast and focus.** Give relevant information an appropriate visual priority. Don't use color alone when shape, pattern, position or text can provide another cue.
+- **Effects and occlusion.** Test the busiest moments, not just a clean screenshot. Repeated effects and moving actors can obscure a route or a threat.
 
-### 2.2 Pillar 2: Mechanical & Systemic Clarity (Combat & Rule Transparency)
+[[Creating and Maintaining Consistent Visual Language]] covers how these conventions can remain understandable across a game.
 
-- **Game Design Domain:** Systems design, animation frame data, hitboxes/hurtboxes, state machines, and AI behavioral rules.
-    
-- **Systemic Scope:** Making underlying game rules, resource pools, buff/debuff states, stamina/cooldown timers, hitboxes, and win/loss conditions completely transparent to the player's mental model.
-    
-- **Information Architecture Dynamic:**
-    
-    - **Access by Design:** Distinct visual/auditory stingers for status changes (e.g., stance breaks, invulnerability windows, poison ticks, shield breaks) and telegraphed enemy attack vectors.
-        
-    - **Prevented Unintentional Denial:** Eliminating ambiguous hitboxes, hidden stat penalties, unexplained rule variance, or untelegraphed "one-shot" enemy attacks.
-        
-- **Core Principles:**
-    
-    - **Explicit State Changes:** Every status modification (e.g., invulnerability, debuff application, stamina depletion) is paired with an unmistakable visual stinger, model change, or audio cue.
-        
-    - **Predictable Rule Systems:** Mechanical rules operate with mathematical consistency; identical inputs under identical conditions yield identical outcomes without hidden or arbitrary variance.
-        
-    - **Telegraphed Opponent Intent:** Enemy AI telegraphs wind-up phases, attack vectors, and hit zones (e.g., startup animations, ground threat indicators, audio shrieks) so damage taken is perceived as fair and avoidable.
-        
+### 2.2 Pillar 2: Mechanical and Systemic Clarity (Combat and Rule Transparency)
 
-### 2.3 Pillar 3: Affordance & Intentionality Clarity (World & Action Predictability)
+Players need enough knowledge of the rules, state and consequences to make the decisions the game expects of them. They don't need to see every internal variable.
 
-- **Game Design Domain:** World logic, physics interactions, spatial collision meshes, and input-to-verb mappings.
-    
-- **Systemic Scope:** Establishing a standardized visual and physical grammar where an object's physical appearance grants instant access to its expected behavior and interactability.
-    
-- **Information Architecture Dynamic:**
-    
-    - **Access by Design:** Universal interaction grammars (e.g., if a specific glowing canister explodes when shot, all identical canisters share that rule across the entire game).
-        
-    - **Prevented Unintentional Denial:** Eliminating deceptive geometry, invisible collision walls, arbitrary interaction locks, and misaligned control verbs.
-        
-- **Core Principles:**
-    
-    - **Consistent Interaction Grammar:** Objects that share a visual archetype share identical interactability across all levels and contexts.
-        
-    - **Control Verb Alignment:** Control mappings align with natural physical expectations (e.g., pressing a jump button triggers an immediate upward impulse without delayed animation lock).
-        
-    - **Logical Spatial Boundaries:** Environmental geometry clearly communicates physical collision boundaries, eliminating invisible walls or deceptive ledges.
-        
+In melee combat, an attack is commonly discussed in terms of startup, active and recovery phases. Startup precedes the active hit window. Recovery is the period after the active portion when the attacking character may be unable to perform another action.
 
-### 2.4 Pillar 4: Audiovisual & Tactile Feedback Clarity (Feedback Readability & Feel)
+A telegraph is a cue that lets the player anticipate an event. A wind-up, sound or area marker can communicate an attack. The necessary lead time depends on the expected response, distance, player familiarity, pacing, input and display latency. There's no single reaction-time threshold that makes every attack fair.
 
-- **Game Design Domain:** Audio mixing, camera behavior, controller haptics, frame freeze (hit-stop), and visual juice.
-    
-- **Systemic Scope:** Confirming player input execution and systemic state updates through synchronized auditory, visual, camera, and haptic feedback channels.
-    
-- **Information Architecture Dynamic:**
-    
-    - **Access by Design:** Immediate frame-one confirmation upon verb activation (movement initiation, audio click, haptic pulse) and distinct multi-sensory hit-stop feedback during combat.
-        
-    - **Prevented Unintentional Denial:** Eliminating "floaty" controls, unconfirmed action inputs, audio masking (where high-priority threat sounds are drowned out by ambient noise), and unregistered hit contacts.
-        
-- **Core Principles:**
-    
-    - **Instantaneous Verb Confirmation:** Button presses trigger immediate frame-one feedback (haptic pulse, movement start, audio click) to confirm input registration.
-        
-    - **Impact Weight & Hit-Stop:** Combat interactions use hit-stop (frame-freeze), camera shake, directional hit indicators, and distinct audio impact cues to differentiate clean hits, glancing blows, and blocked attacks.
-        
-    - **Audio Priority Balancing:** Dynamic audio mixing ducks background music and ambient sounds during critical gameplay moments, prioritizing high-threat audio cues (e.g., an enemy reloading or sneaking up from behind).
-        
+| System information | Possible cue | What it enables |
+|---|---|---|
+| Resource cost | Meter, quantity or warning | Decide whether an action is affordable. |
+| State change | Animation, icon, sound or change in behavior | Recognize a stance break, shield loss or status effect. |
+| Threat and timing | Pose, motion, sound or ground marker | Prepare a response. |
+| Objective or completion | World state, progress display or dialogue | Understand what remains to be done. |
+
+A hitbox defines a volume used to determine a hit. A hurtbox describes a target volume that can receive one. The volumes need to produce behavior consistent with player expectations, not necessarily match a visible mesh exactly. A small adjustment can make a game more forgiving, while a large uncommunicated extension can cause apparently unfair hits.
+
+### 2.3 Pillar 3: Affordance and Intentionality Clarity (World and Action Predictability)
+
+An affordance is a possible action in relation to the actor and object. A perceived affordance is what the player believes they can do. A signifier is a cue that suggests an interaction.
+
+A ledge may look climbable even if the game doesn't support climbing. If similar ledges are climbable elsewhere, the expectation is even stronger. Determine whether the world should support the action or communicate why that particular ledge is different.
+
+Interaction grammar is the set of conventions players learn about objects and rules. Give them enough consistency to apply what they've learned. Exceptions can be useful for discovery or storytelling, but should have a reason and enough evidence for the intended experience.
+
+Input also communicates intention. When the player wants to jump, open a door or take cover, the control should make it reasonably clear what action is requested. Context-sensitive controls can reduce button complexity, but competing interactables can make them hard to predict. See [[Creating Intuitive Controls - A Deliberate Approach]] and [[Consistent World Logic - Nurturing Player Engagement]].
+
+### 2.4 Pillar 4: Audiovisual and Tactile Feedback Clarity (Feedback Readability and Feel)
+
+Feedback tells the player what happened, including whether an input was accepted, what changed and whether the goal was achieved.
+
+A weapon strike may need an impact sound, a reaction animation or a visual effect. Hit-stop briefly pauses part of the motion to emphasize an impact. Haptics communicate through touch, usually controller vibration. Camera motion may emphasize force or direction. These are options, not a required package.
+
+Don't confuse strong feedback with usable feedback. Heavy shake can hide the target, hit-stop can disrupt timing, and repeated sound cues can mask other information. Provide ways to reduce effects that interfere with access or comfort.
+
+[[Mastering Clear Action Feedback]] and [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] offer additional feature-level guidance.
 
 ### The Four Pillars Information Matrix
 
-|**Clarity Pillar**|**Native Game Domain**|**Intentional Info Access (By Design)**|**Unintentional Info Denial (Friction Prevented)**|
-|---|---|---|---|
-|**Visual & Spatial**|Level Design & Lighting|High-contrast paths, distinct silhouettes, focal lighting|Camouflage bugs, visual noise, lost spatial navigation|
-|**Mechanical & Systemic**|Combat & Rule Engine|Status stingers, telegraphed attack vectors, resource meters|Hidden rule variance, ambiguous hitboxes, unexplained deaths|
-|**Affordance & Intentionality**|World Logic & Physics|Universal object grammars, logical collision boundaries|Invisible walls, deceptive ledges, button mapping confusion|
-|**Audiovisual & Tactile**|Audio, Camera & Haptics|Hit-stop, frame-one input confirmation, ducked audio mix|Floaty controls, audio masking, unconfirmed input registration|
+| Pillar | Access by design | Accidental denial to inspect |
+|---|---|---|
+| Visual and spatial | Recognizable route, landmark and hazard | Camouflage, occlusion or unclear boundary |
+| Mechanical and systemic | Relevant rule, threat or resource state | Hidden change, confusing hit timing or unclear cost |
+| Affordance and intentionality | Readable possibilities and useful conventions | Misleading surfaces, conflicting contextual actions |
+| Audiovisual and tactile feedback | Appropriate acknowledgment and state confirmation | Signal masking, delayed or misleading feedback |
 
 ## Cognitive Load Mechanics in Systemic Game Design
 
-The psychological foundation of the Clarity Model rests on Cognitive Load Theory (CLT) contextualized within interactive, real-time environments. In game design, a player's working memory has finite cognitive capacity. The Clarity Model manages this bandwidth budget by systematically eliminating friction, ensuring that cognitive effort is spent entirely on processing meaningful gameplay challenges rather than wrestling with broken communication.
+Cognitive load theory studies how working-memory demands affect learning. It developed in instructional design, not as a validated scoring system for game clarity. It can still help a designer reason about onboarding, learning rules and the effort required to use an interface.
 
-Total Working Memory Capacity = Intrinsic Load + Extraneous Load + Germane Load
-
+Working memory refers to the limited capacity people have to actively hold and work with information. Prior knowledge can change how demanding a task feels. A beginner learning six controls may experience the task differently from someone familiar with the same control scheme.
 
 ### 3.1 Deconstructing Cognitive Load in Interactive Environments
 
-Cognitive load in video games is divided into three distinct types, each directly mapping to the **Access and Denial of Information by Design** paradigm:
+#### 1. Intrinsic Cognitive Load (Core Complexity)
 
-#### 1. Intrinsic Cognitive Load (Intentional Information Denial & Core Complexity)
+Intrinsic load depends on the interacting elements of a learning task and the learner's knowledge. A strategy player learning how terrain, resources and unit roles affect a battle may need to consider several relationships at once.
 
-- **Definition:** The inherent mental effort required to process core game rules, evaluate spatial relationships, time physical inputs, and solve tactical problems.
-    
-- **Information Paradigm:** **Controlled Information Denial by Design.** Intrinsic load exists because the game deliberately restricts immediate success or hides full certainty (e.g., fog of war, complex boss move sets, resource constraints, or strict parry timing windows).
-    
-- **Player Impact:** **Desired Friction.** Intrinsic load drives engagement, challenge, agency, and psychological flow. Without adequate intrinsic load, a game feels trivial or boring.
-    
-- **Design Objective:** Calibrate intrinsic load to match the player's current mastery level across the game's progression curve.
-    
+Intentional information denial is not automatically intrinsic load. Fog of war is a design rule that creates uncertainty. Learning to make decisions with that uncertainty may place demands on working memory. Those aren't identical concepts.
 
-#### 2. Extraneous Cognitive Load (Unintentional Information Denial & Systemic Friction)
+#### 2. Extraneous Cognitive Load (Unnecessary Friction)
 
-- **Definition:** Unnecessary mental effort caused by visual clutter, unreadable attack startup frames, ambiguous collision geometry, hidden rules, laggy input response, or audio masking.
-    
-- **Information Paradigm:** **Unintentional Information Denial.** Extraneous load occurs when the game fails to transmit critical state updates to the player's mental model, forcing the player to guess or decode bad signals.
-    
-- **Player Impact:** **Undesired Friction.** Extraneous load generates acute frustration, unfair deaths, cognitive fatigue, and eventual player abandonment.
-    
-- **Design Objective:** Systematically eliminate extraneous load across all visual, mechanical, spatial, and auditory channels.
-    
+Extraneous load refers to demands that don't help the learning task and arise from how information or instruction is presented. A player switching repeatedly between a map and an inventory screen just to understand an objective might spend effort on unnecessary navigation.
 
-#### 3. Germane Cognitive Load (Information Access & Schema Construction)
+In a game, what counts as unnecessary depends on the experience. Deciphering an ambiguous symbol might be the central challenge of a puzzle. The same ambiguity in an ordinary pause menu would probably be unwanted.
 
-- **Definition:** The productive mental effort dedicated to processing information access, building long-term mental models (schemas), internalizing design patterns, and mastering strategies.
-    
-- **Information Paradigm:** **Information Access by Design.** Germane load occurs when clear, predictable feedback allows the player to update their mental model effortlessly after an action.
-    
-- **Player Impact:** **Desired Processing.** Germane load facilitates skill acquisition, deep strategic mastery, and a sense of earned competence.
-    
-- **Design Objective:** Maximize germane load efficiency by establishing a consistent design language and deterministic feedback loops.
-    
+#### 3. Germane Cognitive Processing (Schema Construction)
 
-### 3.2 The Cognitive Bandwidth Budget Equation
+Older cognitive-load models describe germane load as a third category. More recent work by Sweller, van Merriënboer and Paas (2019) treats it as the working-memory resources devoted to processing the intrinsic demands of the learning task, rather than a separate additive burden.
 
-When extraneous load is allowed to contaminate game systems, it consumes the working memory required for intrinsic problem-solving and germane learning, leading to systemic **Cognitive Overload**:
+In practice, we want the player to spend effort understanding the intended activity. A practice room that helps someone recognize a useful enemy pattern may be more effective than a long explanation covering every possible attack.
 
-High Extraneous Load (VFX Clutter / Ambiguous Hitboxes) 
-  + Intrinsic Challenge (Complex Boss Attack) 
-  ---> Cognitive Overload ---> Player Panic, Frustration & Abandonment
+### 3.2 The Cognitive Bandwidth Budget
 
-Zero Extraneous Load (High Systemic Readability) 
-  + Intrinsic Challenge (Complex Boss Attack) 
-  ---> Pure Intrinsic Flow ---> Strategic Adaptation, Pride & Mastery
+Treat this as a design heuristic, not a calculable equation or a fixed percentage of a person's capacity.
 
+Ask three questions: What does the player need to learn? What else is competing for attention? Can we change how the information arrives without removing the intended challenge?
 
-By removing extraneous load, designers widen the cognitive pipeline. This allows games to increase their **intrinsic difficulty** (e.g., faster boss attacks, tighter platforming windows, deeper strategy) without making the game feel unfair or obtuse to the player.
+For example, simplify the presentation of a resource before simplifying the resource-management problem itself. If the player then understands the rule but still struggles to make decisions, you have evidence to examine a different part of the design.
 
 ### 3.3 Cognitive Load Matrix Across Game Systems
 
-|**Load Type**|**Information Access / Denial Paradigm**|**Source in Game Systems**|**Impact on Player Experience**|**Systemic Design Objective**|
-|---|---|---|---|---|
-|**Intrinsic Load**|Controlled Info Denial (By Design)|Inherent rule complexity, tactical choices, timing windows, spatial puzzles|Generates challenge, engagement, and psychological flow state|Calibrate difficulty scaling to match player mastery trajectory|
-|**Extraneous Load**|Unintentional Info Denial (Friction)|Visual noise, camouflaged threats, ambiguous hitboxes, delayed feedback, audio masking|Causes acute frustration, cognitive fatigue, unfair deaths, and churn|Systematically isolate and eliminate across all information channels|
-|**Germane Load**|Information Access (By Design)|Internalizing enemy attack patterns, building mental schemas, mastering strategy|Leads to skill acquisition, deep competence, pride, and retention|Maximize efficiency using consistent design language and clear feedback|
+| System | Intended learning demand | Possible unnecessary demand |
+|---|---|---|
+| Combat | Recognizing attacks and choosing responses | Identical cues for different attacks |
+| Navigation | Finding routes and interpreting landmarks | Unmarked collision boundaries |
+| Inventory | Choosing what to carry | Comparing items across many disconnected screens |
+| Strategy | Balancing limited resources and opportunities | Hidden costs that the player is expected to calculate |
+| Tutorial | Building a useful understanding of new rules | Introducing unrelated controls simultaneously |
 
-## The Closed-Loop Communication & Signal Pipeline
+## The Closed-Loop Communication and Signal Pipeline
 
-Systemic clarity in game design relies on establishing an uninterrupted, real-time closed feedback loop between the player's internal cognitive state and the game's underlying rule engine. Every interaction cycles through a continuous five-stage communication pipeline:
-
-Player Intent (Mental Goal) -> Action (Micro Input) -> Game State Update (Rule Engine) -> Signal Transmission (World Signal) -> Mental Model Update (Perception)
-
-By analyzing signal fidelity across each stage of this loop, system designers can pinpoint exactly where information transmission succeeds or degrades natively in gameplay.
+Think of a play interaction as a loop. The player acts on their current understanding. The system responds. Signals communicate the response, and the player interprets it before deciding what to do next.
 
 ### 4.1 The 5-Stage Communication Pipeline
 
 #### Stage 1: Player Intent (Cognitive Goal)
 
-- **Pipeline Mechanism:** The player formulates a desired goal based on their current spatial and tactical awareness _(e.g., "I need to dodge left to avoid the boss's incoming overhead smash")_.
-    
-- **Clarity Driver:** Depends on whether prior spatial, lighting, and animation telegraph signals clearly communicated the threat and available dodge vectors.
-    
+The player decides what they want to accomplish, based on what they currently believe. For example, they want to dodge a swing.
 
-#### Stage 2: Action Execution (Micro Input Verb)
+#### Stage 2: Action Execution
 
-- **Pipeline Mechanism:** The player translates mental intent into physical hardware execution _(e.g., pressing the dodge button on a controller)_.
-    
-- **Clarity Driver:** Minimal input latency, intuitive verb mapping, animation buffer windows, and coyote time ensure physical execution matches intent without input rejection.
-    
+The player presses the relevant input. The input system receives a request. They may choose the wrong action, or the request may arrive while the character is unable to perform it.
 
-#### Stage 3: Game State Update (Rule Engine Calculation)
+#### Stage 3: Game State Update
 
-- **Pipeline Mechanism:** The game engine evaluates the input against active collision meshes, animation state machines, stamina costs, and hurtbox/hitbox intersections _(e.g., verifying if dodge invulnerability frames overlap with the boss's active hit frames)_.
-    
-- **Clarity Driver:** Deterministic, mathematically consistent rule execution with zero hidden state variance or spatial desync.
-    
+The game's rules determine whether the dodge begins, costs stamina, changes movement or enters a recovery state. The game may reject the request. Chance and networked events can also affect state.
 
-#### Stage 4: Signal Transmission (Multi-Sensory Feedback Output)
+#### Stage 4: Signal Transmission
 
-- **Pipeline Mechanism:** The game engine broadcasts the updated internal state back to the player through multi-modal feedback channels _(e.g., playing a swoosh audio cue, initiating character dodge animation, triggering controller haptics, and rendering i-frame trail effects)_.
-    
-- **Clarity Driver:** High visual/auditory contrast, clean audio mixing priority (ducking ambient noise), and immediate frame-one execution.
-    
+The game presents the result through motion, sound, effects, a resource display or another signal. The presentation should distinguish the relevant outcome. A request that failed shouldn't look like a completed dodge.
 
-#### Stage 5: Mental Model Update (Perceived Resolution)
+#### Stage 5: Mental Model Update
 
-- **Pipeline Mechanism:** The player processes incoming sensory signals, updating their mental model regarding spatial positioning, timing windows, and threat states _(e.g., "The dodge succeeded; the boss is recovering, giving me a 2-second attack window")_.
-    
-- **Clarity Driver:** Unambiguous alignment between what the player _perceives_ happened and what the game engine _actually_ calculated.
-    
+The player interprets what they perceived. They may conclude that they dodged too early, ran out of stamina or that the controls didn't work. Their interpretation guides their next attempt.
 
-### 4.2 Signal Degradation & Breakdown Analysis
+### 4.2 Signal Degradation and Breakdown Analysis
 
-When a feedback loop breaks down, information transmission fails at a specific stage along the mechanical pipeline. Identifying the exact breakdown point allows combat and level designers to apply targeted corrections:
+| Breakdown | Observable symptom | First investigation |
+|---|---|---|
+| Information missing before decision | Player never realizes they can dodge | Available cues and prior instruction |
+| Input or action rejected | Player tries but doesn't move | Requests, state, recovery and accepted action |
+| State incorrect | Character moves but outcome violates a known rule | Collision, rule or replication |
+| Signal masked or delayed | Outcome occurs but player doesn't notice | Presentation timing, effects and audio mix |
+| Interpretation differs | Player sees the event but draws a different conclusion | Prior conventions, cue meaning and expectations |
 
-|**Breakdown Point**|**Pipeline Location**|**Systemic Cause**|**Gameplay Failure Symptom**|**Systemic Correction**|
-|---|---|---|---|---|
-|**Input Latency / Rejection**|Stage 1 -> Stage 2|High polling lag, unbuffered inputs, animation lockouts|"I pressed dodge, but my character didn't move!"|Add input buffering, coyote time, and dodge-cancel windows|
-|**Rule Engine Miscalculation**|Stage 3|Ambiguous hitboxes, bad collision meshes, spatial desync|"I was clearly out of range, but I took damage anyway!"|Align hurtboxes strictly with character meshes and fix collision bounds|
-|**Signal Masking / Clutter**|Stage 4|Excessive particle noise, visual clutter, drowned-out audio|"There was so much happening on screen I couldn't tell what hit me."|Enforce visual hierarchy, throttle low-priority VFX, duck ambient audio|
-|**Schema Misalignment**|Stage 4 -> Stage 5|Inconsistent interaction grammars, untelegraphed rules|"I didn't know that hazard was lethal / that attack was unblockable."|Standardize visual signifiers and add distinct audio/visual threat indicators|
+An apparent clarity problem can be a real mechanical bug. Don't solve a missing state change by adding a more impressive effect.
 
 ### 4.3 Signal Transmission Priority Matrix
 
-In high-density combat or complex spatial scenarios, transmitting too many world signals simultaneously leads to **Signal Masking**. The Clarity Model enforces a strict information transmission hierarchy to ensure high-priority threat data always overrides lower-priority ambient signals:
+Prioritize signals by what the player needs to do with them, not how visually impressive they are.
 
-|**Priority Level**|**Signal Category**|**Systemic Elements & Examples**|**Audio/Visual Mixing & Override Rules**|
-|---|---|---|---|
-|**Priority 1**|**Critical Threat Data**|High-damage boss startup frames, lethal hazard boundaries, incoming unblockables, low-health alerts|**Highest Priority:** Dynamic ducking suppresses all lower-priority ambient audio, particle noise, and environmental details to guarantee instant transmission.|
-|**Priority 2**|**Action Feedback Data**|Hit confirmations, parry/block stingers, cooldown completions, stance breaks, shield collapses|**High Priority:** Immediate execution on verb activation; overrides ambient channels without masking Priority 1 threat signals.|
-|**Priority 3**|**Spatial & Tactical Context**|Traversal affordances, objective lighting, line-of-sight indicators, ally health/status|**Medium Priority:** Maintained at steady baseline levels; temporarily ducked during Priority 1 or 2 high-density combat spikes.|
-|**Priority 4**|**Ambient Polish & Atmosphere**|Environmental VFX, background music, idle animations, secondary environmental audio|**Low Priority:** Lowest transmission hierarchy; dynamically throttled or muted first during high-stress or cluttered scenarios.|
+| Priority | Example | Presentation consideration |
+|---|---|---|
+| Immediate action | Imminent lethal attack or urgent teammate call | Distinguishable in the intended context, with alternate cues where useful |
+| Decision support | Ability recovery, resources and route clues | Readable when the decision becomes relevant |
+| Confirmation | Successful action, resource spent, goal achieved | Meaningful and timely, without overwhelming nearby cues |
+| Background context | Ambience, decorative animation and incidental effects | May take lower priority during heavy interaction |
 
-## Mechanical Cascades & Industry Case Studies
+Audio ducking temporarily lowers a competing channel to make another sound more audible. Visual effects can also be simplified or reduced during busy situations. Test priority changes with audio and VFX specialists, including cases where multiple urgent events occur together.
 
-Applying the Clarity Model to game deconstruction requires tracing information transmission along a strict mechanical pipeline:
+## Mechanical Cascades and Industry Case Studies
 
-Intent (Player Goal) -> Signal Transmission (Telegraph) -> Execution (Input Verb) -> State Feedback (Multi-Sensory Impact)
-
-By deconstructing interactive mechanics across different genres, system designers can evaluate how effective communication optimizes player UX, preserves cognitive capacity, and ensures that difficulty stems from intrinsic mechanical challenge rather than communication failure.
+These examples are Crafting Play analyses of familiar game behavior, not claims about the original developers' use of the Clarity Model. They're deliberately not frame-data or implementation audits.
 
 ### 5.1 Genre Deconstruction Case Studies
 
 #### Case Study A: Tactical Hero Shooter (_VALORANT_)
 
-- **System Focus:** High-stakes firefights, pixel-precise headshots, and competitive visual readability.
-    
+Enemy outlines and the contrast between characters, geometry and effects can help players identify relevant targets. Elimination and impact feedback communicate outcomes. Smoke and vision-blocking abilities deliberately restrict information.
 
-|**Information Channel**|**Systemic Design Element**|**Technical & UX Specification**|
-|---|---|---|
-|**Actor & Combat**|Character Shaders & Outlines|High-contrast enemy character outlines that render above background geometry, eliminating camouflage exploits.|
-|**Diegetic / Spatial**|Map Texture Desaturation|Level geometry uses muted, desaturated tones to ensure character silhouettes and ability particle effects pop clearly.|
-|**Audiovisual Feedback**|Headshot Audio & Kill Stinger|Unique, crisp high-frequency audio stinger paired with immediate ragdoll momentum confirming instant elimination.|
+The interesting distinction is between being unable to see because a tactical ability is working and being unable to see because unrelated effects bury useful information. Test visibility across maps, abilities, color settings and cluttered fights rather than assuming outlines eliminate all camouflage problems.
 
 #### Case Study B: Tactical Action RPG (_Elden Ring_)
 
-- **System Focus:** Heavy melee boss encounters, stamina management, and spatial threat readability.
-    
+Enemy poses, weapon movement, sound and spacing can help players anticipate attacks. Area attacks and their effects communicate different dangers, while impact reactions can indicate a successful hit or interruption.
 
-|**Information Channel**|**Systemic Design Element**|**Technical & UX Specification**|
-|---|---|---|
-|**Actor & Combat**|Telegraphed Boss Startup Frames|Distinct audio shriek and 12-frame weapon raise preceding a high-damage AoE slam, defining explicit dodge windows.|
-|**Systemic & Mechanical**|Ground Hazard Decals|Glowing elemental decals on floor geometry outlining the precise radius and duration of impending area-of-effect damage.|
-|**Audiovisual Feedback**|Heavy Parry Hit-Stop|6-frame screen freeze (hit-stop), heavy metallic impact audio, and boss posture-break animation confirming a successful parry execution.|
+Deliberately delayed attacks may require a player to learn a pattern instead of reacting to the first movement. That is different from an attack whose cue never offers relevant information. Timing, response options and exact hit behavior vary by enemy, equipment and situation.
 
 #### Case Study C: Precision Platformer (_Celeste_)
 
-- **System Focus:** Rapid spatial traversal, high-frequency death recovery, and hair-trigger movement.
-    
+Madeline's hair color communicates dash availability through character presentation. Spike shapes and platform geometry help distinguish hazards from routes. Relatively quick retries help players return to a challenge.
 
-|**Information Channel**|**Systemic Design Element**|**Technical & UX Specification**|
-|---|---|---|
-|**Diegetic / Spatial**|Color-Coded Character State|Madeline’s hair color changes dynamically (Red = Dash Available, Blue = Dash Exhausted, Pink = Double Dash), providing constant zero-clutter status access on the character model.|
-|**Affordance & Intent**|High-Contrast Hazard Geometry|Lethal spikes and crumble blocks use crisp, high-contrast outlines that stand out instantly against background geometry.|
-|**Audiovisual Feedback**|Instant Screen-Wipe Respawn|Death triggers an immediate 200ms screen wipe with zero loading screens, keeping momentum intact and preventing cognitive fatigue.|
+Using the character's appearance for state information can reduce the need to look away from the movement task. But a color-only cue isn't accessible to every player. Consider how other signals and options support the same knowledge.
 
 #### Case Study D: Multiplayer Online Battle Arena (_League of Legends_)
 
-- **System Focus:** Multi-actor teamfights, dense spell interaction, and strategic resource tracking.
-    
+Fog of war deliberately limits information about enemy positions. Vision tools let players make choices about where to gain information. Health bars, ability effects and audio cues help communicate conditions during a fight.
 
-|**Information Channel**|**Systemic Design Element**|**Technical & UX Specification**|
-|---|---|---|
-|**Systemic & Mechanical**|Intentional Fog of War|**Information Denial by Design:** Unmapped terrain hides enemy champions, forcing vision ward placement to gain tactical information access.|
-|**Diegetic / Spatial**|Health Bar Segmenting|Champion health bars use visual divider lines every 100 HP and bold lines every 1,000 HP, allowing instant visual calculation without reading numbers.|
-|**Actor & Combat**|Ultimate Ability Audio Stingers|Global audio cues play unique sound bites upon casting major ultimate abilities, overriding local sound mixes to alert all players instantly.|
+A teamfight can contain many important signals. Determine whether a player needs to identify a threat, a teammate's action or a resource change in that moment. Exact health-bar divisions and sound behavior are implementation details, not universal requirements.
 
-### 5.2 Comparative Clarity Summary Matrix Across Genres
+### 5.2 Comparative Clarity Matrix Across Genres
 
-|**Genre**|**Primary Clarity Focus**|**Information Access Mechanism**|**Information Denial Mechanism**|**Gameplay Failure Prevented**|
-|---|---|---|---|---|
-|**Tactical Shooter**|Silhouette contrast & hit registration|Enemy character outlines, crisp headshot audio|Dynamic VFX throttling during firefights|Camouflage exploits, unregistered hits|
-|**Action RPG**|Attack telegraphing & dodge windows|Startup wind-up frames, ground hazard decals|Delayed damage resolution during boss phases|Unfair/untelegraphed "one-shot" deaths|
-|**Precision Platformer**|Traversal affordances & character state|Color-coded player state, crisp spike geometry|Screen clutter removal, diegetic character cues|Misread jump distances, input uncertainty|
-|**MOBA / Strategy**|Teamfight readability & vision control|Health bar segmentation, global ultimate audio|Fog of war vision restriction (by design)|Visual noise, ambiguous health pools|
-
-## Player Mastery Trajectory & Signal Adaptation
-
-As players progress from novice to expert, their mental schemas become increasingly automated. A game's information architecture must adapt across this mastery trajectory—scaling information density, signposting, and telegraph clarity to match the player's evolving cognitive bandwidth.
-
-|**Mastery Phase**|**Signposting & Telegraph Prominence**|**Information Density**|**Signal Type & Gameplay Grammar**|
+| Genre | Information access | Intentional uncertainty | Failure to inspect |
 |---|---|---|---|
-|**Novice Phase**|High Signposting|Low Information Density|Explicit Overt Signals & High-Luminance Focal Lighting|
-|**Intermediate Phase**|Pattern Synthesis|Medium Information Density|Diegetic World Cues & Systemic Environmental Signals|
-|**Expert Phase**|Sub-Frame Precision|High Information Density|Subtle Body Language Cues & Minimalist Signposting|
+| Tactical shooter | Character cues, impact confirmation | Opponent location and blocked sightlines | Threat hidden by unrelated effects |
+| Action RPG | Attack patterns, resources and reactions | Enemy choice or unfamiliar pattern | Damage inconsistent with cues |
+| Precision platformer | Hazard boundaries and movement state | Unexplored route or timing challenge | Misread ledge or rejected action |
+| MOBA / strategy | Vision, health and team status | Hidden enemy positions and intentions | Conflicting combat signals |
+
+## Player Mastery Trajectory and Signal Adaptation
+
+A player may need different support when encountering a new rule than when using a familiar one. These are working design categories, not a fixed cognitive progression.
 
 ### 6.1 Cognitive Schema Automation Across Mastery Tiers
 
-#### 1. Novice Phase: Explicit Signposting & High Contrast
+#### 1. Novice Phase: Explicit Signposting
 
-- **Cognitive State:** Working memory is heavily occupied by basic control verbs, camera orientation, and spatial navigation.
-    
-- **Signal Requirement:** High-priority, overt signals that demand zero cognitive decoding (e.g., high-luminance path lighting, explicit ground threat decals, slow multi-frame wind-up animations, distinct audio shrieks).
-    
-- **Information Architecture Strategy:** Maximize **Information Access by Design**; eliminate all extraneous visual noise to prevent cognitive overload.
-    
+Provide examples, readable cues and a safe chance to try important actions. A new player may not recognize a familiar genre convention. Test the first encounter without telling them what the cue means.
 
-#### 2. Intermediate Phase: Pattern Recognition & Signal Efficiency
+#### 2. Intermediate Phase: Pattern Recognition and Signal Efficiency
 
-- **Cognitive State:** Basic control execution is automated into muscle memory; mental bandwidth frees up to process systemic rules, combat options, and resource loops.
-    
-- **Signal Requirement:** Transitional signaling that shifts focus from explicit ground markers to diegetic world cues (e.g., recognizing an enemy weapon swap animation, audio pitch shifts, or subtle posture changes).
-    
-- **Information Architecture Strategy:** Streamline signal frequency; introduce layered information systems where players synthesize multiple secondary signals to predict upcoming states.
-    
+Once players recognize basic rules, give them variations to learn when each rule matters. Reduce repetitive prompts where appropriate, but keep essential signals available.
 
-#### 3. Expert Phase: Sub-Frame Precision & Minimalist Density
+#### 3. Expert Phase: Precision and Information Density
 
-- **Cognitive State:** Gameplay loops and rule sets are fully internalized into long-term mental schemas. The game world feels fully legible.
-    
-- **Signal Requirement:** Micro-signals, sub-frame animation startup cues, high-density environmental feedback, and subtle audio stingers.
-    
-- **Information Architecture Strategy:** Leverage **Intentional Information Denial by Design** to heightening challenge (e.g., removing explicit ground hazard markers, forcing players to read raw enemy body language, or introducing fog-of-war constraints).
-    
+Experienced players may prefer less instructional clutter and access to detailed information such as timings or advanced statistics. Others may still benefit from strong cues. Don't equate expertise with a need for less accessible output.
 
 ### 6.2 Dynamic Signal Adaptation Matrix
 
-|**Player Mastery Tier**|**Signal Density**|**Telegraph Prominence**|**Primary Information Channel**|**Gameplay Risk if Uncalibrated**|
-|---|---|---|---|---|
-|**Novice**|Low Density|High Prominence (Overt/Decals)|Focal Lighting & Primary Audio|**Cognitive Overload:** Too many concurrent signals cause panic and input paralysis.|
-|**Intermediate**|Medium Density|Balanced (Diegetic/VFX)|Actor Silhouettes & Stance Cues|**Stagnation:** Over-relying on hand-holding signposts prevents schema building.|
-|**Expert**|High Density|Low Prominence (Subtle/Raw)|Startup Animation Frames & Audio Mix|**Boredom / Lack of Mastery:** Overly prominent signposts obscure mechanical nuance and immersion.|
+| Familiarity | Support to try | Risk |
+|---|---|---|
+| New | Practice, explanations and prominent cues | Too much guidance competes with play. |
+| Developing | Contextual reminders and variations | Prompts repeat information already learned. |
+| Experienced | Optional detailed information and reduced tutorials | Necessary feedback is removed along with hints. |
 
 ### 6.3 Guidelines for Adaptive Signal Pacing
 
-1. **Progressive Signal Offloading:** As mechanics are introduced, start with explicit environmental signposts (e.g., glowing path lighting or explicit threat decals) and gradually fade them out as player competence increases, transitioning feedback to diegetic body language and audio cues.
-    
-2. **Modular Signal Tuning:** Provide options for players to tailor information density (e.g., toggling threat indicators, adjusting audio priority mix, or disabling objective markers) to match their desired level of immersion and challenge.
-    
-3. **Intentional Denial as Skill Gates:** In high-level content (e.g., Master Dungeons, Ranked Modes, Nightmare Difficulties), deliberately shorten telegraph startup frames or remove explicit ground decals—shifting difficulty from _learning the rule_ to _executing frame-precise reactions_.
-    
+Give players control over tutorial reminders, timing support, feedback intensity and interface density where practical. Keep the meaning of important signals stable. If you automatically change them as someone progresses, verify that the adjustment helps rather than invalidates what they've learned.
 
-## Clarity Anti-Patterns & Systemic Friction
+## Clarity Anti-Patterns and Systemic Friction
 
-A clarity anti-pattern occurs when a game system accidentally denies critical state information to the player, creating **unintentional information denial**. Instead of testing player mastery, timing, or strategic choice (intrinsic load), these anti-patterns force players to waste working memory decoding broken visual signals, ambiguous collision boundaries, or drowned-out audio cues (extraneous load).
+These are common diagnostic possibilities. Don't apply the proposed fixes blindly. Intentional concealment, imprecise feedback or unusual rules can serve the experience when the player has a reasonable way to work with them.
 
-Categorizing anti-patterns across native game design domains allows combat, level, systems, and audio designers to isolate the root cause of player friction and apply targeted systemic corrections.
-
-### 7.1 Visual & Spatial Anti-Patterns (Level & Lighting Tier)
-
-Visual and spatial anti-patterns occur when 3D geometry, particle rendering, or lighting fail to communicate spatial relationships, traversal affordances, or threat locations.
+### 7.1 Visual and Spatial Anti-Patterns (Level and Lighting Tier)
 
 #### 1. Camouflage Friction (Silhouette Occlusion)
 
-- **Description:** Enemy character models or environmental hazards blending seamlessly into background geometry due to matching color palettes, identical luminance, or lack of rim lighting.
-    
-- **Systemic Cause:** Designing character assets and level textures in isolation without enforcing visual contrast standards or lighting separation.
-    
-- **Player Impact:** Players take damage or die from threats they physically could not parse in time, shifting failure from skill deficiency to visual guesswork.
-    
-- **Resolution:** Implement character lighting shaders (e.g., subtle rim lighting or enemy character outlines), desaturate background environmental textures, and enforce strict luminance contrast between actors and play spaces.
-    
+A relevant actor blends into a background where the design expects immediate recognition. Inspect lighting, camera distance, moving objects and the silhouette. A stronger outline or changed background can help, but deliberate stealth camouflage may be central to the mechanic.
 
 #### 2. Particle Saturation (VFX Noise)
 
-- **Description:** Stacking high-density spell, explosion, or ability particle effects that obscure character models, startup animations, and spatial threat vectors during high-intensity play.
-    
-- **Systemic Cause:** Treating VFX purely as aesthetic polish without capping particle opacity, screen footprint, or priority rendering during multi-actor encounters.
-    
-- **Player Impact:** Visual blinding during peak combat moments, causing players to mash buttons blindly or panic dodge due to total signal opacity.
-    
-- **Resolution:** Implement dynamic VFX throttling that scales down particle opacity, size, and duration during high-density combat, keeping primary combat actors fully readable.
-    
+Overlapping effects hide an enemy pose or route boundary. Reproduce the busiest moment. Try reducing the scale, opacity or duration of low-priority effects before removing information the player needs.
 
 #### 3. Ambiguous Hazard Boundaries
 
-- **Description:** Environmental hazards (e.g., lava pools, acid bogs, cliff edges, fire zones) whose visual art assets do not match their underlying lethal trigger volumes.
-    
-- **Systemic Cause:** Fading hazard visual textures softly across terrain without establishing crisp, readable visual boundaries that align 1:1 with trigger collision boxes.
-    
-- **Player Impact:** Players take unexpected environmental damage while standing on visually safe ground, or hesitate excessively around safe terrain.
-    
-- **Resolution:** Standardize hazard art assets to feature sharp edge contrast or explicit ground decals that map perfectly to underlying trigger volumes.
-    
+A damage trigger extends beyond what the player reasonably expects, or a safe-looking surface behaves as a hazard. Inspect the trigger and supporting cues from playable viewpoints. Exact geometric matching isn't always necessary, but the boundary needs to make sense within the task.
 
-### 7.2 Mechanical & Combat Anti-Patterns (State & Frame Data Tier)
-
-Mechanical anti-patterns arise when animation frame timing, hitboxes, status changes, or AI rules fail to transmit state transitions accurately to the player's mental model.
+### 7.2 Mechanical and Combat Anti-Patterns (State and Frame Data Tier)
 
 #### 1. Disjointed Hitboxes (Visual Dissonance)
 
-- **Description:** An attack hitbox extending significantly beyond or lagging behind its corresponding character weapon mesh or visual swing effect.
-    
-- **Systemic Cause:** Generously sizing collision volumes or leaving attack active frames open after the visual swing animation has completed.
-    
-- **Player Impact:** Players execute clean spatial dodges but take damage through thin air, destroying trust in spatial positioning and dodge timing.
-    
-- **Resolution:** Align attack hitboxes strictly to weapon geometry and active animation frames, utilizing frame-accurate hurtbox sweeps.
-    
+A weapon seems to miss but still deals damage. Check collision sweeps, animation timing, target motion, latency and any intentionally forgiving volumes. Fix the cause rather than demanding an exact mesh fit in every situation.
 
 #### 2. Phantom Startup (Untelegraphed Attacks)
 
-- **Description:** High-damage enemy attacks that lack adequate wind-up startup frames, distinct telegraph poses, or pre-attack audio cues.
-    
-- **Systemic Cause:** Designing instant-cast enemy move sets to artificially elevate difficulty without giving the player a viable reaction window.
-    
-- **Player Impact:** Converts combat into memorization or luck; players feel cheated because damage was unpreventable upon first encounter.
-    
-- **Resolution:** Enforce a minimum telegraph startup window (scaled to human reaction speeds) paired with readable audio shrieks or weapon posture changes before active hit frames ignite.
-    
+A player takes damage before recognizing the relevant threat. Determine whether anticipation, reaction, positioning or prior learning is supposed to be the counter. A cue suitable for one response may not be suitable for another.
 
 #### 3. Opacity of State (Hidden Status Shift)
 
-- **Description:** Critical gameplay state shifts—such as boss invulnerability phases, shield breaks, stance collapses, or player debuff applications—occurring without an immediate, distinct visual or auditory stinger.
-    
-- **Systemic Cause:** Modifying state variables in backend code without triggering corresponding animation state transitions, particle effects, or audio cues.
-    
-- **Player Impact:** Players waste high-value resources or ultimate abilities on invulnerable targets or fail to capitalize on vulnerability windows.
-    
-- **Resolution:** Anchor every systemic state shift to an explicit multi-sensory trigger (e.g., an immediate metallic shield-shatter audio cue, model color shift, or stance break animation freeze).
-    
+A rule changes without enough feedback, such as an enemy becoming invulnerable. If the player needs to adapt, use a distinct reaction, symbol, sound or behavior. Some hidden states can remain hidden when their uncertainty is the intended challenge.
 
-### 7.3 Affordance & World Logic Anti-Patterns (Physics & Collision Tier)
-
-Affordance anti-patterns occur when the physical appearance or geometry of the game world lies to the player about what actions are possible.
+### 7.3 Affordance and World Logic Anti-Patterns (Physics and Collision Tier)
 
 #### 1. Invisible Collision Walls (Spatial Deception)
 
-- **Description:** Open, visually traversable space or enticing ledges blocked by invisible collision meshes.
-    
-- **Systemic Cause:** Blocking player movement using primitive collision boundaries rather than modifying physical world geometry (e.g., adding dense foliage, high walls, or steep cliffs) to block the path naturally.
-    
-- **Player Impact:** Breaks spatial immersion and creates cognitive doubt regarding which paths are valid traversal routes and which are artificial dead ends.
-    
-- **Resolution:** Align collision boundaries strictly with physical world geometry. If a space is non-traversable, block it with readable physical obstacles rather than invisible collision planes.
-    
+A route looks traversable but a hidden barrier blocks it. Inspect the view from which players approach. A visible obstruction, altered layout or consistent boundary convention may be sufficient. Invisible collision can be useful to manage edge cases, but shouldn't regularly contradict the intended world.
 
 #### 2. Broken Object Grammar (Inconsistent World Rules)
 
-- **Description:** Objects sharing identical visual archetypes behaving differently across different levels (e.g., a specific red barrel exploding when shot in Level 1, but acting as static indestructible cover in Level 3).
-    
-- **Systemic Cause:** Reusing art assets across different level design contexts without maintaining their systemic rule definitions.
-    
-- **Player Impact:** Erodes mental model predictability; players stop trusting world signifiers and resort to tedious trial-and-error.
-    
-- **Resolution:** Enforce strict asset-to-rule consistency across the entire project. If an asset type possesses a specific mechanical function, that function must hold true universally.
-    
+Two visually similar objects behave differently when the player expects the same interaction. Establish a shared convention or a readable reason for the exception. Not every asset needs identical behavior, but repeated uncommunicated exceptions weaken the player's ability to reason.
 
-### 7.4 Audiovisual & Tactile Feedback Anti-Patterns (Sensory Tier)
-
-Feedback anti-patterns occur when the game fails to confirm player inputs, impact weight, or state updates through sensory channels.
+### 7.4 Audiovisual and Tactile Feedback Anti-Patterns (Sensory Tier)
 
 #### 1. Audio Masking (Threat Drowning)
 
-- **Description:** Critical, high-priority combat audio cues (e.g., an enemy flanker charging an attack from behind) being drowned out by background music, ambient environmental noise, or low-priority weapon fire.
-    
-- **Systemic Cause:** Static audio mixing that lacks dynamic priority channels, ducking rules, or spatial audio attenuation.
-    
-- **Player Impact:** Blindside attacks that feel unfair because the audio cue was present in the engine but buried in the audio mix.
-    
-- **Resolution:** Implement real-time dynamic audio ducking where Priority 1 threat cues automatically suppress Priority 3 and 4 ambient audio tracks.
-    
+A relevant cue is hard to hear beneath music, ambience or repeated effects. Test audio priority, frequency overlap, volume options and alternate cues. Don't require hearing as the only way to access essential information when another cue can communicate it.
 
-#### 2. Floaty Impact (Missing Hit-Stop)
+#### 2. Floaty Impact (Missing Impact Feedback)
 
-- **Description:** Heavy melee attacks, high-caliber gunfire, or major parries passing through targets without frame freeze, camera impulses, or distinct impact sound effects.
-    
-- **Systemic Cause:** Omitting hit-stop (micro frame freezes on contact), directional camera shakes, or multi-layered impact audio during weapon collision resolution.
-    
-- **Player Impact:** Combat feels weightless, mushy, and disconnected; players struggle to confirm whether an attack landed clean, glance-hit, or was blocked.
-    
-- **Resolution:** Implement 2–6 frames of hit-stop on melee contact, directional camera impulses, and distinct, layered impact audio stingers.
-    
+The visual and audio response doesn't convey the force or consequence intended for an action. Check state confirmation and attack timing first. Compare different impact reactions, sounds or hit-stop. A small reaction might fit a weak attack better than a large camera impulse.
 
 ### 7.5 Anti-Pattern Diagnostic Summary Table
 
-|**Anti-Pattern Name**|**Native Game Domain**|**Primary Communication Failure**|**Systemic Correction**|
-|---|---|---|---|
-|**Camouflage Friction**|Level Design & Lighting|Actors blend into background geometry|Add rim-lighting shaders, desaturate terrain textures|
-|**Particle Saturation**|VFX & Combat Rendering|Overlapping particle effects obscure combat startup frames|Implement dynamic VFX opacity & scale throttling|
-|**Ambiguous Hazards**|Level Design & Triggers|Visual hazard assets do not match trigger volume bounds|Standardize crisp hazard edge decals aligned 1:1 with triggers|
-|**Disjointed Hitboxes**|Combat & Frame Data|Collision volumes extend past visible weapon meshes|Align hurtbox sweeps strictly with active weapon geometry|
-|**Phantom Startup**|Animation & Combat|Attacks lack readable startup frames or audio telegraphs|Enforce human-reaction startup windows & distinct telegraph poses|
-|**Opacity of State**|Systems & State Machines|State shifts occur without multi-sensory feedback|Pair state transitions with audio stingers & stance-break freezes|
-|**Invisible Walls**|World Logic & Physics|Open visual paths blocked by invisible collision meshes|Replace invisible planes with physical, readable world geometry|
-|**Broken Grammar**|World Logic & Art Assets|Identical visual assets behave with inconsistent rules|Enforce universal asset-to-mechanic rules project-wide|
-|**Audio Masking**|Audio Mixing & Priority|Critical threat audio drowned out by ambient noise|Apply dynamic audio ducking triggered by Priority 1 cues|
-|**Floaty Impact**|Combat Juice & Feel|Weapon hits resolve without frame freeze or feedback|Add 2–6 frames of hit-stop, camera impulses, & hit audio|
+| Symptom | Likely inspection area | Candidate test |
+|---|---|---|
+| Camouflage | Actor contrast and environment | Change silhouette or background priority. |
+| Particle saturation | Effects overlap | Reduce low-priority effects. |
+| Ambiguous hazards | Trigger geometry and markings | Compare visible boundary and logged damage. |
+| Disjointed hits | Collision and temporal alignment | Inspect hit events and animation together. |
+| Phantom startup | Information before damage | Test alternative cue timing. |
+| Hidden state shift | State signal | Add distinct relevant confirmation. |
+| Invisible walls | Traversal expectation | Compare layout and collision. |
+| Broken grammar | Consistency of object behavior | Teach or communicate a specific exception. |
+| Audio masking | Mix priority | Compare cues in the busiest encounter. |
+| Floaty impact | Action confirmation and feel | Compare targeted feedback alternatives. |
 
-## Systemic Audit Workflows & Grey-Box Diagnostics
+## Designing a Clarity Pattern
 
-To ensure a game communicates predictably before committing high-budget art assets, team leads perform **Grey-Box Diagnostics**. A grey-box audit tests spatial geometry, animation startup frames, hitbox alignment, and audio priorities during the blockout phase, isolating signal breakdowns before visual polish introduces potential noise.
+A design system works because the guidance is shared, usable and kept current. Bring that thinking into a game's pre-production and content creation rather than waiting until the polish phase. The following process is an extension for Crafting Play.
 
-Grey-Box Design Pipeline:  System Rules -> Blockout Geometry -> Animation Telegraphs -> Sensory Feedback
-Diagnostic Audit Pipeline: Player Perception -> Signal Transmission -> Frame/Geometry Data -> Rule Engine
+### Start from the player's task
 
+Identify a recurring activity, such as unlocking a route, identifying a target, using a tool or reading a combat threat. Map the decisions from first encounter through completion. Include what players already know, what they need to learn, and what you intentionally want them to discover for themselves.
+
+A good pattern should support the activity without solving the activity for them. In a puzzle, knowing that a machine can be turned on is different from knowing how to route power to it.
+
+### Define the shared behavior and information requirements
+
+Before choosing a visual treatment, agree on the meaningful state, transitions and action rules. Then decide what information is required before, during and after the action.
+
+| Question | Powered door example |
+|---|---|
+| Player goal | Reach the other side. |
+| Available actions | Inspect, attempt to open, find or restore power. |
+| Relevant states | No power, powered and locked, powered and unlocked, opening, open. |
+| State transition | Restoring power doesn't automatically unlock the door if a second lock condition exists. |
+| Necessary information | The player can identify the power problem and recognize when power is restored. |
+| Deliberately withheld information | The location of the power source and the solution to the puzzle. |
+| Alternate access | Recognizable mechanical movement or shape and sound, not only a red/green indicator. |
+| Exceptions | A broken door has distinct damage cues and follows an authored rule. |
+
+This record is a design contract, not a programming blueprint. Engineering can implement a shared state system, while level design and art create appropriate variations. Audio and animation help establish the feedback. UX can contribute when an on-screen cue is the best way to provide information. No single department owns all of clarity.
+
+### Establish the pattern in the world
+
+Prototype the core behavior in greybox. Introduce it in a context where the player has room to learn. Let them act on it, observe the result and form an expectation. Later, reuse the relationship in a new context. Don't teach the player that every blue light means a door can open, then use identical lights to mark decorations with no gameplay function.
+
+The point is consistency of meaning rather than consistency of appearance. A rusty elevator in a mine and an elaborate gate in a palace don't need identical lights and materials to communicate a lack of power. They do need a recognizable relationship between the fictional problem, available action and system response. Sometimes world-specific variations teach the player more effectively than a universal marker.
+
+### Validate transfer, not just single-feature success
+
+Test both the first interaction and a later encounter using the same pattern. Observe whether players apply what they learned without additional instructions. Compare new players with people familiar with the mechanic. Ask them to explain a failed attempt, predict the next state and recognize an intentional exception.
+
+If players can operate the tutorial door but can't recognize why the elevator won't move, the teaching may have worked for a single asset without establishing the concept. The next iteration might change the shared pattern rather than adding a prompt to every elevator.
+
+### Share and maintain the pattern
+
+A useful pattern record contains the purpose, states, possible actions, information requirements, presentation alternatives, exceptions, supporting examples and acceptance tests. It also identifies which systems and assets implement it.
+
+Keep the record where designers and other disciplines can find it during ordinary production. Reusable actors, components, animation events or data-driven definitions can support consistency. They should also permit the variation that makes the game interesting. Work with engineering to choose the appropriate implementation rather than prescribing technical architecture from a design model.
+
+When a new mechanic needs to break a convention, ask why. If the exception supports the experience, establish how the player can discover or infer it. If many exceptions share the same purpose, the original pattern might need a revision.
+
+A clarity review isn't just a pass on the final art. It belongs in feature design, blockout, first playable implementation, content production and playtesting. [[Design Health Check Workbook]] can help track recurring failures and [[Concept Stress-Test Workbook]] can help define the assumptions to test before committing to a feature.
+
+## Pre-Production and Vertical Slice Clarity Review
+
+Use these questions before building large amounts of content. Repeat the review when the game introduces a new class of interaction or increases encounter complexity.
+
+- [ ] **Shared metrics and semantic roles.** Have we established the movement, camera, timing, geometry and feedback conventions needed to build the current slice? Are each baseline's purpose, dependencies and intentionally permitted variants documented?
+- [ ] **Intentional information access and denial.** When players fail, can we separate intended challenge, missing knowledge, unclear communication, execution difficulty and incorrect system behavior? Is the information we withhold serving a specific design goal?
+- [ ] **Reusable patterns and components.** Can designers create representative content through familiar building blocks? Do the components handle their relevant states, variations and edge cases, without requiring every level to invent a new interaction grammar?
+- [ ] **Peak density.** At the busiest representative moments, do information priorities, readable targets, opportunities to respond, accessible cues and intended pacing still hold up?
+
+Record evidence from real play, not just whether a checklist item sounds reasonable. Use the answers to decide which patterns to standardize and which still need exploration. [[Design Health Check Workbook]] can help revisit the same questions during production.
+
+## Systemic Audit Workflows and Grey-Box Diagnostics
+
+Use the audit below when a pattern or interaction breaks down. Where possible, test other instances of the same pattern before assuming the issue is local.
+
+Greyboxing means prototyping the geometry and functional behavior before investing in final assets. Temporary models, effects and sounds can be used to test how information travels through a feature. Don't assume a prototype without appropriate cues can establish the quality of a finished experience.
 
 ### 8.1 The Grey-Box Diagnostic Audit Workflow
 
-When playtesters report feeling cheated, confused, lost, or frustrated, developers conduct a reverse-pipeline diagnostic audit to locate the precise failure point:
-
 #### Step 1: Perceived Resolution Audit (Mental Model Inspection)
 
-- **Audit Focus:** What did the player _think_ happened versus what the engine calculated?
-    
-- **Diagnostic Question:** Did the player fail because they misread an animation, missed a spatial path, or misunderstood a state change?
-    
-- **Failure Symptom:** Playtesters express vocal confusion (_"What hit me?"_, _"Where do I go?"_, _"Why didn't my block work?"_).
-    
+Record a player attempting an action. Ask what they expected before giving them the correct answer. For example, "When did you think the attack was going to land?" tells you more than "Was that fair?"
 
 #### Step 2: Signal Transmission Audit (Sensory Output Verification)
 
-- **Audit Focus:** Were the auditory, visual, spatial, or haptic signals transmitted clearly on the exact frame of state change?
-    
-- **Diagnostic Question:** Was the enemy telegraph obscured by particle effects, drowned out by ambient audio, or visually blended into the background wall geometry?
-    
-- **Failure Symptom:** High signal overlap, audio masking, or lack of luminance/silhouette contrast during high-density combat spikes.
-    
+Inspect whether the relevant cue existed, when it became visible or audible, and what competed with it. Compare the player's viewpoint and settings with the content authoring view.
 
-#### Step 3: Frame & Geometry Audit (Physical & Temporal Precision)
+#### Step 3: Frame and Geometry Audit (Physical and Temporal Precision)
 
-- **Audit Focus:** Are active hitboxes, hurtbox sweeps, and collision meshes aligned 1:1 with visible geometry and animation frames?
-    
-- **Diagnostic Question:** Does the attack active window persist longer than the visual swing? Does an untelegraphed collision mesh block player movement?
-    
-- **Failure Symptom:** Phantom damage taken outside visual weapon sweeps, or unexpected collision friction against invisible geometry.
-    
+Record input time, accepted action time, active hit events and relevant collision. Inspect the relationship between the simulation and what was displayed. Frame counts depend on framerate and update behavior. Use elapsed time and frame information appropriate to the implementation.
 
-#### Step 4: Rule Engine Verification (Backend Determinism)
+#### Step 4: Rule Engine Verification (Backend Behavior)
 
-- **Audit Focus:** Did the underlying state machine process the input deterministically?
-    
-- **Diagnostic Question:** Were invulnerability frames granted instantly upon verb activation? Were resource decay rules calculated consistently?
-    
-- **Failure Symptom:** Intermittent rule execution, input drops, or spatial state desync.
-    
+Check the expected rule against what actually happened. An inconsistent outcome can come from state logic, chance, latency or a bug. Work with engineering where necessary. Latency and network synchronization are not solved only by tuning the telegraph.
 
 ### 8.2 Grey-Box Readability Diagnostic Matrix
 
-|**Identified Playtest Failure**|**Diagnostic Root Cause**|**Native Game Domain**|**Systemic Grey-Box Correction**|
-|---|---|---|---|
-|**Players constantly miss traversal paths**|Lack of focal lighting and poor luminance contrast on blockout geometry|Level Design & Lighting|Apply high-value luminance textures or key lights to target ledges and doorways|
-|**Players fail to react to heavy boss attacks**|Startup wind-up animation is under 300ms with no pre-attack audio cue|Animation & Audio|Lengthen startup wind-up frames, add an audio shriek, and freeze posture on frame 1|
-|**Combat feels weightless and floaty**|Weapon contacts resolve without frame freezes or camera/haptic impulses|Combat Juice & Feel|Inject 3–5 frames of hit-stop (frame freeze), camera shake, and metallic impact audio|
-|**Players attack invulnerable targets**|Boss phase transitions modify state flags without triggering visual/audio stingers|Systems & State Machines|Add an immediate shield-shatter audio stinger, posture break freeze, and color shift|
-|**Players miss dodge timing despite pressing input**|Dodge verb lacks input buffering and possesses a 100ms startup delay|Input & State Machine|Implement a 150ms input buffer and grant invulnerability frames on input frame 1|
+| Playtest failure | Possible cause | Evidence or test |
+|---|---|---|
+| Player chooses wrong route | Landmark concealed or misleading | Observe camera direction and route choices. |
+| Player takes unexpected damage | Cue, hit volume or timing mismatch | Compare video with logged events. |
+| Player can't interact with surface | Rule or inferred affordance differs | Ask what the player believed was possible. |
+| Player misses important status | Signal masked or absent | Test alternate signals without changing the rule. |
+
+Suppose the team wants players to dodge a boss slam. Build two versions of the same encounter with identical hit timing and movement rules. In one, keep the existing animation. In the other, add a more identifiable preparatory pose. Record when participants notice the cue, which action they choose, when their input arrives and whether they succeed. If recognition improves but success doesn't, investigate the response window separately.
 
 ### 8.3 Designer Grey-Box Evaluation Checklist
 
-#### Clarity Model Grey-Box Audit Checklist
+#### 1. Spatial and Visual Readability (Level and Lighting)
 
-#### 1. Spatial & Visual Readability (Level & Lighting)
-- [ ] Can the main traversal path and key objectives be identified within 2 seconds of entering a new blockout room?
-- [ ] Do enemy character silhouettes stand out against level background geometry under all lighting conditions?
-- [ ] Are environmental hazard boundaries marked with crisp visual contrast that aligns 1:1 with trigger volumes?
+- [ ] Can the intended audience identify the relevant route and objective within a useful time for this encounter?
+- [ ] Can relevant actors be identified in representative lighting, viewpoints and effect density?
+- [ ] Do hazard cues communicate their expected extent and timing consistently enough for the task?
 
-#### 2. Combat & Animation Telegraphing (Frame Data)
-- [ ] Do all high-damage enemy attacks feature a telegraphed wind-up phase that exceeds baseline human reaction time (>250ms)?
-- [ ] Are active attack hitboxes strictly aligned with visible weapon meshes and animation swing arcs?
-- [ ] Do critical enemy startup animations feature distinct, unmasked audio cues?
+#### 2. Combat and Animation Telegraphing (Frame Data)
 
-#### 3. Affordance & Physics Boundaries (World Logic)
-- [ ] Does every blockout asset type maintain 100% consistent interaction rules project-wide?
-- [ ] Are non-traversable boundaries blocked by readable physical geometry rather than invisible collision meshes?
-- [ ] Do physical player inputs (jump, dodge, attack) trigger movement impulses without delayed animation locks?
+- [ ] Are attack cues and lead times appropriate to the intended response, audience and technical conditions?
+- [ ] Do hit volumes and active windows produce outcomes consistent with the communicated threat?
+- [ ] Are relevant audio cues distinguishable in the mix, with alternate ways to receive information when needed?
 
-#### 4. Audiovisual & Tactile Feedback (Feel & State Changes)
-- [ ] Does every successful hit or parry trigger immediate frame-freeze (hit-stop), camera impulses, and distinct audio stingers?
-- [ ] Does the dynamic audio mix duck ambient sounds during Priority 1 threat telegraphs?
-- [ ] Are major systemic state changes (invulnerability, stance breaks, status effects) paired with multi-sensory confirmation?
+#### 3. Affordance and Physics Boundaries (World Logic)
 
+- [ ] Do repeated object conventions support reliable expectations, with meaningful exceptions communicated?
+- [ ] Are traversal boundaries readable in the intended player viewpoint?
+- [ ] Does the game distinguish accepted, buffered and rejected action requests where the player needs that knowledge?
 
-## Multi-Framework & Model Integrations
+#### 4. Audiovisual and Tactile Feedback (Feel and State Changes)
 
-While the Clarity Model provides a complete communication and cognitive ergonomics pipeline, game systems design benefits from cross-framework synthesis. The Clarity Model acts as the _information transmission backbone_ that connects underlying mechanical engines to player psychological receptors across complementary structural, psychological, and narrative models.
+- [ ] Do important actions and impacts receive appropriate confirmation without excessive effects?
+- [ ] Can relevant cues remain distinguishable when competing sounds or effects occur?
+- [ ] Are state changes communicated in a way the intended audience can perceive and interpret?
 
-Rule Engine / Mechanics  --->  Clarity Model Signal Layer   --->  Psychological Receptors
+## Multi-Framework and Model Integrations
+
+The following bridges are comparisons developed for Crafting Play, not statements that each framework formally contains the Clarity Model.
 
 ### 9.1 Clarity and the A.G.E. Framework (Actions, Gameplay, Experience)
 
-The **A.G.E. Framework** models systemic causality from micro inputs up to macro emotional payoffs: `Actions (Micro) -> Gameplay (Meso) -> Experience (Macro)`. The Clarity Model serves as the real-time signal transmission medium that ensures state transitions flow without friction across all three A.G.E. tiers:
+[[AGE framework]] separates player actions, resulting gameplay and emotional experience, with rules and goals linking them. Clarity helps inspect whether the action registered, whether the rule and goal were understood, and whether the player could interpret the resulting experience.
 
-|**A.G.E. Layer**|**Clarity Communication Function**|**Systemic Mechanical Implementation**|
-|---|---|---|
-|**Actions Layer (Micro)**|**Input & Verb Confirmation**|Delivers frame-one multi-sensory feedback (haptic pulses, movement initiation, audio clicks) confirming physical button execution.|
-|**Gameplay Layer (Meso)**|**Rule & Threat Transparency**|Transmits AI wind-up startup frames, ground hazard decals, hitbox sweeps, stance breaks, and resource decay states clearly to the player's mental model.|
-|**Experience Layer (Macro)**|**Emotional Resolution & Flow**|Eliminates extraneous friction so the player's cognitive state resolves into intended emotional payoffs (_Tension -> Mastery -> Pride_) rather than toxic frustration.|
+### 9.2 Clarity and the 6-11 Framework (Instincts and Emotions)
 
-### 9.2 Clarity and the 6–11 Framework (Instincts & Emotions)
+The [[6-11 Framework]] uses Fear, Anger, Joy/Happiness, Pride, Sadness and Excitement, along with eleven instinct categories. Survival, Exploration/Curiosity and Color Appreciation can be relevant when designing communication around a threat, discovery or visual attraction.
 
-The **6–11 Framework** maps gameplay loops to 6 basic emotions (_Fear, Anger, Joy, Sadness, Disgust, Surprise_) and 11 universal instincts (_Survival, Exploration, Competition, Color Appreciation, etc._).
-
-The Clarity Model acts as the signal delivery engine that triggers human instincts accurately:
-
-World Signal (Clarity) -> Triggered Instinct (6-11) -> Elicited Emotion (6-11) -> Terminal Payoff
-
-
-- **Survival Instinct:** Clear, telegraphed enemy startup frames and directional audio cues trigger acute **Fear/Tension**. When dodged cleanly, this resolves into **Joy (Relief)**.
-    
-- **Exploration Instinct:** High-contrast focal lighting and leading geometric lines entice the player's curiosity, triggering **Exploration** and yielding **Joy (Discovery)**.
-    
-- **Color Appreciation Instinct:** High-contrast visual hierarchies, distinct character silhouettes, and saturated environmental accents satisfy aesthetic attraction without visual noise.
-    
+A clear cue may support anticipation, but it doesn't guarantee fear or joy. A threat that one player finds exciting may feel stressful to another. Observe the response.
 
 ### 9.3 Clarity and the Elemental Tetrad (Interdependent Pillars)
 
-Jesse Schell's **Elemental Tetrad** views games as an interdependent matrix of _Technology_, _Mechanics_, _Aesthetics_, and _Story_. The Clarity Model optimizes communication across all four pillars:
-
-|**Elemental Tetrad Pillar**|**Primary Clarity Domain**|**Interdependent Communication Function**|
-|---|---|---|
-|**Technology**|**Hardware & Latency**|Low input polling lag, stable frame rates, high display refresh support, and precise controller haptic response.|
-|**Mechanics**|**Rules & Frame Data**|Deterministic rule execution, telegraphed startup frames, accurate hitboxes, and transparent state machines.|
-|**Aesthetics**|**Audiovisual Readability**|Focal lighting contrast, desaturated background textures, distinct silhouettes, and dynamic audio priority ducking.|
-|**Story**|**Diegetic World Logic**|Environmental signifiers, readable world geometry, and diegetic status feedback that communicate narrative context natively.|
+[[Elemental Tetrad Model]] considers mechanics, story, aesthetics and technology together. Mechanics establish behavior, story gives it context, presentation communicates it, and technology determines which methods are possible. The four Clarity pillars can affect all of those aspects.
 
 ### 9.4 Clarity and the MDA / RMDA Framework Bridge
 
-The **MDA Framework** (Mechanics, Dynamics, Aesthetics) and **RMDA** (Revised MDA) model games from developer construction (_Mechanics_) to emergent runtime behavior (_Dynamics_) and final player perception (_Aesthetics_). The Clarity Model maps directly across this pipeline:
-
-- **Mechanics (Low-Level Rules):** Ensures underlying math, frame data, and rulesets are defined with zero hidden variance.
-    
-- **Dynamics (Emergent Runtime Play):** Prevents visual saturation, particle clutter, and audio masking during high-density multi-actor encounters or complex teamfights.
-    
-- **Aesthetics (Player Perception):** Guarantees that the intended aesthetic experience (_Challenge, Expression, Discovery_) is achieved by preventing extraneous communication friction from ruining immersion.
-    
+[[MDA Framework]] and [[RMDA Framework]] connect design decisions, runtime behavior and experience. Clarity can help explain why a mechanically possible behavior doesn't appear in a playtest. Perhaps the player doesn't know the action exists or misunderstands its result. That is a different issue from the mechanic having little tactical value.
 
 ### 9.5 Clarity and PENS Need Satisfaction Mapping
 
-The **PENS Model** (Player Experience of Need Satisfaction) evaluates intrinsic player motivation through three core psychological needs: _Competence_, _Autonomy_, and _Relatedness_.
-
-|**PENS Psychological Need**|**Primary Clarity Alignment**|**Systemic Mechanical Implementation**|
-|---|---|---|
-|**Competence**|**Systemic & Feedback Readability**|Fostered when readable attack telegraphs and frame-accurate hitboxes allow players to master timing windows, parries, and complex encounter mechanics reliably.|
-|**Autonomy**|**Spatial & Affordance Readability**|Fostered when level geometry and lighting clearly communicate multiple valid traversal and tactical approach vectors without deceptive invisible boundaries.|
-|**Relatedness**|**Actor & Faction Readability**|Fostered when team synergy states, ally status indicators, and co-op ping signifiers transmit shared tactical needs instantly in high-stress play.|
+[[PENS Model]] examines autonomy, competence and relatedness. Readable options may support autonomy, actionable feedback may support competence, and understandable teammate needs may support relatedness. These are hypotheses about the player's experience, not direct guarantees of need satisfaction.
 
 ### 9.6 Clarity and the Octalysis Framework (Behavioral Motivation)
 
-Yu-kai Chou’s **Octalysis Framework** categorizes human motivation across 8 Core Drives. The Clarity Model acts as the stabilization layer that keeps White Hat drives fulfilling and prevents Black Hat drives from becoming abusive:
+[[Octalysis Framework]] describes motivational Core Drives. Transparent progress can help players understand Development and Accomplishment (CD2). Understandable uncertainty can support Unpredictability and Curiosity (CD7). Communicating potential losses can help someone make informed decisions about Loss and Avoidance (CD8).
 
-- **Development & Accomplishment (CD2 - White Hat):** Clear, unambiguous progress indicators, stance-break stingers, and skill feedback reinforce feelings of growth and earned mastery.
-    
-- **Unpredictability & Curiosity (CD7 - Black Hat):** Ensures that when unexpected events occur (e.g., procedural drops or boss phase shifts), the _rules of engagement_ remain readable so unpredictability feels exciting rather than arbitrary or broken.
-    
-- **Loss & Avoidance (CD8 - Black Hat):** Prevents "feel-bad" loss. When a player dies or loses resources in high-stakes scenarios (e.g., permadeath or extraction loops), clarity ensures the failure is clearly attributable to player error rather than an untelegraphed hit or invisible wall.
-    
+Transparency alone doesn't make a system ethical. A clear but coercive consequence can still be a poor design decision. Consider informed choice and the effect on the player independently.
 
 ### 9.7 Synthesis Matrix: Cross-Framework Mapping Across Clarity Pillars
 
-|**Clarity Pillar**|**A.G.E. Framework**|**6–11 Framework**|**Elemental Tetrad**|**MDA / RMDA**|**PENS Model**|**Octalysis Framework**|
+| Pillar | AGE | 6-11 | Tetrad | MDA / RMDA | PENS | Octalysis |
 |---|---|---|---|---|---|---|
-|**Visual & Spatial**|Gameplay (Meso)|Exploration / Color|Aesthetics & Tech|Aesthetics|Autonomy|Curiosity (CD7)|
-|**Mechanical & Systemic**|Gameplay (Meso)|Survival / Competition|Mechanics|Mechanics & Dynamics|Competence|Accomplishment (CD2)|
-|**Affordance & Intent**|Actions (Micro)|Exploration / Mastery|Mechanics & Tech|Mechanics|Autonomy|Empowerment (CD3)|
-|**Audiovisual & Tactile**|Actions & Experience|All Emotions / Instincts|Aesthetics & Tech|Aesthetics|Competence|Accomplishment (CD2)|
+| Visual and spatial | Activity and goal | Exploration/Curiosity | Presentation and technology | Mechanics, dynamics and experience | Autonomy | Curiosity (CD7) |
+| Mechanical and systemic | Rules and gameplay | Survival, Competition | Mechanics | Mechanics and dynamics | Competence | Accomplishment (CD2) |
+| Affordance and intent | Available action and rules | Exploration/Curiosity | Mechanics, story and technology | Mechanics | Autonomy | Empowerment of Creativity and Feedback (CD3) |
+| Audiovisual and tactile | Action and experience | Multiple possible emotions | Presentation and technology | Dynamics and experience | Competence | Accomplishment (CD2) |
+
+## Further Reading
+
+- Clarity Design System team (originally VMware). *Clarity Design System* documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
+- Sweller, John, Jeroen J. G. van Merriënboer and Fred Paas (2019). *Cognitive Architecture and Instructional Design: 20 Years Later*. Educational Psychology Review, 31, 261-292.
+- Norman, Don (2013). *The Design of Everyday Things*, revised and expanded edition. See affordances, signifiers, feedback and conceptual models.
+- Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.
+- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*.

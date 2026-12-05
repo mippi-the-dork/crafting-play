@@ -2,53 +2,108 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/defining-success-metrics/","dg-note-properties":{}}
 ---
 
-In the dynamic landscape of game design, understanding and measuring the emotional impact of a game on players is crucial for creating engaging and memorable experiences. Defining success metrics, particularly those that are quantifiable, provides a systematic approach to evaluating emotional engagement. This document explores the key principles, examples, and best practices associated with establishing success metrics in the context of quantifiable emotional metrics.
+> **Status: Under Review.** This page describes a practical measurement plan for emotional design. The examples are invented for illustration. The named research instruments have their own administration and scoring requirements.
 
-## **Key Principles:**
+Before a playtest, decide what you want to learn. If you're testing whether players feel attached to a companion, recording how many of them complete the mission is probably not enough.
 
-### **Quantifiable Criteria:**
+A success metric is an operational measure of something you care about. You need to define what it measures, who it applies to, how you'll collect it and what decision it can inform. Some useful evidence isn't numerical at all.
 
-To effectively define success metrics, it is imperative to establish quantifiable criteria that serve as benchmarks for emotional engagement. These criteria can take various forms, including numerical data and qualitative assessments. The goal is to create a framework that enables the measurement of emotional responses in a structured and meaningful way.
+Start with [[Defining Emotional Objectives in Game Design]]. An objective describes the experience you want to create. A metric is one way to investigate whether that experience occurred.
 
-### **Examples of Metrics:**
+## Choosing evidence
 
-To capture the diverse spectrum of player emotions, consider a range of metrics that align with the game's objectives. Examples include:
+| Evidence | What it tells you | What it doesn't tell you |
+| --- | --- | --- |
+| Player report | How participants describe their experience or rate a defined aspect of it. | Every feeling they had during play, or a perfectly accurate account of why. |
+| Observation | What a player did, what they noticed and where they hesitated. | Their internal feelings without further context. |
+| Gameplay telemetry | Recorded events, sequence, time, attempts and other measurable aspects of play. | Why a player chose an action or whether they enjoyed it. |
+| Physiological signals | Changes in physical activity such as heart rate or skin conductance. | A uniquely identifiable emotion or its cause. |
+| Community feedback | Experiences people choose to share, including unanticipated reactions. | The prevalence of those experiences across the whole player base. |
 
-**Player Sentiment Surveys:** 
-- Implement surveys to gather player feedback on emotional experiences. Use Likert scales or open-ended questions to gauge sentiments and preferences.
+Use more than one source where appropriate. Researchers often call this triangulation, which means comparing evidence collected in different ways to understand the same question.
 
-**Emotional Intensity Tracking:** 
-- Employ tools to measure emotional intensity during key moments in the game. This could involve monitoring physiological responses, such as heart rate variability or facial expressions, for a more objective assessment.
+Suppose a player looks frightened, stops moving and then backs out of a room. Perhaps they were afraid. They may also have been trying to identify a sound, struggling with the controls or taking a break. Looking at the game state and asking the player what happened gives the team a better basis for deciding what to change.
 
-**Duration of Emotional Peaks:** 
-- Measure the duration of emotional peaks experienced by players. Understanding how long intense emotions persist can provide insights into the effectiveness of narrative or gameplay elements.
+### Self-report and emotional intensity
 
-## **Best Practices:**
+Ask players about specific situations after they've experienced them. An immediate question can reduce reliance on memory, but it can interrupt the experience. A question at the end of a sequence avoids that interruption but may lose detail. Recorded gameplay can help participants recall what happened, provided they agree to being recorded.
 
-### **Incorporate Player Feedback Loops:**
+For simple formative tests, a short ordered response scale can help. For instance, ask "How concerned were you about your companion during that sequence?" and offer responses from "Not at all concerned" to "Extremely concerned." Include a way to indicate that the question doesn't apply and an optional explanation.
 
-Establish continuous feedback loops by integrating player feedback mechanisms. This could involve in-game surveys, post-game questionnaires, or community forums. Analyze feedback to refine success metrics and adapt them to evolving player expectations.
+Ask open questions first when you want to learn what a player felt without suggesting the answer. Avoid asking how much players enjoyed a scene intended to be uncomfortable. Enjoyment, emotional intensity and whether an experience was valuable are different questions.
 
-### **Iterative Testing and Refinement:**
+The Self-Assessment Manikin (SAM), developed by Margaret M. Bradley and Peter J. Lang (1994), uses pictorial self-reports to assess valence, arousal and dominance. Valence describes how pleasant or unpleasant a reported reaction is. Arousal concerns activation, while dominance concerns how in control the person feels. These dimensions aren't the same as identifying a specific emotion.
 
-Success metrics are not static; they should evolve through iterative testing and refinement. Regularly conduct playtests with diverse player groups and use the insights gained to adjust and improve the chosen metrics. This iterative process ensures that the metrics remain relevant and reflective of the player experience.
+For more specific questions about player experience, the [[PENS Model]] draws on research about autonomy, competence and relatedness. Vero Vanden Abeele and colleagues' Player Experience Inventory (PXI) distinguishes experiences related to game design features from psychological aspects such as mastery and immersion.
 
-### **Collaboration Across Disciplines:**
+These are research tools with documented methods. Pick the one that addresses your question and consult the original publication before using or modifying it. A team-created survey isn't automatically validated just because it uses a similar scale.
 
-Success metrics should be a collaborative effort involving designers, psychologists, data analysts, and other relevant disciplines. By fostering cross-disciplinary collaboration, a more comprehensive and nuanced understanding of emotional metrics can be achieved.
+### Physiological and expressive measures
 
-## **Example Scenario:**
+Ravaja and colleagues (2004) studied reported emotional experiences and presence across four games. Physiological measurement is a different approach, and bodily activity isn't a direct readout of emotional content.
 
-Consider a narrative-driven game aiming to evoke a sense of empathy and connection among players. Success metrics for this game might include:
+Heart rate can change with excitement, effort, anxiety and other factors. A facial movement can occur in different emotional and social contexts. Barrett and colleagues' 2019 review examines the limitations of inferring emotions from facial movements. Don't label a player as angry, sad or happy based on an automated expression classifier alone.
 
-**Empathy Index:** 
-- A quantifiable measure of players' empathetic responses, derived from in-game choices and interactions.
+If a research question calls for physiological measures, work with someone who understands how to collect and interpret them. Get meaningful consent, establish the purpose, account for movement and other confounding factors, and avoid storing unnecessary recordings or sensitive data. Most small design playtests don't need biometric collection.
 
-**Narrative Resonance Score:** 
-- A numerical assessment of how well the narrative elements align with the intended emotional impact, based on player feedback and emotional intensity tracking.
+### Duration of emotional peaks
 
-**Community Stories:** 
-- Anecdotal evidence gathered from community forums or social media platforms, highlighting specific instances where players felt a strong emotional connection.
+How long did the threat last? How long did a player report feeling tense? These aren't the same measure.
 
+Record the actual interval of a gameplay event separately from a participant's account of their reaction. If a chase lasts ninety seconds, a player might report tension only in the first few seconds. Use their account and observed actions to evaluate where the experience changed. Don't count the full chase as ninety seconds of fear.
 
-Defining success metrics in the realm of quantifiable emotional metrics is a strategic endeavor that requires a combination of creativity, data-driven insights, and player-centric design. By establishing clear criteria and incorporating diverse measurement methods, game designers can not only assess the emotional impact of their creations but also enhance the overall quality of player experiences.
+See [[Emotional Pacing - Crafting Dynamic Player Experiences]] for ways to change the duration and frequency of situations without assuming emotions follow a fixed timeline.
+
+## A worked measurement plan
+
+Imagine a narrative adventure where the intended experience is concern for a companion and a meaningful choice about whether to help them.
+
+| Field | Example |
+| --- | --- |
+| Objective | Players understand why their companion needs help and feel invested in the outcome. |
+| Test population | People who match the intended audience and haven't seen the sequence before. |
+| Primary evidence | Ask players to describe how they felt about the situation, before naming the target emotion. |
+| Supporting measure | Ask about concern on a five-point scale with clearly described endpoints. |
+| Behavioral context | Record who noticed the distress signal, what choices were available and what action they took. |
+| Unintended reaction | Confusion about the objective, perceived unfairness or annoyance at forced dependence. |
+| Review decision | If players don't recognize the situation, investigate communication. If they recognize it but don't care, investigate earlier relationship-building interactions. |
+
+An **Empathy Index** might be tempting here. Don't construct a score by assigning points to helping actions and calling the result empathy. Helping is a behavior. It can have many motivations.
+
+A **Narrative Resonance Score** could be useful as a local survey summary if the team defines what participants are actually rating. For example, report a distribution of answers to a question about how meaningful a scene felt. Don't combine unrelated emotion ratings and physical signals into an apparently precise psychological score without evidence that the combination measures the intended construct.
+
+Community stories can illustrate meaningful connections and unexpected interpretations. Preserve the context and don't treat a selection of positive stories as a representative sample.
+
+### Defining a decision criterion
+
+Specify what will cause you to investigate a problem or change a build. Here's an illustrative formative test, not a universal benchmark.
+
+| Measure | Example finding |
+| --- | --- |
+| Exposure | 10 of 12 participants reached the companion scene. |
+| Comprehension | 6 of the 10 who reached it could explain the companion's situation accurately. |
+| Concern | 4 of the 10 reported high concern on the defined scale. |
+| Qualitative evidence | Several participants mistook the companion's disappearance for an AI bug. |
+
+The denominator matters. Two people never reached the scene. Their absence shouldn't be hidden, and neither should they count as having failed to interpret a scene they didn't see.
+
+This small test points to a communication failure worth investigating. It doesn't establish the population's concern rate or prove that fixing the warning signal will increase attachment. Test a clearer transition and look at comprehension, reported concern and unintended responses again.
+
+For larger comparisons, agree on the outcome, the sample and a practically meaningful difference before collecting data. Report uncertainty and missing data. If you change the question or scoring between versions, explain why and don't compare the numbers as though they're identical measures.
+
+## Ownership and iteration
+
+Design owns the experience objective and uses the results to investigate feature changes. Games user research can help define the method, recruit participants and interpret qualitative evidence. Analytics and engineering own reliable instrumentation and data quality. Art, audio, narrative and other disciplines help diagnose the parts of the experience they own.
+
+On a small team, one person may wear several of those hats. The responsibilities still need to be clear.
+
+Collect feedback at points that serve the research question, not wherever an intrusive survey is easiest to implement. Revisit the measurement plan when the objective, build or audience changes, and record those changes rather than adjusting the benchmark to make results look better.
+
+See [[Design Health Check Workbook]] for structuring a review and [[Post-Launch Assessment]] for using the same approach once a game is released.
+
+## Further reading
+
+- Bradley, Margaret M. and Peter J. Lang. *Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*. Journal of Behavior Therapy and Experimental Psychiatry, 1994.
+- Ravaja, Niklas, Timo Saari, Mikko Salminen, Jari Laarni, Jussi Holopainen and Aki Järvinen. *Emotional Response Patterns and Sense of Presence during Video Games: Potential Criterion Variables for Game Design*. NordiCHI, 2004.
+- Barrett, Lisa Feldman, Ralph Adolphs, Stacy Marsella, Aleix M. Martinez and Seth D. Pollak. *Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements*. Psychological Science in the Public Interest, 2019.
+- Vanden Abeele, Vero, Katta Spiel, Lennart Nacke, Daniel Johnson and Kathrin Gerling. *Development and Validation of the Player Experience Inventory: A Scale to Measure Player Experiences at the Level of Functional and Psychosocial Consequences*. International Journal of Human-Computer Studies, 2020.

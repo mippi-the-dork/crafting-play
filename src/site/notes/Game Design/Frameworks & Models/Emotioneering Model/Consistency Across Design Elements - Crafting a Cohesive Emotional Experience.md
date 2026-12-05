@@ -2,33 +2,68 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/consistency-across-design-elements-crafting-a-cohesive-emotional-experience/","dg-note-properties":{}}
 ---
 
-In the realm of game design, achieving emotional resonance requires a meticulous orchestration of various elements, each contributing to a unified and immersive player experience. Consistency across design elements is the linchpin that binds narrative, characters, and themes to the emotional core of the game.
+> **Status: Under Review.** This is Crafting Play's working guide to alignment across game design disciplines.
 
-### _Narrative Synergy:_
+A game tells the player that ammunition is precious. Then every enemy drops more ammunition than it takes to defeat them. The level looks desperate, the characters talk about scarcity and the player spends most of the encounter shooting without concern for resources.
 
-Consistency begins with aligning the game's narrative with the chosen core emotions. Take, for instance, the critically acclaimed #The_Last_of_Us by Naughty Dog. The game seamlessly integrates its emotional objectives by weaving a compelling narrative that explores themes of loss, survival, and the enduring human spirit. Every narrative twist and character arc serves a dual purpose — advancing the story and intensifying the player's emotional engagement.
+Which part of the game is telling the truth?
 
-### _Character Development:_
+Consistency across design elements is about making the different parts of an experience compatible with the intended design. It doesn't mean everything has to evoke the same emotion at the same time. It means the player can understand the relationship between what the game says, what it allows them to do and what happens as a result.
 
-Characters are the conduits through which players experience emotions. Consistent character development ensures that emotional arcs align with the overarching objectives. In #Red_Dead_Redemption_2 (Rockstar Games), the character of Arthur Morgan undergoes a transformative journey, and his emotional evolution resonates with the game's central themes of morality, loyalty, and the changing American frontier.
+The [[Elemental Tetrad Model]] is useful here because it treats mechanics, story, aesthetics and technology as interconnected elements. The [[DORK Model]] asks related questions through Organic Integration and Reliable Consistency.
 
-### _Thematic Harmony:_
+## What needs to fit together
 
-Thematic consistency is paramount for a holistic emotional experience. #Journey (thatgamecompany) is a prime example. The game's emotional objectives center around awe, companionship, and the poignancy of the hero's journey. The minimalist yet evocative visual design, coupled with an enchanting score, creates a harmonious thematic resonance, allowing players to immerse themselves fully in the emotional tapestry.
+| Element | Question | Example of a mismatch |
+| --- | --- | --- |
+| Mechanics and systems | What behavior do the rules make useful or necessary? | A story about conserving resources rewards constant consumption. |
+| Narrative | What does the situation mean to the characters and the player? | A major consequence is described but has no observable effect. |
+| Character development | Does character behavior reflect established goals and relationships? | A companion trusts the player in dialogue but ignores relevant actions in play. |
+| Art and audio | Do signals and atmosphere support the situation? | A supposedly dangerous space looks and sounds identical to a safe one. |
+| Technology | Can the implementation sustain the intended behavior? | Animation and gameplay states frequently disagree, making character reactions unreadable. |
+| Feedback | Can players understand the outcome of their actions? | A relationship changes but there is no meaningful way to recognize that change. |
 
-### _Feedback Systems:_
+Use [[Thematic Consistency]] to examine the ideas the game expresses. Use [[Clarity Model]] to examine how states and rules are communicated. Neither replaces the question of whether the actual experience works.
 
-Implementing feedback systems enhances player awareness of the emotional consequences tied to their choices or progress. #Life_is_Strange (Dontnod Entertainment) excels in this aspect. The game's narrative choices significantly impact the emotional tone, and the incorporation of visible consequences reinforces the player's agency in shaping the emotional trajectory.
+## Consistency and deliberate contrast
 
-### **Best Practices for Consistency Across Design Elements:**
+Sometimes the tension between different elements is the point. A cheerful song might play during an unsettling scene, or a protagonist might describe themselves as heroic while their actions tell a different story.
 
-**Holistic Design Workshops:** Conduct collaborative design workshops where narrative designers, artists, and sound engineers collaboratively align their creative visions with the emotional objectives.
+The difference between deliberate contrast and an accidental mismatch is what the design does with it. Does the contradiction give the player something to understand, question or act on? Or does it just undermine the expectations the game needs for its other systems to work?
 
-**Iterative Prototyping:** Regularly iterate on prototypes, ensuring that each design element seamlessly contributes to the overarching emotional experience.
+Don't assume that every contradiction is interesting. Test whether people notice it and what they take from it.
 
-**Cross-Disciplinary Communication:** Foster open communication channels between design disciplines. Regular check-ins and cross-disciplinary feedback sessions can unveil opportunities to enhance thematic consistency.
+## A cross-disciplinary review
 
-**Player Feedback Loops:** Implement in-game systems that provide players with feedback on the emotional impact of their choices, creating a loop that reinforces emotional engagement.
+Consider the expedition from [[Emotional Journey Mapping]]. The player and companion restore power in a station. The companion later disappears.
 
+| Intended condition | Design requirements | Relevant ownership |
+| --- | --- | --- |
+| Companion matters to the player. | Useful earlier interactions and recognizable character behavior. | Narrative, character and gameplay design. |
+| Absence is meaningful. | A change in companion availability that players can understand. | Gameplay, AI and level design. |
+| Player knows what can be done. | Clear navigation, clues and available choices. | Level design, UX, narrative and gameplay design. |
+| Tone supports uncertainty. | Presentation reflects the changed situation without hiding essential information. | Art and audio. |
+| State remains reliable. | Save, reload, alternate routes and interruptions preserve the correct state. | Engineering and QA, with design supplying expected behavior. |
 
-Consistency across design elements is the glue that binds emotional objectives to the fabric of a game. By meticulously aligning narrative, character development, and thematic elements, game designers can ensure a cohesive emotional journey that resonates profoundly with players. It is through this unity that games transcend mere entertainment, becoming immersive emotional experiences that linger long after the controller is set down.
+The goal of a workshop is to agree on the experience and the dependencies between these pieces, not to have every discipline author the same documentation. Keep requirements in a place the team uses and update them when the design changes.
+
+## Examples from games
+
+| Game | What to examine |
+| --- | --- |
+| #The_Last_of_Us | How survival activities and relationships support or complicate the story's treatment of loss and responsibility. |
+| #Red_Dead_Redemption_2 | How Arthur Morgan's relationships, actions and circumstances develop ideas about loyalty and a changing way of life. |
+| #Journey | How movement, the environment, music and optional encounters with another traveler support shared travel. |
+| #Life_is_Strange | How choices, later events and character reactions give the player information about consequences. |
+
+These are interpretations of the games, not claims that every mechanic aligns perfectly with a theme or that every player experiences the same emotional response.
+
+## Testing the relationships between elements
+
+Prototype the interaction in context. A working companion mechanic in a test room might fail when it competes with a character conversation, navigation and combat in a real level.
+
+Observe where the intended relationship between action and experience breaks down. Running a playtest after each discipline has finished its isolated work is often too late to resolve a disagreement about the feature's purpose.
+
+Check whether players recognize consequences through actual state changes and character behavior. A notification about a relationship doesn't necessarily communicate what the relationship means. For more on feedback, see [[Mastering Clear Action Feedback]] and [[Feedback Loop for Creative Choices]].
+
+Use [[Design Health Check Workbook]] to record the specific mismatch, responsible owner and follow-up test. Fix the underlying disagreement instead of adding another layer of explanation to a contradictory system.

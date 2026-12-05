@@ -2,673 +2,618 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/mda-framework/mda-framework/","dg-note-properties":{}}
 ---
 
-The #MDA framework, which stands for Mechanics, Dynamics, and Aesthetics, was proposed by Robin Hunicke, Marc LeBlanc, and Robert Zubek. It provides a structured approach to understanding and designing games. Here's a more exhaustive explanation of each component:
+> **Status: Under Review.** This page explains the original MDA framework and develops practical ways to use it.
+
+You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game.
+
+The #MDA framework gives us three ways to look at that problem. Robin Hunicke, Marc LeBlanc and Robert Zubek presented it in *MDA: A Formal Approach to Game Design and Game Research* (2004).
+
+| Perspective | What you're examining | Example |
+|---|---|---|
+| Mechanics | The rules, data and algorithms that determine what the game does | A dodge costs stamina, and stamina recovers over time |
+| Dynamics | What happens when those rules interact with players and each other | Players wait for an enemy to commit to an attack, dodge, then strike |
+| Aesthetics | Qualities of the experience players get from play | Tension, satisfaction from a well-timed move, or frustration if the warning is unclear |
+
+A designer can start with mechanics and reason toward the resulting experience. The player encounters the experience and behavior first, then learns the rules through interaction. You can also work backward from the experience you want. If the dodge is meant to make the player feel clever, identify what behavior would support that and what rules make it possible.
+
+Sections 1 to 3 cover the original three-part framework. Sections 4 onward retain Crafting Play's practical applications and extensions. They aren't extra components of the published MDA model.
 
 ## 1. Mechanics:
 
-Mechanics is one of the key components, representing the rules and systems that govern the game. Here's a summary of the Mechanics component in the #MDA framework:
+Start with the rules, not the intended feeling.
 
 ### 1.1 Definition:
 
-- Mechanics refer to the fundamental rules, actions, and systems that constitute the game's interactive components.
-- They encompass the specific gameplay elements, controls, and the underlying algorithms that define how the game functions.
+Mechanics are what the game is set up to do. They include rules, data and algorithms, rather than the behavior that results when somebody actually plays. The same rule can produce very different play depending on what other rules it interacts with.
 
 ### 1.2 Implementation:
 
-- Mechanics are implemented at the most granular level, involving the programming and technical aspects of the game.
-- They include rules governing player actions, feedback systems, and the overall structure of the game environment.
+In software, mechanics might be represented by a movement routine, a resource table or a collision rule. In a board game, a rulebook and physical pieces can do the equivalent job. Design specifies the behavior and engineering helps decide how to implement it.
 
 ### 1.3 Player Interaction:
 
-- Mechanics dictate how players interact with the game world and other in-game elements.
-- Player actions, such as movement, combat, puzzle-solving, and resource management, fall under the category of mechanics.
+A button press is input. The action it triggers is the verb, such as jump or reload. The mechanics determine what the verb can do, when it is allowed and what happens to the game state.
 
 ### 1.4 Core Gameplay:
 
-- The core gameplay mechanics are the essential elements that drive player engagement and involvement.
-- They form the foundation upon which the dynamics and aesthetics of the game are built.
+Look for the actions and rules that players return to repeatedly. In a platformer, jumping, movement and landing may underpin the [[Action#Platformer\|platforming]] loop. Supporting mechanics are still important when they give those actions context.
 
 ### 1.5 Balancing Act:
 
-- Mechanics involve balancing challenges and rewards, ensuring a satisfying and challenging experience for players.
-- Balancing is crucial to maintaining a sense of fairness and progression within the game.
+Tuning the amount of damage, recovery time or reward can change which actions are worthwhile. Decide what behavior you want first. Equal numerical values do not necessarily produce equally useful choices.
 
 ### 1.6 Rule Systems:
 
-- Mechanics encompass the rule systems that govern the game's behavior.
-- This includes physics engines, scoring mechanisms, artificial intelligence, and any algorithmic processes that influence the game state.
+Scoring, collision, physics and AI decision rules can all be mechanics when they determine what the game does. The resulting encounter is a dynamic. A scoring algorithm is not the same as the player racing for a high score.
 
 ### 1.7 Player Agency:
 
-- Mechanics provide players with a sense of agency by defining the range of actions and decisions they can make within the game.
-- Player agency is closely tied to the effectiveness and clarity of implemented mechanics.
+Available actions create opportunities for agency, but the player also needs meaningful consequences and enough information to act on them. See [[Prioritizing Player Agency]].
 
 ### 1.8 Evolution Over Time:
 
-- Mechanics can evolve over the course of the game, introducing new elements, challenges, and opportunities.
-- This evolution keeps the gameplay experience dynamic and prevents monotony.
+New abilities, altered rules and unlocks can give old mechanics new uses. Introduce them when the player has the knowledge to use them. Adding more rules for the sake of variety can make an existing system harder to read.
 
 ### 1.9 Foundation for Dynamics and Aesthetics:
 
-- Mechanics serve as the foundation upon which game dynamics and aesthetics are built.
-- Effective mechanics contribute to the overall experience, influencing how players perceive and engage with the game.
+Mechanics make certain dynamics possible, which in turn can produce experiences. A stamina cost might discourage constant attacking, encourage pauses and create tension. Whether the player actually feels tension is a separate observation.
 
 ### 1.10 Key Questions:
 
-- *What can the player do?*
-- *What are the rules of the game?*
-- *How do the game systems respond to player inputs?*
-
-In summary, Mechanics in the #MDA framework form the technical and interactive backbone of a game, defining the rules, systems, and player interactions that shape the gameplay experience. The effectiveness of mechanics directly impacts the dynamics and aesthetics, playing a pivotal role in creating an engaging and meaningful game.
+- What can the player do, and under what conditions?
+- Which rules change the game state?
+- How does the system respond to input?
 
 ## 2. Dynamics:
 
-Dynamics is a crucial component that represents the interactive and emergent behaviors resulting from the game's mechanics. Here's a summary of the Dynamics component in the #MDA framework:
+Now put those rules in a playable situation.
 
 ### 2.1 Definition:
 
-- Dynamics refer to the interactive behaviors and system responses that emerge during gameplay, resulting from the game's mechanics.
-- They represent the patterns of player engagement and the way the game unfolds over time.
+Dynamics are the behavior of the game as its mechanics run and interact with player input over time. A rule says how far a dodge travels. A dynamic is the player baiting an attack and dodging into an opening.
 
 ### 2.2 Emergent Properties:
 
-- Dynamics are not explicitly programmed into the game but arise organically from the interaction of mechanics.
-- They include unexpected behaviors, emergent strategies, and the unfolding narrative of the game as experienced by the player.
+Some dynamics are anticipated, others emerge in play. A designer can intentionally encourage kiting, where players maintain distance while attacking, but interactions between enemy movement and range might also produce an unintended safe spot.
 
 ### 2.3 Player-Generated Experiences:
 
-- Dynamics are driven by player actions and decisions, contributing to unique and player-generated experiences.
-- They involve the variations and permutations of gameplay that arise from the choices made by players.
+Players take different routes, combine items and discover tactics that no single rule dictates. Observe those patterns rather than assuming the intended tactic is what everyone will use.
 
 ### 2.4 Flow and Engagement:
 
-- Dynamics contribute to the concept of "flow," a state of optimal engagement and immersion in the game.
-- Flow is achieved when the challenge level aligns with the player's skill, creating a seamless and enjoyable experience.
+A challenge that matches a player's capabilities may support concentration and enjoyment, but it does not guarantee a flow state. Look at the rate of decisions, clarity of feedback and interruptions during play.
 
 ### 2.5 Narrative Progression:
 
-- The narrative dynamics involve the unfolding story or progression of events within the game.
-- Player choices, interactions, and the outcomes of these actions contribute to the narrative dynamics.
+The order in which events happen can produce a player's own story. A rescue that succeeds because another player runs out of ammo at the right moment can be memorable even if no one scripted that exact event. [[Narrative Branching]] covers authored consequences.
 
 ### 2.6 Adaptability:
 
-- Dynamics include the adaptability of the game system to player input and changing conditions.
-- Responsive AI, dynamic difficulty adjustments, and varying challenges contribute to the adaptability of the game's dynamics.
+An AI that changes tactics based on state can alter encounter behavior. Dynamic difficulty adjustment changes certain parameters in response to play. Neither means the game adapts well to every player.
 
 ### 2.7 Feedback Loops:
 
-- Dynamics involve feedback loops, where player actions trigger responses from the game system, influencing subsequent player decisions.
-- Positive feedback reinforces certain behaviors, while negative feedback discourages others.
+A reinforcing feedback loop amplifies an initial change, while a balancing loop counteracts it. A kill rewarding equipment that makes more kills easier reinforces a lead. An increased maintenance cost for expanded territory can counteract it. These are different from the information feedback in [[Mastering Clear Action Feedback]].
 
 ### 2.8 Pacing:
 
-- Dynamics influence the pacing of the game, determining the rhythm and tempo of the player experience.
-- Pacing is crucial for maintaining player interest and preventing monotony.
+Pacing is the rhythm of demands, decisions and recovery. A wave of enemies followed by time to reload creates a different rhythm from a constant stream. Test how long the breaks need to be.
 
 ### 2.9 Engagement Curves:
 
-- Dynamics contribute to the overall engagement curve of the game, with peaks of intensity, challenges, and moments of respite.
-- Well-designed dynamics create a balanced and satisfying progression of difficulty and excitement.
+Plot encounter demands over time if the game needs alternating peaks and quieter moments. A chart of intended intensity is not a measurement of engagement. Check what players report and do during those moments.
 
 ### 2.10 Player Agency Impact:
 
-- Dynamics are influenced by player agency, where the choices and actions of players shape the unfolding events.
-- Player agency and the resulting dynamics contribute to a sense of player ownership in the game world.
-
-In summary, Dynamics in the #MDA framework represent the living, evolving aspect of gameplay, encompassing the emergent behaviors, narrative progression, and player-generated experiences that arise from the underlying mechanics. Effective dynamics contribute to player engagement, immersion, and the overall enjoyment of the gaming experience.
+The player can change how the game unfolds by acting on its rules. If choosing to sneak or fight changes enemy alerts, resource costs and later routes, it produces different dynamics. If both routes play identically, that choice offers less control over the outcome.
 
 ### 2.11 Key Questions:
 
-- *How do the mechanics interact?*
-- *What patterns of play emerge from these interactions?*
-- *How does the game change over time as players make decisions and take actions?*
+- What happens when the mechanics interact?
+- What patterns of play emerge?
+- Which intended or unexpected behaviors appear over time?
 
 ## 3. Aesthetics:
 
-Aesthetics represent the emotional responses and player experiences that emerge from the interaction of game dynamics. Here's a summary of the Aesthetics component in the #MDA framework:
+The experience is what the player actually takes away from play.
 
 ### 3.1 Definition:
 
-- Aesthetics in the #MDA framework refer to the emotional responses and experiences that players derive from interacting with the game's dynamics.
-- It involves the subjective feelings, enjoyment, and overall aesthetic appeal of the gameplay experience.
+In MDA, aesthetics are qualities of the player's experience. The term is broader than visuals and audio. Compare [[Elemental Tetrad Model]], where aesthetics is used for the sensory presentation of the game.
 
 ### 3.2 Player Experience:
 
-- Aesthetics focus on the player's subjective experience, including emotional reactions, satisfaction, and the overall impact on the player's well-being.
-- Different players may have varied aesthetic preferences and responses based on individual tastes and preferences.
+The same encounter can be tense for one player and relaxing for another. Decide whose experience you are designing for and test it. What a player feels is not something the mechanic can guarantee.
 
 ### 3.3 Eight Kinds of Fun:
 
-- Aesthetics are categorized into "Eight Kinds of Fun," as proposed by #MDA co-author Marc LeBlanc.
-- The eight categories include Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, and Submission.
+The 2004 MDA paper presents eight kinds of fun as a vocabulary, not a complete taxonomy or a checklist every game must satisfy. Several can happen at once. The following explanations apply those categories to design.
 
 ### 3.4 Sensation:
 
-- Aesthetic experiences related to sensory stimulation, immersion, and the visceral appeal of the game.
-- It involves the pleasure derived from visual, auditory, or tactile elements in the game.
+Sensation is the experience of sensory pleasure. A satisfying acceleration curve, convincing impact sound or crisp visual change can support it. Good game feel also depends on input and response, not just polish.
 
 ### 3.5 Fantasy:
 
-- Aesthetic enjoyment derived from imaginative and fantastical elements in the game.
-- Players find enjoyment in exploring and experiencing fictional worlds and scenarios.
+Fantasy is play as make-believe. A player might enjoy inhabiting the role of a detective, pilot or shopkeeper without needing a fantastical setting. What can they do in that role that makes it believable?
 
 ### 3.6 Narrative:
 
-- Aesthetics related to the storytelling and narrative elements of the game.
-- Engaging storylines, character development, and plot twists contribute to narrative aesthetics.
+Narrative is play as an unfolding story. It might come from authored scenes, character development or events players experience through systems. Give important moments space to register.
 
 ### 3.7 Challenge:
 
-- Aesthetic experiences associated with overcoming obstacles, solving problems, and achieving goals.
-- Players find enjoyment in the strategic and skill-based challenges presented by the game.
+Challenge is the pleasure of overcoming demands. A difficult jump or a demanding deduction can be rewarding when players understand what they are trying to accomplish. Frustration is not evidence that challenge is working.
 
 ### 3.8 Fellowship:
 
-- Aesthetic enjoyment derived from social interactions, collaboration, and multiplayer experiences.
-- Cooperative play, socializing, and shared experiences contribute to fellowship aesthetics.
+Fellowship is the social experience of play. Coordination, rivalry and shared jokes can all help players feel connected. Putting people on the same server is not enough. Design opportunities to interact.
 
 ### 3.9 Discovery:
 
-- Aesthetic experiences related to exploration, curiosity, and the joy of discovering new elements in the game.
-- Players find satisfaction in uncovering hidden secrets, exploring new environments, and encountering surprises.
+Discovery is the pleasure of finding something previously unknown. A hidden route, an unexpected enemy behavior or an unexplored system interaction can all serve it. Hints should preserve the opportunity to discover.
 
 ### 3.10 Expression:
 
-- Aesthetic enjoyment from self-expression and creativity within the game.
-- Customization, character creation, and player-driven content contribute to expressive aesthetics.
+Expression is play as self-expression. Character customization, building, improvisation or choosing how to solve an encounter can let a player show something about themselves.
 
 ### 3.11 Submission:
 
-- Aesthetics associated with relaxation, escapism, and the pleasure of yielding to the game's experience.
-- Players find enjoyment in moments of tranquility, meditation, or surrendering to the game world.
+Submission is play as a pastime. A familiar farming routine or a low-demand activity can be enjoyable when someone wants to spend time in a game without intense pressure. It is not a rule that the game must be meditative or passive.
 
 ### 3.12 Player-Driven Aesthetics:
 
-- Aesthetics are subjective and player-driven, reflecting individual preferences and playstyles.
-- Game designers aim to create experiences that cater to diverse aesthetic preferences.
-
-In summary, Aesthetics in the #MDA framework encapsulate the emotional and experiential aspects of gameplay, ranging from sensory pleasures to social interactions and the satisfaction of overcoming challenges. Understanding and designing for diverse aesthetic preferences contribute to creating engaging and enjoyable game experiences.
+Players bring different interests, skills and contexts to the same game. A game can support a combination of experiences without trying to appeal to everyone. [[PENS Model\|PENS]] gives another perspective on player experience and motivation.
 
 ### 3.13 Key Questions:
 
-- *What emotions does the game elicit in players?*
-- *What is the overall experience of playing the game?*
-- *How do players perceive the game's theme, narrative, and sensory elements?*
-
+- What experience are we trying to support?
+- What does play actually feel like to the intended audience?
+- Which behaviors and sensory cues contribute to that experience?
 
 ## 4. Game Phases:
 
-Game Phases refer to the distinct stages or segments of player experience as they progress through a game. Here's a summary of the Game Phases component in the #MDA framework:
+Game phases are a Crafting Play application of MDA. They help you examine changes in play over time.
 
 ### 4.1 Definition:
 
-- Game Phases represent the chronological progression of player experience throughout a game.
-- These phases encompass different stages, each characterized by unique challenges, dynamics, and player emotions.
+A phase is a segment of play with a particular function or set of demands. A phase might last seconds, a mission or an entire campaign.
 
 ### 4.2 Player Journey:
 
-- Game Phases outline the player's journey from the initial engagement with the game to the eventual conclusion.
-- It acknowledges that player experiences evolve and vary as they move through different segments of the game.
+Trace what the player learns, does and feels from their first encounter to the end of a session or story. An endless or player-directed game may not have a fixed conclusion.
 
 ### 4.3 Structural Framework:
 
-- Game Phases provide a structural framework for understanding how the player's interaction with the game changes over time.
-- Each phase introduces new elements, challenges, or dynamics, contributing to the overall progression of the player's experience.
+Use phases to examine how the rules and resulting behaviors change. The tutorial might restrict options that later encounters make available.
 
 ### 4.4 Dynamic Transitions:
 
-- The transition between game phases is dynamic and influenced by the player's actions, decisions, and the unfolding narrative.
-- Players may move through phases based on achievements, story developments, or other triggers within the game.
+A phase transition can be triggered by a milestone, a story event, a resource threshold or an action. Check that players can tell what changed when it matters.
 
 ### 4.5 Engagement and Flow:
 
-- Game Phases contribute to maintaining player engagement and facilitating the flow state, where players are fully immersed and focused on the gameplay.
-- Effective game design considers the pacing and balance of challenges across different phases.
+Changing demands and recovery time can support pacing. Matching challenge and skill is one consideration, not a guarantee of flow. See [[Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
 
 ### 4.6 Examples of Game Phases:
 
+These are examples of an authored arc, not mandatory stages in every game.
+
 #### Introduction/Onboarding:
 
-- Players are introduced to the game world, mechanics, and basic concepts.
-- Focus on establishing a connection between the player and the game.
+Give the player a safe opportunity to learn the basic rules and controls. Test whether they can use them without prompting.
 
 #### Rising Action:
 
-- Intensification of challenges, progression of the narrative, and the introduction of new game mechanics.
-- Players become more deeply involved in the game's core dynamics.
+Increase demands, introduce complications or build upon skills the player has already practiced.
 
 #### Climax:
 
-- Culmination of major challenges, pivotal moments in the narrative, and heightened emotional experiences.
-- Represents a peak in player engagement and involvement.
+Bring important mechanics or conflicts together. A high point might be a boss encounter or a quiet but meaningful choice.
 
 #### Falling Action:
 
-- Post-climax phase with a gradual resolution of challenges.
-- Sets the stage for the conclusion and provides closure to the narrative.
+Allow the consequences of the climax to play out. Give the player room to process the result.
 
 #### Conclusion/Resolution:
 
-- The final phase where the game reaches its conclusion, and the player experiences the resolution of the story.
-- Player actions and decisions may influence the ending.
+Resolve the questions the game set up. Choices may affect the ending when the design supports branching outcomes.
 
 ### 4.7 Narrative Alignment:
 
-- Game Phases often align with the narrative structure of the game, creating a cohesive and immersive storytelling experience.
-- Narrative events and player actions shape the progression through different phases.
-
-Understanding and designing for distinct Game Phases help game developers create a cohesive and engaging player experience, ensuring a balance of challenges, narrative development, and emotional impact throughout the journey.
-
-
+Align gameplay demands with what is happening in the story where that helps the intended experience. A scene asking for grief may not land if players are busy looting under a countdown.
 
 ## 5. Player-Centric Approach:
 
-A Player-Centric Approach refers to a design philosophy that prioritizes the player's experience and engagement as the central focus of game development. Here's a summary of the Player-Centric Approach component in the #MDA framework:
+These practices extend the player-facing perspective of MDA into day-to-day design work.
 
 ### 5.1 Player-Centered Design:
 
-- The Player-Centric Approach places the player at the forefront of game development, emphasizing user experience, preferences, and enjoyment.
-- It aligns with the principles of user-centered or player-centered design, where the player's needs and expectations guide the design process.
+Start with the experience you want the player to have, then identify the behaviors and rules that could support it. Test the resulting experience instead of assuming your intent translated into play.
 
 ### 5.2 Understanding Player Motivations:
 
-- Designers employing a Player-Centric Approach seek to understand the motivations, desires, and preferences of the target audience.
-- Player-centric design involves studying player behaviors, feedback, and engagement patterns to inform design decisions.
+Observe what players choose and ask why. A genre label does not tell you everyone's motives. [[The Player Fantasy Motivation Framework]] can help turn assumptions into questions.
 
 ### 5.3 Tailoring Mechanics to Player Experience:
 
-- Mechanics, the foundational rules and systems of the game, are designed and adjusted based on how they contribute to the player's experience.
-- The Player-Centric Approach ensures that game mechanics align with player preferences, offering a balance of challenge and enjoyment.
+If the goal is tense exploration, a limited light source might encourage careful movement. It might also make the game unreadable. Tune against the desired behavior and player feedback.
 
 ### 5.4 Dynamic Player Feedback:
 
-- The approach encourages continuous feedback loops with players throughout the development process.
-- Developers gather insights from playtesting, user surveys, and other feedback mechanisms to iteratively refine and enhance the gaming experience.
+Gather observations from playtests, interviews, surveys and support channels. Separate what people did from what they say they wanted and what you infer.
 
 ### 5.5 Adaptability and Personalization:
 
-- Player-Centric Design acknowledges the diversity of player preferences and skills.
-- Games are designed to be adaptable, allowing for different playstyles and providing opportunities for player personalization within the game world.
+Control options, difficulty settings and alternate approaches can accommodate different skills or preferences. Choose options that preserve the experience you are building.
 
 ### 5.6 Empathy in Design:
 
-- Designers practicing a Player-Centric Approach cultivate empathy for the player's perspective.
-- This involves considering the emotional and psychological impact of game elements on players and creating experiences that resonate with their expectations.
+Consider what the player knows at the moment they make a decision. The explanation that is obvious to the developer may not be obvious to someone encountering the game for the first time.
 
 ### 5.7 Balancing Challenge and Skill:
 
-- The approach involves careful calibration of game difficulty to ensure an appropriate level of challenge for players.
-- Balancing challenge and skill contributes to the player's state of flow, where they are fully engaged and immersed in the gaming experience.
+Tune demands relative to the player's skill and the intended experience. Some games deliberately ask players to be uncomfortable. Accessibility and readability are separate concerns from removing challenge.
 
 ### 5.8 User Experience as a Priority:
 
-- User experience (UX) design principles are integrated into the overall game design process.
-- Navigation, interface design, and overall usability are optimized to enhance the player's experience and minimize barriers to engagement.
+UX, or user experience, includes navigation, controls, readability and ease of interaction. Work with UX, accessibility and other disciplines to reduce barriers that do not serve the experience.
 
 ### 5.9 Long-Term Engagement:
 
-- The Player-Centric Approach considers the factors that contribute to long-term player engagement.
-- Strategies may include regular content updates, social features, and mechanisms that sustain player interest over time.
+New content or social systems may support continued play. First determine whether returning is desirable and what the audience values. Retention is not the same as enjoyment.
 
 ### 5.10 Iterative Design Process:
 
-- Designers continuously iterate on game elements based on player feedback and evolving player preferences.
-- The iterative nature of the design process ensures that the game remains responsive to the dynamic nature of player expectations.
-
-In summary, the Player-Centric Approach within the #MDA framework underscores the importance of designing games with a deep understanding of player motivations and preferences, fostering engagement, and creating a user experience that resonates with the target audience.
-
+Use observed problems to form a design hypothesis, revise the rule or presentation, and test again. Player suggestions are useful evidence, not instructions you have to implement literally.
 
 ## 6. Iteration and Feedback:
 
-Iteration and Feedback are crucial components that emphasize the iterative nature of game design and the importance of gathering and incorporating feedback throughout the development process. Here's a summary of Iteration and Feedback in the #MDA framework:
+Use MDA to investigate what is happening in play and decide what to change next.
 
 ### 6.1 Iterative Design Process:
 
-- The #MDA framework recognizes that game design is an iterative process involving continuous refinement and adjustment.
-- Designers go through cycles of prototyping, testing, and refining game elements to enhance the overall player experience.
+Iteration is part of the original MDA approach. Move between mechanics, observed dynamics and the player's reported experience as you refine a system.
 
 ### 6.2 Prototyping:
 
-- Iteration begins with the creation of prototypes, which are simplified versions of the game that allow designers to test specific mechanics, dynamics, or aesthetics.
-- Prototyping helps identify strengths, weaknesses, and areas for improvement early in the development process.
+Build the smallest representation that can answer your design question. A greybox, a rough level built with simple shapes, might test movement but not the sensory impact of a horror scene.
 
 ### 6.3 Playtesting:
 
-- Playtesting involves observing real players interact with the game, collecting data on their experiences, and gathering feedback.
-- Playtests may occur at various stages of development, from initial concepts to more polished versions, providing valuable insights.
+Watch people play without solving the problem for them. Record the build, scenario and participant context so you know what each test can actually tell you.
 
 ### 6.4 User Feedback:
 
-- Actively seeking feedback from players is a fundamental aspect of the iterative design process.
-- User feedback can come from playtest sessions, surveys, online forums, and other channels, providing diverse perspectives on the game.
+Feedback can come from interviews, surveys, community discussion and observation. A comment that a weapon feels weak might point to feedback, damage, timing or expectation. Investigate.
 
 ### 6.5 Adaptation and Adjustment:
 
-- Based on feedback, designers adapt and adjust game elements, including mechanics, dynamics, and aesthetics.
-- Iteration involves making informed decisions to address issues, enhance positive aspects, and align the game with the intended player experience.
+Adjust the rule most likely to affect the observed problem. Compare behavior before and after. A change to presentation might be a better fix than changing mechanics.
 
 ### 6.6 Balancing Act:
 
-- Iteration often involves a balancing act between different design elements and considerations.
-- For example, adjusting game mechanics to balance difficulty, refining dynamics to improve player engagement, or tweaking aesthetics to evoke specific emotions.
+Changing an ammo limit may alter combat rhythm, resource decisions and feeling of pressure. Track those effects together instead of adjusting every variable at once.
 
 ### 6.7 Continuous Improvement:
 
-- The iterative design process contributes to continuous improvement, allowing designers to evolve the game based on changing player expectations and market trends.
-- Regular cycles of iteration ensure that the game remains relevant and resonates with the target audience.
+Revisit the design when new content, audience needs or changing conditions warrant it. More updates do not automatically improve a game.
 
 ### 6.8 Rapid Prototyping:
 
-- Rapid prototyping is a common technique in iterative design, allowing designers to quickly test and experiment with new ideas.
-- The emphasis is on quick turnaround times to gather feedback promptly and make necessary adjustments.
+Use quick prototypes to compare hypotheses when the cost of building the final system is high. A disposable prototype is not a promise that the implementation will scale.
 
 ### 6.9 User-Centered Design:
 
-- Iteration and feedback align with the principles of user-centered design.
-- Design decisions are informed by the needs, preferences, and behaviors of the players, leading to a more player-centric and enjoyable experience.
+Use representative players to check whether an interaction makes sense and meets its intended purpose. Don't assume the most vocal tester represents everyone.
 
 ### 6.10 Data-Driven Decision-Making:
 
-- Iteration involves analyzing data collected from playtests, user feedback, and other sources to make informed decisions.
-- Data-driven insights guide the refinement of game elements and contribute to evidence-based design choices.
-
-In summary, Iteration and Feedback within the #MDA framework highlight the iterative nature of game design, emphasizing the continuous refinement of game elements based on player feedback. This iterative process is essential for creating games that are engaging, well-balanced, and responsive to the dynamic nature of player expectations.
-
+Choose a measure that answers a question. A high completion rate might reflect understanding, excessive ease or a skip. Pair numbers with observation and see [[Defining Success Metrics]].
 
 ## 7. Expanding the Model:
 
-"Expanding the Model" refers to the idea of broadening the scope of analysis and understanding beyond the initial framework. Here's a summary of Expanding the Model in the #MDA framework:
+Use other design tools when the three MDA perspectives do not answer your question.
 
-### 7.1 Holistic View:
+### 7.1 Broader View:
 
-- While #MDA provides a structured framework focusing on Mechanics, Dynamics, and Aesthetics, there's recognition that a holistic view of game design involves considering additional factors.
+MDA offers a useful relationship between three perspectives, but it is not a complete production methodology. The topics below are Crafting Play extensions for applying it.
 
 ### 7.2 Broader Context:
 
-- Expanding the Model suggests looking beyond the immediate elements of #MDA to incorporate a broader context that may influence game design and player experience.
+The surrounding context matters, including platform, audience, budget, business model and distribution. Two games with similar mechanics may need different solutions.
 
 ### 7.3 Interdisciplinary Insights:
 
-- Game design often benefits from insights and principles from various disciplines, such as psychology, sociology, anthropology, and human-computer interaction.
-- Understanding player behavior and preferences may require interdisciplinary perspectives.
+Psychology, sociology, anthropology and human-computer interaction can help frame specific questions. Use evidence appropriate to the question, not scientific terms to make a design preference sound proven.
 
 ### 7.4 Cultural Considerations:
 
-- Cultural elements play a significant role in shaping player experiences and interpretations of games.
-- Expanding the Model involves considering how cultural nuances may impact game mechanics, dynamics, and the overall aesthetic.
+The same icon, theme or action can carry different meanings across cultures. Test interpretations instead of assuming a single audience is universal.
 
 ### 7.5 Technological Advancements:
 
-- The landscape of game design is dynamic, and technological advancements continually introduce new possibilities.
-- Expanding the Model encourages designers to stay updated on emerging technologies and explore how they can enhance or transform game design.
+New devices and technologies can change which interactions are practical. Prototype their use before assuming a new feature improves the experience.
 
 ### 7.6 Narrative and Storytelling:
 
-- While aesthetics in #MDA touch upon the emotional responses evoked by the game, Expanding the Model may involve a deeper exploration of narrative elements and storytelling techniques.
-- Consideration of narrative adds another layer to the player experience.
+Storytelling can be analyzed through the experience it produces and the systems that support it. MDA alone does not specify plot structure or writing technique.
 
 ### 7.7 Player Agency:
 
-- Expanding the Model recognizes the importance of player agency—the ability of players to make meaningful choices and impact the game world.
-- Mechanics and dynamics can be designed to enhance player agency and contribute to a more engaging experience.
+Agency requires meaningful opportunities to affect play. Examine what outcomes actually change, not how many actions are available.
 
 ### 7.8 Ethical and Social Implications:
 
-- Beyond mechanics, dynamics, and aesthetics, game design has ethical and social implications.
-- Considering the broader impact of games on society and individuals is part of Expanding the Model.
+Consider the effect of reward schedules, monetization, social rules and access on players. A mechanic that increases time spent may still be harmful or conflict with player goals.
 
 ### 7.9 User Experience Design:
 
-- Incorporating principles of user experience (UX) design is integral to Expanding the Model.
-- UX design looks at the overall experience of the player, including usability, accessibility, and overall satisfaction.
+UX and accessibility work can reveal barriers that the three MDA categories alone do not diagnose. Offer equivalent cues or input options where appropriate.
 
 ### 7.10 Long-Term Engagement:
 
-- Expanding the Model may involve examining strategies for long-term player engagement, such as post-launch content, community building, and ongoing updates.
+Long-term progression, community and updates may support returning play. Check the effects of changes on established players and new ones.
 
 ### 7.11 Market Trends:
 
-- Understanding current market trends and player preferences is part of Expanding the Model.
-- Game designers need to be aware of industry shifts and evolving player expectations.
+Market research can inform expectations and constraints. Popularity alone does not establish that a particular mechanic caused success.
 
 ### 7.12 Player Communities:
 
-- Considering the role of player communities and social interactions in gaming is part of Expanding the Model.
-- Building features that foster positive player interactions can contribute to the success of a game.
+Social systems influence how communities form and behave. Establish rules, feedback channels, moderation and support with the teams responsible for them.
 
-In summary, Expanding the Model in the #MDA framework encourages game designers to go beyond the core elements of #MDA and consider a broader range of factors that influence game design and player experience. It emphasizes interdisciplinary insights, cultural considerations, technological advancements, and ethical implications to create games that are not only engaging but also mindful of their broader impact.
+## 8. Connecting the Perspectives:
 
-
-## 8. Holistic Perspective:
-
-"Holistic Perspective" refers to the idea that game design should be approached comprehensively, considering the interplay between various elements to create a meaningful and engaging player experience. Here's a summary of the Holistic Perspective in the #MDA framework:
+This section retains the broader design perspective from the handbook, not a fourth MDA component.
 
 ### 8.1 Integrated Elements:
 
-- The Holistic Perspective emphasizes the interconnectedness of Mechanics, Dynamics, and Aesthetics in game design.
-- It discourages isolating these elements and encourages viewing them as an integrated system.
+Trace a specific rule to the behavior it produces and the intended experience. Fix the relationship that is broken, not just the part that is easiest to tune.
 
 ### 8.2 Player-Centric Focus:
 
-- Acknowledges that the player experience is at the center of game design.
-- Emphasizes understanding how mechanics and dynamics contribute to the overall aesthetic and emotional response of the player.
+When an encounter feels wrong, work backward from what players experience. Identify the behavior they are exhibiting before changing rules.
 
 ### 8.3 Iterative Design Process:
 
-- Supports an iterative approach to design where mechanics are refined based on player feedback, ensuring that dynamics and aesthetics align with player expectations.
+Repeat the test after the change. A new behavior might solve one problem and create another elsewhere.
 
 ### 8.4 Dynamic Player Engagement:
 
-- Holistic Perspective recognizes that player engagement evolves dynamically throughout the gaming experience.
-- It involves considering how game mechanics and dynamics can sustain player interest over time.
+Engagement changes during a session and over the lifetime of a game. Examine specific contexts, such as first-time play versus mastery.
 
 ### 8.5 Emotional Impact:
 
-- Highlights the importance of aesthetics in eliciting emotional responses from players.
-- Encourages designers to consider how mechanics and dynamics contribute to the desired emotional tone of the game.
+Intended emotional impact is a hypothesis. [[Defining Emotional Objectives in Game Design]] shows how to state an experience goal that can guide the work.
 
 ### 8.6 Narrative Integration:
 
-- Recognizes the role of narrative and storytelling in influencing the player's holistic experience.
-- Suggests that game mechanics and dynamics should align with the narrative to create a cohesive and immersive world.
+Rules and story can support or deliberately contrast with each other. What matters is whether the contrast serves the intended experience.
 
 ### 8.7 Usability and Accessibility:
 
-- Expands the view beyond core game elements to include aspects of usability and accessibility.
-- Holistic Perspective advocates for a user-friendly design that accommodates a diverse audience.
+Test whether players can perceive information and perform the required actions. Alternative cues, remapping and reduced-motion options may help without changing the central rule.
 
 ### 8.8 Long-Term Engagement:
 
-- Considers the longevity of player engagement beyond initial gameplay.
-- Encourages the design of mechanics and dynamics that contribute to sustained interest and enjoyment.
+Decide whether the game needs replay, long-term mastery, social return or a satisfying ending. Those are different goals.
 
 ### 8.9 Cohesive Game Design:
 
-- Holistic Perspective promotes the idea that game design is most effective when mechanics, dynamics, and aesthetics work together cohesively.
-- Each element should enhance and complement the others to create a unified player experience.
+If the individual elements work but feel wrong together, examine interactions. A powerful attack can still feel weak if enemies barely react.
 
 ### 8.10 Feedback Loop:
 
-- Involves creating a continuous feedback loop between game elements and player experience.
-- Designers should be responsive to player feedback and adjust mechanics and dynamics accordingly.
+The team observes play, adjusts rules and checks experience again. This is a development feedback process, not necessarily a reinforcing or balancing loop within the game.
 
 ### 8.11 Player Empowerment:
 
-- Emphasizes empowering players by providing meaningful choices and agency within the game.
-- Mechanics and dynamics should contribute to a sense of control and impact on the game world.
+Make consequences understandable. The player should know enough to make a meaningful decision without needing to know every hidden rule.
 
 ### 8.12 Adaptability to Player Styles:
 
-- Holistic Perspective encourages flexibility in design to accommodate different player styles and preferences.
-- Recognizes that a one-size-fits-all approach may not be suitable for diverse player demographics.
-
-In summary, the Holistic Perspective in the #MDA framework advocates for a comprehensive and player-centered approach to game design. It underscores the interconnectedness of game elements, the importance of player experience, and the need for adaptability and responsiveness throughout the design process.
-
+Different approaches can give players room to express preferences. Keep the game's constraints meaningful and test whether alternatives actually work.
 
 ## 9. Application Across Genres:
 
-"Application Across Genres" refers to the versatility and applicability of the #MDA framework to various types of games and genres. Here's a summary of how the #MDA framework can be applied across different genres:
+Use the same three questions across genres, but give the answers room to differ.
 
 ### 9.1 Universal Framework:
 
-- The #MDA framework is designed as a universal tool applicable to a broad range of game genres.
-- It provides a common language and conceptual model that transcends specific game types.
+MDA can be applied to many forms of play. It provides vocabulary for analysis, not a proof that one design method solves every genre problem.
 
 ### 9.2 Genre-Agnostic Mechanics:
 
-- #MDA recognizes that certain game mechanics can be adapted and applied across diverse genres.
-- Core mechanics, such as navigation, resource management, or combat, may have universal appeal and utility.
+Movement, combat and resource allocation appear across genres but can serve different purposes. A limited stamina meter in a racing game and a combat game need not create the same behavior.
 
 ### 9.3 Dynamic Dynamics:
 
-- While specific dynamics may vary between genres, the #MDA framework acknowledges that the underlying principles of dynamic interactions are present in all games.
-- Dynamics can be tailored to suit the thematic and experiential goals of different genres.
+Identify the behavior characteristic of the experience. In [[Strategy]], anticipating another player's plans may matter more than rapid input. In [[Action]], timing and positioning often carry more weight.
 
 ### 9.4 Aesthetic Variation:
 
-- Aesthetics, the desired player experience and emotional tone, can vary widely across genres.
-- #MDA allows for the customization of aesthetics to align with the unique themes and narrative elements of different game genres.
+A game can emphasize discovery, sensation or fellowship without belonging to one genre. Choose the experience based on the design intent and observe the result.
 
 ### 9.5 Narrative Flexibility:
 
-- The framework accommodates the diverse narrative structures found in different genres.
-- Whether a game is narrative-driven, open-world, competitive, or cooperative, the #MDA framework can adapt to capture the intended player experience.
+MDA can help analyze scripted narratives, open-world encounters and competitive or co-op stories. Use more specific narrative methods to design branching structure when needed.
 
 ### 9.6 Player Engagement Strategies:
 
-- #MDA acknowledges that player engagement strategies may differ based on the genre's characteristics.
-- For example, a horror game may rely on tension-building dynamics, while a strategy game may focus on complex decision-making.
+In [[Horror]], a limited resource might encourage cautious play and tension. In a strategy game, limited resources might encourage planning. The same mechanic can serve different aesthetics.
 
 ### 9.7 Innovation and Hybrid Genres:
 
-- #MDA supports innovation by allowing designers to blend mechanics, dynamics, and aesthetics from different genres.
-- Hybrid genres can emerge, incorporating elements from multiple categories to create unique and engaging gaming experiences.
+Hybrid games combine systems that may compete for attention or reinforce each other. Use [[The Hybridization Collision Matrix]] to investigate the specific interactions.
 
 ### 9.8 Adaptability to Trends:
 
-- The framework remains adaptable to industry trends and emerging gameplay styles.
-- As gaming evolves, the #MDA framework can be used to analyze and design games that align with current player preferences.
+New conventions and devices may change which mechanics players recognize. Keep examining the actual game rather than assuming that a familiar genre label stays fixed.
 
 ### 9.9 Player-Centric Approach:
 
-- Regardless of the genre, the #MDA framework maintains a strong focus on the player experience.
-- Mechanics, dynamics, and aesthetics should collectively contribute to a compelling and enjoyable experience for players.
+Define intended player experiences for each audience and scenario. Genre can suggest expectations, but verify them.
 
 ### 9.10 Educational and Serious Games:
 
-- #MDA is not limited to entertainment-focused genres and can be applied to educational or serious games.
-- The framework provides a structured approach to designing games that serve different purposes beyond entertainment.
+An educational game can be analyzed using MDA, but enjoyment and learning transfer are separate outcomes. Test the learning goal directly. See [[Educational - Informative]].
 
 ### 9.11 Guiding Development Decisions:
 
-- #MDA's flexibility serves as a guide for developers when making crucial decisions during the game design process.
-- It helps maintain a balance between elements, ensuring a cohesive and engaging experience, regardless of the genre.
-
-In summary, the #MDA framework's application across genres underscores its versatility as a design tool. It accommodates the unique aspects of each genre while providing a common foundation for analyzing and creating games that resonate with players across diverse preferences and playstyles.
-
+When deciding between two implementations, compare the behaviors and experiences each could support, along with engineering cost and the evidence you can collect.
 
 ## Implementing #MDA:
 
-Following the #MDA (Mechanics, Dynamics, Aesthetics) framework involves a systematic approach to game design. Below is an actionable plan or list of actions that designers can take to apply the #MDA framework effectively:
+Use the following checklist as a Crafting Play production aid. The original paper does not prescribe this checklist. Select the items relevant to the current design question.
 
 ### Understand the Basics:
-- [ ] Familiarize yourself with the core concepts of Mechanics, Dynamics, and Aesthetics within the #MDA framework.
-- [ ] Ensure the design team has a shared understanding of these elements.
-### Define Core Mechanics:
-- [ ] Identify the fundamental mechanics of the game—basic actions or interactions that players can perform.
-- [ ] Focus on actions that contribute directly to the player experience.
-### Map Dynamics:
-- [ ] Determine how the chosen mechanics interact and create dynamic relationships.
-- [ ] Consider the cause-and-effect relationships that emerge during gameplay.
-### Align Dynamics with Aesthetics:
-- [ ] Connect the dynamics to the desired player experience and emotional responses (aesthetics).
-- [ ] Ensure that the dynamics reinforce the intended aesthetic goals.
-### Player-Centric Analysis:
-- [ ] Analyze the game from a player-centric perspective. How will players perceive and interact with the mechanics and dynamics?
-- [ ] Consider potential player experiences at this stage.
-### Iterative Development:
-- [ ] Embrace an iterative development process. Test and refine mechanics and dynamics based on player feedback.
-- [ ] Make adjustments to better align with the desired aesthetics.
-### Balance and Harmony:
-- [ ] Strive for a balance between mechanics, dynamics, and aesthetics. No single element should overpower the others.
-- [ ] Aim for a harmonious blend that enhances the overall player experience.
-### Playtesting:
-- [ ] Conduct thorough playtesting sessions with the target audience.
-- [ ] Gather feedback on how players engage with the mechanics and dynamics and whether it aligns with the intended aesthetics.
-### Aesthetic Validation:
-- [ ] Validate that the player's emotional experiences align with the intended aesthetic goals.
-- [ ] Adjust mechanics and dynamics if the desired aesthetics are not being achieved.
-### Adapt to Player Feedback:
-- [ ] Be open to adapting the mechanics and dynamics based on player feedback and changing player preferences.
-- [ ] Iteratively refine the game throughout the development process.
-### Document Learnings:
-- [ ] Maintain documentation on how mechanics, dynamics, and aesthetics evolve during development.
-- [ ] Use this documentation for retrospective analysis and as a resource for future projects.
-### Consider Expanding the Model:
-- [ ] Explore elements beyond the core #MDA framework, such as cultural considerations, narrative depth, and ethical implications.
-- [ ] Consider how these factors may influence mechanics, dynamics, and aesthetics.
-### Genre-Specific Tailoring:
-- [ ] If applicable, tailor the #MDA framework to suit the specific requirements of the game's genre.
-- [ ] Acknowledge and embrace the unique aspects of different genres.
-### Holistic Perspective:
-- [ ] Maintain a holistic perspective throughout the design process.
-- [ ] Continuously assess how mechanics, dynamics, and aesthetics collectively contribute to the overall player experience.
-### Address Industry Trends:
-- [ ] Stay informed about industry trends and player preferences.
-- [ ] Consider how emerging trends may influence the design and alignment of mechanics, dynamics, and aesthetics.
-### Encourage Creativity:
-- [ ] Encourage creativity and innovation within the design team.
-- [ ] Use the #MDA framework as a foundation while allowing for unique and inventive solutions.
-### Educational and Serious Games Considerations:
-- [ ] If designing educational or serious games, apply the #MDA framework with a focus on achieving specific learning or impactful goals.
-- [ ] Ensure that mechanics, dynamics, and aesthetics align with the educational or serious objectives.
-### User Experience (UX) Principles:
-- [ ] Integrate principles of user experience (UX) design into the #MDA framework.
-- [ ] Consider factors such as usability, accessibility, and overall satisfaction from a user-centered perspective.
-### Continuous Improvement:
-- [ ] Embrace a mindset of continuous improvement.
-- [ ] Even after the game's release, gather post-launch feedback and consider updates to enhance the overall player experience.
-### Reflect on Expanding the Model:
-- [ ] Periodically reflect on the broader context, considering cultural, ethical, and societal implications.
-- [ ] Be open to expanding the model to incorporate additional insights.
-### Holistic Quality Assurance:
-- [ ] Implement a holistic quality assurance process that assesses mechanics, dynamics, and aesthetics collectively.
-- [ ] Ensure that each element contributes to a high-quality and engaging player experience.
-### Community Engagement:
-- [ ] Foster community engagement and listen to player communities.
-- [ ] Understand how the game is received and adapt future developments based on community feedback.
-### Mentorship and Knowledge Sharing:
-- [ ] Foster mentorship and knowledge sharing within the design team.
-- [ ] Encourage the exchange of insights and experiences related to applying the #MDA framework.
-### Documentation for Future Teams:
-- [ ] Create comprehensive documentation that captures the application of the #MDA framework.
-- [ ] Provide insights for future design teams working on similar projects.
-### Long-Term Vision:
-- [ ] Maintain a long-term vision for the game, considering how mechanics, dynamics, and aesthetics can contribute to sustained player engagement.
-- [ ] Plan for post-launch content and updates that align with the evolving player experience.
-### Ethical Design Principles:
-- [ ] Integrate ethical design principles into the #MDA framework.
-- [ ] Consider the potential impact of mechanics, dynamics, and aesthetics on player well-being and societal values.
-### Technological Integration:
-- [ ] Explore how technological advancements can enhance the implementation of mechanics, dynamics, and aesthetics.
-- [ ] Leverage new technologies to create innovative and immersive gaming experiences.
-### Interdisciplinary Collaboration:
-- [ ] Foster interdisciplinary collaboration, seeking insights from psychology, sociology, anthropology, and other relevant fields.
-- [ ] Embrace diverse perspectives to enhance the richness of the design process.
-### Sustainable Development Practices:
-- [ ] Consider sustainable development practices that prioritize environmental and ethical considerations.
-- [ ] Explore how mechanics, dynamics, and aesthetics can align with sustainability goals.
-### Player-Centric Metrics:
-- [ ] Develop and use player-centric metrics to measure the success of mechanics, dynamics, and aesthetics.
-- [ ] Monitor player engagement, satisfaction, and emotional responses as key indicators.
-### Inclusivity and Diversity:
-- [ ] Prioritize inclusivity and diversity in the design of mechanics, dynamics, and aesthetics.
-- [ ] Ensure that the game resonates with a diverse player base and reflects a range of perspectives.
-### Adapting to Market Dynamics:
-- [ ] Stay adaptable to market dynamics and shifts in player preferences.
-- [ ] Be prepared to iterate on mechanics, dynamics, and aesthetics to remain relevant in the gaming industry.
-### Celebrate Successes:
-- [ ] Celebrate successes and achievements in aligning mechanics, dynamics, and aesthetics to create a compelling player experience.
-- [ ] Recognize the contributions of the design team and the positive impact on players.
 
-**In summary**, implementing the #MDA framework involves a systematic and iterative approach to game design. By understanding the basics, aligning mechanics, dynamics, and aesthetics, and continuously adapting to player feedback, designers can create engaging and meaningful gaming experiences. The framework's flexibility allows for application across genres, encouraging creativity, and fostering a holistic perspective on game development.
+- [ ] Make sure the team can distinguish the three perspectives.
+
+### Define Core Mechanics:
+
+- [ ] List the rules and interactions that shape the intended play.
+
+### Map Dynamics:
+
+- [ ] Describe the behavior each rule and combination can produce.
+
+### Align Dynamics with Aesthetics:
+
+- [ ] Connect expected behavior to the desired experience and identify possible mismatches.
+
+### Player-Centric Analysis:
+
+- [ ] Work backward from what players perceive and do.
+
+### Iterative Development:
+
+- [ ] Choose one hypothesis, change the relevant variables, and test again.
+
+### Balance and Harmony:
+
+- [ ] Check the experience against design goals rather than assuming the three layers need equal weight.
+
+### Playtesting:
+
+- [ ] Observe representative players using the system.
+
+### Aesthetic Validation:
+
+- [ ] Compare reported experience with the intended experience and behavior.
+
+### Adapt to Player Feedback:
+
+- [ ] Investigate feedback, prioritize changes and test the results.
+
+### Document Learnings:
+
+- [ ] Record the build, changes, evidence and unresolved questions.
+
+### Consider Expanding the Model:
+
+- [ ] Use additional tools where MDA does not cover the problem.
+
+### Genre-Specific Tailoring:
+
+- [ ] Adapt examples and goals to the genre and audience without treating genre conventions as laws.
+
+### Connecting the Perspectives:
+
+- [ ] Check how rules, behavior, experience and broader production constraints interact.
+
+### Address Industry Trends:
+
+- [ ] Use evidence of current audience expectations instead of blindly following trends.
+
+### Encourage Creativity:
+
+- [ ] Test alternatives and retain useful unexpected behavior.
+
+### Educational and Serious Games Considerations:
+
+- [ ] Measure learning or other serious-game objectives separately from entertainment.
+
+### User Experience (UX) Principles:
+
+- [ ] Check readability, input access, usability and alternative cues with relevant specialists.
+
+### Continuous Improvement:
+
+- [ ] Choose post-release changes based on evidence and the team's ability to support them.
+
+### Reflect on Expanding the Model:
+
+- [ ] Review cultural context, ethical risks and unintended effects.
+
+### Quality Assurance Across the Game:
+
+- [ ] Coordinate with QA on reproducible functional tests and with playtesters on experience questions.
+
+### Community Engagement:
+
+- [ ] Collect community observations and communicate what changed.
+
+### Mentorship and Knowledge Sharing:
+
+- [ ] Give junior designers a worked example and let them explain the reasoning.
+
+### Documentation for Future Teams:
+
+- [ ] Keep decision records that future teams can understand.
+
+### Long-Term Vision:
+
+- [ ] Choose whether long-term play, replay or a satisfying ending serves the project.
+
+### Ethical Design Principles:
+
+- [ ] Evaluate incentives, player well-being, privacy and likely harms.
+
+### Technological Integration:
+
+- [ ] Prototype the technical option against the desired behavior with engineering.
+
+### Interdisciplinary Collaboration:
+
+- [ ] Consult relevant specialists and research for specific questions.
+
+### Sustainable Development Practices:
+
+- [ ] Consider production and environmental costs where relevant rather than calling them MDA components.
+
+### Player-Centric Metrics:
+
+- [ ] Choose observable indicators, define their limits and pair them with player reports.
+
+### Inclusivity and Diversity:
+
+- [ ] Test barriers and assumptions with players of different backgrounds, skills and needs.
+
+### Adapting to Market Dynamics:
+
+- [ ] Re-evaluate audience expectations and constraints when the project context changes.
+
+### Celebrate Successes:
+
+- [ ] Recognize successful tested outcomes and share what the team learned.
+
+## Worked example: a stamina-based dodge
+
+Imagine a prototype where players can dodge twice before recovering stamina. They keep dodging before an enemy even starts an attack, then have nothing left when the actual strike comes.
+
+| Perspective | Observation | Candidate change |
+|---|---|---|
+| Mechanics | Dodges cost stamina. The enemy starts attacks after a delay. | Test the stamina cost, recovery rate or warning duration separately. |
+| Dynamics | Players spend their dodges early and get hit during recovery. | Observe whether a clearer windup changes when they dodge. |
+| Aesthetics | Players report that damage feels arbitrary rather than tense. | Ask them to explain why they were hit after the next test. |
+
+Don't assume the stamina meter is the problem. If players cannot read the enemy, making dodge cheaper might hide the issue rather than fix it. The [[Clarity Model]] and [[DORK Model]] offer related ways to examine player expectations and feedback. Record the question and the results in the [[Design Health Check Workbook]].
+
+## References
+
+- Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.
+
+The application sections, checklist and hypothetical examples are Crafting Play interpretations.

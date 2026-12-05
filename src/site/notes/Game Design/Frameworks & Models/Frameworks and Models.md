@@ -90,29 +90,29 @@ In conclusion, adopting a game design framework involves a holistic and iterativ
 
 Here is a list of Frameworks and Models explored in "Mippi's Handbook to Crafting Play":
 
-- [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] - Suits games focusing on player psychology, mapping basic emotions and instincts directly to mechanical loops to engineer intentional emotional engagement.
+- [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] - Roberto Dillon's approach to analyzing possible emotional and motivational responses to game mechanics.
 	
-- [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] - Excels at structuring game design from raw atomic actions and rules up to high-level psychological experiences.
+- [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] - Dillon's Actions, Gameplay and Experience framework traces player verbs through rules, resulting activities and goals to possible experiences.
 	
-- [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] - Excels at optimizing game UX by eliminating cognitive friction and ensuring transparent player communication.
+- [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] - Adapts Clarity Design System thinking to games through shared design metrics, consistent interaction patterns, readable rules, intentional information access and production governance.
 	
-- [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] - Suits games prioritizing design, dynamics, and user experience, fostering immersive, engaging gameplay experiences.
+- [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] - Walk, Görlich and Barrett distinguish the design a team creates, behavior during play and the player's experience over time.
 	
-- [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] - A versatile hybrid approach for crafting player-centric experiences across diverse video game genres and platforms.
+- [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] - Mippi's original Crafting Play model for deliberate design, integrated systems, reliability and timing.
 	
-- [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] - Suited for story-rich games, emphasizing emotional connection, player agency, and immersive gameplay experiences.
+- [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] - David E. Freeman's techniques for emotional depth and role identification, with Crafting Play's applied emotional design guidance.
 	
-- [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] - Suits educational games, fostering learning through interactive experiences, aligning with pedagogical principles.
+- [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] - Gaming Educational Balanced, a published rubric for assessing gameplay, educational content and their balance.
 	
 - [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] - Excels in crafting games, emphasizing mechanics, dynamics, and aesthetics for engaging player experiences.
 	
-- [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] - Extends MDA, prioritizing narrative depth, player immersion, and diverse emotional experiences in game design.
+- [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] - Junior and Silva redefine MDA's mechanics, dynamics and aesthetics, with named categories for describing design decisions and behaviors.
 	
-- [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] - Excels in games emphasizing emotional narratives, adaptive gameplay, and player-centric experiences.
+- [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] - Thomas Grip separates the game simulation, its story and presentation, and the player's mental model.
 	
-- [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] - Suits live-service and progression systems requiring strategic balancing of behavioral core drives and long-term retention loops.
+- [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] - Examines eight proposed motivational drives, incentives and the experience across different phases of play. Useful for analyzing both ongoing and finite games.
 	
-- [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] - Suits games aiming for deep intrinsic motivation by evaluating and fulfilling core psychological needs like autonomy, competence, and relatedness.
+- [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] - Examines perceived autonomy, competence and relatedness in play through Self-Determination Theory. Useful for diagnosing player motivation and need satisfaction.
 	
 - [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] - Excels at holistic creative direction and system balancing across the four interdependent pillars of mechanics, story, aesthetics, and technology.
 

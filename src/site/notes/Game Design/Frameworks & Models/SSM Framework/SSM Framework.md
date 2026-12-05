@@ -2,353 +2,266 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/ssm-framework/ssm-framework/","dg-note-properties":{}}
 ---
 
-The #SSM (System, Story, and Mental Model) Framework offers a comprehensive lens through which to understand the intricate workings of video games. By dissecting the gaming experience into three distinct spaces, this framework illuminates the dynamic interplay between fundamental mechanics, narrative elements, and the player's evolving mental interpretation. In essence, the #SSM Framework serves as a foundational guide, providing game designers and enthusiasts with a structured approach to analyze, discuss, and optimize the intricate balance between gameplay mechanics and storytelling within the gaming ecosystem.
+> **Status: Under Review.** This page explains Thomas Grip's published #SSM framework and applies it to design diagnosis, narrative and adaptive gameplay.
 
+A player walks up to a door, sees a handle, presses interact, and nothing happens. Is the door locked? Is it decorative? Did the input fail? The game knows exactly what happened. The player doesn't.
 
-## 1. **System:**
+Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article *The SSM Framework of Game Design*. It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
 
-### 1.1 Mechanics:
+| Space | What belongs here | Door example |
+|---|---|---|
+| System | Abstract simulation, mechanics and resulting behavior | The door has a locked state and an interaction rule. |
+| Story | The way the game presents and contextualizes the simulation | The door has a handle, keyhole, lock sound and worn paint. |
+| Mental Model | The player's understanding and expectations | The player believes the door can be opened with a key. |
 
-- #### Definition:
-  - Mechanics are the foundational elements situated in the System space of the #SSM framework. They represent the explicit rules and functionalities that establish the fundamental operations and behaviors of the game.
-  - Mechanics outline the specific actions and interactions available to players and game elements, defining the basic building blocks of the gaming experience.
+Story in SSM means more than plot. It includes what players see and hear, and the context those signals create. And a mental model isn't necessarily correct. Players may supply explanations the designers never intended.
 
-- #### Examples: 
-   - In the context of a platformer game, mechanics can encompass rules governing character movement (e.g., jumping, running) and interactions with the environment (e.g., collecting items, defeating enemies).
-   - The mechanics set the boundaries and possibilities within the game world, dictating how players can navigate and engage with the challenges presented.
+## 1. System
 
-- #### Function:
-   - Mechanics serve as the core framework upon which the entire game is constructed. They provide the structural foundation for how players and in-game entities operate.
-   - The function of mechanics is to establish the rules of the game, defining the constraints and possibilities that shape player experiences. Mechanics essentially lay the groundwork for the systemic interactions within the game.
+### 1.1 Mechanics
 
-### 1.2 Dynamics:
+In the System space, mechanics describe functional operations and rules without requiring any particular fiction or presentation. A platformer might have a rule that jumping sets vertical velocity, landing resets jump availability, and touching a pickup increases a counter.
 
-- #### Definition:
-  - Dynamics, located in the System space, emerge as a result of interactions and relationships among the mechanics. They represent the evolving patterns, behaviors, and scenarios that unfold during gameplay.
-  - While mechanics define the individual rules, dynamics encapsulate the overarching, dynamic nature of the gameplay experience.
+These rules establish what can happen, under what conditions, and what changes as a result. A pickup might be a coin, a gem or medicine in the finished game. From a purely systemic standpoint, those objects could use the same operation.
 
-- #### Illustration:
-  - Consider a strategy game where mechanics involved resource gathering and unit deployment. The dynamic aspect comes into play as players engage with these mechanics, leading to emergent strategic decisions, battles, and the overall flow of the game. 
-  - Dynamics capture the evolving narrative of the game, shaped by the player's choices and interconnectedness of various mechanics. 
+Don't confuse an input with the mechanic. The player presses a button. The movement system accepts or rejects a jump request based on state. That's where you start when inspecting a control problem.
 
-- #### Significance:
-  - Dynamics add a layer of complexity and variety to the gaming experience. They represent the dynamic, ever-changing aspects of gameplay that arise from the interplay of mechanics.
-  - The significance of dynamics lies in their ability to create emergent properties, making each playthrough unique. This layer of complexity contribute to the overall engagement and replay value of the game. 
-
-Understanding the relationship between mechanics and dynamics is fundamental for game designers. It enables them to not only design individual rules but also anticipate and shape the holistic experience that players will encounter. This dynamic interplay is a key factor in creating games that are immersive, engaging, and capable of offering diverse and rich player experiences.
-
-## 2. Story:
+### 1.2 Dynamics
 
-### 2.1 **Mis-en-scéne:**
-
-- #### **Definition:**
-  - The lower layer of the Story space, Mis-en-scéne encompasses everything the player perceives through their senses. It includes visual elements, sounds, and other sensory components that contribute to the overall ambiance and aesthetics of the game.
-  - Mis-en-scéne serves as the sensory backdrop that provides context, atmosphere, and a visual representation of the game world.
+Dynamics are what happens when the system's rules interact over time. In that platformer, players may discover that they can bounce off enemies to cross wider gaps, or use moving platforms to avoid a dangerous enemy.
 
-- #### **Role:**
-  - This layer plays a crucial role in enhancing the player's understanding of the game environment. Visuals, audio cues, and other sensory inputs from Mis-en-scéne work collectively to create a cohesive and immersive player experience.
-  - Elements within Mis-en-scéne set the stage for the unfolding narrative, influencing how players perceive and interact with the game world.
+The mechanic provides a possibility. The behavior arises when that possibility meets an encounter, a player decision or another rule. Designers can encourage desired dynamics through constraints and level layouts, but they don't control every combination. [[RMDA Framework]] provides another vocabulary for identifying and working with these interactions.
 
-- #### **Examples:**
-   - In a horror game, the dim lighting, eerie sound effects, and foreboding visual elements contribute to the Mis-en-scéne, creating a tense and suspenseful atmosphere.
-   - In an adventure game set in a fantastical realm, the vibrant colors, whimsical landscapes, and enchanting musical score form the Mis-en-scéne, shaping the player's perception of the fictional world.
+## 2. Story
 
-### 2.2 **Drama:**
+### 2.1 Mise-en-scène
 
-- #### **Definition:**
-   - The upper layer of the Story space, Drama is generated by the Mis-en-scéne. It encompasses the narrative elements, character motivations, and events that unfold throughout the game.
-   - Drama adds depth, meaning, and a sense of progression to the player's experience, creating a cohesive and engaging storyline.
+Grip borrows a term from filmmaking for the lower layer of Story space. Mise-en-scène, as used in SSM, covers the presentation the player can perceive, including geometry, lighting, character appearance, animations, text and sound.
 
-- #### **Role:**
-  - Drama provides the storytelling framework within the game. It includes characters' backstories, their relationships, and the overarching narrative that guides the player's journey.
-  - This layer influences the player's emotional engagement, prompting reactions to in-game events, character developments, and plot twists.
+A fire hazard in a platformer could be represented as glowing coals, a jet of flame, or an abstract red tile. The simulation may use the same collision rule. The presentation changes what the player expects. Glowing coals suggest heat, while a red tile may only make sense after a tutorial establishes the convention.
 
-- #### **Examples:**
-  - In a role-playing game (RPG), the Drama layer might involve the personal quests of characters, the overarching conflict between factions, and the unfolding of a grand narrative.
-  - In a narrative-driven adventure game, Drama could include character dialogues, plot revelations, and the consequences of the player's choices, all contributing to the overall storytelling experience.
+This isn't just about making the game look good. When a platform looks solid, players expect to stand on it. When an enemy sounds close, they may plan around an approaching threat. [[Creating and Maintaining Consistent Visual Language]] covers the design of repeatable visual cues.
 
-Understanding the interplay between Mis-en-scéne and Drama in the Story space is essential for game designers. It allows them to craft compelling narratives, create immersive worlds, and evoke emotional responses from players as they progress through the game. The synergy between these layers enriches the player's experience and contributes to the overall success of the game's storytelling.
+### 2.2 Drama
 
-## 3. Mental Model:
+Drama is the meaning and relationships that arise from presentation and context. A character walking away is an animation. A friend refusing to help after an argument carries a different meaning. The player may use that relationship to decide what to do next.
 
-### 3.1 **Affordances:**
+Story space can be relatively thin, as in an abstract puzzle game, or extensive, as in a narrative adventure. Neither is inherently better. For an action-oriented game, a clear goal and believable reactions may be enough. For a narrative-driven game, players may need to understand a character's motives and the stakes behind a choice.
 
-- #### **Definition:**
-  - Affordances, at the basic level of the Mental Model space, refer to the functionality that players attribute to perceived objects within the game world. It involves the player's understanding of what actions are possible and permissible within the given context.
-  - Players recognize and interpret objects based on their perceived affordances, shaping their expectations of how these objects can be interacted with.
-  
-- #### **Role:**
-  - Affordances provide a foundation for player interaction by conveying the potential actions associated with objects. For example, recognizing that a button can be pressed, a ladder can be climbed, or a weapon can be wielded.
-  - This level of the Mental Model helps players navigate the game world, make informed decisions, and engage with the mechanics and dynamics established in the System space.
- 
- - #### **Examples:**
-   - In a puzzle-solving game, players may perceive a lever and attribute to it the affordance of being pulled or pushed, anticipating its impact on the game environment.
-   - In a first-person shooter, recognizing a weapon on the ground and understanding the affordance of picking it up for combat contributes to the player's strategic decisions.
+## 3. Mental Model
 
-### 3.2 **Schemas:**
+### 3.1 Affordances
 
-- #### **Definition:**
-  - Schemas, building upon affordances, represent the player's expectations of how different situations within the game should unfold. It involves predicting outcomes based on their understanding of the game's mechanics, dynamics, and narrative elements.
-  - Schemas guide the player's decision-making process by providing a framework for anticipating consequences and understanding the relationships between different elements in the game.
-  
- - #### **Role:**
-   - Schemas contribute to the player's strategic thinking and planning. Players form mental models of how the game world operates, including cause-and-effect relationships and the potential outcomes of their actions.
-   - This level of the Mental Model influences players' responses to challenges, their exploration of the game world, and their ability to adapt to evolving scenarios.
+Grip uses affordances to refer to possibilities the player attributes to an object. In broader design and perception literature, an affordance is an action possibility relative to the actor, while a perceived affordance is what someone believes they can do. A signifier is a cue that suggests an interaction.
 
- - #### **Examples:**
-   - In a real-time strategy (RTS) game, a player may develop a schema for resource management, anticipating that gathering more resources will lead to the ability to build stronger units.
-   - In a narrative-driven game, a player might form a schema regarding character relationships, predicting how certain choices will influence the unfolding of the storyline.
+| Situation | Actual possibility | What the player may infer |
+|---|---|---|
+| Door with a handle | Can open it if unlocked | Pulling the handle should open it |
+| Similar-looking decorative door | Cannot interact | The door should behave like the earlier door |
+| Crate that breaks when hit | Can destroy it | Perhaps other wooden objects will break too |
 
-Understanding the interplay between Affordances and Schemas in the Mental Model space is essential for game designers. It allows them to create intuitive and engaging gameplay experiences, where players can navigate, strategize, and make decisions based on their evolving understanding of the game world. The Mental Model space reflects the player's cognitive engagement with the game, contributing to their sense of agency and immersion.
+The player can't inspect a collision component or event graph. They build expectations from what they can observe. If the decorative door uses exactly the same visual language as a functional one, it may create a plausible but wrong expectation. [[Consistent World Logic - Nurturing Player Engagement]] connects this issue to dependable rules.
 
-## 4. Interaction of Spaces:
+### 3.2 Schemas
 
-### 4.1 **System Space:**
-
-- #### **Processing Player Inputs:**
-  - The game's System space is where the fundamental mechanics and dynamics reside. It processes player inputs, such as button presses or mouse clicks, generating abstract data based on the rules and functionalities embedded in the game.
- 
- - #### **Generating Abstract Data:**
-   - The System space translates player inputs into abstract data, representing actions, events, and changes within the game environment. This abstract data lacks the context and sensory aspects present in the player's experience.
- 
- - #### **Sending Data to Story Space:**
-   - The abstract data generated in the System space is then sent to the Story space, initiating the process of contextualization and visualization.
-   
-### 4.2 **Story Space:**
-
-- #### **Adding Context in Story Space:**
-  - In the Story space, the received abstract data is enriched with context, narrative elements, and aesthetics. This layer includes Mis-en-scéne, shaping visuals, sounds, and other sensory elements that provide a meaningful and immersive experience to the player.
-  
-- #### **Producing Visuals, Sounds, and Animations:**
-  - The Mis-en-scéne and Drama layers of the Story space collaborate to produce visuals, sounds, animations, and other sensory stimuli that contribute to the player's perception of the game world.
- 
-- #### **Sending Data to Sensory Organs:**
-  - The crafted visuals and sounds are sent to the player's sensory organs, primarily the eyes and ears, forming the bridge between the abstract game mechanics and the player's perception.
-  
-### 4.3 **Mental Model Space:**
- 
- - #### **Data Processing in the Brain:**
-   - The sensory organs transmit the received data to the player's brain, entering the Mental Model space. This is where the player's personal experience of the game takes shape, influenced by their unique interpretation and cognitive processing.
- 
-- #### **Formation of Affordances and Schemas:**
-   - Within the Mental Model space, the player attributes functionality (Affordances) to perceived objects and develops expectations of how different situations should unfold (Schemas). These mental constructs are based on the player's understanding of game mechanics, dynamics, and narrative elements.
- 
- - #### **Continuous Updating of Mental Model:**
-   - As the player interacts with the game, their Mental Model is continuously updated based on new experiences and information. This dynamic updating influences the player's decision-making, strategic planning, and overall engagement with the game.
+A schema is an organized pattern of knowledge about a situation. A player who recognizes a boss winding up an attack may expect danger, a dodge window and a recovery opportunity. They don't need to consciously reconstruct the whole rule set every time.
 
-### 4.4 **Dynamic Loop of Interaction:**
+Schemas can come from real-world knowledge, earlier games and earlier encounters in the current game. This is a major reason two players may interpret the same cue differently. An experienced RPG player might recognize a colored ring as a dangerous area while someone new to the genre sees it as decoration.
 
-- #### **Continuous Interaction:**
-   - The described loop of interaction continues as the player engages with the game. Player actions in the System space lead to sensory experiences in the Story space, shaping the evolving Mental Model. This, in turn, influences the player's subsequent decisions and actions.
+A player can also invent an explanation that doesn't exist in either the System or Story space. Grip explicitly allows for this. For example, a player might believe a creature is stalking them because items they've left behind keep disappearing, even though the system simply despawns old objects.
 
-- #### **Creating a Dynamic Experience:**  
-  - The iterative nature of this loop creates a dynamic and evolving gaming experience. Each cycle contributes to the player's immersion, understanding, and agency within the game world.
+## 4. Interaction of Spaces
 
-Understanding this intricate interaction between the System, Story, and Mental Model spaces provides game designers with insights into how players perceive and engage with their creations. It emphasizes the importance of coherence and alignment across these spaces to deliver a compelling and immersive gaming experience.
+### 4.1 System Space
 
-## 5. Application to Game Loop:
+The simulation accepts input, evaluates rules and generates state changes. Think of an explosion. The implementation detects a hit on a vulnerable object, reduces its health and changes its state to destroyed once the relevant threshold is reached.
 
-### 5.1 **User Input and System Space:**
+The system produces information the presentation can use. It doesn't have to simulate every real-world detail. A damage event, position and direction may be enough for the relevant effect.
 
-- #### **Initiation of Game Loop:**
-   - The game loop begins when the player provides input, such as pressing a button or moving a controller. This input triggers actions within the System space, which is the foundational layer of the game's functionality.
+### 4.2 Story Space
 
-- #### **Processing User Input:**
-   - In the System space, the provided input is processed, and abstract data is generated based on the underlying game mechanics and dynamics. These abstract data represent the actions and events resulting from the player's input.
+Presentation gives that abstract event context. The object looks like a fuel barrel, flames spread, a sound plays, debris scatters and nearby characters react. Those signals communicate what happened.
 
-### 5.2 **Abstract Data and Story Space:**
+Some outputs are more informative than others. A loud explosion establishes something happened, but it may not tell the player whether they caused it or how far its damage extends. Use [[Clarity Model]] to inspect the timing, priority and readability of those signals.
 
-- #### **Contextualization in Story Space:**
-   - The abstract data from the System space are sent to the Story space, where they undergo contextualization. This involves adding narrative elements, visual details, sounds, and other sensory components to give meaning and context to the raw data.
- 
- - #### **Presentation to Sensory Organs:**
-   - The Story-generated content, enriched with context and aesthetics, is presented to the player's sensory organs. This presentation includes visuals, sounds, and other sensory stimuli that contribute to the player's immersive experience of the game world.
- 
-### 5.3 **Player's Mental Model:**
+### 4.3 Mental Model Space
 
-- #### **Formation and Updating:**
-   - The sensory information received by the player's sensory organs enters the player's brain, contributing to the formation and continuous updating of the player's Mental Model. This mental representation includes the player's understanding of game mechanics, the unfolding narrative, and the overall game environment.
+The player perceives some of the signals, connects them to prior knowledge and forms an explanation. They may learn that shooting barrels causes explosions. They may also infer that any metal container is explosive, even when the simulation only supports a particular barrel type.
 
- - #### **Affordances and Schemas:**
-   - Within the Mental Model space, the player attributes functionality (Affordances) to perceived objects and develops expectations of how different situations should unfold (Schemas). These mental constructs guide the player's understanding of the game and influence their decision-making.
- 
-### 5.4 **Decision-Making and Input:**
+A designer can't directly set someone's mental model. Inspect what they're looking at, what they do next, what they predict, and how they describe their understanding.
 
-- #### **Using the Mental Model:**
-  - The player utilizes their Mental Model to make decisions and plan their actions within the game. This decision-making process is informed by the player's interpretation of the game's mechanics, dynamics, and narrative elements.
- 
- - #### **Triggering Further Input:**
-   - The decisions made by the player lead to further input, restarting the game loop. This continuous cycle of input, processing, contextualization, perception, Mental Model formation, decision-making, and new input forms the dynamic nature of the game loop.
+### 4.4 Dynamic Loop of Interaction
 
-### 5.5 Significance of the Loop:
+The player's interpretation influences the next action. That action changes the simulation and produces further evidence. The three spaces interact throughout play, rather than forming a one-way pipeline that ends once the game displays a result.
 
-- #### **Dynamic and Continuous Experience:**
-   - The described loop creates a dynamic and continuous gaming experience. Each iteration contributes to the player's immersion, understanding, and agency within the game world.
- 
-- #### **Player Agency and Engagement:**
-   - The loop emphasizes the player's agency, as their decisions and actions directly influence subsequent iterations. This active engagement with the game loop enhances the player's sense of control and involvement.
+## 5. Application to Game Loop
 
-- #### **Adaptability and Evolution:**
-   - The iterative nature of the loop allows for adaptability and evolution. As the player's Mental Model evolves, so does their approach to the game, ensuring a diverse and evolving experience.
+Grip illustrates the loop using a player shooting an explosive barrel. The following trace turns that idea into a debugging exercise.
 
-Understanding how the #SSM framework applies to the game loop provides game designers with insights into player interaction, perception, and decision-making, guiding the creation of engaging and immersive gaming experiences.
+| Step | Space | Event |
+|---|---|---|
+| 1 | Player and input | Player aims at a barrel and fires. |
+| 2 | System | Projectile intersects the barrel and damage changes its state. |
+| 3 | Story | Explosion effects and a sound communicate the event. |
+| 4 | Mental Model | Player identifies a connection between the shot and explosion. |
+| 5 | Mental Model | Player predicts that other similar barrels will explode. |
+| 6 | Player and input | Player attempts to use a second barrel against enemies. |
 
-## 6. Example of Mental Model Shift:
+### 5.1 User Input and System Space
 
-### 6.1 **Initial State in Story Space:**
+Check whether the input request arrived, whether the current state allows the requested action and whether the correct object was hit. An input event by itself doesn't guarantee an attack occurred.
 
-- #### **Character Introduction:**
-   - In the Story space, a rabbit character is introduced as a cute companion with emotional depth. The Mis-en-scéne layer provides visuals, sounds, and narrative elements that evoke an emotional response from the player. The Drama layer contributes to the character's motivations and interactions within the game world.
-### 6.2 **Discovery in System Space:**
- 
-- #### **Tactical Benefits in System Space:**
-   - As players engage with the game in the System space, they discover that the rabbit character has specific tactical benefits. For example, it may act as a shield against enemy attacks or provide advantages in certain gameplay situations. These benefits are derived from the underlying game mechanics and dynamics.
+### 5.2 Abstract Data and Story Space
 
-### 6.3 **Shift in Mental Model:**
+Verify that the presentation represents the actual event. An explosion effect without a corresponding damage event may be intentional scenery or a bug. If it's scenery, consider how the player will distinguish it from an interactive threat.
 
-- #### **From Narrative to Strategic Perception:**
-   - The player's Mental Model undergoes a shift. Initially perceived as a narrative character with emotional depth, the rabbit is now predominantly seen as a game object with strategic advantages. The player's understanding transitions from an emotional connection to a strategic assessment based on the rabbit's in-game functionality.
+### 5.3 Player's Mental Model
 
-### 6.4 #SSM Framework Analysis:
+Ask players to predict the behavior of another barrel before they shoot. Their answer reveals more than a question like "Did you understand the mechanic?" An incorrect prediction can still make sense given what the game has taught them.
 
-- #### **Identifying Discrepancies:**
-   - The #SSM framework helps analyze this shift in the player's Mental Model. It identifies the potential discrepancies between the initial narrative presentation in Story space and the emerging strategic perception in System space.
+### 5.4 Decision-Making and Input
 
-- #### **Addressing Cohesiveness:**
-   - Game designers, using the insights from the #SSM framework, can address these discrepancies to ensure a cohesive player experience. This may involve refining the narrative elements to align with the strategic role of the rabbit, providing contextual information, or balancing gameplay mechanics to maintain both emotional and strategic engagement.
+A useful mental model lets a player plan. Someone who expects barrels to explode might lure enemies near one and take a single well-timed shot. Grip develops planning as an important design concept in his follow-up article *Planning: The Core Reason Why Gameplay Feels Good* (2017).
 
-### 6.5 Significance of the Example:
+### 5.5 Significance of the Loop
 
-- #### **Narrative vs. Gameplay Balance:**
-   - The example highlights the delicate balance between narrative elements presented in Story space and the emergent gameplay experiences in System space. Game designers must consider how the player's Mental Model evolves and ensure harmony between the narrative intentions and strategic perceptions.
+The loop gives us a way to trace agency and engagement. If the player can form a reasonable plan and act on it, the resulting feedback helps them refine their understanding. Different players can reach different plans from the same set of possibilities. New rules and surprises may require them to revise their expectations.
 
-- #### **Player Adaptation:**
-   - The player's ability to adapt their Mental Model demonstrates the dynamic nature of player cognition. Designers can leverage this adaptability to create layered and nuanced gaming experiences that resonate emotionally while offering strategic depth.
+[[AGE framework]] helps trace the action, gameplay activity and experience. SSM focuses the investigation on the relationship between behavior, context and interpretation.
 
-- #### **Framework for Analysis:**
-   - The #SSM framework serves as a valuable tool for analyzing and understanding these shifts. It provides a structured approach to examining how elements from different spaces interact and influence the player's perception.
+## 6. Example of Mental Model Shift
 
+Grip's original rabbit companion example is particularly useful for narrative-heavy games.
 
-## 7. Emotional Impact in Story Space:
+### 6.1 Initial State in Story Space
 
-### 7.1 **Emotional Design Elements:**
+The rabbit is presented as a small, appealing companion that follows the player. It has an expressive appearance and sounds that are intended to encourage care. The designer hopes the player will protect it.
 
-- #### **Visuals and Audio:**
+### 6.2 Discovery in System Space
 
-- ##### **Crafting Aesthetic Atmosphere:**
-  - In the Mis-en-scéne layer, designers meticulously design the visual and auditory elements to create a specific emotional atmosphere. This involves choosing color palettes, designing character appearances, and selecting or composing music that aligns with the intended emotional tone.
- 
- - ##### **Character Designs and Environments:**
-   - Visual elements, such as character designs and environmental aesthetics, play a pivotal role in conveying emotions. Characters with expressive features or environments with immersive details contribute to the player's emotional connection with the game world.
-
-- #### **Narrative Depth:**
-
- - ##### **Character Motivations:**
-   - Drama, the upper layer of Story space, introduces character motivations that drive the narrative forward. Understanding why characters act the way they do fosters empathy and emotional connection. Motivations add layers to character personalities and contribute to the overall storytelling.
- 
- - ##### **Plot Twists and Meaningful Events:**
-   - Well-crafted stories incorporate unexpected plot twists and meaningful events that resonate emotionally. These elements create impactful moments, eliciting a range of emotions from players. The narrative depth enhances player engagement and investment in the unfolding story.
-
-### 7.2 **Player Immersion:**
-
-- #### **Creating Immersive Experiences:**
-
-- ##### **Compelling Characters and Dialogues:**
-   - Immersion in Story space involves presenting players with compelling characters whose actions and dialogues draw players into the narrative. Well-scripted dialogues contribute to character development and enhance the overall storytelling experience.
- 
- - ##### **Immersive Environments:**
-   - Designers focus on creating environments that immerse players in the game world. Immersive settings, whether fantastical or realistic, contribute to a sense of presence. Environmental storytelling, where details convey narrative elements, enhances the player's connection to the game world.
- 
-- #### **Impact on Mental Model:**
-
- - ##### **Influence on Affordances and Schemas:**
-   - The emotional impact in Story space extends to the player's Mental Model. Affordances, the basic functionalities attributed to perceived objects, are influenced by the emotional context. For example, a door may not just be a functional object but could evoke emotions based on the story.
- 
-- ##### **Emotional Layer in Decision-Making:**
-  - The emotional layer adds depth to how players perceive and interact with the game. Emotions experienced through the narrative influence decision-making within the game. Players may approach challenges or choices with an emotional lens, impacting their overall experience and the evolution of their Mental Model.
-
-Understanding and effectively utilizing emotional design elements in Story space contribute to a more immersive and emotionally resonant player experience within the #SSM framework.
-
-## 8. Adaptive Gameplay in System Space:
-
-### 8.1 **Dynamic Mechanics:**
-
-- #### **Responsive Game Mechanics:**
-
-- ##### **User-Driven Adaptability:**
-   - In System space, dynamic mechanics are designed to respond to user inputs and choices. These mechanics adapt based on player actions, allowing users to influence the game environment. Whether it's character movements, combat strategies, or puzzle-solving, the adaptability of mechanics enhances player agency.
- 
- - ##### **Adjusting to User Inputs:**
-   - The game dynamically adjusts its rules and functionalities to create evolving scenarios. For example, if a player chooses a stealthy approach in a game, the mechanics may adapt by modifying enemy behavior, patrol routes, or environmental elements. This responsiveness ensures that the game experience aligns with the player's decisions.
-
-- #### **Emergent Gameplay:**
-
- - ##### **Unpredictable Scenarios:**
-   - Dynamics, arising from the interplay of mechanics, lead to emergent gameplay. Unpredictable and evolving scenarios emerge as a result of dynamic interactions between game elements. The combination of mechanics results in outcomes that may not have been explicitly designed, adding a layer of unpredictability and replayability to the gaming experience.
-
-### 8.2 **Player-Centric Experience:**
-
-- #### **Personalized Challenges:**
-
- - ##### **Adaptation to Player Proficiency:**
-   - Adaptive gameplay in System space considers the player's skill level, preferences, and choices. Mechanics adjust to provide challenges that align with the player's proficiency, ensuring an optimal level of difficulty. This player-centric approach contributes to a more enjoyable and tailored gaming experience.
- 
- - ##### **Dynamic Difficulty Scaling:**
-   - The game may dynamically scale difficulty based on the player's performance. If a player consistently excels, the mechanics could introduce more complex challenges. Conversely, struggling players may face adjusted mechanics to provide a smoother experience, creating a balanced and personalized difficulty curve.
-  
-- #### **Feedback Loop with Mental Model:**
-
- - ##### **Continuous Player Adaptation:**
-   - The adaptive nature of System space creates a feedback loop with the player's Mental Model. As players encounter new challenges and adapt their strategies, their Mental Model evolves. This continuous feedback loop enhances the player's sense of mastery, engagement, and immersion in the game world.
- 
- - ##### **Influence on Decision-Making:**
-   - Players, through the evolving Mental Model, may develop new strategies and approaches to overcome challenges. The adaptability of gameplay mechanics influences decision-making, as players learn, strategize, and refine their tactics based on the dynamic nature of the game.
-
-Understanding and implementing adaptive gameplay in System space enriches the player experience, fostering engagement, personalization, and a sense of mastery within the #SSM framework.
-
-## Implementing #SSM:
-
-Implementing the #SSM (System, Story, Mental Model) framework for game design involves a thoughtful integration of mechanics, narrative elements, and player experiences. Here's an actionable list to guide the application of the #SSM framework:
-
-### **Understand Core Mechanics:**
-   - [ ] Define the fundamental mechanics residing in the System space.
-   - [ ] Outline explicit rules governing player actions, interactions, and behaviors.
-   - [ ] Ensure clarity on how these mechanics contribute to the overall gameplay dynamics.
-### **Design Dynamic Mechanics:**
-   - [ ] Develop mechanics that respond to player inputs and adapt based on user choices.
-   - [ ] Implement systems that create emergent gameplay, allowing for varied and unpredictable scenarios.
-   - [ ] Strive for a balance between structure and adaptability within the game mechanics.
-### **Craft Emotional Story Elements:**
-   - [ ] Focus on the Mis-en-scéne layer in Story space to create visually and auditorily appealing elements.
-   - [ ] Develop character designs, environments, and atmospheric details to evoke specific emotions.
-   - [ ] Weave narrative depth into the Drama layer, incorporating character motivations and meaningful events.
-### **Ensure Player Immersion:**
-   - [ ] Create immersive experiences by designing compelling characters, dialogues, and environments.
-   - [ ] Strive for consistency in the visual and auditory elements to enhance the player's sense of presence.
-   - [ ] Align the narrative elements with the overall aesthetic to maintain immersion in Story space.
-### **Consider Emotional Impact:**
-   - [ ] Recognize the impact of emotional design elements on the player's Mental Model.
-   - [ ] Understand that aesthetics and narrative depth influence how players perceive and interact with the game.
-   - [ ] Ensure a cohesive emotional experience that aligns with the intended player journey.
-### **Implement Adaptive Gameplay:**
-   - [ ] Design gameplay mechanics that dynamically adapt to player proficiency and choices.
-   - [ ] Incorporate personalized challenges based on the player's skill level and preferences.
-   - [ ] Create a feedback loop between System space and the player's evolving Mental Model.
-### **Test and Iterate:**
-   - [ ] Conduct playtesting sessions to gather feedback on the player's experience.
-   - [ ] Iterate on mechanics, narrative elements, and adaptive features based on player responses.
-   - [ ] Continuously refine the game design to align with the evolving #SSM framework principles.
-### **Document and Communicate:**
-   - [ ] Maintain clear documentation of the defined mechanics, dynamics, and narrative elements.
-   - [ ] Communicate the #SSM framework principles to the development team to ensure a unified approach.
-   - [ ] Use visual aids or diagrams to illustrate the interactions between System, Story, and Mental Model spaces.
-### **Encourage Player Agency:**
-   - [ ] Design mechanics that allow players to have a meaningful impact on the game world.
-   - [ ] Provide choices and consequences that influence the unfolding narrative and gameplay dynamics.
-   - [ ] Empower players to shape their own experiences within the defined #SSM framework.
-### **Iterative Development:**
-- [ ] Embrace an iterative development process, allowing for continuous refinement.
-- [ ] Solicit feedback from both players and the development team throughout different stages of the game design.
-- [ ] Be open to adapting and evolving the #SSM framework based on insights gained during the development process.
-
-By following these actionable steps, game designers can effectively implement the #SSM framework, creating engaging, emotionally resonant, and dynamically adaptive gaming experiences.
+The companion's collision volume blocks enemy attacks. A player realizes they can position themselves behind it and loot safely while it absorbs incoming attacks.
+
+### 6.3 Shift in Mental Model
+
+The player may start treating the rabbit as equipment rather than a companion. The presentation hasn't necessarily changed. The player's understanding of the system has.
+
+This doesn't mean a player can't care about the character while also considering its tactical value. The design problem arises when the newly discovered behavior undermines the relationship the game is trying to establish.
+
+### 6.4 #SSM Framework Analysis
+
+| Possible change | Space affected | Trade-off |
+|---|---|---|
+| Let hostile projectiles pass through the companion | System | Prevents shielding, but may conflict with expectations about physical objects |
+| Make blocked attacks put the companion at meaningful risk | System and Story | Aligns shielding with responsibility, but can create escort frustration |
+| Have the companion flee dangerous positions | System and Story | Supports self-preservation, but adds AI and testing work |
+| Establish a story in which the companion is a willing protector | Story | Makes tactical use fit the fiction, if that serves the intended relationship |
+
+Pick the change that serves the experience. If the game is about manipulating tactical pieces, the discovery could be desirable. If it's about caring for a vulnerable animal, the same behavior could undermine the game's premise.
+
+### 6.5 Significance of the Example
+
+This shows why changing dialogue or adding a cinematic isn't always the answer to a narrative problem. If the reward structure contradicts the story, the player learns from the reward structure. Work with narrative, animation and engineering to test the relationship together.
+
+## 7. Emotional Impact in Story Space
+
+### 7.1 Emotional Design Elements
+
+Visual and audio direction, character design, environments, motives, dialogue and story events help establish the context in which players act. A ruined shelter, a character's reaction and a quiet soundtrack may change the meaning of the same interaction.
+
+Plot twists can deliberately disrupt an existing schema. A companion betraying the player may turn familiar behavior into a warning sign. The reveal should follow from the established fiction or invite a reasonable reinterpretation, rather than simply making the game inconsistent.
+
+### 7.2 Player Immersion
+
+Compelling characters and believable environments can help players imagine a world beyond the simulation. That doesn't mean every object needs a full simulation. A convincing suggestion of life can sometimes be more useful than a costly feature nobody notices.
+
+Emotions can influence the player's choices and mental model. A fearful player might interpret a distant sound as a threat and avoid an objectively safe corridor. Another player might investigate it. [[Emotioneering Model]] and [[6-11 Framework]] offer other approaches to considering emotional intent without claiming a guaranteed response.
+
+## 8. Adaptive Gameplay in System Space
+
+The following sections are Crafting Play applications of SSM, not additional spaces in Grip's framework.
+
+### 8.1 Dynamic Mechanics
+
+Responsive mechanics acknowledge player actions and produce consistent consequences. A torch can set cloth alight, which causes an enemy to leave cover, which opens a route. The player didn't necessarily anticipate that exact combination, but they should be able to understand enough of it to learn from it.
+
+When adjusting mechanics in response to the player, decide what should remain consistent. A dynamic enemy can change tactics without its weapon suddenly breaking an established range rule. Unpredictable situations can be interesting when the player retains the means to reason about them.
+
+### 8.2 Player-Centric Experience
+
+Adaptive difficulty and personalized challenges may help players with different skill levels. They can also undermine a mental model if the game silently alters a rule the player has spent time learning.
+
+Consider reducing the number of enemies in an optional practice encounter rather than silently widening the enemy's attack range in a competitive match. Give players appropriate visibility and control when changes affect their decisions. Clear feedback lets them distinguish learning from changes made by the system.
+
+## Implementing #SSM
+
+Use SSM when a feature technically works but players aren't experiencing it as intended.
+
+### Understand Core Mechanics
+
+- [ ] Identify the operations and state in the System space.
+- [ ] Document the rules that govern player actions and consequences.
+- [ ] Describe the relevant dynamics and how they emerge from those operations.
+
+### Design Dynamic Mechanics
+
+- [ ] Verify that actions produce the intended state changes.
+- [ ] Test combinations of mechanics that might generate unexpected behavior.
+- [ ] Decide which behaviors should remain predictable and where variation serves the design.
+
+### Craft Emotional Story Elements
+
+- [ ] Define the relevant mise-en-scène, including visual and audio information.
+- [ ] Identify how characters, spaces and atmosphere support the experience hypothesis.
+- [ ] Establish the relationships, motives and events that give those actions meaning.
+
+### Ensure Player Immersion
+
+- [ ] Check whether characters, dialogue and environments support a believable interpretation.
+- [ ] Identify presentation inconsistencies likely to undermine that interpretation.
+- [ ] Review whether story context and aesthetic choices support the same experience.
+
+### Consider Emotional Impact
+
+- [ ] Ask how the emotional context affects player expectations.
+- [ ] Observe whether presentation and narrative influence the decisions players make.
+- [ ] Compare reported responses with the intended experience without assuming everyone reacts alike.
+
+### Implement Adaptive Gameplay
+
+- [ ] Decide whether responsive or adaptive behavior serves the design.
+- [ ] Where appropriate, offer personalized practice and challenge without undermining learned rules.
+- [ ] Verify that changes are communicated sufficiently for players to revise their mental model.
+
+### Test and Iterate
+
+- [ ] Observe play and ask players to predict outcomes before showing the actual rule.
+- [ ] Identify whether a mismatch arises from simulation, presentation, prior knowledge or their interaction.
+- [ ] Change the smallest relevant variable and retest.
+
+### Document and Communicate
+
+- [ ] Record the core mechanics, dynamics, presentation and design intent.
+- [ ] Agree on the three-space vocabulary with the relevant disciplines.
+- [ ] Use a table or diagram to show how information and interpretation influence the next action.
+
+### Encourage Player Agency
+
+- [ ] Verify that players can make meaningful plans based on available information.
+- [ ] Check that choices produce consequences appropriate to the intended gameplay and narrative.
+- [ ] Preserve useful discoveries and different approaches that support the experience.
+
+### Iterative Development
+
+- [ ] Revisit the mental model when new mechanics or presentation changes are introduced.
+- [ ] Gather feedback from players and the relevant developers at useful milestones.
+- [ ] Refine the team's application of SSM as evidence accumulates, without misattributing those changes to Grip.
+
+Example: if three players think a locked door is decorative, test its visual and audio response to attempted interaction before changing the entire level layout. If the system never receives the request, solve that problem with engineering first.
+
+## Further Reading
+
+- Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.
+- Grip, Thomas (2017). *Mental Models*. Frictional Games developer blog.
+- Grip, Thomas (2017). *Planning: The Core Reason Why Gameplay Feels Good*. Frictional Games developer blog.
+- Norman, Don (2013). *The Design of Everyday Things*, revised and expanded edition.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.

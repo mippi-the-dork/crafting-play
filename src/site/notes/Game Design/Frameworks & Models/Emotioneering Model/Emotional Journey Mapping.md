@@ -2,45 +2,86 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotional-journey-mapping/","dg-note-properties":{}}
 ---
 
-Emotional Journey Mapping is a crucial aspect of game design that involves plotting the emotional highs and lows throughout a game's narrative. It provides a structured approach to creating a dynamic and engaging player experience by strategically orchestrating emotions at different points in the game. This process is integral to the Emotioneering model, ensuring that players undergo a compelling emotional arc.
+> **Status: Under Review.** This is Crafting Play's working method for planning and evaluating emotional experiences in games, informed by emotional design research. It isn't a formal set of Freeman's original Emotioneering techniques.
 
-## Why Emotional Journey Mapping Matters
+A journey map gives the team a way to see how a player's experience might change through a sequence of play. It describes the moments we want to create, what the player is doing and why a particular feeling might arise.
 
-Players are not passive observers; they are active participants seeking a meaningful and immersive experience. Emotional Journey Mapping recognizes this by acknowledging that emotions play a pivotal role in shaping player engagement. When players feel a range of emotions, from anticipation to joy, sadness to triumph, it creates a more memorable and resonant gaming experience.
+This is different from writing a story outline. A story outline might say that the player's companion disappears halfway through a chapter. A journey map asks what the player knew about the companion before that happened, what the player was doing when they disappeared, what they can do next, and whether the situation has the intended effect.
 
-## Components of Emotional Journey Mapping
+It works for narrative, combat, puzzles and systems. Start with a small part of the game, like a single encounter or the first ten minutes of play, before trying to map the whole experience.
 
-### Identifying Key Emotions
+## Planning the journey
 
-- The first step in Emotional Journey Mapping is identifying the core emotions you want players to feel during different phases of the game. For instance, in a horror game, the emotions may include fear, suspense, and relief. In an adventure game, excitement, curiosity, and triumph might be key emotions.
+Begin with the [[Defining Emotional Objectives in Game Design\|emotional objectives]]. Decide what matters about the experience, rather than picking an emotion because it sounds interesting. A horror game might aim for dread, fear and relief, while an adventure game might emphasize curiosity, discovery and pride.
 
-**Example:** In the game #The_Last_of_Us, Emotional Journey Mapping involves crafting moments of fear during intense encounters with infected creatures, followed by relief and connection during quiet and emotional storytelling segments.
+Think about these separately:
 
-### Pacing Emotional Peaks and Valleys
+- **Emotional quality:** What feeling are we targeting? For example, fear, relief or curiosity.
+- **Intensity:** How strong do we want that feeling to be? An informal low-to-high scale can help the design discussion, but doesn't quantify actual emotion.
+- **Duration:** How long does the situation need to last for the intended experience to arise?
+- **Context:** What does the player know, want and care about before the moment happens?
+- **Agency:** What can the player do about it?
 
-- Consider how the emotional tone should evolve from the beginning to the end. Emotional peaks and valleys create a rhythm in the player's experience, preventing emotional fatigue or monotony.
+A high-intensity experience isn't necessarily unpleasant, and a quiet one isn't necessarily positive. An intense victory and an intense defeat have very different meanings. Don't use one vertical line on a chart to represent every property of an emotional experience. If you draw a curve, label what it represents and whether it's a design target or collected evidence.
 
-**Example:** In #Red_Dead_Redemption_2, Emotional Journey Mapping is evident in the gradual progression from the excitement of heists to the somber moments of loss and reflection, creating a balanced emotional cadence.
+See [[Primary and Secondary Emotions]] for the limitations of treating emotion labels as fixed categories.
 
-### Player-Driven Emotional Trajectories
+## A worked example: returning from an expedition
 
-- Recognize points where player choices will influence emotional trajectories. This adds depth and personalization to the emotional experience, making players feel more connected to the narrative.
+Suppose you're building a survival adventure. The player and a companion explore a maintenance station, restore power and try to escape. Here's a possible journey map for the first prototype.
 
-**Example:** In the game #Life_is_Strange, Emotional Journey Mapping is player-driven, with choices impacting relationships, creating a unique emotional journey for each player.
+| Moment | Player action and context | Intended experience | Design requirement | Risk to investigate |
+| --- | --- | --- | --- | --- |
+| Arrival | Enters with a companion and sees a powerless station. | Curiosity, mild unease. | Establish the destination and give the player a reason to explore. | Aimless wandering because the goal isn't clear. |
+| Investigation | Follows a damaged power cable into an unfamiliar room. | Dread building. | Indicate evidence of danger without revealing everything. | Player mistakes the warning for an irrelevant ambient sound. |
+| First threat | Hears the creature, decides whether to hide or run. | Fear and urgency. | Communicate useful choices and make responses reliable. | Frustration from an unreadable or unavoidable threat. |
+| Temporary safety | Restores power and reaches a secure room. | Relief, increased confidence. | Give the player a readable change of state and time to regroup. | Player still believes the creature can reach them. |
+| Separation | Realizes the companion isn't with them. | Concern and uncertainty. | Establish the relationship before separation and provide clues. | The player doesn't notice the absence or sees it as a bug. |
+| Reunion or escape | Chooses whether to search, then acts on the decision. | Attachment, regret or satisfaction depending on the outcome. | Make the consequences understandable and account for alternatives. | The choice feels forced or its result feels arbitrary. |
 
-### Emotional Transitions
+This is a target map. It says what we want to happen, not what will happen. It gives level design, narrative, gameplay, audio and art requirements they can actually work with.
 
-- Plan for smooth transitions between different emotional states to avoid jarring shifts that may disrupt the player's immersion. Seamless transitions enhance the flow of the narrative.
+## Player-driven journeys
 
-**Example:** In #Journey, Emotional Journey Mapping ensures a seamless transition from the loneliness of the vast desert to the joyous connection with other players, creating a cohesive emotional experience.
+A single line through a story won't cover every possible playthrough. Players can take a different route, skip a conversation, retry an encounter or spend twenty minutes exploring something you thought would take two.
 
-## Best Practices for Emotional Journey Mapping
+Start with the likely route, then map alternatives that could change the experience in meaningful ways. In the expedition example, consider these scenarios:
 
-- Consider the player's emotional journey from their perspective, ensuring it aligns with their preferences and expectations.
-- Include a variety of emotions to create a rich and nuanced experience, allowing players to engage with the game on a deeper level.
-- Ensure that the chosen emotions align with the overall theme and genre of the game, maintaining thematic consistency.
-- Align emotional beats with key narrative moments, enhancing the impact of the story on the player.
-- Regularly revisit and refine emotional objectives based on playtesting feedback, adapting the emotional journey as needed.
+| Alternate experience | What needs attention |
+| --- | --- |
+| The player finds the threat early. | Can the game support fear before the intended setup is complete? |
+| The player avoids the creature entirely. | Does restoring power still feel meaningful? |
+| The player repeatedly fails the encounter. | Are they gaining skill, becoming frustrated or simply losing interest? |
+| The player leaves the station and returns later. | Can they recall why the companion matters and what the current situation is? |
 
+Map repeatable emotional patterns as well as major narrative beats. A good combat encounter may repeatedly offer anticipation, pressure, an opportunity to act and a moment of resolution. The exact timing and result are determined partly by the player.
 
-Emotional Journey Mapping is an art that involves strategic planning and a deep understanding of player psychology. When executed effectively, it elevates a game from a mere interactive experience to an emotionally resonant journey that players will remember long after they put down the controller. By incorporating Emotional Journey Mapping into the game design process, developers can create immersive and impactful gaming experiences that leave a lasting impression on players.
+See [[Narrative Branching]] for authored alternatives, and [[Emotional Pacing - Crafting Dynamic Player Experiences]] for controlling the conditions and rhythm around those alternatives.
+
+## Examples from games
+
+These are useful interpretations of observable design, not claims about the studios' internal journey maps or universal player reactions.
+
+| Game | What to study |
+| --- | --- |
+| #The_Last_of_Us | How dangerous encounters and quieter character moments change what the player has to attend to. |
+| #Red_Dead_Redemption_2 | How the excitement of action can contrast with quieter activities, changing relationships and loss. |
+| #Life_is_Strange | How the player's choices, knowledge and relationships can affect the meaning of later events. |
+| #Journey | How isolation, travel, changes in environment and encounters with other players create different opportunities for connection. |
+
+Transitions don't always need to be gradual. A sudden surprise or uncomfortable contrast can serve the experience. The question is whether the change makes sense in the context of play.
+
+## Testing and maintaining the map
+
+Create a separate observed map after playtesting. Don't edit the target map to make it look as though the intended experience happened.
+
+Record the situations the player encountered, skipped or repeated. Ask them to describe how particular moments felt and why. They might describe the temporary safe room as frustrating because they didn't know how to progress. If the team only records the fact that the player reached it, it could miss the problem.
+
+Compare the reported experience with the planned experience. A different emotion can still be desirable if it serves the game. Investigate the cause of unwanted differences before changing the content.
+
+Keep the map manageable. Update it when the encounter changes, assign responsibilities to the relevant disciplines and verify major transitions as part of the next playtest. See [[Defining Success Metrics]] for how to track the evidence.
+
+## Further reading
+
+- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.

@@ -2,159 +2,168 @@
 {"dg-publish":true,"permalink":"/game-design/theory/zero-sum-and-non-zero-sum-games/","dg-note-properties":{}}
 ---
 
-Zero-sum and non-zero-sum games represent two fundamental paradigms that shape the nature of gameplay and player interaction. Zero-sum games are characterized by their strictly competitive nature, where the triumph of one player is inherently tied to the loss of another, creating a perfectly balanced equation of wins and losses. This format fosters a highly competitive environment, where strategic success is measured by the ability to outmaneuver and surpass opponents. 
+> **Status: Under Review.** This page introduces the formal distinction between zero-sum and non-zero-sum payoff models and applies it to game design.
 
-On the other hand, non-zero-sum games offer a more fluid and cooperative dynamic, where the outcomes are not strictly tied to the opposing interests of the players. These games allow for scenarios where all players can benefit simultaneously or where the distribution of wins and losses varies among participants. The richness of non-zero-sum games lies in their ability to foster collaborative strategies, complex alliances, and a broader range of possible outcomes, making them appealing to players who enjoy nuanced, cooperative gameplay and problem-solving. Understanding these two core concepts is essential for game designers, as it enables them to craft experiences that cater to different player motivations, from the thrill of direct competition to the satisfaction of collaborative achievement.
+Two players fight for the last health pickup. One gets it and the other doesn't. Is that a zero-sum game? Maybe. It depends on what we're measuring, and which players and outcomes are part of the model.
+
+Game theory studies decisions where the outcome depends on more than one decision-maker. A payoff is a number representing how much a player values an outcome under the assumptions of the model. Payoffs aren't necessarily the same as score, currency, damage or real-world enjoyment.
+
+In a zero-sum model, the total of all players' payoffs is zero for every possible outcome. In a constant-sum model the total is always the same number. We can convert a constant-sum model to a zero-sum one by subtracting fixed amounts that add up to the total. If the total varies across possible outcomes, it's non-zero-sum. The sign of the total can be positive or negative.
+
+This distinction is different from whether the game allows cooperation, or whether the players happen to cooperate. See [[Cooperative vs. Non-Cooperative Games]] for that separate distinction.
 
 ### Definition and Examples
 
-Zero-sum games are a foundational concept in game theory, characterized by the principle of direct competition and a fixed sum of gains and losses. In these games, the success of one player or team is inextricably linked to the loss of another. This creates an environment where every action taken by a player has a direct and opposite effect on their opponents.
+Here's a simple hypothetical two-player contest for a resource. Each cell lists the payoff to Player A, followed by Player B.
+
+| A vs. B | B claims left | B claims right |
+|---|---|---|
+| A claims left | (+1, -1) | (0, 0) |
+| A claims right | (0, 0) | (-1, +1) |
+
+Every total is zero. The unequal outcomes in the two contested locations could represent different advantages in this invented model. The players' interests are exactly opposed under these payoffs. That doesn't mean each input or point exchange must be equal and opposite.
+
+A match that pays one point for a win, zero for a loss and half a point each for a draw has a constant total of one point. Subtract half a point from each payoff to represent the same preferences as zero-sum.
 
 #### Detailed Examples and Application:
 
-- **Traditional Fighting Games**: In classic fighting games, two players face off in a battle where every point scored by one player signifies a point lost by the other. The game ends when one player achieves victory, typically at the complete loss of the other player. Titles like "Street Fighter" or "Mortal Kombat" exemplify this, where the win/loss record is a direct zero-sum situation.
+| Example | What can be modeled as zero-sum | What that leaves out |
+|---|---|---|
+| Street Fighter or Mortal Kombat | A two-player match using win/loss payoff | Damage, enjoyment, character learning and separate reward systems |
+| Chess or Checkers | Win +1, draw 0, loss -1 | Clock use, ratings and learning |
+| Risk | A single winner's fixed prize distributed among players, with a constant total | Alliances, diplomacy and individual preferences |
+| Basketball, soccer or tennis | A two-team win/loss payoff with a defined draw rule | Actual game scores do not necessarily sum to a constant |
+| Trading simulation | A closed transfer of a fixed quantity between the modeled participants | New value, costs and other economic changes |
+| Poker | Net chip transfers between players with no fees or outside contributions | Rake, tournament structures and other rewards |
 
-- **Chess and Board Games**: Chess is a quintessential zero-sum game. Each move has a direct impact on the opponent's position, with the ultimate goal of checkmating the opponent, leading to a win for one player and a loss for the other. Similarly, many classic board games like "Checkers" or "Risk" operate under zero-sum principles, where the rise of one player comes at the direct expense of others.
-
-- **Competitive Sports**: Many sports, such as basketball, soccer, or tennis, are real-world examples of zero-sum games. In these sports, the scoring system is designed so that every point scored by one team is a point that the other team has failed to prevent, making the total sum of points a zero-sum.
-
-- **Stock Market Trading (Simulations)**: In certain types of stock market trading simulations, the gain of one investor is often mirrored by the loss of another, especially in short-term, speculative trading games. These simulations can be zero-sum when the total value remains constant, and gains and losses are purely redistributive.
-
-- **Poker and Gambling Games**: In poker, the total amount of money available is fixed (the sum of all players' bets). Each player's gain or loss of money occurs at the direct expense of other players. The competitive nature of these games is driven by the zero-sum dynamic where the total pot is constant, and players vie for portions of that pot.
+Choose the payoff measure before classifying the interaction. Real stock markets are not generally zero-sum, and a poker hand with a fee paid to an outside party changes the total for the players.
 
 ### Design Strategies
 
-Designing compelling zero-sum games involves creating a finely tuned balance where competition is fair and every player feels they have a genuine chance to succeed based on their skill and strategy. Here are some specific strategies for achieving this:
+A zero-sum payoff structure tells us about incentives, not fairness. A match can be zero-sum and wildly unbalanced.
 
 #### Balancing Competition
 
-- **Character Balancing**: In games with multiple characters or classes, such as fighting games or competitive shooters, it's crucial to ensure that each character is neither too powerful nor too weak compared to others. This involves meticulous adjustment of abilities, strengths, and weaknesses to ensure each character offers a unique yet balanced playstyle.
-- **Fair Resource Allocation**: In strategy games or board games, the allocation of resources (like units, money, or power-ups) must be balanced so that no player or team has an unfair advantage from the start. This can involve symmetric starting positions or randomized resource distribution that ensures equitable access for all players.
-- **Transparent Rule-Setting**: Clarity and fairness in rules are essential. Players must understand the game's mechanics and how their actions affect their chances of winning. This involves creating clear, easy-to-understand rules that don't favor any particular strategy or player inherently.
+- **Character balance:** Compare matchups across skill levels, maps and team compositions. Equal abilities aren't necessary if different strengths have meaningful costs and counterplay.
+- **Resource allocation:** Decide whether starting positions or resource distributions create asymmetric opportunities. Test the intended asymmetry rather than assuming identical quantities are required.
+- **Rule clarity:** Show enough information for players to understand what can happen and how to respond. Hidden information can be an intentional rule, not automatically unfair.
 
 #### Rewarding Skill and Strategy
 
-- **Skill-Based Gameplay**: Design game mechanics in a way that rewards player skill. This might mean prioritizing manual dexterity in action games, strategic thinking in turn-based games, or quick decision-making in real-time strategy games. The key is that a player's success should be largely dependent on their mastery of these skills.
-- **Strategic Depth**: Create depth in game strategy. This involves designing game mechanics that have layers of complexity, allowing players to develop and refine their tactics over time. The more a player understands the game, the better they can strategize to win.
-- **Feedback Mechanisms for Improvement**: Implementing feedback mechanisms that help players understand how and why they won or lost can be crucial. This might include post-match statistics, replay systems, or tutorials that offer insights into effective strategies and common mistakes.
-- **Encouraging Diverse Strategies**: While maintaining balance, encourage a variety of viable strategies. This can be achieved by designing multiple paths to victory, ensuring no single tactic is overwhelmingly dominant. It keeps the game fresh and challenging as players experiment with different approaches.
+- **Skill:** Identify what the game rewards, such as aiming, timing, planning or bluffing. A win alone doesn't isolate the contribution of each skill.
+- **Strategy:** A strategy is a plan for what to do under the relevant circumstances. Look for dominant options and meaningful counterplay. [[Nash Equilibrium]] explains a formal test for unilateral deviations.
+- **Feedback:** Replays, damage breakdowns and practice tools can help players discover why a choice succeeded or failed.
+- **Variety:** Consider alternate viable approaches. Not every strategy must be equally effective against every opponent.
 
 ## Exploring Non-Zero-Sum Games
 
+A non-zero-sum game has payoffs whose total changes depending on the outcome. Players might benefit together, suffer together or have partially conflicting interests.
+
 ### **Collaborative and Complex Interactions**
-- Non-zero-sum games represent a diverse and engaging aspect of game design, where the interactions are not strictly competitive, and the outcomes are not a fixed sum. These games often foster environments where players can benefit mutually or where the success of one player does not necessarily come at the expense of another.
+
+Cooperation is possible, but not guaranteed. Some non-zero-sum interactions create a strong incentive to exploit the other player, even when both would benefit from cooperation.
 
 ### Definition and Detailed Examples
 
-- **Cooperative Board Games**: In these games, players work as a team to achieve a common goal. For example, in "Pandemic," players collaborate to fight global disease outbreaks. Each player has a unique role and set of skills, and success depends on strategic cooperation and resource sharing.
-- **Role-Playing Games (RPGs)**: Many RPGs feature non-zero-sum elements where players can benefit from helping each other, such as by forming parties to tackle difficult challenges, trading resources, or sharing information.
-- **Massively Multiplayer Online Games (MMOs)**: In MMOs, players often engage in cooperative quests or form guilds to achieve complex objectives. These games create vast, interconnected worlds where players' actions can have positive impacts on others.
-- **Real-Time Strategy (RTS) with Alliances**: In some RTS games, players can form alliances, leading to scenarios where cooperating with another player can lead to shared victories or mutual benefits, distinct from traditional win-lose outcomes.
+Consider two players who can contribute to a shared generator or keep their resources. Each successful joint contribution yields a benefit to both, but a lone contributor pays the cost while the other benefits. The numbers below are hypothetical utility values, not measured fun.
+
+| A vs. B | B contributes | B keeps resources |
+|---|---|---|
+| A contributes | (3, 3) | (0, 5) |
+| A keeps resources | (5, 0) | (1, 1) |
+
+The totals are 6, 5, 5 and 2. This is a non-zero-sum prisoner's dilemma model. Keeping resources is individually better regardless of the other player's choice, but both contributing produces a better shared outcome than both keeping. The model shows why adding a shared objective alone doesn't guarantee cooperation.
+
+Pandemic offers a shared win or loss for a cooperative board-game group. RPG parties and MMO guilds may produce rewards for several players through shared effort, trading or information. RTS alliances may make cooperation useful for a time while leaving incentives to defect. In each case define the participants and payoffs before classifying the interaction.
 
 ### Design Strategies for Non-Zero-Sum Games
 
-- #### **Encouraging Teamwork and Cooperation**
-    - **Mechanics that Reward Collaboration**: Implement game mechanics where players receive bonuses or advantages when they work together. This could include combo moves in combat, shared resource pools, or cooperative puzzles that require teamwork to solve.
-    - **Communication Tools**: Provide robust communication tools to facilitate collaboration among players. This might include in-game chat, gesture systems, or mechanics that allow players to easily share resources or information.
-    - **Shared Goals and Objectives**: Design game objectives that require players to cooperate. These could be complex tasks that are too difficult for a single player or goals that inherently require multiple roles or skill sets.
+Design rules that make working together useful, understandable and reasonably safe. Don't assume a cooperative mode lacks conflicting incentives.
 
-- #### **Multiple Pathways to Success**
-    - **Varied Objectives and Roles**: Create different roles or classes with unique abilities that complement each other. This encourages players to experiment with different combinations and strategies to achieve objectives.
-    - **Dynamic Game Environments**: Design game environments that adapt to players' actions and decisions, offering different pathways to success. This could include branching storylines, variable mission objectives, or evolving game worlds that respond to player cooperation.
-    - **Customizable Strategies and Solutions**: Allow players to approach challenges in multiple ways. Rather than having a single solution, design puzzles, missions, or objectives that can be solved through various strategies, encouraging creativity and experimentation.
+#### **Encouraging Teamwork and Cooperation**
+
+Give players complementary abilities, shared objectives and ways to communicate. Make each contribution visible. For example, a player repairing a generator should receive appropriate feedback and recognition even when another player lands the final hit. Inspect whether the reward rules accidentally favor leaving the group or withholding resources.
+
+#### **Multiple Pathways to Success**
+
+Offer meaningful roles and multiple approaches where the project supports them. Let a team solve a problem through different combinations of abilities or routes. Branching objectives and dynamic environments can broaden options, but add testing and content costs. A flexible solution space matters more than the sheer number of paths.
 
 ## Balancing Zero-Sum and Non-Zero-Sum Elements
 
+A single game can contain several payoff models at different scales. A team-vs-team match can use zero-sum win/loss utilities between teams, while cooperation within each team produces shared benefits.
+
 ### **Creating Diverse Gaming Experiences**
-- In modern video game design, a nuanced approach often involves blending elements of both zero-sum and non-zero-sum games. This hybrid model creates a multifaceted gaming experience, catering to a broader range of player preferences and keeping the gameplay dynamic and engaging.
+
+Decide which subsystem you are modeling: a round, a team objective, a resource exchange, or progress over several sessions. Changing that boundary may change the classification.
 
 ### Hybrid Approaches in Detail
 
-- #### **Mixed Gameplay Mechanics**
-    - **Competitive and Cooperative Phases**: Design games with distinct phases or levels, some focusing on direct competition (zero-sum), while others emphasize cooperative play (non-zero-sum). For instance, a game might feature competitive PvP (Player vs. Player) arenas alongside cooperative PvE (Player vs. Environment) missions where players work together against AI challenges.
-    - **Resource Management and Allocation**: Incorporate mechanics where resources gained in competitive modes can be used or shared in cooperative contexts. This could mean players competing for resources in one phase, then pooling those resources in a later phase to achieve a common goal.
-    - **Game Modes That Shift Dynamics**: Offer various game modes that emphasize different aspects of zero-sum and non-zero-sum gameplay. For example, one mode could focus on individual achievement (zero-sum), while another fosters team success (non-zero-sum).
+Consider an extraction game in which two squads compete for a single objective, then decide whether to share supplies or avoid one another. The contest for the objective may have fixed payoffs, while other interactions allow different total benefits.
 
-- #### **Dynamic Player Relationships**
-    - **Shifting Alliances and Rivalries**: Create game scenarios where players must form temporary alliances to achieve certain objectives, knowing these alliances might shift or dissolve as the game progresses. This dynamic can be particularly effective in strategy games or multiplayer online battle arenas (MOBAs), where tactical alliances can pivot to rivalries based on the evolving game state.
-    - **Mechanics That Encourage Changing Dynamics**: Implement game mechanics that incentivize players to reassess their relationships with other players. For example, a mechanic where players gain bonuses for forming alliances with different players in each game round, or where temporary truces are beneficial during certain game phases.
-    - **Narrative Elements to Support Dynamic Relationships**: Use story elements to reinforce the fluid nature of alliances and rivalries. Integrating narrative reasons for these shifts can add depth to the game’s world and make changes in player relationships feel more organic and engaging.
+#### **Mixed Gameplay Mechanics**
 
+Competitive and cooperative phases can create different incentives. PvP and PvE describe who or what players interact with, not mathematical payoff categories. A PvP match can offer variable participation rewards, and a PvE task can have fixed opposed payoffs if modeled that way. If resources carry across modes, consider whether one mode becomes an obligatory grind or creates an unfair advantage.
 
-By combining zero-sum and non-zero-sum elements, game designers can craft experiences that are rich, varied, and able to adapt to different player styles and situations. This hybrid approach offers a more comprehensive gaming experience, keeping gameplay fresh and engaging while appealing to a diverse player base.
+#### **Dynamic Player Relationships**
+
+Temporary alliances can be interesting when players understand the benefits, commitments and costs of breaking them. Test whether joining an alliance is always optimal, and what happens when a player refuses. Fiction can explain why a truce exists without changing the underlying incentives. [[Repeated Games and Strategies]] examines how future encounters affect choices.
 
 ## Game Theory and Player Psychology
 
+Game theory models incentives under stated assumptions. Player psychology concerns why real people value outcomes and how they make decisions. The two are related but not interchangeable.
+
 ### **Understanding Player Motivations**
-- The relationship between game theory and player psychology is intricate, especially when considering how different game structures—zero-sum and non-zero-sum—affect player motivations and behaviors.
+
+A player may value winning, learning, helping a friend or expressing a character. Losing a match can still be a satisfying experience. [[PENS Model]] and [[6-11 Framework]] offer other ways to discuss motivation.
 
 ### Zero-Sum and Competitive Drive
 
-In zero-sum games, where the success of one player is directly tied to the loss of another, certain psychological motivations are prominently engaged:
+A head-to-head contest may appeal to players who enjoy comparing skill, adaptation and mastery. None of those motivations follows automatically from a zero-sum payoff model.
 
-- #### **Appeal to Competitive Players**
-    - **Victory as a Measure of Skill**: Zero-sum games often attract players who see direct competition as a true test of skill. Winning in these games is a clear indicator of mastery and superiority over opponents.
-    - **Thrill of Conquest**: The clear-cut nature of winning and losing in zero-sum games provides a thrill that is appealing to highly competitive players. The satisfaction derived from a well-earned victory is a significant driving force.
-    - **Ranking and Leaderboards**: Many zero-sum games feature ranking systems or leaderboards, which further appeal to competitive players by providing tangible benchmarks of their success relative to others.
+#### **Appeal to Competitive Players**
+
+Competitive ranks, tournament results and leaderboards make relative performance visible. They can also obscure improvement, amplify frustration or encourage players to exploit ranking rules. Use multiple forms of feedback, test perception across skill groups and inspect how the system rewards behavior.
 
 ### Non-Zero-Sum and Community Building
 
-Non-zero-sum games, on the other hand, cater to a different set of psychological needs and motivations:
+Shared goals can encourage coordination and relationships. General-sum games can also produce conflict, free-riding and unequal outcomes.
 
-- #### **Fostering a Sense of Community**
-    - **Collaboration and Social Interaction**: These games often require players to work together, communicate effectively, and solve problems collectively. This fosters a sense of community and belonging, as players feel they are part of a team.
-    - **Shared Success and Group Achievement**: Unlike the individualistic triumph in zero-sum games, non-zero-sum games provide a sense of shared achievement. Completing a challenging cooperative mission or achieving a communal goal can be deeply satisfying.
-    - **Supporting Diverse Skill Sets**: Non-zero-sum games often value a variety of skills and contributions. Players who might not excel in direct combat or competition can still find meaningful ways to contribute, such as through strategy, resource management, or support roles.
-    - **Creating Persistent Online Communities**: Many non-zero-sum games, particularly MMOs, facilitate the formation of long-standing communities where social bonds and collaboration extend beyond individual gaming sessions. These communities can become a significant part of players' social lives.
+#### **Building a Sense of Community**
+
+Cooperative missions, support roles, guilds and persistent groups can give players reasons to help one another. Make contributions visible and don't require everyone to play the same role. Include communication tools, boundaries and moderation so players can participate without accepting abuse. Shared achievement is a design goal, not an automatic result of the payoff structure.
 
 ## Challenges and Opportunities in Design
 
+Start with the desired interaction, then choose a payoff structure that supports it. Do not choose one solely because it is zero-sum or non-zero-sum.
+
 ### **Striking the Right Balance**
-- In the realm of game design, one of the key challenges is to cater to a diverse player base with varying preferences and motivations. Striking the right balance between zero-sum and non-zero-sum elements presents both challenges and opportunities for designers.
+
+A competitive game need not serve every player, and a cooperative game need not avoid all conflict. Decide what experiences the game supports well.
 
 ### Designing for Diverse Audiences
 
-Meeting the needs of different players requires a nuanced understanding of what drives them in the gaming context. Here's a breakdown of how to cater to these diverse needs:
-
-- **Analyzing Player Demographics and Preferences**: Conduct thorough market research to understand the different segments of your player base. This might include surveys, focus groups, or analysis of player data to gauge preferences for competitive versus cooperative gameplay.
-- **Balanced Game Modes for Varied Interests**: Offer a range of game modes that appeal to different player types. For example, competitive players might gravitate towards ranked PvP modes (zero-sum), while more casual or cooperative-oriented players might prefer PvE content (non-zero-sum).
-- **Customizable Difficulty and Complexity**: Implement difficulty settings and complexity levels that can be adjusted by the player. This ensures that both casual and hardcore gamers can enjoy the game at their own pace and challenge level.
-- **Inclusive Game Design**: Design games with inclusivity in mind, considering factors like skill level, gaming experience, and even aspects like accessibility for players with disabilities.
+Research relevant play preferences rather than classifying people as casual or competitive based on demographics. Consider skill range, accessibility, session length and the cost of multiple modes. Adjustable difficulty can be appropriate when it doesn't undermine a shared match's rules.
 
 ### Evolving Game Dynamics
 
-Adaptive game design is key to keeping the gameplay fresh and engaging for a broad spectrum of players. Here are specific strategies to implement adaptive game design:
-
-- **Dynamic Content Updates**: Regularly introduce new content such as levels, characters, challenges, or storylines that can shift the game dynamics. This keeps the game interesting for long-term players and can attract new players.
-- **Player-Driven Narrative and World**: Create game worlds where player actions have real consequences, leading to a dynamic and ever-evolving gameplay experience. This can include narrative elements that branch based on player choices or game worlds that change based on collective player actions.
-- **Responsive Game Mechanics**: Design game mechanics that adapt to player behavior. For example, an AI system that adjusts the difficulty based on player performance or strategy games where the environment responds to player strategies.
-- **Feedback Loop Integration**: Implement a robust system for collecting and analyzing player feedback. Use this data to make informed decisions about game updates, balancing, and new features. This could involve community forums, in-game feedback tools, or regular player surveys.
-
-
-**Enhancing Game Design with Game Theory**
-
-The strategic application of game theory concepts, specifically zero-sum and non-zero-sum dynamics, can significantly enhance the depth and appeal of video game design. These concepts are not just theoretical constructs but practical tools that, when skillfully applied, can lead to the creation of richly varied and engaging gaming experiences. Let's delve into how these aspects can be meticulously integrated into game design:
+New characters, levels, world changes or adaptive opponents can alter incentives. Check for new dominant options and unintended feedback loops after updates. Monitor behavior and ask why it changed. In narrative systems, track which player choices affect state and which only express a preference.
 
 ### Integrating Zero-Sum Elements for Competitive Thrill
 
-- **Targeting Competitive Gaming Communities**: Design games with zero-sum elements to appeal specifically to competitive gaming communities, such as eSports enthusiasts. This involves creating balanced competitive environments where skill and strategy directly correlate with success.
-- **Ranked Play and Tournaments**: Implement ranked play systems and organize tournaments where players can compete against each other in a structured environment. Leaderboards and ranking systems add a tangible measure of progress and achievement, fueling the competitive drive.
-- **Matchmaking Algorithms**: Develop sophisticated matchmaking algorithms that pair players of similar skill levels, ensuring fair play and competitive integrity. This enhances the player experience by providing challenging but achievable victories.
-- **Reward Systems for Competitive Achievements**: Design reward systems that acknowledge and celebrate competitive achievements, such as exclusive in-game items, badges, or titles for high-ranking players.
+Establish the competition rules and relevant skill demands. Test fair matchmaking assumptions across population size, latency and queue time. Ranked rewards should acknowledge achievement without encouraging players to abuse the system. Involve engineering and moderation in implementation and integrity.
 
 ### Leveraging Non-Zero-Sum Elements for Collaborative Engagement
 
-- **Cooperative Gameplay Mechanics**: Design game mechanics that inherently require cooperation, such as team-based challenges, shared resource management, or puzzles that require multiple players to solve.
-- **Building Online Communities**: Foster online communities around games by providing tools and platforms for player interaction, cooperation, and content sharing. Features like guilds, clans, or cooperative missions encourage players to work together, building a sense of camaraderie and community.
-- **Narrative Design for Collaboration**: Craft game narratives that encourage or necessitate collaboration. Storylines that involve players working together towards a common goal can enhance the emotional and psychological engagement of players.
-- **Incentives for Team Play and Cooperation**: Offer incentives for players who excel in cooperative play. This can include rewards for team achievements, bonuses for assisting other players, or special events that require collective effort to succeed.
+Use shared goals and complementary roles to make cooperation useful. Give players ways to coordinate, share information and contribute. Test whether the payout encourages support or merely rewards the final action. Consider narrative context, guilds or clans only if they fit the intended social experience.
 
 ### Balancing Both Elements for a Diverse Experience
 
-- **Hybrid Game Modes**: Create hybrid game modes that combine elements of both zero-sum and non-zero-sum gameplay. For example, a game could feature a competitive mode with zero-sum dynamics, alongside a cooperative campaign where players work together.
-- **Dynamic Game Environments**: Design game environments that adapt to player actions and strategies, accommodating both competitive and cooperative play styles. This could involve scenarios where the game world changes based on the collective decisions and actions of the players.
-- **Player Choice and Agency**: Allow players to choose their path in the game, whether it's competitive, cooperative, or a mix of both. This can be facilitated through branching storylines, selectable game modes, or flexible game mechanics that adapt to different play styles.
-- **Feedback and Evolution Based on Player Interaction**: Continuously evolve the game based on player interactions and feedback. Analyzing how players engage with zero-sum and non-zero-sum elements provides valuable insights for ongoing game development and balancing.
+Offer flexible approaches where they fit the core game and budget. Consider mode transitions and relationships between competitive and shared progression. For each proposed system, list possible outcomes, assign provisional payoffs and ask which actions players might prefer. Then prototype and test those predictions.
 
+The key design question isn't whether the sum is zero. It's whether the incentives support the decisions and relationships you intend.
 
-In sum, the strategic incorporation of zero-sum and non-zero-sum elements in video game design plays a pivotal role in shaping the richness and diversity of gaming experiences. Zero-sum games tap into the competitive spirit, offering clear winners and losers, which is particularly appealing to players who relish direct competition and measurable achievement. On the other hand, non-zero-sum games promote cooperative dynamics and community building, appealing to those who enjoy collaboration, shared success, and complex problem-solving. By skillfully balancing these elements, game designers can cater to a wide spectrum of player preferences, creating games that are not only captivating and challenging but also inclusive and dynamic. This nuanced approach to game design, informed by the principles of game theory, ensures that games remain engaging and relevant to a diverse audience, continually adapting to the evolving landscape of player interaction and gaming trends.
+## Further Reading
+
+- Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press. A formal treatment of strategic games and equilibria.
+- Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.

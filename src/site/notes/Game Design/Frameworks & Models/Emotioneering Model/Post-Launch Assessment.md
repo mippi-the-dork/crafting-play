@@ -2,44 +2,82 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/post-launch-assessment/","dg-note-properties":{}}
 ---
 
-The post-launch phase in game design represents a crucial juncture where designers transition from the role of creators to analysts. This shift involves a comprehensive evaluation of the game's impact on players, with a specific focus on the emotional journey crafted during development. Quantifiable emotional metrics serve as the compass guiding this assessment, providing tangible data to decipher player sentiments and refine the emotional resonance of the game.
+> **Status: Under Review.** This is a working guide to evaluating player experience after release. The example data is fictional and intended to demonstrate a design investigation.
 
-## Importance of Post-Launch Assessment
+After launch, the team gets to see how people play the game outside the controlled conditions of development. Some players will take routes nobody on the team anticipated. Others will arrive with expectations shaped by streams, reviews, friends or experiences with similar games.
 
-### **Beyond Sales Figures:**
+Post-launch assessment is the process of comparing what happens in the released game with what the team intended to happen. Sales, concurrent player counts and retention can describe the game's commercial or participation outcomes. They won't independently tell you whether an encounter is frightening, a relationship is meaningful or the controls are understandable.
 
-Post-launch assessment extends far beyond the realm of sales figures and revenue streams. While financial success is undoubtedly vital, understanding the emotional impact on players adds another layer of depth to the evaluation process. Games that evoke strong emotions are more likely to enjoy sustained success and player loyalty.
+The aim isn't to keep everyone playing forever. A player who finishes a finite game and walks away satisfied can be exactly the outcome you wanted.
 
-### **Iterative Improvement:**
+## Establish a baseline before launch
 
-Post-launch assessment isn't a conclusion but rather an invitation for iterative improvement. The emotional metrics gathered post-launch become the foundation for refining subsequent updates, ensuring that the game remains a living, evolving entity that adapts to the dynamic landscape of player emotions.
+Use the [[Defining Success Metrics\|measurement plan]] to identify the experience you're trying to evaluate. Agree on the data you need, what it can tell you and who will review it. If you're evaluating an emotional objective, preserve the target from [[Emotional Journey Mapping]] alongside any validated pre-release findings.
 
-## Process of Post-Launch Assessment
+Track the build, platform, game mode and relevant changes. A new patch, a discount, a new audience or a platform release can change the composition of the player base. Comparing aggregate numbers alone can give a misleading impression of whether a design change helped.
 
-### **Define Success Metrics:**
-- _Example:_ In a narrative-driven adventure game, success metrics might include tracking the emotional engagement during pivotal plot twists, character interactions, or the resolution of key story arcs.
+Ian Livingston's chapter *Post-launch in Games User Research* (2018) discusses sources of information available after release and the strengths and limits of benchmarking. The following workflow is a practical application for a design team.
 
-### **Implement Feedback Mechanisms:**
-- _Example:_ Utilize in-game surveys strategically placed after emotionally charged sequences. Alternatively, leverage community forums and social media channels for players to express their emotional experiences.
+## Gathering feedback
 
-### **Continuous Monitoring:**
-- _Example:_ Utilize advanced analytics tools to create real-time dashboards tracking emotional metrics. Identify patterns such as emotional peaks and valleys to inform ongoing development decisions.
+| Source | What to look for | Limitations |
+| --- | --- | --- |
+| Gameplay events | Where players fail, repeat, leave or take alternate routes. | Events describe actions, not emotions or motives. |
+| Voluntary surveys | Experiences participants report about defined moments. | Response bias, recall and differences in interpretation. |
+| Interviews and playtests | Reasons for choices, misunderstandings and alternative experiences. | Smaller samples and possible effects of the test setting. |
+| Community discussions and reviews | Unexpected experiences, recurring frustrations and examples of connection. | People who post are self-selected, and highly visible views may not represent everyone. |
+| Support and QA reports | Bugs, accessibility barriers and reproducible technical problems. | Players may encounter issues they never report. |
 
-### **Iterative Refinement:**
-- _Example:_ If post-launch metrics reveal a drop in emotional engagement during a specific gameplay segment, consider releasing targeted updates that enhance or reconfigure that particular section.
+Use only the data needed for a specific purpose. Communicate collection clearly, manage consent and access appropriately, and work with the responsible privacy and research teams when sensitive information is involved.
 
-## Best Practices
+Community teams can help identify patterns and ask questions without making promises about future content. Q&A sessions, events or previews can be useful for communicating changes and inviting feedback if they fit the product. They aren't required for every game.
 
-**Player Surveys and Interviews:**
-- _Example:_ Conduct detailed interviews with a subset of players to understand the nuances of their emotional experiences. This qualitative data adds richness to the quantitative metrics.
+## Investigating a problem
 
-**Benchmarking Against Objectives:**
- - _Example:_ Regularly compare post-launch emotional metrics against the originally defined success criteria. Identify areas where the game excelled and where adjustments are required.
- 
-**Regular Community Engagement:**
-- _Example:_ Host live events, Q&A sessions, or exclusive sneak peeks of upcoming content to keep players engaged emotionally. Use social media as a two-way communication channel for continuous feedback.
+Imagine a narrative adventure with a sequence where the player must choose whether to return for a companion. Pre-release tests suggest players usually understand the choice and care about the outcome. After launch, players report that the moment feels confusing.
 
-**Responsive Development:**
- - _Example:_ If a certain character's emotional arc resonates strongly with players, consider expanding on that narrative thread in subsequent updates. Conversely, promptly address issues causing emotional dissonance among players.
+| Initial observation | Next question |
+| --- | --- |
+| 300 of 1,000 players who reached the preceding checkpoint leave without reaching the scene. | Were they blocked, did they take an optional path, or did they stop for unrelated reasons? |
+| 140 of the 700 who reached the scene choose to return for the companion. | What did the other players know about the situation, and what motivated their choice? |
+| 50 people respond to a voluntary survey about the scene. Several mention an unclear warning. | Does the warning problem occur consistently across platforms, settings and player groups? |
+| QA reproduces a missing warning under a specific checkpoint condition. | Can the team fix the state and verify other routes through the scene? |
 
-Post-launch assessment for quantifiable emotional metrics is a multifaceted process that extends well beyond numbers and charts. It's a holistic approach to understanding the player experience, acknowledging that emotions are dynamic and subject to change. By embracing the iterative nature of post-launch assessment, game designers can foster a community that feels heard, understood, and emotionally connected to the evolving narrative of the game.
+These numbers are invented. They demonstrate why the team needs to define denominators and distinguish exposure from action. It would be wrong to say that only 140 of 1,000 players cared about the companion. Some never reached the choice, while others may have cared and still decided to leave.
+
+A design issue might actually be an instrumentation problem or a bug. Verify that the event fires correctly and isn't counted twice. Check the game state, relevant logs and reproduction steps before redesigning the entire sequence.
+
+## Turn findings into a development decision
+
+1. **Compare with the objective.** What did the team intend, and what evidence suggests the experience differs?
+2. **Isolate the problem.** Identify the specific version, encounter, player group and conditions associated with the finding. Keep alternative explanations open.
+3. **Determine ownership.** A bug belongs with the relevant engineering or QA owner, an unclear objective may need design and UX, and a weak relationship setup may need narrative and gameplay work.
+4. **Choose a proportionate change.** Fix the missing warning first. Don't rewrite the companion's whole story to address a state bug.
+5. **Verify the change.** Reproduce the original issue, test the fix and check for unintended effects. Revisit the player experience through appropriate follow-up research.
+
+For a live game, a change may affect an economy, matchmaking pool or shared progression system. Consider dependencies and existing player investments. For a finished single-player game, a targeted accessibility or bug fix may be more appropriate than additional content.
+
+See [[Design Health Check Workbook]] and [[Design Autopsy Workbook]] for structuring the review.
+
+## Monitoring and comparing versions
+
+A dashboard can help identify unusual changes in gameplay events and survey results. It can't tell you that players are experiencing an emotional peak in real time unless you've collected appropriate evidence for that claim.
+
+Track comparable measures across releases, and separate new and returning players where relevant. Review platform, experience level, region or other circumstances when they plausibly explain a difference and the data can be handled responsibly. Small groups and missing data can make comparisons unreliable.
+
+A before-and-after comparison can be useful, but a difference might be caused by something other than the patch. An appropriate controlled comparison can help when it is feasible and ethical. Agree on the question and evaluation criteria first, and make sure variations don't expose players to unreasonable risks or unfair conditions.
+
+If a change increases completion rates but reduces reported enjoyment or understandable agency, investigate the trade-off. More activity isn't automatically a better experience. See [[PENS Model]] and [[Octalysis Framework]] for different motivational lenses.
+
+## Keeping the feedback loop useful
+
+Assign a review cadence that matches the game and the team's capacity. A major live-service update might need frequent checks for severe issues. A completed game might need periodic review of support reports and a final retrospective.
+
+Record the issue, evidence, decision, owner, build and verification results in a place the team can find. Communicate confirmed changes through the appropriate community or release channels. Don't promise to follow every request, and don't treat criticism of a feature as proof that the underlying design goal is wrong.
+
+When players express attachment to a character or desire for more of a particular experience, consider whether further content serves the game's purpose. A finished story may be stronger when it stays finished. Record what the team learned and carry those findings into future designs.
+
+## Further reading
+
+- Livingston, Ian. *Post-launch in Games User Research*. In *Games User Research*, edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.
+- Drachen, Anders and Shawn Connor. *Game Analytics for Games User Research*. In *Games User Research*. Oxford University Press, 2018.

@@ -2,499 +2,309 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dde-model/dde-model/","dg-note-properties":{}}
 ---
 
-The DDE (Design, Dynamics, and Experience) model is a holistic and comprehensive framework proposed as an enhancement to the traditional #MDA (Mechanics, Dynamics, Aesthetics) model for game design. In recognizing the intricate interplay between design elements, runtime behavior, and player experiences, the DDE model seeks to provide a nuanced understanding of the dynamic and iterative nature of game development. By integrating Design as the foundation, Dynamics as the runtime behavior, and Experience as the player's holistic journey, the DDE model offers game designers a thoughtful and interconnected approach to crafting rich, engaging, and memorable gaming experiences.
+> **Status: Under Review.** The first three sections describe the published DDE framework. The production considerations in Sections 4-8 and the implementation checklist are Crafting Play applications, not extra pillars proposed by the authors.
 
-## 1. Design:
+A locked gate can be a line of code, a piece of environment art, a challenge the player needs to overcome, and an important moment in a story. Each discipline may describe the same gate differently. When the gate causes a problem, knowing which aspect to change matters.
 
-   - **Blueprint:**
-      - This encompasses the conceptualization of the game world, including cultures, religions, physics, rule sets, and styles of art, narrative, character, and sound design.
+Wolfgang Walk, Daniel Görlich and Mark Barrett proposed Design, Dynamics and Experience (DDE) in their 2017 chapter *Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*. They build on #MDA, but broaden what counts as design and consider the player's experience over time more explicitly.
 
-   - **Mechanics:** 
-      - Refers to the specific components designed by developers, including code architecture, input/output handling, object handling, and the implementation of game rules and interactions.
+| Pillar | Design question |
+|---|---|
+| Design | What does the team directly create and change? |
+| Dynamics | What happens as those things interact during play? |
+| Experience | What does the player encounter, interpret, feel and think over the course of play? |
 
-   - **Interface:** 
-      - Involves the design and production of everything that communicates the game world to the player, covering graphics, sound, interactions, and feedback loops.
+The three aren't production phases. You don't finish Design, then move into Dynamics, and finally start Experience. A designer can test the experience of a rough prototype before the art or code is finished. That experience leads to the next design decision.
 
-   - **Role:** 
-      - Represents what is directly designed by game developers, offering full control over the process.
+## 1. Design
 
-### 1.1 Conceptual Design:
+The published framework divides Design into Blueprint, Mechanics and Interface. These are not department names. They tell us different ways a design exists.
 
-### Vision and Theme:
+| Published category | What's covered | Locked gate example |
+|---|---|---|
+| Blueprint | The planned world, rules, narrative and presentation | The town is under lockdown. The guards need a valid reason to open the gate. |
+| Mechanics | Implementation of the game's abstract functionality | A permission check, interaction state, AI response and gate movement logic |
+| Interface | Everything communicating the game in a perceptible form, beyond menus and HUDs | Gate geometry, guard dialogue, animation, sound and an interaction prompt |
 
-- **Narrative Vision:**
-     - Develops a compelling narrative vision, outlining the overarching story, themes, and emotional tone of the game.
+Mechanics has a narrower, implementation-oriented meaning here than in some other models. Interface includes the presentation of the game world itself, not merely its software interface. Compare this with [[Elemental Tetrad Model]], which treats mechanics, story, aesthetics and technology as intertwined aspects.
 
-- **Thematic Consistency:**
-     - Ensures thematic consistency by meticulously aligning visual elements, narrative beats, and gameplay mechanics, fostering a coherent and immersive world.
+### 1.1 Conceptual Design
 
-- #### **Narrative Framework:**
-  - **Character Arcs:**
-    - Crafts intricate character arcs, emphasizing personal growth and transformation, contributing to a deeper player connection.
+**Vision and theme.** Establish the experience you're trying to create and the world rules that support it. A fortress with careful security creates a different expectation from a welcoming village. The design of the gate should reinforce that expectation.
 
-  - **World Lore:**
-    - Establishes an expansive world lore, incorporating rich histories, mythologies, and cultural nuances, enhancing the game's depth and authenticity.
+**Narrative framework.** Character arcs, motivations and the lore of the world belong in the blueprint when they affect play. A guard who helps a starving traveler might change the player's understanding of the faction. If the plan calls for the guard to recognize a favor, the feature needs a way to represent and communicate that relationship.
 
-### 1.2 Mechanical Design:
+### 1.2 Mechanical Design
 
-#### Game Mechanics:
+Identify the actual interaction, its conditions and its consequences. Innovation doesn't require a new mechanic for every feature. Sometimes a familiar interaction works in a new context.
 
-- **Innovative Mechanics:**
-     - Strives for groundbreaking game mechanics that redefine player expectations, encouraging exploration and experimentation.
+Prototype early so you can see whether the operation creates the intended behavior. Introduce complexity when players have enough information to use it. If persuasion, bribery and disguise all open the gate, find out whether one option is so cheap that the others never matter. Balance is an iterative design task rather than a spreadsheet guarantee.
 
-- **Progressive Complexity:**
-     - Implements a carefully designed progression of mechanics, introducing complexity organically to match the player's evolving skill and understanding.
-  
-- #### **Balancing Act:**
+[[RMDA Framework]] is helpful when a discussion needs finer distinctions between operations and resulting behavior.
 
-  - **Iterative Balancing:**
-     - Adopts a continuous iterative process for balancing, refining game elements based on player feedback to maintain optimal enjoyment.
+### 1.3 Visual and Audio Design
 
-  - **Player Skill Scaling:**
-    - Scales difficulty dynamically, ensuring that challenges align with the player's skill level, promoting a satisfying and adaptive experience.
+Art direction helps establish consistency, mood and readable objects. The gate's construction, guard uniforms and signage communicate its function before the player interacts. Audio can reinforce state changes or alert the player to events outside the camera.
 
-### 1.3 Visual and Audio Design:
+Dynamic sound or music can respond to an encounter, but don't require a musical cue for every emotional beat. A dramatic sting may mislead the player if nothing important actually changed. Work with art and audio to determine which signals need priority.
 
-#### Artistic Direction:
+### 1.4 User Interface (UI) Design
 
-- **Art Style Consistency:**
-  - Ensures a consistent art style that resonates across characters, environments, and assets, contributing to a visually cohesive and memorable aesthetic.
+Interface includes the gate's material, its animation and sound, as well as any HUD prompts. A responsive menu doesn't solve an unreadable physical interaction.
 
-- **Theme Reinforcement:**
-  - Reinforces thematic elements through art, employing visual motifs, color palettes, and symbolism to enhance storytelling and emotional impact.
-  
-- #### **Soundscapes:**
+Identify which feedback the player needs to form a decision, then validate it with people who haven't seen the design. Support different ways of receiving and acting on information. See [[Clarity Model]] and [[Creating Intuitive Controls - A Deliberate Approach]] for more practical diagnostics.
 
-  - **Dynamic Sound Integration:**
-    - Integrates a dynamic soundscape that responds intelligently to in-game events, heightening immersion and providing audio cues for enhanced player engagement.
+### 1.5 Technical Design
 
-  - **Music Emotional Mapping:**
-    - Maps musical compositions to evoke specific emotions at key narrative junctures, elevating the emotional resonance of the gaming experience.
+In DDE, code and the supporting technology are part of Mechanics. The design defines what must happen and what constraints matter. Engineering determines how to implement it with appropriate architecture, profiling, scalability and platform support.
 
-### 1.4 User Interface (UI) Design:
+For example, the designer can specify how the gate should behave if two players interact at once. Engineering can determine how the interaction is synchronized. Keep the responsibilities clear and agree on observable acceptance criteria. Modular data and reusable rules can support future features, but only introduce abstraction when the project benefits from it.
 
-#### Intuitive Interactions:
+## 2. Dynamics
 
-- **User Testing:**
-  - Conducts extensive user testing to ensure the user interface is intuitive and accessible, enhancing the overall user experience.
+Dynamics describe the game in motion. A designer can change the authored pieces directly, but not every possible interaction among them.
 
-- **Accessibility Considerations:**
-  - Incorporates features that accommodate a diverse range of players, ensuring accessibility and inclusivity in UI design.
-  
-- #### **Feedback Systems:**
+A guard who verifies a pass can combine with a disguise system, a suspicion system and a crowd simulation. Different approaches then produce different behaviors. The team can observe those behaviors and change their underlying design. The exact sequence of actions in play isn't directly authored.
 
-  - **Informative Feedback:**
-    - Implements informative feedback systems that provide clear and immediate responses to player actions, facilitating an intuitive and responsive interface.
+### 2.1 Player-System Interactions
 
-  - **Responsive UI:**
-    - Designs a responsive UI that adapts dynamically to different gameplay scenarios, offering relevant information without overwhelming the player.
+Responsive controls make interaction predictable. Adaptive AI or changing environments may create new situations. A system can adapt using ordinary rules, not necessarily machine learning.
 
-### 1.5 Technical Design:
+If guards respond to repeated suspicious behavior, players can learn to approach them differently. If they never understand why the response changed, the same system might feel arbitrary. Record the action, the relevant state and the response before tuning.
 
-#### Architectural Blueprint:
+### 2.2 Emergent Gameplay
 
-- **Scalable Architecture:**
-  - Develops a scalable architecture that anticipates future expansions and updates, ensuring the game remains adaptable and sustainable.
+Systemic interactions can produce situations nobody wrote as a specific script. An alarm might draw guards away from a door, leaving an opening for a second player. That can become a player-generated story.
 
-- **Modular Design:**
-  - Adopts a modular design philosophy, facilitating streamlined maintenance and updates throughout the game's lifecycle.
-  
-- #### **Scalability and Performance:**
+Ecological systems can create similar behavior through interacting needs, resources and hazards. But each additional interaction adds testing cost. Define which outcomes are desirable, which are acceptable surprises, and which break the game.
 
-  - **Cross-Platform Optimization:**
-    - Optimizes the game for various platforms, accounting for differences in hardware capabilities to ensure a consistent and optimized gaming experience.
+### 2.3 Player Progression
 
-  - **Performance Monitoring:**
-    - Implements robust performance monitoring tools to identify and address potential bottlenecks, guaranteeing a smooth and immersive gaming experience.
+Character development, skill trees and meaningful choice change the options available over time. These changes can create new dynamics when combined with encounters and other systems.
 
-## 2. Dynamics:
+Randomized challenges and adaptive difficulty may keep a mastered activity interesting, but don't erase learned rules without a design reason. A stealth specialist should still recognize how detection works after leveling up. See [[Repeated Games and Strategies]] for the distinction between repeated strategic interactions and broader progression.
 
-   - Defines the runtime behavior of the game mechanics, encompassing how different components interact with each other and respond to player inputs over time.
-   - Although designers have some control over dynamics, it is acknowledged that dynamics introduce emergence and unpredictability, making complete control indirect.
+## 3. Experience
 
-### 2.1 Player-System Interactions:
+DDE replaces the MDA term Aesthetics with Experience. It includes a journey over time, not just an isolated feeling in response to a mechanic.
 
-#### Input-Output Mechanisms:
-- **Responsive Controls:**
-  - Designs controls that respond seamlessly to player inputs, creating a fluid and immersive connection between player actions and in-game events.
-- **Adaptive AI:**
-  - Integrates adaptive AI systems that respond intelligently to player decisions, enhancing the sense of agency and fostering dynamic gameplay.
-  
-- #### **Adaptive Systems:**
-  - **Learning Algorithms:**
-    - Incorporates learning algorithms into adaptive systems, allowing the game to understand and respond to individual player preferences, creating a personalized gaming experience.
-  - **Dynamic Environments:**
-    - Creates dynamic environments that evolve based on player interactions, establishing a living game world that reacts to player decisions and choices.
+### Published components
 
-### 2.2 Emergent Gameplay:
+The authors introduce the **Player-Subject**, drawing on Miguel Sicart's work. It's a conceptual player persona that operates within the game while still being influenced by the actual person's values, preferences and history. Someone might enjoy playing a fictional burglar without approving of burglary in everyday life.
 
-#### Unpredictable Outcomes:
+They also introduce the **Antagonist**. The game, as encountered through its dynamics, can function as the counterforce to the Player-Subject. It doesn't need a literal villain. The opponent might be a puzzle, a storm or the consequences of the player's own commitments.
 
-- **Complex Interactions:**
-  - Encourages complex interactions between game elements, fostering emergent gameplay and providing players with the freedom to shape their own experiences.
+The chapter describes three overlapping journeys. The labels in parentheses are the authors' terminology, not literal claims about which parts of the brain perform these functions.
 
-- **Player-Driven Stories:**
-  - Facilitates player-driven stories through emergent gameplay, allowing players to become co-authors of the narrative through their choices and actions.
-  
-- #### **Systemic Interconnectedness:**
+| Journey | Scope | Example |
+|---|---|---|
+| Senses (organoleptic) | What the player perceives through sound, visuals, touch and other sensory input | The gate slams shut and the controller vibrates. |
+| Emotional (cerebellar) | Feelings experienced over time | Suspicion, frustration, relief or excitement |
+| Intellectual (cerebral) | Decisions, thought and challenges | Working out who has the authority to issue a pass |
 
-  - **Interconnected Systems:**
-    - Establishes interconnected game systems where changes in one aspect of the game can have ripple effects, promoting a sense of systemic depth and realism.
+Player perception brings these experiences together. One player may enjoy figuring out the guard's behavior. Another may resent being stopped. Even an effectively implemented system doesn't guarantee any particular interpretation.
 
-  - **Ecological Design:**
-    - Applies ecological design principles to create a balanced and interconnected virtual ecosystem, where each element influences others, creating a harmonious and responsive game world.
+The game can present a challenge as a kind of story experienced through play. That doesn't mean every game needs a scripted plot. A match, an exploration route or a failed puzzle attempt can take on meaning through the sequence of events the player experiences.
 
-### 2.3 Player Progression:
+### 3.1 Emotional Engagement
 
-#### Character Development:
+Moral dilemmas and emotionally significant events work when their context and consequences matter to the player. The presentation of an encounter, including weather, ambient storytelling and sound, can change its meaning without changing the underlying operation.
 
-- **Choice Impact:**
-  - Integrates meaningful choices into character development, allowing player decisions to significantly impact the progression of the story and the growth of their in-game avatar.
+Make room for mixed reactions. [[Emotioneering Model]] discusses emotional complexity, and [[6-11 Framework]] offers another vocabulary for examining engagement. Neither guarantees emotion through a prescribed mechanic.
 
-- **Skill Trees:**
-  - Implements skill trees or progression systems that provide players with diverse choices for character growth, encouraging strategic decision-making.
-  
-- #### **Dynamic Challenges:**
+### 3.2 Player Satisfaction
 
-  - **Adaptive Difficulty:**
-    - Adopts adaptive difficulty settings that dynamically adjust based on player performance, ensuring that challenges remain engaging and appropriately scaled.
+Rewards might recognize progression, mastery, exploration or social contribution. Rare achievements can mark optional accomplishment, but don't assume scarcity automatically makes a reward satisfying.
 
-  - **Randomized Challenges:**
-    - Introduces randomized challenges to keep gameplay fresh and unpredictable, promoting strategic thinking and preventing monotony.
+Readable progress and feedback help players understand the consequences of their actions. Feedback loops between players and the development team are a separate process from the feedback that the game provides during interaction. Both can inform improvement, but they operate at different timescales.
 
-## 3. Experience:
+### 3.3 Reflective Experience
 
-   - ### **Components:**
-      - **Senses (Organoleptic Journey):** Includes all sensory experiences the player has throughout the game, such as visuals, sounds, and other output devices.
-     - **Cerebellum (Emotional Journey):** Encompasses the emotional experiences, fears, joys, and other emotional responses evoked during gameplay.
-     - **Cerebrum (Intellectual Journey):** Involves the challenges and decisions that engage the conscious mind of the player.
+After a meaningful decision, give players a chance to understand its consequences if that serves the experience. An epilogue, visible change in the world, or replay may give context to a choice.
 
-   - **Change Over Time:** Highlights that experience starts as soon as the player begins playing, and it is not separated in time from dynamics. The player-subject is introduced as the entity making decisions during gameplay.
+Player-generated stories and creations can also extend the experience beyond authored events. Community sharing creates new opportunities, but also introduces moderation, attribution and discoverability work.
 
-   - **Perspective Shift:** Advocates for using the term "Experience" instead of "Aesthetics" to better capture the essence of game design, emphasizing that game design is essentially experience design.
+### A worked feature trace
 
-   - **Antagonist Concept:** Introduces the idea of considering the game system as the antagonist of the player-subject, creating challenges and obstacles for the player to overcome. This perspective allows the entire game experience to be viewed as a narrative.
+Here's a hypothetical prototype that demonstrates the relationships in the three pillars.
 
-   - **Connection with Narrative:** Recognizes that every game, when played, creates an emergent meta-story and stresses the importance of the game being a worthy antagonist for the player-subject.
+| Step | Gate encounter |
+|---|---|
+| Blueprint | Player should feel clever for arranging passage without fighting. |
+| Mechanics | Pass, disguise and bribery checks grant access under different conditions. |
+| Interface | Signs and guard dialogue communicate restrictions and suspicious behavior. |
+| Dynamics | Players repeatedly bribe the guard because money is abundant. |
+| Experience | The encounter feels like paying a toll rather than outsmarting security. |
+| Revision hypothesis | Make bribery carry a distinct consequence and make other routes readable. |
 
-   - **Iterative Process:** Emphasizes that Design, Dynamics, and Experience are not production stages but elements to be understood for setting up an effective iterative process in game development.
-
-### 3.1 Emotional Engagement:
-
-#### Story Impact:
-- **Moral Dilemmas:**
-  - Incorporates moral dilemmas within the storyline, challenging players' ethical choices and contributing to emotional engagement and investment in the narrative.
-- **Emotionally Charged Events:**
-  - Designs emotionally charged events that resonate with players, creating memorable and impactful moments that evoke a range of emotions.
-  
-#### **Atmospheric Immersion:**
-  - **Weather Dynamics:**
-     - Introduces dynamic weather systems that not only impact gameplay but also contribute to the atmospheric immersion, enhancing the overall sensory experience.
-  - **Ambient Storytelling:**
-    - Utilizes ambient storytelling techniques, leveraging environmental details and atmospheric cues to convey aspects of the narrative without explicit exposition.
-
-### 3.2 Player Satisfaction:
-
-#### Reward Systems:
-
-- **Personalized Rewards:**
-  - Offers personalized rewards based on player preferences and choices, enhancing the sense of accomplishment and individualized progression.
-  
-- **Rare Achievements:**
-  - Includes rare achievements or rewards for completing particularly challenging tasks, catering to both casual and dedicated players, fostering a sense of exclusivity.
-  
-- #### **Feedback Loops:**
-
-  - **Progress Visualizations:**
-    - Incorporates visualizations of player progress, providing clear and motivating feedback on achievements and encouraging further engagement.
-
-  - **Player-Developer Feedback Loop:**
-    - Establishes a feedback loop between players and developers, encouraging a continuous exchange of insights and improvements based on player experiences.
-
-### 3.3 Reflective Experience:
-
-### Post-Game Reflection:
-
-- **Choice Impact Evaluation:**
-  - Encourages players to reflect on the consequences of their choices after completing the game, fostering a sense of closure and personal reflection.
-  
-- **Epilogue Content:**
-  - Adds epilogue content that explores the consequences of major decisions, providing additional layers to the reflective experience and adding depth to the game's conclusion.
-  
-- #### **Player-Generated Stories:**
-
-  - **Community Sharing Features:**
-    - Implements features that allow players to share their in-game experiences with the community, contributing to a collective narrative that extends beyond individual playthroughs.
-
-  - **Player-Created Content:**
-    - Facilitates the creation of player-generated content, empowering players to contribute to the game's universe, ensuring longevity through diverse user-generated stories and experiences.
-
-In summary, the DDE model stands as a forward-thinking enhancement to the traditional #MDA framework, offering a holistic and interconnected approach to game design. By emphasizing the intricate relationship between design elements, runtime behavior, and player experiences, the DDE model recognizes the dynamic and iterative nature of game development. With Design as the foundational blueprint, Dynamics as the evolving runtime behavior, and Experience as the player's immersive journey, the DDE model provides game designers with a nuanced framework to navigate the complexities of crafting captivating and memorable gaming experiences.
-
-Certainly! Let's delve into the "Adaptability and Evolution" category within the DDE model for game design:
-
-**Content Updates and Expansion:**
-   - Ensure that the game design allows for regular updates and expansions.
-   - Games with the capacity for new content keep players engaged and invested over an extended period. This involves adding new levels, characters, story arcs, or challenges.
-
-**Feature Introductions:**
-   - Design the game to seamlessly integrate new features.
-   - Introducing novel gameplay mechanics or interactive elements enhances the player experience and keeps the game dynamic. Consider how easily new features can be integrated without disrupting the existing experience.
-
- **Player-Driven Evolution:**
-   - Enable aspects of the game to evolve based on player interactions.
-   - Games that respond to player choices or adapt based on player behavior provide a personalized and evolving experience. This could involve dynamic storylines, alternate endings, or changing in-game environments.
-
-**Responsive to Player Preferences:**
-   - Design the game to adapt to changing player preferences.
-   - Preferences can vary among players, and the game should be responsive to these changes. This may involve customizable settings, adjustable difficulty levels, or the ability to choose between different gameplay modes.
-
-**Technological Advancements:**
-   - Anticipate and integrate technological advancements.
-   - The gaming industry evolves with advancements in technology. Design the game architecture to be compatible with emerging technologies such as augmented reality (AR), virtual reality (VR), or new gaming platforms.
-
-**Community Feedback Integration:**
-   - Actively incorporate feedback from the gaming community.
-   - Player feedback is invaluable for improving the game. Implement systems to gather, analyze, and act upon player suggestions, addressing issues, and enhancing the overall gaming experience.
-
-**Scalability and Compatibility:**
-   - Ensure the game is scalable and compatible with different platforms.
-   - Games should be designed to scale smoothly, accommodating an increasing number of users. Additionally, compatibility with various devices and platforms ensures accessibility and longevity.
-
-**Iterative Development Process:**
-   - Adopt an iterative development approach.
-   - The game design process should embrace iteration, allowing for continuous improvement based on feedback, changing trends, and evolving player expectations.
-
-**Live Services Model:**
-   - Consider adopting a live services model for continuous updates.
-   - The live services model involves ongoing support and updates, keeping the game relevant and engaging. This could include regular events, challenges, or thematic updates.
-
-**Adaptive Learning Systems:**
-   - Implement adaptive learning systems within educational games.
-   - In serious games, especially those focused on education, consider systems that adapt based on the player's learning progress, providing tailored content and challenges.
-
-By integrating these considerations into the "Adaptability and Evolution" category, the DDE model ensures that game designs are not static entities but living, evolving experiences that can withstand the test of time and remain captivating for players.
+Test whether players understand the alternatives and why they choose them. If nobody notices the disguise option, raising the bribe cost may only increase frustration. [[SSM Framework]] helps inspect that difference between systemic possibilities and player interpretation.
 
 ## 4. Adaptability and Evolution
 
-### Content Updates and Expansion:
-   - Ensure that the game design allows for regular updates and expansions.
-   - Games with the capacity for new content keep players engaged and invested over an extended period. This involves adding new levels, characters, story arcs, or challenges.
-### Feature Introductions:
-   - Design the game to seamlessly integrate new features.
-   - Introducing novel gameplay mechanics or interactive elements enhances the player experience and keeps the game dynamic. Consider how easily new features can be integrated without disrupting the existing experience.
-### Player-Driven Evolution:
-   - Enable aspects of the game to evolve based on player interactions.
-   - Games that respond to player choices or adapt based on player behavior provide a personalized and evolving experience. This could involve dynamic storylines, alternate endings, or changing in-game environments.
-### Responsive to Player Preferences:
-   - Design the game to adapt to changing player preferences.
-   - Preferences can vary among players, and the game should be responsive to these changes. This may involve customizable settings, adjustable difficulty levels, or the ability to choose between different gameplay modes.
-### Technological Advancements:
-   - Anticipate and integrate technological advancements.
-   - The gaming industry evolves with advancements in technology. Design the game architecture to be compatible with emerging technologies such as augmented reality (AR), virtual reality (VR), or new gaming platforms.
-### Community Feedback Integration:
-   - Actively incorporate feedback from the gaming community.
-   - Player feedback is invaluable for improving the game. Implement systems to gather, analyze, and act upon player suggestions, addressing issues, and enhancing the overall gaming experience.
-### Scalability and Compatibility:
-   - Ensure the game is scalable and compatible with different platforms.
-   - Games should be designed to scale smoothly, accommodating an increasing number of users. Additionally, compatibility with various devices and platforms ensures accessibility and longevity.
-### Iterative Development Process:
-   - Adopt an iterative development approach.
-   - The game design process should embrace iteration, allowing for continuous improvement based on feedback, changing trends, and evolving player expectations.
-### Live Services Model:
-   - Consider adopting a live services model for continuous updates.
-   - The live services model involves ongoing support and updates, keeping the game relevant and engaging. This could include regular events, challenges, or thematic updates.
-### Adaptive Learning Systems:
-  - Implement adaptive learning systems within educational games.
-  - In serious games, especially those focused on education, consider systems that adapt based on the player's learning progress, providing tailored content and challenges.
+The following five sections are production applications of DDE rather than a continuation of the original taxonomy. Not every game needs online services, social systems, adaptive AI or new technology. Scope them around the intended experience.
 
-By integrating these considerations into the "Adaptability and Evolution" category, the DDE model ensures that game designs are not static entities but living, evolving experiences that can withstand the test of time and remain captivating for players.
+| Consideration | Production question |
+|---|---|
+| Content updates and expansion | Can new levels, characters or challenges fit the established rules without invalidating existing content? |
+| Feature introductions | Which dependencies, saves, tutorials and existing balance assumptions will a new feature affect? |
+| Player-driven evolution | Can choices alter story, world state or available opportunities in a meaningful way? |
+| Player preferences | Which options, difficulties or modes help the audience play on their own terms? |
+| Technological advancements | Does a new platform or technology serve a real experience goal at a sustainable cost? |
+| Community feedback | What evidence points to the underlying problem rather than just the suggested solution? |
+| Scalability and compatibility | What performance and supported-device constraints affect the feature? |
+| Iterative development | Which hypothesis can the next prototype test? |
+| Live services | Is there a sustainable staffing, moderation, maintenance and content plan? |
+| Adaptive learning systems | For a serious game, does adjustment improve the learning objective rather than just task completion? |
+
+A patch is a change to Design that may alter Dynamics and Experience. A new enemy ability can turn an established strategy into a poor option. Don't test just the new ability. Revisit the systems it affects.
 
 ## 5. Social Interaction and Connectivity
 
-### Multiplayer Dynamics:
--  Foster engaging multiplayer interactions.
--  Multiplayer modes enhance the social aspect of gaming. Consider designing cooperative or competitive gameplay that encourages collaboration, competition, and shared experiences among players.
-### Community Building Features:
- - Facilitate the formation and growth of in-game communities.
- - Games with strong community features, such as forums, guilds, or social hubs, promote a sense of belonging. Community-building tools can include chat systems, leaderboards, and collaborative events.
-### Social Media Integration:
- - Seamlessly integrate with popular social media platforms.
- - Allow players to share achievements, updates, or in-game content on social media. Integration with platforms like Facebook, Twitter, or streaming services enhances the game's visibility and encourages social engagement.
-### Player-Created Content Sharing:
- - Enable players to share their creations within the game.
- - Games that allow players to create and share content, such as custom levels, characters, or mods, contribute to a collaborative community. This fosters creativity and extends the lifespan of the game.
-### Guilds and Clans:
- - Implement systems for players to form guilds or clans.
- - Guilds or clans provide a structured way for players to connect, cooperate, and compete as a group. Include features like shared resources, group challenges, and communication channels.
-### Real-time Communication:
- - Provide robust real-time communication tools.
- - In multiplayer games, effective communication is crucial. Implement voice chat, text chat, or emote systems to enable players to interact in real-time, enhancing coordination and social bonds.
-### Cooperative Gameplay Mechanics:
- - Design gameplay mechanics that encourage cooperation.
- - Cooperative gameplay promotes social interaction. Include mechanics that require teamwork, shared objectives, or complementary roles, fostering collaboration and social bonds among players.
-### Social Challenges and Achievements:
- - Integrate social challenges and achievements.
- - Design challenges that require collaboration or competition with other players. Social achievements recognize and reward players for their social interactions, encouraging positive social behaviors.
-### Events and Tournaments:
- - Host in-game events and tournaments.
- - Scheduled events and tournaments bring the community together, creating excitement and camaraderie. Consider seasonal events, special challenges, or esports competitions to drive social engagement.
-### Player Trading and Economy:
- - Implement a player-driven trading system.
- - Allow players to trade in-game items or resources, creating a player-driven economy. This fosters social interactions, negotiation skills, and a sense of interdependence.
-### Social Impact on Storylines:
- - Explore ways social interactions impact in-game narratives.
- - Design storylines or quests influenced by player choices and interactions. Social dynamics can shape the unfolding narrative, providing a personalized and socially-driven gaming experience.
+### Multiplayer and cooperative gameplay
 
-By emphasizing these considerations within the "Social Interaction and Connectivity" category, the DDE model ensures that game designs go beyond individual experiences, creating vibrant communities and social ecosystems that enhance the overall player experience.
+Shared objectives, complementary roles and individual rewards can encourage cooperation. Competitive systems establish opposing incentives. Define how players communicate and what information teams need, then look for incentives to abandon or exploit teammates. [[Cooperative vs. Non-Cooperative Games]] helps separate formal strategic models from gameplay genres.
+
+### Community building, communication and content
+
+Guilds and clans can support repeated encounters and social bonds. Chat, voice, pings and group finding have different accessibility and safety requirements. Player-created content sharing and social media integration can help players discover others' work, but shouldn't require disclosing personal information to participate.
+
+### Social challenges, events and tournaments
+
+Team challenges and achievements can recognize cooperation. Events and tournaments may give players goals beyond progression, but require fair rules, scheduling, moderation and operational support. Avoid creating obligations that punish people for having a life outside the game.
+
+### Player trading and economy
+
+Trading creates opportunities to specialize but can also create scams, abuse or incentives that undermine ordinary play. Simulate and test resource creation and sinks, price visibility, transfer rules and recovery from exploit behavior before launch.
+
+### Social impact on storylines
+
+Group decisions may change a shared world or unlock different narrative paths. Establish who gets to decide, whether changes persist for other players and how conflicting choices are represented.
 
 ## 6. Ethical and Responsible Design
 
-### **Fair Monetization Models:**
-- Implement ethical and fair monetization practices.
-- Ensure that in-game purchases or monetization models are transparent, non-exploitative, and provide value to players. Avoid predatory practices such as loot boxes that may lead to excessive spending or create an unfair advantage.
-### **Privacy Considerations:**
-- Prioritize player privacy and data protection.
-- Respect player privacy by clearly communicating data collection practices and obtaining informed consent. Minimize the collection of sensitive information and adhere to data protection regulations to build trust with players.
-### **Representation and Inclusivity:**
-- Promote diversity and inclusivity in character representation.
-- Design games that feature diverse characters, avoiding stereotypes and promoting inclusivity. Representation matters, and games should reflect a variety of backgrounds, cultures, genders, and identities.
-### **Accessible Design:**
-- Ensure accessibility for players with diverse needs.
-- Design games with features that accommodate players with disabilities. Include customizable controls, subtitles, colorblind modes, and other accessibility options to make the gaming experience inclusive.
-### **Mental Health Considerations:**
-- Prioritize player well-being and mental health.
-- Avoid mechanics that exploit addictive behaviors or encourage excessive play. Incorporate features like break reminders, session limits, and content warnings to support a healthy balance between gaming and other aspects of life.
-### **Transparent Design Choices:**
- - Maintain transparency in design decisions.
- - Clearly communicate the intentions behind game design choices, especially when it comes to difficulty levels, progression mechanics, or in-game purchases. Transparency fosters trust and helps players make informed decisions.
-### **Anti-Harassment Measures:**
- - Implement measures to prevent and address harassment.
- - Create a safe and inclusive gaming environment by incorporating tools to report and address harassment. Establish community guidelines and take prompt action against toxic behavior to ensure a positive player experience.
-### **Content Moderation:**
- - Implement effective content moderation systems.
- - Address inappropriate content within the game, including user-generated content. Utilize moderation tools, community reporting mechanisms, and clear content guidelines to maintain a respectful and safe gaming environment.
-### **Sustainable Design:**
-- Consider the environmental impact of the game.
-- Adopt sustainable design practices, such as minimizing energy consumption and reducing the carbon footprint associated with game development. Strive for eco-friendly choices in hardware usage and distribution methods.
-### **Consent and Agency:**
- - Respect player agency and provide clear consent options.
- - Allow players to make informed choices about their in-game experiences. Ensure that mechanics involving player choices, relationships, or narrative outcomes respect the player's agency and preferences.
-### **Cultural Sensitivity:**
-- Approach cultural elements with sensitivity and respect.
-- When incorporating cultural references, traditions, or themes, do so respectfully and avoid appropriating or misrepresenting cultures. Consult with cultural experts when necessary to ensure authenticity.
-### **Educational Impact:**
- - Consider the educational impact of the game's content.
- - If the game is educational or serious in nature, ensure that the content aligns with educational objectives and provides accurate information. Avoid perpetuating misinformation or harmful stereotypes.
+Use DDE to examine how a feature can affect people, not just how it performs in an engagement report.
 
-By incorporating these ethical and responsible design practices, the DDE model ensures that game designers prioritize player well-being, foster inclusivity, and uphold ethical standards in the creation of immersive and impactful gaming experiences.
+| Area | Practical consideration |
+|---|---|
+| Fair monetization | Make prices and terms understandable. Avoid confusing costs, disguised purchases and coercive pressure. |
+| Privacy | Collect only information needed for a defined purpose, with appropriate consent and safeguards. |
+| Representation and cultural sensitivity | Include relevant perspectives and review characters, language and context with qualified collaborators. |
+| Accessible design | Consider barriers before features are locked in, and validate changes with affected players. |
+| Mental health | Avoid claims that a feature improves mental health without evidence. Provide tools for managing participation and breaks. |
+| Transparent choices and consent | Explain consequential commitments and allow meaningful control over optional systems. |
+| Anti-harassment and content moderation | Plan reporting, blocking, moderation, appeals and abuse prevention with the responsible team. |
+| Sustainable design | Account for operating costs, energy and production workload. Don't create a live service that depends on permanent crunch. |
+| Educational impact | Define learning objectives, test transfer when appropriate, and avoid treating play duration as evidence of learning. |
+
+The designer should define intended behavior and identify risks. Legal, privacy, trust and safety, accessibility and engineering specialists need to help establish appropriate requirements for their domains.
 
 ## 7. Accessibility and Universal Design
 
-**Ensure the game is accessible to players of diverse abilities and backgrounds.**
-### **Inclusive Gameplay:**
-- Strive to create gameplay mechanics that cater to a broad spectrum of abilities. Consider diverse player needs, including those with varying motor skills, visual impairments, or auditory challenges.
-### **User Interface (UI) Accessibility:**
-- Implement UI elements that are easily navigable and comprehensible for all players. Prioritize clarity, simplicity, and adaptability in design to accommodate different abilities.
-### **Input Options:**
- - Provide a range of input options to accommodate players with different control preferences. This might include support for various input devices, customizable controls, and alternative input methods.
+Accessibility is a design constraint throughout Blueprint, Mechanics and Interface, not just a menu feature.
 
+| Area | Options to consider |
+|---|---|
+| Inclusive gameplay | Flexible objectives, practice, adjustable challenge and support for different play styles |
+| UI accessibility | Readable type, scalable text, contrast, navigation order and input focus |
+| Input and motor accessibility | Remapping, hold/toggle alternatives, adjustable timing, control sensitivity and alternate input devices |
+| Visual accessibility | Color-independent cues, appropriate contrast, scalable indicators and motion controls |
+| Auditory accessibility | Subtitles, captions for relevant sounds, channel volume controls and visual equivalents |
+| Universal design | Make broadly useful options available without requiring the player to disclose a disability. |
 
-**Address considerations such as visual, auditory, and motor accessibility, incorporating universal design principles to create an inclusive gaming experience for players with different needs.**
-### **Visual Accessibility:**
-- Integrate features such as adjustable text size, color contrast options, and alternative visual cues to support players with visual impairments. Ensure that important information is conveyed through multiple sensory channels.
-### **Auditory Accessibility:**
-- Include subtitles, closed captioning, and audio descriptions to make auditory elements accessible. Allow players to customize audio settings and provide alternative visual cues for important auditory information.
-### **Motor Accessibility:**
-- Design controls and interactions that accommodate players with varying motor skills. Consider options for simplified controls, customizable key bindings, and features that reduce the need for precise motor control.
-### **Universal Design Principles:**
-- Embrace universal design principles throughout the game's development. This involves creating an environment where usability and accessibility are integrated from the outset, ensuring that all players can engage with the game regardless of their abilities.
-### **Testing with Diverse Audiences:**
-- Actively engage in playtesting with diverse groups of players to identify and address accessibility challenges. Incorporate feedback from players with different abilities to refine and improve the gaming experience.
+Test with people whose access needs differ. Work with specialists and the relevant platform requirements. No single checklist makes a game universally accessible, and some options can change gameplay. If they do, decide which contexts require consistent competitive rules and which can support personal adjustment.
 
-
-Some best practices for usage of DDE and using universal design practices.
-### **Industry Standards:**
-- Stay informed about industry standards and best practices in accessibility. Implement features and design elements that align with established guidelines to create a universally accessible game.
-### **Education and Awareness:**
- - Foster awareness within the development team about the importance of accessibility. Provide resources and training to ensure that accessibility considerations are integrated into the design and development process.
-### **Continuous Improvement:**
- - Treat accessibility as an ongoing commitment. Regularly update the game to address emerging accessibility standards and feedback from the player community.
-
+Accessible practices, industry guidance and player contributions change over time. Train the team, record access decisions and revisit affected areas during updates.
 
 ## 8. Innovative Technologies and Experiences
 
-**Explore the integration of cutting-edge technologies to create novel and immersive gaming experiences.**
-### **Emerging Technologies:**
- - Actively explore the latest advancements in technology, including but not limited to virtual reality (VR), augmented reality (AR), artificial intelligence (AI), and other innovative tools. The goal is to leverage these technologies to enhance and transform the gaming experience.
-### **Novel Experiences:**
- - Focus on creating experiences that go beyond traditional gaming paradigms. Use innovative technologies to offer players new and exciting ways to interact with the game world, pushing the boundaries of what is conventionally expected in game design.
-### **Immersive Design:**
- - Aim for a high level of immersion by integrating technologies that blur the lines between the virtual and real worlds. Whether through realistic VR environments, context-aware AR overlays, or AI-driven interactions, strive to make the gaming experience deeply engaging.
+Novel technology is only useful when it serves the design. The following are examples of decisions that benefit from a DDE-style trace.
 
+| Technology or technique | Opportunity | Constraint to test |
+|---|---|---|
+| Virtual reality (VR) | Spatial interaction, physical presence | Comfort, locomotion, reach, tracking and alternate control options |
+| Augmented reality (AR) | Situated interaction with the real world | Safety, tracking reliability, privacy and environmental variation |
+| Artificial intelligence (AI) | Opponent behavior, procedural variation, testing or authoring support | Predictability, authorial control, performance, privacy and failure cases |
+| Interactive storytelling | Story changes that respond to player choices | State tracking, content scope and conflicting consequences |
 
-**Consider the use of technologies like virtual reality, augmented reality, or artificial intelligence to push the boundaries of traditional game design and offer players innovative and captivating experiences.**
-### **Virtual Reality (VR):**
-- Explore the use of VR to transport players to entirely new worlds. Design immersive environments that take advantage of VR capabilities to create a sense of presence and heightened realism.
-### **Augmented Reality (AR):**
- - Integrate AR elements that overlay digital information onto the real world. Consider how AR can enhance the player's perception of their surroundings and introduce interactive elements into their daily environment.
-### **Artificial Intelligence (AI):**
- - Incorporate AI to create dynamic and adaptive gameplay experiences. Use AI to generate procedurally generated content, personalize the gaming experience based on player behavior, and create intelligent, lifelike NPCs.
-###  **Interactive Storytelling:**
- - Use innovative technologies to revolutionize storytelling. Explore branching narratives that respond to player choices, employ AI-driven character behaviors, and experiment with non-linear storytelling techniques made possible by cutting-edge technologies.
+Prototype the interaction with representative hardware where possible. A novel interaction might be exciting for a few minutes, but fatigue or motion discomfort could make it unsuitable for the intended session length. Use feedback to decide what to retain. Don't equate novelty with engagement.
 
+## Implementing the DDE
 
-A few best practices for using the DDE model and enhancing experiences.
-### **Usability and Accessibility:**
- - While pushing technological boundaries, ensure that the innovations remain usable and accessible. Consider factors such as ease of use, comfort in extended play sessions, and accessibility features for players with diverse needs.
-### **Ethical Considerations:**
- - Ethically consider the implications of utilizing innovative technologies. Address concerns related to privacy, player well-being, and potential unintended consequences of immersive experiences.
-### **User Feedback and Iteration:**
- - Actively seek feedback from players during the integration of innovative technologies. Use iterative design processes to refine and improve the implementation based on user experiences and preferences.
+This is a Crafting Play working checklist, built around the published three pillars and the broader production considerations above.
 
-In summary, the "Innovative Technologies and Experiences" category in the DDE model underscores the exploration of cutting-edge technologies to redefine and elevate the gaming experience. By embracing emerging technologies responsibly and considering their impact on usability, accessibility, and ethical considerations, game designers can unlock new realms of creativity and captivate players with groundbreaking and immersive gaming experiences.
+### Understand the DDE Framework
 
-## Implementing the DDE:
+- [ ] Establish the intended audience and experience, and explain the three published pillars.
 
-### **Understand the DDE Framework:**
-- [ ]  Familiarize yourself with the principles and components of the DDE model for game design.
-### **Identify Design Components:**
-- [ ]  Break down the game design into three primary categories: Design, Dynamics, and Experience.
-### **Explore Adaptability and Evolution:**
-- [ ]  Consider how the game design, dynamics, and player experience can adapt and evolve over time.
-- [ ]  Evaluate the ability to update content, introduce new features, and respond to changing player preferences or technological advancements.
-### **Promote Social Interaction and Connectivity:**
-- [ ]  Design multiplayer dynamics to encourage social interactions among players.
-- [ ]  Integrate features that facilitate community building and enhance the overall player experience through social elements.
-### **Incorporate Ethical and Responsible Design:**
- - [ ]  Prioritize player well-being in the game design.
- - [ ]  Ensure fair monetization models, respect privacy considerations, and address the impact of the game on player mental health.
-### **Embrace Accessibility and Universal Design:**
-  - [ ]  Ensure the game is accessible to players of diverse abilities and backgrounds.
-  - [ ]  Address visual, auditory, and motor accessibility considerations, incorporating universal design principles for inclusivity.
-### **Explore Innovative Technologies and Experiences:**
- - [ ]  Stay informed about emerging technologies, including VR, AR, and AI, and explore their potential applications in game design.
- - [ ]  Experiment with these technologies to create novel and immersive gaming experiences.
-### **Seek User Feedback and Iteration:**
-- [ ]  Actively seek feedback from players throughout the design and development process.
-- [ ]  Use an iterative design approach to refine and improve the game based on user experiences and preferences.
-### **Align with Educational Practices (if applicable):**
-- [ ]  Ensure alignment with pedagogical principles for serious games. 
-- [ ]  Implement differentiated instruction strategies to cater to diverse learning needs.
-### **Stay Informed about Evolving Educational Trends:**
- - [ ]  Embrace advancements in educational technology within the game design.
- - [ ]  Utilize data-informed design by incorporating analytics and user data to make informed decisions.
-### **Consider Ethical and Responsible Design Practices:**
-- [ ]  Prioritize player well-being and mental health in the design.
-- [ ]  Implement fair monetization models and privacy considerations.
-### **Learn from Case Studies and Best Practices:**
-- [ ]  Study and draw inspiration from case studies and best practices in serious game design. 
-- [ ]  Analyze failures and setbacks to learn valuable lessons for continuous improvement.
-### **Engage with the Community and Stakeholders:**
-- [ ]  Collaborate with educators, subject matter experts, and learners in the design process. 
-- [ ]  Create avenues for community feedback to understand the impact of the game in real-world educational contexts.
-### **Anticipate Future Directions and Adaptability:**
-- [ ]  Stay ahead of emerging technologies and their potential impact on game design.
-- [ ]  Design games with an awareness of lifelong learning and continuous skill development.
+### Identify Design Components
 
-By following these actionable items, game designers can effectively implement the DDE model, ensuring a thoughtful and adaptable approach to game design that encompasses design, dynamics, and the player experience.
+- [ ] Identify Blueprint, Mechanics and Interface decisions, predicted dynamics and experience hypotheses.
+
+### Explore Adaptability and Evolution
+
+- [ ] Decide whether the experience needs to change in response to the player or over time.
+- [ ] Identify which saves, systems and content will be affected by updates or new features.
+
+### Promote Social Interaction and Connectivity
+
+- [ ] If social play serves the design, test incentives for teamwork, competition and communication.
+- [ ] Establish the necessary community features and their associated operational and safety costs.
+
+### Incorporate Ethical and Responsible Design
+
+- [ ] Identify likely risks to people and consider participation controls.
+- [ ] Review monetization, privacy and potential well-being impacts with the appropriate specialists.
+
+### Embrace Accessibility and Universal Design
+
+- [ ] Identify barriers for players with different abilities and needs before locking feature requirements.
+- [ ] Evaluate visual, auditory, motor and input access with representative players.
+
+### Explore Innovative Technologies and Experiences
+
+- [ ] Identify whether VR, AR, AI or another approach serves a specific experience goal.
+- [ ] Test the simplest useful version against a more conventional alternative.
+
+### Seek User Feedback and Iteration
+
+- [ ] Observe players and collect feedback throughout development.
+- [ ] Record how each iteration changes the predicted dynamics and observed experience.
+
+### Align with Educational Practices (if applicable)
+
+- [ ] Work with subject experts to define learning objectives and relevant teaching methods.
+- [ ] Provide appropriate practice and multiple ways to access instruction without assuming fixed learning styles.
+
+### Stay Informed about Evolving Educational Trends
+
+- [ ] Evaluate educational technology in terms of learning objectives and production constraints.
+- [ ] Use relevant evidence, including appropriate analytics, without treating engagement as proof of learning.
+
+### Consider Ethical and Responsible Design Practices
+
+- [ ] Revisit the player impact of feature changes during production.
+- [ ] Verify that pricing, privacy, consent and other safeguards still meet the project's requirements.
+
+### Learn from Case Studies and Best Practices
+
+- [ ] Examine comparable designs, distinguishing published evidence from retrospective analysis.
+- [ ] Record failed experiments and what they taught the team.
+
+### Engage with the Community and Stakeholders
+
+- [ ] Consult educators, specialists, players or community representatives where their perspectives matter.
+- [ ] Provide a suitable way for players to report problems and assess the game's effect in its intended context.
+
+### Anticipate Future Directions and Adaptability
+
+- [ ] Anticipate maintenance and supported platform changes without overbuilding for hypothetical needs.
+- [ ] For learning-oriented projects, evaluate whether skills transfer beyond the immediate task when that is an objective.
+
+[[Design Health Check Workbook]] provides a structure for investigating an existing design. [[Concept Stress-Test Workbook]] helps turn an early idea into a testable hypothesis.
+
+## Further Reading
+
+- Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). *Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*. In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.
+- Sicart, Miguel (2009). *The Ethics of Computer Games*. MIT Press.
+- Schell, Jesse. *The Art of Game Design: A Book of Lenses*, third edition.

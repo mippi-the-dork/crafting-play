@@ -2,202 +2,261 @@
 {"dg-publish":true,"permalink":"/game-design/theory/nash-equilibrium/","dg-note-properties":{}}
 ---
 
+> **Status: Under Review.** This page covers the basic concept, worked examples and applications in game design.
+
 ## **Understanding Nash Equilibrium**
 
-Nash Equilibrium, a foundational concept in game theory named after mathematician John Nash, is crucial in the realm of video game design. This principle occurs when players in a game or a strategic situation reach a point where no one benefits from changing their strategy, assuming other players keep their strategies unchanged. It represents a state of optimal decision-making in games, involving multiple players, where each player's choice is optimal, given the other players' choices.
+Imagine you're balancing a two-player game. Both players have settled on a strategy. You offer either player a chance to change their approach while the other player sticks to theirs. Neither can improve their result.
+
+That's a Nash equilibrium.
+
+It doesn't mean the game is balanced, that both players are happy or that they've found the best outcome together. It means that nobody has a better strategy given what everyone else is doing.
+
+This distinction is one of the reasons [[Game Theory\|game theory]] can be useful to a designer. It helps you examine the incentives your rules create, even when those incentives lead to behavior you didn't intend.
+
+John Nash introduced the concept in his 1950 paper, *Equilibrium Points in N-Person Games*, and developed it further in *Non-Cooperative Games* (1951).
 
 ## The Concept of Nash Equilibrium
 
 ### **Definition and Key Characteristics**
 
-Nash Equilibrium is characterized by the idea that in a strategic situation, if every player has chosen a strategy and no player can benefit by changing strategies while the other players keep theirs unchanged, then the current set of strategy choices constitutes a Nash Equilibrium.
+A Nash equilibrium is a set of strategies in which each player's strategy is a best response to the strategies chosen by everyone else.
+
+A few terms matter here.
+
+| Term | Meaning in the model |
+|---|---|
+| Player | An agent making decisions. This could be a person, a team acting as one unit or an AI. |
+| Action | A choice available at a particular moment. |
+| Strategy | A plan that specifies what choices the player makes in the situations represented by the model. |
+| Payoff | A number representing how much the player values a modeled outcome. It could represent score, survival, resources or something else, depending on the question. |
+| Best response | A strategy that gives the player the highest expected payoff given the other players' strategies. Ties are allowed. |
+
+If we call the strategy of player i $s_i$, the strategies of everybody else $s_{-i}$, and the payoff of player i $u_i$, then a strategy profile $s^*$ is a Nash equilibrium if, for every player i and every alternative strategy $s_i$,
+
+$$
+u_i(s_i^*, s_{-i}^*) \geq u_i(s_i, s_{-i}^*)
+$$
+
+For mixed strategies, these are expected payoffs. In plain English, nobody can do better by changing their strategy alone. They may be able to do equally well with a different strategy.
 
 ### **Expanding the Understanding**
 
-The concept of Nash Equilibrium in game theory is multifaceted and essential for understanding strategic interactions in video games. Below are expanded key points that delve deeper into this concept:
-
 **Mutual Best Response**
- - In a Nash Equilibrium, each player's chosen strategy is their best response given the strategies chosen by other players. This means that in a multiplayer game, each player has carefully considered the potential choices of their opponents and has chosen a strategy that provides the best possible outcome for themselves under those circumstances.
- 
+
+Players don't have to deliberately work out the math to behave in a way that matches an equilibrium. They might arrive at a strategy through practice, imitation or trial and error. The equilibrium describes the relationship between their choices, not how they found them.
+
 **Stability and No Incentive to Deviate**
- - A significant aspect of Nash Equilibrium is its stability. Once it's achieved, no player has an incentive to change their strategy unilaterally. This stability is crucial in game design as it creates predictable and consistent player interactions, which can be essential for balanced gameplay, especially in competitive gaming environments.
- 
+
+Consider a hypothetical co-op resource game where two players can either Gather supplies for the team or Hoard supplies for themselves. The numbers below are invented payoffs, not data from a shipped game. Higher numbers are better and the first number in each cell belongs to Player A.
+
+| Player A / Player B | Gather | Hoard |
+|---|---:|---:|
+| Gather | (3, 3) | (0, 5) |
+| Hoard | (5, 0) | (1, 1) |
+
+If B gathers, A gets 5 by hoarding instead of 3 by gathering. If B hoards, A gets 1 by hoarding instead of 0 by gathering. B has the same incentive.
+
+Both hoarding is the only Nash equilibrium in this model. Neither benefits by switching alone. And yet both would be better off if they gathered together, moving from (1, 1) to (3, 3).
+
+This is a version of the prisoner's dilemma. If you want the players to help each other, examine the rules that make hoarding worthwhile. A stable result can be a design problem.
+
 **Predictability in Strategic Interactions**
- - Nash Equilibrium provides a framework for predicting the outcomes of strategic interactions. In game design, understanding where the equilibrium lies can help predict how players might behave in given scenarios, allowing for more informed design decisions.
- 
+
+An equilibrium gives you a candidate outcome to investigate. It doesn't tell you that real players will find it, how long it will take or whether they will value the payoff the way you modeled it. A player who wants to help a friend may treat the same reward very differently to a player trying to maximize their own inventory.
+
 **Multiple Equilibria and Symmetric Games**
- - It's possible for games to have multiple Nash Equilibria, or none at all. In symmetric games, where players have identical strategies available, multiple equilibria can emerge, offering diverse gameplay experiences.
- 
+
+Consider another hypothetical encounter. Two players must choose a route through a dungeon without knowing the other's choice.
+
+| Player A / Player B | Left | Right |
+|---|---:|---:|
+| Left | (4, 4) | (0, 0) |
+| Right | (0, 0) | (3, 3) |
+
+Both choosing Left and both choosing Right are pure-strategy equilibria. Neither player benefits from moving alone. Left gives them a better shared result, but if they expect each other to go Right, neither has a reason to switch. This example is symmetric, meaning swapping the players doesn't change the payoff structure. Symmetry itself doesn't guarantee multiple equilibria.
+
 **Coordination and Conflict**
- - The equilibrium can reflect both conflictual and cooperative aspects of a game. In some games, players might reach an equilibrium through competition, while in others, cooperation might be the key to achieving equilibrium.
- 
+
+The two examples show why competitive and cooperative behavior can both be analyzed with the same concept. What matters is the modeled incentive to change. See [[Cooperative vs. Non-Cooperative Games\|cooperative and non-cooperative games]] for the distinction between teamwork in gameplay and the mathematical meaning of those terms.
+
 **Equilibrium in Mixed Strategies**
- - Not all games resolve in pure strategy equilibria. In many games, especially those involving elements of chance or uncertainty, players may adopt mixed strategies where they randomize their decisions to achieve equilibrium.
- 
+
+A pure strategy doesn't involve randomizing over alternatives. A mixed strategy assigns probabilities to pure strategies. A finite game has at least one Nash equilibrium when mixed strategies are allowed, even if no pure-strategy equilibrium exists.
+
+Take a hypothetical penalty kick game. The shooter chooses Left or Right, and the keeper chooses which way to dive. Assume they act simultaneously, with no reaction advantage. The shooter wins 1 for scoring and loses 1 for being saved. The keeper gets the opposite payoff.
+
+| Shooter / Keeper | Left | Right |
+|---|---:|---:|
+| Left | (-1, 1) | (1, -1) |
+| Right | (1, -1) | (-1, 1) |
+
+Neither player can stick to a predictable pure strategy without giving the other an incentive to switch. But if each independently chooses Left and Right with equal probability, neither can improve their expected payoff by changing that distribution alone. Each expects 0.
+
+Real penalties aren't necessarily symmetric, but this example shows why a mixed strategy can make sense even when the rules themselves contain no random event. It's also a [[Zero-Sum and Non-Zero-Sum Games\|zero-sum game]] in the specified payoffs.
+
 **Dynamic Nature in Game Play**
- - In dynamic games, especially those that evolve over time or through repeated play, the concept of Nash Equilibrium can be used to understand how players might adjust their strategies in response to the evolving game state or the strategies of other players.
- 
+
+When decisions happen over time, strategies may depend on previous actions, available information and what happens next. A single encounter model might miss revenge, reputation or opportunities to cooperate in later rounds. [[Repeated Games and Strategies\|Repeated games]] examine those relationships under specific assumptions. A balance patch changes the game being modeled.
+
 **Impact on Game Design and Player Experience**
- - Understanding Nash Equilibrium can significantly impact game design, particularly in balancing game mechanics and ensuring a fair and competitive player experience. It can also influence the design of AI, creating more challenging and unpredictable non-player characters.
+
+Use equilibrium analysis to investigate what your rules reward. Don't use the presence of an equilibrium as an acceptance criterion for fun, fairness or AI difficulty. Those need their own design goals and tests.
 
 ## Nash Equilibrium in Video Games
 
 ### **Applications and Implications**
 
-The Nash Equilibrium has profound applications and implications in the realm of video game design. By understanding and applying this concept, designers can create more engaging and strategically complex games. Here are expanded details on its applications and implications, along with more examples:
+The following applications are ways to model a design problem. They aren't claims that the named kinds of games have known equilibria.
 
 ### Strategic Multiplayer Games
 
-- **Example: Competitive Battle Arenas**
-    - In games like online battle arenas, players often choose characters or roles that balance the team's overall strength. Nash Equilibrium occurs when each player's choice complements the team and counters the opponents' strategies, creating a balanced competitive environment.
-- **Example: Turn-Based Strategy Games**
-    - In turn-based games, players might reach a Nash Equilibrium in their choice of units or moves, where changing a single move or strategy doesn't confer an advantage unless others also change their strategies.
+In a competitive battle arena, character selection can be modeled as a strategic interaction if we specify the available characters, teams, draft order and modeled payoff. A balanced-looking lineup isn't enough. What matters is whether a player would improve their result by switching, given the other selections.
+
+In a turn-based strategy game, you might compare two opening unit compositions. Define the full opening plan, what each side knows and the evaluation period before estimating payoffs. A move that looks weak in isolation may be strong as part of a longer strategy.
 
 ### AI Design in Games
 
-- **Predictable Yet Challenging AI**
-    - AI characters designed to play at a Nash Equilibrium can provide consistent challenge to players. For example, in a chess game, the AI's decision-making can be based on Nash Equilibrium strategies, making it predictably tough but not unbeatable.
-- **Dynamic Difficulty Adjustment**
-    - Games can use Nash Equilibrium principles to adjust AI difficulty dynamically, ensuring that AI strategies are neither too easy nor impossibly hard, maintaining player engagement.
+A chess opponent can be modeled as another strategic player, but the goal of most game AI isn't to play perfectly. It may need to be readable, make believable mistakes, or give the player opportunities to recover.
+
+A game-theoretic model can identify patterns a strong AI would exploit. Dynamic difficulty adjustment is a separate design technique. If you adjust the AI's reaction time or accuracy, you're changing the rules or behavior of the opponent. That doesn't automatically produce an equilibrium or the right challenge.
 
 ### Economic and Resource Management Games
 
-- **Market Dynamics Simulation**
-    - In games involving trading or market dynamics, Nash Equilibrium can represent a state where market prices stabilize based on supply and demand. Players' decisions to buy, sell, or hold resources can reach an equilibrium point where no player can gain by changing their strategy alone.
-- **Example: Real-Time Strategy Games**
-    - In RTS games, players often compete for limited resources. An equilibrium is reached when players allocate their resources in a way that maximizes their own benefit, considering the opponents' resource allocation strategies.
+In a trading game, a stable market price doesn't by itself establish a Nash equilibrium. You need to know what buyers and sellers can do, which outcomes they value, and whether an individual can gain by changing their offer while the rest stay the same.
+
+A real-time strategy game gives you similar questions about resource allocation. If a player invests in economy rather than defense, does that pay off against each likely opening? A payoff table can help you reason about the incentives before a full simulation is available. Read [[Strategy]] for related resource and timing problems.
 
 ### Cooperative and Team-Based Games
 
-- **Balanced Team Cooperation**
-    - In cooperative games, Nash Equilibrium can occur when all players agree on a strategy that maximizes the team's overall chances of success. For instance, in a cooperative survival game, players might distribute roles and resources in a way that optimally enhances the group's survival chances.
+Consider a survival game where one player gathers food while another watches for enemies. Sharing the work might be best for the team. But if personal rewards favor gathering, the lookout may have a reason to abandon their role.
+
+Model both the team goal and the individual incentives. The result can change depending on whether you treat the team as a single player or model each member individually.
 
 ### Puzzle and Logic Games
 
-- **Logical Deduction and Equilibrium**
-    - Puzzle games often involve finding a solution or strategy that is in equilibrium, meaning any deviation from this strategy leads to a less optimal outcome. This could involve solving a complex puzzle where each step is critical to achieving the goal.
+A conventional single-player logic puzzle doesn't need a Nash equilibrium to explain its solution. A best sequence of moves can be an optimization problem with no strategic opponent.
+
+A competitive puzzle game, or a co-op puzzle where players make interdependent choices, can be analyzed as a strategic game. Define what each participant can choose and how the choices affect both outcomes.
 
 ### Game Theory in Narrative Choices
 
-- **Branching Storylines**
-    - In games with branching narratives, Nash Equilibrium can be observed in player choices that lead to stable outcomes in the story, where players weigh the consequences of their actions against possible responses from other characters or the game world.
+A player deciding how to respond to a faction's ultimatum may care about how that faction will respond. If the faction is modeled as a decision-making agent with objectives and possible responses, game theory can help explore that interaction.
+
+A scripted dialogue tree alone isn't proof of an equilibrium. [[Narrative Branching]] covers choices, consequences and state changes from a narrative design perspective.
 
 ### Implications for Game Design
 
-- **Balancing and Fair Play**
-    - Understanding Nash Equilibrium helps designers create balanced game environments, ensuring no single strategy is overwhelmingly dominant.
-- **Enhancing Strategic Depth**
-    - By designing games where multiple equilibria are possible, designers can encourage players to explore various strategies, thereby enhancing the game's strategic depth and replayability.
-
-By integrating Nash Equilibrium into various aspects of video game design, from AI behavior and economic systems to multiplayer dynamics and narrative development, designers can create more nuanced, engaging, and strategically rich gaming experiences. The examples provided illustrate the broad applicability of this concept in creating diverse and compelling gameplay scenarios.
+An equilibrium may feature one dominant strategy, multiple strategies, or a mix. If one loadout crowds out every other interesting option, investigating its incentives can help. The designer still has to decide what strategic diversity, counterplay and fairness mean for the game.
 
 ## Designing for Nash Equilibrium
 
 ### **Strategies and Best Practices**
 
-Designing for Nash Equilibrium in video games involves a careful balance of strategy, player psychology, and game mechanics. Here are expanded strategies and best practices to effectively incorporate Nash Equilibrium into game design:
+You don't have to model an entire game. Start with a specific interaction that is producing a problem or that you expect to be strategically interesting.
 
 ### Identifying Potential Equilibria
 
-- **Gameplay Analysis**: Conduct a thorough analysis of the game’s mechanics to identify potential Nash Equilibria. This involves understanding how different game elements interact and how they can lead to stable outcomes.
-- **Player Behavior Modeling**: Model typical player behaviors and strategies to predict how they might reach equilibrium in various game scenarios. This can be done through player surveys, beta testing, or studying similar games in the market.
+- Define the participants, choices, timing, available information and what each participant values.
+- Estimate or calculate the payoffs for a small set of representative situations. Mark guesses as guesses.
+- Check every unilateral deviation against the other players' fixed strategies.
+- Record which strategies are best responses and where they overlap.
+
+Player behavior, surveys and comparable games can inform your assumptions. They don't replace the deviation check.
 
 ### Balancing Multiplayer Dynamics
 
-- **Diverse Strategic Options**: Ensure that the game offers a variety of viable strategies, preventing the dominance of any single approach. This can be achieved by designing multiple character classes, abilities, or resources that are equally potent but function differently.
-- **Counterplay Mechanics**: Implement mechanics that allow players to counter each other’s strategies, encouraging a dynamic equilibrium where players continuously adapt to each other's actions.
+Viable choices need a reason to exist. Different classes might be strong at different ranges or against different opposing compositions. Counterplay is an opportunity to respond to an opponent's choice. It doesn't necessarily require all strategies to have identical win rates.
+
+Before you tune numbers, decide whether the problem is the payoff, the cost, the information available to players or the execution needed to reach the desired outcome.
 
 ### Test and Iterate
 
-- **Continuous Playtesting**: Regular playtesting sessions are crucial to observe how players discover and adapt to Nash Equilibria. Monitor how players' strategies evolve over time and adjust game mechanics to maintain balance.
-- **Feedback Loops**: Establish feedback loops with players to gather insights about the game’s balance and strategic depth. Use this feedback to refine and optimize the game’s design.
+Record the game version, matchup, player familiarity, time limit and outcome. Watch what strategies people choose and what they give up by choosing them. Compare the behavior with your model. If players keep avoiding an apparently strong option, investigate whether its execution cost or perceived risk is missing from the payoff.
+
+The [[Design Health Check Workbook]] provides a way to investigate problems during production.
 
 ### Encouraging Strategic Diversity
 
-- **Multiple Equilibria Scenarios**: Design games where multiple Nash Equilibria can exist, offering players the opportunity to explore different strategies and outcomes. This enhances replayability and keeps the game fresh and engaging.
-- **Scenario Variation**: Introduce varied game scenarios and environments that challenge players to rethink their strategies, preventing the game from settling into a static equilibrium.
+Multiple equilibria may produce different patterns of play, but players might all settle on one through convention or imitation. Likewise a single mixed-strategy equilibrium can involve several useful choices.
+
+Scenario variation, maps, objectives and resource layouts can change what works. Test whether those variations produce meaningful decisions instead of forcing a different loadout through arbitrary restrictions.
 
 ### Adapting AI Strategies
 
-- **Intelligent AI Adaptation**: Develop AI that can adapt its strategies based on player actions, aiming for Nash Equilibrium but also capable of unexpected moves to maintain challenge and unpredictability.
-- **Difficulty Scaling**: Use Nash Equilibrium principles to scale AI difficulty dynamically, making the game accessible for beginners while challenging for advanced players.
+Decide whether the AI is meant to win, teach, surprise, entertain or represent a character. A best-response policy can be a useful benchmark, but it might be too strong for the intended encounter. Vary behavior, reaction time and tactical options with those goals in mind. Test the resulting challenge rather than assuming stronger AI means better play.
 
 ### Dynamic Game Environments
 
-- **Evolving Challenges**: Design game environments that evolve over time, requiring players to continuously adapt their strategies. This can include dynamic weather systems, changing landscapes, or unpredictable world events.
-- **Responsive Game Mechanics**: Implement game mechanics that respond to players’ strategies, ensuring that no single strategy remains optimal indefinitely.
+Weather, changing resource locations and world events can alter available information or tactical value. That creates new decisions if players can respond to those changes. Random events that invalidate a plan with no possible response may simply make the result feel arbitrary.
 
 ## Challenges and Considerations
 
 ### **Overcoming Common Pitfalls**
 
-Designing for Nash Equilibrium in video games offers numerous benefits but also presents specific challenges that can impact the player experience. Understanding these pitfalls and knowing how to overcome them is crucial for effective game design.
-
 #### Avoiding Predictability and Monotony
 
-- **Dynamic Game Elements**: Introduce elements that change periodically, such as random events or evolving game worlds, to prevent the game from becoming too predictable and monotonous.
-- **Variable Player Goals**: Design games with multiple objectives or changing goals to ensure that strategies need to evolve and adapt, preventing a permanent equilibrium state.
+A stable strategy isn't automatically dull. It might give experienced players a reliable foundation for deeper decisions. Vary goals, contexts or opposing approaches when they serve the intended play, not simply to break stability.
 
 #### Balancing for All Skill Levels
 
-- **Scalable Difficulty**: Implement difficulty settings or adaptive difficulty systems that cater to a wide range of skill levels, ensuring that the game remains challenging but fair for all players.
-- **Skill-Based Matchmaking**: In multiplayer games, use skill-based matchmaking to pair players with similar skill levels, ensuring that no single player or strategy dominates the game.
+A strategy that works for an expert may demand execution a beginner hasn't learned. Represent skill and execution costs explicitly if they matter to the model. Matchmaking and difficulty settings can change who encounters whom or which challenge they face, but neither guarantees strategic balance.
 
 #### Encouraging Strategic Experimentation
 
-- **Rewards for Innovation**: Offer rewards or incentives for players who try different strategies, encouraging experimentation and preventing the game from settling into a single equilibrium.
-- **Feedback Systems**: Implement clear feedback systems that allow players to understand the effectiveness of their strategies, prompting them to reconsider and refine their approach.
+Make alternatives understandable. Players can't evaluate a counter if they don't know why their last attempt failed. [[Mastering Clear Action Feedback\|Clear action feedback]] can help them connect an outcome to their decision. Rewards for experimentation can also encourage trial, but check that they don't pay players to ignore the actual objective.
 
 #### Ensuring Game Longevity
 
-- **Regular Updates and Balancing**: Keep the game fresh and engaging by regularly updating it with new content, features, or balance adjustments to shift the equilibrium points.
-- **Community Engagement**: Engage with the player community to gather feedback and ideas for new strategies, features, or balance changes.
+A patch, new map or mechanic can change the strategic relationships of an existing game. Track those changes and the communities that have learned the older rules. Frequent disruption can make a game harder to learn or undermine earned mastery.
 
 #### Addressing Player Frustration
 
-- **Clear Communication**: Provide clear instructions and tutorials to help players understand complex game mechanics and strategies, reducing frustration and learning curves.
-- **Responsive Game Design**: Be responsive to player feedback regarding game balance and frustration points, and be willing to make necessary adjustments to improve the player experience.
+When players complain about an overpowered option, determine whether it is too effective, difficult to read, inaccessible to counter, or simply unfamiliar. Tutorials may help with the last two, while tuning may help with the first. Listen to feedback and observe actual play before choosing a fix.
 
 #### Designing for Multiple Player Types
 
-- **Consider Diverse Play Styles**: Design games that cater to various play styles, ensuring that different types of players can find effective strategies that suit their preferences.
-- **Balanced Risk and Reward**: Create a balanced risk-reward system that appeals to both conservative and aggressive players, ensuring that no single play style is overwhelmingly advantageous.
-
-By recognizing and addressing these challenges, game designers can leverage Nash Equilibrium to create engaging, balanced, and dynamically evolving games. Overcoming these common pitfalls is key to ensuring that games remain interesting and enjoyable for a diverse range of players over time.
+Some players prefer safe, consistent choices. Others seek difficult, high-reward plays. Model those differences if they influence the decision. Equal expected rewards do not mean players experience equal risk or enjoyment.
 
 ## **Leveraging Nash Equilibrium for Engaging Game Design**
 
-Incorporating Nash Equilibrium into video game design is more than just a theoretical exercise; it's a practical approach to creating deeply engaging and strategically rich gaming experiences. Below are detailed strategies and insights on how to effectively leverage Nash Equilibrium for engaging game design:
-
 ### Enhancing Strategic Depth
 
-- **Complex Decision-Making**: Design game scenarios that require players to make complex decisions, considering both their strategies and potential responses from others. This enriches the strategic depth and makes the gameplay more engaging.
-- **Multiple Winning Strategies**: Create games where there are several paths to victory, each representing a different Nash Equilibrium. This variety allows players to explore and find the strategy that best suits their playstyle.
+Look for decisions where the best response changes based on what other players can do. Meaningfully different plans can create opportunities for anticipation, deception and adaptation. Several paths to victory aren't necessarily several equilibria. Check individual deviations.
 
-### Fostering Player Engagement
+### Supporting Player Engagement
 
-- **Competitive Balance**: Use Nash Equilibrium to ensure that games remain competitively balanced. A well-balanced game keeps players engaged, as they feel that their skills and strategies genuinely impact the outcome.
-- **Dynamic Player Interactions**: Encourage dynamic interactions among players. When players are aware that their strategies influence others, it creates a more interactive and engaging experience.
+Competitive balance is a design goal, not something an equilibrium proves. Ask players whether they recognize their options, whether counterplay makes sense, and whether improving their decisions changes their outcomes. [[PENS Model\|PENS]] offers a separate lens on player motivation and experienced competence.
 
 ### Creating Adaptive Challenges
 
-- **Responsive Game Environments**: Develop game environments that adapt to player strategies, constantly presenting new challenges and preventing any static equilibrium from dominating the gameplay.
-- **Evolving Game Mechanics**: Introduce new elements or mechanics over time that can shift existing equilibria, encouraging players to continually adapt and rethink their strategies.
+Changing the rules over time can create new strategic situations. Before adding a mechanic intended to disrupt a stale strategy, prototype where it changes available actions or payoffs. Check whether the change brings other problems with it.
 
 ### Encouraging Exploration and Innovation
 
-- **Rewards for Strategic Innovation**: Implement reward systems that incentivize players to experiment with different strategies, fostering an environment of continuous exploration and innovation.
-- **Regular Updates and New Content**: Keep the game fresh and exciting by regularly introducing new content that can alter existing strategic landscapes, prompting players to explore new equilibria.
+Give players enough useful information to try an unfamiliar approach. A controlled practice encounter, a clear comparison of trade-offs or a different objective might help. Reward discovery when it fits the game, without making experimentation compulsory.
 
 ### Building Community and Learning
 
-- **Community Challenges and Events**: Host community challenges or events that encourage players to experiment with different strategies, fostering a sense of community and collective learning.
-- **Sharing Strategic Insights**: Create platforms or forums where players can share and discuss strategies, facilitating a deeper understanding of the game's strategic elements among the community.
+Community strategy guides, challenges and discussions help players discover what works. They can also amplify a popular strategy before its alternatives are understood. A designer should distinguish popularity from modeled effectiveness.
 
 ### Designing for Long-Term Engagement
 
-- **Progressive Difficulty and Complexity**: Design games that gradually increase in difficulty and complexity, ensuring that players remain engaged as their understanding and mastery of the game's strategies deepen.
-- **Analytics and Player Feedback**: Utilize player feedback and gameplay analytics to continuously refine and balance the game, ensuring that it remains engaging and enjoyable over time.
+As players learn, what counts as an interesting tactical decision may change. Progression and complexity can support learning when introduced at the right time. Revisit your model using playtest observations and analytics, and check whether changes in behavior reflect incentives, understanding, skill or something you haven't modeled yet.
 
+## Try it yourself
 
-By thoughtfully applying Nash Equilibrium in video game design, developers can create games that are not only fun and challenging but also rich in strategic depth. This approach leads to a more satisfying and immersive gaming experience for players, encouraging them to engage deeply with the game and explore the full range of strategic possibilities it offers.
+Return to the dungeon coordination table. Suppose you want players to choose Left more often.
+
+1. Is increasing the payoff for both choosing Left from 4 to 6 enough to eliminate the Right/Right equilibrium?
+2. What if one player who changes from Right to Left gets a payoff of 4 even when their partner stays Right?
+3. How could you change the information available to the players without changing the reward?
+
+**Check your reasoning:** The first change doesn't eliminate Right/Right. A player still drops from 3 to 0 by switching alone. In the second case, if switching alone gives a player 4 instead of 3, Right/Right is no longer an equilibrium. Communication or a shared route signal could help players coordinate in the third case, but the strategic model would need to specify how they use that information.
+
+## References
+
+- Nash, John F., Jr. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Nash, John (1951). *Non-Cooperative Games*. Annals of Mathematics, 54(2), 286-295.
+
+The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.

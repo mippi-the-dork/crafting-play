@@ -2,51 +2,108 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/prioritizing-player-agency/","dg-note-properties":{}}
 ---
 
-Player agency, the ability of players to make meaningful choices that influence the narrative, is a cornerstone of engaging and immersive game storytelling. In narrative design, prioritizing player agency empowers individuals to shape their unique experiences within the game world. This document explores the importance of player agency, provides guidance on successful implementations, and outlines best practices for ensuring it remains a focal point in narrative design.
+> **Status: Under Review.** This page combines research on agency in games with Crafting Play guidance for designing meaningful actions and choices.
 
-## Importance of Player Agency
+Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle.
 
-### **Personalized Engagement:**
+Player agency concerns the player's ability to act with intent and make a meaningful difference within the game. It's broader than branching narrative.
 
-Player agency allows players to interact with the narrative, making choices that align with their preferences. This personalized engagement enhances the overall gaming experience, fostering a stronger connection between the player and the game world.
+Janet H. Murray discusses agency as an experience of taking meaningful action and recognizing its results in *Hamlet on the Holodeck* (1997). Noah Wardrip-Fruin and colleagues' *Agency Reconsidered* (2009) describes agency as a relationship between the actions the player wants to take, the actions the game supports and the underlying computational model. Agency isn't simply the number of options provided.
 
-### **Enhanced Immersion:**
+The [[PENS Model]] describes autonomy as a related but different idea: the experience of acting willingly. A game can offer many consequential choices that a player doesn't want to make, or a narrow set of actions that a player willingly embraces.
 
-Granting players agency immerses them more deeply in the game's universe. The ability to influence the story creates a more dynamic and participatory narrative, pulling players into the fictional world.
+## Different ways players exercise agency
 
-### **Replayability and Divergent Paths:**
+| Form | Example |
+| --- | --- |
+| Tactical | Choose whether to confront, avoid or distract a threat. |
+| Spatial | Choose a route through a space or the next destination to investigate. |
+| Strategic | Choose how to invest resources and which risks to accept over time. |
+| Expressive | Customize a character, build a space or respond to a situation in a way that expresses a preference. |
+| Interpersonal | Decide how to help, challenge or communicate with another character or player. |
+| Narrative | Make a decision that changes events, relationships or how a story develops. |
 
-Player agency introduces the potential for multiple narrative paths, enhancing replayability. Games with divergent storylines based on player choices provide a reason for players to revisit the game and explore alternative outcomes.
+These forms often overlap. The player who chooses to remain behind to help a companion is making a tactical, interpersonal and possibly narrative decision at the same time.
 
-### **Emotional Impact:**
+Agency isn't an instruction to make every part of a game open-ended. A carefully authored puzzle might have one intended solution while giving players meaningful control over the process of discovering it. A narrative can have a fixed outcome while allowing people to shape how they respond to it.
 
-When players have agency in shaping the narrative, the emotional impact of the story is heightened. Choices that reflect the player's values or preferences create a more profound emotional connection with the characters and events.
+## What makes a choice meaningful?
 
-## Best Practices for Ensuring Player Agency
+A choice needs a purpose within the experience. The player should have a reasonable understanding of the action they're taking, even if they don't know all of its consequences.
 
-### **Meaningful Choices:**
+| Design concern | Question |
+| --- | --- |
+| Intent | Does the player have a reason to prefer one action over another? |
+| Available actions | Does the game support meaningful ways to pursue that intent? |
+| Information | Can the player understand the choices and their relevant uncertainties? |
+| Consequences | Does something meaningful differ in the game, the player's activity or the expression of their role? |
+| Feedback | Can the player recognize how the game responded, immediately or when the consequence becomes relevant? |
+| Constraint | Does a restriction serve the intended experience, or does it undermine the player's ability to act with intent? |
 
-Ensure that player choices have substantive consequences within the narrative. For example, in the game #Mass_Effect," decisions made by the player significantly influence the game's ending and the fate of characters, creating a sense of responsibility.
+Feedback doesn't mean revealing every hidden result in advance. A mystery game needs uncertainty. Make the nature of the choice readable without removing the reason to be curious or concerned about it. See [[Clarity Model]] and [[Feedback Loop for Creative Choices]].
 
-### **Consistent Character Alignment:**
+## A worked example: returning for a companion
 
-Maintain consistency between the player's choices and the established traits of the protagonist. In #The_Witcher 3: Wild Hunt," the choices made by the player align with Geralt of Rivia's personality, ensuring a coherent narrative experience.
+In the expedition from [[Emotional Journey Mapping]], the player discovers that a companion is missing. The player can search for them, leave to get help or escape alone.
 
-### **Balanced Constraints:**
+| Option | Trade-off | Design requirement |
+| --- | --- | --- |
+| Search now | Risk the player's safety to find the companion. | Make the search a viable activity with readable risks. |
+| Seek help | Spend time traveling in the hope of a safer solution. | Establish why help might be available and what the delay could mean. |
+| Escape | Prioritize the player's immediate safety. | Acknowledge the decision and its consequences rather than silently treating it as a mistake. |
 
-While providing agency, introduce constraints that add tension and challenge to decision-making. In #Life_is_Strange, choices are impactful, but constraints, such as limited time to decide, add a layer of pressure, enhancing the emotional weight of decisions.
+The options don't have to lead to three entirely different endings. They could affect the route, resources, the state of the relationship or which scenes are available. The game should be honest about the scope of what the player can influence.
 
-### **Feedback and Consequences:**
+If the companion must disappear for the story to work, don't pretend the player can prevent it. Agency can be present in the response to an unavoidable event. If the game implies that a rescue is possible when all options actually lead to the same unacknowledged outcome, the problem may be misleading communication rather than the absence of a branch.
 
-Offer clear feedback on the consequences of player choices. In #Telltales_The_Walking_Dead, the game provides immediate feedback on the impact of decisions, shaping the narrative and character relationships.
+See [[Narrative Branching]] for managing narrative structures and [[Forging Emotional Bonds - Player Empathy and Connection]] for establishing the relationship before the decision.
 
-### **Narrative Flexibility:**
+## Working with authored characters and constraints
 
-Design the narrative with flexibility to accommodate divergent paths. #Detroit_Become_Human offers a narrative structure that adapts based on player choices, resulting in multiple branching storylines.
+An authored protagonist has established traits, history and goals. Choices can explore how the character responds to a situation without letting them act in every imaginable way. An open-ended role-playing game may instead let players define more of the character's priorities.
 
-### **Dynamic Dialogue Systems:**
+A restriction creates an interesting trade-off when it makes decisions matter. Limited resources can give a choice weight, and a time limit can create urgency. Neither is necessary for every emotional decision. Consider whether the player has enough time and information to act, including accessibility requirements.
 
-Implement dynamic dialogue systems that reflect player choices in character interactions. In #The_Outer_Worlds, player decisions during dialogues affect the overall story and interactions with non-player characters.
+If the game requires a time-sensitive decision, define what happens when the player doesn't respond. A default, pause option or other accommodation may be appropriate depending on the experience.
 
+### Narrative flexibility and production cost
 
-Ensuring and prioritizing player agency in narrative design elevates the gaming experience by providing players with the ability to influence and shape the story. Through meaningful choices, consistent character alignment, balanced constraints, clear feedback, narrative flexibility, and dynamic dialogue systems, designers can create narratives that resonate with players on a personal level. Player agency not only enhances immersion but also contributes to the emotional impact and replayability of games, making it a fundamental aspect of narrative design.
+Branches are expensive. A separate cinematic, recorded dialogue, quest state and environment for every choice creates content and QA costs that grow quickly.
+
+| Approach | What the player can affect | Production consideration |
+| --- | --- | --- |
+| Expressive response | How a character responds within an authored outcome. | Acknowledge the response without promising a different ending. |
+| Local consequence | Resources, encounter state, relationships or immediate events. | Test state combinations and feedback. |
+| Reconverging branch | A distinct route or scene before returning to a shared narrative path. | Preserve relevant history when paths converge. |
+| Persistent branch | Major events, available characters or ending conditions. | Plan content dependencies, save state and edge cases early. |
+
+Dynamic dialogue can acknowledge important choices without remembering every action. Define which states the character needs to know, how competing conditions are prioritized and what happens if no authored response fits.
+
+## Examples from games
+
+| Game | Agency to examine |
+| --- | --- |
+| #Mass_Effect | Dialogue and decisions can change relationships, character outcomes and parts of the story. Look at which effects are immediate or delayed. |
+| #The_Witcher 3: Wild Hunt | Players make decisions within Geralt's established role. Consider how authored characterization and alternative approaches can coexist. |
+| #Life_is_Strange | Rewinding time in many situations lets the player explore alternatives, while some decisions and events have constraints that limit what can be changed. |
+| #Telltales_The_Walking_Dead | Timed decisions, dialogue and later character reactions provide different kinds of feedback. Not all decisions create large narrative branches. |
+| #Detroit_Become_Human | Decision-heavy scenes can lead to different paths and outcomes. Consider the cost of accounting for those paths and acknowledging consequences. |
+| #The_Outer_Worlds | Dialogue and character build can interact with quest outcomes, faction relationships and ways of resolving situations. |
+
+These examples illustrate different structures, not a ranking of which game has the most agency. More branches can support replayability, but a game with a single authored story can offer meaningful systemic and expressive agency.
+
+## Testing whether agency works
+
+Ask players what they wanted to do, what they thought was possible and what they understood about the result. Compare those responses with the actions the game actually supported.
+
+If they expected to be able to help someone but couldn't, find out why that expectation formed. You might need to support the action, clarify the constraint or change the situation that implied it was possible.
+
+If players understand the choice and voluntarily accept the limitation, the constraint may be working as intended. If they feel a choice was pointless because the game never recognizes it, investigate the consequence and its feedback.
+
+Use [[Building and Maintaining Player Trust]] when a feature establishes promises about choices and consequences, and [[Defining Success Metrics]] when evaluating agency through research. A player isn't required to feel immersion, attachment or satisfaction simply because the game provided a decision.
+
+## Further reading
+
+- Murray, Janet H. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace*. 1997.
+- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. *Agency Reconsidered*. DiGRA, 2009.
+- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.

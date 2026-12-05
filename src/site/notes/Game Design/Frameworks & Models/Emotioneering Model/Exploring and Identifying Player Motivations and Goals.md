@@ -2,83 +2,78 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/exploring-and-identifying-player-motivations-and-goals/","dg-note-properties":{}}
 ---
 
-Understanding player motivations and goals is a multifaceted process crucial to effective game design. It involves delving into the psychology of players, considering their diverse preferences, and aligning these insights with the overall Emotioneering framework. This comprehensive exploration is essential for creating games that not only captivate but also fulfill the unique desires and aspirations of the target audience.
+> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-## Importance of Player Motivations and Goals
+A player goal is what someone is trying to accomplish. A motivation is why it matters to them.
 
-### **Personalized Engagement:**
+Two players can be trying to reach the same mountain peak for different reasons. One wants to test their traversal skill, while the other wants to know what the view looks like. A third player might be following a friend. If you design the mountain exclusively around a time trial, you may be working against two of those motivations.
 
-Recognizing the diversity of player motivations allows designers to create personalized gaming experiences. By tailoring aspects of the game to individual preferences, designers can establish a deeper, more meaningful connection between players and the game world.
+The distinction matters because behavior alone rarely tells us why someone did something. Use the [[PENS Model]] to examine autonomy, competence and relatedness. [[Octalysis Framework]] offers another vocabulary for studying incentives and activities. [[The Player Fantasy Motivation Framework]] helps connect reasons for playing to the fantasy the game offers.
 
-- Example: In an open-world adventure game, diverse character customization options cater to players with different motivations. Those seeking self-expression find satisfaction in crafting unique avatars, while competitive players may focus on optimizing characters for strategic advantages.
+## Why motivation matters
 
-### **Long-Term Retention:**
+Knowing what someone values helps us make decisions about the experience rather than just adding features.
 
-Games that align with player motivations and goals are more likely to achieve long-term success. By tapping into what drives players, designers can create compelling content that sustains interest and encourages continued engagement.
+| Design concern | What understanding motivation can help us do |
+| --- | --- |
+| Personal engagement | Offer choices or activities that suit different reasons for playing. |
+| Continued play | Understand what brings people back and what makes them want to stop. |
+| Community | Support compatible goals, voluntary cooperation and safe competition. |
+| Advocacy | Understand why someone would recommend the game to a friend. |
+| Monetization | Determine whether optional purchases offer understandable value without undermining play or pressuring spending. |
 
-- Example: A game with a dynamic storyline that adapts to player choices caters to the motivation for exploration and agency. Players invested in the narrative will be motivated to replay the game to discover alternative story paths, contributing to long-term retention.
+Engagement isn't always something you should maximize. A player who finishes a short game, enjoyed it and tells a friend is a success even if they never open it again. Don't treat a player who chooses to stop as a design failure.
 
-### **Community Building:**
+## Finding out what players want
 
-Understanding player motivations contributes to fostering a sense of community among players. Shared motivations create a collective identity, encouraging players to engage with each other, share experiences, and contribute to a thriving game community.
+### Surveys and interviews
 
-- Example: In a massively multiplayer online role-playing game (MMORPG), players with a shared motivation for collaborative raid experiences form guilds. The shared goal of conquering challenging raids enhances social interactions, fostering a strong and interconnected community.
+Ask people about actual experiences. "Why did you choose this route?" is easier to answer accurately than "What motivates you as a gamer?" Broad questions can still be useful when recruiting participants or exploring preferences, but don't rely on a self-description to predict every decision.
 
-### **Player Advocacy:**
+| Question | What it helps us understand |
+| --- | --- |
+| What were you trying to accomplish? | The player's immediate goal. |
+| Why did that matter to you? | The reason behind it. |
+| What alternatives did you consider? | Their understanding of opportunities and trade-offs. |
+| What made you keep going or stop? | Enjoyment, pressure, difficulty, satisfaction or outside constraints. |
+| What would you change about the experience? | Problems and unmet preferences. |
 
-Players whose motivations align with the game's design are more likely to become advocates for the game. They share positive experiences, recommend the game to others, and contribute to a positive online presence, attracting new players.
+Avoid leading questions such as "Did that satisfying reward make you want to play more?" You're supplying both the answer and the motive.
 
-- Example: Players motivated by a deep narrative might create content, such as fan fiction or videos, showcasing their love for the game's storytelling. This user-generated content becomes a powerful tool for promoting the game within the larger gaming community.
+### Analytics and player behavior
 
-### **Monetization Opportunities:**
+Behavioral data can show what happened at scale. It can't independently establish what a player enjoyed or why they acted.
 
-Understanding player motivations can inform strategic monetization approaches. By offering in-game purchases or additional content that aligns with player goals, designers can create revenue streams that enhance, rather than detract from, the player experience.
+Suppose most players use the same weapon. It could fit their preferred playstyle, be the only weapon they've unlocked, be significantly stronger than the alternatives or simply be the weapon the tutorial taught them to use. Investigate those possibilities before designing another similar weapon.
 
-- Example: In a simulation game where players are motivated by customization, offering cosmetic items as in-game purchases provides a revenue stream. These items don't impact gameplay but enhance the player's ability to express themselves, creating a win-win situation.
+Collect only useful data, communicate what you're collecting and respect consent and privacy. Compare events with actual gameplay context, observations and player reports. See [[Defining Success Metrics]].
 
-## Exploration and Identification Process
+### Community interaction
 
-### **Player Surveys and Feedback:**
+Playtest groups, interviews, forums and community channels can reveal what players value, misunderstand or find frustrating. They can also surface goals the team didn't anticipate. A feature intended for competitive play might become a place where friends hang out.
 
-Gathering direct insights from players through surveys is a valuable method for understanding their motivations and goals. Questions can be designed to explore preferred genres, desired challenges, and the emotional experiences players seek.
+Remember that vocal community members don't necessarily represent the whole audience. People who stopped playing, play quietly or never participate in a forum can have important perspectives. Recruit beyond the easiest group to reach, and don't assume the loudest request is the most useful design change.
 
-- Example: A survey might reveal that a significant portion of players in a strategy game values the sense of accomplishment. Designers can then focus on creating challenging levels with clear objectives to fulfill this motivation.
+### Iterative prototyping
 
-### **Analytics and Player Behavior:**
+You can test a motive without building a complete game. Give people two ways to approach the same small encounter and observe what they do.
 
-Analyzing in-game behavior, such as the choice of characters, playstyle, and progression paths, provides valuable insights into what motivates players. Frequent engagement with competitive aspects may indicate a drive for achievement.
+For example, in a prototype traversal challenge, one path is technically difficult but direct, while another is safer and offers an interesting discovery. Let players choose and ask why. Revise the routes based on what you learn, and test with a different group. Keep the reward, time cost and information available to players in mind when interpreting the choice.
 
-- Example: Observing that players consistently choose competitive multiplayer modes over single-player experiences indicates a motivation for social interaction and competition. Game updates can then prioritize features that enhance the multiplayer experience.
+See [[Aligning Player Expectations Through Iterative Prototyping]].
 
-### **Community Interaction:**
+## Best practices
 
-Actively participating in gaming communities, forums, and social media platforms allows designers to observe discussions around player motivations. Engaging in conversations unveils firsthand accounts of what players seek in their gaming experiences.
+Treat a player profile as a working hypothesis, not a permanent label. Players' priorities change as they learn, socialize, become tired or find a new activity. An experienced builder in a sandbox may want guidance when they try the combat system for the first time.
 
-- Example: A designer participating in a community forum might discover that players of a simulation game are motivated by the desire for creativity. This insight can guide the inclusion of robust building and customization features in future updates.
- 
-### **Iterative Prototyping:**
+Use [[Understanding Player Archetypes for Tailored Gaming Experiences]] and [[Creating Detailed Personas]] to organize what you've learned. Keep the evidence, assumptions and known gaps attached to those profiles.
 
-Through iterative prototyping, designers can experiment with different gameplay elements and observe player responses. This process helps in fine-tuning the game to better align with the identified motivations and goals.
+Before making a design change, identify which motive and which player goal it serves. Be honest about conflicts. Competitive fairness might require restrictions that limit creative expression, while unrestricted cooperation might make a survival challenge less demanding. Test the trade-off against the experience the game is meant to provide.
 
-- Example: In a game prototype, designers introduce both linear and non-linear progression paths. Analyzing player reactions helps identify whether the audience is motivated by a guided narrative or values open-world exploration.
+Don't turn understanding motivation into a way to exploit players' vulnerabilities. Optional purchases should be clear, fair and genuinely optional. A player's decision to spend money or return every day isn't proof that the design is serving them well.
 
-## Best Practices
+## Further reading
 
-**Segmentation of Audience:** Recognize that player motivations can vary widely. Segment the audience based on common motivations, such as competition, exploration, storytelling, and social interaction, to create targeted gaming experiences.
-
-- Example: For a game with a diverse player base, designers might implement different game modes, each catering to a specific motivation. Competitive modes for those seeking challenges, narrative-focused modes for story enthusiasts, and collaborative modes for social players.
-
-**Story-Driven Design:** Prioritize narrative elements in game design if a significant portion of the audience values immersive storytelling. Craft compelling narratives that resonate with the identified emotional and motivational triggers.
-
-- Example: Understanding that a substantial portion of players enjoys rich storytelling, a game designer incorporates intricate character backgrounds and lore. This aligns with the motivation for immersion and emotional connection.
-
-**Dynamic Challenges:** For players motivated by challenge and achievement, introduce dynamic difficulty levels or adaptive challenges. This ensures that the game consistently aligns with the player's skill and motivation level.
-
-- Example: In a sports simulation game, the adaptive AI adjusts difficulty based on the player's performance. This ensures that both casual players and competitive enthusiasts find the level of challenge that aligns with their motivation.
-
-**Inclusive Features:** Incorporate features that cater to a spectrum of motivations. This inclusivity ensures that the game appeals to a broader audience with diverse preferences, contributing to a vibrant and engaged player community.
-
-- Example: A game with a crafting system appeals to players motivated by creativity, while competitive leaderboards cater to those seeking recognition. The combination of these features creates an inclusive environment that caters to various player motivations.
-
-
-Exploring and identifying player motivations and goals is an ongoing process that requires a combination of direct feedback, data analysis, and a keen understanding of player behavior. By integrating these insights into the game design process, designers can create experiences that not only captivate players but also fulfill their intrinsic motivations, laying the groundwork for a successful and emotionally resonant gaming journey.
+- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.
+- Ryan, Richard M. and Edward L. Deci. *Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*. Contemporary Educational Psychology, 2000.
+- Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.

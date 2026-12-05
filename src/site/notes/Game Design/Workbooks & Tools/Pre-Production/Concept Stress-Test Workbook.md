@@ -2,101 +2,97 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/concept-stress-test-workbook/","dg-note-properties":{}}
 ---
 
+> **Status: Under Review.** This is a Crafting Play workbook for concept validation. The thresholds and worked example are illustrative, not validated diagnostic cutoffs.
+
 # How to Use This Workbook
 
 ### 1. Purpose & Mindset: The Architectural Stress-Test
 
-Most early-stage game concepts fail not from a lack of creativity, but from **unexamined systemic friction**, mechanics, camera angles, pacing requirements, and scope demands that quietly fight each other under the hood.
+A pitch can sound great on paper and fall apart as soon as you try to play it. Imagine aiming a tank cannon while managing an army and trying to fix a factory that supplies your ammo. All three systems may be fun in their own games, but what happens when they ask for the same player's attention at the same time?
 
-This workbook is not a brainstorming tool, nor is it meant to kill your enthusiasm. It is an **operational filter**. Its sole purpose is to act as a simulated preproduction audit: exposing hidden structural faults, cognitive traps, and scope explosions _before_ you write a single line of code or sink months into prototyping.
+Use this workbook after [[Unfiltered Ideation & The Context Dump]]. It helps you turn a feature list into decisions about what to prototype, where systems could conflict and what you need to learn before committing production time. Look for risks, not reasons to kill promising ideas.
 
 ### 2. Prerequisites: What to Bring to This Session
 
-Before starting Phase 1, gather your raw material. This workbook is designed as the operational companion to the broader [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] section. If you haven't reviewed the core principles yet, start there to understand genre as scaffolding rather than a restrictive box.
+Bring the material you've gathered, even if it's messy. [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] explains the genre patterns you'll be working with. Use those patterns to understand the idea, not to decide what your game is allowed to be.
 
-- **The "Word Vomit" Pitch:** A raw document, bulleted list, or mental braindump containing every feature, mechanic, camera angle, moment, and idea you want in the game.
-    
-- **The Inspiration Triad:** 2 to 3 existing games that represent major pillars of your idea (e.g., _"Battlezone II for direct vehicle possession + Satisfactory for factory automation + Command & Conquer for map strategy"_).
-    
-- **Reality Constraints:** A candid assessment of your team size (e.g., solo indie, student pair), primary target platform, and available development time.
-    
+- **The "Word Vomit" Pitch:** Your raw list of mechanics, perspectives, features and moments you want to create. Keep it unfiltered for now.
+
+- **The Inspiration Triad:** Two or three references that demonstrate the parts you want to explore. For example, *Battlezone II* for vehicle combat mixed with strategy, *Satisfactory* for logistics and *Command & Conquer* for map-level control. The sample pitch used throughout this workbook is hypothetical, not an analysis of how those development teams worked.
+
+- **Reality Constraints:** Team size, skills, target platform and available time. If you're a solo developer or a student pair, that changes the scope of the questions you can afford to answer. A larger team still needs to identify its dependencies.
 
 ### 3. The 3-Step Micro-Framework
 
-Every phase in this workbook uses a standardized 3-step loop. Work through each phase sequentially, do not skip ahead, as each phase builds directly on the outputs of the previous one.
+Each phase has three steps. Start in order so each builds on the previous one. Go back when you learn something that changes an earlier assumption.
 
 |**Step**|**Phase Stage**|**Primary Action**|**Expected Output**|
 |---|---|---|---|
 |**Step 1**|**Concept Guardrail**|Read & Understand|Learn the core design principle and failure mode|
 |**Step 2**|**Stress-Test Audit**|Analyze & Evaluate|Complete the audit table and run the Red Flag diagnostic test|
-|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the finalized, validated Markdown block to your vault|
+|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the updated Markdown block, decisions and open questions to your vault|
 
 #### Step 1: Read the Concept Guardrail
 
-Each section begins with a plain-English explanation of a critical game design trap (e.g., _Cognitive Overload_, _Perspective Clashes_, _Multiplicative Scope_). Read this first to understand the theoretical failure state you are trying to avoid.
+Read the design problem and the conditions under which it can show up. Two mechanics might compete for the same input or demand attention in different places.
 
 #### Step 2: Complete the Audit & Run Diagnostics
 
-Fill out the provided Obsidian-compatible audit table using your game's specific features. Then, evaluate your entries against the **Red Flag Warning**.
+Fill out each audit table using your own mechanics. Use the **Red Flag Warning** to identify where you need more information. You can copy the table into Obsidian or another Markdown editor.
 
-- The Red Flag is a pass/fail diagnostic. If your entries trigger the Red Flag condition, you **must apply one of the Resolution Protocols** listed in that section before moving to the next phase.
-    
+- A red flag is an alert, not a diagnosis. Record the risk, the evidence you have and how you will investigate it. Choose a resolution candidate, defer it with a reason, or set up a test. A checked box does not prove that the problem has been fixed.
 
 #### Step 3: Copy the Spec Sheet Entry
 
-Each phase ends with a modular Markdown block. As you complete and resolve each phase, copy its corresponding code block into your local design workspace (Obsidian, Notion, or local Markdown file). By the end of Phase 5, these entries will synthesize into a complete, buildable **Preproduction Brief**.
+Copy the modular Markdown block at the end of each phase into your notes. By Phase 5 you have a first preproduction brief, with assumptions and decisions you can test. It is not a technical specification or proof that the game will work.
 
 ### 4. Protocol: How to Handle a Red Flag Warning
 
-When an audit table triggers a **Red Flag Warning**, do not ignore it or assume "I'll figure it out during coding." An unresolved Red Flag in preproduction turns into a dead-end prototype in production.
+Don't ignore a red flag or postpone it with "I will figure it out during coding." Write down what could go wrong and how costly it would be to find out later. Some risks can be accepted, others need a prototype or a different rule.
 
-When a Red Flag is triggered, choose one of three explicit actions:
+These three options are useful starting points. Choose a combination or record why the risk needs to stay open.
 
 |**Action Path**|**Operational Meaning**|**When to Use It**|
 |---|---|---|
-|**A. Apply Systemic Rule**|Invent a clear, hard-coded rule that resolves the clash (e.g., camera switches automatically, automated AI protects player during map view).|When the clash involves two mechanics that are both critical to the core fantasy.|
-|**B. Revert to Convention**|Strip away your custom innovation on that mechanic and default to standard industry conventions (e.g., standard WASD, standard RTS minimap).|When the clash is caused by over-innovating on secondary systems (saving your Innovation Budget).|
-|**C. Cut to MVG**|Move the conflicting mechanic out of the initial prototype scope and into the "Deferred / Post-Validation" list.|When the clash requires complex tech (e.g., dynamic multiplayer networking) that threatens the project's viability.|
+|**A. Apply Systemic Rule**|Propose a rule that resolves the clash, such as a camera transition or AI protection during map view. Test its effect.|When both mechanics serve the player fantasy and their interaction needs work.|
+|**B. Revert to Convention**|Test a more familiar approach, such as standard movement or a conventional minimap.|When novelty on a secondary feature adds learning cost without enough benefit.|
+|**C. Cut to MVG**|Move the mechanic out of the first prototype scope if the test can still answer its question. Record the dependency and when to revisit it.|When an expensive feature is not required to test the hypothesis.|
 
 ### 5. Recommended Execution Flow
 
-1. **Set aside 60–90 minutes** of uninterrupted focus time.
-    
-2. **Open your local notes app** (e.g., Obsidian) side-by-side with this workbook page.
-    
-3. **Work linearly:** Process Phase 1 through Phase 5, copying each completed Markdown block into a single master document titled `[Project Name] - Concept Stress-Test Brief`.
-    
-4. **Final Check:** Review your master deliverable against the scope boundaries set in Phase 5 before writing your first prototype task.
-    
+1. **Set aside 60 to 90 minutes** for a first pass if that fits your project. Do not rush a problem that needs more investigation.
 
+2. **Open your notes** beside the workbook so you can keep a separate version of the audit.
 
+3. **Work through Phases 1 to 5.** Copy your entries into a single document named `[Project Name] - Concept Stress-Test Brief`. Revisit earlier entries when a decision changes.
+
+4. **Check the brief.** Before writing prototype tasks, confirm that the scope includes everything needed to answer the current questions.
 
 # Phase 1: Unpacking the Raw Pitch (Deconstruction)
 
 ### Step 1: Concept Guardrail
 
-When inspiration strikes, high-concept pitches are usually expressed as a "feature heap", a loose collection of camera angles, reference games, mechanical wishlists, and cool moments (_"It's Battlezone meets Satisfactory with dynamic base building!"_).
+A pitch like "Battlezone meets Satisfactory with dynamic base building" tells us what inspired the idea, but not what the player actually does. First, separate the features by the job they serve.
 
-The fatal mistake beginners make is treating all features on their wishlist as equally important. In reality, a game's architecture relies on a strict hierarchy. Before you can evaluate whether your genres collide, you must unpack your pitch into three distinct mechanical tiers:
+Not every item on a feature list serves the same purpose. Sort the ideas into three tiers so you can reason about what they contribute. Some games have several equally important loops. The categories are tools, not a fixed architecture.
 
-1. **The Core Genre Engine (The 30-Second Loop):** The foundational mechanics the player performs constantly (e.g., aiming, driving, shooting, selecting units). This loop must account for **70% or more of moment-to-moment playtime** and must be fun in a blank grid environment with zero secondary systems active.
-    
-2. **Supporting / Enabling Loops:** Systems that create context, resource pipelines, or progression for the Core Engine (e.g., factory belts producing tank shells, base turrets defending spawn, tech trees unlocking heavy chassis).
-    
-3. **Cosmetic & Flavor Elements:** Visual, thematic, or custom flourishes that provide aesthetic satisfaction but carry zero systemic weight (e.g., vehicle paint jobs, destruction physics effects, lore entries).
+1. **The Core Genre Engine (The 30-Second Loop):** The actions and rules the player returns to, such as aiming, driving, shooting or selecting units. For this exercise, 70% of active play is an example focus target, not a required percentage. Pick a useful time window for your game. A greybox, a rough playable space built with simple geometry, can isolate an interaction if you include the systems it depends on.
 
->Not sure which genre bucket your mechanics belong to? Consult the [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] to review standardized genre definitions, primary mechanics, and typical secondary loops before filling out your audit table.
+2. **Supporting / Enabling Loops:** Systems that create context, resources or progression for the main interaction. Factory belts could supply tank shells, base turrets could protect the spawn and a tech tree could unlock heavy vehicles. Some enabling systems are essential even when they occupy little active playtime.
+
+3. **Cosmetic & Flavor Elements:** Presentation or customization that may not change the core rules, such as vehicle paint, destruction effects or lore entries. They can still contribute to the intended experience and may affect readability. Don't assume they have no value.
+
+> Not sure which genre bucket your mechanics belong to? Consult the [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] to compare genre conventions, primary mechanics and typical supporting loops before filling out your audit table.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
 #### Instructions for the Creator
 
 1. Take your raw "word vomit" pitch document.
-    
+
 2. List every single mechanic, system, camera perspective, and feature you envisioned into the table below.
-    
-3. Assign each feature to a category, estimate its moment-to-moment playtime footprint, and answer: **"If I delete this feature right now, does the core 30-second interaction break?"**
-    
+
+3. Estimate active time over a defined scenario. For each item, ask whether removing it changes the intended interaction. Record indirect dependencies and simultaneous actions separately. Overlapping activities can add up to more than 100%, so don't force them to total 100 unless you are using exclusive categories.
 
 #### Phase 1 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
@@ -108,267 +104,278 @@ The fatal mistake beginners make is treating all features on their wishlist as e
 |Base building & defensive turret placement|Supporting Loop|10%|**No** (Defends Factory)|Base Builder / Tower Defense|
 |Custom vehicle paint jobs & cosmetic chassis skins|Cosmetic / Flavor|0%|**No**|Visual Customization|
 
+The sample table uses exclusive, estimated active time categories, before any prototype has been built. Its two core rows total 75%. It does not trigger the example 60% threshold or the three-genre condition below. That does not establish that it works. The important risk is that the two core rows use different views and need attention during the same encounter. Phases 2 and 3 will explore that.
+
 #### Red Flag Diagnostic 1.1: The Buried Core Engine
 
-Evaluate your completed audit table against these two pass/fail conditions:
+Use these two example warning conditions to examine the pitch. Adjust the thresholds for your project and record how you estimated active playtime.
 
 - **Condition A (Divergent Focus):** Is your _Core Engine_ category responsible for **less than 60%** of total estimated playtime?
-    
+
 - **Condition B (Tri-Engine Collision):** Does your _Core Engine_ category contain primary mechanics from **3 or more distinct genres** that require different camera angles or input schemes during the same 30-second window?
-    
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your pitch has triggered **Red Flag 1.1: The Buried Core Engine**. Your core loop is fractured, meaning players will feel confused about what the game actually _is_ at its moment-to-moment level.
+> - If you answered **YES** to either condition, flag the risk that the main loop is hard to identify or that concurrent actions compete for attention. Test whether players understand what to do and when. The threshold is an investigation prompt, not evidence of failure.
 >     
 
 #### Resolution Protocol for Red Flag 1.1
 
-If Red Flag 1.1 is triggered, you must execute one of the following two fixes before proceeding to Phase 2:
+If Red Flag 1.1 is triggered, use an option below to clarify the main loop, or document why multiple loops need to remain central.
 
 ##### Protocol A: The Primary Anchor Assignment (Recommended)
 
-You cannot have three "equal" core genres in a single moment-to-moment loop. You must choose **ONE Primary Anchor Genre** as your Core Engine, and demote the other genres to Supporting Loops.
+Picking one primary anchor can make a prototype easier to reason about. In this example, make FPS the focus and use strategy and automation to support it. If the appeal relies on all three interacting, retain them in the test and investigate how the player transitions between them.
 
-- _Before (Unstable):_ Equal parts FPS (33%) + RTS (33%) + Automation (33%).
-    
-- _After (Stable):_ **FPS is the Anchor (70%)**. RTS map commands become a supporting tactical overlay (20%). Automation becomes a passive background pipeline (10%).
-    
+- _Before (risk to investigate):_ roughly equal attention to FPS, RTS and automation, around a third each.
+
+- _Candidate revision:_ FPS is the anchor (70%), RTS commands support it (20%), and automation runs in the background (10%). These are hypothetical estimates, not measured playtime.
 
 ##### Protocol B: The 30-Second Gray-Box Isolation Test
 
-Imagine a grey, untextured flat grid with no terrain, no base building, no factory belts, and no lore.
+Imagine a small greybox with no decorative environment and no unnecessary systems. For this pitch, test the direct combat action in a small space first.
 
-1. Place your player character and two enemies in that grey box.
-    
-2. What input are they making? (e.g., aiming and firing a tank cannon).
-    
-3. **Rule:** If that grey-box interaction is not inherently satisfying within 30 seconds, delete every Supporting Loop on your list until you fix the core interaction.
-    
+1. Place a controllable vehicle and two enemies in the test space. Use a simple ground plane if terrain is not part of the question.
+
+2. Observe aiming, firing, repositioning and recovery. Which parts of that interaction make the player's choices matter?
+
+3. Test whether the action is useful and readable within a representative engagement. If it fails, investigate the cause. Do not remove a supporting system if the experience requires it. A tank that is supposed to rely on resupply needs a stand-in for resupply.
 
 ### Step 3: Spec Sheet Entry
 
-Once your pitch is successfully deconstructed and validated, copy the code block below into your local notes app (Obsidian/Notion) and fill it out with your finalized values.
+Copy the block into your notes with your current assumptions, decisions and questions.
 
-Markdown
-
-```
+```markdown
 ### Phase 1: Concept Deconstruction
 - **Working Title:** 
 - **Primary Anchor Genre (Core Engine):** 
-- **The 30-Second Core Loop (What the player does constantly):**
+- **The 30-Second Core Loop (representative interaction):**
 - **Supporting Systems (Secondary Loops):**
   1. 
   2. 
   3. 
-- **Explicit Non-Essential List (Features removed from core loop):**
-  - 
+- **Explicit Non-Essential List (features and reasons):**
+  -
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
-
-
 
 # Phase 2: Player Fantasy & Motivation Alignment
 
 ### Step 1: Concept Guardrail
 
-Every video game genre satisfies a specific **psychological payback**. Players choose an FPS for the adrenaline of twitch mastery, an RTS for the satisfaction of strategic dominance, or an automation game for the serene feeling of bringing order to chaos.
+Start with the player fantasy, the role, capability or experience the game is trying to support. You might want players to feel like skilled frontline pilots, commanders making decisions about territory or engineers optimizing a factory. Those are possible goals, not universal reasons people choose an FPS, RTS or automation game. [[PENS Model]] offers a separate perspective on motivation, and [[Defining Emotional Objectives in Game Design]] can help express an experience goal in testable language.
 
-The trap in multi-genre design is **Cognitive Discord**, combining mechanics that demand conflicting mental states at the exact same moment.
+One risk in a hybrid is **Cognitive Discord**, the workbook's name for demands that conflict in timing, attention or thinking style. Different demands can also create interesting pressure when the player has ways to manage them.
 
-If your game asks a player to line up a high-precision headshot while simultaneously warning them that a factory belt 3 miles away has jammed, you aren't giving them two fun games at once. You are causing **attention fatigue**. To make a hybrid work, you must map the psychological drivers of your pitch and ensure their pacing requirements don't fight for the same brain space.
+If the player needs to line up a precise shot while a factory belt far away has jammed, both systems might compete for their attention. That can produce tension if they have meaningful ways to prioritize, or frustration if they cannot respond. Map the demands, then test what happens.
 
->To better understand how different genres satisfy specific psychological drives (e.g., Mastery, Strategy, Autonomy, Immersion), review [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. Pay close attention to how conflicting pacing profiles create cognitive friction.
+> For a way to explore the relationship between genre conventions and possible player motivations, read [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. Look for where the intended experiences put different demands on the player.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
 #### Instructions for the Creator
 
 1. Look at the mechanics you categorized in Phase 1.
-    
-2. Identify the core **player fantasy** each mechanic fulfills.
-    
-3. Define the **Pacing Mode** (how fast the player must react) and **Cognitive Attention Profile** (how narrow or broad their focus must be) required by each system.
-    
+
+2. Write the **player fantasy** each mechanic is intended to support. Treat it as a hypothesis until you have evidence.
+
+3. Define the **Pacing Mode**, or how quickly a decision needs to be made, and the **Cognitive Attention Profile**, or what the player needs to pay attention to. Record when the demands overlap.
 
 #### Phase 2 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**Target Player Fantasy**|**Core Psychological Driver**|**Associated Genre**|**Required Pacing Mode**|**Cognitive Attention Profile**|
+|**Target Player Fantasy**|**Intended motivation (hypothesis)**|**Associated Genre**|**Required Pacing Mode**|**Cognitive Attention Profile**|
 |---|---|---|---|---|
-|**Frontline Ace**|Reflexive Mastery & Adrenaline|First-Person Action|High-Urgency Real-Time|**Hyper-Local:** Focused strictly on crosshair and immediate cover|
-|**Field Commander**|Macro-Control & Strategic Triumph|Real-Time Strategy|Medium-to-High Real-Time|**Broad-Map:** Constant scanning of minimap, unit counts, flanks|
-|**Factory Engineer**|Optimization, Order & Logic|Factory Automation|Low-Urgency / Reflective|**Deep-Systemic:** Focused on input/output ratios, logistics chains|
+|**Frontline Ace**|Execution mastery, excitement|First-Person Action|High-Urgency Real-Time|**Hyper-Local:** Crosshair, threats and nearby cover|
+|**Field Commander**|Planning and command|Real-Time Strategy|Medium-to-High Real-Time|**Broad-Map:** Unit positions, routes and map threats|
+|**Factory Engineer**|Optimization and system building|Factory Automation|Low-Urgency / Reflective|**Deep-Systemic:** Input/output rates and logistics|
 
 #### Red Flag Diagnostic 2.1: Cognitive Discord & Pacing Collision
 
-Evaluate your completed table against these two pass/fail conditions:
+Use these warning conditions as prompts. Adjust the thresholds to suit your project.
 
 - **Condition A (Pacing Clash):** Does your core loop require **High-Urgency Real-Time** reactions in one system while requiring **Low-Urgency Reflective** planning in another _simultaneously_?
-    
+
 - **Condition B (Attention Split):** Does the player need to maintain **Hyper-Local** focus (aiming/dodging) and **Broad-Map** awareness (RTS commanding) without a pause or safety mechanism?
-    
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your pitch has triggered **Red Flag 2.1: Cognitive Discord**. Players will experience panic, frustration, or decision paralysis because the game demands two incompatible mental states at once.
+> - If you answered **YES** to either condition, flag the risk of competing attention demands. Test whether the player can prioritize, switch between tasks and recover from mistakes. Panic or frustration is a possible outcome, not a prediction about every player.
 >     
 
 #### Resolution Protocols for Red Flag 2.1
 
-If Red Flag 2.1 is triggered, choose one of the following two structural fixes to restore psychological harmony:
+If Red Flag 2.1 is triggered, test one of these approaches or explain why the concurrent demands serve the design.
 
 ##### Protocol A: Temporal Separation (Phase-Based Pacing)
 
-Never force two conflicting cognitive modes to happen at the exact same second. Split your gameplay loop into explicit, alternating phases.
+If players cannot manage both demands at once, try splitting the loop into alternating phases. Then test whether the change preserves the part of the hybrid you want.
 
 - _Example Implementation:_
-    
+
     - **Phase 1: Build & Automate (Low Urgency / Deep-Systemic):** Players construct bases, set up conveyor belts, and queue troop production with zero enemy attacks occurring.
-        
-    - **Phase 2: Battle & Direct (High Urgency / Hyper-Local):** The wave begins. Base building is locked or automated. Players focus 100% on vehicle combat and commanding field troops.
-        
+
+    - **Phase 2: Battle & Direct (High Urgency / Hyper-Local):** The wave begins. Base building is locked or automated. Players focus on vehicle combat and commanding field troops. Watch whether the command layer still competes for attention.
 
 ##### Protocol B: Cognitive Abstraction (Automation & Delegation)
 
-If all systems must occur in real-time, lower the mental burden of the secondary systems by delegating them to AI or simplifying their UI.
+If both activities need to operate in real time, try reducing the amount of intervention needed for the secondary task. Delegation, simpler controls or better information can help. Check whether the player loses a decision they wanted to make.
 
 - _Example Implementation:_
-    
-    - Instead of requiring the player to manually fix factory bottlenecks during battle, introduce an **Auto-Logistics AI** that maintains basic ammo supply lines automatically unless custom overrides are commanded.
-        
+
+    - Test an **Auto-Logistics AI** or a simpler rule that maintains basic ammo delivery during combat unless overridden. Measure whether the player can still understand a supply problem and decide when to intervene.
 
 ### Step 3: Spec Sheet Entry
 
-Once your motivations and pacing profiles are aligned, copy the code block below into your local notes app and fill in your resolved values.
+For the example, the team could test whether the player can command troops while fighting. Build two versions of one encounter. In A, commands and factory repairs are available during combat. In B, build and repair happen between waves and a limited command set is available during combat. Hold enemy demands and objectives constant where practical.
 
-Markdown
+Observe missed threats, abandoned tasks, time spent in each mode and what participants say they were trying to do. Neither version is automatically better. Choose based on the intended fantasy, not just the fewest errors.
 
-```
+Record the intended fantasy, pacing choice and remaining uncertainties in the template.
+
+```markdown
 ### Phase 2: Player Fantasy & Motivation Alignment
 - **Primary Fantasy (The Anchor):** 
-- **Core Psychological Drive Satisfied:** 
-- **Pacing Structure:** [ ] Phase-Based (Build then Fight) | [ ] Real-Time with Pauses | [ ] Fully Real-Time with AI Delegation
+- **Intended Psychological Drive (hypothesis):** 
+- **Pacing Structure:** [ ] Phase-Based (Build then Fight) | [ ] Real-Time with Pauses | [ ] Fully Real-Time with AI Delegation | [ ] Other
 - **Attention Conflict Resolution Strategy:** 
-  - *When in combat, secondary systems are handled by:* 
+  - *When in combat, secondary systems are handled by:*
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
-
-
 
 # Phase 3: Hybridization & Collision Matrix
 
 ### Step 1: Concept Guardrail
 
-When you mash two or three genres together, mechanics rarely combine peacefully ($1 + 1 = 2$). Instead, they collide ($1 + 1 = \text{Friction}$).
+Combining systems can create interactions that help each other or get in each other's way. The question is what happens when the player actually uses them together.
 
-**Systemic Friction** occurs when the fundamental rules of one genre directly undermine or destroy the functionality of another. For instance, a First-Person Shooter requires a narrow forward field of view and immediate physical awareness, while a Real-Time Strategy game requires broad spatial oversight and multi-unit selection. If you try to do both at the exact same time without a systemic translation rule, the mechanics don't complement each other, they break each other.
+**Systemic Friction** is a conflict between demands, rules or interfaces. An FPS might ask the player to watch a narrow view for threats while an RTS interface asks them to monitor units across a map. A player can manage both if the game supports attention switching, priorities or delegation. Identify what information or action becomes unavailable.
 
-Phase 3 is where you identify every point where your combined genres smash together, analyze the friction type, and establish hard rules to resolve those clashes before writing code.
+Map the interactions, then propose a rule you can test. Do not confuse a solution on paper with a resolved problem.
 
->When two genres collide, friction is inevitable. To study pre-cataloged collision patterns (like camera perspective clashes, control scheme overlaps, and state vulnerabilities), read [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]].
+> Read [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] for examples of perspective clashes, input overlaps and state vulnerabilities.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
 #### Instructions for the Creator
 
 1. Map out the points where mechanics from different genres touch or overlap in your design.
-    
-2. Categorize the **Conflict Type** (Perspective, Input/Controls, Spatial Awareness, or Resource Allocation).
-    
-3. Draft a concrete **Systemic Rule** that resolves the conflict.
-    
+
+2. Categorize each **Conflict Type**, such as perspective, input, spatial information or resources. One interaction may have more than one type.
+
+3. Draft a **Systemic Rule** you think may resolve it. Identify what you need to observe to judge the result.
 
 #### Phase 3 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
 |**Systemic Collision Point**|**Conflicting Genre Rules**|**Conflict Type**|**Impact on Player Experience**|**Proposed Systemic Rule**|
 |---|---|---|---|---|
-|**Direct Combat vs. Map Command**|FPS requires looking through gun sight; RTS requires bird's-eye map view.|Perspective / Camera|Player feels blind to overall battle while driving, or blind to incoming threats while commanding.|**Possession Camera:** Seamlessly scroll up to satellite map view, or double-click any unit to snap into its 1st-person cockpit.|
-|**Player State During Map View**|RTS mode takes 100% of player inputs, leaving physical tank avatar unguided.|Avatar Vulnerability|Player's tank gets destroyed while they are busy giving orders to squad B on the map view.|**Local AI Guard Duty:** Disengaging direct control automatically puts the player's current vehicle into a defensive autopilot mode.|
-|**Manual Combat vs. Factory Logistics**|FPS combat consumes ammo fast; Automation requires building belts to deliver ore.|Loop / Resource|Player runs out of ammo mid-fight because supply belts weren't manually hooked up to ammo depots.|**Standardized Supply Drops:** Factory belts route directly to central depots; player tanks automatically reload by driving near depots.|
+|**Direct Combat vs. Map Command**|Direct combat uses a local aiming view, while the RTS example uses an overhead map.|Perspective / Camera|Player feels blind to overall battle while driving, or blind to incoming threats while commanding.|**Possession Camera:** Try a zoom transition into map view or double-click a unit to return to a cockpit.|
+|**Player State During Map View**|RTS mode uses the inputs that previously controlled the tank.|Avatar Vulnerability|Player's tank gets destroyed while they are busy giving orders to squad B on the map view.|**Local AI Guard Duty:** Test a defensive autopilot while the player commands units.|
+|**Manual Combat vs. Factory Logistics**|Combat consumes ammo, while the factory requires belts to deliver ore.|Loop / Resource|Player runs out of ammo mid-fight because supply belts weren't manually hooked up to ammo depots.|**Standardized Supply Drops:** Route factory belts to depots and test tanks reloading when they drive nearby.|
 
 #### Red Flag Diagnostic 3.1: The Unresolved Mechanical Contradiction
 
-Evaluate your collision table against these two pass/fail conditions:
+Use these warning conditions to identify possible interaction risks.
 
 - **Condition A (Perspective Lockout):** Does entering the interface or view for System A render the player **completely blind** to catastrophic failures in System B?
-    
+
 - **Condition B (The Sitting Duck):** Does operating a strategic or management menu leave the player's physical avatar in the game world completely undefended and stationary in real-time?
-    
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your pitch has triggered **Red Flag 3.1: Unresolved Mechanical Contradiction**. This is the #1 cause of "jank" and player frustration in indie multi-genre games.
+> - If you answered **YES** to either condition, flag the possibility of a conflict between information, controls and vulnerability. Check whether players understand the risk, can mitigate it and whether the vulnerability serves the intended experience.
 >     
 
 #### Resolution Protocols for Red Flag 3.1
 
-If Red Flag 3.1 is triggered, apply one of these three explicit design solutions to fix the collision:
+Consider one of these three possible solutions. Compare the effects on gameplay, implementation cost and the risk you are trying to resolve.
 
 ##### Protocol A: The Possession & Autopilot Hand-Off (Recommended for Perspective Clashes)
 
-Never leave the player's avatar in a mindless "braindead" state while they access secondary modes.
+Unprotected avatars can be an intentional risk, but they can also discourage the interface you want the player to use. If players cannot anticipate or manage that risk, test a hand-off rule.
 
-- **The Rule:** The instant the player disengages direct control (e.g., zooming out to RTS view), an **Autopilot AI** immediately assumes control of the player's current vehicle, executing a simple "Defend Area" or "Hold Position" behavior tree until the player snaps back in.
-    
+- **Candidate rule:** An AI takes control of the vehicle while the player is in RTS view, such as holding position or defending an area. Define what it can do, when control returns and what the player sees. Work with engineering on the implementation. Test exploit cases, especially if switching modes can be used to avoid damage.
 
 ##### Protocol B: Physical Terminal Tethering (Contextual Safety)
 
-If you cannot build autopilot AI, restrict access to the secondary mode so it can _only_ be opened in physically safe contexts.
+If you want command decisions to happen in a protected place, try physical terminals. This can also reduce the need for autopilot AI. Travel time and access restrictions become part of the design.
 
-- **The Rule:** The player cannot enter RTS command view anywhere on the map. They must dock inside a base command bunker or deploy a stationary "Command Rig" vehicle, creating an intentional, safe space to manage macro strategy.
-    
+- **Candidate rule:** Allow RTS commands when the player docks at a bunker or deploys a stationary Command Rig. Decide how safe the location actually is and how a threatened player can leave.
 
 ##### Protocol C: Picture-in-Picture / Tactical HUD Overlay
 
-Instead of switching cameras entirely, project the secondary system as a non-intrusive UI overlay on top of the primary view.
+Instead of switching cameras, try an overlay on the primary view. Check whether the map hides the threat information and whether inputs still do what the player expects.
 
-- **The Rule:** The FPS camera never closes. Pressing a button overlays a semi-transparent tactical map over the helmet visor, allowing basic squad commands using quick radial menus without losing 1st-person situational awareness.
-    
+- **Candidate rule:** Keep the FPS camera open and show a semi-transparent tactical map when requested. Use quick menus to issue basic orders. Test whether the player can read incoming threats, close the overlay and return to combat without losing control.
 
 ### Step 3: Spec Sheet Entry
 
-Once your mechanical collisions are identified and resolved with hard rules, copy the code block below into your local notes app.
+For the camera hand-off, test the following cases with both the proposed protection rule and an unprotected baseline.
 
-Markdown
+| Situation | Question |
+|---|---|
+| Switch to map view while under fire | Can players notice the danger and return to control? |
+| Switch repeatedly during a single attack | Does the transition create an unintended way to cancel damage or bypass a commitment? |
+| Vehicle moves during autopilot | Is the return location and orientation understandable? |
+| Vehicle is destroyed while in map view | Does the game communicate the state and provide an intended recovery path? |
+| Player attempts a command during transition | Is the action handled consistently, and is rejected input communicated? |
 
-```
+These are design cases to discuss with engineering and QA. They are not proof that autopilot is the right solution. [[DORK Model]] provides questions about consistency, intentional actions and timing.
+
+Record the candidate interaction rules and the tests you need to run. Leave unverified decisions open.
+
+```markdown
 ### Phase 3: Hybridization & Collision Rules
 - **Primary Perspective Clash Identified:** 
-- **Camera Transition Rule:** [ ] Full Camera Switch | [ ] Picture-in-Picture Overlay | [ ] Physical Terminal Only
-- **Avatar Protection Protocol (The Sitting Duck Solution):** 
+- **Camera Transition Rule:** [ ] Full Camera Switch | [ ] Picture-in-Picture Overlay | [ ] Physical Terminal Only | [ ] Other
+- **Avatar Protection Protocol (or intentional vulnerability):** 
 - **Resource Line Integration Rule (How secondary systems feed the core):**
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
-
-
 
 # Phase 4: The 80/20 Innovation Budget
 
 ### Step 1: Concept Guardrail
 
-Every video game has an **Innovation Budget**. When a player sits down with a new game, they rely on established genre conventions (e.g., WASD movement, red barrels explode, health bars are red or green, left-click shoots) to quickly process how the game works.
+An **Innovation Budget** is a Crafting Play heuristic for managing novelty. Players use prior experience to understand a new game, but not everyone knows the same conventions. Every unfamiliar control, rule or interface might add learning or production cost.
 
-The biggest trap for passionate beginners is trying to reinvent everything at once. If you innovate on the control scheme, the camera perspective, the UI layout, _and_ the core gameplay loop simultaneously, your game becomes **illegible**. Players will spend their entire session fighting your controls rather than enjoying your mechanics.
+Changing controls, camera, UI and the core loop at once can make it hard to identify why players are struggling. Novelty may be worth the cost if it serves the experience. Test which unfamiliar element actually causes difficulty.
 
-To survive preproduction, you must enforce the **80/20 Rule**: Keep 80% of your game's foundational systems grounded in standard, recognizable genre conventions. Spend your entire 20% innovation budget exclusively on your game's core twist or "unique selling point."
+The **80/20 Rule** is a starting heuristic, not a universal formula. Try keeping most lower-value systems recognizable and spending more of your learning and production budget on features that distinguish your game. A complex camera change may cost far more than four small UI changes. Record the reason for each decision instead of counting features as equally expensive.
 
->Before breaking a genre convention, learn why that convention exists in the first place. Read [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] to learn how to preserve player legibility while spending your 20% innovation budget effectively.
+> Before breaking a familiar convention, work out what purpose it serves. Read [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] for ways to introduce unfamiliar rules without losing readability.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
 #### Instructions for the Creator
 
-1. List the fundamental systems of your game (Controls, Camera, UI, Economy, Core Combat/Interaction).
-    
-2. For each system, define the standard industry convention.
-    
-3. State whether you are keeping that standard or subverting it.
-    
-4. Calculate your Innovation Risk Level.
-    
+1. List the main interaction systems, such as controls, camera, UI, economy and combat.
+
+2. Describe a convention that your intended players might know. There may be several useful alternatives.
+
+3. State whether you intend to keep, change or replace it.
+
+4. Estimate the learning, implementation and testing risk of each change. State what evidence or assumptions you used.
 
 #### Phase 4 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**Game System**|**Standard Industry Convention**|**Your Planned Approach**|**Innovation Risk**|
+|**Game System**|**Familiar reference pattern**|**Your Planned Approach**|**Estimated innovation risk**|
 |---|---|---|---|
-|**Controls & Movement**|WASD + Mouse Aim for vehicles|**Keep Standard:** Use standard FPS vehicle controls.|Low|
+|**Controls & Movement**|WASD + Mouse Aim for vehicles|**Keep Standard:** Use familiar FPS vehicle controls for this audience.|Low|
 |**Command System**|RTS drag-box selection & map pings|**Innovate (Core Twist):** Instant physical possession of any unit on the field.|High|
 |**Economy / Crafting**|Gather ore -> refine -> build units|**Innovate:** Satisfactory-style physical conveyor belts feeding ammo to frontline bunkers.|High|
 |**UI & HUD**|Minimap bottom-right, health bottom-left|**Innovate:** Diegetic 3D hologram terminal that pops up in front of the player's tank.|High|
@@ -376,83 +383,85 @@ To survive preproduction, you must enforce the **80/20 Rule**: Keep 80% of your 
 
 #### Red Flag Diagnostic 4.1: The Unreadable Design Warning
 
-Evaluate your completed table against these pass/fail conditions:
+Use these example warning conditions to identify risks.
 
 - **Condition A (Over-Innovation):** Do you have "Innovate" or "High Risk" listed for **three or more** foundational systems?
-    
-- **Condition B (Control Subversion):** Are you forcing the player to learn a completely new input scheme for movement or camera control that breaks from 20 years of standard PC/Console design?
-    
+
+- **Condition B (Control Subversion):** Does the player need to relearn movement or camera control while also learning unfamiliar game rules? Consider the supported devices and audience.
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to either condition, your pitch has triggered **Red Flag 4.1: The Unreadable Design Warning**. You have exceeded your Innovation Budget. Your game will fail its first playtest because players won't be able to figure out how to play it.
+> - If you answered **YES** to either condition, flag a learning or implementation risk. Three novel systems are not necessarily too many. Run a first-use playtest and watch for misinterpreted controls, missed information or attention conflicts.
 >     
 
 #### Resolution Protocols for Red Flag 4.1
 
-If Red Flag 4.1 is triggered, apply one of these fixes to restore legibility to your design:
+If Red Flag 4.1 is triggered, consider the following options and check whether they improve readability without removing what distinguishes the game.
 
 ##### Protocol A: The Reversion to Standard (Protecting the Core Twist)
 
-Identify the one innovation that actually sells your game (e.g., _the FPS/RTS possession mechanic_). Protect that feature, and ruthlessly revert the other innovations back to standard conventions.
+Identify the features that make the game worth playing. Consider reverting lower-value innovations to more familiar approaches. A familiar convention can still be wrong for your game, so test the result.
 
-- _Example Fix:_ Scrap the custom diegetic 3D hologram UI. Revert to a standard 2D tactical HUD with a bottom-right minimap. The player is already learning a complex new mechanic; don't make them learn a new UI at the same time.
-    
+- _Example Fix:_ Compare the custom diegetic 3D hologram UI with a 2D tactical HUD, perhaps using a bottom-right minimap. Diegetic UI is interface information presented as part of the game world. The player is already learning a new mechanic. Test whether a familiar UI makes that easier.
 
 ##### Protocol B: The Familiar Interface Bridge
 
-If you _must_ innovate on a complex system (like automated logistics belts in an FPS), use a deeply familiar interface to teach it.
+If a complex system is important to the game, consider an interface players can learn from familiar actions. Check device access and whether the intended audience recognizes the pattern.
 
-- _Example Fix:_ If your economy uses complex factory conveyor belts, use a standard RTS drag-and-drop radial menu to place them. Grounding the weird, new mechanic in a familiar, old control scheme lowers the mental barrier to entry.
-    
+- _Example Fix:_ If your economy uses complex factory conveyor belts, try placing them using a familiar build menu and drag-and-drop interaction. A radial menu could be another option for a controller. They are different interface patterns. Compare them against device access and the placement task.
 
 ### Step 3: Spec Sheet Entry
 
-Once you have successfully reigned in your innovation budget, copy the code block below into your local notes app.
+Change one unfamiliar interface at a time where possible. For example, compare the holographic command interface with a 2D tactical overlay using the same command set. Give a new player the task of sending a squad to defend a location. Watch whether they can locate the command, use it correctly and return to combat.
 
-Markdown
+If both interfaces work, choose based on the intended experience, accessibility and production cost. If neither works, the problem may be the command interaction rather than its presentation. [[Clarity Model]] and [[Navigating Genre Conventions]] can help frame that question.
 
-```
+Copy the block into your notes after deciding which innovations to test, retain or defer.
+
+```markdown
 ### Phase 4: Innovation Budget (80/20 Rule)
-- **The 20% Core Subversion (What makes this game entirely unique):** 
-- **The 80% Familiar Foundation (Conventions we will copy exactly):**
+- **The 20% Core Subversion (distinctive choices, heuristic):** 
+- **The 80% Familiar Foundation (Conventions we plan to keep):**
   - *Controls:* 
   - *UI / HUD Layout:* 
   - *Objective / Win State:* 
 - **Cut Innovations (Ideas we loved but reverted to standard for legibility):**
-  1. 
+  1.
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
-
-
 
 # Phase 5: Minimum Viable Genre (MVG) Scope Stress-Test
 
 ### Step 1: Concept Guardrail
 
-Single-genre games scale linearly in scope: adding a new gun to an FPS adds predictable, isolated work. Multi-genre hybrid games scale **multiplicatively**: adding a base-building mechanic to an FPS doesn't just mean building a base-building system, it means making enemy FPS AI interact with player-placed walls, making 1st-person physics handle custom collision grids, making weapon balance adapt to player-built turrets, and testing every combination for game-breaking exploits.
+Interactions can increase production work in any game. Adding base building to an FPS can affect enemy routing, collision, cover, weapon balance and how the player reads the encounter. Even a new weapon in a single-genre game can affect many other systems.
 
-If Game A has 3 systems and Game B has 3 systems, combining them doesn't create 6 units of work, it creates $3 \times 3 = 9$ potential interaction points that all need bug fixing, UI support, and balancing.
+If two sets each have three systems, there are 3 × 3 = 9 possible cross-set pairings. That is a count of pairings to consider, not an estimate that nine units of work are required. Some systems never interact. Other interactions depend on state, content or additional systems.
 
-The **Minimum Viable Genre (MVG)** is the absolute smallest, stripped-down prototype that proves your multi-genre loops actually work together. If your MVG isn't fun or functional with 1 unit, 1 resource, and 1 enemy type, adding 20 more units will only make a broken game take longer to finish.
+The **Minimum Viable Genre (MVG)** is the smallest prototype that can answer your current question about how the genre elements work together. It might need one unit, one resource and one enemy, or several of each to test the decisions that matter. A greybox test of combat can omit decorative content, but a test of multiplayer coordination needs participants or a meaningful stand-in.
 
->Multi-genre games scale multiplicatively ($N \times M$), not linearly. For a complete breakdown of production risk levels, load-bearing mechanics, and feature-cost estimation, read [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]].
+> The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] discusses production risk, dependencies and scope. Count possible interactions to identify risks, not to calculate labor without evidence.
 
 ### Step 2: Stress-Test Audit & Diagnostics
 
 #### Instructions for the Creator
 
-1. Take every system from your deconstructed pitch in Phase 1.
-    
-2. Contrast your "Full Dream Vision" against the bare minimum required to test the core loop in a grey-box prototype.
-    
-3. Identify high-risk technical liabilities (e.g., custom multiplayer networking, dynamic pathfinding on player-built geometry, procedural generation).
-    
-4. Categorize each feature as **Keep (MVG)**, **Defer (Post-Validation)**, or **Cut (Removed entirely)**.
-    
+1. Bring the system list from Phase 1 and the candidate rules from Phases 2 and 3.
+
+2. Compare the full concept with the minimum needed to test your current hypothesis. Include any dependencies it needs to behave meaningfully.
+
+3. Work with engineering to identify technical unknowns, such as network synchronization, navigation around player-built geometry or procedural generation. Do not assign risk solely by feature name.
+
+4. Mark each item **Keep (MVG)**, **Trim**, **Defer (Post-Validation)** or **Cut**. Record what is lost or assumed when a feature is simplified, and agree on the conditions for revisiting it.
 
 #### Phase 5 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**System / Feature**|**Full Dream Vision**|**Minimum Viable Prototype (MVG)**|**Tech Risk Level**|**Scope Action**|
+|**System / Feature**|**Full Dream Vision**|**Minimum Viable Prototype (MVG)**|**Estimated tech risk**|**Scope Action**|
 |---|---|---|---|---|
 |**Playable Vehicles**|12 custom chassis types with upgrade trees|2 distinct classes (1 Light Scout, 1 Heavy Tank)|Low|**Keep (MVG)**|
 |**Resource & Factory**|15 resource types, complex logistics belts|1 resource (Ore) feeding a central automatic ammo depot|Medium|**Trim to MVG**|
@@ -462,87 +471,86 @@ The **Minimum Viable Genre (MVG)** is the absolute smallest, stripped-down proto
 
 #### Red Flag Diagnostic 5.1: Multiplicative Scope Explosion
 
-Evaluate your completed table against these pass/fail conditions:
+Use these example warning conditions to identify risks.
 
 - **Condition A (The Multiplayer Trap):** For solo developers or student teams: Are you attempting to build online multiplayer in your initial prototype alongside multi-genre mechanics?
-    
-- **Condition B (Content Overload):** Does your initial prototype require more than 2 playable classes/units, more than 1 resource type, or more than 1 enemy type to be functional?
-    
-- **Condition C (High-Risk Tech Dependency):** Does your core loop rely on high-risk technical hurdles (e.g., dynamic AI pathfinding across real-time player-deformable terrain) before you have confirmed the core loop is fun?
-    
+
+- **Condition B (Content Overload):** Does the first prototype contain more than two playable classes, more than one resource or more than one enemy type? If yes, explain why each is necessary. These are sample budgeting prompts, not hard limits.
+
+- **Condition C (High-Risk Tech Dependency):** Does your core loop rely on high-risk technical hurdles (e.g., dynamic AI pathfinding across real-time player-deformable terrain) before you have tested whether the core interaction supports the intended experience?
 
 > **DIAGNOSTIC STATUS:**
 > 
-> - If you answered **YES** to any of these conditions, your pitch has triggered **Red Flag 5.1: Multiplicative Scope Explosion**. Your project is currently mathematically improbable for your team size and timeline.
+> - If you answered **YES** to any condition, flag a possible scope or feasibility risk. Discuss what is required to test the hypothesis, which dependencies are uncertain and what the team can support. A count alone does not establish viability.
 >     
 
 #### Resolution Protocols for Red Flag 5.1
 
-If Red Flag 5.1 is triggered, execute these non-negotiable scope cuts:
+Consider these scope reductions when they preserve the question you need to answer. Agree on feasibility, dependencies and timing with engineering and production before making the decision.
 
 ##### Protocol A: The Single-Player Quarantine
 
-If you are a solo developer or student team, **strip multiplayer out of the preproduction scope completely**.
+For a small team, isolating a mechanic locally can avoid networking work that is not necessary for the current test. If cooperation, competition, trust, latency or synchronization is the feature being tested, include multiplayer at the earliest useful point.
 
-- **The Rule:** Prove the FPS/RTS/Automation loop works in single-player offline first. If the game isn't compelling against simple AI waves, networking it will only give you a laggy, broken game. If the single-player MVG succeeds, you can evaluate multiplayer architecture in a dedicated technical spike later.
-    
+- **Candidate approach:** Test the solo FPS/RTS/automation interaction in an offline greybox if that answers the question. Plan a technical spike for networking if the final experience depends on it. Consult engineering early so temporary assumptions do not hide a dependency.
 
 ##### Protocol B: The 50% Abstraction Rule
 
-Replace complex physical simulation with systemic abstraction for the prototype phase.
+Use a simpler representation when it preserves the behavior you are trying to test. The 50% label is a reminder to cut unnecessary complexity, not a measured target. If physical conveyor routing is the core decision, the prototype needs to represent it.
 
-- **Example Implementation:** Instead of building 3D conveyor belts that physically carry items along splines across your base (Satisfactory-style), replace them in the prototype with an **Instant Resource Counter** that generates +1 Ammo every 5 seconds when an Ore Extractor is active. Prove the combat loop works with the resource before spending weeks coding conveyor belt physics.
-    
+- **Example Implementation:** Instead of building 3D conveyor belts that physically carry items along splines across your base (Satisfactory-style), replace them in the prototype with an **Instant Resource Counter** that generates +1 Ammo every 5 seconds when an Ore Extractor is active. Test whether resupply and combat produce the intended decisions before building physical belt routing. If belt placement is the central decision, the simplified counter cannot answer that question.
 
 ##### Protocol C: The "One of Each" Rule
 
-Enforce strict content limits for your first playable build:
+Use the following limits as a starting example. Add more content or agents when the hypothesis requires variety or interaction.
 
-- **1** Playable Character / Vehicle.
-    
-- **1** Enemy Type.
-    
-- **1** Resource Type.
-    
-- **1** Flat Grey-Box Map.
-    
-- _If the core loop isn't fun with "One of Each," adding more content will not fix the underlying design._
-    
+- **1** playable character or vehicle.
+
+- **1** enemy type.
+
+- **1** resource type.
+
+- **1** small greybox map.
+
+- If a reduced test fails, investigate whether the interaction is weak or whether the prototype removed something needed to make it meaningful. Extra content can sometimes be necessary to test a strategic choice.
 
 ### Step 3: Spec Sheet Entry
 
-Once your scope is ruthlessly trimmed to a buildable MVG, copy the code block below into your local notes app.
+For this pitch, a useful MVG might contain a controllable tank, two selectable squad units, a resupply depot and one basic enemy wave in a small map. That is more than one unit because the point is to examine the connection between commanding and direct combat.
 
-Markdown
+The design question is whether issuing orders improves the player's tactical options without making the tank feel unusable. Resource delivery can be a simple timed counter for the first test. If the prototype later needs to test factory routing, build a second representation with a meaningful belt choice. Neither test establishes whether a four-player networked version is feasible.
 
-```
+When the team agrees on a testable scope, copy the block. Record the hypothesis, dependencies and criteria for changing scope.
+
+```markdown
 ### Phase 5: Minimum Viable Genre (MVG) Scope
-- **MVG Core Loop Goal (What the prototype must prove):** 
-- **The "One of Each" Prototype Feature Set:**
+- **MVG Core Loop Goal (question the prototype must answer):** 
+- **The "One of Each" Prototype Feature Set (adjust to the test):**
   - *Playable Unit(s):* 
   - *Resource System:* 
   - *Enemy Type:* 
-- **Deferred High-Risk Tech (Explicitly locked out until MVG succeeds):**
+- **Deferred High-Risk Tech (Reason deferred and conditions for revisiting):**
   1. 
   2. 
-- **Explicit Cut List (Features removed to protect project survival):**
-  - 
+- **Explicit Cut List (features omitted and why):**
+  -
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
-
-
-
 
 # Master Deliverable: The Complete Preproduction Brief
 
-### How to Synthesis Your Results
+### How to Synthesize Your Results
 
-Once you have completed the stress-test audits and diagnostics in Phases 1 through 5, copy the code block below into your local knowledge base (e.g., Obsidian, Notion, or local Markdown vault).
+Copy the master brief below once you have recorded the five phases. Use one decision and validation record per unresolved risk, not just one for the entire project.
 
-This document serves as your **Preproduction Brief**, the single source of truth that defines your game’s core loop, collision rules, innovation limits, and prototype scope before writing a line of code or building a single asset.
+This **Preproduction Brief** records the current design hypothesis, key interactions, scope decisions and open questions. Update it when evidence changes the plan. Once work moves into production, the [[Design Health Check Workbook]] can help investigate problems in the playable build.
 
-Markdown
-
-```
+```markdown
 # [Project Working Title] - Concept Stress-Test Brief
 
 > **Status:** Preproduction / Concept Validation  
@@ -554,7 +562,7 @@ Markdown
 
 ## 1. Concept Deconstruction
 - **Raw Pitch:** 
-- **Primary Anchor Genre (Core Engine - 70%+ Playtime):** 
+- **Primary Anchor Genre (Core Engine - estimated playtime, if useful):** 
 - **The 30-Second Core Loop:** 
 - **Supporting / Enabling Loops:**
   1. 
@@ -565,23 +573,23 @@ Markdown
 
 ## 2. Player Fantasy & Motivation Alignment
 - **Primary Player Fantasy:** 
-- **Core Psychological Driver:** 
-- **Pacing Profile:** [ ] Phase-Based | [ ] Real-Time with Pauses | [ ] Real-Time with AI Delegation
+- **Intended Psychological Driver (hypothesis):** 
+- **Pacing Profile:** [ ] Phase-Based | [ ] Real-Time with Pauses | [ ] Real-Time with AI Delegation | [ ] Other
 - **Attention Conflict Resolution Strategy:** 
 
 ---
 
 ## 3. Hybridization & Collision Rules
 - **Primary Systemic Collision:** 
-- **Camera Transition Rule:** [ ] Full Camera Switch | [ ] Picture-in-Picture | [ ] Terminal Only
-- **Avatar Protection Protocol (The Sitting Duck Solution):** 
+- **Camera Transition Rule:** [ ] Full Camera Switch | [ ] Picture-in-Picture | [ ] Terminal Only | [ ] Other
+- **Avatar Protection Protocol (or intentional vulnerability):** 
 - **Resource / Supply Pipeline Integration Rule:** 
 
 ---
 
 ## 4. Innovation Budget (80/20 Rule)
-- **The 20% Core Subversion (The Unique Selling Point):** 
-- **The 80% Familiar Foundation (Industry Conventions Kept):**
+- **The 20% Core Subversion (distinctive choices, heuristic):** 
+- **The 80% Familiar Foundation (conventions kept, heuristic):**
   - *Controls & Inputs:* 
   - *UI & HUD Layout:* 
   - *Objective / Win State:* 
@@ -590,13 +598,41 @@ Markdown
 ---
 
 ## 5. Minimum Viable Genre (MVG) Scope
-- **MVG Core Loop Objective (What the prototype must prove):** 
-- **"One of Each" Prototype Feature Set:**
+- **MVG Core Loop Objective (question the prototype must answer):** 
+- **"One of Each" Prototype Feature Set (adjust to the test):**
   - *Playable Unit / Character:* 
   - *Resource System:* 
   - *Enemy Type:* 
   - *Map / Environment:* 
-- **Deferred High-Risk Tech (Locked out until MVG succeeds):** 
-- **Explicit Cut List (Removed to protect project survival):** 
+- **Deferred High-Risk Tech (Reason deferred and conditions for revisiting):** 
+- **Explicit Cut List (features omitted and why):**
+
+## 6. Decision and Validation Record
+- **Risk / open question:**
+- **Candidate decision and alternatives:**
+- **Evidence or assumption:**
+- **Owner / consulted disciplines:**
+- **Prototype or playtest with pass criteria:**
+- **When to revisit:**
 ```
 
+## Example Decision Record
+
+This is a filled-in example for the fictional FPS, RTS and automation pitch. The test has not been run. The results and the decision remain open.
+
+| Field | Example entry |
+|---|---|
+| Risk | The player stops issuing squad orders because they cannot defend their tank while using the tactical map. |
+| Candidate decision | Test a limited hold-position autopilot against the unprotected baseline. Also consider terminal-only command access or a tactical overlay. |
+| Evidence so far | Concept analysis only. No playtest results yet. |
+| Owner and consultation | Design owns the intended hand-off behavior and test question. Engineering evaluates controls and state transitions. QA helps reproduce edge cases. Production coordinates the timebox. |
+| Prototype | One greybox encounter with a tank, two squads, a resupply point and an enemy wave. |
+| Evaluation | Observe map usage, unintentional damage during map view, order completion and whether players understand when control returns. Ask participants what happened and why. |
+| Pass criteria | For this test, players can issue the intended order and return to direct control in the supported scenarios without unexplained failures. Compare whether autopilot changes the tactical cost of switching and introduces unintended exploits. Set a more specific target after the baseline. |
+| Decision and review | Pending. Revisit after the comparison, and before committing to networked implementation. |
+
+## Further Reading
+
+Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press.
+
+Fullerton's book teaches a playcentric, iterative approach that includes player experience goals, prototyping and playtesting. This workbook is Crafting Play's own approach to evaluating hybrid genre concepts. Its named protocols and sample thresholds are not attributed to Fullerton.

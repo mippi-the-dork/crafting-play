@@ -2,64 +2,50 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/considerations-in-identifying-core-emotions/","dg-note-properties":{}}
 ---
 
-Defining emotional objectives and identifying core emotions are pivotal steps in the game design process, shaping the player's experience and influencing the overall success of the game. This document explores key considerations, examples, and best practices, emphasizing a player-centric approach and recognizing the dynamic nature of emotional design.
+> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-## Core Considerations
+Choosing an emotional target is part of designing a player experience. Before committing to it, ask whether the game can actually provide the conditions for that experience, and whether the target makes sense for the people playing it.
 
-### **Player-Centric Approach:**
-- Begin by understanding the target audience. Consider the emotions that resonate with players in the specific genre and theme of the game. For instance, a horror game may aim to evoke fear and suspense, while an adventure game may focus on excitement and curiosity.
+## Core considerations
 
-### **Narrative Synergy:**
-- Align emotional objectives with the game's narrative. Ensure that the intended emotions complement the story's tone and progression. In #The_Last_of_Us, the emotional objectives of grief and survival seamlessly integrate with the post-apocalyptic narrative, enhancing player engagement.
+| Consideration | What to investigate |
+| --- | --- |
+| Player perspective | What does the player know, want and care about at this moment? |
+| Narrative context | What relationships or events give meaning to the situation? |
+| Culture and individual experience | Could a symbol, character, gesture or story be interpreted differently? |
+| Gameplay and genre | Does the activity support the intended feeling, or work against it? |
+| External context | How might fatigue, interruptions, prior experience, platform, accessibility or social circumstances affect play? |
 
-### **Cultural Sensitivity:**
-- Acknowledge and respect cultural differences in emotional expression. Emotions can be culturally nuanced, and ensuring sensitivity to diverse backgrounds is crucial. Games like #Okami draw inspiration from Japanese folklore, embedding cultural emotions within the narrative.
+In #The_Last_of_Us, survival, loss and character relationships provide contexts where grief and fear can arise. Look at the relationship between the activities players perform and the situations the story presents. In #Okami, Japanese folklore provides part of the basis for the world and its presentation. Recognizing those references may change the experience, but don't assume every player from a particular culture interprets them the same way.
 
-### **Considerations Influenced by External Factors:**
-- Anticipate how external factors, such as evolving player expectations and industry trends, might influence the interpretation and significance of chosen emotions. Stay adaptable and open to adjustments based on player feedback and emerging design paradigms.
+In #Life_is_Strange, character relationships and difficult choices provide opportunities for empathy. Test whether players understand what matters to the characters before asking them to make a consequential choice.
 
-## Examples of Effective Emotional Objectives
+## Examples of emotional objectives
 
-### #Journey (Thatgamecompany):
+These examples are interpretations of the games, not developer statements or measured emotional results.
 
-- Emotional Objectives: Wonder, Solitude, Connection.
-- The game beautifully captures a range of emotions as players embark on a solitary journey, fostering a deep sense of connection with the virtual world and other players.
+| Game | Possible emotional objective | Design elements to study |
+| --- | --- | --- |
+| #Journey (Thatgamecompany) | Wonder, vulnerability and companionship. | Scale, music, movement, anonymous encounters with another traveler and periods of separation. |
+| #Uncharted 4: A Thief's End (Naughty Dog) | Excitement, attachment and uncertainty about relationships. | Traversal, spectacle, shared action and conversations between characters. |
+| #Firewatch (Campo Santo) | Isolation, curiosity and concern. | Remote surroundings, radio communication and information revealed through exploration. |
+| #To_The_Moon (Freebird Games) | Sadness, tenderness and reflection. | Revisiting memories and changing the meaning of events through narrative context. |
+| #Life_is_Strange: Before the Storm (Deck Nine) | Attachment, uncertainty and conflict. | Character interaction, dialogue choices and developing relationships. |
 
-### #Uncharted 4: A Thief's End (Naughty Dog):
+Notice how many of these experiences depend on something that happened earlier. A companion's absence only matters if the player had reason to notice and value their presence. An emotional objective for a later scene often creates a requirement for much earlier content.
 
-- Emotional Objectives: Adventure, Camaraderie, Redemption.
-- The game combines thrilling adventure with emotional storytelling, leveraging core emotions to create a cinematic experience that resonates with players.
-### #Firewatch (Campo Santo):
+## Empathy, theme and evidence
 
-- **Emotional Objectives:** Isolation, Mystery, Connection.
-- The game navigates complex emotions of isolation and mystery as players take on the role of a fire lookout in the Wyoming wilderness. The emotional journey is enhanced through a unique radio-based relationship, creating a strong sense of connection.
+Define what gives the player a reason to care. Don't rely on the assumption that an emotional speech automatically establishes attachment. A small sequence in which a companion helps someone, reacts to a player's decision or shares an ordinary moment can give later events meaning.
 
-### #To_The_Moon (Freebird Games):
+The fantasy exploration in #The_Elder_Scrolls V: Skyrim provides a context where discovery and curiosity fit the activities players perform. Use [[Genre-specific Emotions]] and [[Thematic Consistency]] to think through the ways genre expectations support or conflict with an emotional target.
 
-- **Emotional Objectives:** Regret, Nostalgia, Resolution.
-- This narrative-driven game explores the emotional journey of fulfilling a dying man's last wish. The game's focus on regret, nostalgia, and the pursuit of resolution creates a poignant and emotionally charged experience.
+Metrics can help, but be specific about what they represent. In #Undertale, the player's choices can change encounters and story outcomes. Those choices would be useful contextual data in a study of the player's experience, but observing a choice alone doesn't establish how the player felt. A player may spare a character out of empathy, curiosity, a mechanical goal or prior knowledge.
 
-### #Life_is_Strange: Before the Storm (Deck Nine):
+Record behavior, self-reported emotion and the relevant game state separately. Ask about emotional intensity or duration when appropriate, but don't infer either from playtime or a facial expression alone. See [[Defining Success Metrics]].
 
-- **Emotional Objectives:** Adolescence, Friendship, Identity.
-- A prequel to the original, this game delves into the emotional complexities of adolescence, exploring themes of friendship and identity. The emotional objectives align with the narrative, offering players a relatable and emotionally resonant experience.
+## Revisit the objective as the game changes
 
-These examples showcase the diversity of emotional objectives, demonstrating how games can effectively evoke a wide range of emotions to engage players on a deep level.
+Narrative context, the player's understanding and the systems available to them change over time. An early enemy that feels threatening may become familiar once players learn how it works. That's often appropriate. But if the design still depends on fear, the encounter may need a different source of uncertainty, or the emotional objective needs to change.
 
-## Best Practices for Identifying Core Emotions
-
-### **Player Empathy:**
-- Encourage empathy by creating characters or situations that players can emotionally connect with. In #Life_is_Strange, relatable characters and morally challenging decisions enhance emotional engagement.
-### **Thematic Consistency:**
-- Ensure that the chosen emotions align with the overall theme and genre of the game. In #The_Elder_Scrolls V: Skyrim, the emotional tones of exploration and discovery align seamlessly with the fantasy RPG theme.
-### **Quantifiable Metrics:**
-- Establish quantifiable metrics for successful emotional engagement. Track player sentiment, emotional intensity, and the duration of emotional peaks. Games like #Undertale implement unique metrics for emotional engagement by tracking player choices and consequences.
-
-## Dynamic Considerations
-
-### **Narrative Evolution:**
-- Acknowledge that the emphasis on specific emotions may evolve as the game progresses. A dynamic approach to emotional design allows for adjustments based on unfolding narrative elements.
-### **Player Interpretation:**
-- Recognize that players may interpret and connect with emotions differently. Facilitate a design that allows for diverse player responses and interpretations.
-
-Defining emotional objectives and identifying core emotions are intricate processes that demand a deep understanding of the desired player experience. A player-centric approach, narrative synergy, cultural sensitivity, and effective examples from renowned games like #Journey and #Uncharted 4 demonstrate the importance of carefully crafting emotional objectives. Best practices, including player empathy, thematic consistency, and quantifiable metrics, guide game designers in creating emotionally resonant experiences. Dynamic considerations emphasize the need for adaptability, allowing designers to respond to external factors and evolving player dynamics. By combining these considerations and practices, designers can set the stage for a game that not only entertains but leaves a lasting emotional impact on players.
+Write down what you learned in playtests and what the next build will change. Check interpretations across different players, including people with different accessibility needs and familiarity with the genre. Use [[Emotional Journey Mapping]] to track changes across the experience instead of trying to maximize emotional intensity in every scene.

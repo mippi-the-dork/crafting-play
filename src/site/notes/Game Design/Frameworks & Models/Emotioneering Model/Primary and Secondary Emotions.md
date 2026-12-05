@@ -2,111 +2,73 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/primary-and-secondary-emotions/","dg-note-properties":{}}
 ---
 
-In the realm of game design, understanding and harnessing emotions is a powerful tool. Primary and secondary emotions are foundational concepts that play a pivotal role in shaping the player's experience. This distinction allows game designers to create nuanced and immersive emotional landscapes within their games.
+> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-## Primary Emotions
+When you write an emotional objective for a game, it helps to be more specific than "make the player feel something." Fear of an approaching enemy is different from guilt about leaving a friend behind. Both might happen during the same encounter, and they require different design work.
 
-Primary emotions serve as the foundational building blocks of the player's emotional experience in a game. These are the immediate, instinctive feelings that are universally understood across cultures and societies. Identifying and leveraging primary emotions is essential for creating a strong emotional connection between the player and the game.
+Primary and secondary emotions are useful terms for discussing these differences, but psychologists don't all use them in the same way. Basic emotion theories, such as Paul Ekman's work, propose a set of basic emotions. Other approaches, including Lisa Feldman Barrett's theory of constructed emotion, offer different accounts of how emotional experiences arise. Don't treat the categories on this page as a universally agreed map of human emotion.
 
-### Characteristics of Primary Emotions
+For our purposes, primary emotions are broad emotional categories, while secondary or more complex emotions often depend heavily on the person's interpretation, relationships, goals or social context. In some psychological approaches, a secondary emotion specifically means an emotional reaction to another emotion, such as shame about having been afraid. That's a narrower use of the term than the design shorthand used here.
 
-- Primary emotions are innate to human beings and are universally experienced. They form the basic emotional repertoire shared by people worldwide.
-- These emotions evoke quick and automatic responses. They are often the first emotional reactions triggered by specific stimuli within the game.
-- While the list of primary emotions is not fixed, they are relatively limited compared to the myriad of emotions humans can experience. Common primary emotions include joy, fear, sadness, anger, surprise, and disgust.
+## Primary emotions
 
-### Implementing Primary Emotions in Game Design
+A familiar basic emotion classification includes happiness, sadness, fear, anger, surprise and disgust. These aren't the only emotions players experience, and different theories use different lists. Excitement, for example, is useful when describing a game experience but isn't interchangeable with surprise or one of the six categories in that classification.
 
-#### **Clarity and Identification:**
+| Emotion | Possible gameplay situation | What to pay attention to |
+| --- | --- | --- |
+| Happiness or joy | Finding a beautiful vista, succeeding with a friend or completing a difficult task. | Did the player value the moment, or were they simply glad it ended? |
+| Fear | Hearing an unknown creature approach while supplies are low. | Does uncertainty create tension, or does unclear feedback create confusion? |
+| Sadness | Returning to an empty home after losing a companion. | Did the player have a reason to care about what was lost? |
+| Anger | Being betrayed by a trusted character. | Is the anger directed toward the intended situation or toward unfair rules? |
+| Surprise | Discovering an unexpected change in a familiar room. | Does the change make sense in retrospect? |
+| Disgust | Encountering an unsettling creature or disturbing environment. | Do presentation and content options suit the intended audience? |
 
-- Clearly identify the core emotions you intend for players to feel during different phases of the game. For example, in a horror game, the primary emotion might be fear.
-- Associate specific primary emotions with key moments or phases in the game's narrative or gameplay. This ensures a well-paced emotional experience.
+These examples are possible responses, not guaranteed triggers. Players bring different experiences, cultural backgrounds and preferences to a game. A threat that frightens one player can make another laugh. Give people room to react differently.
 
-#### **Universality:**
+Games such as #Resident_Evil and #Amnesia: The Dark Descent use threats, vulnerability and uncertainty to create conditions for fear. Exploration and discovery in #The_Legend_of_Zelda: Breath of the Wild can bring joy and excitement. #Life_is_Strange presents loss and interpersonal conflict that can evoke sadness. These are interpretations of the designs, not reports of universal reactions.
 
-- Choose primary emotions that have cross-cultural resonance. Aim for emotions that players from diverse backgrounds can relate to, enhancing the inclusivity of the gaming experience.
-- Tap into emotions that are fundamental to the human experience, fostering a deeper connection between the player and the game world.
+## Secondary and more complex emotions
 
-### Examples of Primary Emotions in Game Design
+A team's emotional objectives often become more actionable when they describe the meaning of a situation to the player, rather than just its broad emotional tone.
 
-- Games like #Resident_Evil or #Amnesia: The Dark Descent leverage the primary emotion of fear to create intense and suspenseful experiences.
-- Adventure games like #The_Legend_of_Zelda: Breath of the Wild" aim to evoke joy and excitement as players explore vast, visually stunning worlds and achieve in-game milestones.
-- Narrative-driven games such as #Life_is_Strange use the primary emotion of sadness to engage players emotionally in the characters' journeys and the unfolding narrative.
+| Experience | Situation that can support it | Design opportunity |
+| --- | --- | --- |
+| Relief | Narrowly avoiding a threat. | Establish a credible threat, then give the player a readable point of safety. |
+| Pride or triumph | Completing a challenge through one's own effort. | Preserve a link between the player's decisions and the outcome. |
+| Regret | Realizing a choice had an unwanted consequence. | Make consequences meaningful and give the player a reason to have chosen differently. |
+| Guilt | Believing one's own decision harmed someone. | Establish attachment and responsibility rather than relying on a guilt-inducing cutscene alone. |
+| Amusement | A situation plays out in an unexpectedly funny way. | Use timing, contrast, character behavior and systemic interactions. |
+| Awe | Discovering something that exceeds expectations or one's sense of scale. | Control what the player knows before the reveal and how they encounter it. |
 
-### Best Practices for Leveraging Primary Emotions
+These aren't recipes for mixing basic emotions. Relief doesn't always follow fear, and regret isn't simply sadness with another emotion added. Context is doing much of the work.
 
-- Strive for a balanced emotional palette by incorporating a mix of primary emotions throughout the game. This prevents emotional fatigue and maintains player engagement. 
-- Carefully pace the introduction of primary emotions, aligning them with the narrative arc to create a dynamic and emotionally resonant journey. 
-- Consider how player choices influence the experience of primary emotions, allowing for a more personalized and immersive connection.
-## Secondary Emotions
+A close match in competitive multiplayer can create excitement, pride and relief through play alone. Branching choices in #The_Witcher series can create opportunities for regret. Undertale uses character interactions, subverted expectations and humor to create amusement. None of these experiences requires a cutscene.
 
-Secondary emotions enrich the player's emotional experience by exploring nuances within the broader spectrum of primary emotions. While primary emotions provide the foundation, secondary emotions add depth and complexity to the player's journey, making the gaming experience more nuanced and memorable.
+## Why the distinction helps designers
 
-### Characteristics of Secondary Emotions
+A broad objective sets the tone. A more specific objective helps us construct a moment.
 
-- Secondary emotions are more specific and nuanced than primary emotions. They represent variations or subtleties within a broader emotional category.
-- These emotions often arise in response to specific situations, character interactions, or narrative developments within the game. Context plays a crucial role in triggering secondary emotions.
-- By delving into secondary emotions, game designers can expand the emotional range of the player's experience, offering a more sophisticated and layered narrative.
+Imagine an encounter where a player loses a companion. If the objective is sadness, the team might focus on music, acting and a quiet departure. If the objective is regret about the player's choice, the encounter also needs a decision, an understandable reason for choosing it and a consequence that connects the two. That's a gameplay requirement, not just a writing note.
 
-### Implementing Secondary Emotions in Game Design
+A character may feel sadness while the player feels anger, curiosity or relief. Write down whose emotion you're discussing. Jonathan Frome's *Eight Ways Videogames Generate Emotion* (2007) offers a useful distinction between emotional responses arising from the game as a game, narrative, simulation and crafted artwork. It also considers different roles the player occupies. You can care about a character's loss while enjoying solving the encounter around it.
 
-#### **Exploring Nuances:**
-- Within a primary emotion, such as joy, identify sub-emotions like triumph, relief, or amusement. Develop scenarios or game elements that evoke these nuanced emotional responses.
-- Tailor secondary emotions to specific characters or situations, creating a more personalized and character-driven emotional experience.
+Different emotions can coexist. Mekler and colleagues' 2016 workshop paper explores the design of emotional complexity through positive and negative affect. An experience doesn't have to feel pleasant at every moment to be worthwhile.
 
-#### **Narrative Integration:**
-- Develop character arcs that elicit a range of secondary emotions. Allow characters to evolve emotionally, providing players with a deeper connection to their virtual counterparts.
-- Strategically introduce plot twists or unexpected developments that trigger secondary emotions, keeping players engaged and invested in the narrative.
+Consider the player's interpretation, their relationship to the characters, the meaning of choices, and the emotional pacing across encounters. See [[Identifying Core Emotions]] for defining objectives, [[Emotional Journey Mapping]] for planning their progression, and [[Forging Emotional Bonds - Player Empathy and Connection]] for building investment.
 
-### Examples of Secondary Emotions in Game Design
+## Testing the emotional objective
 
-- Competitive multiplayer games often evoke the primary emotion of excitement. Secondary emotions like triumph or the satisfaction of overcoming a challenging opponent add depth to the player's experience.
-- Narrative-driven games with branching storylines, such as #The_Witcher series, introduce secondary emotions like regret based on player choices, influencing the unfolding narrative.
-- Games with a comedic or light-hearted tone, like Undertale, utilize secondary emotions such as amusement or whimsy to create an enjoyable and entertaining atmosphere.
+- Establish what the player needs to know or care about before the moment occurs.
+- Make a prototype that includes the decision, interaction or context responsible for the intended feeling.
+- Observe what players do. Ask afterward what they felt and which moment contributed to it before naming the intended emotion.
+- Look for unintended reactions. Frustration with the controls, for instance, can spoil a scene intended to evoke grief.
+- Adjust the context, mechanics, presentation or pacing rather than assuming stronger music or brighter effects will solve the problem.
 
-### Best Practices for Leveraging Secondary Emotions
+No single measurement gives us direct access to what someone feels. Use a combination of observation and voluntary player feedback, and compare the result with the objective in [[Defining Emotional Objectives in Game Design]].
 
-- Ensure that secondary emotions are contextually significant, arising naturally from the narrative, character interactions, or gameplay situations.
-- Provide opportunities for player choices to impact the emergence of secondary emotions, fostering a sense of agency and personalization.
-- Introduce secondary emotions gradually, allowing players to become emotionally invested in the narrative and characters before delving into more nuanced emotional experiences.
+## Further reading
 
-## Why Distinguish Between Primary and Secondary Emotions?
-
-Distinguishing between primary and secondary emotions is akin to wielding a painter's palette. Primary emotions form the broad strokes of the emotional canvas, while secondary emotions add intricate details and shades. This distinction allows for a more deliberate and artful crafting of the player's emotional experience.
-
-Distinguishing between primary and secondary emotions in game design is crucial for crafting a more nuanced and emotionally rich player experience. Here's a closer look at why this distinction matters:
-
-### **Emotional Depth and Complexity:**
-  - These are the fundamental and universal emotional responses, such as joy, fear, or sadness. While primary emotions lay the foundation for a player's experience, they might offer a somewhat broad brushstroke of emotional engagement.
- - By delving into secondary emotions, game designers add layers of complexity and specificity to the emotional narrative. This depth allows for a more intricate exploration of a player's emotional journey within the game.
-### **Personalization and Player Connection:**
- - Serve as broad strokes that resonate with a wide audience, providing a basic emotional connection to the game.
- - Offer a more personalized experience by allowing players to engage with nuanced emotional responses. Players can find aspects of the narrative or character interactions that resonate with their unique emotional triggers, fostering a deeper and more individualized connection.
-### **Narrative and Character Development:** 
- - Provide the backbone of emotional engagement but might not capture the full spectrum of a character's emotional journey.
- - Enable game designers to sculpt more intricate character arcs and narrative developments. Characters can evolve emotionally, and unexpected twists can trigger secondary emotions, keeping players invested in the unfolding story.
-### **Enhanced Player Immersion:**
- - Set the overall tone and mood of the game but may not fully immerse players in the emotional intricacies of the virtual world.
- - Contribute to a more immersive experience by allowing players to feel a broader range of emotions in response to specific in-game events. This immersion enhances the overall impact of the game on the player.
-### **Strategic Emotional Pacing:**
- - Establish the baseline emotional tone, but prolonged exposure may risk emotional fatigue.
- - Introduce variety and pacing to the emotional journey. The strategic integration of secondary emotions ensures that the emotional arc of the game remains dynamic, preventing monotony and sustaining player engagement.
-
-## Implementing Primary and Secondary Emotions
-
-### Establishing Primary Emotions:
-- Clearly identify the core emotions you want players to feel during different phases of the game.
-- Choose primary emotions that resonate universally, ensuring a broad emotional connection with players.
-
-### Exploring Secondary Emotions:
-- Explore nuances within each primary emotion to add depth and richness to the emotional landscape.
-- Consider the context of the game's narrative and gameplay to determine which secondary emotions will enhance the player's experience.
-
-## Best Practices
-
-- Strike a balance between primary and secondary emotions to create a harmonious and engaging emotional journey.
-- Integrate secondary emotions seamlessly into the narrative and gameplay, ensuring they enhance rather than distract from the overall experience.
-- Consider the player's perspective and emotional engagement, allowing for relatable and resonant emotional experiences.
-- Maintain consistency between primary and secondary emotions, aligning them with the theme and genre of the game.
-
-
-Understanding the interplay between primary and secondary emotions empowers game designers to evoke nuanced and powerful emotional responses from players. By consciously employing these emotional elements, designers can create games that not only entertain but also leave a lasting emotional impact on players. Embracing the artistry of primary and secondary emotions enhances the depth and sophistication of the player's journey within the game.
+- Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.
+- Barrett, Lisa Feldman. *The Theory of Constructed Emotion: An Active Inference Account of Interoception and Categorization*. Social Cognitive and Affective Neuroscience, 2017.
+- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.

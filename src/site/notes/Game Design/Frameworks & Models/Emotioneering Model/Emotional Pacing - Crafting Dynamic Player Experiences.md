@@ -2,58 +2,94 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotional-pacing-crafting-dynamic-player-experiences/","dg-note-properties":{}}
 ---
 
-Emotional pacing is a critical element in game design, influencing how players engage with and experience a game's narrative. Effective emotional pacing ensures that players remain invested, excited, and emotionally connected throughout their journey. Here's a comprehensive guide on how to implement and execute good emotional pacing:
+> **Status: Under Review.** This page is Crafting Play guidance for planning, implementing and testing emotional pacing.
 
-## Understanding Emotional Pacing:
+A horror encounter that keeps the player under constant threat for forty minutes might stop being frightening well before it ends. That doesn't mean it needs a cutscene or slower enemies. The player may need a recognizable change in the situation, a moment to think, or a new reason to be afraid.
 
-### What is Emotional Pacing?
-Emotional pacing refers to the deliberate management and distribution of emotional highs and lows throughout a game. It involves orchestrating the intensity, duration, and frequency of emotional experiences to create a compelling and satisfying narrative rhythm.
+Emotional pacing is the design of the timing, duration, frequency and transitions of emotional experiences throughout play. It's related to encounter pacing and narrative pacing, but they aren't the same thing. An action sequence can be mechanically demanding without being emotionally intense. A quiet conversation can be emotionally demanding without requiring complicated inputs.
 
-### Why is Emotional Pacing Important?
-- Well-paced emotional experiences maintain player interest and prevent emotional fatigue.
-- Strategic pacing enhances the impact of key story moments and character developments.
-- A well-paced emotional journey immerses players in the game world, fostering a more profound connection.
+Think of pacing as the relationship between the situations players encounter and how those situations develop over time.
 
-## Implementing Emotional Pacing:
+## What we're actually pacing
 
-### **Plot Emotional Arcs:**
-- In a horror game, early suspenseful moments gradually escalate to intense scares, creating a crescendo of fear.
-- Build anticipation by introducing subtle hints before delivering emotionally intense sequences.
-### **Player-Driven Emotional Trajectories:**
-- Allow players to make choices influencing the emotional tone, affecting relationships or story outcomes.
-- Offer meaningful choices with consequences, creating a personalized emotional journey.
-### [[Sustaining Emotional Peaks \|Sustainability of Emotional Peaks]]:
-- Following a high-stakes action sequence, provide moments of emotional relief or reflection.
-- Avoid constant intensity; intersperse peaks with quieter moments for balance.
-### **Gradual Emotional Intensity:**
-- **Example:** Gradually escalate emotional intensity as the narrative progresses toward climactic events.
-- **Best Practice:** Incrementally increase stakes and emotional investment to avoid abrupt shifts.
-### **Character Development and Reveals:**
-- **Example:** Unveil character backgrounds or plot twists strategically to evoke emotional responses.
-- **Best Practice:** Align character revelations with key points in the narrative for maximum emotional impact.
+| Design variable | Example | What to investigate |
+| --- | --- | --- |
+| Emotional quality | Curiosity, dread, fear, relief. | Does the feeling support the experience you're aiming for? |
+| Intensity | A distant threat compared with an immediate attack. | Can the player distinguish an escalation from ordinary activity? |
+| Frequency | How often enemies interrupt exploration. | Does repetition make the threat predictable or exhausting? |
+| Duration | Time spent escaping a dangerous area. | Does the situation remain meaningful throughout that period? |
+| Transition | Moving from a fight to a conversation. | Does the player understand what changed and why? |
+| Mental load | Tracking enemies, resources and traversal hazards. | Can the player still make useful decisions? |
 
-## Best Practices for Executing Emotional Pacing:
+These variables interact. Increasing the number of threats might raise tension for one player and make another player stop caring about any individual threat. Use [[Emotional Journey Mapping]] to identify the planned moments and [[Clarity Model]] to check how players recognize changes in state.
 
-- Maintain consistency in emotional tone while allowing for variation to keep the experience dynamic.
-- Use in-game cues or feedback mechanisms to gauge player emotional states, adapting pacing accordingly.
-- Involve writers, designers, and artists in discussions about emotional pacing for a holistic approach.
-- Conduct playtests to gather player feedback on emotional pacing, refining the experience based on responses.
-- Consider diverse player preferences and emotional sensitivities when calibrating emotional pacing.
+## Building the rhythm through play
 
-## Examples of Emotional Pacing:
+A common starting pattern is setup, escalation, resolution and recovery. These aren't mandatory phases or fixed time intervals. It's a way to discuss which conditions change and why.
 
-These are a few examples of games that are often praised for their effective emotional pacing:
-### #The_Last_of_Us(2013):
-- _Pacing Strengths:_ The game seamlessly weaves intense action sequences with poignant character-driven moments, creating a balanced emotional experience. The pacing of reveals and character development aligns with the overall narrative, engaging players emotionally throughout.
-### #Journey(2012):
- - _Pacing Strengths:_ Journey is known for its elegant pacing that mirrors the hero's journey. Emotional highs and lows are orchestrated through the gameplay and musical score, creating a captivating and emotionally resonant experience without traditional dialogue.
-### #Life_is_Strange(2015):
-- _Pacing Strengths:_ This narrative-driven game excels in allowing players to shape the emotional trajectory through meaningful choices. The pacing adapts based on player decisions, leading to various emotional outcomes and consequences.
-### #God_of_War (2018):
-- _Pacing Strengths:_ God of War combines intense action with moments of quiet reflection, resulting in a well-paced emotional journey. The relationship between Kratos and Atreus evolves gradually, contributing to a deeply emotional and satisfying narrative.
-### #Undertale (2015):
- - _Pacing Strengths:_ Undertale utilizes player choices to shape the emotional tone of the story. The game's pacing is responsive to the player's decisions, creating a personalized emotional experience that resonates with the chosen narrative path.
-### #Red_Dead_Redemption_2(2018):**
-- _Pacing Strengths:_ The game is praised for its meticulous pacing, allowing players to immerse themselves in the expansive world while experiencing emotionally charged moments. The narrative unfolds gradually, building emotional connections with the characters.
+| Phase | Possible implementation in a horror encounter |
+| --- | --- |
+| Setup | Establish a threat through traces, disturbances or a credible warning. Give the player a goal. |
+| Escalation | Bring the threat closer or restrict available options while preserving readable ways to act. |
+| Resolution | Give the player an opportunity to escape, overcome the threat or deal with its immediate consequences. |
+| Recovery | Let the player assess what happened, make preparations and choose how to proceed. |
 
-By masterfully implementing emotional pacing, game designers can create a dynamic and unforgettable player experience, where emotions ebb and flow in harmony with the unfolding narrative.
+Recovery doesn't mean removing all interest. A quiet room can provide narrative context, an interesting resource decision or an opportunity to explore. The player can shift from immediate danger to curiosity without the game grinding to a halt.
+
+Sometimes a quiet section should be uncomfortable. A deserted familiar space might be more disturbing than a loud chase. Vary the type of demand, not simply the volume of the music or the number of enemies.
+
+### [[Sustaining Emotional Peaks\|Sustainability of Emotional Peaks]]
+
+Look at how long a moment continues to give the player something meaningful to respond to. Once a chase becomes a predictable sequence of identical jumps, simply extending it can dilute its effect.
+
+Change the situation when there's a reason. The player might lose access to a familiar route, reach an apparent refuge, discover something about the threat, or need to make a difficult decision. More intensity isn't always the answer.
+
+Allow genuine resolution where appropriate. If every apparent safe area immediately turns into another trap, players may stop believing the game's safety signals.
+
+### Character development and reveals
+
+A revelation can change the meaning of several earlier experiences. Establish the information or relationship that makes it matter, then give the player time to understand what has changed.
+
+In a narrative adventure, a companion might have been helping the player for a long time before the player discovers their reasons for doing so. The reveal carries more weight if their earlier behavior supports the new information. A sudden explanation doesn't fix a character whose behavior never made sense in play.
+
+See [[Forging Emotional Bonds - Player Empathy and Connection]].
+
+## Pacing when the player controls the clock
+
+A player may stay in a room, fail repeatedly, spend time checking an inventory or enter a conversation while an enemy is nearby. An authored timeline that assumes the player always advances at a certain rate won't account for these behaviors.
+
+Use game state rather than an arbitrary timer when the emotional setup depends on something the player has actually done. For instance, triggering a reveal after the player has investigated the relevant clue may work better than triggering it thirty seconds after entering a room.
+
+Adaptive systems can adjust encounter frequency, available recovery time or the presentation of information based on readable gameplay conditions. But they don't know how the player feels just because the player's health is low or they stopped moving. Treat these conditions as design proxies and test the resulting experience. Allow difficulty and accessibility options where appropriate, and avoid overriding choices without clear reason.
+
+| Playtest symptom | Possible cause | First thing to test |
+| --- | --- | --- |
+| Players stop reacting to a repeated scare. | The setup has become predictable. | Change the context or remove repetitions. |
+| Players rush past a meaningful reveal. | An unresolved gameplay goal is demanding attention. | Resolve the immediate threat or place the reveal in a different context. |
+| Players describe recovery as boring. | No meaningful activity is available. | Add an optional low-pressure decision or discovery. |
+| Players report exhaustion. | Too much sustained demand, too few useful breaks, or repetitive failure. | Adjust frequency, recovery conditions or encounter demands. |
+| Players feel lost after a sudden transition. | The new state isn't communicated. | Improve the environmental, narrative or mechanical handoff. |
+
+## Examples from games
+
+Use these examples to study how design elements can create pacing, not as proof of a specific internal production method.
+
+| Game | Design behavior to examine |
+| --- | --- |
+| #The_Last_of_Us (2013) | Threat, scavenging, traversal and conversations create different demands on attention. |
+| #Journey (2012) | Environment, movement, music and encounters with others provide shifts in experience without conventional dialogue. |
+| #Life_is_Strange (2015) | Player decisions, dialogue and discoveries can change the meaning of later scenes. |
+| #God_of_War (2018) | Combat, traversal and conversations provide opportunities for Kratos and Atreus' relationship to become established over time. |
+| #Undertale (2015) | Encounters and the player's approach to them change the tone and consequences of play. |
+| #Red_Dead_Redemption_2 (2018) | Travel, camp life, missions and character interactions let players move between different kinds of demand. |
+
+## Reviewing the pacing
+
+Build a rough playable sequence before polishing individual high points. Agree on the intended experience with the disciplines involved. For an encounter, gameplay and level design might own the rules and layout, while audio, art and narrative provide signals and context. Production can help manage dependencies.
+
+Ask players about specific moments in a follow-up interview. Look at their actions, their reported experience and the actual game state separately. Try changes to duration, order or transitions before assuming a moment needs more effects. See [[Defining Success Metrics]] and [[Considerations in Identifying Core Emotions]].
+
+## Further reading
+
+- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.
+- Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.

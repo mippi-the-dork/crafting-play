@@ -2,205 +2,219 @@
 {"dg-publish":true,"permalink":"/game-design/theory/game-theory-in-video-game-design-an-overview-of-importance/","dg-note-properties":{}}
 ---
 
-Game theory, a discipline at the intersection of mathematics, economics, and psychology, plays a crucial role in the realm of video game design. It encompasses the study of strategic decision-making, providing a framework to analyze how individuals make choices in competitive and cooperative environments. In video games, it becomes a foundational element in crafting gameplay mechanics, narrative structures, and player interactions.
+> **Status: Under Review.** This page introduces mathematical game theory as a design tool. Start here if you haven't studied it before.
+
+A team has two ways to attack a capture point. The shortest route is easy to defend, and the longer route has better cover. Which should the attackers take? It depends on the defenders. And where should the defenders go? That depends on what the attackers do.
+
+Game theory gives us a way to model that interaction. It doesn't tell us how to design the level, how to make moving feel good, or how to ensure the players enjoy it. It helps us reason about the incentives and information that shape their decisions.
+
+## A small design model
+
+Suppose attackers pick the north or south entrance, while defenders choose which entrance to guard. They choose simultaneously, neither knowing the other's choice. The attackers receive +1 if they enter unguarded and -1 if caught. The defenders receive the opposite payoff.
+
+| Attackers vs. defenders | Guard north | Guard south |
+|---|---|---|
+| Enter north | (-1, +1) | (+1, -1) |
+| Enter south | (+1, -1) | (-1, +1) |
+
+Each cell lists attacker payoff first. The numbers are invented for this exercise. No fixed choice works against every opponent choice. Under these symmetric assumptions, each side independently choosing either entrance with equal probability is a mixed-strategy [[Nash Equilibrium]]. Neither side can improve its expected payoff by unilaterally changing its probabilities.
+
+Now imagine the north route takes half as long. Or one side can hear footsteps before making a decision. The assumptions have changed. So have the incentives. A useful model begins with those details, not a claim about how real people must behave.
+
+Use the [[Game Theory]] study map to explore the formal concepts and their applications.
 
 ### Defining Game Theory in the Gaming World
 
+Game theory is the study of strategic interaction between decision-makers. The value of a player's decision depends in part on the choices of other decision-makers. It is not a theory of everything that happens in games.
+
 #### Strategic Interaction and Decision-Making
+
+A strategic game is usually described by players, available strategies and payoffs. In a game that unfolds over time, the order of moves and what each player knows are also important.
+
 ##### Core Principles of Strategic Interaction
 
-- **Interplay of Choices**: In the landscape of video games, the essence of strategic interaction lies in the interplay of choices made by players. Each player's decision, whether in a single-player narrative-driven game or a multiplayer competitive arena, influences the game's progression and outcome. This interplay forms a complex web of cause and effect, where every choice can ripple through the game, impacting the player's own journey and potentially those of others.
+A strategy is a complete plan for acting in the relevant situations. It may involve a single decision in a simple model or a conditional plan for many decisions in a longer game. A payoff represents a player's preferences under the model's assumptions, not necessarily points, money or enjoyment.
 
-- **Predictive Decision-Making**: Players often engage in predictive decision-making, anticipating the actions of other players or game AI. This anticipation is akin to thinking several moves ahead in chess, where players try to foresee their opponents’ responses to their actions. This aspect of strategic interaction requires players to not only consider the immediate effects of their choices but also their longer-term implications.
+In the entrance example, an attacker might choose based on the defender's expected location. In chess, a plan specifies how to respond to an opponent's possible moves. Identify where the other decision-maker can influence the outcome.
 
 ##### Decision-Making Under Uncertainty
 
-- **Risk Assessment and Management**: Many video games incorporate elements of uncertainty, requiring players to assess and manage risks. Players often make decisions without having complete information about the game state or the intentions of other players, mirroring real-life situations of uncertainty and incomplete knowledge.
+Uncertainty may come from hidden information, chance events or not knowing an opponent's choice. It doesn't always mean the same thing.
 
-- **Adaptability and Flexibility**: Successful players in these environments are those who can adapt their strategies based on the evolving game dynamics. Flexibility becomes a key skill, as rigid adherence to a single strategy can lead to suboptimal outcomes.
+A player who knows a loot table but not the next result is dealing with chance. A player who doesn't know an opponent's private objectives or capabilities may face incomplete information about their type or payoffs. A player who doesn't observe an opponent's previous move or a hidden event may have imperfect information about the history of play. Different models handle these situations differently.
+
+When analyzing a risk, list the relevant outcomes, their values and any justified probability assumptions. Don't invent probabilities simply to make a spreadsheet work.
 
 ##### Multiplayer Dynamics and Game Theory
 
-- **Competitive and Cooperative Dynamics**: In multiplayer games, game theory becomes particularly pronounced. Players must navigate a landscape where their success may depend not only on their actions but also on cooperating with or outsmarting other players. For example, in a cooperative game, players need to work together towards common goals, while in competitive settings, they might need to anticipate and counter the strategies of their opponents.
+A multiplayer game can contain shared objectives, opposed objectives and partly aligned interests at the same time. A [[Nash Equilibrium]] is a strategy profile in which no player can improve their expected payoff by changing strategy alone. A dominant strategy is at least as good as every alternative against all relevant opponent strategies (strictly better in the strict case). Dominance and equilibrium aren't the same thing.
 
-- **Nash Equilibrium and Dominant Strategies**: Concepts like Nash Equilibrium, where players settle into stable strategies, become relevant, especially in games with strategic depth. A dominant strategy might emerge in some games, where one particular approach outweighs others regardless of opponents' actions. Recognizing and either fostering (for challenge) or disrupting (for balance) these patterns is a critical aspect of game design influenced by game theory.
+[[Cooperative vs. Non-Cooperative Games]] and [[Zero-Sum and Non-Zero-Sum Games]] explain separate ways to classify models.
 
 ##### Impact of Player Decisions on Game Narrative
 
-- **Narrative Branching Based on Choices**: In games with a strong narrative component, player decisions can lead to branching storylines. These branching narratives are a direct application of game theory, where each choice can lead to a different narrative path, creating a unique experience for each player.
+A branching story isn't automatically a game-theory problem. It may be a single-person decision problem if the alternatives and consequences are fixed. If another character independently chooses whether to make a deal, resist or betray the player, a strategic model may help analyze the interaction.
 
-- **Consequential Gameplay**: This concept extends to the idea of consequential gameplay, where decisions have lasting impacts on the game world and future options. Players might find that an early decision closes off certain paths later in the game, or opens up new opportunities, adding a layer of strategic depth and replayability to the game.
+A choice can affect later resources or relationships without requiring formal game theory. [[Narrative Branching]] is useful for thinking through branches, persistent state and production costs.
 
 #### Predictive Modeling of Player Behavior
 
+A mathematical model predicts outcomes under specific assumptions about preferences, knowledge and available strategies. A behavioral model or playtest investigates how real people actually make decisions. Both can inform design.
+
 ##### The Role of Game Theory in Predicting Player Actions
 
-- **Understanding Player Psychology**: Game theory delves into the psychology of players, offering insights into how they are likely to react in different scenarios. This involves analyzing patterns of behavior, decision-making processes, and responses to various game stimuli. By applying these insights, game designers can predict how players might approach challenges, interact with other players, and make choices within the game's environment.
+Don't interpret equilibrium as a psychological prediction that everyone behaves optimally. A player may value experimentation, social status, learning or keeping a promise more than winning the round.
 
-- **Anticipating Strategies and Responses**: Game theory provides a framework for anticipating the strategies that players might employ. For instance, in a strategy game, designers can use game theory to predict whether players will favor aggressive tactics, defensive play, or a balanced approach. This anticipation helps in crafting game elements that cater to different strategies, ensuring a richer gameplay experience.
+Write down assumptions about player goals. Compare predicted responses with observed ones. A disagreement could mean the incentives are different from what you modeled, the player didn't understand a rule, or the model omitted something they value.
 
 ##### Modeling Player Interactions
 
-- **Simulating Competitive and Cooperative Behaviors**: Game theory assists in modeling how players interact within competitive and cooperative contexts. In multiplayer games, designers can predict how alliances might form, how rivalries could develop, and what strategies players might use to gain an advantage over others. Similarly, in cooperative games, game theory can help in understanding how players might work together, distribute resources, or resolve conflicts.
+A strategic model can help reason about potential alliances, competition or trade. An agent simulation can explore how specified behaviors interact, but isn't a substitute for validating those behaviors against people.
 
-- **Dynamic Adaptation to Player Decisions**: By incorporating game theory into AI design, games can dynamically adapt to player decisions. This could mean NPCs (non-player characters) changing their behavior based on player actions, or the game environment reacting in real-time to the strategies employed by players, creating a more immersive and interactive experience.
+NPCs can act as modeled decision-makers if their possible actions and objectives matter to the analysis. An AI state machine, behavior tree or reactive script is not automatically game-theoretic. Choose the method needed for the feature, and work with engineering on how to implement it.
 
 ##### Enhancing Game Balance and Fairness
 
-- **Balancing Game Mechanics**: Predictive modeling is essential in balancing game mechanics. Game theory helps designers understand how different mechanics might be exploited by players and how to adjust these mechanics to maintain fairness. For example, if a particular character class or ability is overused or underutilized, game theory can guide adjustments to balance this.
+A payoff model can expose an option that pays better than every alternative or an incentive to exploit a shared objective. It can't establish fairness by itself.
 
-- **Fair Resource Distribution**: In games where resource management is key, game theory aids in designing systems for fair resource distribution. Predictive modeling helps ensure that resources are allocated in a way that offers equal opportunities for success, regardless of the player's starting position or chosen strategy.
+Suppose two teams both receive a global win rate near 50%, but one starting position wins most matches when teams do not swap sides. Aggregate balance has hidden a local problem. Define the fairness question before comparing results.
 
 ##### Tailoring Challenges to Player Preferences
 
-- **Customized Gameplay Experiences**: Game theory enables the creation of tailored gameplay experiences. By predicting player behavior, designers can craft challenges that are aligned with player preferences and skill levels. For example, a game might offer different paths or narrative outcomes based on the player’s choices and actions, providing a personalized experience.
+Different players may value different outcomes. A player looking for discovery may ignore the highest-paying activity. A player interested in mastery may prefer a harder route.
 
-- **Feedback-Driven Game Design**: Incorporating player feedback into predictive models allows for continual improvement of the game. Designers can use player data and feedback to refine their predictions and adjust game mechanics accordingly, ensuring the game remains engaging and relevant to its audience.
+Use data and interviews to learn what matters to the audience. Adaptive challenges, optional goals and alternate routes are design techniques, not necessarily game-theory applications. Make a game-theoretic model only where another decision-maker's strategy matters.
 
-### The Crucial Role of Game Theory in Video Game Design
+### The Role of Game Theory in Video Game Design
+
+The useful part of game theory is that it makes an incentive argument explicit. If a model doesn't help answer the design question, use a simpler tool.
 
 #### Enhancing Depth and Engagement
 
+Strategic depth comes from decisions that remain meaningful as circumstances and opponents change. A large number of possible actions alone doesn't establish depth.
+
 ##### Creating Strategic Depth Through Game Theory
 
-- **Complex Decision-Making Environments**: By leveraging game theory, designers can create environments where decisions are not straightforward but involve layers of complexity. For instance, a player may need to weigh short-term benefits against long-term consequences, balance risk with potential rewards, or navigate through conflicting objectives. This complexity in decision-making enriches the gameplay experience, providing depth that keeps players intellectually engaged.
-
-- **Dynamic Interaction Scenarios**: Game theory allows the creation of dynamic interaction scenarios between players, or between players and the game environment. This dynamism comes from understanding how different decision-making strategies interact, leading to varied and unpredictable outcomes. In multiplayer games, this can manifest as complex social dynamics, where alliances, betrayals, and negotiations continually shift the landscape of the game.
+Consider a resource spent on offense or defense. The best investment may depend on whether the opponent is likely to attack or prepare for later play. If offense always produces a better payoff, the defense option may be irrelevant. If its value changes with the opponent's approach, there may be room for a meaningful read and response.
 
 ##### Enhancing Player Engagement
 
-- **Engagement Through Challenge**: Game theory aids in designing challenges that are both intriguing and satisfying to overcome. By understanding optimal strategies and player tendencies, game designers can craft challenges that push players to their limits but remain achievable. This balance between difficulty and achievability is key to maintaining player engagement.
-
-- **Meaningful Choices and Consequences**: In games designed with game theory principles, every choice made by a player can have significant consequences. This weight of choices enhances engagement, as players understand that their actions have a real impact on the game's progression, narrative, and outcomes. It transforms gameplay into a series of meaningful decisions, where players feel a sense of ownership and responsibility for their choices.
+Challenge can come from having to understand another player's intentions and choose a response. A successful strategic decision may feel satisfying, but that is a separate experience hypothesis. Watch whether players understand the costs, alternatives and outcomes rather than waiting for a numerical model to prove something is fun.
 
 ##### Sustaining Long-Term Interest
 
-- **Replayability Through Varied Outcomes**: Game theory facilitates the design of games with high replayability. Different strategies and choices can lead to diverse experiences each time a game is played. This variability keeps the game fresh and interesting, encouraging players to explore different strategies and experience all aspects of the game.
+Repeated matches, varied opponents and changing conditions can give familiar rules new meaning. [[Repeated Games and Strategies]] explains why future encounters sometimes affect present choices. Replayability can also come from mastery or exploration without a repeated-game model.
 
-- **Adaptive Challenges Based on Player Performance**: Implementing adaptive challenges that respond to player performance, a concept derived from game theory, ensures that games remain engaging over time. As players improve, the game presents them with new, more complex challenges, matching their growing skills and keeping their interest alive.
-
-- **Player-Centric Game Development**: Game theory encourages a player-centric approach to game development. By focusing on how players are likely to interact with the game, designers can create experiences that resonate more deeply with players, tapping into their preferences, motivations, and enjoyment factors.
+An adaptive opponent can help someone practice a new strategy, but constant countering may prevent them from learning a consistent rule. Ask what the player should take away from the encounter.
 
 #### Balancing and Fairness in Game Mechanics
 
+Balance and fairness are design objectives that need their own definitions. A stable equilibrium can be tedious or unfair, and a game can be interesting without an equilibrium that players can easily discover.
+
 ##### Essential Role of Balance in Game Design
 
-- **Equitable Play Experience**: Game theory is integral in creating an equitable play experience, ensuring that no single strategy, player, or game element dominates unfairly. This balance is essential in maintaining a competitive environment where skill, strategy, and creativity are the keys to success. In multiplayer and competitive games, this balance becomes even more crucial as it directly impacts player satisfaction and the game's reputation within its community.
-
-- **Counteracting Dominant Strategies**: Game theory provides tools and frameworks to identify and counteract dominant strategies that can make gameplay monotonous or unfair. By analyzing potential strategies through a game-theoretic lens, designers can tweak game mechanics to ensure a variety of viable approaches, keeping the gameplay interesting and competitive.
+Find the important matchups, resource constraints and opportunities to respond. Identify strongly dominant options and check whether they support the intended experience. Sometimes a dominant action in a specific situation is desirable, such as taking obvious cover under fire. The problem is an option that makes the intended decision disappear.
 
 ##### Implementing Fairness in Gameplay
 
-- **Symmetry in Starting Conditions**: Ensuring symmetry in starting conditions is a foundational aspect of fairness in game design. Game theory helps in structuring games where all players begin with equal resources, opportunities, and potential for success. This symmetry doesn't imply identical gameplay for all players but rather an equal footing from which individual strategies and skills can evolve.
+Identical starts are one way to reduce unintended advantage. Asymmetric teams may be balanced through different strengths, costs, objectives or side-swapping. Predicting how players exploit an asymmetry is useful, but the fairness criterion still belongs to the design.
 
-- **Dynamic Balancing Mechanisms**: Dynamic balancing mechanisms are crucial in maintaining game fairness over time. Game theory assists in creating adaptive systems that can detect and correct imbalances as they arise during gameplay. For instance, in a multiplayer shooter game, if a particular weapon becomes too dominant, the game can adjust its availability or effectiveness in real-time to rebalance the play.
+Dynamic balancing can change the rules while people are playing. Decide whether the game benefits from that, and explain the relevant behavior. A competitive mode may require different constraints from a casual party mode.
 
 ##### Game Theory in Competitive Fairness
 
-- **Skill-Based Matchmaking**: In competitive gaming, game theory aids in developing skill-based matchmaking systems that pair players of similar skill levels. This approach ensures fair competition, where victories are determined more by skill and less by mismatched opponent abilities.
+Matchmaking, scoring and reward rules have incentives of their own. A ranking reward may encourage quitting or exploiting a weak opponent. Matchmaking also depends on latency, population, team composition and estimates of skill.
 
-- **Reward Systems Aligned with Fair Play**: Game theory informs the design of reward systems that align with fair play principles. This means rewarding players for skillful play, strategic thinking, and adaptability, rather than random chance or exploitative strategies. Such reward systems enhance player motivation and satisfaction.
-
-- **Feedback Loops for Continuous Balancing**: Incorporating feedback loops is essential for continuous balancing. Game theory models can help interpret player data to identify trends, imbalances, or emerging strategies that may disrupt game fairness. Regular updates based on this data ensure the game remains balanced and fair over time.
+Review data, observe matches and ask what players believe happened. Design owns the intended player-facing incentives. Engineering, QA, production and moderation help solve implementation, testing and integrity problems.
 
 #### Driving Innovation and Creativity
 
-##### Fostering Creative Game Dynamics
+Use the model to investigate unusual interactions, not to generate a feature list for its own sake.
 
-- **Innovative Interaction Models**: Game theory inspires designers to think beyond conventional interaction models. By analyzing how players make decisions and react to various game elements, designers can innovate new ways for players to interact with the game world and each other. For instance, game theory can lead to the creation of games where player interactions are not just about competition or cooperation, but also about negotiation, deception, or alliance-building, offering a richer tapestry of player experiences.
+##### Exploring Creative Game Dynamics
 
-- **Exploring Non-Linear Game Mechanics**: Game theory encourages the exploration of non-linear and emergent game mechanics. These are mechanics that evolve based on players' actions and decisions, leading to unpredictable and diverse gameplay scenarios. This non-linearity ensures that players have unique experiences each time they play, driven by the choices they make.
+Modify what players know, what they can commit to, or how outcomes affect each participant. A negotiation system might introduce a reliable way to enforce promises, creating new strategic options. Nonlinear or emergent behavior can arise from simple interacting rules, but more states or outcomes don't automatically make it useful.
 
 ##### Encouraging Unique Narrative Structures
 
-- **Branching Narratives Influenced by Player Choices**: Applying game theory to narrative design allows for the creation of complex, branching storylines that change based on player decisions. This approach creates a dynamic narrative experience, where the story is not just a backdrop but an integral part of the gameplay, evolving and adapting to the player's choices.
-
-- **Dynamic World Building**: Game theory can be used to design game worlds that are responsive to player actions. This dynamic world-building results in environments that feel alive and interactive, where player actions have tangible and lasting effects on the game world, enhancing immersion and engagement.
+Consider a scenario in which two factions want the same resource but can form an agreement. The available choices, information and consequences provide a possible strategic model. Branching dialogue or changing a world state alone is not enough to establish strategic interaction. See [[SSM Framework]] for the relationship between world and system state.
 
 ##### Promoting Strategic Depth and Complexity
 
-- **Complex Strategic Environments**: Game theory is instrumental in creating games with complex strategic environments. It challenges designers to create scenarios that require thoughtful planning, resource management, and strategic foresight, offering players a more intellectually stimulating experience.
-
-- **Balancing Risk and Reward**: Through game theory, designers can effectively balance risk and reward in gameplay, crafting experiences that challenge players to weigh their options carefully and make calculated decisions. This balance adds depth to the gameplay, as players navigate through risks and strategize to maximize their rewards.
+A resource choice can create depth when it changes future options and other players' responses. For a risk-reward problem, write down the outcomes and costs. Compare different assumptions about what the player or opponent values. Avoid treating a high-risk choice as automatically more interesting.
 
 ##### Catalyzing Technological and Conceptual Advances
 
-- **Integration with Emerging Technologies**: Game theory dovetails with emerging technologies like AI, VR, and AR, pushing the boundaries of what's possible in game design. For example, AI algorithms influenced by game theory can create more intelligent and unpredictable NPCs, enhancing realism and challenge.
-
-- **Conceptual Experimentation**: Game theory opens the door to conceptual experimentation in game design. It encourages designers to question and redefine what a game can be, leading to innovative gameplay concepts and genres that may not have previously existed.
+Game theory can inform research into multi-agent planning, competition and coordination. AI, VR and AR are technologies with many uses that do not involve strategic modeling. A designer may experiment with new forms of interaction, but establish the problem first and use a prototype to evaluate the technology's cost and benefit.
 
 #### Catering to Diverse Player Preferences
 
+Players have different preferences, contexts and abilities. A model that assumes everyone values the same thing may miss important behavior.
+
 ##### Understanding Player Motivations and Behaviors
 
-- **Analyzing Player Archetypes**: Game theory allows designers to delve into different player archetypes, understanding their motivations, behaviors, and preferences. By classifying players into categories like achievers, explorers, socializers, and killers (as per Bartle's Taxonomy), designers can create game experiences that cater to these varying desires. For instance, achievers may be drawn to games with clear goals and reward systems, while explorers might prefer open-world games with rich environments to discover.
-
-- **Tailoring Experiences to Diverse Playstyles**: With insights from game theory, designers can tailor game experiences to suit different playstyles. This could mean offering multiple pathways to complete objectives, varied character builds to suit different tactics, or different modes of gameplay (like competitive, cooperative, or solo play) within the same game.
+Bartle's player types (achievers, explorers, socializers and killers) are a model developed in the context of MUDs, not categories generated by game theory or a universal personality test. Use them as possible questions about motivation. [[Understanding Player Archetypes for Tailored Gaming Experiences]], [[PENS Model]] and [[6-11 Framework]] discuss different ways to investigate what players seek.
 
 ##### Designing Flexible Game Systems
 
-- **Adaptive Difficulty Levels**: Game theory can be used to design adaptive difficulty systems that cater to both casual and hardcore gamers. These systems adjust the challenge level based on the player's skill and progress, ensuring that the game remains accessible and enjoyable for all players, regardless of their experience level.
-
-- **Dynamic Content Generation**: Utilizing game theory to create dynamic content generation systems can lead to games that adapt to player actions and decisions, offering a personalized experience. For instance, a game might generate quests, challenges, or even narrative elements based on the player's previous choices and playstyle.
+Optional routes, alternate builds and adjustable support can let players approach the same problem differently. Adaptive difficulty and procedural content are not by themselves game theory. Test whether the different approaches genuinely support the intended skill or experience, and whether they introduce avoidable production costs.
 
 ##### Inclusive Game Design
 
-- **Balancing Competitive and Cooperative Elements**: By applying game theory, designers can balance competitive and cooperative elements in a game, making it appealing to both types of players. For example, a game could feature competitive PvP (Player vs. Player) arenas as well as cooperative PvE (Player vs. Environment) missions, catering to different preferences within the same game environment.
-
-- **Incorporating Varied Interaction Modes**: Designing games with varied modes of interaction, such as teamwork, competition, exploration, and puzzle-solving, ensures that there is something for everyone. This variety keeps the game appealing to a broader audience, as players can engage in the mode that most resonates with their interests.
+Competition, cooperation, exploration and puzzles can appeal to different preferences. You don't need all of them in one project. Shared objectives may still involve individual conflicts, and competitive games can include teams. Use the model to understand relevant incentives, not to decide which people belong in a genre.
 
 ##### Enhancing Accessibility
 
-- **Designing for Accessibility**: Game theory can guide the development of accessible game design, ensuring games cater to players with different abilities. This could involve customizable control schemes, adjustable visual and audio settings, or gameplay mechanics that are inclusive of players with different physical and cognitive abilities.
+Accessibility concerns whether people can understand and operate the game and participate in the intended experience. Remappable controls, captions, readable feedback and optional assists may remove unrelated barriers without removing the strategic decision. Consult accessibility specialists and test with representative users. Game theory doesn't replace this work.
 
 #### Creating Dynamics and Adaptive Environments
 
+A changing game world can introduce new strategic decisions. Identify whether a change comes from the rules, chance, player action or another decision-maker.
+
 ##### Dynamic Game Worlds Shaped by Player Actions
 
-- **Responsive Game Environments**: Utilizing game theory, designers can create game environments that respond and adapt to player actions. This responsiveness can manifest in various ways, such as ecosystems that evolve based on player interactions, weather systems that change in response to in-game events, or economies that fluctuate with player trading activities. Such dynamic environments add a layer of depth and realism, as players see the tangible effects of their actions on the game world.
-
-- **Narrative Adaptability**: Game theory aids in shaping narratives that adapt to player choices. In such games, the storyline may branch in different directions based on player decisions, leading to multiple possible endings. This adaptability ensures that players have a significant impact on the narrative's progression, enhancing their emotional investment in the story.
+A weather change, destructible barrier or evolving ecosystem may change available routes. That is dynamic state. A faction that acts according to its own objectives can be part of a strategic model. Narrative choices may affect state even when the world isn't modeled as a strategic player.
 
 ##### Real-Time Adaptation to Strategies
 
-- **Adaptive AI Opponents**: By applying game theory, designers can develop AI that adapts to player strategies in real-time. For instance, if a player repeatedly uses a particular strategy in a strategy game, the AI can learn and counter that strategy, forcing the player to innovate and adapt. This adaptive AI makes for a more challenging and engaging gameplay experience, as players cannot rely on repetitive tactics.
-
-- **Dynamic Difficulty Adjustment**: Game theory principles can be used to implement dynamic difficulty adjustment systems. These systems analyze player performance and adjust the game's difficulty accordingly, ensuring a consistent level of challenge. For players struggling with certain sections, the game might become slightly easier, while for those excelling, it could offer increased difficulty.
+An AI can adapt to repeated behavior using rules, learning algorithms or game-theoretic methods. Select the approach based on the desired player experience, not the sophistication of the method. Dynamic difficulty adjustment is a separate technique and need not model strategic interaction.
 
 ##### Interactive and Evolving Game Elements
 
-- **Evolving Game Mechanics**: Game theory can inspire the design of game mechanics that evolve over time. For example, in a game with crafting mechanics, the items players can create may change and improve as players discover new materials or crafting techniques. This evolution keeps the gameplay fresh and encourages continual exploration and experimentation.
-
-- **Player-Driven Changes in Game States**: In multiplayer games, game theory can facilitate the design of systems where the collective actions of players drive changes in the game state. For example, in a large-scale online game, player factions might vie for control over territories, with the shifting control dynamically altering the game world's geopolitics.
+Crafting, resource changes and faction control can create different game states over time. In a multiplayer game, the changed state may alter incentives for several players. A dynamic game model can represent those consequences if transitions and payoffs are defined. Don't assume an evolving mechanic automatically provides depth.
 
 ##### Enhanced Player Agency and Immersion
 
-- **Consequences of Player Decisions**: Game theory can help create environments where player decisions have long-term consequences. This might involve moral choices that affect a character's development or strategic decisions that influence the outcome of a conflict. The weight of these decisions enhances player agency and immersion, as players understand that their choices have a real impact on the game world.
-
-- **Personalized Game Experiences**: Utilizing game theory, designers can create games that offer personalized experiences to each player. This personalization can come from AI systems that tailor challenges, narratives, or environments based on individual player behavior and preferences.
-
+Meaningful consequences can support player agency. The player may value different outcomes, so communicate what is known and uncertain. Personalization can support a chosen experience, but should not silently remove meaningful choices or claim to infer a player's emotions from behavior alone. Read [[Prioritizing Player Agency]] for the wider design concern.
 
 ### The Power of Game Theory in Crafting Successful Games
 
+Use game theory where it helps investigate a specific design problem. It is one tool among many.
+
 #### Predicting Trends and Player Responses
 
-- **Anticipating Market Evolution**: Game theory equips designers with the ability to not only understand current player preferences but also predict how these might evolve. This foresight is critical in an industry that is rapidly changing, with new technologies and player preferences continually emerging. By anticipating future trends, designers can develop games that are not just relevant today but will remain appealing in the future.
-
-- **Adapting to Player Feedback and Behavior**: Game theory allows designers to adapt more effectively to player feedback and behavior. By understanding the underlying principles of why players make certain choices or prefer specific game types, designers can fine-tune their games to better align with player expectations and desires, leading to games that resonate more deeply with their audience.
+A strategic model can give conditional predictions about how a player might respond to changed incentives. It cannot forecast market evolution or predict the popularity of a game on its own. Compare the prediction with actual playtest behavior and use other research for market and audience questions.
 
 #### Enhancing Player Retention and Satisfaction
 
-- **Creating Compelling Player Journeys**: Utilizing game theory in designing player progression and journey within the game can significantly enhance player retention. By carefully crafting the difficulty curve and reward system, designers can create an engaging player experience that encourages continued play and exploration.
-
-- **Building Emotional Connections**: Game theory can be instrumental in building emotional connections between the player and the game. By understanding player motivations and creating scenarios that tap into these motivations, designers can foster a deeper emotional investment in the game, which in turn enhances player satisfaction and loyalty.
+A clear progression path, interesting decisions and player relationships may help someone stay with a game, but retention is not proof that a strategic model is correct. Some games are intended to be played once. Measure the experience you promised rather than optimizing a single engagement number.
 
 #### Facilitating Long-Term Success
 
-- **Developing Adaptable Game Systems**: Game theory principles aid in developing adaptable game systems that can evolve with changing player preferences and market conditions. This adaptability is key to sustaining a game’s relevance and appeal over time, as it allows the game to stay fresh and engaging for both new and returning players.
+Try the entrance example in a small greybox. Test three conditions with the same two-player objective:
 
-- **Cultivating a Dedicated Player Base**: Games designed with game theory principles often cultivate a dedicated player base. This dedication stems from the game's ability to continuously challenge and engage its players, creating a loyal community that is more likely to support the game through word-of-mouth, community building, and in-game purchases.
+| Condition | Rule change | Question |
+|---|---|---|
+| A | Both routes take the same time and are equally readable | Does either route dominate due to an unmodeled advantage? |
+| B | North is shorter but more exposed | Do players use different routes or discover one obvious answer? |
+| C | Defenders receive a readable cue before choosing | Does additional information change attacker choices? |
 
-- **Encouraging Innovation and Evolution**: Game theory encourages ongoing innovation and evolution in game design. It challenges designers to think creatively and critically about how games function and interact with players, driving the industry forward and paving the way for new gaming experiences that captivate players worldwide.
+Record strategy choices, timing, actual outcomes and what players understood. Compare them with the model, then revise either the rules or your assumptions. Don't change every parameter at once. The [[Concept Stress-Test Workbook]] provides a structure for the next test, and the [[Design Health Check Workbook]] can help when examining an existing system.
 
+## Further Reading
 
-Game theory is a powerful tool in video game design, essential for creating games that are engaging, balanced, innovative, and successful. It provides a comprehensive approach to understanding and shaping player experiences, making it an indispensable element in the craft of game design. Through the application of game theory, designers can create games that not only entertain but also challenge and resonate with players on a deeper level.
+- Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
+- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press.
+- Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Bartle, Richard (1996). *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*. Journal of MUD Research, 1(1).
+- Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press. Separate player-centered design and testing methods.

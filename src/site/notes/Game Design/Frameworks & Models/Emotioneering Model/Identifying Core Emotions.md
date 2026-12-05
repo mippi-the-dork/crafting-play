@@ -2,118 +2,85 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/identifying-core-emotions/","dg-note-properties":{}}
 ---
 
-Crafting emotional objectives in game design involves a strategic process of identifying core emotions that form the foundation of the player's experience. [[Primary and Secondary Emotions \|Primary emotions]], such as joy, fear, excitement, sadness, and surprise, serve as fundamental pillars shaping the overall tone and atmosphere of the game. Delving into [[Primary and Secondary Emotions \|secondary emotions]] within each [[Primary and Secondary Emotions \|primary emotion]] adds depth and complexity, contributing to a nuanced and rich emotional landscape.
+> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
-### [[Considerations in Identifying Core Emotions \|Considerations in Identifying Core Emotions]]:
+A core emotion is a feeling you want players to experience repeatedly or at particularly important moments in a game. It's a design target, not a promise that every player will feel the same way.
 
-When identifying core emotions, game designers need to consider several factors. Assessing the game's narrative, themes, and objectives ensures alignment with the overall vision. Anticipating how players might connect with and interpret these emotions within the game world is vital for creating a resonant experience. Recognizing that the emphasis on specific emotions may evolve as the game progresses highlights the dynamic nature of emotional design.
+Start with what the player does, what they know, and what's at stake. If you're building a survival horror game, you might want to create dread during exploration, fear when enemies appear and relief when the player reaches a safe room. Each of those objectives has implications for the encounter, the player's abilities and the way the environment communicates danger.
 
-## [[Integration with Gameplay - Enhancing Emotional Engagement \|Integration with Gameplay]]:
+The distinction between [[Primary and Secondary Emotions\|primary and secondary emotions]] can help you choose the level of specificity you need. For example, fear might be a broad emotional target, while dread or regret describes a more particular experience. Don't assume that these terms form a fixed scientific hierarchy.
 
-Seamless integration of core emotions into gameplay mechanics enhances emotional engagement. Whether it's fear, excitement, or other emotions, games like #Amnesia: The Dark Descent" excel in implementing survival and stealth elements to heighten tension. Identifying key points where player actions directly influence the intensity or manifestation of core emotions ensures a dynamic and responsive emotional experience.
+## Choosing emotional objectives
 
-## [[Visual and Audio Representation in Emotional Design \|Visual and Audio Representation in Emotional Design]]:
+| Question | Example answer for a survival horror game |
+| --- | --- |
+| What's the dominant feeling? | Dread about what might be nearby. |
+| What other feelings support or contrast with it? | Curiosity, fear, relief and occasional confidence. |
+| What's the source of that feeling? | Limited information, familiar spaces changing and credible threats. |
+| What can the player do about it? | Listen, investigate, hide, retreat or spend resources to confront a threat. |
+| What failure would undermine the objective? | Unreadable attacks or repeated unavoidable damage make navigation feel unfair instead of tense. |
+| How will we test it? | Watch players move through a short route and ask about their expectations, decisions and emotional reactions. |
 
-Visual and audio elements play a pivotal role in evoking desired emotions. Crafting color schemes, lighting, and environmental design that align with core emotions contributes to a visually immersive experience. Collaborating with audio designers to create a sonic atmosphere that complements and enhances emotional objectives adds depth. Games like #Hellblade: Senua's Sacrifice utilize visual and audio representation to immerse players in the protagonist's emotional journey.
+For more on player perspective, story context, culture, genre and changing objectives, see [[Considerations in Identifying Core Emotions]].
 
-## [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience \|Consistency Across Design Elements]]:
+## Putting the emotion into the game
 
-Ensuring consistency across narrative arcs, character development, and thematic elements is paramount for a cohesive emotional experience. #Red_Dead_Redemption_2 maintains consistency by aligning core emotions with the game's overarching narrative, character interactions, and thematic choices. Implementing feedback systems that inform players of the emotional consequences of their choices fosters a sense of agency and accountability.
+### [[Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]
 
-# Key Terminology for Identifying Core Emotions
+If the game is about vulnerability, check whether the mechanics actually leave the player vulnerable. Someone who can fight indefinitely without meaningful danger may stop being afraid regardless of the setting. #Amnesia: The Dark Descent uses limited ways of dealing with threats, exploration and hiding to create opportunities for tension.
 
-### Affective Design:
-The process of incorporating emotional elements into the design of products or experiences, aiming to elicit specific emotional responses from users or players.
+Pick an encounter and identify where the player can change the situation. How does the emotional experience change when the player makes a different decision? What happens if they find a reliable tactic you didn't expect? Emotional design needs to account for the interactive nature of games.
 
-### Core Emotions:
-Fundamental and primary emotional experiences that shape the player's journey. These include primary emotions like joy, fear, excitement, sadness, and surprise.
+### [[Visual and Audio Representation in Emotional Design\|Visual and Audio Representation]]
 
-### Emotional Objectives:
-Specific emotional states or experiences that game designers aim to evoke in players. These objectives guide the overall emotional design of the game.
+Art and audio can help players understand a situation and shape its tone. A warning sound may tell a player a threat exists before they've seen it. Lighting, silhouette, spatial composition and animation can help direct attention toward what's important.
 
-### Primary Emotions:
-Basic and universally understood emotions that form the foundation of emotional experiences. Examples include joy, fear, excitement, sadness, and surprise.
+#Hellblade: Senua's Sacrifice uses presentation and audio as part of Senua's subjective experience. Analyze how presentation interacts with play, without assuming that the experience represents everyone's response to the same cues.
 
-### Secondary Emotions:
-Nuanced variations within primary emotions, adding depth and complexity to the emotional narrative in a game.
+Talk with art and audio early. Define what needs to communicate the threat, what should remain uncertain and what the player needs to perceive in order to act. The [[Clarity Model]] is helpful when differentiating readable information from intentionally hidden information.
 
-### Gameplay Integration:
-The seamless inclusion of core emotions into gameplay mechanics, enhancing emotional engagement and player experience.
+### [[Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements]]
 
-### A / V Representation:
-The use of visual and audio elements to evoke and enhance desired emotions in a game. This includes color schemes, lighting, environmental design, and sound design.
+Character behavior, narrative, level design, systems and presentation should support the emotional purpose of the moment. They don't have to agree at all times. Contrast can be deliberate.
 
-### Design Consistency:
-Ensuring coherence in narrative arcs, character development, and thematic elements to create a cohesive emotional experience for the player.
+#Red_Dead_Redemption_2 provides an example of character relationships, activities in the world and narrative consequences that can contribute to attachment or loss. Consider whether a companion's gameplay behavior gives players a reason to care about the character before the story asks them to feel something.
 
-### Narrative Arc:
-The progression of a game's story, including the introduction, rising action, climax, falling action, and resolution. The narrative arc plays a crucial role in shaping emotional experiences.
+Meaningful feedback lets players understand the effects of their choices. That's different from having the game tell them exactly how they're supposed to feel.
 
-### Character Development:
-The process of creating and evolving characters within a game, including their personalities, motivations, and relationships. Well-developed characters contribute to emotional engagement.
+## Useful terminology
 
-### Thematic Elements:
-The overarching themes or motifs present in a game, influencing the tone, atmosphere, and emotional resonance.
+| Term | What it means in practice |
+| --- | --- |
+| Affective design | Designing with the player's emotional experience in mind. |
+| Core emotions | The feelings most important to the intended experience. |
+| Emotional objectives | Specific statements of what you want players to feel and in what circumstances. |
+| Primary emotions | Broad categories used as starting points for emotional design. |
+| Secondary emotions | More context-dependent experiences, or reactions to other emotions depending on the theory. |
+| Gameplay integration | Supporting the intended feeling through rules, actions and consequences. |
+| Visual and audio representation | Using presentation to communicate meaning, state and atmosphere. |
+| Design consistency | Keeping the different parts of the game compatible with the intended experience. |
+| Narrative arc | The development of a story or conflict over time. |
+| Character development | Changes in a character and the player's understanding of them. |
+| Thematic elements | Repeated ideas and concerns expressed by the game. |
+| Player-centered approach | Designing and testing around real player experiences rather than imagined ideal responses. |
+| Cultural sensitivity | Accounting for differences in interpretation, context and expectations. |
+| Player empathy | Understanding the player's perspective, or building the player's concern for others. Clarify which you mean. |
+| Quantifiable metrics | Measurable observations such as response ratings or completion counts. They aren't direct measures of every emotion. |
+| Narrative evolution | Changes in story context and the meaning of events as play progresses. |
+| Player interpretation | The meaning the player takes from an event, which may differ from the intended meaning. |
+| Emotional integration | Connecting emotional objectives to the work across mechanics, story and presentation. |
+| Coherent design | Making different design elements serve a compatible purpose, including deliberate contrast. |
+| Player agency | The player's ability to affect the situation through meaningful action and choice. |
+| Choice-based narrative | Story outcomes or experiences shaped by player decisions. |
+| Dynamic adaptability | A system's response to player actions or changing game state. |
+| Emotional transitions | Changes in intended or reported feelings across play. |
+| Iterative refinement | Revising a design after observing problems and testing improvements. |
+| Cross-disciplinary design workshop | A meeting where disciplines agree on what a moment needs to achieve and who owns each part. |
+| Iterative prototyping | Building and testing small versions of an idea before committing to production. |
+| Cross-disciplinary communication | Sharing requirements, constraints and feedback between teams. |
+| Player feedback loops | The game's response to player actions, or the team's cycle of gathering player feedback. State which. |
+| Narrative alignment | Making the story's purpose and the game's activities work together. |
+| Thematic consistency | Keeping a game's recurring ideas meaningful across contexts. |
+| Feedback systems | Signals that help players understand actions, changes and consequences. |
 
-### Player-Centric Approach:
-Designing with a focus on the player's experience, preferences, and emotional responses. This involves understanding the target audience and tailoring the game to their expectations.
-
-### Cultural Sensitivity:
-Acknowledging and incorporating cultural differences in emotional expression within the game's narrative and design.
-
-### Player Empathy:
-Creating characters or situations that foster emotional connections with players, enhancing emotional engagement through relatable elements.
-
-### Quantifiable Metrics:
-Establishing measurable criteria for emotional engagement, such as tracking player sentiment, emotional intensity, and the duration of emotional peaks.
-
-### Narrative Evolution:
-Recognizing that the emphasis on specific emotions may evolve with the unfolding narrative of the game, requiring adaptive emotional design.
-
-### Player Interpretation:
-Acknowledging that players may interpret and connect with emotions differently, allowing for diverse player responses to the game's emotional elements.
-
-### Emotional Integration:
-The process of seamlessly incorporating core emotions into gameplay mechanics and design elements, creating a unified and emotionally resonant player experience.
-
-### Harmonious Blend:
-The achievement of a smooth and balanced integration of core emotions with gameplay, ensuring that emotional experiences feel natural and intrinsic to the player's interaction with the game world.
-
-### Player Agency:
-The level of control and influence that players have over the narrative and emotional trajectory of the game. Player agency is enhanced by allowing individual actions to shape the intensity and manifestation of core emotions.
-
-### Choice-Based Narrative:
-A storytelling approach where player decisions and choices significantly impact the unfolding narrative, contributing to divergent emotional paths and providing a personalized gaming experience.
-
-### Dynamic Adaptability:
-Designing gameplay mechanics that dynamically adapt to player choices, allowing for varied emotional trajectories based on individual actions.
-
-### Emotional States Transitions:
-Planning for smooth transitions between different emotional states within the gameplay, avoiding abrupt shifts that may disrupt player immersion.
-
-### Iterative Refinement:
-Regularly revisiting and refining visual and audio representations during development based on playtesting feedback.
-
-### Holistic Design Workshops:
-Conducting collaborative design workshops to align creative visions with emotional objectives across narrative, characters, and themes.
-
-### Iterative Prototyping:
-Regularly iterating on prototypes to ensure each design element seamlessly contributes to the overarching emotional experience.
-
-### Cross-Disciplinary Communication:
-Fostering open communication channels between design disciplines for regular check-ins and cross-disciplinary feedback sessions.
-
-### Player Feedback Loops:
-Implementing in-game systems that provide players with feedback on the emotional impact of their choices, creating a loop that reinforces emotional engagement.
-
-### Narrative Synergy:
-Aligning the game's narrative with chosen core emotions for player emotional engagement.
-
-### Character Development:
-Ensuring consistent character development that aligns with emotional objectives.
-
-### Thematic Harmony:
-Maintaining thematic consistency throughout the game for a fully immersive emotional experience.
-
-### Feedback Systems:
-Implementing systems that enhance player awareness of emotional consequences tied to choices or progress.
+Use the language the team already understands. A one-sentence target with a testable scenario is more useful than a long glossary copied into every feature document.

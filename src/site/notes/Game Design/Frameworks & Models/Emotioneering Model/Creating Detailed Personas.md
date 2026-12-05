@@ -2,50 +2,90 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/creating-detailed-personas/","dg-note-properties":{}}
 ---
 
-Creating detailed personas is a foundational step in game design, providing a human-centered approach to understanding the players. Personas are fictional characters representing different player archetypes, and they play a crucial role in tailoring game experiences to the preferences, expectations, and emotional triggers of the target audience.
+> **Status: Under Review.** This is a working guide to player research and persona development. The example profiles are fictional, not results from a real study.
 
-## The Importance of Player Personas
+A persona is a fictional but evidence-informed representation of a group of people whose needs, goals or circumstances matter to your game. It's not a character from the game, and it isn't just a demographic description or a player archetype with a name attached.
 
-Understanding your players is key to designing games that resonate with their emotions and preferences. Personas bring a human touch to the design process, helping developers empathize with their audience and make informed decisions.
+Personas help the team remember who it is designing for when making decisions. For example, "make the tutorial accessible" is a broad instruction. A profile of a player returning to the game after a two-week break with limited time to play gives the team a specific situation to consider.
 
-## Process of Creating Detailed Personas
+John Pruitt and Jonathan Grudin discuss personas as a way to bring qualitative and quantitative research into design decisions in *Personas: Practice and Theory* (2003). A persona is useful because it brings evidence together, not because it sounds like a convincing fictional person.
 
-### **Research and Data Collection:**
+## Building a persona
 
-- Begin by gathering data on your target audience. Consider demographics, gaming habits, and psychographic information. This could involve surveys, interviews, or analyzing existing player data.
+### Research and data collection
 
-	_Example:_ For a fantasy RPG, personas might include a "Core Gamer" who seeks complex narratives and a "Casual Explorer" interested in immersive worlds but with limited time.
+Start by identifying the decisions you need to make. Are you trying to understand why players skip optional combat, whether they follow a story or how they learn the controls?
 
-### **Identify Player Archetypes:**
+Gather evidence from interviews, observations, surveys and appropriate gameplay data. Record the context of the study and how people were recruited. Include people who struggled, stopped playing or had different accessibility requirements when relevant.
 
-- Group collected data to identify distinct player archetypes. These archetypes represent different player types with unique preferences and motivations.
+Demographics such as age, occupation or gender can matter in particular research questions, but don't assume they predict play preferences. Avoid attaching irrelevant personal attributes to a persona just to make it feel real. Use only data the team needs and can handle responsibly.
 
-	_Example:_ Archetypes could include "Achievers" who strive for in-game accomplishments and "Explorers" who seek discovery and immersion.
+### Identifying patterns and archetypes
 
-### **Persona Creation:**
+Look for recurring goals, behavior and constraints. [[Understanding Player Archetypes for Tailored Gaming Experiences]] offers a vocabulary for discussing these patterns, but don't force interview findings into predetermined categories.
 
-- Develop detailed personas based on the identified archetypes. Include information such as age, gender, occupation, gaming history, preferred genres, and emotional triggers.
+For example, a fantasy RPG might attract someone who wants to understand its characters and another person who wants to explore at their own pace. Both could enjoy combat. A player with limited time may want a complex narrative, so a label like "core gamer" or "casual explorer" isn't enough.
 
-	_Example:_ "Sarah, the Story Seeker" - A 28-year-old librarian who enjoys narrative-driven games, seeks emotional engagement, and values well-developed characters.
+### Creating the profile
 
-### **Empathy Mapping:**
+Use a name or descriptive label that the team can remember. Keep the emphasis on the person's relationship with the game instead of increasing the length of their biography.
 
-- Dive deeper into the emotional aspect by creating empathy maps for each persona. Understand their feelings, influences, pain points, and moments of delight.
+| Field | What it should capture |
+| --- | --- |
+| Primary goal | What the player wants to accomplish or experience. |
+| Motivation | Why that goal matters to them. |
+| Context | Session length, platform, interruptions and social circumstances where relevant. |
+| Prior knowledge | Familiarity with the genre, controls or similar systems. |
+| Preferences and constraints | Activities they seek, accessibility needs and practical barriers. |
+| Pain points | Problems observed or reported in play. |
+| Evidence | Research notes, sample limitations and supporting observations. |
+| Design implications | A feature requirement or design question the team can test. |
+| Confidence and review | What's established, what's speculative and when the profile was last reviewed. |
 
-	_Example:_ For "Sarah," map out her emotional journey during gameplay, highlighting moments of joy, frustration, and satisfaction.
+## Example persona: Sarah, the Story Seeker
 
-## Best Practices
+Sarah is an illustrative profile for a narrative-heavy fantasy RPG. The details below are assumptions for a prototype, not research findings.
 
-**Diverse Representation:**
-- Ensure personas represent the diversity within your target audience, considering factors like age, gender, and cultural background.
+| Category | Example |
+| --- | --- |
+| Goal | Understand the characters and find out how their choices affect the story. |
+| Motivation | Attachment, curiosity and exploring character relationships. |
+| Playing context | Often plays in short sessions and sometimes returns after several days. |
+| Prior knowledge | Familiar with dialogue-driven games, less practiced at real-time combat. |
+| Pain point | Returns to a quest and can't remember why she's helping a character. |
+| Desired experience | Can make a considered choice without needing an external guide. |
+| Design implications | Provide a useful quest recap, clear dialogue context and recoverable save points. |
+| Evidence status | Hypothesis. Recruit people with comparable goals and test the return-to-play experience. |
 
-**Iterative Refinement:**
- - Regularly update personas based on ongoing research and playtesting. Player preferences evolve, and personas should reflect these changes.
- 
-**Cross-Functional Collaboration:**
- - Involve writers, designers, and psychologists in persona creation. This interdisciplinary approach ensures a holistic understanding of player motivations.
- 
-**Scenario Testing:**
- - Develop scenarios based on personas and test how well the game caters to each archetype. This helps identify potential design improvements.
+A second profile might be an Explorer who wants to find unexpected locations and has little interest in the quest tracker. Put both profiles through the same forest encounter and see whether the level gives them useful opportunities without requiring two incompatible designs.
 
-Creating detailed personas is not a one-time task but an ongoing process that evolves with the game's development. Personas serve as valuable guides, informing design decisions and ensuring that the final product aligns with the diverse emotional needs of the player base.
+## Empathy mapping
+
+An empathy map organizes what you know about the player's experience. A useful way to structure one is around what a person says, does, thinks and feels. Be careful with the last two. You can observe an action or record a statement, but thoughts and feelings need to be reported or explicitly marked as inferences.
+
+| Part of map | Example |
+| --- | --- |
+| Says | "I forgot why I agreed to this quest." |
+| Does | Opens the journal, reads it, then returns to the wrong character. |
+| Thinks (hypothesis) | May expect a recap that explains the character's motivation. |
+| Feels (reported) | Says they feel confused, rather than curious about the quest. |
+| Need | Recall enough context to make the next decision. |
+
+This is separate from [[Emotional Journey Mapping]], which looks at how the experience changes over time and across situations.
+
+## Using personas in production
+
+Designers can use personas to identify competing requirements. Narrative can use them to assess how much context a player needs. UX can use them when designing a return to play. Research can test the assumptions and help the team understand contradictory findings. Nobody should be expected to speak on behalf of a demographic they haven't studied.
+
+- Keep the source and confidence of each claim attached to the profile.
+- Include a range of relevant player circumstances, not just a fictional average person.
+- Test the same scenario with multiple profiles rather than turning every profile into a separate feature set.
+- Review the profiles when research, audience or scope changes.
+- Retire or revise a hypothesis if new findings don't support it.
+
+Use [[Aligning Player Expectations Through Iterative Prototyping]] and [[Defining Success Metrics]] to turn the decisions a persona informs into testable questions.
+
+## Further reading
+
+- Pruitt, John and Jonathan Grudin. *Personas: Practice and Theory*. Designing for User Experiences, 2003.
+- Cooper, Alan. *The Inmates Are Running the Asylum*. 1999.

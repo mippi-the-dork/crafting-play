@@ -2,582 +2,477 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/6-11-framework/6-11-framework/","dg-note-properties":{}}
 ---
 
-In game design theory, traditional structural frameworks like **MDA** (Mechanics, Dynamics, Aesthetics) establish how low-level rules generate emergent system behaviors. However, designers frequently encounter an analytical gap at the top layer: MDA’s "Aesthetics" tier often groups player emotion into broad, subjective categories (e.g., _Fantasy_, _Sensation_, _Challenge_) without explaining the underlying psychological mechanisms that trigger those feelings.
+> **Status: Under Review.** Roberto Dillon introduced the 6-11 Framework in *On the Way to Fun* (2010) and described it in a 2011 conference paper.
 
-The **6–11 Framework**, created by Dr. Roberto Dillon, bridges this gap by grounding game design in evolutionary psychology and human affect theory. It operates on the principle that player delight, frustration, tension, and immersion are not random byproduct effects; they are the direct psychological result of mechanics stimulating specific **subconscious instincts**.
+A designer can make a combat encounter mechanically sound and still miss the intended emotional experience. The player may understand every rule but feel bored rather than threatened. Dillon's framework gives you a vocabulary for investigating that gap.
 
-| **Stage** | **Pipeline Layer**              | **System Description / Inputs**                      |
-| --------- | ------------------------------- | ---------------------------------------------------- |
-| **1**     | **Atomic Verbs / Actions**      | Physical inputs, button presses, movement            |
-| **2**     | **Gameplay Mechanics**          | Rules, hazards, spatial constraints, timers          |
-| **3**     | **Subconscious Instincts (11)** | Survival, Greed, Protection, Exploration, etc.       |
-| **4**     | **Elicited Emotions (6)**       | Fear, Anger, Excitement, Pride, Sadness, Joy         |
-| **5**     | **Terminal State**              | Mastery, Fulfillment, Emotional Resonance, Retention |
+Dillon proposes six emotions and eleven categories of instinct or motivation as a way of analyzing why games engage players. He relates these to [[MDA Framework]], and later to his [[AGE framework]]. The links can run both ways. A dangerous situation may prompt fear and defensive action, while existing fear can lead a player to seek safety. It is not a one-way mechanism for producing a guaranteed feeling.
+
+The following five-stage tracing method is Crafting Play's practical application, not Dillon's original diagram.
+
+| Stage | What to examine | Example |
+|---|---|---|
+| Action | What can the player do? | Dodge |
+| Gameplay rule | What makes the action matter? | A predictable attack with a limited recovery window |
+| Motivational hypothesis | What might prompt the action? | Survival or competition |
+| Emotional hypothesis | What might the player feel? | Fear, excitement |
+| Outcome | How might the experience resolve? | Relief, pride, frustration |
+
+Don't confuse a useful design vocabulary with an established universal model of psychology. Later research by Teoh and colleagues (2020, 2023), including Dillon, developed and tested the Gaming Instinctual Motivation Scale (GIMS). The 2023 study produced a 15-item, single-dimension scale and tested its generalizability in RPGs and first-person shooters. It does not validate eleven independent mechanisms for causing specific emotions, or prove a particular mechanic will produce retention.
 
 ### Analytical Role in the Crafting Play Architecture
 
-The 6–11 Framework fulfills three structural functions:
+Dillon uses this vocabulary to investigate experience in [[AGE framework]] and MDA. Crafting Play can also use it to plan pacing and compare intended with observed emotional responses. It does not replace MDA's categories of aesthetic experience or make them objective measurements.
 
-1. **The Experience Engine for A.G.E.:** Serves as the explicit theoretical model for the **Experience** layer in Roberto Dillon’s _A.G.E. Framework_ (Actions, Gameplay, Experience).
-    
-2. **Granular Aesthetics Quantification:** Replaces abstract aesthetic labels in **MDA** and **RMDA** with measurable, repeatable emotional transitions.
-    
-3. **Intentional Pacing Tool:** Enables designers to map emotional arcs across mission structures, combat loops, and narrative beats, preventing cognitive exhaustion or mechanical monotony.
-    
+## The Core 6 Emotions
 
-## The Core 6 Universal Emotions
-
-Emotions act as the player's immediate psychological feedback receptors and internal motivators during play. Grounded in psychological treatises on primary human affect, the framework identifies **six universal emotions** that form the core spectrum of player experience:
+These are the six emotions used in Dillon's model. They are proposed categories for game analysis, not a claim that psychology recognizes exactly six universal emotions. For each one, consider the situation, the possible player response and a way to test it.
 
 ### 1. Fear
 
-- **Psychological Definition:** An acute state of apprehension and heightened alertness triggered by real, perceived, or impending threats to survival, status, or progress.
-    
-- **Systemic Function:** Forces hyper-focus, increases perceived stakes, and amplifies the emotional release of subsequent victory.
-    
-- **Mechanical Triggers:** Lethal hazards, limited visibility (fog of war), scarce ammunition, permadeath rules, and relentless AI pursuers.
-    
-- **Design Anti-Pattern:** Prolonged, unmitigated fear without moments of safety leads to sensory fatigue and player disengagement.
-    
+Anticipating danger or loss. A player may slow down, seek cover, retreat or freeze.
+
+**Where it might show up:** Limited visibility, scarce resources, damage risk, a pursuing enemy or a threatening sound.
+
+**What can go wrong:** If players don't understand a threat, fear can turn into confusion. Test whether tension comes from an understood risk or an unreadable rule. A horror game can deliberately leave some uncertainty.
 
 ### 2. Anger
 
-- **Psychological Definition:** A disruptive emotional reaction sparked when agency is thwarted, progress is unfairly revoked, or hostile obstacles obstruct a goal.
-    
-- **Systemic Function:** Serves as a powerful short-term re-engagement catalyst when tied to clear paths for mastery or retaliation.
-    
-- **Mechanical Triggers:** High-damage enemy attacks, setback penalties, loss of accumulated gear, or defeat by rival players/bosses.
-    
-- **Design Anti-Pattern:** Unfair or telegraph-lacking mechanics generate toxic anger, driving rage-quitting rather than revenge-driven determination.
-    
+A response to an obstructed goal, perceived unfairness or harm. It can lead to another attempt, withdrawal or conflict.
+
+**Where it might show up:** A rival's ambush, lost gear, a failed parry or unexpected consequences.
+
+**What can go wrong:** A player may retry because the challenge feels surmountable, not because anger itself is beneficial. Watch for players who blame inconsistent controls or quit rather than adjust their strategy.
 
 ### 3. Joy / Happiness
 
-- **Psychological Definition:** Positive emotional release resulting from goal fulfillment, harmonious sensory feedback, unexpected good fortune, or playful discovery.
-    
-- **Systemic Function:** Validates effort, reinforces positive mechanical loops, and builds emotional warmth toward the game world.
-    
-- **Mechanical Triggers:** Completing questlines, acquiring desired loot, vibrant visual/audio celebrations, easter eggs, and cooperative synergy.
-    
-- **Design Anti-Pattern:** Trivial, unearned rewards degrade the value of joy, causing it to collapse into indifference.
-    
+Pleasure from play, humor, discovery, connection or success. It need not arrive at the end of a challenge.
+
+**Where it might show up:** A surprising interaction, successful quest, finding an Easter egg or cooperating with friends.
+
+**What can go wrong:** An easy reward can be enjoyable. Don't make every moment require struggle. Test whether repeated fanfare starts to feel distracting.
 
 ### 4. Pride
 
-- **Psychological Definition:** A deep sense of self-efficacy and accomplishment achieved through overcoming non-trivial adversity or mastering complex systems.
-    
-- **Systemic Function:** Fosters intrinsic competence, drives long-term retention, and transforms casual players into dedicated masters.
-    
-- **Mechanical Triggers:** Defeating difficult bosses, executing frame-perfect maneuvers, optimizing complex builds, and ascending competitive leaderboards.
-    
-- **Design Anti-Pattern:** Gating success behind paywalls or pure RNG deprives the player of genuine pride.
-    
+A feeling of accomplishment or satisfaction in one's contribution. It is not the same construct as self-efficacy (belief in one's ability).
+
+**Where it might show up:** Overcoming a boss, building a useful character, executing a practiced maneuver or progressing in a ranking system.
+
+**What can go wrong:** If success depends heavily on chance or spending, players may attribute it to luck or purchases rather than skill. Other players may value collection or self-expression instead.
 
 ### 5. Sadness
 
-- **Psychological Definition:** Reflective emotional gravity brought on by narrative loss, sacrifice, empathy, or poignant storytelling.
-    
-- **Systemic Function:** Anchors narrative weight, humanizes characters, and creates memorable, emotionally resonant milestones.
-    
-- **Mechanical Triggers:** Character death in story arcs, irreversible moral choices, decaying game worlds, and nostalgic environmental storytelling.
-    
-- **Design Anti-Pattern:** Forced, unearned melodrama that fails to connect with player actions feels cynical and breaks immersion.
-    
+A response to loss, separation or disappointment. A player may reflect, mourn or disengage.
+
+**Where it might show up:** A character's death, an irreversible choice, a familiar place falling into decay or environmental memories.
+
+**What can go wrong:** A sad scene doesn't need to end in happiness. Make room for the reaction and avoid assuming a tragic event will matter to every player.
 
 ### 6. Excitement
 
-- **Psychological Definition:** An energetic state of arousal and anticipation sparked by speed, high stakes, dynamic feedback, or unpredictable outcomes.
-    
-- **Systemic Function:** Sustains adrenaline, maintains flow states, and keeps interaction pacing high.
-    
-- **Mechanical Triggers:** Time trials, close-call extractions, random critical hits, rapid movement mechanics, and high-frequency combat loops.
-    
-- **Design Anti-Pattern:** Perpetual excitement without quiet pacing breaks flattens the emotional experience and causes sensory exhaustion.
-    
+Anticipation and heightened interest when something meaningful is about to happen.
 
-## The 11 Primal Instincts (Subconscious Triggers)
+**Where it might show up:** A close extraction, time trial, new movement possibility, critical hit or competitive comeback.
 
-While the **6 Universal Emotions** define the player’s felt psychological state, **Instincts** act as the underlying behavioral drivers. In the 6–11 Framework, game systems do not generate emotion directly out of nothing; mechanics engage primal human instincts, and the satisfaction, frustration, or dynamic tension of those instincts produces the corresponding emotional state.
+**What can go wrong:** Constant stimulation can reduce contrast. Test whether players need a quieter period to consider options or recover attention. Excitement and flow are not interchangeable.
 
-| **System Mechanic / Rule**        | **Subconscious Instinct** | **Primary Elicited Emotion Arc** | **Terminal Payoff**             |
-| --------------------------------- | ------------------------- | -------------------------------- | ------------------------------- |
-| **Scarce Ammo / Survival Hazard** | Survival                  | Fear → Joy                       | Relief                          |
-| **Rare Boss Loot Drop**           | Greed / Collecting        | Excitement → Joy                 | Pride & Satisfaction            |
-| **Defeat by Rival / Boss**        | Revenge                   | Anger → Pride                    | Victory & Retribution           |
-| **Hidden Map Location / Lore**    | Exploration               | Excitement → Joy                 | Wonder & Discovery              |
-| **Escort / Defense Objective**    | Protection / Care         | Fear → Pride                     | Attachment & Shelter Validation |
-Below is the deconstruction of the **11 Primal Instincts**, detailing their evolutionary psychological basis, systemic mechanical implementations, resulting emotional payoffs, and industry design anti-patterns.
+## The 11 Instinct Categories
+
+Dillon's eleven labels are analytical categories for interpreting play. Some describe motives or activities more broadly than the biological term instinct normally implies. Use them as hypotheses, not as built-in switches every human responds to.
+
+| Situation | Possible motivation | Possible response |
+|---|---|---|
+| Scarce ammunition | Survival | Fear or relief |
+| Rare reward | Collecting or greed | Excitement or disappointment |
+| Defeat by a rival | Revenge | Anger or determination |
+| Hidden location | Exploration | Curiosity or discovery |
+| Protect a companion | Care | Concern or pride |
 
 ### 1. Survival (Fight or Flight)
 
-- **Psychological Basis:** The primordial impulse to self-preserve when facing existential hazards, mortality, or loss of state.
-    
-- **Mechanical Verbs & Systems:** Health/stamina management, hazard avoidance, resource scarcity, cover mechanics, stealth toggles, permadeath.
-    
-- **Elicited Emotional Loop:** Initial **Fear** (vulnerability) $\rightarrow$ High **Excitement** (close call) $\rightarrow$ Terminal **Joy / Relief** upon reaching safety.
-    
-- **System Exemplar:** _Resident Evil 2 Remake_ — Restricted inventory capacity and unkillable pursuers (Mr. X) force constant survival calculus.
-    
-- **Design Anti-Pattern:** Infinite resources or absent fail states eliminate survival tension, rendering defensive systems trivial.
-    
+Preserving a character, resources or progress under threat.
+
+**Mechanics to examine:** Health, stamina, limited inventory, stealth, cover, evasive movement and the consequences of failure.
+
+Fear may shift to excitement or relief. Resident Evil 2 (2019) uses inventory restrictions and Mr. X as a persistent pursuer. The encounter rules vary across the campaign.
+
+**What can go wrong:** No fatal fail state is required for tension. Loss of time, scarce resources or uncertainty can also create stakes.
 
 ### 2. Self-Identification
 
-- **Psychological Basis:** The psychological drive to project personal identity, agency, aesthetic style, and ethical values onto an avatar, faction, or role.
-    
-- **Mechanical Verbs & Systems:** Character creation, cosmetic customization, class/build specialization, branching dialogue choices, moral alignment meters.
-    
-- **Elicited Emotional Loop:** **Excitement** (creative expression) $\rightarrow$ Deep **Pride** and personal ownership over the character arc.
-    
-- **System Exemplar:** _Cyberpunk 2077_ / _Baldur's Gate 3_ — Extensive character build synergy and narrative choice alignment cultivate personal ownership.
-    
-- **Design Anti-Pattern:** Illusory choice (where distinct choices produce identical outcomes) breaks self-identification and creates cynical disengagement.
-    
+Connecting to a role, avatar, personal values or a self-created identity.
+
+**Mechanics to examine:** Character creation, cosmetic choices, class builds, dialogue and affiliation.
+
+Expression may lead to pride or attachment. Cyberpunk 2077 and Baldur's Gate 3 let players express a role through character choices and builds.
+
+**What can go wrong:** A cosmetic choice need not change a plot to be meaningful. Be clear which choices affect the world and which express identity.
 
 ### 3. Collecting
 
-- **Psychological Basis:** The intrinsic desire to seek out, gather, catalog, and complete sets of items, achievements, or information.
-    
-- **Mechanical Verbs & Systems:** Bestiaries, codex logs, set bonuses, card collection decks, achievement checklists, inventory management.
-    
-- **Elicited Emotional Loop:** **Excitement** during the hunt $\rightarrow$ **Joy** upon set completion $\rightarrow$ Long-term **Pride** in showcase fulfillment.
-    
-- **System Exemplar:** _Pokémon_ / _World of Warcraft_ — Mount, pet, and achievement collection logs drive meta-engagement spanning hundreds of hours.
-    
-- **Design Anti-Pattern:** Bloated, meaningless junk collection (e.g., hundreds of identical map feather pickups) transforms collecting into chore-like fatigue.
-    
+Seeking, completing or organizing a set.
+
+**Mechanics to examine:** Item logs, pets, cards, resources, achievements and collections.
+
+Discovery may lead to satisfaction, joy or completion. Pokémon and World of Warcraft support collections that can persist across individual encounters.
+
+**What can go wrong:** Too many items can make progress difficult to read. Give players a way to understand what is missing and decide whether they want to pursue it.
 
 ### 4. Greed
 
-- **Psychological Basis:** The drive to acquire rare wealth, high-tier loot, or exponential power far beyond immediate operational survival needs.
-    
-- **Mechanical Verbs & Systems:** Rare drop tables (RNG), gold sinks, gacha mechanics, secret treasure vaults, auction houses, high-tier gear scaling.
-    
-- **Elicited Emotional Loop:** Anticipatory **Excitement** $\rightarrow$ Sudden **Joy** upon a rare drop (or temporary **Anger** on a bad roll).
-    
-- **System Exemplar:** _Diablo IV_ / _Path of Exile_ — Piles of randomized loot and glowing legendary beam drops exploit greed loops to power core retention.
-    
-- **Design Anti-Pattern:** Over-saturating the game economy with legendary drops destroys item scarcity, neutralizing the greed trigger.
-    
+Seeking more resources, advantage or wealth. The label describes a motivation in the framework, not a moral judgment about the player.
+
+**Mechanics to examine:** Treasure, stash capacity, loot, score and resource spending.
+
+Anticipation may become excitement or satisfaction, or disappointment. Diablo IV and Path of Exile offer loot and build decisions through item drops.
+
+**What can go wrong:** More rarity and more random rewards are not automatically better. Avoid exploitative pressure, show relevant probabilities and give players meaningful alternatives.
 
 ### 5. Protection / Care / Nurture
 
-- **Psychological Basis:** The protective impulse to shelter, heal, repair, or raise vulnerable allies, pets, bases, or companions.
-    
-- **Mechanical Verbs & Systems:** Escort missions, base defense fortification, companion healing spells, pet feeding loops, loyalty meters.
-    
-- **Elicited Emotional Loop:** Protective **Fear** (for the target's survival) $\rightarrow$ **Relief** and deep **Pride** / emotional warmth upon successful defense.
-    
-- **System Exemplar:** _The Last of Us_,  Protecting Ellie through dynamic AI interactions builds emotional bonds grounded in mechanical care.
-    
-- **Design Anti-Pattern:** Poor companion pathfinding or suicidal AI companion behavior converts care into intense, game-breaking **Anger**.
-    
+Looking after something or someone that matters.
+
+**Mechanics to examine:** Companions, healing, shielding, shelters, rescue and escort tasks.
+
+Concern can become fear, relief, attachment or pride. The Last of Us uses the relationship between Joel and Ellie and situations where the player acts on their behalf.
+
+**What can go wrong:** An escort that repeatedly fails due to unreliable AI may undermine care. Coordinate behavior and feedback with engineering and narrative.
 
 ### 6. Aggressiveness
 
-- **Psychological Basis:** The urge to project power, exert tactical force, initiate offensive combat, and physically or systemically dominate opponents.
-    
-- **Mechanical Verbs & Systems:** Melee combo strings, execution finishers, high-caliber weaponry, offensive stat buffs, destruction mechanics.
-    
-- **Elicited Emotional Loop:** High adrenaline **Excitement** $\rightarrow$ Sense of mechanical **Pride** and tactical empowerment.
-    
-- **System Exemplar:** _DOOM Eternal_ — The "Glory Kill" mechanic demands forward aggressive play to harvest health and ammo from enemies.
-    
-- **Design Anti-Pattern:** Defensive turtling meta-strategies that penalize aggressive play starve players of power fantasy satisfaction.
-    
+Taking offensive action against opposition.
+
+**Mechanics to examine:** Attacks, combos, destruction and pushing an opponent out of a position.
+
+Combat may produce excitement, anger or satisfaction. DOOM Eternal supports aggressive resource recovery through glory kills for health, chainsaw use for ammunition and flame belch for armor.
+
+**What can go wrong:** If an attack always solves the problem, other approaches become irrelevant. Test the trade between aggression, recovery and exposure.
 
 ### 7. Revenge
 
-- **Psychological Basis:** The targeted drive to retaliate against specific rivals, bosses, or enemy factions that previously inflicted defeat, loss, or insult.
-    
-- **Mechanical Verbs & Systems:** Nemesis tracking systems, death recaps, corpse runs, kill cams, rivalry match-ups, bounty lists.
-    
-- **Elicited Emotional Loop:** Defeat-induced **Anger** $\rightarrow$ Targeted **Revenge** drive $\rightarrow$ Exhilarating **Pride** upon defeating the rival.
-    
-- **System Exemplar:** _Middle-earth: Shadow of Mordor_ — The Nemesis System generates personalized enemy Orcs that remember past encounters and taunt the player upon re-engagement.
-    
-- **Design Anti-Pattern:** Eliminating victory feedback or preventing players from re-engaging their specific defeater leaves revenge unfulfilled.
-    
+Wanting to respond to a perceived wrong or defeat.
+
+**Mechanics to examine:** Rival encounters, rematches, bounties and persistent adversaries.
+
+Anger may lead to resolve, excitement or pride. Middle-earth: Shadow of Mordor uses the Nemesis system to create recurring enemies with histories of encounters.
+
+**What can go wrong:** A forced rematch can become tedious if players aren't invested. Don't require harassment or retaliation against real players.
 
 ### 8. Competition
 
-- **Psychological Basis:** The desire to benchmark skill, strategic mastery, and performance against peers, automated challenges, or global rankings.
-    
-- **Mechanical Verbs & Systems:** Ranked matchmaking ladders, Elo/MMR scoring, speedrunning timers, public leaderboards, head-to-head PvP modes.
-    
-- **Elicited Emotional Loop:** High-stakes **Excitement** paired with loss-induced **Anger** $\rightarrow$ Long-term **Pride** upon tier ascension.
-    
-- **System Exemplar:** _VALORANT_ / _Street Fighter 6_ — Strict competitive ranking structures validate mechanical mastery and strategic growth.
-    
-- **Design Anti-Pattern:** Opaque matchmaking algorithms or unpunished cheating ruin competitive integrity, driving competition into frustration.
-    
+Seeking to compare performance or prevail over an opposing player, system or oneself.
+
+**Mechanics to examine:** Ranked play, score comparisons, tournaments and time trials.
+
+Anticipation may become pride, disappointment or excitement. VALORANT and Street Fighter 6 use competitive ranks and matchmaking.
+
+**What can go wrong:** Ranking is a proxy, not an exact measure of all skill. A mismatch can teach players how to improve or simply make them stop playing.
 
 ### 9. Communication
 
-- **Psychological Basis:** The impulse to exchange information, coordinate tactical plans, negotiate, and build social relationships within a shared space.
-    
-- **Mechanical Verbs & Systems:** Contextual ping wheels, proximity voice chat, guild structures, emote wheels, trading markets, co-op synergy verbs.
-    
-- **Elicited Emotional Loop:** Social connection $\rightarrow$ Shared **Joy** and strategic **Pride** during coordinated team victories.
-    
-- **System Exemplar:** _Apex Legends_ — The non-verbal Ping System enables fluid tactical communication without requiring voice chat.
-    
-- **Design Anti-Pattern:** High friction or toxic social environments suppress positive communication, causing social burnout.
-    
+Exchanging information or coordinating with others.
+
+**Mechanics to examine:** Pings, chat, emotes, signals and cooperative tasks.
+
+Successful coordination may produce relief, connection or shared joy. Apex Legends uses contextual pings to communicate without relying entirely on voice.
+
+**What can go wrong:** Provide ways to mute abuse and communicate with different access needs. Don't force social exposure just to complete an essential action.
 
 ### 10. Exploration / Curiosity
 
-- **Psychological Basis:** The intrinsic drive to map uncharted territory, uncover hidden secrets, decipher mysteries, and investigate novel environments.
-    
-- **Mechanical Verbs & Systems:** Fog of war, hidden passageways, environmental lore collectibles, landmark navigation, puzzle solving.
-    
-- **Elicited Emotional Loop:** Anticipatory **Excitement** $\rightarrow$ Sudden **Joy** and wonder upon discovering a hidden area.
-    
-- **System Exemplar:** _Elden Ring_ / _Outer Wilds_ — Minimal UI handholding encourages self-directed spatial and intellectual discovery.
-    
-- **Design Anti-Pattern:** Excessive map icon clutter ("checklist open worlds") strips away organic discovery and replaces curiosity with routine navigation.
-    
+Investigating an unfamiliar place, system, story or rule.
+
+**Mechanics to examine:** Hidden routes, clues, unusual objects, puzzles and discoveries.
+
+Uncertainty may become excitement, surprise or joy. Elden Ring invites spatial exploration, while Outer Wilds relies heavily on learning how its world works.
+
+**What can go wrong:** A hidden clue needs some way to be found. If a player cannot form a useful hypothesis, add a signal rather than simply increasing the reward.
 
 ### 11. Color / Sensory Appreciation
 
-- **Psychological Basis:** Natural aesthetic attraction to visual harmony, striking color palettes, contrast, dynamic lighting, tactile "juice," and rich audio feedback.
-    
-- **Mechanical Verbs & Systems:** Color-coded item rarity tiers (e.g., Common Green to Exotic Gold), particle VFX, hit stop, adaptive audio, screen shake.
-    
-- **Elicited Emotional Loop:** Instantaneous **Joy** and aesthetic delight; heightens the emotional impact of all other 10 instincts.
-    
-- **System Exemplar:** _Hades_ / _Persona 5_ — Vibrant color palettes, dynamic UI animations, and sharp audio stingers elevate every action into sensory delight.
-    
-- **Design Anti-Pattern:** Visual noise or muddy readability that obscures critical gameplay information, causing visual fatigue.
-    
+Dillon calls this category color appreciation. Crafting Play also considers other sensory aspects, which is an extension, not another named instinct in the original list.
 
-### Summary Matrix: The 11 Primal Instincts
+**Mechanics to examine:** Color, contrast, animation, composition, audio, rhythm and touch feedback where supported.
 
-| Instinct | Mechanical Implementation | Primary Emotional Arc | Terminal Payoff |
-| :--- | :--- | :--- | :--- |
-| **1. Survival** | Scarce resources, health meters, hazards | Fear → Relief | Adrenaline release, survival validation |
-| **2. Self-Identification** | Character creation, builds, moral choices | Excitement → Ownership | Autonomy, personal identity projection |
-| **3. Collecting** | Codex logs, card sets, achievements | Excitement → Joy | Set completion, collection mastery |
-| **4. Greed** | Rare loot drops, RNG chests, wealth sinks | Anticipation → Joy | Status amplification, power surge |
-| **5. Protection / Care** | Companion defense, base repair, healing | Fear → Pride | Emotional bonding, shelter validation |
-| **6. Aggressiveness** | Executions, combo chains, heavy firepower | Excitement → Pride | Power fantasy, tactical domination |
-| **7. Revenge** | Nemesis trackers, death recaps, rivalries | Anger → Exhilaration | Retribution, grievance resolution |
-| **8. Competition** | Ranked ladders, Elo ratings, leaderboards | Anxiety → Pride | Competence validation, ranking mastery |
-| **9. Communication** | Contextual pings, voice chat, co-op actions | Connection → Shared Joy | Social cohesion, team synergy |
-| **10. Exploration** | Fog of war, secrets, lore landmarks | Anticipation → Joy | Discovery, intellectual satisfaction |
-| **11. Color / Sensory** | Item tier colors, juice VFX, adaptive audio | Instant Aesthetic Joy | Sensory immersion, tactile satisfaction |
+Sensory pleasure may contribute to joy or excitement. Hades and Persona 5 use distinct visual and audio presentation to communicate actions and state.
+
+**What can go wrong:** Use redundant signals rather than color alone. A louder sound or brighter effect does not necessarily improve readability or enjoyment.
+
+### Summary Matrix: The 11 Instinct Categories
+
+Use this table to identify candidates for testing. These are illustrative associations, not deterministic psychological pathways.
+
+| Instinct label | Example interaction | Possible emotional response | Possible outcome |
+|---|---|---|---|
+| Survival | Health, stamina, limited inventory, stealth, cover, evasive movement and the consequences of failure. | Fear may shift to excitement or relief. | Reaching safety or changing tactics |
+| Self-Identification | Character creation, cosmetic choices, class builds, dialogue and affiliation. | Expression may lead to pride or attachment. | Role expression or attachment |
+| Collecting | Item logs, pets, cards, resources, achievements and collections. | Discovery may lead to satisfaction, joy or completion. | Completion of a set or a new collection goal |
+| Greed | Treasure, stash capacity, loot, score and resource spending. | Anticipation may become excitement or satisfaction, or disappointment. | A decision to spend, save or stop |
+| Protection / Care / Nurture | Companions, healing, shielding, shelters, rescue and escort tasks. | Concern can become fear, relief, attachment or pride. | A rescued companion or an accepted loss |
+| Aggressiveness | Attacks, combos, destruction and pushing an opponent out of a position. | Combat may produce excitement, anger or satisfaction. | A successful attack or a revised approach |
+| Revenge | Rival encounters, rematches, bounties and persistent adversaries. | Anger may lead to resolve, excitement or pride. | A rematch or moving on |
+| Competition | Ranked play, score comparisons, tournaments and time trials. | Anticipation may become pride, disappointment or excitement. | A changed rank or a new practice goal |
+| Communication | Pings, chat, emotes, signals and cooperative tasks. | Successful coordination may produce relief, connection or shared joy. | Successful coordination or a communication breakdown |
+| Exploration / Curiosity | Hidden routes, clues, unusual objects, puzzles and discoveries. | Uncertainty may become excitement, surprise or joy. | A discovery or a new question |
+| Color / Sensory Appreciation | Color, contrast, animation, composition, audio, rhythm and touch feedback where supported. | Sensory pleasure may contribute to joy or excitement. | Enjoyment of presentation or sensory overload |
 
 ## Cross-Framework Systemic Integrations
 
-The 6–11 Framework does not exist in isolation. Within the _Crafting Play_ ecosystem, it functions as a universal **Affective Engine**—a psychological translation layer that plugs into structural, narrative, UX, and pedagogical game design frameworks.
-
-While structural frameworks define _how systems are built_ and narrative models define _what stories are told_, the 6–11 Framework defines _how those systems and stories feel to the human subconscious_.
-
-| **Connected Framework**        | **Architectural Domain**   | **6–11 Functional Integration Role**                                     |
-| ------------------------------ | -------------------------- | ------------------------------------------------------------------------ |
-| **A.G.E. Framework**           | Architectural Pipeline     | Functions as the explicit theoretical model for the _Experience_ layer   |
-| **MDA / RMDA**                 | Systemic Aesthetics        | Replaces abstract aesthetic labels with quantifiable emotional mechanics |
-| **Clarity Model**              | Signal & UX                | Ensures game feedback communicates instinct triggers with low friction   |
-| **Emotioneering / DDE / DORK** | Design & Decisioning       | Anchors player agency, narrative empathy, and prototyping loops          |
-| **GEB / SSM Frameworks**       | Educational & System-Story | Bridges gamified learning and narrative lore with primal human drives    |
+The relationships below are Crafting Play integrations with other frameworks. Some of these pages are still being developed. The crosswalk is a design aid, not a set of relationships established by Dillon.
 
 ### 4.1 Integration with the A.G.E. Framework (Actions, Gameplay, Experience)
 
-The **A.G.E. Framework** (developed by Dr. Roberto Dillon) structures game analysis along a strict three-tier architectural pipeline: **Actions** (micro physical inputs/verbs) $\rightarrow$ **Gameplay** (meso system rules and challenges) $\rightarrow$ **Experience** (macro psychological payoffs).
-
-The 6–11 Framework provides the explicit theoretical content for the **Experience** tier in A.G.E.
-
-| **A.G.E. Layer** | **System Scope** | **Mapping & Systemic Components**                                                                                                                                                                               |
-| ---------------- | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Actions**      | Micro            | **Input Verbs:** Aim, shoot, reload, sprint, ping                                                                                                                                                               |
-| **Gameplay**     | Meso             | **Rules & Constraints:** Enemy line-of-sight, ammunition limits, time-to-kill (TTK), extraction zone timer                                                                                                      |
-| **Experience**   | Macro            | **6–11 Affective Engine:**<br>• _Triggered Instincts:_ Survival + Greed + Competition<br>• _Elicited Emotion Arc:_ Fear → Excitement → Pride<br>• _Terminal Payoff:_ Adrenaline release & competence validation |
+[[AGE framework]] separates actions, gameplay and experience. For example, pressing dodge is an action, the invulnerability window and enemy timing belong to gameplay, and the player might experience relief or pride. The same rules can produce different responses.
 
 #### Systemic Alignment Rules
 
-1. **Mechanical Traceability:** Every low-level Action defined in A.G.E. must serve a Gameplay constraint that directly activates at least one of the 11 Primal Instincts.
-    
-2. **Experience Validation:** If an A.G.E. analysis reveals that a Gameplay loop fails to evoke a distinct 6–11 emotional arc, the loop is mechanically redundant or engaging in friction without payoff.
-    
+Start with an observed action or an emotional target. Trace both directions between player choices and system behavior. Test alternative explanations before changing the rules.
 
 ### 4.2 Integration with MDA & RMDA Frameworks
 
-The **MDA Framework** (Mechanics, Dynamics, Aesthetics) and its extension, the **RMDA Framework** (Revised MDA), are foundational game design taxonomies. However, MDA’s "Aesthetics" layer often relies on broad, subjective categories (e.g., _Sensation, Fantasy, Narrative, Challenge, Fellowship, Discovery, Expression, Submission_).
+[[MDA Framework]] separates mechanics, dynamics and aesthetics. The 6-11 vocabulary gives designers another way to describe possible motivations and emotions within that last layer. It doesn't replace the eight aesthetic categories, and the two models use different abstractions.
 
-Integrating 6–11 into MDA/RMDA replaces generic aesthetic taxonomy with quantifiable psychological mechanics.
-
-|**MDA / RMDA Aesthetic Category**|**6–11 Primary Instinct Triggers**|**Elicited Emotional Arc**|**Systemic Design Target**|
-|---|---|---|---|
-|**Sensation**|Color / Sensory Appreciation|Instant Aesthetic Joy|Tactile feedback, hit stop, particle polish, adaptive audio|
-|**Fantasy**|Self-Identification|Excitement → Pride|Role-play ownership, build specialization, aesthetic customization|
-|**Challenge**|Competition + Survival + Revenge|Anger → Pride|Scaled difficulty gates, clear fail states, mastery validation|
-|**Fellowship**|Communication + Protection|Connection → Shared Joy|Co-op synergy verbs, ping mechanics, team-based survival objectives|
-|**Discovery**|Exploration / Curiosity|Anticipation → Joy|Unmarked secrets, fog of war, environmental storytelling|
-|**Expression**|Self-Identification + Collecting|Excitement → Ownership|Modular cosmetics, housing systems, build diversity|
-|**Submission (Abnegation)**|Collecting + Greed|Relaxed Joy / Satisfaction|Mindful grind loops, inventory sorting, routine resource farming|
+| MDA layer | Design example | 6-11 reading |
+|---|---|---|
+| Mechanics | Limited health and a dodge window | Possible survival motive |
+| Dynamics | Players bait an attack then dodge | Threat management and timing |
+| Aesthetics | Tension and mastery | Possible fear, excitement, pride |
 
 #### Narrative Integration via RMDA
 
-RMDA emphasizes narrative depth and player immersion. By applying 6–11 to RMDA, designers map narrative plot points directly to systemic mechanics:
-
-- **Story Loss / Sacrifice:** Narrative beat triggers _Sadness_; mechanical loop engages _Protection / Care_ (defending the legacy/survivors), preventing narrative disconnect (ludonarrative dissonance).
-    
-- **Rivalry / Betrayal:** Narrative twist triggers _Anger_; mechanical loop activates _Revenge_ systems (Nemesis trackers or bounty quests) to give the player mechanical agency over story grievances.
-    
+[[RMDA Framework]] is the related Crafting Play discussion of narrative and mechanics. A loss in a story can motivate care for survivors, while betrayal can motivate revenge. Neither is a guaranteed response. Give players a meaningful action that expresses the theme, and check whether the story and rules support each other.
 
 ### 4.3 Integration with the Clarity Model (UX & Cognitive Load)
 
-The **Clarity Model** evaluates how effectively game state information is transmitted from the system to the player. It categorizes player mental processing through **Cognitive Load Theory**:
+[[Clarity Model]] addresses how players understand information and actions. Cognitive load is about the demands on working memory. Intrinsic load relates to the complexity of the material relative to the learner's prior knowledge. Extraneous load comes from avoidable demands. Germane processing is associated with learning, though its treatment as a distinct load varies across versions of the theory.
 
-- **Intrinsic Load:** The desired mental effort required to master rules and solve challenges.
-    
-- **Germane Load:** The mental bandwidth used to build long-term skill schemas.
-    
-- **Extraneous Load:** Undesired cognitive friction caused by obscure UI, poor contrast, hidden rules, or delayed audio-visual feedback.
+| Design concern | Readable version | Problem version |
+|---|---|---|
+| Threat | Enemy wind-up suggests an attack | Unreadable warning |
+| Challenge | Player decides how to respond | Player guesses at controls |
+| Emotion | Possible tension, then relief | Possible confusion or anger |
+| Outcome | Evidence of learning the encounter | Repeated unexplained failure |
 
-| **Design Metric**        | **High Clarity / Low Friction Path**                 | **Low Clarity / High Friction Path** |
-| ------------------------ | ---------------------------------------------------- | ------------------------------------ |
-| **Cognitive Processing** | Accurate Instinct Trigger _(Survival / Competition)_ | Extraneous Cognitive Overload        |
-| **Systemic Challenge**   | Intrinsic Challenge                                  | Unintended UX Friction               |
-| **Affective Outcome**    | **Intended Arc:** Fear → Excitement → Pride          | **Toxic State:** Anger & Confusion   |
-| **Terminal Impact**      | Skill Mastery & Retention                            | Player Abandonment & Rage-Quitting   |
 #### Systemic Interaction Rules
 
-1. **Preserving Intrinsic Emotion:** To feel genuine **Fear** (Survival) or **Excitement** (Competition), the player must understand _why_ they are in danger. If a player dies due to muddy visual telegraphs, they experience **Extraneous Anger** aimed at the developer, rather than **Intrinsic Fear** aimed at the game world.
-    
-2. **Sensory Reinforcement (Instinct 11):** High visual readability and crisp audio cues immediately satisfy _Color / Sensory Appreciation_, converting cognitive parsing into instantaneous, intuitive action.
-    
+Separate fear of the fictional threat from frustration with the interface. Players can feel both. Let visual and audio cues reinforce each other, and avoid treating sensory appreciation as proof that information is understood.
 
 ### 4.4 Integration with the DDE Model (Design, Dynamics, Experience)
 
-The **DDE Model** emphasizes design intentionality, dynamic execution, accessibility, and universal usability.
-
-When applied alongside 6–11:
-
-- **Design Intent:** The designer specifies the targeted 6–11 emotional outcome during pre-production (e.g., "This level must move the player from _Fear_ to _Pride_ via _Protection_ mechanics").
-    
-- **Dynamics Audit:** Systems are playtested to verify that emergent behaviors actually activate the target instincts.
-    
-- **Universal Accessibility:** Accessibility settings (e.g., high-contrast UI, remappable controls, auto-hold toggles) reduce physical and sensory barriers without stripping away core 6–11 instinct triggers. For example, adding visual subtitle directionals preserves the _Survival_ instinct for hard-of-hearing players.
-    
+[[DDE Model]] discusses design, dynamics and experience. Define the experience hypothesis, observe actual play and compare results across control configurations. For example, a directional subtitle or visual warning can communicate a pursuing enemy without requiring hearing. Accessibility changes can preserve meaningful decisions without preserving every physical demand.
 
 ### 4.5 Integration with the DORK Model
 
-The **DORK Model** focuses on player-centric decision-making, aligning player expectations through iterative prototyping, and balancing predictability with surprise.
+Mippi's [[DORK Model]] connects deliberate design, organic integration, reliable consistency and Kairos moments. A 6-11 hypothesis can help articulate the emotional target during iteration.
 
-| **Loop Stage**               | **Design Action**     | **Focus & Systemic Purpose**                                           |
-| ---------------------------- | --------------------- | ---------------------------------------------------------------------- |
-| **1. Player Expectations**   | Expectation Alignment | Mapping player expectations to core 6–11 instinct drives               |
-| **2. Prototyping Iteration** | Grey-Box Build        | Implementing mechanics and rulesets for dynamic playtesting            |
-| **3. 6–11 Affective Audit**  | Emotional Evaluation  | Auditing playtester affect (e.g., verifying _Excitement_ over boredom) |
-| **4. Refine Mechanics**      | Systemic Tuning       | Eliminating friction and tuning feedback before cycling back           |
+| Stage | What to test |
+|---|---|
+| Expectations | What players think will happen |
+| Prototype | Whether the actual rules support the intended action |
+| Emotional review | What players report and how they behave |
+| Refinement | What specific change is worth testing next |
 
-1. **Expectation Mapping:** Player genre expectations are rooted in instinctual desires (e.g., RPG players expect _Collecting_, _Self-Identification_, and _Exploration_).
-    
-2. **Iterative Affective Audits:** During grey-box prototyping, playtesters are evaluated not just for mechanical comprehension, but for emotional activation. If an exploration prototype produces boredom rather than _Excitement / Curiosity_, the DORK feedback loop triggers a redesign of environmental density or reward distribution.
-    
+A player exploring an RPG may enjoy collection, role-playing or discovery, but genre preferences are not proof of universal motivations. If the prototype feels empty, test navigation cues, density and meaningful decisions separately.
 
 ### 4.6 Integration with the Emotioneering Model
 
-Richard Freeman's **Emotioneering Model** provides techniques for infusing deep narrative emotion, character arc resonance, and player empathy into games.
+David Freeman's Emotioneering techniques concern emotional depth and identification with a role. The [[Emotioneering Model]] page adds Crafting Play guidance for emotional design. An NPC who needs help can give players a reason to protect them, but attachment cannot be assumed. Give the relationship time to develop through action, dialogue and consequences. Moral choices or trauma may produce sadness or reflection, but also indifference or discomfort.
 
-Combining Emotioneering with 6–11 grounds narrative storytelling in mechanical interaction:
+### 4.7 Integration with the GEB Model (Gaming Educational Balanced)
 
-- **Empathy & Bond Building:** Narrative dialogue and character vulnerabilities trigger the _Protection / Care / Nurture_ instinct. When gameplay mechanics allow the player to heal, defend, or gift items to that NPC, emotional connection moves from passive observation to active agency.
-    
-- **Character Trauma & Morality:** Story beats that present heavy ethical dilemmas activate _Self-Identification_ and elicit **Sadness** or deep moral reflection, elevating the narrative experience above standard power fantasies.
-    
-
-### 4.7 Integration with the GEB Model (Gamified Educational Framework)
-
-The **GEB Model** governs gamified learning, aligning educational outcomes with pedagogical engagement principles.
-
-Educational games often fail when they rely on dry quiz mechanics wrapped in superficial points. The 6–11 Framework transforms educational design by driving learning through intrinsic primal instincts:
+The published [[GEB Model]] (Gaming Educational Balanced) evaluates gameplay, educational content and their balance. Use 6-11 as a separate tool for forming hypotheses about why a learning activity might be engaging. Assess actual learning independently.
 
 #### GEB Model Integration: Pedagogical Objectives & Affective Triggers
 
-| GEB Pedagogical Objective         | 6–11 Instinct Engine                       | Resulting Emotional State     |
-| :-------------------------------- | :----------------------------------------- | :---------------------------- |
-| **Hypothesis Testing**            | Exploration / Curiosity (Uncovering rules) | Excitement → Joy              |
-| **Knowledge Retention**           | Collecting (Cataloging concepts/cards)     | Pride (Mastery)               |
-| **Skill Application**             | Competition (Peer benchmarks / speed runs) | Pride / Competence            |
-| **Collaborative Problem Solving** | Communication (Team coordination)          | Shared Joy / Social Belonging |
+| Learning objective | Possible motivational approach | Possible response |
+|---|---|---|
+| Test a hypothesis | Exploration through experiments | Curiosity or excitement |
+| Retain knowledge | Collect and organize useful evidence | Satisfaction or pride |
+| Apply a skill | Compare performance, if appropriate | Competence or frustration |
+| Solve a problem together | Communication and coordination | Shared joy or relief |
+
+Competition and collecting can help a task or distract from it. Verify whether the learner can apply the lesson outside the exact game loop.
 
 ### 4.8 Integration with the SSM Framework (System Space & Story Space)
 
-The **SSM Framework** analyzes the interplay between **System Space** (ludic rules, mechanics, adaptive difficulty, state changes) and **Story Space** (narrative lore, world-building, character arcs).
+The [[SSM Framework]] discusses system space and story space. Consider whether the rules and fiction give players compatible reasons to act.
 
-A primary cause of player disconnect is dissonance between System Space and Story Space. The 6–11 Framework acts as the unifying psychological bridge ensuring emotional alignment between both spaces:
-
-| **SSM Dimension**  | **Systemic & Narrative Components**                        | **6–11 Instinct Triggers** | **Elicited Emotion Arc**     |
-| ------------------ | ---------------------------------------------------------- | -------------------------- | ---------------------------- |
-| **System Space**   | Low health, intense boss attacks, scarce supplies          | Survival + Aggressiveness  | Fear / Excitement            |
-| **Story Space**    | Protagonist is stranded, outnumbered, fighting for home    | Protection + Survival      | Fear / Desperation           |
-| **Unified Output** | **HARMONIOUS IMMERSION** _(Zero Ludonarrative Dissonance)_ | Integrated Primal Drives   | Cohesive Emotional Resonance |
+| Dimension | Example | Possible motive | Possible feeling |
+|---|---|---|---|
+| System space | Limited health and supplies | Survival | Fear |
+| Story space | A protagonist defending their home | Care | Concern |
+| Relationship | Actions protect a place that matters | Survival and care | Tension, relief or loss |
 
 #### Cohesion Verification
 
-- **Systemic-Narrative Synergy:** When System Space mechanics (e.g., permadeath or resource decay) trigger the _Survival_ instinct at the exact moment Story Space depicts an existential invasion, the player experiences total cognitive and emotional immersion.
-    
-- **Dissonance Prevention:** If Story Space frames a scenario as an urgent life-or-death crisis, but System Space provides infinite time, zero penalty, and easy mechanics, the _Survival_ instinct fails to trigger, exposing narrative artificiality.
-    
+A narrative emergency with unlimited time may create a mismatch, but not every game needs a timer. Decide what the player is meant to experience. Test whether players understand the urgency and whether the rules support it, rather than assuming immersion requires literal simulation.
 
 ### Cross-Framework Integration Summary Matrix
 
-|**Framework / Model**|**Core Domain**|**6–11 Integration Function**|**Primary Value Delivered**|
-|---|---|---|---|
-|**A.G.E. Framework**|Mechanical Architecture|Powers the **Experience** tier from Actions & Gameplay|Traces micro inputs directly to macro emotional payoffs|
-|**MDA / RMDA**|Systemic & Narrative Design|Defines explicit 6–11 psychological loops for **Aesthetics**|Replaces abstract aesthetic labels with actionable emotional mechanics|
-|**Clarity Model**|UX & Cognitive Load|Ensures low extraneous load so **Instincts** trigger accurately|Prevents UI friction from causing unintended, toxic player anger|
-|**DDE Model**|Design & Usability|Sets target emotional metrics for design intent & accessibility|Preserves core instinctual tension across inclusive control configurations|
-|**DORK Model**|Player-Centric Iteration|Audits prototypes against expected instinctual drives|Validates emotional engagement during early grey-box playtesting|
-|**Emotioneering**|Narrative Architecture|Anchors story empathy beats in interactive mechanical verbs|Bridges narrative character arcs with active player agency|
-|**GEB Model**|Gamified Education|Converts educational tasks into intrinsic instinct loops|Drives learning through natural curiosity, collection, and mastery|
-|**SSM Framework**|System vs. Story Space|Unifies System Space rules with Story Space narrative lore|Eliminates ludonarrative dissonance through shared affective targets|
+| Framework | Use alongside 6-11 |
+|---|---|
+| AGE | Describe the experience associated with actions and gameplay |
+| MDA / RMDA | Relate rules and behavior to aesthetic and narrative intentions |
+| Clarity | Separate intended challenge from avoidable information problems |
+| DDE | Compare intended and observed experience across designs |
+| DORK | Investigate expectation, integration, consistency and timing |
+| Emotioneering | Consider emotional depth and role identification |
+| GEB | Investigate engagement independently of assessment |
+| SSM | Compare the motivations supported by rules and fiction |
 
 ## Mechanical Mapping Syntax & Industry Case Studies
 
-To audit or author game mechanics using the 6–11 Framework, system architects trace interaction design through a standardized five-stage mapping pipeline:
+Use a tracing exercise to document what the design is meant to do, then compare it with what players actually do and report. The five-stage pipeline is Crafting Play's applied technique.
 
 ###### Action (Verb) -> Gameplay Rule (System) -> Triggered Instinct -> Elicited Emotion -> Terminal Payoff
 
+Treat the last three stages as candidate interpretations rather than measured facts.
 
 ### 5.1 Standardized Tracing Pipeline
 
-1. **Action (Micro / Verb):** Atomic physical player input or low-level command (e.g., _sprint_, _parry_, _loot_, _ping_, _craft_).
-    
-2. **Gameplay Rule (Meso / Constraint):** The systemic context, spatial constraint, timer, or AI rule governing that action (e.g., _tight parry window_, _3% drop rate_, _permadeath risk_).
-    
-3. **Triggered Instinct (Subconscious Drive):** The specific evolutionary drive stimulated by the mechanic (e.g., _Survival_, _Greed_, _Revenge_, _Protection_).
-    
-4. **Elicited Emotion (Affect State):** The primary psychological affect state produced during interaction (e.g., _Fear_, _Anger_, _Excitement_).
-    
-5. **Terminal Payoff (Macro Resolution):** The psychological state achieved upon successful execution or failure resolution (e.g., _Relief_, _Pride_, _Ownership_).
-    
+1. **Action:** The player sprints, parries, loots, pings or crafts.
+2. **Rule:** The action has a specific timing, cost, effect or risk.
+3. **Motivation:** Identify a plausible Dillon category, such as survival or exploration.
+4. **Emotion:** Record the intended response, then ask players what they felt.
+5. **Payoff:** Observe what happens next, including relief, pride, retrying, changing strategy or quitting.
 
 ### 5.2 Genre Case Studies
 
+The following cases are illustrative design readings, not accounts of developers' intentions or independently measured player responses. Exact mechanic values vary by build and mode.
+
 #### Case Study A: Survival Horror / Extraction Base Building (_7 Days to Die_, _Escape from Tarkov_)
 
-- **Primary Loop:** Day resource foraging shifting into night base defense and extraction survival.
-    
+7 Days to Die uses gathering, building and horde defense. Escape from Tarkov is an extraction shooter where survival and recovery of equipment create different stakes. Don't treat both as having the same day-night base-defense loop.
 
-|**Stage**|**Systemic Mapping**|
+| Stage | Example mapping |
 |---|---|
-|**Action**|Harvesting metal/timber during daylight; barricading doorways at dusk.|
-|**Gameplay Rule**|Nightfall increases AI aggressiveness by 300% and unlocks destructive horde behaviors against shelter walls.|
-|**Triggered Instincts**|**Collecting** & **Exploration** (Daytime) → **Protection** & **Survival** (Nighttime)|
-|**Elicited Emotion Arc**|Moderate **Excitement** (looting) → Acute **Fear** (nightfall hazard) → **Anger** (wall breach)|
-|**Terminal Payoff**|Defending the structure until dawn resolves **Fear** into immense **Relief**, **Pride**, and base ownership.|
+| Action | Gather and barricade in 7 Days to Die, or loot and extract in Tarkov |
+| Rule | Threats and resource constraints change safe options |
+| Motivation | Survival, collecting, protection, exploration |
+| Emotion | Curiosity during scavenging, fear when threatened |
+| Payoff | Relief at safety, loss or pride in preparedness |
+
+Observe whether players avoid, engage or exploit the threat. Don't assign a universal percentage to nighttime enemy aggression.
 
 #### Case Study B: Tactical Action RPG / Boss Encounter (_Elden Ring_, _Dark Souls_)
 
-- **Primary Loop:** High-difficulty boss encounter with multi-phase attack telegraphs and death penalties.
-    
+Elden Ring and Dark Souls encourage learning enemy patterns, timing attacks and recovery. Death can put carried currency at risk, with rules varying by title. Boss phase changes are encounter-specific.
 
-|**Stage**|**Systemic Mapping**|
+| Stage | Example mapping |
 |---|---|
-|**Action**|Executing frame-perfect roll-dodges and heavy counter-attacks during recovery windows.|
-|**Gameplay Rule**|Boss Phase 2 expands AoE hitboxes and increases damage output; death results in loss of unspent currency at the death marker.|
-|**Triggered Instincts**|**Survival**, **Revenge**, **Aggressiveness**, and **Competition**|
-|**Elicited Emotion Arc**|Defeat-induced **Anger** → Targeted **Revenge** drive → High-adrenaline **Excitement**|
-|**Terminal Payoff**|Overcoming the boss transforms initial **Anger** and **Fear** into peak mechanical **Pride** and accomplishment.|
+| Action | Dodge, parry or strike during an opening |
+| Rule | Attack timing, recovery and failure costs |
+| Motivation | Survival, revenge, competition |
+| Emotion | Fear, frustration, excitement |
+| Payoff | Pride in improvement or a decision to stop |
 
-#### Case Study C: Hero Shooter / Ping & Co-op Synergies (_Apex Legends_, _Overwatch_)
+Watch how players change their approach after failure, rather than assuming repeated attempts mean enjoyment.
 
-- **Primary Loop:** High-speed squad combat relying on dynamic spatial awareness and team utility combos.
-    
+#### Case Study C: Hero Shooter / Ping & Team Coordination (_Apex Legends_, _Overwatch_)
 
-|**Stage**|**Systemic Mapping**|
+Apex Legends' contextual ping system and Overwatch's team-oriented combat offer ways to coordinate under pressure. Exact ping controls and behavior vary between games, versions and settings.
+
+| Stage | Example mapping |
 |---|---|
-|**Action**|Double-tapping the contextual ping button to flag an enemy flanker for teammates.|
-|**Gameplay Rule**|Contextual ping places a distinct 3D visual marker and directional audio cue for all squad members without requiring voice chat.|
-|**Triggered Instincts**|**Communication**, **Protection**, and **Aggressiveness**|
-|**Elicited Emotion Arc**|Sudden **Fear** (spotted threat) → Social **Connection** (instant team alignment) → **Excitement**|
-|**Terminal Payoff**|Collapsing on the target as a coordinated unit generates **Shared Joy** and tactical **Pride**.|
+| Action | Mark an enemy or coordinate a team ability |
+| Rule | Team receives a location or contextual cue |
+| Motivation | Communication, protection, competition |
+| Emotion | Concern, anticipation, shared excitement |
+| Payoff | A coordinated response or frustration when information is missed |
+
+Test with players who don't use voice chat. Can teammates interpret and act on the information in time?
 
 #### Case Study D: Gacha / Loot Box Progression System (_Genshin Impact_, _Diablo IV_)
 
-- **Primary Loop:** Resource accumulation exchanged for randomized high-tier character/item drops.
-    
+Genshin Impact has randomized character and weapon wishes with banner-specific rules. Diablo IV has randomized item drops as part of its loot and build systems. They are distinct models. Don't apply a single drop rate or pity rule to both.
 
-|**Stage**|**Systemic Mapping**|
+| Stage | Example mapping |
 |---|---|
-|**Action**|Spending accumulated premium currency to open a high-tier loot chest or gacha banner.|
-|**Gameplay Rule**|Randomized drop table featuring a 0.6% drop rate for 5-star items with a 90-pull pity guarantee.|
-|**Triggered Instincts**|**Greed**, **Collecting**, and **Color / Sensory Appreciation**|
-|**Elicited Emotion Arc**|High-tension **Excitement** & anticipation → Gold visual light beam (Sensory Delight) → Sudden **Joy**|
-|**Terminal Payoff**|Acquiring an elite item grants **Status Amplification** and reinforces the collection loop.|
+| Action | Select a wish or obtain a loot drop through play |
+| Rule | Random rewards under the relevant system's rules |
+| Motivation | Collecting, greed, color appreciation |
+| Emotion | Anticipation, delight or disappointment |
+| Payoff | New build opportunity, collection progress or frustration |
+
+Consider transparency, spending limits, age-appropriate protections and non-random alternatives where purchases are involved. Emotional anticipation isn't a reason to pressure players to spend.
 
 ### 5.3 Comparative Case Study Summary Matrix
 
-|**Case Study / Genre**|**Primary Verbs**|**Key Instinct Triggers**|**Emotional Arc**|**Terminal Psychological State**|
-|---|---|---|---|---|
-|**Survival Horror**|Harvest, fortify, defend|Survival, Protection, Collecting|Fear → Tension → Relief|Relief & Shelter Pride|
-|**Action RPG / Souls-like**|Dodge, parry, counter|Revenge, Aggressiveness, Survival|Anger → Excitement → Pride|Systemic Mastery & Exhilaration|
-|**Hero Shooter**|Aim, ping, combo|Communication, Protection|Fear → Connection → Joy|Coordinated Team Pride|
-|**Extraction / Loot**|Loot, open, extract|Greed, Collecting, Sensory|Excitement → Fear → Joy|Status Amplification & Wealth|
-
+| Case | Main verbs | Possible motives | Candidate response |
+|---|---|---|---|
+| Survival / extraction | Harvest, defend, extract | Survival, collecting | Tension, relief |
+| Action RPG | Dodge, counter | Survival, revenge | Frustration, pride |
+| Hero shooter | Aim, ping, coordinate | Communication, protection | Shared excitement or disappointment |
+| Randomized progression | Loot, select, equip | Collecting, greed | Anticipation, joy or frustration |
 
 ## Practical Implementation Checklist & Designer Workflow
 
-To integrate the 6–11 Framework into an active game design pipeline, game directors and systems designers can follow a four-phase evaluation and tuning workflow. This process ensures that mechanics consistently engage subconscious instincts and resolve into meaningful emotional payoffs without causing player fatigue or frustration.
+Use these four phases to record a testable intention, not a required emotional outcome.
 
-|**Phase**|**Audit Stage**|**Core Objective & Design Actions**|
-|---|---|---|
-|**Phase 1**|**Target Definition**|Define target emotional arc and core instinct triggers|
-|**Phase 2**|**Mechanical Mapping**|Align atomic verbs and rules to selected instincts|
-|**Phase 3**|**Pacing & Arc Audit**|Verify tension-and-release cycles (resolve negative states)|
-|**Phase 4**|**Sensory Polish**|Elevate signals through visual/audio sensory appreciation|
+| Phase | Main question |
+|---|---|
+| Target definition | What experience are we aiming for? |
+| Mechanical alignment | How do rules affect that experience? |
+| Pacing | Where does attention or tension change? |
+| Presentation | Can players read and feel the response? |
 
 ### 6.1 Phase-by-Phase Design Workflow
 
+Work from the smallest playable feature. Record observations and alternatives rather than simply checking that a category appears in the design document.
+
 #### Phase 1: Target Experience Definition
 
-- **Identify Core Affective Objectives:** Define the exact emotional states the feature or level must produce (e.g., "This dungeon must shift the player from initial _Fear_ to eventual _Pride_").
-    
-- **Select Instinct Anchors:** Pick 2–4 primary instincts to drive the feature loop (e.g., _Survival_ + _Exploration_ + _Protection_). Avoid attempting to trigger all 11 instincts simultaneously in a single mechanic, as this dilutes design focus.
-    
+Choose a target and a few relevant motivational categories. For example, a dungeon may aim for anticipation followed by relief, using exploration and survival. There is no prescribed number of instinct categories required.
 
 #### Phase 2: Mechanical Tracing & Rule Alignment
 
-- **Audit Verbs Against Instincts:** Trace every low-level action (e.g., _crouch_, _harvest_, _parry_, _upgrade_) to confirm it directly services a target instinct.
-    
-- **Eliminate Frictionless Loops:** If an action satisfies an instinct without systemic friction or risk (e.g., resource collecting with zero inventory limits, zero hazards, and instant pickups), the loop risks collapsing into mindless repetition rather than evoking _Joy_ or _Pride_.
-    
+Trace each important verb to its rule and purpose. Collecting without risk can be relaxing and expressive, so add friction only when it supports the desired decision. Compare a low-risk collection loop with a more costly one.
 
 #### Phase 3: Emotional Pacing & Resolution Audit
 
-- **Track the Tension/Release Cycle:** Ensure high-tension negative emotions (**Fear**, **Anger**) intentionally resolve into positive terminal states (**Pride**, **Relief**, **Joy**).
-    
-- **Mitigate Sensory Fatigue:** Prolonged high **Excitement** or constant **Fear** without calm intermissions causes emotional burnout. Insert quiet recovery zones (e.g., safe hubs, campfire rests, inventory sorting space) to reset player affect.
-    
-- **Prevent Toxic Anger:** Distinguish between _Intrinsic Challenge_ (fair difficulty that fuels the _Revenge_ instinct) and _Extraneous Friction_ (bad telegraphing, broken controls, or unclear rules). Extraneous friction causes toxic anger aimed at the developers rather than productive determination aimed at the game.
-    
+Plan changes in intensity, and allow recovery where appropriate. Fear and sadness do not always need a positive resolution. Distinguish the challenge itself from avoidable problems, and ask players which caused frustration. See [[Emotional Pacing - Crafting Dynamic Player Experiences]].
 
 #### Phase 4: Sensory Polish & Feedback Escalation
 
-- **Leverage Color & Audio (Instinct 11):** Use visual hierarchy, color coding (e.g., item rarity tiers), particle effects, and dynamic audio cues to reinforce mechanical success.
-    
-- **Juice Core Interactions:** Enhance the instant tactile feel of high-stakes actions (e.g., hit stop on a heavy attack, bass-heavy audio stingers on quest completion).
-    
+Coordinate animation, audio, UI and VFX with the intended response. Hit stop (a brief pause at impact), sound cues and readability can support game feel. Consult audio and accessibility specialists and test settings for players sensitive to movement or flashing effects.
 
 ### 6.2 Designer Evaluation Checklist
 
-#### 6–11 Feature Audit Checklist
+A blank checkbox means an open investigation, not automatic failure.
+
+#### 6-11 Feature Audit Checklist
+
+Use the checklist with a small prototype and record a concrete piece of evidence for each decision.
 
 #### 1. Instinct Alignment
-- [ ] Does the core feature clearly stimulate at least 2 primal human instincts?
-- [ ] Are player verbs directly tied to fulfilling or defending those instincts?
-- [ ] Is there clear mechanical friction preventing instant, unearned instinct satisfaction?
+
+- [ ] Identify the motivation hypotheses relevant to the feature.
+- [ ] Describe the player action and the rule that gives it meaning.
+- [ ] Check whether challenge, friction or a low-effort interaction serves the intent.
 
 #### 2. Emotional Arc & Pacing
-- [ ] Does the feature establish a clear emotional arc (e.g., Fear → Tension → Relief)?
-- [ ] Are negative emotional states (Fear, Anger) provided with clear, actionable paths to positive resolution (Pride, Joy)?
-- [ ] Is there an appropriate "pacing break" following high-tension emotional spikes?
+
+- [ ] Identify an intended emotional change.
+- [ ] Test whether setbacks and recovery support the experience.
+- [ ] Check when players need time to recover, reflect or make decisions.
 
 #### 3. Systemic Harmony & Clarity
-- [ ] Are all telegraphs, hazards, and rewards visually and auditorily distinct (Clarity Model compliance)?
-- [ ] Is player anger driven by intrinsic game challenge rather than confusing UI/UX?
-- [ ] Does the feedback design leverage Color / Sensory Appreciation to amplify victory moments?
 
+- [ ] Test whether hazards, actions and rewards are readable through accessible cues.
+- [ ] Distinguish frustration with the interface from frustration with the challenge.
+- [ ] Check visual and audio feedback for clarity, intensity and sensory access.
+
+## Further Reading
+
+- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*. A K Peters.
+- Dillon, Roberto (2011). *The 6-11 Framework: A New Approach to Video Game Analysis and Design*. GAMEON Asia 2011, 25-29.
+- Dillon, Roberto (2020). *Analyzing Games with the AGE and 6-11 Frameworks*. In *The Digital Gaming Handbook*, 3-17. CRC Press.
+- Teoh, Ai Ni, Divjyot Kaur, Roberto Dillon and Dayana Hristova (2020). *Developing Gaming Instinctual Motivation Scale (GIMS): Item Development and Pre-Testing*. In *Game User Experience and Player-Centered Design*, 163-182. Springer.
+- Teoh, Ai Ni, Roberto Dillon and Divjyot Kaur (2023). *The Validation and Psychometric Properties of the Gaming Instinctual Motivation Scale*. European Journal of Investigation in Health, Psychology and Education, 13(9), 1895-1908.
+
+Selected game references for the examples:
+
+- Bethesda Softworks (2020). *DOOM Eternal: Demon Slaying 101*. Slayer's Club.
+- Electronic Arts. *How to Play Apex Legends as a Beginner*. EA Help (accessed December 2026).
+
+The game examples are illustrative readings. Other game-specific details should be checked against the relevant release, mode or official documentation when used as production requirements.
