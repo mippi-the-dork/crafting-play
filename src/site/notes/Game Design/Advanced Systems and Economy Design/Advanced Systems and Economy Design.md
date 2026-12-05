@@ -41,3 +41,5 @@ Don't add a currency just because other games have one. Every resource adds anot
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+
+Changes to shared economy rules can affect every reward and price. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] before committing a change to production.

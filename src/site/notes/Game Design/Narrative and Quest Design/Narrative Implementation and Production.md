@@ -46,3 +46,5 @@ Test placeholders for behavior before treating the final assets as proof that th
 
 - Steve Ince, *Writing for Video Games* (2006).
 - inkle, *Writing with Ink* and *Running Your Ink*.
+
+Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] to agree which deliverables narrative, design, art, engineering and QA need from each other.

@@ -1,0 +1,35 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/game-design-in-production/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on the designer's role from discovery through release.
+
+A designer can write a great interaction spec, hand it off, and still end up with a mechanic nobody enjoys. The design work isn't done when the document is done. You need to see it running in context, work through the problems with the team and decide what needs to change.
+
+## What changes as a project matures?
+
+| Stage | Main design question | Useful evidence |
+|---|---|---|
+| Discovery | What experience is worth making? | Rough concepts and small playable experiments. |
+| Pre-production | Can the rules and production approach support it? | Prototypes, representative content and known risks. |
+| Production | Can we build enough of it at the agreed quality? | Integrated builds, repeatable workflows, tested content. |
+| Stabilization | Does the game work across the intended conditions? | Regression tests, player studies and defect triage. |
+| Release and support | What needs to be maintained or improved? | Build reports, player feedback and measured issues. |
+
+These aren't mandatory stages or fixed dates. A team may prototype a new enemy during production or revisit its approach to onboarding after launch. The difference is how many other people and systems now depend on the decisions it makes.
+
+## Be accountable for the experience
+
+Designers own the intent behind a feature, the rules, how the player understands it and how those rules work together. They may also implement features through scripts or authoring tools. The exact responsibilities depend on the team.
+
+Engineering owns technical architecture and implementation decisions. Production works with the team to plan capacity, track dependencies and keep commitments realistic. Art, animation, audio, UX, research and QA each bring expertise that changes how a feature ends up playing. Don't turn every conversation into a request to implement your first idea. Explain the problem, show the build and figure out the best solution together.
+
+A producer needs to know that a traversal feature has an unresolved collision problem. An engineer needs a reproducible case and the expected behavior. A creative director needs to know whether the problem threatens the player's experience or changes the direction of the game.
+
+## Keep a playable feedback loop
+
+Give people a way to load and reproduce the current feature. If an interaction takes 30 minutes to reach from the start of the game, work with engineering to make a dev-only shortcut or test space. A repeatable five-second setup is worth much more than another page of commentary about a broken jump.
+
+Use [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|concept development]] to get started and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|iterative design]] to keep learning after the initial approval.
+
+For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].

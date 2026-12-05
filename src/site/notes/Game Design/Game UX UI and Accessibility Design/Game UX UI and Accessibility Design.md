@@ -1,0 +1,44 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-ui-and-accessibility-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path introduces game user experience, interface design and accessible interaction. Platform-specific implementation, specialized accessibility topics and advanced interface production will continue to be developed.
+
+A player knows exactly where they want to go in your game but can't figure out how to equip the tool they need to get there. You could spend another month polishing the traversal system and never fix that problem.
+
+Game UX is about how people experience the entire game, not just the screens they see. Controls, feedback, rules, spaces, onboarding and menus all shape what a player can understand and do.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Game UX UI and Accessibility Design/Game UX Fundamentals\|Game UX Fundamentals]] | Distinguish intended challenge from avoidable interaction problems. |
+| [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] | Communicate what players can do and what happens next. |
+| [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] | Organize information around player tasks. |
+| [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] | Make action-critical information available during play. |
+| [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|Diegetic and Non-Diegetic Interfaces]] | Choose how information relates to the fictional world. |
+| [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] | Design focus, navigation, screen flows and transitions. |
+| [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]] | Define inputs, mappings, contexts and alternatives. |
+| [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] | Communicate pending, completed, blocked and failed actions. |
+| [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]] | Establish which information deserves attention. |
+| [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]] | Help players learn and apply unfamiliar rules. |
+| [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] | Identify barriers and offer accessible ways to participate. |
+| [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] | Consider what players need to perceive, remember and decide. |
+| [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] | Protect players from unintended losses and blocked progress. |
+| [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production\|UX Documentation and Production]] | Specify states, flows and responsibilities for the team. |
+| [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] | Observe whether players can use the game as intended. |
+| [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practicum]] | Prototype and test an original equipment interaction flow. |
+
+## Work across disciplines
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] takes design-system ideas beyond the UI into rules, geometry, sensory cues and production practices. This section works alongside it rather than replacing it. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] helps assess meaningful interactions and reliability, while [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] covers how to investigate player problems.
+
+Game design, UX, UI, accessibility, art, audio and engineering share this work. Teams vary in how they assign responsibilities. A gameplay designer needs to specify what information and decisions the mechanic requires, but shouldn't have to invent every accessibility feature or build every widget alone.
+
+## Further reading
+
+- Celia Hodent, *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design* (2017).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- Microsoft, *Xbox Accessibility Guidelines*.
+
+The [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration study path]] connects usability and accessibility requirements to feature ownership, scope, acceptance and delivery.

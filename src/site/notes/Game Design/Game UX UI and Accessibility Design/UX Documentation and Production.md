@@ -1,0 +1,34 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/ux-documentation-and-production/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on making UX decisions visible and testable across the production team.
+
+A mockup shows an inventory with a selected item and an Equip button. It looks finished. But it doesn't show how the player got there, what happens when the item is unavailable or where focus returns after the player cancels.
+
+A screen layout is only part of the specification.
+
+## Document the flow as well as the appearance
+
+| Artifact | What it communicates |
+|---|---|
+| Task description | What a player needs to accomplish and why. |
+| Flow diagram | Which screens or states can be reached and how. |
+| Wireframe | Layout, grouping and relative priority without final visual assets. |
+| State table | Available actions, results, failures and recovery. |
+| Component contract | Shared behavior, labels, states and accessibility requirements. |
+| Acceptance tests | Observable conditions that should hold in the implementation. |
+
+A wireframe doesn't need polished art. Use it to answer questions about information and interaction before committing to production. Attach relevant state rules so the team knows how the layout changes when data or input changes.
+
+## Assign responsibilities around the problem
+
+Game design establishes the activity, rules, meaningful decisions and consequences. UX design investigates the player's task and interaction flow. UI art develops the visual language and presentation. Engineering implements the behavior and connects it to authoritative state. Accessibility specialists and user research help identify barriers and evaluate the experience. QA verifies the defined behavior across conditions.
+
+These are typical responsibilities, not rigid department boundaries. A small team might have one person handling several of them. Decide who owns the decision and who needs to review the implementation.
+
+When a gameplay rule changes, update the associated UI states, prompts, narration and tests. Shared components help avoid implementing the same focus, confirmation and error behavior differently on every screen. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] extends this idea into the game's broader rules and interactions.
+
+See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practicum]].
+
+Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|design documentation]] to keep interaction contracts aligned with gameplay rules and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to make the states verifiable.

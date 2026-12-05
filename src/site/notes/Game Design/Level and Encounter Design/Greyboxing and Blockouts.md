@@ -57,3 +57,5 @@ In the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay An
 - Robert Yang and collaborators, *The Level Design Book*, layout and blockout chapters.
 - Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
+
+A blockout is often part of a prototype. If the project needs evidence of repeatable production at the intended quality, see [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]].

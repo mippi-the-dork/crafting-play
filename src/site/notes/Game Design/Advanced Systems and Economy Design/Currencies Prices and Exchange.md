@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on currencies, prices and resource exchange.
 
-If a vendor wants 100 coins, the player has a rough idea what that means once they know how coins are earned. If another vendor wants 12 purple tokens, and the only way to get those is to exchange blue tokens at a third vendor, the player has another set of relationships to learn.
+If a vendor wants 100 coins, the player has a rough idea what that means once they know how coins are earned. If another vendor wants 12 purple tokens, and the only way to get those is to exchange blue tokens at a third vendor, the player has another set of relationships to learn. [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error prevention and recovery]] covers communicating costs and preventing unintended spending.
 
 A currency is a resource used to pay for or exchange value. Some currencies work across most of a game. Others intentionally limit purchasing power to one activity or reward category.
 

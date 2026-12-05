@@ -1,0 +1,39 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/game-design-documentation/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on communicating decisions without turning documentation into a second job.
+
+Write a document because somebody needs to understand or act on a decision. A designer explaining a dash to an engineer doesn't need a history of movement mechanics. They need to explain what the dash does, where it's allowed and what happens when its rules collide with other rules.
+
+## Pick the right artifact
+
+| Artifact | Best use |
+|---|---|
+| Vision brief | Project goals, boundaries and audience assumptions. |
+| Feature spec | Rules, states, controls, outcomes and dependencies. |
+| Tuning sheet | Values, units, defaults and permitted ranges. |
+| Flow diagram | Transitions and branching behavior. |
+| Content guidelines | Repeatable authoring conventions and examples. |
+| Decision record | Approved change, reason, owner and impacted work. |
+| Test cases | Reproducible inputs and observable results. |
+
+A game design document (GDD) may be a collection of linked pages rather than one huge file. Keep one authoritative reference for each decision. A task tracker can point to a feature spec instead of containing its own slightly different version of every rule.
+
+## A usable feature spec
+
+For a dash mechanic, include the player purpose, availability, input, activation conditions, duration, motion, collision, interruptions, recovery, feedback, tuning and acceptance criteria. If an interaction with ladders hasn't been decided, mark it open and assign a decision owner. Don't let silence become a rule.
+
+A good spec separates required behavior from suggested implementation. "Dash stops before blocking geometry" establishes a behavior. "Use this particular physics query" is an implementation proposal unless the technical owner agrees it's a requirement.
+
+Write the value and its unit, not just 250. If there's an authoritative data table in the build, link to it and avoid manually copying every tuning value.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]], [[Game Design/Level and Encounter Design/Level Design Documentation\|level documentation]], [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] and [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production\|UX documentation]] for the details unique to each type of work.
+
+## Keep decisions current
+
+Put the spec owner, review state and last meaningful revision near the top. Link the related test build or changeset in your team's system. If the behavior changes, update the reference and inform anyone whose work relies on it.
+
+Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|design change records]] for decisions with cross-feature consequences. Keep brainstorming and rejected alternatives available for context, but separate them from the current contract.
+
+For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].

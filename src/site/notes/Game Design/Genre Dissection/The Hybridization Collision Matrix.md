@@ -144,3 +144,5 @@ For each reference, trace a complete loop in the actual game. Record what the pl
 - Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004), for the connection between rules, behavior and experience.
 - Daniel Kahneman, *Thinking, Fast and Slow* (2011), as background on different modes of thinking rather than a genre compatibility test.
 - Jesse Schell, *The Art of Game Design: A Book of Lenses*, for examining interdependent game elements.
+
+If two mechanics conflict, [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]] helps the team compare the cost and player value of the alternatives.

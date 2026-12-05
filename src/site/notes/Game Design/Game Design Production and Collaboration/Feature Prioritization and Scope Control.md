@@ -1,0 +1,36 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/feature-prioritization-and-scope-control/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on protecting player value when production capacity changes.
+
+You have time for two more features. One is a new weapon type. One solves a problem with the existing combat loop. One adds a better inventory flow. Which matters most?
+
+You can't answer that by sorting ideas according to how exciting they sound.
+
+## Compare options against the current problem
+
+| Factor | Useful question |
+|---|---|
+| Player impact | Which experience or barrier does this address? |
+| Evidence | What observations suggest it needs work? |
+| Dependency | Does it unblock other approved work? |
+| Cost and uncertainty | Who needs to contribute, and what isn't known yet? |
+| Reversibility | Can we test a cheaper alternative before committing? |
+| Obligation | Is there a release, accessibility or platform requirement that must be met? |
+
+A simple high, medium or low rating can help organize a conversation. Don't multiply arbitrary scores and pretend the result is a precise measure of value. The team still has to make a decision.
+
+Separate the scope you need for a complete experience from the ways you might expand it. A required recovery path is different from a fourth enemy variant. Some requirements aren't optional even if they don't increase excitement in a playtest.
+
+## Cut outcomes deliberately
+
+Suppose your game has a weapon modification system with six upgrade families. Testing shows that three families create distinct builds and the others mostly duplicate existing choices. Cutting the redundant families may reduce content and verification costs without changing the intended player experience.
+
+But cutting a feature means checking everything that references it. Remove or replace obsolete rewards, tutorials, objectives, icons and save entries as appropriate. Don't leave an inaccessible menu item or an objective that asks for something the player can no longer obtain.
+
+Keep the rejected idea in your discovery notes if it might be useful later. A deferred idea isn't an implicit promise for the next release.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|prioritizing design changes]] for evidence-based triage, and [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to make a scope adjustment visible. Production and the accountable leads need to agree which commitments change and which dates or quality requirements remain.
+
+For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].

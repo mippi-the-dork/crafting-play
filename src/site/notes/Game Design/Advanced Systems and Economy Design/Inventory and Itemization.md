@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to designing items, storage and equipment decisions.
 
-A player opens a reward chest, receives a sword, opens their inventory, compares 14 stats and discovers the sword is worse than what they already own. That entire interruption may have produced no meaningful decision.
+A player opens a reward chest, receives a sword, opens their inventory, compares 14 stats and discovers the sword is worse than what they already own. That entire interruption may have produced no meaningful decision. [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information architecture]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench]] apply those decisions to an equipment screen.
 
 Itemization is the design of the items that exist in the game, how they differ, how players obtain them and what they can do with them. Inventory design determines what players can carry, access, equip, move or discard.
 

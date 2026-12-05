@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to the perceived response and impact of combat interactions.
 
-A player hits an enemy, the health bar decreases and they say the weapon feels weak. The damage value may be fine. The hit could lack a readable reaction, the sound might arrive late or the animation might look like it never made contact.
+A player hits an enemy, the health bar decreases and they say the weapon feels weak. The damage value may be fine. The hit could lack a readable reaction, the sound might arrive late or the animation might look like it never made contact. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] for matching the cue to the actual result of an action.
 
 Combat game feel is the player's experience of controlling actions and seeing, hearing or otherwise sensing their consequences. It involves the rules and timing as much as the presentation.
 

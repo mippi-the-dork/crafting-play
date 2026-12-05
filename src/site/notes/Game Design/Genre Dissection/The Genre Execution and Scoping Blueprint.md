@@ -185,3 +185,5 @@ Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workb
 - Jesse Schell, *The Art of Game Design: A Book of Lenses*.
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 - Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*.
+
+Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping and feasibility]] to translate the chosen experience into a workload that includes integration, authoring and verification.

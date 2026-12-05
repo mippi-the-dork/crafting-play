@@ -4,7 +4,7 @@
 
 > **Status: In Development.** This section introduces the craft of making narrative playable. More specialized work on cinematic design, worldbuilding, procedural missions and long-form interactive stories is planned.
 
-A character tells the player that the town is running out of power. The player spends the next hour collecting decorative items and shooting enemies that will respawn anyway. The story says there's an emergency. The game doesn't give the player a reason to act like there is one. When discovering and interpreting evidence drives the story forward, see [[Game Design/Puzzle Design/Puzzle Design\|puzzle design]] and [[Game Design/Puzzle Design/Logic and Deduction Puzzles\|deduction puzzles]]. For missions or spaces that vary, use [[Game Design/Procedural Content Design/Procedural Mission Design\|procedural mission design]] and [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|authored moments]] to define what must remain consistent.
+A character tells the player that the town is running out of power. The player spends the next hour collecting decorative items and shooting enemies that will respawn anyway. The story says there's an emergency. The game doesn't give the player a reason to act like there is one. When discovering and interpreting evidence drives the story forward, see [[Game Design/Puzzle Design/Puzzle Design\|puzzle design]] and [[Game Design/Puzzle Design/Logic and Deduction Puzzles\|deduction puzzles]]. For missions or spaces that vary, use [[Game Design/Procedural Content Design/Procedural Mission Design\|procedural mission design]] and [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|authored moments]] to define what must remain consistent. [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|Diegetic and non-diegetic interfaces]] considers how presenting information can support or interfere with the fiction.
 
 Narrative design is where those two parts meet. It isn't just deciding what happens in the story. It's deciding what the player can do about it, what information they receive, how the world responds and how the narrative survives the things they'll actually do.
 
@@ -40,3 +40,5 @@ This section builds on the [[Game Design/Core Mechanics and Systems Design/Core 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.
+
+Quest dependencies and content commitments are part of [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].

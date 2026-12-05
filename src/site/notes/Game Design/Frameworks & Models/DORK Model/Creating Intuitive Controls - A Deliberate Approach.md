@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page applies Deliberate Design and Reliable Consistency from Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to input design.
 
-The player presses a button to vault a low wall. Instead, their character opens a nearby door. Both actions use the same button, the game recognizes the input correctly, and neither feature has a bug when tested on its own. [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle accessibility]] looks at separating input demands from the intended reasoning challenge.
+The player presses a button to vault a low wall. Instead, their character opens a nearby door. Both actions use the same button, the game recognizes the input correctly, and neither feature has a bug when tested on its own. [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle accessibility]] looks at separating input demands from the intended reasoning challenge. See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|input design]] for context conflicts, remapping and alternative inputs.
 
 The problem is the relationship between the player's intent and the action the game chooses. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] distinguishes the action itself from the activities formed by combining actions and rules. A control mapping is one part of that relationship, not the whole mechanic.
 

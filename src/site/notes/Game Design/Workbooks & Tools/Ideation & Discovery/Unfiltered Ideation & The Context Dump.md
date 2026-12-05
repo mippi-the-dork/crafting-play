@@ -307,3 +307,5 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 ```
 
 Before sharing the brief, record the date, version, owner, evidence behind confirmed decisions and next review. If the audience or player fantasy is still unclear, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. For reading game states without relying on a single sensory cue, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
+
+Keep the brief separate from approved work. [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept development and pre-production]] explains how an idea moves into a test and then a production commitment.

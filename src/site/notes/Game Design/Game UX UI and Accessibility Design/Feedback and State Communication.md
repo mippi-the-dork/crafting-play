@@ -1,0 +1,34 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/feedback-and-state-communication/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on communicating action results and changes in game state.
+
+The player presses the button to open a chest. The button prompt disappears, but the chest stays shut. Did the game accept the action? Is the chest locked? Is a server response pending? The player has no way to know.
+
+Feedback is information about what the system is doing or what happened because of an action. A good response makes the current state understandable.
+
+## Define the action states
+
+| State | Example feedback |
+|---|---|
+| Available | The interaction is recognizable and the action can be attempted. |
+| Unavailable | The chest is locked, with a readable reason. |
+| Pending | The request has been sent but isn't confirmed yet. |
+| In progress | The opening animation or other process is underway. |
+| Complete | The chest opened and the new contents are available. |
+| Rejected | The attempt didn't succeed, with useful information about why. |
+
+These states are examples, not an implementation template. Some interactions are immediate and need no pending view. Others can transition between several states or be interrupted.
+
+Don't play the same success cue when a request is merely received and when the effect is confirmed. A networked game might show a local prediction before the authoritative result arrives. If the prediction is corrected, the player needs a readable result, not silent resource duplication or disappearance.
+
+## Make feedback match the consequence
+
+An empty weapon click tells the player the shot didn't happen, but it may need a visual or haptic equivalent. A resource spending animation can show which resource changed and by how much. A door's movement, sound and indicator can help the player understand which switch affected it.
+
+Too much feedback can be as unhelpful as too little. A reward animation that covers a threat cue may make the next decision harder. Prioritize according to the player's current task.
+
+Test failure and interruption states, not just successful interactions. Does the player know whether they can retry? Does the interface show the updated condition if another system changes it?
+
+See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] and [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]].

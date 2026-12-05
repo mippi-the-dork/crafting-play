@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page applies the communication and consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to feedback across the game.
 
-The player restores power to a station. They hear a generator start, see the lights come on and watch a nearby door unlock. They have a reason to understand that the state of the world changed.
+The player restores power to a station. They hear a generator start, see the lights come on and watch a nearby door unlock. They have a reason to understand that the state of the world changed. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] for the states an interaction may pass through.
 
 Now imagine the same interaction with a large electrical effect and a loud impact sound, but no indication of what received power. The response might feel satisfying for a moment, yet leave the player unable to plan their next action.
 

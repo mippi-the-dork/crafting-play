@@ -55,3 +55,5 @@ Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and 
 
 - Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+
+Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep the implemented attacks testable and maintainable.

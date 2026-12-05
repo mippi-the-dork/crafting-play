@@ -39,3 +39,5 @@ You don't have to generate everything. A small, dependable tool that saves the t
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games: A Textbook and an Overview of Current Research* (2016).
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+
+The ability to author, validate and maintain generated content matters just as much as the generator itself. See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] for ways to test production repeatability.

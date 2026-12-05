@@ -39,7 +39,7 @@ The following are Crafting Play's extrapolations, not a list of official Clarity
 | Governance and contribution | Shared review of features and patterns, with justified exceptions | A new hazard is checked against existing rules and design pillars before introducing another status effect. |
 | Research and iteration | Repeated player problems inform changes to the pattern rather than isolated fixes. | Playtests reveal players misread locked doors. The team revises the lock-state convention across affected features. |
 
-In a game, the most important interface might be a character's pose, the geometry of a room, the physics of an object or the cost of an action. The UI is still part of the model, but it isn't the center of it.
+In a game, the most important interface might be a character's pose, the geometry of a room, the physics of an object or the cost of an action. The UI is still part of the model, but it isn't the center of it. The [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|Game UX, UI and Accessibility Design]] study path develops interaction, information, navigation and access in more detail while Clarity remains a model for the whole game.
 
 ## Five Foundational Design Principles
 
@@ -670,3 +670,5 @@ Transparency alone doesn't make a system ethical. A clear but coercive consequen
 - Norman, Don (2013). *The Design of Everyday Things*, revised and expanded edition. See affordances, signifiers, feedback and conceptual models.
 - Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.
 - Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*.
+
+Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.

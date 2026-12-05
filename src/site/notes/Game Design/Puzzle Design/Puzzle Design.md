@@ -40,3 +40,5 @@ Draw a room with one movable object, one switch and one exit. Decide what makes 
 - Scott Kim, *The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*, GDC (2003).
 - Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition (2014).
 - Jeremy Gibson Bond, *Introduction to Game Design, Prototyping, and Development*, second edition (2017).
+
+A puzzle that works in isolation still needs to survive integration into its level. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps define that evidence.

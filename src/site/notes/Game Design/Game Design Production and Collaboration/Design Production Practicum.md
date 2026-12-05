@@ -1,0 +1,106 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/design-production-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper exercise for planning a playable feature, handling dependencies and reviewing a scope change.
+
+## Workshop Access
+
+You're building a small workshop room for an exploration game. The player finds a key, uses it to unlock a door and reaches a repair bench. They're supposed to understand why the door is locked, recover from a failed attempt and keep their progress across a checkpoint reload.
+
+This exercise isn't about predicting a real studio schedule. It's a simplified planning model that makes the dependencies and trade-offs visible. Use paper or a spreadsheet. Assume the seven-day window has already been agreed for a feature review, not a commercial release.
+
+## 1. Establish the feature contract
+
+- The player starts without the key. The door is locked.
+- Using a locked door without the key gives a readable locked cue and changes nothing.
+- Collecting the key makes it available without further pickups, until an earlier checkpoint is loaded or a new game starts.
+- Using the door with the key opens it. Repeat use doesn't consume another key or close the door.
+- The open door permits traversal to the bench.
+- A checkpoint stores key ownership and door state together. Reloading restores both, including whether the key can still be collected. The player can retry the route from the checkpoint.
+- The locked cue has text and an audio cue. The text doesn't rely on color. A successful unlock has its own text confirmation, and the door visibly opens.
+- There are no alternate doors, lockpicking, multiplayer or random key placement in this delivery.
+
+Write these requirements in your own feature brief. Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] if you're unsure how to phrase them.
+
+## 2. Plan the work
+
+There is one available person in each discipline, and each person can complete at most one task-day per day. Tasks take the listed consecutive whole days. All prerequisites must finish on an earlier day before a task starts. The team starts on Day 1. No overtime, part-days, task splitting or cross-discipline substitutions. Assume all listed tasks fit their estimates, including the planned bug-fix turn.
+
+| ID | Task | Owner | Days | Prerequisites |
+|---|---|---|---|---|
+| A | Approve feature contract | Design | 1 | None |
+| B | Key, door and checkpoint state | Engineering | 2 | A |
+| C | Workshop route and key placement | Level design | 2 | A |
+| D | Locked and success text cues | UX | 1 | A |
+| E | Hook up locked audio cue | Audio | 1 | B |
+| F | Integrate route and door with UX | Engineering | 1 | B, C, D |
+| G | Run feature acceptance cases | QA | 1 | E, F |
+| H | Fix the known checkpoint defect found at G | Engineering | 1 | G |
+| I | Retest and record results | QA | 1 | H |
+
+Assume the defect at G is part of this scripted scenario, not a prediction that QA will always find exactly one defect. For the initial exercise, the door resets to locked after reloading an open-door checkpoint.
+
+Before looking at the worked plan, draw seven columns and schedule each task. Identify the longest prerequisite chain. Can the level designer start work before the engineer finishes B? Can QA start G as soon as the locked audio cue is finished?
+
+## 3. Worked baseline
+
+| Day | Design | Engineering | Level design | UX | Audio | QA |
+|---|---|---|---|---|---|---|
+| 1 | A | | | | | |
+| 2 | | B (1/2) | C (1/2) | D | | |
+| 3 | | B (2/2) | C (2/2) | | | |
+| 4 | | F | | | E | |
+| 5 | | | | | | G |
+| 6 | | H | | | | |
+| 7 | | | | | | I |
+
+There are 11 person-days of effort across the team. The seven-day chain A, B, F, G, H, I is a lower bound on completion, and this schedule meets it. The chain through E instead of F also takes seven days. Level placement and UX can proceed against the approved contract in parallel with B. G needs both E and F, so neither is sufficient alone.
+
+## 4. Handle a late request
+
+At the end of Day 3, someone proposes a lockpicking alternative. Assume the proposed additional scope requires:
+
+| ID | Task | Owner | Days | Prerequisites |
+|---|---|---|---|---|
+| J | Integrate an alternative lockpicking path | Engineering | 2 | B, C, D |
+| K | Verify the alternative path and checkpoint behavior | QA | 1 | J, G |
+
+Keep all original tasks and durations. The proposal changes F to also depend on J, and H to also depend on K. The feature is not eligible for acceptance until I is complete. These are assumptions of the exercise, not an estimate for implementing lockpicking in a real game.
+
+If you accept the request, Days 4 and 5 become J, Day 6 becomes F, Day 7 becomes G, Day 8 becomes K, Day 9 becomes H and Day 10 becomes I. E can still happen on Day 4. The new chain A, B, J, F, G, K, H, I takes ten days. Total effort rises to 14 person-days.
+
+You can't fit the revised scope into seven days under these rules. Choose one of these responses and write a decision record:
+
+- Defer lockpicking and retain the seven-day review.
+- Extend the review to Day 10 or later with agreement from the appropriate owners.
+- Propose an alternative scope, obtain new requirements and estimates, and build a fresh plan. Don't assume removing an unrelated task will shorten the critical path.
+
+Explain which player experience the request serves, what evidence would justify it and what your decision means for people already working on the feature.
+
+## 5. Review the feature
+
+Write acceptance cases before Day 5. The following cases describe the baseline, without lockpicking.
+
+| ID | Setup and action | Expected outcome |
+|---|---|---|
+| T1 | Start new game, try the door without key | Locked state remains, readable text and audio cue. |
+| T2 | Collect key | Key owned, door still locked. |
+| T3 | With key, use door | Door opens visibly, success text is shown, key remains owned. |
+| T4 | Use open door again | Door remains open, key remains owned. |
+| T5 | Proceed through open doorway | Bench reachable without a collision blocker. |
+| T6 | Save and reload after key collection but before opening | Key owned, door locked. |
+| T7 | Save and reload after opening | Key owned and door open, bench still reachable. |
+| T8 | Save and reload before collecting key | Key not owned, door locked, key still obtainable. |
+
+In the scripted scenario, G finds T7 failing. Record expected and actual state, then assign H to correct the restoration behavior. I reruns all eight cases because the fix affects saved state and its dependent traversal. If I fails, the gate is not met at Day 7. The model schedules the attempt to retest, not guaranteed success.
+
+A paper review can check whether these cases follow from the rules. It can't verify collision, sound, text readability or actual save behavior. Build the prototype if you want to gather that evidence. Ask someone unfamiliar with it to play and observe whether the locked cue helps them understand what to do. That is a separate design validation question.
+
+## 6. Hand off the result
+
+Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] if players struggle to reach the bench even though the rules pass. Use the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] after the exercise to compare your original plan against the revised plan. Identify one uncertainty you'd investigate earlier next time.
+
+Deliver the brief, schedule, change record, test cases and a decision about feature readiness. Mark all unperformed implementation tests as untested rather than passed.
+
+For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].

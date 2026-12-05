@@ -51,3 +51,5 @@ Track unapproved lines, missing recordings and placeholder content using explici
 ## Exercise
 
 Document a two-outcome quest on one page. Give it a stable ID, define the rules and write four acceptance tests. Hand it to someone else to prototype without verbal explanation. Every question they have about the intended behavior is useful feedback on the specification.
+
+Link the approved quest rules to the wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] rather than duplicating shared decisions in several specs.

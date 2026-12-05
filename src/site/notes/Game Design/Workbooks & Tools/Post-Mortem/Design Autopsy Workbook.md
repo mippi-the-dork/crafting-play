@@ -547,3 +547,5 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 ```
 
 Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004).
+
+The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff and release readiness]] chapter connects the autopsy to what the team needs to maintain and support the feature afterward.

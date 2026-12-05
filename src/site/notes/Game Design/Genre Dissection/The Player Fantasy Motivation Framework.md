@@ -213,3 +213,5 @@ Learning-oriented software should be evaluated on whether people learn the inten
 - Quantic Foundry, *Gamer Motivation Model* and *How We Developed the Gamer Motivation Profile v2* (2015).
 - Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).
 - Mihaly Csikszentmihalyi, *Flow: The Psychology of Optimal Experience* (1990).
+
+Translate the player fantasy into [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction\|design pillars]] that help the team choose between competing mechanics and content.

@@ -1,0 +1,45 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/game-design-production-and-collaboration/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path covers the designer's role in production. Studio-specific workflows, live operations and specialized production topics will continue to develop.
+
+A mechanic can be fun in a test map and a nightmare to build across an entire game. The work of a designer includes finding the experience, communicating it, getting it into the game and checking that it survives contact with everything else.
+
+This study path covers those decisions from a designer's perspective. It isn't a replacement for production, engineering or the other disciplines. It helps you work with them without losing sight of what the player needs.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Game Design Production and Collaboration/Game Design in Production\|Game Design in Production]] | The designer's role from discovery through release. |
+| [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept Development and Pre-Production]] | Moving from an idea to a credible production direction. |
+| [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction\|Design Pillars and Creative Direction]] | Turning creative intent into usable decision rules. |
+| [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] | Estimating design work by its real production footprint. |
+| [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]] | Choosing the right playable evidence for the current decision. |
+| [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|Game Design Documentation]] | Communicating decisions without turning documentation into a second job. |
+| [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature Ownership and Decision Making]] | Assigning decisions while respecting disciplinary expertise. |
+| [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|Cross-Disciplinary Collaboration]] | Solving shared gameplay problems without prescribing another discipline's work. |
+| [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|Development Dependencies and Risk]] | Finding blockers and uncertain assumptions before they turn into missed commitments. |
+| [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]] | Reviewing progress against evidence rather than presentation alone. |
+| [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative Design in Production]] | Continuing to find and improve play once other disciplines depend on the feature. |
+| [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|Feature Prioritization and Scope Control]] | Protecting player value when production capacity changes. |
+| [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|Design Reviews and Feedback]] | Getting useful decisions from design reviews. |
+| [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] | Controlling the impact of changes without preventing experimentation. |
+| [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] | Specifying observable behavior and collaborating on verification. |
+| [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]] | Moving from accepted design to maintainable shipped behavior. |
+| [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Design Production Practicum]] | Planning a playable feature, handling dependencies and reviewing a scope change. |
+
+## Use the existing workbooks
+
+Start with the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|Context Dump]] when ideas are still loose. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] helps you find the risky assumptions before committing to production. Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] when the build isn't producing the intended experience. The [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] helps you learn from what happened. You can revisit any of them when the project changes.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] connects shared design rules, reusable components and communication across the game. [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] helps you make better decisions about the experience. The production chapters connect this work to responsibilities, dependencies and commitments.
+
+## Further reading
+
+- Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021).
+- Clinton Keith, *Agile Game Development: Build, Play, Repeat* (second edition, 2020).
+- Mark Cerny and Michael John, *Myth vs. Method*, Game Developer (June 2002).
+- Greg Donovan, *The Vertical Slice Challenge*, Game Developers Conference (2015).
+- Blazej Zywiczynski, *Fear of Scope: The #1 Reason We Make Ludicrous Production Decisions*, Game Developers Conference (2022).

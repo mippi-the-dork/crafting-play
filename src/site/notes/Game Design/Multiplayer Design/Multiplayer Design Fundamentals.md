@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working introduction to multiplayer design as a set of interactions between participants.
 
-In a single-player platformer, pausing freezes the game. Add three online players. Who gets to pause? Can one player stop the other three from moving? What happens to someone who needs to step away?
+In a single-player platformer, pausing freezes the game. Add three online players. Who gets to pause? Can one player stop the other three from moving? What happens to someone who needs to step away? [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu design]] also needs to reflect whether the game can actually pause while a menu is open.
 
 Even a familiar feature becomes a different design problem when more than one person participates.
 
@@ -54,3 +54,5 @@ Take a solo prototype. Add a second participant and identify three rules whose m
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
 - Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
+
+The coordination between network engineering, design and QA is part of [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]].

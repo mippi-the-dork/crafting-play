@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to making combat information usable under pressure.
 
-The enemy raises its arm before attacking. If that same animation sometimes means a fast strike, sometimes a grab and sometimes nothing, the player can't use it to choose a response unless the ambiguity is part of a learnable pattern.
+The enemy raises its arm before attacking. If that same animation sometimes means a fast strike, sometimes a grab and sometimes nothing, the player can't use it to choose a response unless the ambiguity is part of a learnable pattern. [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual hierarchy]] considers whether vital cues remain readable alongside other signals.
 
 A telegraph is information that lets a player anticipate an upcoming action. It can be an animation, sound, pose, movement, environmental cue or other signal.
 

@@ -1,0 +1,40 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/managing-design-changes/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on controlling the impact of changes without preventing experimentation.
+
+We want to make the scanner work through walls. That's a small sentence with a potentially large production footprint.
+
+The change might invalidate level gating, reveal quest secrets early, increase the number of highlighted objects and introduce a new performance problem. It isn't just a change to the scanner.
+
+## Trace the impact
+
+Start with the reason for the request, not the requested implementation. If players can't find nearby scan targets, a stronger directional cue might solve the problem without letting them scan through walls.
+
+For a proposed change, record:
+
+- Current behavior and proposed behavior.
+- Player problem, evidence and intended result.
+- Affected rules, content, interfaces and saved state.
+- Alternatives, including keeping the current behavior.
+- Owners who need to assess the impact.
+- Decision, acceptance criteria and rollback or recovery plan.
+
+Make this proportional to the change. Moving a decoration may need no formal review. Altering a shared damage formula used by every enemy needs a much broader one.
+
+## Distinguish a defect from a new requirement
+
+If the approved rule says the scanner stops at solid walls but the build reveals things through them, that's a defect against the current rule. If design requests that it should now penetrate walls, that's a change in the rule. Labeling the latter a bug doesn't make it cheaper or give it priority over other work.
+
+A defect can still expose a bad requirement. Change the spec openly if the team agrees the original behavior was wrong.
+
+## Update the whole contract
+
+Once an approved change is ready to enter the build, update the spec and tuning reference. Track content changes, UX cues, test cases and any applicable data migrations. Coordinate timing if the feature isn't safe to change until other work is ready.
+
+Use versioned builds and communicate where the change can be tested. Work with engineering on isolating experiments, feature flags or safe migration if needed. A flag isn't free: it may create multiple configurations that need support.
+
+If the change is rejected, capture why and what evidence might justify reopening it. See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|dependencies and risk]] and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|iterative production]].
+
+For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].

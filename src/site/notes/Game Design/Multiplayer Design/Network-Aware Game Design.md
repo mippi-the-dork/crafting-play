@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working introduction to network constraints from a game designer's perspective. Implementation belongs to the engineering team.
 
-On your screen, you reached cover. On your opponent's screen, their shot landed before you got there. Both representations make sense locally, but the game still needs one valid result.
+On your screen, you reached cover. On your opponent's screen, their shot landed before you got there. Both representations make sense locally, but the game still needs one valid result. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|required feedback states]] help communicate requests that are pending, confirmed or rejected.
 
 A networked game can't assume all machines see the same state at the same instant.
 
@@ -42,3 +42,5 @@ See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game Sta
 ## Further reading
 
 - Epic Games, *Networking Overview for Unreal Engine* and *Networking and Multiplayer in Unreal Engine*, versioned product documentation. Useful for seeing how one engine approaches these concepts.
+
+Network assumptions that are not yet verified belong in [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]]. The designer specifies player-facing behavior while engineering evaluates the technical approach.

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working chapter on exposing generation controls that are understandable, useful and testable.
 
-A designer wants more opportunities to scout before combat. The generator has a dozen weights, three noise settings and a density value. Changing any of them affects the rooms, but none clearly addresses the requested change.
+A designer wants more opportunities to scout before combat. The generator has a dozen weights, three noise settings and a density value. Changing any of them affects the rooms, but none clearly addresses the requested change. [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information architecture]] helps organize controls according to the task rather than the underlying data.
 
 The controls don't match the design task.
 

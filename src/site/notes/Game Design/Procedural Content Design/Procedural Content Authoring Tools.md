@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working chapter on designing tools that help content designers generate, inspect and revise output.
 
-A designer clicks Generate and gets a useful room layout. They move one doorway by hand. The next time they regenerate the neighboring area, the tool deletes the doorway and restores the old layout.
+A designer clicks Generate and gets a useful room layout. They move one doorway by hand. The next time they regenerate the neighboring area, the tool deletes the doorway and restores the old layout. [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production\|UX documentation]] covers the task flows and interaction contracts that make tool behavior predictable.
 
 The tool may work as an algorithm. It doesn't work as an authoring workflow.
 
@@ -37,3 +37,5 @@ Use [[Game Design/Procedural Content Design/Parameterization and Designer-Facing
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+
+The [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|feature ownership]] chapter helps separate decisions about authoring behavior from implementation and technical architecture.

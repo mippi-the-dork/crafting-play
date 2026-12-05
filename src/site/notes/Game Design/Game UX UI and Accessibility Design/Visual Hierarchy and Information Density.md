@@ -1,0 +1,34 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/visual-hierarchy-and-information-density/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on organizing visual attention and presenting dense information during play.
+
+A crafting screen has a price, a description, five stats, a preview, a list of required materials and a button. All of them use the same size, color and weight. The player has to read nearly everything to find the one missing ingredient.
+
+Visual hierarchy describes how the presentation directs attention toward more important information and groups related content. Size, contrast, placement, spacing, labels and motion can all contribute.
+
+## Decide what the player needs first
+
+| Context | Primary decision | Information that supports it |
+|---|---|---|
+| Combat | Respond to an immediate threat. | Threat cue, available response and relevant resources. |
+| Loadout comparison | Choose between equipment. | Meaningful differences, compatibility and costs. |
+| Quest journal | Decide where to go next. | Current objective, progress and location where appropriate. |
+| Settings | Understand and change a preference. | Current value, available choices and expected effect. |
+
+A detailed description doesn't need the same prominence as a missing requirement. But hiding important trade-offs in a collapsed panel can make a decision misleading. Show the information needed to make an informed choice and let players inspect more detail.
+
+Information density refers to how much content occupies a space or competes for attention. Dense interfaces can be useful when comparing many options. A strategy game may need several values visible at once, while a fast action sequence might need only a few immediately readable cues.
+
+## Preserve readable interaction targets
+
+A compact layout shouldn't make the controls harder to select or text harder to read. Test with larger text, different display sizes, localization and navigation by controller or keyboard. Use consistent spacing and meaningful boundaries so several related controls are recognizable as a group.
+
+Color can reinforce meaning, but don't make it the only distinction between selected, available and blocked actions. A text label, border, symbol or other appropriate cue can communicate the same distinction.
+
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]], [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] and [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]].
+
+## Further reading
+
+- Microsoft, *Xbox Accessibility Guidelines*, 101 (Text display), 102 (Contrast) and 103 (Additional channels for visual and audio cues).

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working chapter on optional guidance that helps players recover without unnecessarily solving the puzzle for them.
 
-Someone's been looking at the right door for several minutes. They know it needs power, but they haven't realized that two sockets share the same circuit. A message telling them to "find a power source" isn't useful. They already know that.
+Someone's been looking at the right door for several minutes. They know it needs power, but they haven't realized that two sockets share the same circuit. A message telling them to "find a power source" isn't useful. They already know that. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] helps identify whether a player needs a reasoning hint or a more readable presentation of information they already have.
 
 The hint needs to address the missing piece of understanding.
 

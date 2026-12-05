@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working guide to communicating goals without removing the player's problem to solve.
 
-"Investigate the station" might sound atmospheric, but if the player doesn't know what they're trying to discover, they'll spend their time guessing what the designer wants. [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Clue design]] examines the difference between communicating an objective and revealing its solution. When an objective is generated, [[Game Design/Procedural Content Design/Procedural Mission Design\|procedural mission design]] helps keep the presentation consistent with the actual target and world state.
+"Investigate the station" might sound atmospheric, but if the player doesn't know what they're trying to discover, they'll spend their time guessing what the designer wants. [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Clue design]] examines the difference between communicating an objective and revealing its solution. When an objective is generated, [[Game Design/Procedural Content Design/Procedural Mission Design\|procedural mission design]] helps keep the presentation consistent with the actual target and world state. See [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|information architecture]] and [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD design]] for deciding where objective information belongs.
 
 An objective tells the player what they're trying to achieve. It doesn't always need to tell them exactly how to achieve it.
 

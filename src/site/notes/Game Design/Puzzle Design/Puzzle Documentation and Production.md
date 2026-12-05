@@ -36,3 +36,5 @@ Work with engineering on state ownership, save data, reset behavior and reusable
 Don't wait until final presentation to test whether the puzzle works. Establish a baseline in paper or greybox form and record what changes as the space and assets evolve. Test the initial and completed states after saving, loading and leaving the room.
 
 Use [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
+
+The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] chapter explains how to make the puzzle reproducible and usable by other people after implementation.

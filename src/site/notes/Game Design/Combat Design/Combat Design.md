@@ -4,7 +4,7 @@
 
 > **Status: In Development.** This is a study path for designing playable combat systems and encounters. Specialist work on competitive fighting games, tactical combat, multiplayer networking and large-scale simulations will be expanded separately.
 
-An enemy swings at the player. The player dodges, recognizes an opening and lands a hit. For a few seconds, the rules, animation, sound, camera, level geometry and enemy behavior all have to agree on what's happening. If one of them doesn't, a perfectly reasonable damage value won't save the experience. When other people control the opposition or fight alongside the player, [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design]] adds another set of decisions to consider.
+An enemy swings at the player. The player dodges, recognizes an opening and lands a hit. For a few seconds, the rules, animation, sound, camera, level geometry and enemy behavior all have to agree on what's happening. If one of them doesn't, a perfectly reasonable damage value won't save the experience. When other people control the opposition or fight alongside the player, [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design]] adds another set of decisions to consider. [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD design]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback]] examine the information players need while performing those actions.
 
 Combat design is the work of establishing those interactions, the decisions they create and the circumstances in which players use them. It includes the tools the player uses, the threats they face, what they know and how the game responds.
 
@@ -45,3 +45,5 @@ Combat isn't mandatory for games. These chapters deal with fictional game mechan
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
+
+Combat features usually depend on several disciplines. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership and decision making]] helps clarify who is responsible for each decision.

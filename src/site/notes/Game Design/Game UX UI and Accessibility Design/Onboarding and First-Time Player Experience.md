@@ -1,0 +1,36 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/onboarding-and-first-time-player-experience/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on the first-time player experience and teaching a game through play.
+
+A new player starts the game and receives six messages about upgrades, currencies, movement, crafting and missions before they've done anything useful. None of the messages are wrong. The player simply doesn't have a reason to care about most of them yet.
+
+Onboarding is the process of helping someone become capable of participating in the game. It includes the first visit, the first decisions and the introduction of unfamiliar systems later on.
+
+## Teach at the point of need
+
+Start with the action the player needs soon. Give them a situation where they can try it, see the result and use it again. A message explaining a dash may be useful immediately before a gap that can be crossed with a dash. A message about an upgrade system that won't matter for another hour is harder to retain.
+
+| Stage | Example |
+|---|---|
+| Establish a goal | Reach the far side of a room. |
+| Introduce a new action | Show the mapped dash input. |
+| Give safe practice | Cross a short gap with low failure cost. |
+| Test transfer | Offer a different route where dashing helps. |
+| Reintroduce when needed | Provide a reminder or reference after a long absence. |
+
+Don't assume that completing the tutorial means understanding the mechanic. A player might follow a prompt without knowing why it worked. Test whether they can make the same decision in a new situation without the prompt.
+
+## Support different starting points
+
+Experienced players may want to bypass a basic lesson. New players may need more time, another example or an explanation of conventions the team considers obvious. Design the tutorial so that a skip doesn't silently omit a requirement needed to progress. Make controls, help and accessibility settings available before they are needed.
+
+Test the complete first-time path, including startup, input choices, settings, profile creation where relevant, and the first meaningful gameplay decision. A player blocked in a menu never reaches the clever tutorial room you built.
+
+See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]], [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]].
+
+## Further reading
+
+- Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).
+- Celia Hodent, *The Gamer's Brain* (2017).

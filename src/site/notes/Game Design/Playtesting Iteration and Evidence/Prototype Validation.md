@@ -46,3 +46,5 @@ Choose one idea from a design brief. List its highest-risk assumptions. Pick the
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
+
+Match the prototype to the decision being made. [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and vertical slices]] distinguishes experience questions from production readiness questions.

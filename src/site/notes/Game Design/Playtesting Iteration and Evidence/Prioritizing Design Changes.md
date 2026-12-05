@@ -56,3 +56,5 @@ Take five findings from a playtest or use the table above. Assume the team has t
 
 - Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.
 - Steve Bromley, *How To Be A Games User Researcher* (2021).
+
+When changes compete for limited staff and time, combine your evidence with [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]].

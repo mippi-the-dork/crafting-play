@@ -1,0 +1,87 @@
+---
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper interaction-flow exercise. The finite state model and test cases have been checked. Human usability testing and actual device integration have not been performed.
+
+## Equipment Bench
+
+A player is preparing for an expedition and wants to equip a tool. Three tools appear in a list. Two are available and one is locked. The exercise is to make it possible to inspect every tool, change equipment deliberately, cancel without losing the previous choice and leave the menu.
+
+You can prototype this with paper cards. One person acts as the player, the other operates the interface according to the rules below.
+
+| Tool | ID | Availability |
+|---|---|---|
+| Scanner | A | Available, equipped initially |
+| Grapple | B | Available |
+| Thermal lens | C | Locked, requires a training certificate |
+
+The certificate can't be obtained during this exercise. The locked tool stays visible and inspectable. Use a text label such as Locked, not color alone.
+
+### Interaction states
+
+The model has four screens: List, Detail, Confirm and Closed. The starting screen is List, with A focused and equipped.
+
+Track the focused item in List, the inspected item in Detail and Confirm, and the equipped item throughout. Confirm also tracks which of its two choices has focus. The list remembers the inspected item when returning. Closed retains only the equipped item and ends the exercise.
+
+The four abstract input events are Next, Previous, Activate and Back. Map them to any appropriate input method without changing their meanings. Repeated events are separate requests. This model doesn't simulate input timing, device detection or simultaneous events.
+
+| Screen | Next / Previous | Activate | Back |
+|---|---|---|---|
+| List | Move through A, B, C. Stop at the ends. | Open Detail for the focused item. | Close the bench. |
+| Detail | No change. | If locked, show why. If already equipped, show that state. Otherwise open Confirm. | Return to List with inspected item focused. |
+| Confirm | Next focuses Apply, Previous focuses Cancel. No wrapping. | Cancel returns to Detail. Apply equips the inspected item and returns to List with it focused. | Cancel and return to Detail. |
+| Closed | No change. | No change. | No change. |
+
+When Confirm opens, focus starts on Cancel. The dialog identifies the inspected tool and the currently equipped tool. While Confirm is open, navigation affects only its choices and not the item list. There is no equipment change until Apply is activated.
+
+For this exercise we deliberately use a confirmation even though equipment is reversible. In a real game, the added interaction cost might not be justified. Compare with immediate equipment changes and an undo option when evaluating that decision.
+
+## Test the flow
+
+| Goal | Input sequence from initial state | Expected result |
+|---|---|---|
+| Equip B | Next, Activate, Activate, Next, Activate | List, B focused, B equipped |
+| Cancel B with Back | Next, Activate, Activate, Back | Detail of B, A equipped |
+| Cancel B with Activate | Next, Activate, Activate, Activate | Detail of B, A equipped |
+| Inspect C and attempt equip | Next, Next, Activate, Activate | Detail of C, A equipped, locked reason shown |
+| Return from C | Next, Next, Activate, Back | List, C focused, A equipped |
+| Check an equipped tool | Activate, Activate | Detail of A, A equipped, already-equipped message |
+| Test list end | Previous, Previous | List, A focused, A equipped |
+| Leave after equipping | Next, Activate, Activate, Next, Activate, Back | Closed, B equipped |
+
+When Next is requested at C or Previous at A, focus stays on that item. When Next or Previous is requested on Detail, there is no change. None of those boundary actions changes equipment.
+
+## Verify the state model
+
+Enumerate all reachable states by starting with the initial state and applying each of the four events. Continue until no new state is found. Count state configurations separately from events that produce no change.
+
+| Screen | Reachable states |
+|---|---:|
+| List | 6 |
+| Detail | 6 |
+| Confirm | 4 |
+| Closed | 2 |
+| Total | 18 |
+
+There are 72 state and event pairs, including rejected or no-change events and events at Closed. The four Confirm states cover both valid equipment changes (A to B and B to A) with either Cancel or Apply focused.
+
+Verify these invariants:
+
+- C cannot become equipped.
+- Only Activate on Apply in Confirm changes equipment.
+- Cancelling preserves the old equipment and inspected item.
+- Confirm navigation doesn't change the inspected item.
+- Closing retains the equipped item and no further event changes it.
+
+Every reachable state and event pair has been checked against the specified rules.
+
+## Compare a variant
+
+Set initial Confirm focus to Apply instead of Cancel. The sequence Next, Activate, Activate, Activate now equips B instead of cancelling. Both versions still support an intentional equip and an intentional cancellation. The change affects the cost of accepting and the risk of repeated activation. Test which default supports the intended action with real players rather than assuming one is universally better.
+
+Next, add a pointer or touch alternative. Define direct item selection and explicit Apply and Cancel actions, but keep the equipment and modal rules unchanged. Those additional events aren't included in the 72-pair baseline.
+
+Ask a player to equip B, inspect C and return to the previous equipment. Observe whether they understand what is equipped, what is inspected, why C is locked and where focus goes. Try again with a different navigation method or an accessible representation that exposes the same labels and states. A paper test can expose design problems, but can't establish actual screen reader compatibility or controller behavior.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]], [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to plan the next iteration.
