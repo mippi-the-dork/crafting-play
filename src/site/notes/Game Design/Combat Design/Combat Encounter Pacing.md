@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to changes in intensity during and between fights.
 
-A combat encounter can have a high damage rate but little tension if the player has already found a safe routine. A single uncertain opening may create more tension than ten enemies performing the same attack.
+A combat encounter can have a high damage rate but little tension if the player has already found a safe routine. A single uncertain opening may create more tension than ten enemies performing the same attack. When encounter selection varies, [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|procedural pacing]] considers both the total threat estimate and the order of encounters.
 
 Combat pacing is how threats, action opportunities, information and recovery change over time. It operates during a fight, across a level and over a longer gameplay session.
 

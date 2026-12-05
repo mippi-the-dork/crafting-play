@@ -1,0 +1,45 @@
+---
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-difficulty-and-sequencing/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on difficulty, knowledge dependencies and ordering puzzles.
+
+Two puzzles take the same number of moves to solve. One has two obvious choices at every step. The other has six objects that can each be manipulated in different ways. The shortest path length is the same, but the player has a very different problem to work out. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how variable sequences can preserve the intended demands.
+
+Difficulty isn't a single number.
+
+## Identify the source of challenge
+
+| Variable | What it changes |
+|---|---|
+| Number of relevant rules | What the player needs to understand and combine. |
+| Branching factor | How many legal choices are available at a state. |
+| Depth | How far ahead the player may need to plan. |
+| Information availability | How easily the player can discover and interpret evidence. |
+| Execution precision | How accurately or quickly the player must perform an action. |
+| Error cost | How much work is lost after a wrong choice. |
+
+Increasing one of these may change the nature of the puzzle rather than just make it harder. An extra object that serves no purpose can increase visual scanning without increasing meaningful reasoning.
+
+## Order by knowledge dependencies
+
+Suppose puzzle A introduces switches, B introduces movable weights and C requires a weight on a switch. If C is mandatory, make both concepts available first. That doesn't mean A must always precede B. Design a dependency diagram to separate required knowledge from preferred order.
+
+A branch can allow the player to work on another puzzle when stuck, but it can also allow them to reach a challenge before learning its rule. Decide whether the later puzzle is self-contained or depends on an earlier lesson, then support the route structure accordingly.
+
+| Puzzle | Required knowledge | Intended new idea |
+|---|---|---|
+| A | Basic interaction | Switch changes a gate. |
+| B | Moving objects | Weight holds down a plate. |
+| C | A and B | Persistent activation can replace a second participant. |
+| D | C | One activation must end before another begins. |
+
+The GameFlow model from Penelope Sweetser and Peta Wyeth (2005) distinguishes challenge, skill, control, goals and feedback as factors to examine. Its initial evaluation used two real-time strategy games, so treat it as a lens for discussing these puzzle problems, not a validated puzzle difficulty formula.
+
+Don't rank puzzles by how quickly you solve them. You already know the answer. Test first-time players, note which knowledge is missing and record whether they can make progress without a hint. Inspect difficulty separately from frustration caused by unclear feedback.
+
+See [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]], [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
+
+## Further reading
+
+- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).

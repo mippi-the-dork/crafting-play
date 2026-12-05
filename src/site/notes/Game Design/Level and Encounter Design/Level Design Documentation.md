@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working reference for communicating level design intent and production requirements.
 
-A level document should help a team make a playable space. It isn't a novel describing a perfect walkthrough. The player can arrive from another direction, skip a fight or spend ten minutes looking for a route. Document the conditions that matter rather than pretending you can predict every action.
+A level document should help a team make a playable space. It isn't a novel describing a perfect walkthrough. The player can arrive from another direction, skip a fight or spend ten minutes looking for a route. Document the conditions that matter rather than pretending you can predict every action. For a room that depends on a sequence of state changes, see [[Game Design/Puzzle Design/Puzzle Documentation and Production\|puzzle documentation]]. When authoring reusable modules, [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]] covers how to preserve manual edits and document dependencies.
 
 ## Start with the brief
 

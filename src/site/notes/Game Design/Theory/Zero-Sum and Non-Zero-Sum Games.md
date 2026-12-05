@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page introduces the formal distinction between zero-sum and non-zero-sum payoff models and applies it to game design.
 
-Two players fight for the last health pickup. One gets it and the other doesn't. Is that a zero-sum game? Maybe. It depends on what we're measuring, and which players and outcomes are part of the model.
+Two players fight for the last health pickup. One gets it and the other doesn't. Is that a zero-sum game? Maybe. It depends on what we're measuring, and which players and outcomes are part of the model. The payoff example in [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] shows why competing over an objective need not make every payoff zero-sum.
 
 Game theory studies decisions where the outcome depends on more than one decision-maker. A payoff is a number representing how much a player values an outcome under the assumptions of the model. Payoffs aren't necessarily the same as score, currency, damage or real-world enjoyment.
 

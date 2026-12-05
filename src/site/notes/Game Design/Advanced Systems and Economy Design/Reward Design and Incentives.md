@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on rewarding player behavior without reducing motivation to a payout.
 
-If a game pays twice as much for repeating the first mission as it does for trying the second, don't be surprised when players keep repeating the first. They may even tell you they dislike it. The reward system has made that behavior attractive.
+If a game pays twice as much for repeating the first mission as it does for trying the second, don't be surprised when players keep repeating the first. They may even tell you they dislike it. The reward system has made that behavior attractive. [[Game Design/Procedural Content Design/Procedural Mission Design\|Procedural mission design]] covers how generated objectives and rewards remain consistent with the world state.
 
 A reward is something the player receives or experiences after an action or event. An incentive is something that makes a behavior more attractive in anticipation of its consequences. The same reward can be an incentive before the action and feedback afterward.
 

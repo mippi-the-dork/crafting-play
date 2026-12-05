@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on designing combat situations from several interacting enemy roles.
 
-Two enemies that are perfectly readable on their own can become difficult to read when both attack at once. A third enemy might create a great priority decision, or it might make every intended response impossible.
+Two enemies that are perfectly readable on their own can become difficult to read when both attack at once. A third enemy might create a great priority decision, or it might make every intended response impossible. For a cooperative encounter, test these relationships alongside [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition]]. [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural encounters]] covers rules for selecting groups that work with the surrounding space.
 
 Enemy composition is the selection, placement and coordination of threats in an encounter. It's about the relationship between enemies and the player, not simply a budget of enemy difficulty values.
 

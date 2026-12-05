@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working reference for explicit quest states and dependencies.
 
-A player repairs a generator before accepting the repair quest. When they speak to the quest giver, the game tells them to repair it again. The dialogue isn't necessarily wrong. The quest logic may be reading a task flag instead of the generator's actual state.
+A player repairs a generator before accepting the repair quest. When they speak to the quest giver, the game tells them to repair it again. The dialogue isn't necessarily wrong. The quest logic may be reading a task flag instead of the generator's actual state. When several players share a quest, [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives]] and [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] help define who receives credit. [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle recovery]] addresses similar persistence problems when an object or interaction is reset. [[Game Design/Procedural Content Design/Procedural Mission Design\|Procedural mission design]] examines how generated objectives can depend on the actual state of world entities.
 
 A quest state describes where the quest is in its progression. World facts describe things that may be relevant to that progression. Keep them separate when they can change independently.
 

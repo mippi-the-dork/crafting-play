@@ -1,0 +1,41 @@
+---
+{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path introduces procedural content design with an emphasis on designer control. More specialized work on generation algorithms, terrain, simulation, procedural narrative and large-scale production is planned.
+
+A designer builds five good combat rooms. A generator combines them into hundreds of levels. But if every level places the hardest room right after the tutorial and the rest area behind the exit, the generator isn't delivering the intended experience.
+
+The designer's work hasn't gone away. It has moved into the rules that govern how content is built, selected and arranged.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Procedural Content Design/Procedural Content Design Fundamentals\|Procedural Content Design Fundamentals]] | Decide what content needs to vary and why. |
+| [[Game Design/Procedural Content Design/Authored and Generated Content\|Authored and Generated Content]] | Choose the right balance of handcrafted and generated work. |
+| [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] | Translate experience goals into rules and authoring opportunities. |
+| [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]] | Make generated content repeatable and inspectable. |
+| [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|Rules Constraints and Content Grammars]] | Compose content with explicit requirements. |
+| [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]] | Give designers useful control over the output. |
+| [[Game Design/Procedural Content Design/Procedural Level and World Design\|Procedural Level and World Design]] | Connect playable spaces, routes and regions. |
+| [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural Encounter Design]] | Build encounters from compatible threats and spaces. |
+| [[Game Design/Procedural Content Design/Procedural Mission Design\|Procedural Mission Design]] | Generate objectives with valid dependencies and context. |
+| [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] | Protect deliberately crafted moments within variable content. |
+| [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural Pacing and Difficulty]] | Shape the sequence of demands rather than just their totals. |
+| [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] | Measure whether content changes the player's decisions. |
+| [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] | Check, repair or replace invalid candidates. |
+| [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] | Build a workflow for inspecting and editing outputs. |
+| [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] | Test content families, outliers and actual player behavior. |
+| [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] | Design and inspect an original finite mission generator. |
+
+## Begin with an experience
+
+Decide which part of play benefits from variety. A puzzle tutorial might need a stable example, while its practice rooms can vary the arrangement. An exploration game might generate routes but keep specific story locations fixed. Use [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems design]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]] and [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|quest design]] to define what the generated content needs to do.
+
+You don't have to generate everything. A small, dependable tool that saves the team from placing the same pieces repeatedly might be more useful than a runtime world generator.
+
+## Further reading
+
+- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games: A Textbook and an Overview of Current Research* (2016).
+- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

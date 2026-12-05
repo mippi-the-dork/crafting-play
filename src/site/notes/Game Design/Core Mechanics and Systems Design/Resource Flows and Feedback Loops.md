@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on resource behavior, with simplified numerical examples.
 
-Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] explores how resource constraints affect recoveries and the number of decisions a player can make before defeat.
+Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] explores how resource constraints affect recoveries and the number of decisions a player can make before defeat. When more than one person can spend the same pool, [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]] adds rules for ownership and ordering.
 
 Don't start by picking a number for the maximum stamina. Start by asking what decisions stamina is supposed to create.
 

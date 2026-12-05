@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/theory/brief-history-of-game-theory-in-game-design/","dg-note-properties":{}}
 ---
 
+> **Status: Under Review.** The historical notes and design examples are a starting point for study.
+
 Game theory didn't start as a way to make video games. It developed through problems in law, mathematics, economics and biology. Those problems give us useful tools for analyzing choices in games today.
 
 This timeline follows two threads: the history of mathematical [[Game Design/Theory/Game Theory\|Game Theory]] and examples of strategic interaction in video games. A game can illustrate a theory without its developers having deliberately used that theory.
-
-> **Status: Under Review.** The historical notes and design examples are a starting point for study.
 
 ## The Convergence of Game Theory and Video Game Design
 

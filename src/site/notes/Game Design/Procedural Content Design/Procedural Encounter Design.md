@@ -1,0 +1,38 @@
+---
+{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-encounter-design/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on generating encounter compositions that fit the space and the player's available options.
+
+A generator places three ranged enemies in a narrow corridor because their total threat rating fits the budget. The player has nowhere to take cover and can't approach without being attacked from all three directions. The same enemies might have worked in a larger room with multiple entrances.
+
+The encounter's cost isn't just the sum of its enemy values.
+
+## Start with an encounter contract
+
+| Requirement | Example |
+|---|---|
+| Space compatibility | The encounter provides a route to close distance or break line of sight. |
+| Player capability | Required counters are available to the player. |
+| Enemy combination | Threats can overlap without obscuring every response. |
+| Objective | Combat supports the task, not just defeating every enemy. |
+| Pacing | The player has a readable entry and a viable recovery opportunity. |
+| Exit and failure | The encounter can end, reset or transition consistently. |
+
+Assign roles to encounter components rather than relying only on names or damage numbers. A threat that forces movement can combine well with one that controls space, but placing too many of both may eliminate every useful route.
+
+Use a budget to limit the generator's choices. Treat it as an estimate that needs tuning. Two enemies with a cost of three each don't necessarily create the same challenge as one enemy with a cost of six.
+
+## Check the context
+
+A patrol placed near an alarm panel can turn a simple stealth route into a high-pressure situation. If a guard can see the objective from the start and the player has no opportunity to inspect the area, the encounter may be valid on paper but hard to understand.
+
+Sample the encounter in different layouts. Observe how players approach, which threats they notice and which counterplay is available. Use authored encounter templates for combinations that need precise timing. Let generation select when and where those templates fit.
+
+When testing multiplayer, consider team roles, spawn points and simultaneous objectives. A valid solo route may not provide enough positions for four players to contribute.
+
+See [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter Design and Composition]], [[Game Design/Combat Design/Enemy Group Composition\|Enemy Group Composition]], [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]], [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]].
+
+## Further reading
+
+- James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015).

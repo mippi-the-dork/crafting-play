@@ -1,0 +1,38 @@
+---
+{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-mission-design/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on generating missions with coherent objectives, dependencies and consequences.
+
+A mission generator chooses an agent, a target, a location and a reward. It asks the player to retrieve an item from someone who already gave it away in an earlier quest.
+
+The text may read well. The mission doesn't make sense in the world.
+
+## Separate mission logic from presentation
+
+A mission template describes an activity and its requirements. A generated instance fills that template with actual world entities, locations and values. The instance needs a valid start state, legal objectives and a result that the game can resolve.
+
+| Step | Example |
+|---|---|
+| Select purpose | Rescue a captive, recover an item or travel to a site. |
+| Resolve roles | Identify a valid quest giver, target and affected characters. |
+| Check prerequisites | Confirm the target exists and the player can reach it. |
+| Build dependencies | Access leads to rescue, then extraction. |
+| Bind presentation | Provide objective text, markers and dialogue consistent with the instance. |
+| Resolve outcome | Update the world and grant or withhold the appropriate reward. |
+
+Joris Dormans and Sander Bakkes distinguish mission structure from physical space in their research on generation for action-adventure games. That distinction is useful in practice. Decide what must happen before deciding exactly where it happens, then verify that the space can support the activity.
+
+## Handle a changing world
+
+A target may leave its location after the mission is accepted. A route might be closed by another event. A teammate might complete an objective before the player arrives.
+
+Specify which information is bound at acceptance and which is evaluated later. A mission can adapt when an entity becomes unavailable, but the replacement must fit the stated objective. Changing the target without communicating it may make the player think the game lost their progress.
+
+Check for missing entities, contradictory conditions, impossible timed objectives, duplicate rewards and missions whose dependencies become circular. A fixed fallback is useful only if it can work in the relevant world state.
+
+See [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest and Mission Design]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]], [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]] and [[Game Design/Multiplayer Design/Multiplayer Progression\|Multiplayer Progression]].
+
+## Further reading
+
+- Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).

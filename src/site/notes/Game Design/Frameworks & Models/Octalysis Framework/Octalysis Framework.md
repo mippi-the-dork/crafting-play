@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains Yu-kai Chou's published gamification framework, with Crafting Play applications to game design. The audit prompts are design tools, not psychological measurements.
 
-Octalysis is a gamification framework developed by Yu-kai Chou. It looks at eight proposed reasons people engage with an activity, from the satisfaction of learning something to the desire to avoid losing something they value.
+Octalysis is a gamification framework developed by Yu-kai Chou. It looks at eight proposed reasons people engage with an activity, from the satisfaction of learning something to the desire to avoid losing something they value. For group incentives and their unwanted pressures, see [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|social systems]].
 
 The distinction Chou makes between function-focused and human-focused design is a useful starting point. A progression system can work exactly as specified and still give players no good reason to care about it. Before adding another reward track, look at what the player gets out of the activity itself. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] distinguishes what makes an activity worth doing from what makes its payout attractive.
 

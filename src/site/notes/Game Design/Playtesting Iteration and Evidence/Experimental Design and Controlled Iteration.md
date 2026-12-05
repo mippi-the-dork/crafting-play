@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on comparing design variants and learning from controlled changes.
 
-If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another.
+If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another. When participants affect one another, use [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to consider the group as part of the test conditions. For a small puzzle model where you can isolate one rule change, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]]. [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Procedural playtesting]] covers comparing changing generator settings across fixed and new inputs.
 
 Controlled iteration is about making comparisons that help explain the result. You don't need a large formal experiment for every prototype. You do need to know how much your comparison can tell you.
 

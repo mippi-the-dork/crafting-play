@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page covers repeated games in mathematical game theory, followed by applications to repeated play, learning and long-term strategy.
 
-If you expect to meet the same player tomorrow, a decision that earns you an advantage today may cost you tomorrow. That is a different design problem from simply playing the same level ten times.
+If you expect to meet the same player tomorrow, a decision that earns you an advantage today may cost you tomorrow. That is a different design problem from simply playing the same level ten times. [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social systems]] considers the relationships and obligations that can form around repeated play.
 
 Repeated-game theory studies a sequence of interactions in which a stage game is played again. A stage game is the set of players, strategies and payoffs for one interaction. Strategies in the repeated game can depend on what happened in earlier rounds. What players can observe, whether they recognize each other and whether they expect to meet again all matter.
 

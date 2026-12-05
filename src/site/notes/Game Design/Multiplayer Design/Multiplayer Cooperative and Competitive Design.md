@@ -1,0 +1,44 @@
+---
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-cooperative-and-competitive-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path introduces the design of multiplayer experiences. More specialized work on large online worlds, competitive formats, persistent communities and advanced network behavior is planned.
+
+Add a second player to a puzzle and you don't necessarily have a cooperative puzzle. You might have one person solving it while the other waits. Give two teams the same weapons and you don't necessarily have a fair competition. The map, information, spawn rules and objectives may favor one team.
+
+Multiplayer design starts with what people can do to and with one another. Their decisions become part of the game state. Someone else can help, compete, surprise, misunderstand or leave.
+
+## Find the problem you're working on
+
+| Chapter | What you'll practice |
+|---|---|
+| [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Multiplayer Design Fundamentals]] | Define participation, interaction, outcomes and scope. |
+| [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]] | Create reasons to cooperate and ways to contribute. |
+| [[Game Design/Multiplayer Design/Competitive Game Mechanics\|Competitive Game Mechanics]] | Design opposing objectives, decisions and fair opportunities. |
+| [[Game Design/Multiplayer Design/Asymmetric Gameplay\|Asymmetric Gameplay]] | Give players different actions, information or goals. |
+| [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]] | Develop useful responsibilities and interactions within a team. |
+| [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] | Handle shared costs, ownership and concurrent requests. |
+| [[Game Design/Multiplayer Design/Player Communication\|Player Communication]] | Support coordination and understandable information flow. |
+| [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchmaking and Skill Differences]] | Separate skill estimation, grouping and visible rank. |
+| [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] | Define fair rules, results and contested situations. |
+| [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social Systems and Player Behavior]] | Design invitations, groups, norms and social incentives. |
+| [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|Griefing Prevention and Player Safety]] | Reduce avoidable disruption and support affected players. |
+| [[Game Design/Multiplayer Design/Multiplayer Progression\|Multiplayer Progression]] | Manage long-term growth and differences in player access. |
+| [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] | Define joining, readiness, disconnects, recovery and results. |
+| [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] | Specify shared state, timing and behavior under network constraints. |
+| [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] | Test interactions, player groups and network conditions. |
+| [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Multiplayer Design Practicum]] | Build an original two-player coordination exercise. |
+
+## Start small
+
+Make a paper game with two players before you build an online service. Give each person a decision that changes the other person's options. See whether they talk, plan independently or wait for the other to decide everything.
+
+The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|core mechanics section]] covers the actions and state underlying that interaction. [[Game Design/Theory/Game Theory\|Game Theory]] provides models for studying strategic choices, with limits explained in the individual chapters. [[Game Design/Combat Design/Combat Design\|Combat design]] looks at action and threat relationships, while [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|economy design]] covers shared resources and incentives.
+
+Multiplayer isn't an engineering feature you add when the single-player game is finished. It changes what the rules mean. Work with engineering, online services, QA and player safety specialists early.
+
+## Further reading
+
+- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
+- Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
+- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).

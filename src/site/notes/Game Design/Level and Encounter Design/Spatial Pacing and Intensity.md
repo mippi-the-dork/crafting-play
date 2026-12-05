@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working chapter about how the intensity and rhythm of play change across spaces and time.
 
-Imagine a level where every room contains a fight. The first might be exciting. The sixth might be exhausting, or simply become routine. If the game never gives the player room to recover, the most demanding encounter has little contrast with everything around it.
+Imagine a level where every room contains a fight. The first might be exciting. The sixth might be exhausting, or simply become routine. If the game never gives the player room to recover, the most demanding encounter has little contrast with everything around it. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how to preserve the spacing and sequence of activities when the layout changes.
 
 Pacing is how activities and demands unfold over time. Spatial pacing is the part influenced by the arrangement of places, their connections, visibility, travel time and the events occurring within them.
 

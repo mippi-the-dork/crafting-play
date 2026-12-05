@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This glossary is a navigation aid for Crafting Play's genre notes. The labels are intentionally broad and will continue to be refined as the individual pages are expanded.
 
-Use this like a vocabulary map, not a scientific classification system. A game can appear under several headings because the entries describe different things: player actions, rules, camera perspective, match structure, theme, platform, purpose and presentation. Some names are established genre terms. Others are descriptive labels used here to make related approaches easier to find. A heading doesn't mean every game beneath it shares the same mandatory mechanics.
+Use this like a vocabulary map, not a scientific classification system. A game can appear under several headings because the entries describe different things: player actions, rules, camera perspective, match structure, theme, platform, purpose and presentation. Some names are established genre terms. Others are descriptive labels used here to make related approaches easier to find. A heading doesn't mean every game beneath it shares the same mandatory mechanics. [[Game Design/Procedural Content Design/Procedural Content Design\|Procedural content design]] is a method of authoring content, not a genre in itself.
 
 Start with [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] for how to analyze genre. The [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Genre Execution and Scoping Blueprint]] helps translate those observations into a production plan, while the [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Hybridization Collision Matrix]] helps compare systems that cross categories.
 

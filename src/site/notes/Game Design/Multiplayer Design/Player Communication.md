@@ -1,0 +1,35 @@
+---
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/player-communication/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on information, communication tools and coordination.
+
+A teammate shouts "over there" just as three enemies appear. You know there's danger, but you don't know which target to watch. The problem isn't that people failed to communicate. The game didn't give them a useful shared reference.
+
+Communication is a mechanic when it changes what players can decide and do.
+
+## Give players the right level of detail
+
+| Tool | Useful for | Limitation |
+|---|---|---|
+| Contextual ping | Target, location or immediate intent | Meaning can be ambiguous without context |
+| Quick message | A small set of common plans | Can't express every situation |
+| Text chat | Slower coordination and detail | Typing competes with other inputs |
+| Voice chat | Fast discussion and flexible planning | Not available or comfortable for everyone |
+| World and HUD feedback | Shared state, readiness and alerts | Too much competing feedback hides important changes |
+
+A ping on a closed gate might mean "open this," "wait here" or "enemy behind this." Let its meaning follow the context when that is reliable, and make it possible to choose an explicit message when it isn't. Show which player made the request and when it expires.
+
+Don't make communication unnecessarily demanding. If a player must repeatedly announce that their resource is empty, consider whether a readable team indicator would solve that problem. On the other hand, a hidden-information game may depend on players describing what they see. Decide which information to share based on the intended decision, not convenience alone.
+
+## Test without voice
+
+Run the same mission with voice disabled. Can players discover the objective, request help, identify a threat and confirm that everyone's ready? Test the specific actions, not whether the team wins. A group of experienced friends may win despite a weak communication system.
+
+Provide control over incoming messages, including mute and block where appropriate. Important cues should not rely only on color or sound. Work with UX, audio, accessibility and player safety specialists to establish readable defaults, input options and controls over unwanted contact.
+
+See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|the Clarity model]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] and [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|player safety]].
+
+## Further reading
+
+- Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).

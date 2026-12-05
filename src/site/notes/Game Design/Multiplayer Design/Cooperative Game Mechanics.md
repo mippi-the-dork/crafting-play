@@ -1,0 +1,48 @@
+---
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/cooperative-game-mechanics/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working guide to meaningful cooperation and shared success.
+
+One person carries a key while the other opens a distant gate. That requires two people, but whether it's interesting depends on the decisions both people get to make. If the gate player stands still for most of the level, we've created a dependency without much gameplay.
+
+Cooperation works when another person's presence opens possibilities, changes priorities or lets the group do something neither could accomplish in the same way alone.
+
+## Give each participant a reason to act
+
+| Pattern | Example | Common failure |
+|---|---|---|
+| Complementary actions | One player redirects a hazard while another crosses. | One role spends too long waiting. |
+| Shared planning | Two players allocate limited equipment before an expedition. | The better-informed player makes every choice. |
+| Mutual assistance | One player creates an opening for an ally. | Helping is always less rewarding than acting alone. |
+| Flexible contribution | Players choose different useful tasks toward a shared goal. | One task produces nearly all the progress. |
+| Recovery | Teammates can help a player return to the activity. | An unlucky player becomes a permanent spectator. |
+
+The player who helps should still have something interesting to do. Rewarding assistance can recognize a contribution, but it won't automatically make the action enjoyable.
+
+## Dependency versus obligation
+
+A dependency is a rule that one action or outcome relies on another. A hard dependency cannot be bypassed under the relevant rules. A soft dependency makes the task easier, faster or safer with help, while leaving another route.
+
+Hard dependencies can create strong coordination moments. They can also bring play to a halt when someone leaves, doesn't understand the task or wants to explore. Decide which dependencies define the experience and which merely make participation inconvenient.
+
+[[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Relay Pair]] uses two complementary roles, a shared battery and a four-round limit. The operator can enable a delivery by charging the battery while the courier commits a delivery request. Neither player's action is sufficient on its own.
+
+## Design against the quarterback problem
+
+Sometimes a highly experienced player starts telling everyone else exactly what to do. This is often called quarterbacking, especially in cooperative board games. Some groups enjoy that style of leadership. Others feel that their decisions have been taken away.
+
+Consider information distribution, simultaneous decisions, role-local responsibilities and ways to support experimentation. Don't hide information solely to prevent conversation. The players still need enough information to make their own choices.
+
+Watch the least active player during a playtest. What are they deciding? What are they learning? What would change if they stopped contributing?
+
+## When players differ in skill
+
+Avoid requiring the same execution skill from every role unless that's central to the experience. A stronger player can contribute in demanding situations without taking all the opportunities away from someone learning. Shared recovery and role flexibility can help.
+
+See [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team roles]], [[Game Design/Multiplayer Design/Player Communication\|communication]] and [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|skill differences]].
+
+## Further reading
+
+- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).

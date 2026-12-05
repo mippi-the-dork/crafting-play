@@ -1,0 +1,42 @@
+---
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design/","dg-note-properties":{}}
+---
+
+> **Status: In Development.** This study path covers the fundamentals of puzzle design and how to build, teach and test puzzles. More specialized work on procedural generation, word puzzles and genre-specific puzzle systems is planned.
+
+Put a locked door in a room and you've got an obstacle. Give the player information and tools that let them work out how to open it, and you might have a puzzle. The difference is what the player has to figure out. When the arrangement varies, [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation]] helps verify that the required problem remains solvable.
+
+Puzzles can carry a whole game or occupy a five-minute stretch of an adventure. Either way, the designer needs to understand the rules, what the player knows, and which decision makes the activity worth solving.
+
+## Find your starting point
+
+| Chapter | What you'll work on |
+|---|---|
+| [[Game Design/Puzzle Design/Puzzle Design Fundamentals\|Puzzle Design Fundamentals]] | Identify the actual problem the player is solving. |
+| [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Rules, Constraints and Solution Spaces]] | Specify the rules and verify solutions. |
+| [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Reasoning Discovery and Experimentation]] | Support inference and useful experimentation. |
+| [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] | Make evidence readable without exposing the answer. |
+| [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] | Introduce a rule and test whether players learned it. |
+| [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]] | Manage challenge and learning across puzzles. |
+| [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|Spatial and Environmental Puzzles]] | Build puzzles out of space and movement. |
+| [[Game Design/Puzzle Design/Logic and Deduction Puzzles\|Logic and Deduction Puzzles]] | Work with constraints, candidates and proof. |
+| [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|Systemic and Physics-Based Puzzles]] | Explore combinations of rules and emergent solutions. |
+| [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]] | Help a stuck player make their next decision. |
+| [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] | Distinguish clever solutions from broken rules. |
+| [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] | Keep experimentation and recovery practical. |
+| [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]] | Separate reasoning from unnecessary barriers. |
+| [[Game Design/Puzzle Design/Puzzle Documentation and Production\|Puzzle Documentation and Production]] | Communicate puzzle behavior and dependencies. |
+| [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]] | Observe what players understand and where they get stuck. |
+| [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] | Build and test an original paper puzzle. |
+
+If you're studying puzzle games as a genre, start with [[Game Design/Genre Dissection/Game Genres/Puzzle\|the Puzzle genre reference]]. This section is about making puzzles, regardless of the game they're in.
+
+## Build something small
+
+Draw a room with one movable object, one switch and one exit. Decide what makes the switch work and what happens if the player removes the object. Then draw a second version that asks the player to use the same rules in a different order. Don't worry about environment art yet. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] when the layout matters, and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] when the state changes are the tricky part.
+
+## Further reading
+
+- Scott Kim, *The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*, GDC (2003).
+- Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition (2014).
+- Jeremy Gibson Bond, *Introduction to Game Design, Prototyping, and Development*, second edition (2017).

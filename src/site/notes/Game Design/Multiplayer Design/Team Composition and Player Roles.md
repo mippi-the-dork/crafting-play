@@ -1,0 +1,37 @@
+---
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/team-composition-and-player-roles/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on responsibilities, composition and contribution in team games.
+
+A support character can heal everyone on the team. That doesn't mean the person playing support has interesting decisions. If the only sensible thing to do is follow the strongest teammate and press heal whenever it's available, the role is doing a job without giving its player much of a game.
+
+Start with the player's decisions, not the class name.
+
+## Responsibilities and coverage
+
+A role is a responsibility within an activity. A class is a package of mechanics a player can select. A player might switch roles during a match without changing class.
+
+| Responsibility | Example decisions | Failure to watch for |
+|---|---|---|
+| Control space | Hold a doorway, retreat, deny an approach | Standing still is always optimal |
+| Provide information | Scout safely, mark priority targets | Information has no effect on teammates' choices |
+| Deliver damage | Choose targets, manage exposure | Everyone else becomes a damage multiplier |
+| Sustain the team | Spend limited recovery tools, protect a teammate | The player spends the whole encounter reacting |
+| Complete objectives | Choose timing, carry supplies, secure a route | Objective work goes unrecognized |
+
+A composition is the combination of roles, abilities and players in a team. Avoid assuming there must be one of each role. In a game with flexible classes, two players might share the responsibilities above. In a game built around a fixed team structure, losing a required role can make the activity impossible.
+
+## Give each role something to read
+
+A shield specialist needs to know which teammate is exposed, how long the shield will hold and what the next threat looks like. A scout needs to know which information teammates already have. If these decisions rely on voice chat alone, the roles may be harder to play with strangers or without speech.
+
+Design feedback for contribution. Preventing an attack, revealing an enemy and setting up another player's move are all useful, even if none adds damage to the scoreboard. See [[Game Design/Multiplayer Design/Player Communication\|Player Communication]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]].
+
+Test at least two compositions that can actually complete the same objective. Then test what happens when the expected specialist leaves. A replacement tool or slower alternate strategy might preserve the session without making the specialist irrelevant.
+
+Use [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|character builds]] for the relationship between abilities and roles, and [[Game Design/Multiplayer Design/Asymmetric Gameplay\|Asymmetric Gameplay]] when roles have different information or controls.
+
+## Further reading
+
+- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

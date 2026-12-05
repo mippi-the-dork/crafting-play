@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
 
-A two-meter doorway isn't automatically a good doorway. A character may fit through it while the camera clips the wall. Two players may need to pass each other. An enemy may be taller than the character. Measure what has to work, not just what looks right.
+A two-meter doorway isn't automatically a good doorway. A character may fit through it while the camera clips the wall. Two players may need to pass each other. An enemy may be taller than the character. Measure what has to work, not just what looks right. [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|Spatial puzzles]] uses these measurements to test movement requirements and interaction relationships. Use [[Game Design/Procedural Content Design/Procedural Level and World Design\|procedural level design]] to examine why a connected room graph still needs geometry and traversal validation.
 
 Level design metrics are the dimensions and other measurable relationships that let gameplay work reliably in a space. Treat them as a shared design contract, not a universal standard.
 

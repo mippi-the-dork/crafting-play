@@ -6,7 +6,7 @@
 
 > **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
-Educational games are designed with a learning objective, rather than simply containing facts or depicting a believable world. Players can learn from entertainment games too, but an educational claim needs evidence beyond successful play.
+Educational games are designed with a learning objective, rather than simply containing facts or depicting a believable world. Players can learn from entertainment games too, but an educational claim needs evidence beyond successful play. [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching puzzle mechanics]] provides a small example of testing transfer to a new problem, rather than just repeating a demonstrated answer.
 
 Start with the skill or knowledge the learner should gain. Define what they should be able to do afterward and how play lets them practice it. A quiz attached to an otherwise unrelated game may reward recall without helping learners understand the underlying idea. Connect feedback to the reason an answer works. The [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] evaluates gameplay and educational content separately, then examines their relationship. Use it to identify gaps, alongside a direct test of learning.
 

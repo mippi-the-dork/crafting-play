@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A working reference for recording what happens in a playtest.
 
-A player walks into a room, stops for six seconds, checks the inventory and leaves. That's an observation. "They were bored" is an interpretation. They may have been planning, looking for a resource or waiting for the game to respond. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] offers concrete examples of which action and state events to observe.
+A player walks into a room, stops for six seconds, checks the inventory and leaves. That's an observation. "They were bored" is an interpretation. They may have been planning, looking for a resource or waiting for the game to respond. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] offers concrete examples of which action and state events to observe. In a group, [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] helps separate observations of individual actions from the shared outcome. [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle playtesting]] applies this distinction to the strategies and assumptions that players develop.
 
 Write down what happened before deciding why.
 

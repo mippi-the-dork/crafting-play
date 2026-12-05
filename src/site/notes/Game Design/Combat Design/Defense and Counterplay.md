@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to active defense, counterplay and the choices that threats create.
 
-If an enemy attack can be blocked, dodged or interrupted, the player has several possible responses. But if dodging is always safe, costs nothing and creates the same opening as blocking, the other options may have little practical value.
+If an enemy attack can be blocked, dodged or interrupted, the player has several possible responses. But if dodging is always safe, costs nothing and creates the same opening as blocking, the other options may have little practical value. For human opponents, see [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and [[Game Design/Multiplayer Design/Asymmetric Gameplay\|asymmetric gameplay]].
 
 Counterplay is the set of meaningful ways a player or opponent can respond to a threat or strategy. It can occur before an attack begins, while it is developing or after it resolves.
 

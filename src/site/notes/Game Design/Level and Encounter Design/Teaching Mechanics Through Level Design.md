@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Practical notes on teaching rules through playable situations.
 
-A tutorial can tell the player how to jump. A level can show them why jumping matters. The difference is that one provides information and the other gives the player an opportunity to use it. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] helps distinguish completing a prompted task from independently applying the rule.
+A tutorial can tell the player how to jump. A level can show them why jumping matters. The difference is that one provides information and the other gives the player an opportunity to use it. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] helps distinguish completing a prompted task from independently applying the rule. [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching puzzle mechanics]] looks at how to test whether players can transfer a learned rule to a different arrangement.
 
 If you introduce three mechanics in a room and the player fails, which one haven't they understood?
 

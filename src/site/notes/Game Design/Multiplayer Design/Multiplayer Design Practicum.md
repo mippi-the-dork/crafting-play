@@ -1,0 +1,96 @@
+---
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper exercise for two players. The rule model and example outcomes have been checked, but the exercise still needs tests with human participants.
+
+## Relay Pair
+
+Two players run a small cargo relay. One operates the station, the other carries cargo. They have four rounds to deliver at least two cargo units. Both players can discuss the plan, but each must lock their own action for the current round before either action is revealed. For a separate single-player exercise in reachability and route planning, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]].
+
+You need paper, six counters and two sets of action cards or slips.
+
+### Starting state
+
+| Variable | Initial value | Limits |
+|---|---:|---|
+| Battery | 1 | 0-3 |
+| Cargo | 0 | 0-2 |
+| Delivered | 0 | Nonnegative |
+| Calibrated | No | Yes or no |
+| Round | 1 | Four rounds total |
+
+Battery and cargo are shared. Delivered counts successful deliveries. Calibration remains active once completed.
+
+### Operator actions
+
+| Action | Condition | Effect |
+|---|---|---|
+| C (Charge) | Always | Add 2 battery, capped at 3 |
+| K (Calibrate) | Battery at least 1 and not already calibrated | Spend 1 battery, set Calibrated to Yes |
+| W (Wait) | Always | No change |
+
+### Courier actions
+
+| Action | Condition | Effect |
+|---|---|---|
+| G (Gather) | Always | Add 1 cargo, capped at 2 |
+| D (Deliver) | Calibrated and at least 1 battery and 1 cargo | Spend 1 battery and 1 cargo, add 1 delivered |
+| W (Wait) | Always | No change |
+
+Charge and Gather are accepted even if you're at the cap. They just provide no extra resources.
+
+### Resolve a round
+
+1. Discuss using the current shared state if you want.
+2. Each player locks exactly one action for their role. Don't change it after locking.
+3. Reveal both choices together.
+4. Check and resolve the Operator action first, then check and resolve the Courier action against the updated state.
+5. Reject an ineligible action without spending anything or changing its resources. The other action still resolves independently.
+6. Advance the round after both actions have been checked. After round 4, evaluate the goal and end the activity.
+
+The group wins if Delivered is at least 2 and Calibrated is Yes at the end of round 4. Otherwise it loses. There is no early win and no further action after the end. This paper version waits for both players to lock. It doesn't define a timeout policy. If you later implement it, repeated or late requests must not resolve a role twice or advance the round again.
+
+## Two successful plans
+
+| Round | Plan A Operator / Courier | Battery | Cargo | Delivered | Calibrated |
+|---:|---|---:|---:|---:|---|
+| 1 | K / G | 0 | 1 | 0 | Yes |
+| 2 | C / D | 1 | 0 | 1 | Yes |
+| 3 | W / G | 1 | 1 | 1 | Yes |
+| 4 | C / D | 2 | 0 | 2 | Yes |
+
+| Round | Plan B Operator / Courier | Battery | Cargo | Delivered | Calibrated |
+|---:|---|---:|---:|---:|---|
+| 1 | C / G | 3 | 1 | 0 | No |
+| 2 | K / D | 1 | 0 | 1 | Yes |
+| 3 | C / G | 3 | 1 | 1 | Yes |
+| 4 | W / D | 2 | 0 | 2 | Yes |
+
+Both reach the same terminal state using different requests. Plan B depends on calibration resolving before delivery in round 2. Plan A also works if the last Charge is replaced with Wait, but that ends with zero battery instead of two.
+
+## Check the rule space
+
+Each role has three requests, so there are nine possible pairs per round. Count unique states separately from histories (different sequences that lead to a state). The table includes the round number implicitly.
+
+| Rounds resolved | Unique reachable states | Histories with every request accepted | All request histories |
+|---:|---:|---:|---:|
+| 0 | 1 | 1 | 1 |
+| 1 | 6 | 6 | 9 |
+| 2 | 13 | 34 | 81 |
+| 3 | 21 | 195 | 729 |
+| 4 | 27 | 1130 | 6561 |
+
+Three terminal states meet the win condition. There are 26 winning histories with every request accepted and 54 winning histories when rejected requests are included. These counts aren't estimated win rates. Players won't necessarily select requests uniformly, and different histories can represent the same outcome.
+
+You can reproduce the counts by starting with one history at the initial state. For each state, try every request pair, resolve using the written order, and add the incoming history count to the resulting state. Maintain a separate count that excludes histories containing any rejected request. Repeat four times.
+
+## Change one rule
+
+Resolve the Courier first instead. Try Plans A and B again without changing the locked choices. Record which actions become invalid, then find a working strategy with the new order. Keep the same starting values and objective. This isolates the effect of ordering rather than changing several rules at once.
+
+Then run the original version with two people who haven't read the successful plans. Let them play twice. Which actions require discussion? Does one person give instructions to the other every turn? Do the role restrictions create decisions or just divide up a calculation?
+
+Record the actual shared state, locked choices, accepted or rejected actions and any confusion about the resolution order. If the exercise is too easily solved by one participant, try designing an information split as a separate variant. Don't report the state counts for the original game as counts for the variant.
+
+Use [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]], [[Game Design/Multiplayer Design/Asymmetric Gameplay\|Asymmetric Gameplay]], [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]], [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]].

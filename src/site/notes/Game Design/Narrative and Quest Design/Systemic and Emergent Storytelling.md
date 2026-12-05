@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working introduction to story produced through interaction.
 
-A guard follows a disturbance into a courtyard. The player slips through an unguarded doorway, but a second guard discovers the open door and changes patrol behavior. The resulting escape may be the story the player tells afterward, even though no writer authored that exact sequence.
+A guard follows a disturbance into a courtyard. The player slips through an unguarded doorway, but a second guard discovers the open door and changes patrol behavior. The resulting escape may be the story the player tells afterward, even though no writer authored that exact sequence. [[Game Design/Procedural Content Design/Procedural Content Design Fundamentals\|Procedural generation]] is related but distinct from the emergent stories that arise when people interact with a simulation.
 
 Systemic storytelling uses world rules and state to create or respond to events. Emergent storytelling describes the stories that arise as those events interact with player actions. The game provides conditions for a story rather than specifying every event in advance.
 

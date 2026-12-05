@@ -1,0 +1,37 @@
+---
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/spatial-and-environmental-puzzles/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on puzzles that use geometry, movement, objects and environmental state.
+
+A gate is visible from a balcony. The switch that operates it is on the floor below, and the player must somehow reach the balcony again before the gate closes. The same rule would be a completely different puzzle if the switch were right next to the gate.
+
+Space is part of the rule set.
+
+## Build the relationship before dressing the room
+
+A spatial puzzle can depend on reachability, line of sight, orientation, distance, elevation, occlusion or physical arrangement. Write down which relationship matters. If the puzzle depends on seeing two objects from one position, test that view before anyone builds final art.
+
+| Spatial relationship | Example | What to validate |
+|---|---|---|
+| Reachability | Carry a battery through a route that changes when powered. | All required routes are physically available. |
+| Orientation | Rotate a mirror to redirect a beam. | Alignment and acceptance thresholds are readable. |
+| Line of sight | Observe a pattern through a particular opening. | Camera and viewpoint make the intended view possible. |
+| Distance | Move a weight close enough to a sensor. | Activation range and movement controls are consistent. |
+| Timing and movement | Reach a door before a counterweight returns. | Travel time, response windows and recovery are tested. |
+
+Use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|spatial metrics]] and [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] to prototype these relationships. Don't make a timing puzzle until you know how long it takes the player to traverse the actual space.
+
+## Let the player inspect the problem
+
+If the player needs to understand a large arrangement, give them a useful observation position. They might see the exit above them, the bellows powering a lift and the path to a nearby control. That's information, not a solution.
+
+Test the space from each approach. Can a player see a required object from the route they actually took? Can they manipulate it without the camera obscuring the result? Does the player have to backtrack simply because the game hides the connection between two objects?
+
+A door and switch need not always be visible at the same time. Depending on the game, a stable indicator, audible change or recognizable circuit can communicate the relationship. Give the player an accessible way to confirm it.
+
+See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]], [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]].
+
+## Further reading
+
+- Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).

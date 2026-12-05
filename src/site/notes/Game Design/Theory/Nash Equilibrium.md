@@ -6,7 +6,7 @@
 
 ## **Understanding Nash Equilibrium**
 
-Imagine you're balancing a two-player game. Both players have settled on a strategy. You offer either player a chance to change their approach while the other player sticks to theirs. Neither can improve their result.
+Imagine you're balancing a two-player game. Both players have settled on a strategy. You offer either player a chance to change their approach while the other player sticks to theirs. Neither can improve their result. Try the small payoff example in [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] to compare equilibrium with other design goals.
 
 That's a Nash equilibrium.
 

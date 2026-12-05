@@ -4,7 +4,7 @@
 
 > **Status: Overview.** This section is a study map for the mathematical field of game theory and how game designers can use it. Some topics below are planned for future development.
 
-Imagine two players choosing whether to attack or defend. Each player's best choice depends on what the other does. Game theory gives us tools for describing those decisions, the outcomes and the incentives behind them.
+Imagine two players choosing whether to attack or defend. Each player's best choice depends on what the other does. Game theory gives us tools for describing those decisions, the outcomes and the incentives behind them. For the design work beyond formal models, see [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design]].
 
 It isn't a synonym for game design theory. Game theory models strategic interaction between decision-makers. Game design also includes level design, game feel, narrative, accessibility and many other problems that a payoff model alone cannot solve. If you're looking for general design frameworks rather than strategic models, start with [[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks & Models]]. For single-player decisions and ordinary system optimization without strategic interaction, see [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]].
 

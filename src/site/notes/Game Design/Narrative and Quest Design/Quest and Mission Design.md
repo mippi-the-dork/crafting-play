@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Practical notes on turning story situations into playable quests and missions.
 
-A quest isn't just a list of tasks with a reward at the end. It's a situation the player can act on. If you can replace every action with clicking Next and the situation doesn't change, you may have written a sequence of instructions instead of a quest. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] examines whether a quest payout supports its intended behavior or draws players away from the actual activity.
+A quest isn't just a list of tasks with a reward at the end. It's a situation the player can act on. If you can replace every action with clicking Next and the situation doesn't change, you may have written a sequence of instructions instead of a quest. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] examines whether a quest payout supports its intended behavior or draws players away from the actual activity. [[Game Design/Procedural Content Design/Procedural Mission Design\|Procedural mission design]] applies these requirements to templates and generated instances.
 
 A mission often refers to a bounded assignment with a specific goal. A quest often refers to an objective or sequence within a larger game. Studios use these terms differently. What matters is the player's activity and how the game recognizes progress.
 

@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to combining abilities, equipment and progression into different ways of playing.
 
-Two players pick the same character class. One uses movement and short-range attacks to get in and out quickly. The other sacrifices mobility to hold a position. If the game supports both approaches, their choices are more interesting than a competition over who found the highest damage number.
+Two players pick the same character class. One uses movement and short-range attacks to get in and out quickly. The other sacrifices mobility to hold a position. If the game supports both approaches, their choices are more interesting than a competition over who found the highest damage number. In a group, those builds may also carry different responsibilities, so test them through [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition and roles]].
 
 A build is a configuration of abilities, stats, equipment and other choices that shapes how the player interacts with the game. Specialization gives a build strengths and weaknesses that matter in different situations.
 

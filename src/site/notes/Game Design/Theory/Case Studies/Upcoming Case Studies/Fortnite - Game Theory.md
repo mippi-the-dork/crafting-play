@@ -6,7 +6,7 @@
 
 # Fortnite
 
-Fortnite Battle Royale asks players to survive a match while moving through an area constrained by a closing Storm. Loot, combat, movement, cover and player decisions affect whether they reach the end. Build-enabled and Zero Build modes can present different ways to respond to danger. Compare the fixed objective structure covered in the [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]].
+Fortnite Battle Royale asks players to survive a match while moving through an area constrained by a closing Storm. Loot, combat, movement, cover and player decisions affect whether they reach the end. Build-enabled and Zero Build modes can present different ways to respond to danger. Compare the fixed objective structure covered in the [[Game Design/Theory/Case Studies/Call of Duty - Game Theory\|Call of Duty case study]]. Use [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] to examine the choices created by that format.
 
 Epic's official Battle Royale description identifies survival through the Storm and competition to become the last remaining player or winning group. Specific player counts, item availability and timing rules vary. See [[Game Design/Genre Dissection/Game Genres/Action#Battle Royale\|Battle Royale]].
 

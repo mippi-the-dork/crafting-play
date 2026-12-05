@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page introduces mathematical game theory as a design tool. Start here if you haven't studied it before.
 
-A team has two ways to attack a capture point. The shortest route is easy to defend, and the longer route has better cover. Which should the attackers take? It depends on the defenders. And where should the defenders go? That depends on what the attackers do.
+A team has two ways to attack a capture point. The shortest route is easy to defend, and the longer route has better cover. Which should the attackers take? It depends on the defenders. And where should the defenders go? That depends on what the attackers do. See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] for how these choices fit into a playable match.
 
 Game theory gives us a way to model that interaction. It doesn't tell us how to design the level, how to make moving feel good, or how to ensure the players enjoy it. It helps us reason about the incentives and information that shape their decisions.
 

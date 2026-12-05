@@ -1,0 +1,113 @@
+---
+{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-design-practicum/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Original paper exercise for designing a small mission generator. Every candidate and selection policy has been checked. The activity has not yet been playtested with human participants.
+
+## Field Station
+
+A technician must reach an observation station, activate its beacon and extract. You want some variety in how the technician reaches the beacon and leaves. The beacon is an authored moment that always appears after the challenge and before extraction.
+
+The generator chooses one module for each of three slots. All modules connect to their neighboring slots in this abstract model. The challenge is selecting compatible activities, not building physical geometry.
+
+Draw this sequence on paper:
+
+Entry, Approach, Challenge, Beacon, Extraction, Exit.
+
+Entry, Beacon and Exit are fixed. Assign a pressure value of zero to those three. The beacon activation is always possible once the challenge is completed.
+
+### Author the modules
+
+| Approach | Code | Pressure | Grants |
+|---|---|---:|---|
+| Survey | S | 1 | Key |
+| Ravine | R | 2 | Nothing |
+| Cache | C | 0 | Supply kit |
+
+| Challenge | Code | Pressure | Requires |
+|---|---|---:|---|
+| Locked gate | L | 2 | Key |
+| Patrol | P | 3 | Nothing |
+| Flooded passage | F | 2 | Supply kit |
+
+| Extraction | Code | Pressure | Requires |
+|---|---|---:|---|
+| Bridge | B | 2 | Nothing |
+| Tunnel | T | 1 | Key |
+| Haul lift | H | 1 | Supply kit |
+
+A module's requirement is checked against the item granted by the approach. Items are retained, not consumed. The technician starts with neither item. No module grants other items, and the fixed beacon adds no requirement. Each module is assumed completable if its requirement is satisfied. These rules model mission feasibility, not combat or movement execution.
+
+### Set the contract
+
+- Each slot contains exactly one module from its own list.
+- Challenge and extraction requirements must be satisfied.
+- The total pressure of the three selected modules must not exceed 5.
+- The beacon remains between challenge and extraction.
+
+Pressure is an authored estimate, not measured difficulty. The goal of the validator is to enforce the stated requirements, not prove that the resulting mission is enjoyable.
+
+## Generate the candidates
+
+There are 3 x 3 x 3 = 27 possible combinations.
+
+Assign each module its zero-based index in its table. A candidate ID from 0 to 26 identifies a unique combination. Encode a combination as approach index times 9, plus challenge index times 3, plus extraction index. To decode an ID, find the matching combination or use integer division by 9 and 3 with remainders. For example, ID 23 means approach 2 (Cache), challenge 1 (Patrol), extraction 2 (Haul lift). This is an enumeration scheme, not a pseudorandom generator.
+
+You can list candidates with pencil and paper or use a spreadsheet. Calculate pressure and check both item requirements independently. Don't stop checking at the first failure, since a candidate may violate several rules.
+
+| ID | Candidate | Pressure | Result |
+|---:|---|---:|---|
+| 0 | S L B | 5 | Accept |
+| 1 | S L T | 4 | Accept |
+| 4 | S P T | 5 | Accept |
+| 10 | R L T | 5 | Reject, both requirements unmet |
+| 12 | R P B | 7 | Reject, over budget |
+| 21 | C P B | 5 | Accept |
+| 23 | C P H | 4 | Accept |
+| 24 | C F B | 4 | Accept |
+| 26 | C F H | 3 | Accept |
+
+These are all seven accepted candidates plus two rejected examples. The complete enumeration yields:
+
+| Check | Count |
+|---|---:|
+| Candidates | 27 |
+| Accepted | 7 |
+| Rejected | 20 |
+| Challenge requirement fails | 12 |
+| Extraction requirement fails | 12 |
+| Pressure budget fails | 6 |
+
+Failure counts overlap. There are 20 rejected candidates, not 30. Notice that no accepted candidate contains Ravine. Although the designer authored three approaches, one never appears in a valid mission.
+
+## Compare two selection policies
+
+Policy A builds the accepted list and selects one of its seven entries uniformly. Each appears with probability 1/7 if the selection is truly uniform.
+
+Policy B selects an initial candidate ID uniformly from 0 to 26. If invalid, advance by one ID (wrap from 26 to 0) until a valid candidate is found. Stop after at most 27 checks. If none is valid, return an explicit failure. This deterministic search is a simple replacement policy rather than a local repair of a module.
+
+| Accepted ID | Starting IDs resolving to it under Policy B |
+|---:|---:|
+| 0 | 1 |
+| 1 | 1 |
+| 4 | 3 |
+| 21 | 17 |
+| 23 | 2 |
+| 24 | 1 |
+| 26 | 2 |
+
+ID 21 now receives 17 of the 27 possible starting IDs, or about 63%. Policy B always returns a valid candidate under the baseline contract, but it heavily favors one mission. Repeated valid output isn't necessarily good variety.
+
+## Change one parameter
+
+Lower the pressure budget from 5 to 4. The accepted list becomes IDs 1, 23, 24 and 26. The authored beacon still appears, but three valid missions disappear.
+
+Restore the budget to 5 and find a way to make Ravine appear without allowing a missing item requirement. One option is to change its pressure to zero, making R P B valid because its total pressure becomes 5. That doesn't mean the Ravine activity is actually less demanding. You'd need to redesign or reevaluate it to justify that new value.
+
+## Test the output as a designer
+
+Pick three accepted candidates that use different activities. Sketch one simple room or encounter for each module and walk through the missions. Ask whether the beacon has the breathing room it needs after each challenge. Are the two item-enabled routes different enough to change decisions?
+
+Now inspect the generator's results rather than any one mission. Which authored content never appears? Which module combinations repeat? Can the designer explain why a candidate failed and change its conditions without breaking another constraint?
+
+Use [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|Rules Constraints and Content Grammars]], [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]].

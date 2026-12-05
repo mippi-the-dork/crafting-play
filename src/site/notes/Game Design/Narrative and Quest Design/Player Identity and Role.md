@@ -6,7 +6,7 @@
 
 The player might control a defined character with established beliefs, a customizable avatar or a whole group of agents. Each arrangement changes what kind of choices make sense and what players expect the game to recognize.
 
-The player isn't necessarily the protagonist. A strategy player may direct several characters. A mystery game might put the player in the role of investigator without giving them control over every event. Define the relationship before designing dialogue options and consequences.
+The player isn't necessarily the protagonist. A strategy player may direct several characters. A mystery game might put the player in the role of investigator without giving them control over every event. Define the relationship before designing dialogue options and consequences. [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team roles]] considers responsibilities inside a group, which may differ from the role a character plays in the story.
 
 ## What belongs to whom?
 

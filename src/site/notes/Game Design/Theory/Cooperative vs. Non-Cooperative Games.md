@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page explains cooperative and non-cooperative game theory, then applies the distinction to cooperative and competitive gameplay.
 
-Two players are trying to survive a raid. One can spend their last medkit saving the other. They share an objective, but the resource belongs to one player. Should they help?
+Two players are trying to survive a raid. One can spend their last medkit saving the other. They share an objective, but the resource belongs to one player. Should they help? For practical ways to support teammates, see [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|cooperative mechanics]]. That chapter uses cooperation in the everyday gameplay sense.
 
 A designer would call this a co-op game. A game theorist could model it as a non-cooperative game: each player makes their own decision, and the consequences depend on what the other does. The words mean different things in these contexts.
 

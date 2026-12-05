@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
 
-A player should be able to understand how what they're doing relates to where they're trying to go. That doesn't mean showing every number in the game. If a player wants to unlock a new ability, they need enough information to understand what it costs, what qualifies them for it, and whether their current actions are getting them closer.
+A player should be able to understand how what they're doing relates to where they're trying to go. That doesn't mean showing every number in the game. If a player wants to unlock a new ability, they need enough information to understand what it costs, what qualifies them for it, and whether their current actions are getting them closer. In a shared activity, [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] also needs to explain how progress and credit are assigned to participants.
 
 In the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], progression transparency supports Deliberate Design and Reliable Consistency. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] helps with communicating the rules and state. Progression itself is a separate design problem: what changes in the game over time, and why that change matters to the player. [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression curves and gates]] focuses on those underlying requirements, accumulated costs and unlock timing.
 

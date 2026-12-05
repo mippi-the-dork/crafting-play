@@ -1,0 +1,36 @@
+---
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-rules-constraints-and-solution-spaces/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on puzzle state, valid actions, constraints and solution verification.
+
+A player pushes a box onto a plate. Does the door stay open after they move the box? Can two objects activate the plate together? Do heavy objects count differently from light ones? For generated puzzles, [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|content constraints]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|validation]] apply similar reasoning to whole families of candidates.
+
+Those aren't details to settle when the puzzle is being dressed. They're the rules players are trying to understand.
+
+## Describe the state
+
+A state contains enough information to determine the relevant options and consequences. For a small puzzle, that might mean the position of each object, the door's condition and which switches are active. If the same arrangement behaves differently depending on past actions, store the relevant history as part of the state.
+
+A state transition is the result of applying an action to a state. Separate an invalid request from a valid action that happens to produce no useful progress. See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]].
+
+| Term | Meaning |
+|---|---|
+| Initial state | The configuration before the player acts. |
+| Legal action | An action permitted by the current rules. |
+| Reachable state | A configuration that can be reached through legal actions. |
+| Goal state | Any configuration satisfying the success conditions. |
+| Dead end | A non-goal state from which success is no longer reachable under the current rules. |
+| Solution path | A valid sequence of actions from the initial state to a goal state. |
+
+## Check reachability independently of presentation
+
+Consider a marker on A, B or C. The player can move along A-B-C, one step at a time. Reaching C wins. The shortest solution takes two actions. Walking from A to B and back to A is legal, but it hasn't changed the set of reachable states.
+
+In a more complex puzzle, you can represent each distinct state as a node and each action as a directed connection. A breadth-first search explores states in increasing action count, which gives the shortest path by number of actions if each action has equal cost. If actions have different positive costs, use a suitable cost-based search instead.
+
+Don't confuse several kinds of uniqueness. A puzzle might have one final arrangement but many legal routes to it. If you promise a unique solution, specify whether that means a unique arrangement, shortest action sequence or something else.
+
+For a finite model with completely specified rules, exhaustive search can establish whether a goal is reachable. It doesn't establish that a person can discover the solution from the available evidence. For physics or large continuous systems, exhaustive enumeration may not be practical. Use bounded tests and state what they cover.
+
+Try these ideas with [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], then use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] to decide which legal alternate solutions to keep.

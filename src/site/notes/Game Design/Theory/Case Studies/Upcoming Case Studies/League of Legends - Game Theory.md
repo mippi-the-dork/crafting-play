@@ -6,7 +6,7 @@
 
 # League of Legends
 
-League of Legends (Riot Games, 2009) combines individual character control with team competition. Two teams of five players develop champions, contest space and objectives, and try to destroy the opposing Nexus. Roles and abilities create different contributions to the same outcome. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] offers a contrasting group contribution problem where coordinated PvE success may not require defeating another team.
+League of Legends (Riot Games, 2009) combines individual character control with team competition. Two teams of five players develop champions, contest space and objectives, and try to destroy the opposing Nexus. Roles and abilities create different contributions to the same outcome. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] offers a contrasting group contribution problem where coordinated PvE success may not require defeating another team. See [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition]] for how individual abilities support the shared objective.
 
 Riot's *How to Play League of Legends* describes the basic team structure, lanes and win condition. The actual value of a particular champion, strategy or item depends on the match and patch. See [[Game Design/Genre Dissection/Game Genres/Strategy#MOBA\|MOBA]].
 

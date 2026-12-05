@@ -1,0 +1,38 @@
+---
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/teaching-puzzle-mechanics/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on introducing mechanics and transferring knowledge between puzzles.
+
+The first room teaches the player that a battery powers one machine. The next room contains three machines and one battery. The interesting question isn't how quickly they remember the first room. It's whether they understand that the battery can be moved and reused.
+
+## Teach the rule, not the route
+
+Give the player a small, safe encounter in which the new rule has a clear effect. Make the interaction discoverable and let them observe the result. Then change the geometry or context while keeping the rule intact.
+
+| Stage | Example with a battery |
+|---|---|
+| Introduce | Plug a battery into a socket to open one gate. |
+| Reinforce | Use a battery at a second socket with a different layout. |
+| Combine | Power one mechanism while retrieving another battery. |
+| Recontextualize | Realize a battery can be removed from a machine that no longer needs power. |
+| Transfer | Solve a new layout without the original prompts. |
+
+This is a design technique, not a mandatory five-room sequence. If your audience already understands the interaction, start where they have something new to learn. If a mechanic depends on unfamiliar controls, teach those separately.
+
+## Avoid accidental lessons
+
+Imagine the tutorial has a green socket for a battery and a blue socket for a decorative lamp. The player may form the rule that only green sockets accept batteries. If a later puzzle uses a blue battery socket, what looks like a clever subversion may be a contradiction of what you taught.
+
+List the important assumptions a tutorial might create. Retain consistent rule cues across the level, and explicitly communicate legitimate exceptions. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] offer ways to examine those expectations.
+
+A player can also carry assumptions from other games. Peter Howell described challenging those learned expectations in *Schematically Disruptive Game Design* (2011). For a puzzle, a useful application is to give players evidence that a familiar assumption is wrong. That is different from silently changing a rule they have already learned in your game.
+
+When testing, don't tell the player to repeat the lesson. Give them a new problem where the knowledge is useful but not announced. Watch the action they attempt first, whether they recognize the same rule, and how they adjust.
+
+Use [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]] for the spatial implementation and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]] for planning the larger learning curve.
+
+## Further reading
+
+- Peter Howell, *Schematically Disruptive Game Design* (2011).
+- Ira Fay, Jesse Schell and Naomi Clark, *Teaching Puzzle Design*, GDC (2019).
