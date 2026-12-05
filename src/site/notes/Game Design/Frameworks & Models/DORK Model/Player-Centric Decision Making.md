@@ -2,154 +2,122 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/player-centric-decision-making/","dg-note-properties":{}}
 ---
 
-In the realm of game design, ensuring player satisfaction is paramount. The success of a game often hinges on how well it resonates with its audience. Player-Centric Decision Making is a strategic approach that places players at the heart of design choices. It involves analyzing player demographics, preferences, and familiarity with gaming conventions to align the game's design with user expectations. This document delves into the nuances of this approach, exploring best practices, examples, and the art of matching expectations within Deliberate Design in the DORK Model.
+**Status: Under Review.** This page is a foundation for player research and design decisions. More research methods and case studies are planned.
 
-## Understanding the Essence of Player-Centric Decision Making
+Player-centric design means making design decisions with a working understanding of the people who are going to play the game. It doesn't mean designing a game by committee or giving players everything they ask for.
 
-**Player-Centric Decision Making** is not a mere checkbox to mark during game development; it represents the core philosophy of creating interactive experiences that captivate and engage players. At its essence, this approach pivots on the premise that players' satisfaction and expectations should be the guiding principles behind every design choice. To fully grasp the essence of Player-Centric Decision Making, it's crucial to delve into its foundational elements:
+Under Deliberate Design in the [[DORK Model]], the intended experience gives you direction and player research helps you find out whether you're getting there. If the two disagree, you need to understand why before deciding what to change.
 
-### Player Demographics
+## Understand the audience
 
-A fundamental pillar of Player-Centric Decision Making is the profound comprehension of the target player base. This involves dissecting various demographic aspects, including:
+Start with the experience you're trying to make. Who might want it, what do they bring to the game, and what might get in their way?
 
-- **Age:** Player age often correlates with gaming preferences and familiarity with specific gaming conventions. For instance, younger players might lean towards fast-paced action games, while older players might prefer turn-based strategies.
+| Factor | What to learn | What not to assume |
+|---|---|---|
+| Age | Reading level, content suitability and relevant life circumstances | Older players avoid difficult games or young players prefer action |
+| Gender | Whether your presentation or research is excluding part of your audience | Gender determines preferred mechanics or themes |
+| Region and language | Language, cultural context, payment and connectivity needs | Everyone in a region shares the same tastes |
+| Experience | Familiarity with controls, systems and genre conventions | A player new to this genre is new to gaming |
+| Platform and setup | Input devices, display distance, performance, accessibility needs | Every PC player uses a mouse or every console player plays on a TV |
+| Play habits | Session length, interruptions, social context and reasons for playing | Time available indicates commitment or skill |
 
-- **Gender:** Gender can influence game genre preferences and aesthetics. Understanding these nuances helps in tailoring the gaming experience to be inclusive and engaging for all players.
+Demographics can be useful when recruiting for a study, considering content suitability or understanding barriers. They're usually a poor substitute for observing how people actually play. A retired player could be an expert at competitive shooters. A teenager might want a quiet building game. Design around needs and behaviors you have evidence for.
 
-- **Location:** Geographic location can impact player preferences due to cultural and regional influences. A game that appeals to Western audiences may not resonate with players from Eastern cultures, and vice versa.
+## Preferences, goals and conventions
 
-- **Gaming Experience:** The level of gaming experience within the target audience ranges from novices to seasoned veterans. This influences their expectations regarding gameplay complexity, challenges, and narrative depth.
+People play for different reasons. Some enjoy mastery, exploration or expression. Others are looking for social interaction, a story or a way to relax. Even the same person can want different experiences on different days.
 
-- **Platform:** Players on different gaming platforms (e.g., PC, console, mobile) have varying expectations regarding control schemes, graphics, and gameplay duration.
+Look at preferred activities (planning, fighting, solving puzzles), preferred game structures (session-based multiplayer, long campaigns), fictional themes and the context of play. A science fiction setting isn't necessarily a shooter, and someone who likes strategy games might also enjoy action games.
 
+[[Exploring and Identifying Player Motivations and Goals]] and [[The Player Fantasy Motivation Framework]] help identify what the player is hoping to get out of the game. [[Navigating Genre Conventions]] covers the knowledge they might bring into it.
 
-By deciphering these demographic factors, game designers can gain a comprehensive understanding of the player base's diversity and tailor the gaming experience accordingly.
+A familiar control or interface may help an experienced player get started. It may mean nothing to someone who's never played that sort of game. Familiarity isn't the same as accessibility. Offer sensible onboarding, alternative inputs and readable signals. See [[Creating Intuitive Controls - A Deliberate Approach]].
 
-### Player Preferences
+## Four example audiences
 
-Player preferences encompass a wide spectrum of elements that define the type of gameplay, storytelling, and aesthetics players find enjoyable. In essence, Player-Centric Decision Making involves attuning these aspects to align with what the target players seek and appreciate. Some of these preferences include:
+The examples below are hypothetical design briefs, not claims that all players on a certain platform or in a particular market behave the same way.
 
-- **Gameplay Styles:** Players gravitate toward specific gameplay styles, such as action, strategy, role-playing, or simulation. Adhering to these preferences ensures that the game's mechanics resonate with the audience.
+### A mobile puzzle game for short sessions
 
-- **Genres:** Different genres (e.g., fantasy, sci-fi, horror, simulation) offer unique experiences. Game designers must choose or blend genres that cater to the audience's tastes.
+Suppose research suggests that most of your intended players want to solve one or two puzzles while commuting or waiting for something. Tap and swipe might be appropriate controls, with alternatives for gestures that are hard to perform. Levels can fit short sessions, and the game can preserve state when interrupted.
 
-- **Thematic Elements:** The narrative, characters, and themes of a game should align with what players find engaging. Whether it's epic adventures, post-apocalyptic worlds, or whimsical fantasy realms, the thematic elements should resonate with the target audience.
+Introduce rules through actual puzzles rather than a lengthy tutorial. Test whether the difficulty curve stays interesting after the first hour. Art direction might be playful, but the colors and readability should fit the theme and devices, not a stereotype about mobile players.
 
+A free-to-play model with optional purchases may fit the business plan, but it isn't a requirement of the platform. If purchases offer convenience, check that the base game isn't deliberately tedious to make the convenience attractive. Cosmetic purchases and a one-time price are other possibilities.
 
-Understanding these preferences enables game designers to craft experiences that players are naturally drawn to, creating a strong connection between the player and the game world.
+### A demanding PC game for systems enthusiasts
 
-### Gaming Conventions
+For an audience that enjoys studying complex systems, provide meaningful interactions among those systems and tools that help players understand them. High difficulty can be part of the experience without an intimidating interface or unexplained controls.
 
-Gaming conventions represent the collective knowledge and expectations of the gaming community. These conventions encompass mechanics, user interfaces, and design principles that players are familiar with and anticipate in games. Player-Centric Decision Making recognizes the importance of these conventions and strives to harmonize with them. Here's why gaming conventions matter:
+Customizable bindings and sensitivity are useful whether people use a keyboard and mouse, controller or another device. Test the depth of decision making, not just the number of stats and buttons.
 
-- **Intuitiveness:** Conforming to established gaming conventions ensures that players can intuitively interact with the game. For example, using standard button layouts on controllers or common keyboard shortcuts makes controls more accessible.
+A dark dystopian setting might fit a particular fantasy, but its popularity needs evidence. A one-time purchase, expansion model or other business arrangement needs to support the audience's expectations and the cost of maintaining the game.
 
-- **Familiarity:** Players expect certain tropes, archetypes, and gameplay elements in line with the conventions of their preferred genre. Deviating too far from these conventions may alienate players.
+### A family-friendly console game
 
-- **Accessibility:** Adhering to conventions makes games more accessible to newcomers, reducing the learning curve and allowing players to jump into the experience without friction.
+Imagine a game intended for children and adults playing together. Shared-screen co-op, simple initial objectives, flexible difficulty and a way to rejoin after a mistake might be important. A complex combo system may be appropriate for one mode, but should not block the basic experience if the goal is mixed-skill play.
 
+Test controller hand size, reading ability, dialogue, content suitability, visual readability at TV distance and what happens when one player gets ahead of another. Humor, warmth and appealing characters are possible creative choices, not mandatory art direction.
 
-By recognizing and aligning with gaming conventions, game designers bridge the gap between player expectations and the game's design, fostering a sense of comfort and familiarity that enhances the gaming experience.
+A clear purchase price or straightforward expansion model can help families understand what they're getting. Keep purchasing controls and disclosures appropriate for the intended audience. Don't make children responsible for understanding complicated spending systems.
 
-## Examples of Player-Centric Decision Making in Action
+### A competitive esports title
 
-To grasp the practical application of Player-Centric Decision Making, consider the following real-world examples:
+If the intended audience values competition and mastery, make the rules learnable and stable enough to practice. Offer responsive controls, useful configuration, a readable match state and a skill ceiling that supports improvement over time.
 
-### Casual Mobile Game
+Ranked matchmaking, spectator support, anti-cheat measures and clear rules for competition may be important production requirements. They're not automatically necessary for every multiplayer game. See [[Cheating & How Game Design Can Help Prevent It]].
 
-Suppose you are tasked with designing a casual mobile game intended for a wide-ranging audience, including players with varying degrees of gaming experience. Here's how Player-Centric Decision Making would guide your design choices:
+Competitive balance isn't just a design spreadsheet. Network behavior, input differences, exploits, visual clarity and feedback all affect the experience. Work with engineering, QA, security and community teams to establish what can realistically be supported. A changing metagame (the strategies players use given the current rules and each other's behavior) isn't automatically healthy or unhealthy.
 
-- **Controls:** The game's controls would prioritize simplicity and intuitiveness. Tap and swipe gestures, commonly used in mobile gaming, would be the primary input methods. This aligns with the expected control scheme for casual mobile games, reducing barriers to entry.
+If cosmetics fund the game, ensure they don't create unfair visibility or misleading animation differences. The revenue model should not undermine the intended competition.
 
-- **Gameplay Duration:** Recognizing that casual players prefer shorter play sessions, the game's levels or activities would be designed to fit within these constraints. Quick, bite-sized challenges that can be completed in a few minutes would cater to the target audience's gaming habits.
+## Gather evidence
 
-- **Difficulty Curve:** The initial levels or stages would feature gradual difficulty curves to ease newcomers into the gameplay mechanics. However, as players progress, the challenge would incrementally increase to keep them engaged without becoming frustrating.
+Stephen Boyd Davis and Christina Carini's *Constructing a Player-Centred Definition of Fun for Video Games Design* (2004 conference proceedings) describes research involving 27 players and two games. The study examines ways to investigate what players find enjoyable and the costs and limitations of the methods. It's a useful example of studying play directly, rather than treating fun as something a designer can settle by definition alone.
 
-- **Visual Style:** Player-Centric Decision Making would consider the target audience's aesthetic preferences. For a casual mobile game, a colorful, visually appealing art style would likely be chosen, as it tends to resonate well with this demographic.
+Different research methods answer different questions.
 
-- **Monetization Model:** Recognizing that many casual mobile games employ free-to-play models with optional in-app purchases, the game's monetization strategy would align with this convention. In-app purchases would offer convenience or cosmetic enhancements rather than pay-to-win advantages.
+| Method | Useful for | Limitation |
+|---|---|---|
+| Interviews | Understanding goals, vocabulary and prior experiences | People don't always accurately recall their behavior |
+| Surveys | Comparing reported experiences across a recruited group | Wording, sampling and non-response can skew results |
+| Observed playtests | Finding misunderstandings, behaviors and immediate reactions | Small samples don't establish population-wide prevalence |
+| Analytics | Seeing patterns across many recorded sessions | Data doesn't explain motives by itself |
+| Community feedback | Identifying concerns, suggestions and emerging issues | The most vocal participants aren't necessarily representative |
+| Personas | Sharing an evidence-based picture of different needs | Fictional assumptions can become stereotypes if not checked |
 
+A persona is a research-based representation of a group of users with relevant needs and behaviors, not a guess at what a demographic likes. See [[Creating Detailed Personas]].
 
-### Hardcore PC Game
+Recruit people who fit your test question, including newcomers, experienced players and people whose accessibility needs matter to the game. Explain what is being recorded, get appropriate consent and avoid collecting unnecessary personal information. For research with children, involve qualified researchers and follow the applicable consent and safeguarding requirements.
 
-Now, let's shift our focus to designing a hardcore PC game tailored to experienced gamers who relish challenging and complex gameplay. In this scenario, Player-Centric Decision Making leads to different design choices:
+## Turn findings into design decisions
 
-- **Controls:** The game would embrace the precision and versatility of keyboard and mouse controls, aligning with the expectations of PC gamers. Complex keybindings and fine-tuned mouse sensitivity settings would be available to cater to player preferences.
+Imagine players frequently leave a dungeon after dying to a particular enemy. Analytics identifies the location and frequency of the problem. A playtest suggests that players can't distinguish the enemy's blockable and unblockable attacks. An interview reveals that some players assume the shield mechanic is broken.
 
-- **Gameplay Depth:** Recognizing the desire for depth and complexity, the game would feature intricate gameplay mechanics, strategic depth, and opportunities for advanced player skill mastery. Players expect to invest time and effort into mastering the intricacies of the game.
+Reducing enemy damage might keep players alive longer, but it wouldn't address the communication problem. Revising the attack telegraph and testing it again would be a better starting point. See [[Creating and Maintaining Consistent Visual Language]].
 
-- **Difficulty Challenge:** The game would not shy away from high difficulty levels, as this is a defining characteristic of hardcore gaming experiences. Players would be presented with formidable challenges, with the expectation that overcoming them requires skill and dedication.
+Use a short decision record.
 
-- **Visual Style:** While aesthetics can vary widely in PC gaming, Player-Centric Decision Making would consider the thematic and visual preferences of the audience. For example, if the target audience favors dark, dystopian settings, the game's art direction and narrative would align with this preference.
+| Field | Example |
+|---|---|
+| Intended experience | Players learn to distinguish two attacks and respond accordingly |
+| Evidence | Repeated misreading of attack types during observed sessions |
+| Interpretation | Signals are too similar, not necessarily that the fight is too hard |
+| Change | Different anticipation poses and distinct audio cues |
+| Validation | Test recognition in isolation and under combat pressure |
 
-- **Monetization Model:** Hardcore PC gamers typically favor one-time purchase models or expansions over microtransactions. Player-Centric Decision Making would lean towards a monetization strategy that respects this preference and minimizes pay-to-win elements.
+Be careful when interpreting metrics. More playtime could indicate enjoyment, grinding, confusion or slow loading. A high success rate could indicate mastery or a trivial challenge. Define the outcome you're actually after in [[Defining Success Metrics]].
 
+## Communicate and maintain expectations
 
-### Family-Friendly Console Game
+Openness, responsiveness and being known to your community matter, but they're practices that support DORK, not alternate definitions of its initials. Deliberate Design, Organic Integration, Reliable Consistency and Kairos Moments remain the four principles.
 
-Suppose you are tasked with creating a family-friendly console game suitable for players of all ages. Player-Centric Decision Making in this context involves crafting an experience that fosters fun and inclusivity:
+Communicate what's planned, what changed and what you're still evaluating. Don't promise every popular request or commit to dates the team hasn't agreed to. Some feedback may identify an important problem that cannot be fixed in the current release. Be clear about that distinction.
 
-- **Controls:** The game's control scheme would prioritize accessibility and simplicity. Console controllers offer a familiar input method for a wide range of players, making them an ideal choice. Intuitive button layouts and minimal reliance on complex combos or inputs would ensure that both young and older players can enjoy the game.
+Player research is a tool for making better decisions, not a replacement for creative direction. When players disagree, come back to the intended experience, the available evidence and the cost of the proposed change. A design team has to make the call and own its consequences.
 
-- **Gameplay Mechanics:** Player-Centric Decision Making acknowledges that family-friendly games should be easy to pick up and play. The gameplay mechanics would feature straightforward objectives, cooperative or competitive modes that encourage family interaction, and a forgiving difficulty curve to minimize frustration.
+## Further reading
 
-- **Visual Style:** The art direction would lean towards a colorful, whimsical, and non-threatening visual style that appeals to a broad audience. Characters and environments would exude charm and positivity, creating an inviting atmosphere for players of all ages.
-
-- **Narrative Tone:** The game's story and dialogue would strike a balance between humor and heartwarming moments. It would avoid mature themes or content that could be inappropriate for younger players, ensuring a safe and enjoyable experience for families.
-
-- **Monetization Model:** Recognizing the need to provide a complete gaming experience without intrusive monetization, Player-Centric Decision Making would opt for a one-time purchase model or a straightforward DLC expansion approach. Microtransactions or loot boxes would be entirely absent to maintain a family-friendly atmosphere.
-
-
-### Competitive eSports Title
-
-Imagine developing a competitive eSports title aimed at dedicated players and aspiring professionals. Player-Centric Decision Making here revolves around catering to the unique needs of the competitive gaming community:
-
-- **Controls:** The game would prioritize precise and customizable controls, acknowledging that eSports players demand responsiveness and fine-tuned inputs. Full support for gaming peripherals such as high-quality gaming mice and mechanical keyboards would be essential.
-
-- **Gameplay Depth:** Recognizing the desire for depth and balance, the game would feature intricate gameplay mechanics, distinct characters or roles, and a constantly evolving meta-game. Players expect a high skill ceiling, and the game's design would facilitate ongoing mastery and strategic depth.
-
-- **Competitive Features:** Player-Centric Decision Making would emphasize the integration of competitive features, including ranked matchmaking, spectator modes, and robust anti-cheat measures. eSports players expect a fair and competitive environment to showcase their skills.
-
-- **Visual Style:** While aesthetics can vary in eSports titles, Player-Centric Decision Making would consider the thematic and visual preferences of competitive gamers. The art direction would reflect the game's identity and appeal to the competitive community's sensibilities.
-
-- **Monetization Model:** Competitive eSports titles often adopt a free-to-play model, with revenue generated through in-game cosmetics and skins. Player-Centric Decision Making would align with this convention, ensuring that all in-game purchases are cosmetic in nature and do not affect gameplay balance.
-
-
-## Best Practices for Player-Centric Decision Making
-
-Effective implementation of Player-Centric Decision Making is pivotal for crafting successful and player-oriented games. The following best practices serve as a guide for developers seeking to prioritize user satisfaction and align design choices with player expectations:
-
-### Player Surveys and Feedback
-
-Regularly gather player feedback and conduct surveys to understand player expectations and preferences. This invaluable insight guides design choices throughout development. Players' firsthand experiences and opinions offer invaluable guidance. By soliciting feedback, developers can uncover pain points, identify areas of improvement, and validate design decisions. Through surveys and feedback mechanisms, game creators can maintain a continuous feedback loop, ensuring that the game evolves in response to player preferences.
-
-### Playtesting
-
-Conduct extensive playtesting with members of the target audience to identify pain points, inconsistencies, or deviations from player expectations. Iteratively refine the design based on playtest feedback. Playtesting offers a direct means of assessing player reactions to the game's mechanics, controls, narrative, and overall experience. It allows developers to spot design flaws, usability issues, or elements that disrupt player immersion. Incorporating feedback from playtesters, especially those within the target demographic, ensures that the game resonates with its intended audience.
-
-### Data Analytics
-
-Leverage data analytics to gain deeper insights into player behavior and preferences. Analyzing in-game metrics can uncover valuable information about what engages or frustrates players. By harnessing the power of data, developers can gain a comprehensive understanding of how players interact with the game. Analyzing player actions, progression paths, and engagement patterns provides insights into which aspects of the game are resonating with the audience and which may require adjustment. Data-driven decisions enable developers to refine game mechanics, optimize difficulty curves, and tailor content to meet player expectations.
-
-### Player Personas
-
-Develop player personas that represent different segments of the target audience. This helps in creating a more tailored gaming experience for each group. Player personas are detailed profiles that encapsulate the characteristics, preferences, and behaviors of distinct player segments. These personas serve as a reference point throughout the design process, ensuring that design choices align with the expectations of specific player groups. By empathizing with player personas, developers can make informed decisions regarding gameplay mechanics, visual aesthetics, narrative themes, and user interfaces that cater to the diverse needs of their audience.
-
-### Consistent Communication
-
-Maintain transparent and consistent communication with the player community. Address concerns, provide updates, and involve players in the development process, demonstrating a commitment to aligning design choices with their expectations. Effective communication fosters a sense of community and trust between players and developers. When players feel heard and acknowledged, they are more likely to invest in the game and remain engaged over time. Developers can use forums, social media, and community events to engage with players, share insights into the development process, and respond to player inquiries and feedback. Such interaction reinforces the notion that player satisfaction is a priority and that the game is being designed with their preferences in mind.
-
-## The Art of Matching Expectations in Deliberate Design
-
-In the DORK Model, which stands for Deliberate, Open, Responsive, and Known, aligning design choices with user expectations is a fundamental component of Deliberate Design. It emphasizes a proactive and thoughtful approach to crafting a game experience that aligns with player desires and anticipations.
-
-**Deliberate Design:** Within the DORK Model, Deliberate Design signifies a purposeful and meticulous approach to crafting the gaming experience. It involves taking deliberate actions to ensure that every aspect of the game, from mechanics to narrative, is thoughtfully designed with the player in mind.
-
-**Openness:** Openness relates to transparency and accessibility in game development. It involves maintaining open lines of communication with the player community, allowing for player feedback, and demonstrating a willingness to adapt based on player preferences.
-
-**Responsiveness:** Responsiveness is the capacity to adapt and evolve the game based on player feedback and changing expectations. It involves an ongoing commitment to addressing player concerns, fixing issues promptly, and continuously improving the gaming experience.
-
-**Known:** Being "Known" pertains to fostering a strong connection between the game developer and the player community. It involves creating an environment where players feel acknowledged, respected, and confident that their expectations will be met.
-
-
-In conclusion, Player-Centric Decision Making is the linchpin of successful game design within the DORK Model. It involves understanding player demographics, preferences, and gaming conventions to tailor the gaming experience accordingly. By incorporating best practices, staying connected with the player community, and embracing Deliberate Design within the DORK Model, game designers can ensure that their creations not only meet but exceed player expectations, resulting in memorable and cherished gaming experiences.
+- Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.
+- Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*.
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006). See the [[PENS Model]] for its application to player motivation.

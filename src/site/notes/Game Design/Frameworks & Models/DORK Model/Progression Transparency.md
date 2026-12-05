@@ -2,83 +2,97 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/progression-transparency/","dg-note-properties":{}}
 ---
 
-Progression transparency plays a fundamental role in the design of engaging video games, ensuring players have a clear understanding of their journey and accomplishments. By effectively communicating progress, games can motivate players, fostering a sense of achievement and forward momentum. This clarity helps to align game mechanics with player expectations, making each milestone meaningful and rewarding.
+**Status: Under Review.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
 
-Developing a progression system that is both transparent and intuitive requires careful consideration of how information is presented to the player. Designers must balance complexity and simplicity to create a system that communicates effectively without overwhelming the player. The key is to provide feedback that is immediate and relevant, enabling players to recognize their progress and understand how their actions influence the game world.
+A player should be able to understand how what they're doing relates to where they're trying to go. That doesn't mean showing every number in the game. If a player wants to unlock a new ability, they need enough information to understand what it costs, what qualifies them for it, and whether their current actions are getting them closer.
 
-As gaming evolves, so too do the mechanisms for tracking and displaying progression. Innovations in game design have led to more sophisticated systems that not only track traditional metrics like levels and achievements but also adapt to the player's style and preferences. These advancements ensure that progression transparency remains a cornerstone of game design, essential for creating immersive and satisfying gaming experiences.
+In the [[DORK Model]], progression transparency supports Deliberate Design and Reliable Consistency. The [[Clarity Model]] helps with communicating the rules and state. Progression itself is a separate design problem: what changes in the game over time, and why that change matters to the player.
 
+## Ways players progress
 
-## Mechanics of Progression
+Progression isn't always a number going up. It might be a new capability, a changed world, knowledge of how a mechanic works or a social achievement.
 
-The mechanics of progression are central to engaging players, bridging their actions with a sense of growth and achievement. Effective design intertwines gameplay with rewarding milestones, ensuring players feel their time investment yields meaningful results. This involves a balanced mix of challenges and rewards, tailored to various player types and preferences. 
+| Mechanism | What can change | What the player may need to know |
+|---|---|---|
+| XP and leveling | Character level, stats or available points | Current XP, threshold, rewards and sources |
+| Ability or area unlocks | New actions, tools or places | Requirements and what the unlock enables |
+| Challenge and reward | Completed objectives, earned items | Qualifying actions, conditions, reward and restrictions |
+| Narrative | Chapters, quest states, relationships | Current objective and meaningful story changes |
+| Social or competitive | Rank, reputation, shared goals | What contributes, penalties and resets |
+| Adaptive difficulty | Challenge settings or assistance | Whether the game adjusts difficulty and how players can manage it |
+| Player mastery | Skill, knowledge and confidence | Useful feedback about performance rather than artificial levels |
 
-Modern innovations in progression mechanics, such as adaptive difficulty and personalized milestones, cater to a broader audience, enhancing accessibility and replayability. These innovations reflect a deeper understanding of player psychology, emphasizing personal achievement and satisfaction in the gaming experience.
+Progress bars, milestone notifications and maps are presentation tools, not progression mechanics on their own. A game can combine several progression systems without displaying all of them at the same time.
 
-A few examples of Progression Mechanics most are familiar with:
-#### Experience Points (XP) and Leveling Up
-- The most traditional form of progression, XP, and leveling systems, reward players for completing tasks, defeating enemies, or achieving milestones. Leveling up typically grants access to new abilities, stats improvements, or gear, making players feel more powerful and capable of tackling greater challenges.
-#### Unlocking New Abilities or Areas
-- This mechanic involves progression through the acquisition of new skills or access to previously inaccessible game zones. It encourages exploration and mastering new gameplay mechanics, keeping the experience fresh and engaging.
-#### Visual Progression Indicators
-- Implementing visual cues like progression bars, achievement notifications, or new item unlocks provides immediate and tangible evidence of a player's advancement. These indicators help in mapping out the player's journey and achievements in a visually satisfying manner.
-#### Challenges and Rewards
-- Pairing challenging tasks with meaningful rewards is crucial. This balance ensures that the progression feels earned and significant, motivating players to continue their journey.
-#### Adaptive Difficulty
-- Some games adjust the difficulty based on the player's progression level, ensuring that the game remains challenging but fair. This dynamic adjustment keeps the game engaging across different skill levels and progression speeds.
-#### Narrative Progression
-- In games where story plays a central role, progression can also be tied to the unfolding narrative. Unlocking new chapters or story elements as players progress adds depth and incentive to advance through the game.
-#### Social Progression Systems
-- Multiplayer games often include social progression elements, such as ranks, leaderboards, or community achievements, adding a competitive or cooperative dimension to progression.
-#### Combining Mechanics for Depth
-- The most engaging games often combine several progression mechanics, offering a multi-faceted progression experience that caters to various player motivations and preferences.
+Adaptive difficulty isn't inherently progression. It changes the challenge in response to rules or observed performance and may be useful for supporting different skill levels. But it can undermine practice or perceived mastery if it silently changes a rule the player is learning. Consider player control, explanation and consistency before using it. It doesn't guarantee a fair or enjoyable challenge.
 
+## Communicate what matters
 
-## Design Principles for Transparent Progression Systems
+For each progression system, answer five questions.
 
-Creating transparent progression systems in games involves principles that ensure clarity, engagement, and satisfaction for players. These systems are pivotal in helping players understand their achievements and how they can navigate the game's challenges.
-#### Simplicity
-- The foundation of a transparent progression system is its simplicity. Complex systems can confuse and frustrate players, detracting from the gaming experience. Designers should strive for mechanisms that players can easily grasp, such as straightforward leveling up systems or clear markers of progression.
-#### Intuitiveness
-- Progression systems should feel natural to the player, with logical steps and rewards. Intuitive design means that players can anticipate their progression path and understand the actions needed to advance. This could involve predictable patterns in leveling up or rewards that clearly correlate with the challenges faced.
-#### Consistency
-- Consistency in progression systems reassures players about the fairness and stability of the game world. It means maintaining uniformity in how progression is measured and rewarded across different stages of the game. This consistency helps players set realistic expectations for their advancement and engagement.
-#### Immediate Feedback 
-- Providing players with immediate feedback on their actions is crucial. This feedback reinforces the connection between player actions and their impact on the game, making progression feel more tangible. Whether it's a visual cue, sound effect, or textual confirmation, immediate feedback helps solidify the player's sense of achievement and progress.
-#### Goal Setting and Achievement
-- Transparent progression systems should facilitate goal setting, offering clear objectives that are challenging yet achievable. This involves balancing the difficulty of tasks with the player's ability to accomplish them, providing a satisfying loop of setting, pursuing, and achieving goals.
+1. Where am I now?
+2. What can I work toward?
+3. Which actions count?
+4. What changes when I achieve the goal?
+5. What, if anything, might be lost or reset?
 
-In designing transparent progression systems, the aim is to enhance the player's journey through the game, making every action and achievement part of a coherent and rewarding narrative. By adhering to these principles, game designers can create experiences that keep players engaged and motivated to explore and conquer.
+Keep rules and their presentation consistent. If a quest says to defeat ten enemies, the count should reflect the actual qualification rule. If assists count too, make that clear. If progression caps for the week, don't leave players guessing why their actions have stopped counting.
 
+### Worked example: unlocking a traversal tool
 
-## Enhancing Player Motivation
+| State | Player-facing information |
+|---|---|
+| Locked | Requires three engineering components and a repair station |
+| In progress | Two of three components collected |
+| Eligible | All components collected, find a repair station |
+| Unlocked | Grapple crafted, with a chance to practice its use |
+| Used | New routes become accessible, signaled through the world's visual language |
 
-Transparent progression systems tap into the psychological aspects of motivation and reward. They satisfy the player's need for achievement and recognition by marking milestones and accomplishments in a visually and emotionally rewarding manner.
+The important feedback isn't the unlock animation. It's what the player can now do differently. [[Creating and Maintaining Consistent Visual Language]] explains how to establish signals for those new routes without adding an icon to every wall.
 
-## Balancing Challenge and Reward
+A game built around discovery may deliberately hide future content. You can communicate a meaningful next step without revealing the story twist, exact reward or location of a secret. Transparency is about informed action, not eliminating mystery.
 
-A delicate balance between challenge and reward within progression systems ensures players feel their efforts are worthwhile. Designers should carefully calibrate difficulty levels and reward structures to avoid player frustration or disengagement.
+## Motivation and challenge
 
-## Feedback Loops and Progression Transparency
+An unlock can help a player set a goal. It can also turn an enjoyable activity into work if the reward is the only reason left to do it. In the [[PENS Model]], competence concerns the experience of effectiveness, autonomy concerns volition, and relatedness concerns meaningful connection. Progression can support those needs, but earning XP isn't the same as becoming competent or having a meaningful choice.
 
-Effective feedback loops are crucial for reinforcing progression transparency. They ensure that every player action receives appropriate and understandable feedback, linking their actions directly to the progression within the game.
+Penelope Sweetser and Peta Wyeth's *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005) includes clear goals, feedback, challenges and skills among its eight elements. The paper's initial evaluation concerns expert reviews of two real-time strategy games. Use these ideas as review questions, not a formula that guarantees enjoyment across genres.
 
-## Case Studies
+Balance reward and effort around what you're trying to encourage. If collecting resources is meant to support exploration, don't make the most efficient way to progress repeating the same short route for hours. If difficulty rises with character stats, make sure the player still has a reason to improve their capabilities or learn new strategies.
 
-Analyzing successful games that exemplify excellent progression transparency can offer valuable insights. These case studies highlight the application of theoretical principles in real-world scenarios, demonstrating how different games achieve clarity and engagement through their progression systems.
+## Feedback loops
 
-## Common Pitfalls and How to Avoid Them
+A progression loop might involve completing a challenge, receiving resources, buying an ability and then attempting a different challenge. The player should be able to connect each step. [[Feedback Loop for Creative Choices]] addresses how meaningful responses can encourage further experimentation.
 
-Identifying and addressing common pitfalls in designing progression systems, such as overly complex mechanics or inconsistent feedback, is crucial for maintaining player trust and engagement.
+If a player completes a mission and sees three different currencies increase, ask whether they understand which reward supports which goal. A simple notification is fine when all it needs to communicate is a completed objective. More complex systems may need a breakdown or a place to review history.
 
-## Aligning with Player Expectations
+Give feedback when progress is earned, explain delays or failures, and make important information available after the notification disappears. Use suitable visual and audio channels, including alternatives that don't depend on color alone.
 
-Understanding and aligning with player expectations is fundamental in designing an effective progression system. This involves incorporating player feedback into the design process and adjusting the system to meet the evolving needs of the player base.
+## Examples from existing games
 
-## Iterative Design and Player Feedback
+- *God of War Ragnarök* uses skill unlocks, equipment power and Skill Labors (objectives involving the use of particular skills). The official PlayStation guide and 2022 gameplay tips describe these systems. They show how character upgrades and practicing a particular move can coexist. The design question is whether players understand which activity advances which system.
+- *Magic: The Gathering Arena* uses ranked tiers and seasonal rewards. Wizards of the Coast's official getting-started and ranked-season material explains the structure. The design question is how to communicate advancement, losses, reset timing and reward eligibility without confusing competitive rank with other progression systems.
 
-Emphasizing the role of iterative design and player feedback in refining progression systems highlights the dynamic nature of game development. Continuous testing and adaptation ensure that the progression system remains relevant and engaging.
+These are starting points for analysis, not claims that either implementation works perfectly for all players. More detailed case studies should document the version and actual interface being examined.
 
-## Conclusion
+## Common problems to look for
 
-Progression transparency is a cornerstone of successful game design, crucial for maintaining player engagement and satisfaction. By adhering to the principles outlined above, designers can create rewarding and motivating progression systems that align with player expectations and foster a compelling gameplay experience.
+| Symptom | What to investigate |
+|---|---|
+| Players don't know what to do next | Hidden or unclear requirements, conflicting goals |
+| Players think their work was lost | Delayed feedback, save failures, reset communication |
+| Players farm one activity | Reward rates and repeatability may undermine the intended loop |
+| Players unlock abilities but never use them | Poor introduction, redundant abilities or insufficient opportunities |
+| Progression feels arbitrary | Inconsistent thresholds, unclear scaling, unsupported expectations |
+| Too much information on screen | Competing trackers and notifications, insufficient hierarchy |
+
+Test the system at the beginning, midway through and after a long absence. Ask players to predict what happens if they complete an activity, earn enough XP or fail a challenge. Observe whether they actually understand the relationship between effort and result. For competitive progression, test demotion and season changes too. For narrative progression, test skipped or optional objectives.
+
+Compare those findings with your intended experience and make targeted changes. See [[Aligning Player Expectations Through Iterative Prototyping]] and [[Player-Centric Decision Making]] for the process.
+
+## Further reading
+
+- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005), *ACM Computers in Entertainment*.
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).
+- PlayStation, *Fight Like a God: A Combat Guide for God of War Ragnarök* and *10 Gameplay Tips for God of War Ragnarök* (2022).
+- Wizards of the Coast, *Magic: The Gathering Arena*, getting-started and ranked-season documentation.

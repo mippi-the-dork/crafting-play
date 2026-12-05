@@ -2,44 +2,73 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/crafting-clarity-the-art-of-clear-feedback-mechanisms/","dg-note-properties":{}}
 ---
 
-Clear Feedback Mechanisms emerge as linchpins within the DORK model, ensuring that players seamlessly comprehend the consequences of their actions and the dynamic state of the game. This comprehensive guide explores the intricate process of creating, communicating, and maintaining consistency with clear feedback mechanisms to reduce confusion and elevate the player experience.
+> **Status: Under Review.** This page applies the communication and consistency principles of the [[DORK Model]] and [[Clarity Model]] to feedback across the game.
 
-At its core, Clear Feedback Mechanisms are the communicative threads that bind player actions to in-game responses. This seamless connection is fundamental to fostering comprehension and reducing confusion, allowing players to navigate the gaming landscape with confidence.
+The player restores power to a station. They hear a generator start, see the lights come on and watch a nearby door unlock. They have a reason to understand that the state of the world changed.
 
-## **Creating Immediate and Understandable Feedback:**
+Now imagine the same interaction with a large electrical effect and a loud impact sound, but no indication of what received power. The response might feel satisfying for a moment, yet leave the player unable to plan their next action.
 
-#### **Example of Puzzle Completion Feedback**
-In a puzzle-adventure game, immediate feedback follows the successful completion of a complex puzzle. Visual cues, such as a door unlocking or a pathway opening, and auditory signals, like a triumphant chime, provide instant confirmation, allowing players to grasp the positive outcome.
+Feedback is information the game communicates about a change, action, result or ongoing state. Good feedback gives players the information they need when they need it. It doesn't need to explain every internal detail.
 
-Incorporate multi-sensory feedback elements. Visual cues, sound effects, and haptic responses collectively contribute to a robust feedback system. This multi-modal approach accommodates diverse player preferences and ensures clarity irrespective of individual playing styles.
+## Different jobs for feedback
 
-## **Visual and Auditory Harmony:**
+| Purpose | Example |
+| --- | --- |
+| Confirm an action | A lever moves and produces a mechanical sound when operated. |
+| Communicate a result | The connected gate unlocks when the circuit receives power. |
+| Communicate an ongoing state | A health indicator shows the player's current health. |
+| Explain a rejected action | A usable door signals that power is unavailable. |
+| Communicate an environmental change | Weather, lighting and relevant indicators reveal that conditions have changed. |
 
-#### **Combat Success Visual and Auditory Feedback:**
-In a combat scenario, the visual representation of successful attacks coupled with impactful sound effects reinforces the sense of accomplishment. Clear and synchronized feedback reinforces the player's understanding of their combat effectiveness.
+[[Mastering Clear Action Feedback]] focuses on the sequence from player input to outcome. This page focuses on the shared feedback language that applies to actions and ongoing world states.
 
-Maintain a harmonious relationship between visual and auditory feedback. Consistency in the association of specific sounds with corresponding actions enhances the intuitive nature of the feedback. Strive for a symphony of sensory elements that collectively guide players through the gaming experience.
+## Build a consistent feedback language
 
-## **Consistency for Cognitive Flow:**
+Decide what each cue means before choosing how intense it should be. A hit sound that plays when a weapon strikes a surface shouldn't be confused with a cue that specifically confirms damage dealt to an enemy.
 
-#### **Consistent Health Indicator:**
-A consistent representation of the player's health status, such as a health bar or visual effects on the character, ensures that players can readily assess their well-being. Any deviation in the feedback system could lead to confusion about the character's state.
+| State or event | Information to communicate | Possible presentation |
+| --- | --- | --- |
+| Puzzle solved | The puzzle condition is satisfied and something has changed. | A mechanism locks into place, a gate opens, or a recognizable confirmation plays. |
+| Successful attack | The attack connected, and possibly whether it affected the target. | Impact animation, distinct material or damage sound, suitable optional indicators. |
+| Low health | The character is in a vulnerable state. | Readable indicator, accessible alternate signal and optional atmospheric treatment. |
+| Environmental transition | Nightfall or a weather change has altered relevant conditions. | Lighting, ambience and state information where necessary. |
+| Long-running action | Work is in progress rather than complete. | A continuing animation, progress display or characteristic sound. |
 
-Establish and adhere to a standardized visual language for conveying key information. Whether it's health, resources, or progress indicators, consistency fosters cognitive flow. Regularly evaluate the clarity of visual elements to maintain a seamless player experience.
+The same meaning can have different presentations that suit the world. A magical door and a powered door don't need identical sound effects, but their unavailable and successful states should be distinguishable using conventions the player can learn.
 
-## **Real-time Adaptability:**
+See [[Creating and Maintaining Consistent Visual Language]] and [[Consistent World Logic - Nurturing Player Engagement]].
 
-#### **Dynamic Environment Changes Feedback:**
-In an open-world game, environmental changes (day to night transitions, weather shifts) should be met with immediate and visually distinct feedback. This aids players in adapting their strategies based on evolving in-game conditions.
+## Timing and competition between cues
 
-Prioritize real-time adaptability. Ensure that feedback mechanisms dynamically respond to evolving game states. This adaptability not only reduces confusion but also immerses players in a world that feels responsive and alive.
+Provide acknowledgment promptly when a player's action is recognized. If the response takes time, indicate what is happening and reserve the completion cue for the actual result.
 
-## **Accessibility and Inclusivity:**
+A storm can approach gradually. A player doesn't need a notification every time the weather value changes, but environmental changes that affect their decisions need to be perceptible before the information becomes useless.
 
-#### **Customizable Feedback Settings:**
-Empower players by offering customizable feedback settings. This allows individuals with varying needs and preferences to tailor the feedback mechanisms according to their requirements, promoting inclusivity.
+Feedback also competes for attention. During combat, a warning about an imminent threat may matter more than a reward notification. Review the timing, contrast, mix and placement of signals in actual encounters rather than looking at each cue in isolation.
 
-Implement accessibility features that go beyond the standard settings. Consider options for adjusting feedback intensity, duration, or even alternative feedback modes for players with specific requirements. A comprehensive approach to accessibility enhances the gaming experience for all.
+Art, audio, UX and gameplay should agree on signal meaning and priority. See [[Visual and Audio Representation in Emotional Design]].
 
+## Multiple sensory channels and accessibility
 
-Crafting clarity through Clear Feedback Mechanisms is an art that requires precision, empathy, and a deep understanding of player psychology. By seamlessly integrating visual, auditory, and consistent feedback elements, game developers can sculpt an experience where players move through the game world with confidence, reducing confusion and elevating the enjoyment of every gaming journey. This intentional approach, entrenched in the DORK model, ensures that each interaction between players and games becomes a harmonious and comprehensible dance.
+Visual, auditory and tactile feedback can complement each other. Don't assume that using more channels automatically makes a signal clearer. Each should serve a purpose, and some players may not perceive a particular channel at all.
+
+Microsoft's Xbox Accessibility Guideline 103 recommends additional ways to communicate gameplay-relevant visual and audio information. Apply that principle in context, including nonvisual alternatives where needed.
+
+Give players ways to adjust intensity, duration or presentation of feedback where appropriate. For example, disabling controller vibration or reducing screen shake shouldn't make an important warning impossible to recognize. If captions convey sounds, include the relevant meaning or direction where it is necessary to act.
+
+## Review the system
+
+Check each important state in a representative playable situation.
+
+- Can players distinguish the change from background presentation?
+- Can they recognize what caused it and what it means for their next decision?
+- Do overlapping signals communicate compatible information?
+- Do settings, alternate inputs and disabled sensory channels preserve access to essential meaning?
+- Does the feedback reflect the actual state, including delayed, rejected or interrupted actions?
+
+Prototype the cue and test it with players. Avoid fixing a misleading rule by making its feedback louder. Sometimes the problem is what the game is doing, not how it's telling the player about it.
+
+## Further reading
+
+- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
+- Microsoft. *Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*. Xbox Accessibility Guidelines.

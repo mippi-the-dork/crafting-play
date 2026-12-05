@@ -2,188 +2,137 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/narrative-branching/","dg-note-properties":{}}
 ---
 
-Narrative branching is a pivotal element in game design that empowers players to shape the storyline based on their choices and actions. In the context of the DORK Model, which focuses on Deliberate Design and Intentional Player Actions, narrative branching adds a layer of complexity and player agency to the game world. This document explores the importance of narrative branching and provides insights, examples, and best practices for implementing it effectively.
+**Status: Under Review.** This is a foundation for designing and implementing branching stories. More shipped-game case studies and production examples are planned.
 
-## The Significance of Narrative Branching
+Narrative branching is the use of player actions and game state to determine which narrative content plays out. It can be as small as a changed line of dialogue or as large as an entirely different quest, location or ending.
 
-Narrative branching, as defined in the DORK Model, involves incorporating narrative choices that allow for unexpected outcomes. This means that in narrative-driven games, player choices can subvert expectations and lead to diverse story arcs. Allowing for meaningful branching paths based on player decisions enhances replayability and keeps the narrative fresh and engaging.
+Within the [[DORK Model]], branching is a tool for Deliberate Design and Organic Integration. Decide what the player should be able to influence, what should be authored, and how the game remembers the difference. If you're promising choices, players need to encounter the consequences of those choices.
 
-In a role-playing game (RPG), the protagonist faces a moral dilemma. The player can choose between saving an innocent character or capturing a dangerous villain. Depending on their choice, the game's narrative branches into two distinct storylines. If the player saves the innocent character, they join forces and embark on a quest to bring the villain to justice. On the other hand, if the player captures the villain, they unlock an alternate storyline where they must deal with the consequences of their decision, potentially facing moral ambiguity and unexpected challenges.
+## Decide what the player can influence
 
-## Design Principles for Narrative Branching
+Not every decision needs to change the ending. Some choices are about expressing who the character is. Others affect relationships, resources, objectives or which events happen. A linear story can still support agency in how the player approaches its challenges. See [[Prioritizing Player Agency]].
 
-### Allowing Flexibility for Player Actions
+| Choice type | Example |
+|---|---|
+| Expressive | Respond sympathetically or sarcastically to a companion |
+| Tactical | Enter a facility through a service tunnel or negotiate access |
+| Relational | Betray or protect a faction contact |
+| Structural | Choose which faction's questline to pursue |
+| Systemic | Let a town's resource shortage influence future encounters |
 
-At the heart of narrative branching lies the fundamental principle of allowing players the freedom to shape the story through their actions. The core objective here is to make players feel that their choices hold weight and significantly influence the game's progression. This flexibility not only empowers players to tailor the narrative to their intentions and desires but also enhances their sense of immersion and agency within the game world.
+Each type has its own scope. A dialogue choice that sets the tone of a conversation doesn't need to produce a new chapter. But don't present a choice as determining the fate of a town if it only changes a line of dialogue and the town remains identical.
 
-#### **Meaningful Choices:**
+## Make the decision understandable
 
-Offering meaningful choices is a cornerstone of narrative branching. It's not merely about presenting options but ensuring that those options are laden with significance. These choices should align with the player's understanding of their character, role, or motivations within the game. When choices resonate with the player's perception of their in-game persona, they become emotionally invested in the outcome.
+Imagine a dystopian adventure where the player meets an NPC who needs assistance. Helping them costs supplies and might attract attention from the local authorities. Ignoring their request conserves resources and keeps the player out of trouble for now.
 
-In a narrative-rich role-playing game, players assume the role of a seasoned detective investigating a high-profile murder case. At a critical juncture, they must decide whether to trust their gut instincts or follow standard procedure. This choice taps into the player's perception of their character as a maverick detective, adding depth to the decision-making process.
+Both options should be understandable from the player's perspective. The player doesn't need to know that the NPC will return two chapters later. They do need enough context to understand that helping someone takes time, risks supplies and could change the relationship.
 
-#### **Consequence Management:**
+Foreshadowing is how you set up information that becomes relevant later. A warning from another character, an earlier demonstration of a faction's behavior or a detail about the NPC's history can all prepare players for consequences without spelling them out.
 
-Effective narrative branching hinges on transparently communicating the consequences of each choice. Players should have a clear understanding of the potential outcomes that their decisions might yield. By providing this clarity, game designers enable players to make informed choices, creating a sense of responsibility for their actions.
+Surprising the player works best when they can make sense of it afterward. A person they trusted might turn against them, but their motives should be believable in retrospect. [[Balancing Predictability and Surprise - A Delicate Dance]] covers how to use surprise without breaking established expectations.
 
-In an interactive narrative about a medieval kingdom, a player's decision to support a particular faction in a civil war might lead to unintended consequences. If the player allies with a faction known for its brutality, villages may be pillaged, and civilians harmed. Conversely, if they side with a more peaceful faction, they may witness slower progress and face different challenges. Consequence management ensures that players are aware of the possible repercussions of their choices.
+### Give choices weight
 
-#### **Avoiding Railroading:**
+The weight of a choice comes from what matters to the player. A small decision about a favorite companion can have more emotional impact than a menu offering three world-ending catastrophes. Consider the cost, risk, opportunity, degree of permanence and relationship to the player's goals.
 
-Narrative branching should never resemble a one-way track where players are compelled to follow a single predefined narrative path. The essence of flexibility lies in offering alternative routes and outcomes that resonate with player choices. Game designers must steer clear of railroading, which forces players into a predetermined storyline, as it can stifle player agency and creativity.
+Don't force all choices into a good versus evil structure. Conflicting obligations, incomplete information and competing priorities often provide better material. A player can understand both options and still struggle to decide.
 
-In an open-world fantasy adventure, players embark on a quest to defeat an ancient evil. Along the way, they encounter numerous allies and adversaries. Instead of locking the player into a linear storyline, the game allows them to decide which allies to recruit and how to approach confrontations. These decisions lead to various branching paths, creating a rich and diverse narrative experience.
+## Branch and reconnect
 
-By adhering to these principles, game designers can effectively implement flexibility for player actions within narrative branching, ultimately creating more engaging and immersive gaming experiences.
+A branch is a point where the narrative can go in different directions. Reconvergence is when those paths return to shared content. It's one of the most useful ways to control production cost.
 
-### Subverting Player Expectations
+Imagine the NPC from our earlier example.
 
-Subverting player expectations is a storytelling technique that can elevate the gaming experience by introducing unexpected twists and outcomes. It keeps players engaged, invested, and eager to explore diverse narrative branches. Let's delve into the art of subverting expectations within the realm of narrative branching:
+| Stage | Helped NPC | Ignored NPC |
+|---|---|---|
+| First encounter | Spend supplies, NPC remembers the help | Keep supplies, NPC seeks help elsewhere |
+| Later checkpoint | NPC offers a safe passage | Player negotiates or searches for another route |
+| Shared climax | NPC can appear if available | Another character fills the required story role |
+| Continuing state | Alliance, cost and survival remain relevant | No alliance, different resources and relationship history |
 
-#### **Foreshadowing: Crafting Intriguing Hints**
+The story reaches a shared location without pretending the two paths were identical. Reconvergence doesn't have to erase consequences. You can reuse the environment, cinematic setup or objective while varying who is present, what's said and what the player can do.
 
-Subverting player expectations often begins with foreshadowing – a skillful means of planting subtle hints or clues throughout the game. These hints suggest potential narrative branches without revealing the full extent of their consequences. Effective foreshadowing sparks players' curiosity and sets the stage for unexpected revelations.
+A branch that never reconnects costs more than its initial writing. It may require unique levels, animation, voice, localization, cinematics, quest logic, combat balancing and QA. Estimate all of that before deciding how many paths to support.
 
-Imagine a psychological thriller game where players encounter an enigmatic character early on. Through cryptic dialogues, fragmented documents, and eerie visuals, the game drops cryptic hints about the character's hidden agenda and ties to pivotal events. This foreshadowing keeps players guessing and primes them for the narrative surprises that lie ahead.
+If four binary choices are all independent and all their differences need unique future content, there can be up to sixteen combinations at the end. That doesn't mean you must write sixteen endings. Track the states that matter and reuse content where the differences don't change it.
 
-#### **Character Development: Uncovering Hidden Depths**
+## Mapping narrative state
 
-Narrative branching provides an opportunity to explore character development in depth. By allowing players to make choices that influence the characters they control or interact with, game designers can peel back layers of complexity. This exploration of character evolution adds emotional depth and complexity to the storyline.
+A flowchart can show which scenes lead into other scenes. It won't necessarily tell you what happens when the player has already met an NPC, lost an inventory item or started a different quest. Design the state as well as the path.
 
-In an action-adventure game set in a post-apocalyptic world, players encounter a seemingly ruthless antagonist. Through narrative branching, players can opt for a more empathetic approach, uncovering the antagonist's tragic backstory and motivations. This revelation humanizes the antagonist, challenging players' initial perceptions and deepening their emotional connection.
+For an open-world game about conflict between two factions, the player might pursue diplomacy, fight for one side or walk away from the dispute. The world should be able to respond appropriately when those routes are taken in unexpected orders.
 
-#### **Balancing Predictability: Navigating the Unexpected**
+| State | Example values | Used for |
+|---|---|---|
+| Faction conflict | Unresolved, treaty, war | Encounters, territory, NPC dialogue |
+| Contact status | Unknown, friendly, hostile, unavailable | Conversation access and quest roles |
+| Evidence | Not found, found, shared | Negotiation options |
+| Quest stage | Not started, active, finished, failed | Availability and objective updates |
+| Promised reward | None, owed, delivered | Preventing duplicate rewards |
 
-Balancing predictability is the key to successful subversion. While surprises are crucial, maintaining player agency and choices is equally vital. Predictable narratives can lead to disengagement, but chaotic or uncontrollable branching can erode player agency. Striking this balance ensures that narrative surprises remain meaningful and enhance player immersion.
+Keep one authoritative source for each meaningful fact. Define who writes the state, when it changes and which content reads it. A flag is a simple stored value, often true or false. Flags work well for independent facts, but use a state with distinct values when those values cannot coexist. Having both `war_started` and `peace_established` set to true with no defined meaning is an invitation to a bug.
 
-In a branching narrative centered on political intrigue, players' choices can significantly shape the unfolding power struggle. While unexpected betrayals and alliances can occur, players always maintain agency to influence the story's direction. This equilibrium permits unforeseen narrative shifts while preserving player control and agency.
+### Plan for player behavior
 
-By expertly employing these practices, game designers can master the art of subverting player expectations within the context of narrative branching. This enriches the gaming experience, elevating its memorability and emotional impact, and leaving players eagerly anticipating what lies around the next narrative corner.
+Diplomatic content might involve evidence, meetings, difficult compromises and opportunities to repair relations. Combat-focused content might involve defending settlements, capturing objectives or confronting faction leaders. The differences should matter to how the player plays, not just which text they read.
 
-## Implementing Narrative Branching
+Think about how the world changes as each path progresses. A treaty might make trade or travel possible. A war could change patrols, prices and the availability of NPCs. You don't need every effect to be unique. Use a shared system where it makes sense.
 
-### Designing Meaningful Choices
+Then ask what happens if the player:
 
-At the heart of narrative branching lies the art of designing meaningful choices. These pivotal moments in a game's narrative should be more than mere divergent paths; they should be crossroads where players shape the destiny of their characters and the course of the game world itself. Let's dive into the intricate world of crafting choices that truly matter:
+- Discovers evidence before receiving the quest.
+- Switches factions halfway through.
+- Kills, loses access to or never meets an essential character.
+- Leaves the region before a dialogue finishes.
+- Repeats an interaction or reloads a save in the middle of it.
+- Completes an objective in a way the quest didn't explicitly suggest.
 
-#### **Weight and Significance: Choices that Resonate**
+Decide which actions the design supports, which require a fallback and which should be unavailable. Keep story-critical content from getting stuck in an impossible state.
 
-Meaningful choices should resonate with players, challenging their beliefs, values, and emotional engagement. Each choice should carry a palpable weight, making players ponder their decisions and anticipate their consequences.
+## Avoiding railroading
 
-**Example:** In a story-driven adventure game set in a dystopian future, players encounter a non-playable character (NPC) who is in dire need of assistance. The choice is simple but profound: help the NPC or ignore their plea. This decision not only determines the immediate outcome but also has a ripple effect throughout the game. Choosing to help establishes a loyal ally, ready to aid in future quests, but ignoring the NPC sets the player on a path fraught with distinct challenges. This stark contrast ensures that the choice carries significant weight, leaving a lasting impact on the player's experience.
+Railroading is when the game appears to offer meaningful direction, then forces the player's path in a way that contradicts that promise. It doesn't simply mean having a linear sequence or authored event.
 
-#### **Consequences that Resonate: Echoes of Decisions**
+If an authored story requires a bridge to collapse, that's fine. The player might still decide how to prepare, whom to rescue or which route to take afterward. But a choice labeled 'Save the bridge' that always causes the bridge to collapse for no understandable reason risks undermining the player's trust.
 
-The consequences of meaningful choices should reverberate throughout the game, creating a dynamic narrative tapestry. Players should witness the tangible outcomes of their decisions, whether through altered character relationships, evolving story arcs, or transformed game environments.
+Be honest about the scope of interaction. The game can offer expression, exploration and tactical freedom inside authored boundaries. Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali's *Agency Reconsidered* (2009) provides a useful research starting point for the relationship between player intentions and supported actions.
 
-**Best Practice:** In the dystopian adventure game, helping the distressed NPC doesn't merely end with acquiring an ally. As the narrative unfolds, the player will experience the NPC's unwavering loyalty and gratitude, leading to unique quests, interactions, and narrative twists. Meanwhile, those who chose to ignore the plea will embark on a different path, encountering new characters and challenges born from their decision. These consequences breathe life into the game's world, reinforcing the significance of player choices.
+## Software recommendations
 
-#### **The Art of Divergence: Multiple Paths, One Destination**
+These tools serve different purposes. Try a small working sample before committing to one. The following descriptions are based on the developers' own documentation, not a comparison of every current feature or licensing plan.
 
-Crafting meaningful choices doesn't always mean linear branching. Game designers can employ the art of divergence, where choices lead to distinct narratives that eventually converge, weaving a rich and intricate tapestry of storytelling.
+| Tool | Good starting use |
+|---|---|
+| [Twine](https://twinery.org/) | Prototyping and publishing interactive, nonlinear text stories |
+| [inklewriter](https://www.inklestudios.com/inklewriter/) | Roughing out interactive stories and testing branching text |
+| [Ren'Py](https://www.renpy.org/) | Building visual novels and interactive stories with text, images and sound |
+| [articy:draft](https://www.articy.com/en/) | Managing narrative flow, characters, variables and other game content in a visual database |
 
-**Best Practice:** In the dystopian adventure, the choices players make result in unique narratives, each with its challenges and revelations. However, as the game progresses, these narrative threads subtly intertwine, converging toward a shared climax. This masterful convergence creates a sense of unity, reminding players that their choices, while impactful, are part of a grander narrative tapestry.
+articy:draft was the author's original preference for larger narrative planning work. It's particularly useful to evaluate when the project needs structured data and a visual flow rather than a standalone story prototype. Confirm the workflow with the actual people who have to author, integrate, localize and test content.
 
-By embracing these principles of designing meaningful choices, game developers can infuse depth, immersion, and replayability into their narratives. Each choice becomes a brushstroke on the canvas of player agency, crafting a story that is not merely observed but actively lived and molded by the player's decisions.
+A tool doesn't solve the branching problem by itself. Keep stable identifiers, define what happens at entry and exit points, and decide how narrative content maps to gameplay state. If dialogue lives in one application and quest conditions live in another, the team needs a clear way to keep them in sync.
 
-### Crafting Branching Story Arcs
+## Testing and iteration
 
-Crafting branching story arcs is akin to orchestrating a symphony of narrative possibilities. It's a meticulous process that requires a game developer's visionary touch. Here, we delve into the intricacies of this craft, exploring the dynamic worlds born from the choices players make:
+A plot diagram might have every arrow connected and still fail in a playable build. Test the story as an interaction, not just as a document.
 
-#### **Mapping the Narrative Constellations:**
+| Review | What to look for |
+|---|---|
+| Choice wording | Is the action clear without giving away every consequence? |
+| State coverage | Can earlier actions produce impossible or contradictory scenes? |
+| Path testing | Can each supported outcome be reached? Can players recover from interruptions? |
+| Reconvergence | Do differences remain when they should? |
+| Pacing | Does each path carry enough context to understand the next event? |
+| Production | Does the content fit the available voice, localization, art and QA budget? |
 
-Creating branching story arcs begins with mapping out potential narrative paths. Game developers act as cosmic cartographers, charting the stars of player choices and the galaxies of resulting consequences.
+Run a test with players unfamiliar with the story. Let them make a decision and ask what they thought they were choosing. Watch their reaction to the eventual consequence. A player disliking a character's response may be exactly what the narrative intended. A player believing the game ignored their action when it was supposed to matter is a different problem.
 
-**Best Practice:** In an open-world exploration game, players find themselves at a crossroads between pursuing a peaceful, diplomatic resolution to a conflict between two warring factions or opting for a more aggressive approach. Each choice becomes a point on the narrative map, guiding players down entirely different questlines, leading to distinct environments, and sparking unique interactions within the game world.
+A useful review includes players with different cultural backgrounds and experiences, especially when choices involve identity, relationships or sensitive themes. Work with writers, relevant consultants and localization teams when appropriate. Don't assume all players read the same tone into an expression or that your own moral interpretation is universal.
 
-#### **Anticipating the Player's Dance:**
+For the next iteration, change the smallest thing that addresses a demonstrated problem. Sometimes it is a missing state condition. Sometimes it's an unclear choice description. Sometimes the entire decision has no real purpose and needs a different design. [[Aligning Player Expectations Through Iterative Prototyping]] covers how to test that kind of question cheaply.
 
-Game developers must anticipate the player's dance, envisioning the twists and turns players might take as they navigate the story's terrain. This foresight empowers developers to craft compelling narratives that resonate with player choices.
+## Further reading
 
-**Best Practice:** In our open-world exploration game, developers foresee the diverse paths players might tread. They envision players embracing diplomacy, negotiating treaties, and seeking common ground with factions. On the flip side, they anticipate players donning their battle gear, clashing swords, and setting the stage for all-out war. By anticipating these player journeys, developers are equipped to breathe life into the game's contrasting narratives.
-
-#### **Content as the Tapestry:**
-
-Crafting branching story arcs necessitates creating content that aligns with player decisions. Like weaving threads into a tapestry, developers sculpt quests, environments, and characters that seamlessly integrate into the player's chosen narrative path.
-
-**Best Practice:** In our exploration game, the content flows organically from the player's choices. Diplomatic players delve into quests involving negotiations, intrigue, and alliances. They encounter lush landscapes filled with diplomatic envoys and charismatic leaders. Conversely, the aggressive path thrusts players into the midst of epic battles, exploring war-torn regions inhabited by battle-hardened warriors. The content becomes a vibrant, living tapestry, adorned with the player's unique choices.
-
-#### **A Dynamic World Awaits:**
-
-The culmination of crafting branching story arcs is the creation of a dynamic world, where players' choices ripple through time and space, shaping the game's universe in their image.
-
-**Best Practice:** In the open-world game, as players venture deeper into their chosen path, they witness the world's transformation. Peaceful diplomats see the factions unite, fostering harmony and prosperity. Warriors forging a bloody trail behold territories engulfed in conflict and change. This dynamic world responds to their choices, ensuring that their actions echo throughout the game.
-
-By approaching the craft of crafting branching story arcs with meticulous planning, foresight, and an unwavering commitment to content integration, game developers sculpt worlds that become reflections of players' choices. In this grand narrative orchestra, each player becomes the conductor, shaping an epic tale that is uniquely theirs.
-
-## Software Recommendations
-
-To effectively implement narrative branching in game design, consider using specialized software tools. Here are some recommendations:
-
-- **Twine:** An accessible tool for creating interactive stories and text-based games with branching narratives
-	[Twine / An open-source tool for telling interactive, nonlinear stories (twinery.org)](https://twinery.org/)
-
-- **Inklewriter:** Ideal for writers and designers looking to create interactive narratives with a visual scripting system. 
-	[inklewriter (inklestudios.com)](https://www.inklestudios.com/inklewriter/)
-
-- **Ren'Py:** A popular choice for developers creating visual novels and interactive storytelling games.
-	[The Ren'Py Visual Novel Engine (renpy.org)](https://www.renpy.org/)
-
-- **Articy Draft:** A fantastic tool to draft as a **visual database** to keep track of all your storylines, characters, and variables in one place. This is my personal favorite. 
-	[Articy](https://www.articy.com/en/)
-
-## **Best Practices: Weaving Engaging Narratives**
-
-When it comes to mastering the art of narrative branching, certain best practices can turn your storytelling into a mesmerizing tapestry of player-driven experiences. Here are the threads of wisdom that guide you through this creative journey:
-
-### **Player Feedback: The Compass of Improvement**
-
-**_Gather, Listen, Act._**
-
-Player feedback is the compass that points you towards narrative brilliance. Continuously collect and assess player feedback to understand how narrative branching impacts their experience. Player perspectives are the gems that reveal what's working, what's not, and what can be woven into the tapestry of your narrative to make it shine.
-
-### **Testing: Crafting Balanced Branches**
-
-**_Balance is the Key._**
-
-Before players step into your narrative labyrinth, thorough playtesting is your secret weapon. It's not enough for your narrative branches to exist; they must be balanced and rewarding, not frustrating. Through testing, discover the right balance between choices, ensuring that unexpected outcomes are not just surprises but moments that players relish.
-
-### **Iteration: Shaping Narratives Like Clay**
-
-**_Craft, Refine, Repeat._**
-
-Narrative branches are not carved in stone; they're shaped like clay on a potter's wheel. Be ready to iterate, adapting your branches based on player feedback and evolving game design. Just as a sculptor chisels away to reveal the masterpiece within, refine your narrative paths to ensure they resonate with your players.
-
-### **Balancing Agency and Storytelling: The Artful Tightrope Walk**
-
-**_Influence vs. Authorship._**
-
-Balancing player agency with storytelling prowess is a high-wire act. Allow players to influence the narrative's direction, but remember that some elements must remain steadfast to keep the story cohesive. Like a tightrope walker gracefully navigating the sky, find the equilibrium where player choices feel impactful without jeopardizing the narrative's core.
-
-### **Surprise with Purpose: The Art of Subversion**
-
-**_Expect the Unexpected._**
-
-To captivate your players, embrace the art of subversion. Subverting expectations can lead to unforgettable narrative moments. Just as a magician dazzles an audience by revealing the unexpected, use foreshadowing and character development to surprise players while staying true to the essence of your story.
-
-### **Meaningful Choices: The Heart of Narratives**
-
-**_Choices that Echo._**
-
-At the heart of every engaging narrative are meaningful choices. Let players feel the weight of their decisions and how they resonate throughout the story. Craft choices that mirror the player's character and journey, ensuring they are not mere detours but meaningful chapters in the grand narrative.
-
-### **Testing in the Wild: The Crucible of Player Experience**
-
-**_Beyond the Lab._**
-
-While playtesting is essential, remember that the true crucible of player experience lies beyond the controlled environment. Release your narrative into the wild, observe how players navigate it, and refine it accordingly. The untamed world is where your narrative branches find their true voice.
-
-### **Diverse Perspectives: Inclusivity in Narratives**
-
-**_Voices Unheard._**
-
-Narratives are richer when they reflect the diversity of the players who inhabit them. Embrace inclusivity in your storytelling, giving voice to characters and experiences that resonate with a broad spectrum of players. Diverse perspectives enrich the narrative tapestry.
-
-By weaving these best practices into your storytelling, you'll craft narrative branches that not only captivate players but also invite them to co-author the story. As you embark on this journey, remember that the threads of player feedback, balanced branches, and iterative refinement are your tools, while surprise, meaning, and inclusivity are your guiding stars. Together, they will elevate your narratives into unforgettable adventures.
-
-Remember, the power of narrative branching lies in its ability to immerse players in a world where their choices matter, and the story unfolds in response to their decisions.
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009), DiGRA.
+- Twine, inklewriter, Ren'Py and articy:draft official product documentation for their respective authoring workflows.

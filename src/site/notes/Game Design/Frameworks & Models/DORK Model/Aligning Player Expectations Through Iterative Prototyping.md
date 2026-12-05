@@ -2,48 +2,70 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/aligning-player-expectations-through-iterative-prototyping/","dg-note-properties":{}}
 ---
 
-Iterative Prototyping, a fundamental component of the DORK model, serves as a pivotal approach within the realm of User-Centric Design Iteration. This methodology harnesses the power of continual refinement through user feedback, harmonizing the game development process with player expectations. This comprehensive document delves into the nuances of Iterative Prototyping, offering profound insights, real-world examples, and best practices. It aims to empower developers in crafting games that not only meet but surpass player expectations.
+**Status: Under Review.** This page covers the practical process. More production case studies are planned.
 
-## **Understanding Iterative Prototyping:**
+A prototype is a way to answer a question before committing to the cost of building the real thing. If you're developing an RPG, you probably don't need a finished character model, a skill tree and six enemy types to find out whether your basic attack and dodge mechanics work together.
 
-Iterative Prototyping is an agile and adaptive approach where developers create functional prototypes of game features, allowing for early user interaction and feedback. This iterative process involves successive cycles of prototyping, testing, and refining, ensuring that the final product emerges organically from the collaborative dance between developers and players. By involving users in the early stages, Iterative Prototyping significantly mitigates the risk of veering away from player expectations during the later stages of development.
+In the [[DORK Model]], iterative prototyping supports Deliberate Design. Build something, put it in front of people, figure out where your assumptions were wrong, and change it. You're testing whether the experience matches your intent, not asking players to design the game for you.
 
-## **Best Practices for Execution:**
+## Decide what you're testing
 
-#### **Early Prototyping for Core Features:**
-- In a role-playing game (RPG), early prototyping might focus on the combat system. Developers create a simplified version to allow players to experience and provide feedback on the core mechanics before extensive development.
-- Prioritize the prototyping of core features that significantly shape the player experience. Early iterations help identify potential design pitfalls and ensure that fundamental elements align with player expectations.
-#### **Incorporate Player Feedback Iteratively:**
-- During a playtesting session for a strategy game, players express confusion about the resource management system. Developers take this feedback into consideration, refine the prototype, and conduct subsequent tests to gauge the effectiveness of the adjustments.
-- Actively seek and incorporate player feedback at each iteration. This iterative loop ensures that refinements are based on real user experiences, leading to a game that resonates more closely with player expectations.
-#### **User-Centric Design Workshops:**
-- Hosting design workshops where players and developers collaboratively explore potential game mechanics fosters an environment for creative exchange. By involving players in the ideation process, the iterative prototyping cycle gains valuable insights.
-- Conduct user-centric design workshops to tap into the collective creativity of developers and players. This collaborative approach not only refines prototypes but also aligns game features with user expectations from the inception of the design process.
-#### **Maintain a Fluid Prototyping Pipeline:**
-- In an open-world exploration game, the prototyping pipeline might encompass the creation of interactive environments, diverse non-playable characters, and dynamic weather systems. The fluidity of the pipeline allows developers to iterate swiftly on various aspects of the game.
-- Structure the prototyping pipeline to be flexible and adaptable. The ability to pivot swiftly between different features ensures that all aspects of the game receive iterative attention, reducing the risk of overlooking critical elements that influence player expectations.
+Stephanie Houde and Charles Hill's *What Do Prototypes Prototype?* (1997) distinguishes between three purposes: the role of an interactive product, its look and feel, and its implementation. These aren't levels of polish. They're different questions that may require very different prototypes.
 
-## **Progressing through Iterative Prototyping:**
+| Question | Cheap way to test it | What it won't tell you |
+|---|---|---|
+| Is this decision worth making? | Paper resource management game | Whether the digital UI is readable |
+| Does swinging this sword feel good? | Greybox arena with one enemy and rough animations | Whether the campaign has a satisfying progression curve |
+| Can our world support this number of actors? | Technical stress test | Whether those actors make interesting encounters |
+| Does this horror sequence build tension? | Playable corridor with temporary sound and lighting | Whether a full game can sustain the same effect |
 
-#### **Clear Objectives and Hypotheses:**
-- Before prototyping a new progression system in a simulation game, developers set clear objectives such as improving player engagement. Hypotheses might include assumptions about the impact of specific incentives on player behavior.
-- Define clear objectives and hypotheses for each prototyping cycle. This ensures that the focus remains on addressing specific aspects aligned with player expectations, guiding the refinement process effectively.
-#### **Holistic Player Experience Evaluation:**
-- In the iterative prototyping of a horror game, developers not only focus on jump scares but also consider the pacing, atmosphere, and narrative elements. Holistically evaluating the player experience ensures that all facets contribute to an immersive and cohesive whole.
-- Assess the holistic player experience rather than isolating individual features. This approach guarantees that the game, as it evolves through iterations, maintains a seamless and engaging experience that aligns with player expectations.
+Greyboxing means building a playable space with simple shapes instead of final art. Use just enough fidelity (how closely the prototype resembles the intended game) to test the question. Some tests need a convincing animation or sound to work at all.
 
-## **Low-Tech Prototyping Integration:**
+## Work in small iterations
 
-### **Seamless Integration with Low-Tech Prototyping:**
-- Low-tech prototyping emerges as a complementary ally to the iterative prototyping process, especially in the early stages of game design. This approach emphasizes the use of tangible, cost-effective methods such as paper sketches, cardboard models, and role-playing sessions to explore and refine game elements. The synergy between low-tech and iterative prototyping amplifies the adaptability and responsiveness of the design process.
-#### **Cost-Efficiency and Accessibility:**
-- Low-tech prototyping minimizes financial investments in the early stages, making game design accessible to developers with limited resources. This aligns with the principle of deliberate design, allowing for experimentation without undue commitments.
-#### **Rapid Ideation and Iteration:**
-- The combination of low-tech and iterative prototyping facilitates rapid ideation and iteration. Developers can swiftly generate and refine multiple concepts, aligning gameplay experiences with evolving player expectations.
-#### **Collaborative Creativity:**
-- Low-tech methods encourage collaborative creativity within development teams. The hands-on nature of these prototypes fosters open discussions, enriching the iterative process with diverse perspectives and ideas.
-#### **User-Centric Insights:**
-- The integration of low-tech prototyping ensures that potential players are involved in the iterative process. This collaboration provides invaluable user-centric insights, allowing developers to align their designs closely with player expectations from the earliest stages.
+1. State the intended experience and the risk. What do you expect a player to do, feel or understand?
+2. Write a hypothesis that could turn out to be wrong.
+3. Build the smallest playable test that can challenge it.
+4. Observe players without explaining away the problem.
+5. Compare the evidence to the hypothesis, decide what to change and run another test.
 
+Imagine a strategy game where players keep running out of resources. In a test, three players say they need more starting money. Watching the recording shows they spent their resources on units before realizing that buildings generate more income. Increasing the starting money might delay the same failure. Making income readable and introducing the building mechanic earlier might address the real issue.
 
-In the dynamic landscape of game development, the marriage of iterative prototyping, low-tech methods, and user-centric design iteration emerges as a robust strategy. By embracing this integrated approach, developers can weave a blueprint that aligns seamlessly with player expectations. Whether through interactive models, role-playing sessions, or table-top testing, this holistic strategy ensures that gameplay experiences are refined iteratively, fostering engagement and resonance with the gaming community. The union of low-tech prototyping, iterative prototyping, and user-centric design becomes a compass, guiding developers towards a destination where creativity, user-centricity, and alignment with player expectations converge.
+Record what players actually do separately from what they say. Both are useful. A player's suggested fix is often a good clue about the problem, but it isn't automatically the right solution. See [[Defining Success Metrics]] and [[Player-Centric Decision Making]] for ways of turning those findings into decisions.
+
+### Example: a simulation game's progression
+
+| Field | Example |
+|---|---|
+| Intent | Players plan upgrades rather than buy whatever is available |
+| Hypothesis | Showing the next upgrade requirement helps players choose what to save |
+| Test | Two otherwise identical builds, one with the requirement visible and one without |
+| Evidence | Which upgrades players plan toward, what they believe is required, and where they stop |
+| Decision | Keep, change or reject the presentation based on the observed problems |
+
+This is a small design test, not proof that the change improves long-term engagement. Check [[Progression Transparency]] for the progression questions behind it.
+
+## Low-tech prototyping
+
+Paper sketches, cards, cardboard, dice, tokens and role-playing sessions are excellent ways to work through rules without an engineer implementing each idea. A playable conversation on index cards can save days of scripting. Rearranging paper rooms is cheaper than rebuilding a level.
+
+You can use a workshop with other disciplines or invite representative players to try rough mechanics. Have one person run the simulation, one observe and one record what happens. Rotate roles. Let participants propose different solutions, but keep track of which assumptions changed between versions.
+
+Paper isn't free of costs. It takes facilitation time and may introduce barriers for people who can't read small text, manipulate pieces or participate in a group conversation. Give people appropriate alternatives. And don't use a paper test to claim you've validated precise timing, game feel, sound localization or controller ergonomics. Move to a digital prototype when those become the questions.
+
+## Test the feature, then the experience
+
+An open-world game can prototype NPC interactions, weather and traversal separately. Eventually, put them together. A pleasant traversal mechanic might become irritating when bad weather obscures navigation, and a good conversation system might conflict with the pace of a chase.
+
+Horror is especially dependent on context. A jump scare that works in a single test might become predictable after ten minutes. Test the lead-up, the silence afterward, the player's movement and the narrative information they have at the time. [[Emotional Pacing - Crafting Dynamic Player Experiences]] covers how these parts work across an experience.
+
+## Keep the pipeline flexible
+
+Make the things you're likely to change easy to change. Expose tuning values, use reusable test maps and keep prototype versions labeled. Designers need a fast way to compare iterations without rebuilding the world. Work with engineering to identify which pieces are throwaway experiments and which are candidates for production. Don't quietly ship temporary code that was built to answer one question.
+
+At the end of a test, record the question, version, participants, observations, limitations and next decision. Keep failed experiments when they teach the team something. A new build should either test a new question or address a known problem.
+
+## Further reading
+
+- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.
+- Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. A game-specific reference for prototyping, playtesting and iteration.

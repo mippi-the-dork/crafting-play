@@ -2,61 +2,71 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/balancing-predictability-and-surprise-a-delicate-dance/","dg-note-properties":{}}
 ---
 
-In the realm of game design, achieving the perfect equilibrium between predictability and surprise is akin to performing a delicate dance. The player's experience hinges on the harmonious interplay of these elements. Too much predictability can lead to boredom, while an excess of surprises can result in player frustration. In this document, we explore the intricacies of balancing predictability and surprise within the context of the Social Contract and Creative Subversion in the DORK Model.
+> **Status: Under Review.** This is supporting guidance for the [[DORK Model]], especially Reliable Consistency and Kairos Moments.
 
-## Understanding the Dynamics
+A predictable action can produce a surprising result. A fire source ignites dry wood, the burning wood blocks a route, and smoke draws a guard to the player. Each rule might be familiar, but the situation they create together is new.
 
-Predictability and surprise are the yin and yang of the gaming experience, coexisting to create a balanced and engaging journey for players. These two elements, while seemingly contradictory, play unique and complementary roles in shaping the player's interaction with the game world.
+Predictability and surprise aren't opposite ends of a single slider. You can have reliable rules and unpredictable outcomes at the same time. That's often what makes a systemic game worth experimenting with.
 
-### Predictability: A Stable Foundation
+## What should be predictable?
 
-Predictability serves as the bedrock upon which a player's understanding of the game world is built. It establishes a sense of order, allowing players to anticipate and rely on certain constants within the game. Here's a closer look at predictability:
+Players need enough knowledge to form plans, act deliberately and learn from the result. A strategy player may know how far a unit can move without knowing how an opponent will respond.
 
-**Stable Foundation:** Predictability provides players with a stable foundation. It encompasses the established rules, mechanics, and expectations of the game world. Players rely on this predictability as a fundamental aspect of their gaming experience.
+| Type of predictability | Example |
+| --- | --- |
+| Input and action | The same valid input requests the same action in comparable contexts. |
+| Rules | A dry wooden object can ignite when exposed to a particular heat source. |
+| State | A visible gate is open, closed or locked. |
+| Outcome range | The player knows which possible outcomes a random draw can produce. |
+| Expectations about opposition | An opponent follows recognizable rules, but can choose different actions. |
 
-**Example:** In a turn-based strategy game, players anticipate that their units will move according to predefined rules. They can plan their actions strategically, considering the consequences of each move with confidence. This predictability is essential for strategic decision-making and immersion in the game's universe.
+Predictability doesn't mean the most likely outcome must always happen. A player can make an informed decision about a risk without knowing whether the risk will pay off.
 
-**Informed Decisions:** Predictability empowers players to make informed decisions. When they have a clear understanding of how the game world functions, they can devise strategies, solve puzzles, and navigate challenges effectively. It fosters a sense of agency, allowing players to act as architects of their in-game destiny.
+See [[Clarity Model]] and [[SSM Framework]] for the communication and mental-model aspects of this problem.
 
-**Immersion:** Predictability contributes significantly to player immersion. When the game adheres to its established rules, players become absorbed in the experience. The familiar mechanics and expectations enhance the feeling of being a part of the game world, promoting a deeper connection between player and game.
+## Sources of surprise
 
-### Surprise: Injecting Novelty and Excitement
+| Type | Example | What makes it useful |
+| --- | --- | --- |
+| Discovery | A new route through a familiar space. | Changes what the player understands or can do. |
+| Emergent interaction | Two familiar mechanics create an unexpected result. | Can be understood through the rules already in play. |
+| Random event | A new weather condition affects a resource plan. | Provides a meaningful change within an understandable set of possibilities. |
+| Opponent behavior | An enemy uses a previously unseen tactic. | Gives the player an opportunity to learn or respond. |
+| Narrative reveal | A character's earlier action acquires a different meaning. | Changes the player's interpretation of established events. |
+| Rule exception | A special material reacts differently to fire. | The exception has a purpose and can be distinguished from the familiar rule. |
 
-Surprise, on the other hand, serves as the catalyst for excitement and engagement within the gaming experience. It introduces elements that are unexpected, thereby captivating players' attention and igniting their curiosity. Let's delve into the role of surprise:
+An adventure game's plot twist can surprise a player without changing the basic interaction rules. An unfamiliar enemy may create interest through a constraint or ability the player hasn't encountered. These are different design tools.
 
-**Novelty and Excitement:** Surprise injects novelty and excitement into the gameplay experience. It provides moments of exhilaration, discovery, and awe that are essential for keeping players engaged and enthralled.
+Peter Howell's *Schematically Disruptive Game Design* (2011) explores the deliberate disruption of learned expectations. Use [[The Convention Subversion Framework]] to examine how a particular convention creates an expectation and how the design can challenge it.
 
-**Example:** In an adventure game, a sudden plot twist that subverts the player's expectations can create a thrilling and memorable gaming moment. This unexpected turn of events not only adds an element of surprise but also sparks intrigue, motivating players to explore further and uncover the mysteries of the game's narrative.
+## The social contract
 
-**Captivating Attention:** Surprise is a powerful tool for capturing players' attention. When the game introduces unexpected twists, challenges, or discoveries, it renews the player's interest and keeps them engaged in the unfolding events.
+When deciding how far to depart from an established pattern, look at which expectations the game asks the player to rely on. A door that normally contains supplies may contain a threat this time. If the player's dodge stops responding halfway through the encounter without a recognizable reason, the problem is different.
 
-**Sustaining Engagement:** By its very nature, surprise sustains player engagement. It breaks the monotony that may arise from a strictly predictable experience. The element of surprise encourages players to remain actively involved, eager to see what unexpected developments lie ahead.
+The first event changes an expected outcome. The second undermines a learned action unless the game establishes a deliberate state that explains it.
 
-## The Role of the Social Contract - A Balancing Anchor
+The social contract is a working idea within DORK's discussion of trust and consistency, not a demand that no rule can ever change. See [[Building and Maintaining Player Trust]].
 
-The Social Contract emerges as a pivotal element in the intricate dance between predictability and surprise, serving as the anchor that keeps this delicate equilibrium from tipping too far in either direction. It represents the unspoken agreement between the player and the game, encompassing the rules, mechanics, and narrative boundaries that define the gaming experience. Understanding and respecting the Social Contract is essential to maintaining a cohesive and enjoyable gaming journey.
+## A worked strategy example
 
-**Balancing Predictability:** Predictability, a fundamental aspect of the Social Contract, provides players with a sense of stability and understanding within the game world. When players enter a gaming universe, they implicitly agree to abide by its established rules and mechanics. Predictability assures players that their actions will yield expected results, fostering a sense of agency and allowing them to make informed decisions.
+Imagine a turn-based tactics game. Players learn that units have movement ranges and can take cover behind physical obstacles. The design team wants to introduce a new enemy that destroys cover.
 
-**Balancing Surprise:** On the other hand, surprise introduces the element of novelty and excitement, enlivening the gaming experience. While predictability establishes the rules, surprise subverts them creatively. However, this subversion must be carefully executed to prevent a breach of trust or a sense of chaos. Surprise respects the Social Contract when it aligns with the overarching rules and expectations set by the game, even in its most unexpected moments.
+| Stage | Design decision |
+| --- | --- |
+| Establish | Let players learn how normal cover works through earlier encounters. |
+| Introduce | Present the new enemy and a credible indication of its destructive capability. |
+| Challenge | Build an encounter where relying on cover alone is risky. |
+| Respond | Preserve alternative ways to protect or reposition units. |
+| Resolve | Show which cover was destroyed and allow players to use the new knowledge later. |
 
-## Striking the Balance: Best Practices
+The surprise doesn't need to be hidden until the player loses a unit. It could be interesting to anticipate the attack and change plans. On the other hand, the first unexpected destruction might serve an intentional learning moment if the stakes and recovery are appropriate.
 
-Achieving the delicate balance between predictability and surprise is both an art and a science, requiring a nuanced approach to game design. Game designers can employ several best practices to navigate this fine line effectively, ensuring that players remain engaged without feeling overwhelmed or alienated:
+## Balancing the experience
 
-**Gradual Introduction of Surprises:** Introducing surprises gradually is a prudent strategy. Start with elements that align closely with the predictability established by the Social Contract, allowing players to acclimate to the game's mechanics and narrative before introducing more unexpected elements. This gradual approach eases players into the experience, preventing them from feeling overwhelmed or disoriented.
+There isn't a universal mix of predictable and surprising events. Some players enjoy predictable patterns because executing or optimizing them is satisfying. Others value exploration and discovery. A particular game might use long periods of familiarity, short bursts of novelty or an unusual rule from the beginning.
 
-**Alignment with the Social Contract:** Regardless of how surprising or unexpected the game's elements may be, they should always align with the core rules and expectations set forth by the Social Contract. Respect the established boundaries to maintain the player's trust and ensure a cohesive gaming experience.
+Consider the timing of a surprise, what information the player has, the cost of being wrong and the opportunity to adapt. A surprising weather shift in a simulation may work when the player has time to change their strategy. The same shift could feel unfair if its consequences are immediate, irreversible and unrelated to any recognizable rule.
 
-**Player Adaptation:** Empower players to adapt to surprises by providing them with the necessary tools, information, or opportunities. When confronted with unexpected challenges or changes, players should have the means to overcome them. This not only maintains their sense of agency but also enhances their feeling of accomplishment.
+Use [[Emotional Pacing - Crafting Dynamic Player Experiences]] for the timing of changes and [[Primary and Secondary Emotions]] for distinguishing surprise from excitement, fear or amusement.
 
-**Feedback Mechanisms:** Design feedback mechanisms that inform players about the consequences of their actions, whether those actions result in predictable outcomes or surprises. Feedback should be seamlessly integrated into the game's narrative and mechanics, providing clarity and reinforcing the cause-and-effect relationship within the game.
-
-**Variety in Surprises:** To keep players engaged and excited, diversify the types of surprises incorporated into the game. These surprises can take various forms, including narrative twists, dynamic environmental changes, unexpected encounters with enemies or allies, or the introduction of new gameplay mechanics. This variety ensures that players remain captivated by the evolving gaming experience.
-
-
-## The Magic of Balance
-
-Indeed, the art of balancing predictability and surprise within the framework of the Social Contract and Creative Subversion is a magical endeavor that enriches the gaming landscape. This delicate dance not only enhances the overall gaming experience but also underscores the importance of player engagement and immersion. When game designers deftly navigate this equilibrium, they breathe life into their creations, crafting gaming journeys that resonate deeply with players.
-
-In summary, striking the right balance between predictability and surprise while respecting the Social Contract is akin to wielding a powerful enchantment. It ensures that players remain captivated, eager to explore the uncharted territories of the game world, and embrace the unexpected with enthusiasm. Game designers who embrace this artful dance create experiences that are not only entertaining but also profound, leaving an indelible mark on the world of gaming.
+During playtests ask what players expected to happen before explaining the result. If a surprise doesn't work, investigate whether the player formed the required expectation, recognized what changed and had a meaningful way to interpret or respond to it.

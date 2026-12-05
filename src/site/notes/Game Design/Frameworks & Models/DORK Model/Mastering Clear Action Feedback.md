@@ -2,184 +2,138 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/mastering-clear-action-feedback/","dg-note-properties":{}}
 ---
 
-Clear Action Feedback stands as an indispensable pillar within the DORK model, serving as a linchpin for fostering intentional and player-driven experiences. This comprehensive guide delves into the nuances of crafting and maintaining Clear Action Feedback, highlighting its pivotal role in empowering players to engage with a game deliberately and ensuring their actions resonate harmoniously with their expectations.
+> **Status: Under Review.** This page applies the Deliberate Design and Reliable Consistency principles of the [[DORK Model]] to player actions, using the [[Clarity Model]] as a complementary lens for communication.
 
-## **Understanding Clear Action Feedback:**
+The player presses jump and nothing appears to happen. They press it again. The character jumps, then performs another action when it lands.
 
-Understanding Clear Action Feedback delves into the essence of player-game interaction. It goes beyond the rudimentary recognition of player input, reaching the core of what makes gaming experiences truly immersive and engaging. Clear Action Feedback represents the game's capacity to not only acknowledge but also reciprocate with a meaningful and coherent response to every action initiated by the player. 
+Was the first input ignored? Was it buffered? Did the character jump because of the second input? The player needs to understand enough of the response to make their next decision.
 
-This interaction forms a dynamic, almost symbiotic relationship between the player and the game world, where the lines between reality and the virtual realm blur. The magic happens when the player presses a button, clicks a mouse, or swipes a touchscreen, and the game responds instantaneously, leaving no room for doubt. It's this seamless flow of action and reaction that immerses players deeply into the game's narrative and mechanics, allowing them to navigate, strategize, and experience the consequences of their decisions in a world that comes alive through Clear Action Feedback.
+Clear action feedback is the information the game provides about a player's action request, its execution and its consequences. It connects what the player wanted to do with what actually happened.
 
-## **Immediate Responsiveness:**
+This isn't just a matter of making every action feel immediate. Some actions have a wind-up, a commitment window, a travel time or a delayed result. A charged attack should take time if charging is part of the mechanic. The player still needs to understand that the request was accepted and what stage of the action they're in.
 
-Amidst the vibrant symphony of gameplay, Immediate Responsiveness emerges as the virtuoso, playing the notes that connect players to the heart of the game. It is the essence of Clear Action Feedback, signifying the game's ability to orchestrate swift and harmonious responses to the player's every command. Immediate Responsiveness is not a mere mechanic; it is the conduit through which players express their agency and immerse themselves in the digital realm.
+## Trace the action from input to outcome
 
-Imagine embarking on an odyssey in an action-adventure game, where you embody a daring character exploring a mysterious world. As you press the jump button, your character leaps into the air with a fluidity that mirrors your intention. The animation unfolds seamlessly, and the auditory landscape resonates with a satisfying "thud" as your character lands. This exquisite synchronization between your input and the game's response assures you that your commands have been embraced and executed.
+| Stage | Question | Example for a charged attack |
+| --- | --- | --- |
+| Request | Did the game receive a relevant input? | Player holds the attack button. |
+| Validation | Can the action begin now? | Character has enough resources and isn't in a restricted state. |
+| Acknowledgment | What tells the player the accepted request is underway? | Character begins a readable charging pose. |
+| Execution | When and how does the action occur? | Player releases the input and the character performs the attack. |
+| Outcome | What changed as a result? | Attack hits, misses, is blocked or is interrupted. |
+| Recovery | What can the player do next? | Character finishes the recovery state and other actions become available. |
 
+This is a design trace, not a mandatory engine architecture. Some stages are simultaneous or unnecessary for a simple action. Others may be separated across animation, physics, simulation or network systems.
 
-To master the art of Immediate Responsiveness, game developers must adhere to a symphony of best practices:
+Keep the actual state separate from its presentation. An animation can suggest that an attack connected even when the hit was blocked. A sound may confirm a button press without confirming that an action was possible.
 
-1. **Optimize Response Times:** Minimize the temporal abyss between player input and the in-game response. Actions should transpire without a perceptible lapse, ensuring that players remain entwined in the seamless dance of gameplay.
-    
-2. **Synchronize Cues:** Harmony resides in the synchronization of visual and auditory cues. These cues should fuse into a coherent feedback experience, where actions not only appear but also resonate with a profound sense of immediacy.
-    
-3. **Consistency as the Overture:** Consistency is the overture that sets the tone for the entire performance. Maintain uniform responsiveness across all player actions, be it jumping, attacking, or interacting with the game world. A consistent tempo fosters familiarity, allowing players to anticipate and engage intuitively.
-    
-4. **The Conductor's Hand:** Immediate Responsiveness should be more than an instrument; it should be the guiding hand that directs players through the intricate melodies of gameplay. Developers must ensure that players not only witness but also feel the consequences of their actions.
-    
-5. **Beyond Control:** Elevate Immediate Responsiveness beyond a mechanical concept. It should be a narrative element, an emotional undercurrent that amplifies the player's connection to the game world.
-    
+See [[Crafting Clarity - The Art of Clear Feedback Mechanisms]] for shared feedback conventions and [[Creating Intuitive Controls - A Deliberate Approach]] for input mapping.
 
-By giving prominence to Immediate Responsiveness, developers can craft a gaming experience that transcends the screen, allowing players to step into the limelight, where every gesture, every action, is met with a symphonic response. In this dynamic interplay between player and game, the boundaries blur, and the journey becomes an enthralling performance orchestrated by Clear Action Feedback.
+## Responsiveness and intended timing
 
-## **Clarity in Outcome Communication:**
+Responsiveness concerns how promptly and reliably the game acknowledges and executes actions relative to the intended interaction. Latency is the elapsed time between relevant events. Define the endpoints when measuring it, for instance physical input to visible response, or action start to damage application.
 
-Within the intricate tapestry of game design, Clarity in Outcome Communication is the vibrant thread that weaves understanding into the player's experience. It extends beyond the mere acknowledgment of player actions, serving as the bridge that connects intention to consequence. In essence, it empowers players to make informed decisions and comprehend the ramifications of their choices within the game world.
+An attack can have a deliberate wind-up without feeling unresponsive if the game promptly begins the appropriate state and communicates its timing. Conversely, an animation that starts immediately can still feel wrong if gameplay effects occur at unexpected points.
 
-Picture yourself as a commander in a real-time strategy game, orchestrating armies with precision on a digital battlefield. As you select a group of units and issue a move command, a symphony of visual cues unfolds. Units move in synchronized harmony, their animations visually cohesive. This clear outcome communication signifies the execution of your command, ensuring you can discern the result of your strategic decision. The battlefield becomes an extension of your will, and your understanding of the game's mechanics deepens.
+| Delay or timing issue | What to investigate |
+| --- | --- |
+| Input-to-visible-response delay | Input processing, frame scheduling, hardware, presentation and relevant network conditions. |
+| Intended wind-up | Whether the animation, audio and rules communicate the commitment. |
+| Buffered input | Which requests are stored, when they expire and when they execute. |
+| Hit timing | Whether animation and the authoritative gameplay outcome agree closely enough for the intended experience. |
+| Recovery | Whether available follow-up actions and cancel windows match the intended rules. |
 
+There isn't one correct response time for every action. A turn-based order, a racing input and a precise platforming jump have different requirements. Measure the interaction on relevant hardware and under conditions that matter to the game, then tune against the intended experience.
 
-To embrace the concept of Clarity in Outcome Communication, developers should adhere to a set of best practices that enhance the gaming experience:
+For a jumping mechanic, test the moment of input, takeoff, airborne control and landing. A landing effect should help communicate contact, not mask an inconsistent jump height or a collision failure.
 
-1. **Alignment with Mechanics:** Ensure that feedback cues align seamlessly with the game's mechanics. Every cue should reinforce the player's comprehension of how their actions influence the game world. Ambiguity should find no home in this equation.
-    
-2. **Thematic Consistency:** Maintain thematic consistency in feedback cues, creating a sense of coherence within the game's narrative and aesthetics. While consistency is vital, it is not devoid of flexibility. Allow for thematic variations that suit different actions, enriching the player's immersion.
-    
-3. **Educational Transparency:** Use clarity in outcome communication as an educational tool. Players should not only understand the immediate consequences of their actions but also recognize the broader implications, fostering strategic thinking and informed decision-making.
-    
-4. **Narrative Integration:** Integrate outcome communication seamlessly into the narrative, ensuring that it becomes an intrinsic part of the player's journey. Every action should narrate a story, and clarity should be the storyteller.
-    
-5. **Accessibility and Adaptability:** Consider accessibility and adaptability in outcome communication. Different players may have varying needs, and the system should cater to a broad audience while providing customization options where possible.
-    
+## Communicating outcomes
 
-In the grand design of games, Clarity in Outcome Communication stands as the beacon that guides players through uncharted territories. It transforms gameplay from a sequence of actions into a narrative of choices and consequences. Developers who master this art of communication empower their players with knowledge and understanding, enriching their experience and deepening their connection to the virtual worlds they explore.
+Imagine a real-time strategy game. The player selects several units and issues a move order. The order marker appears, but one unit is blocked by geometry.
 
-## **Multi-Sensory Feedback:**
+The marker can acknowledge receipt of the command. It shouldn't imply that every unit actually reached the destination. The game could communicate the blocked unit separately, or make the pathing behavior understandable through movement and state feedback.
 
-In the realm of gaming, the concept of Multi-Sensory Feedback unfolds as a pivotal element in crafting immersive and captivating experiences. This approach transcends the confines of traditional feedback, reaching out to engage players' senses on multiple fronts, encompassing visuals, audio, and haptic responses. Through this multi-sensory orchestration, a profound and holistic feedback loop emerges, fostering an unparalleled connection between players and the game world.
+| Outcome | What the feedback should distinguish |
+| --- | --- |
+| Accepted | The command has been accepted, but might still be in progress. |
+| Queued | The command will execute later when appropriate. |
+| Rejected | The command can't be performed under current conditions. |
+| Partial success | Some effects occurred, while others did not. |
+| Interrupted | The action started but was prevented from completing. |
+| Completed | The intended action or task has finished under the game's rules. |
 
-To grasp the transformative power of multi-sensory feedback, envision yourself hurtling down the virtual tracks of a racing game. As you push the accelerator, the feedback you receive is not confined to mere visuals. Yes, you witness the exhilarating visual spectacle of speed as your surroundings blur into a high-octane frenzy. However, this experience delves deeper. The sound of the engine's roar reverberates through your gaming setup, resonating in your ears. This auditory dimension elevates the sensation of speed, making it palpable. But it doesn't stop there. Additional haptic feedback devices, strategically integrated into your gaming peripherals, amplify the tactile dimension. As you grip the controller, you feel the subtle vibrations mimicking the rumble of the engine, adding an extra layer of depth to the feedback system. This multi-sensory symphony harmonizes visuals, audio, and touch, immersing you in an unparalleled racing adventure.
+These states don't all need their own UI widget. Character motion, environmental changes, animation, audio and interface elements may express them naturally. Choose a response appropriate to the stakes and information needs.
 
+A failed action can teach players something useful. If a spell fails because an enemy resists that damage type, communicate enough of the outcome for the player to adapt. If the game deliberately withholds specific information, maintain that uncertainty without falsely presenting success.
 
-For developers aspiring to deliver next-level gaming experiences, the incorporation of multi-sensory feedback mechanisms stands as a best practice. The fusion of visuals, audio, and haptic responses forms the bedrock upon which immersive connections are built between players and the virtual worlds they explore. To harness the potential of multi-sensory feedback effectively, developers should consider the following:
+## Game feel and multiple sensory channels
 
-1. **Strategic Integration:** Devise a strategic plan for the integration of multi-sensory feedback. Each sensory element should be synchronized with precision to ensure that they complement one another seamlessly.
+Game feel describes the experienced qualities of interacting with a game, including the perceived responsiveness, weight, timing and presentation of movement or action. Feedback contributes to game feel, but isn't the whole of it.
 
-2. **Narrative Enhancement:** Leverage multi-sensory feedback to enhance the narrative and emotional aspects of gameplay. Subtle changes in audio and haptic feedback can convey emotions, intensify tension, and accentuate critical narrative moments.
+In a racing game, steering, vehicle acceleration, tire behavior, engine audio, camera movement and vibration can all contribute to the experience of driving. The player needs to distinguish a loss of traction from an ordinary change in engine sound.
 
-3. **Accessibility:** Ensure that multi-sensory feedback options are customizable to accommodate diverse player preferences. Some players may favor a more pronounced haptic experience, while others may prioritize audio cues. Flexibility empowers players to tailor their gaming experience to their liking.
+In a shooter, gunfire may have visible recoil, an audio report and optional vibration. The response for firing is different from the response for striking a target, and both are different from confirming damage.
 
-4. **Balanced Intensity:** Strive for a balanced intensity of sensory feedback. Overwhelming players with excessive stimuli can be counterproductive. A harmonious blend that enhances immersion without becoming intrusive is the goal.
+The goal is meaningful coordination, not maximum intensity. Too many overlapping effects may hide an important warning or make different outcomes indistinguishable.
 
-5. **Continuous Refinement:** Recognize that the art of multi-sensory feedback is an evolving endeavor. Regularly assess and refine the balance of sensory elements based on player feedback and emerging technologies.
+Follow the shared signal language and allow suitable options for reducing motion, changing feedback intensity or using alternate sensory channels. Microsoft's Xbox Accessibility Guideline 103 offers guidance on presenting important visual and audio cues through additional methods. Don't require haptics for essential information when a player doesn't have or use a vibrating controller.
 
+See [[Visual and Audio Representation in Emotional Design]] and [[Creating and Maintaining Consistent Visual Language]].
 
-In the grand tapestry of game design, Multi-Sensory Feedback emerges as a brushstroke that paints worlds with vividness and depth. It immerses players in a sensory journey where the boundaries between reality and the virtual blur. Developers who master the art of multi-sensory feedback craft experiences that resonate on a profound level, leaving an indelible mark on the gaming landscape.
+## Consistency across actions
 
-## **Consistency Across Actions:**
+Consistent meaning doesn't require identical timing or presentation. Different weapons can feel different while retaining understandable distinctions between firing, hitting, blocking and dealing damage.
 
-Amidst the intricate tapestry of game design, the thread of Consistency Across Actions weaves a pattern of predictability and understanding. This element is paramount, ensuring that players swiftly grasp the intricate dance between their choices and the game's responses. It entails the harmonization of feedback cues across diverse player actions, facilitating a seamless and intuitive gaming experience.
+Decide which parts of the response belong to a shared convention and which are specific to the action.
 
-Picture yourself donning the mantle of a first-person shooter, immersed in the intense battlefield of a virtual world. In this dynamic setting, every weapon at your disposal carries a unique essence. Yet, there is a unifying element—a distinct gunshot sound and visual recoil accompany every firearm discharge. The moment you pull the trigger, this consistent feedback pattern unfolds. The auditory report of your weapon blends with the visceral visual recoil, forming a familiar symphony that resonates throughout your gaming journey. This consistent feedback extends beyond weaponry to other actions, ensuring that you can anticipate and react with precision.
+| Shared convention | Action-specific variation |
+| --- | --- |
+| Accepted interaction starts a recognizable response. | Opening a door and picking up an item take different amounts of time. |
+| Damage feedback indicates that health or another relevant resource changed. | Different materials, weapons and damage types can use different effects. |
+| Rejected actions communicate relevant limitations. | Different states may need different feedback, or communicate through an existing indicator. |
+| A completed task updates the world or relevant progress state. | A puzzle, rescue and crafting action can have distinct presentation. |
 
+Document those patterns and review new actions against them. Good conventions allow players to carry knowledge from one feature to the next. See [[Consistent World Logic - Nurturing Player Engagement]].
 
-To embrace the concept of Consistency Across Actions, developers should adopt a set of best practices that enhance the gaming experience:
+## Edge cases and interrupted actions
 
-- **Unified Language:** Develop a unified "language" of feedback that transcends the boundaries of individual actions. Create a coherent system where cues consistently correspond to specific actions, fostering player understanding.
+An action can behave correctly when tested in isolation and break when it overlaps other systems.
 
-- **Comprehensive Application:** Extend this consistency to all aspects of the game, from character movements to environmental interactions. By doing so, you create a holistic experience where players intuitively grasp the cause-and-effect relationships within the virtual world.
+Consider a new flight mechanic added to an action-adventure game. A ground attack can no longer assume that the character is on the ground when the animation ends. Feedback for takeoff, landing, airborne actions and interrupted transitions needs to reflect the actual state.
 
-- **Variation Within Consistency:** While maintaining overall consistency, introduce subtle variations within feedback cues to cater to the diverse gameplay elements. This adds depth and nuance without sacrificing predictability.
+| Test condition | Expected behavior to define |
+| --- | --- |
+| Invalid action | No unintended execution or false success cue. |
+| Repeated input | Behavior follows intended repeat, buffer or cancel rules. |
+| Interrupt during wind-up | The action and its feedback transition to the correct interrupted state. |
+| Competing actions | The chosen action follows the intended priority and is communicated appropriately. |
+| Save or reload during a transition where supported | Restored state and feedback remain compatible. |
+| Delayed network confirmation or correction | Provisional feedback and confirmed outcomes aren't confused. |
+| Remapped input, muted audio or disabled vibration | Essential information remains available through appropriate channels. |
 
-- **Educational Progression:** Utilize consistency to educate players organically. As they repeatedly encounter consistent feedback, they learn to associate actions with outcomes, evolving into adept and knowledgeable players.
+For multiplayer, engineering should help define where prediction, confirmation and correction happen. Design specifies the desired player-facing experience and rules. Avoid giving a definitive success signal for an outcome the game hasn't confirmed when that distinction matters. The appropriate treatment depends on the mechanic and networking model.
 
-- **Player Empowerment:** Consistency empowers players to make informed decisions. When they can confidently predict the consequences of their actions, they engage more deeply with the game's mechanics.
+## Auditing action feedback during development
 
+Use a representative playable scenario to review action requests, execution and outcomes. When a feature changes, examine dependent states and shared signals.
 
-In the grand design of games, Consistency Across Actions emerges as the guiding star that illuminates the path for both newcomers and seasoned players. It creates a symphony of predictability, empowering players to navigate the intricate labyrinths of virtual worlds with confidence and skill. Developers who master this symphony forge connections with their audience, ensuring that each action resonates with harmony and purpose.
+A parkour player reports that wall-running feels unreliable and the character misses ledges. Changing the animation may help presentation, but first investigate the actual detection, input timing, geometry, eligibility rules and whether the action is being rejected or failing.
 
-## **Sustaining Clear Action Feedback:**
+In a puzzle adventure, repeated attempts to place an already accepted object may indicate that players didn't see confirmation. Observe the relevant task without immediately explaining what happened. Compare the player account with the recorded game state and action history.
 
-Ensuring that Clear Action Feedback remains effective and aligned with player expectations is an ongoing process. Two critical aspects of this are regular audits and enhancements, as well as player feedback integration.
+| Investigation | Evidence | Next step |
+| --- | --- | --- |
+| Unresponsive jump | Input trace and observed takeoff timing. | Check request handling, movement state and presentation. |
+| Repeated puzzle input | Observed interaction and actual completion state. | Check acknowledgment and result communication separately. |
+| Missed wall-run | Geometry, movement conditions and action trace. | Verify the rule before changing cues. |
+| New aerial actions | Transition and interruption cases in different encounters. | Update shared feedback conventions and regression coverage. |
 
-### **Regular Audits and Enhancements:**
+Test with actual players early. QA verifies behavior against requirements, while user research helps determine whether people interpret the experience as intended. Neither replaces the other.
 
-Maintaining the clarity and coherence of Clear Action Feedback is an ongoing endeavor, particularly as games evolve with updates and the introduction of new actions or mechanics. Regular audits of a game's feedback mechanisms, especially during the implementation of new features or changes, are essential for preserving responsiveness and clarity.
+After release, use appropriate reporting channels to collect actionable examples. Acknowledge confirmed issues, communicate verified changes accurately and retest affected scenarios. See [[Post-Launch Assessment]] and [[Building and Maintaining Player Trust]].
 
-**Example:** Let's delve into an illustration to understand this better. Consider an action-adventure game that initially revolved around ground-based combat but later incorporated flying mechanics. This substantial shift in gameplay dynamics demands audits and potential enhancements to the game's feedback systems. Developers may find it necessary to add distinct visual and audio cues for flying, ensuring that players can effortlessly distinguish between ground and aerial actions.
+## Further reading
 
-
-- **Preparation for Updates:** Developers should always be prepared for the impact of updates and new mechanics on action feedback. Proactive planning ensures that the feedback system can seamlessly accommodate new actions without introducing confusion.
-
-    - **Example:** When planning the introduction of flight mechanics, developers should consider how the existing feedback mechanisms will adapt. This may involve integrating new audio cues for flight actions and modifying visual indicators to match the transition between ground and aerial gameplay.
-        
-    - **Best Practice:** Pre-update meetings are valuable for identifying potential issues and planning necessary enhancements ahead of time.
-
-- **Iterative Refinement:** Conducting audits should be an iterative process, with developers revisiting and fine-tuning action feedback after each significant update. This continuous refinement ensures consistency and clarity in the feedback mechanisms.
-
-    - **Example:** After introducing flight mechanics, player feedback may indicate difficulties in distinguishing between ground and aerial actions. In response, the development team initiates iterative refinements, fine-tuning audio and visual cues to enhance differentiation.
-        
-    - **Best Practice:** Scheduling regular feedback review sessions after each update helps ensure that the feedback mechanisms remain effective and aligned with player expectations.
-
-- **Testing and Quality Assurance:** Robust testing and quality assurance are essential during the audit and enhancement phase to avoid unintended issues when implementing changes.
-
-    - **Example:** While enhancing feedback for flight mechanics, rigorous testing is essential to confirm that the changes function as intended. Testing should encompass various in-game scenarios to ensure that feedback remains clear and responsive.
-        
-    - **Best Practice:** Allocating sufficient time and resources for quality assurance testing reduces the risk of introducing new bugs or issues related to action feedback.
-
-
-Regular Audits and Enhancements epitomize a commitment to providing a seamless and player-centric gaming experience. By proactively preparing for updates, iteratively refining feedback mechanisms, and rigorously testing enhancements, developers uphold the game's ability to consistently deliver clear and coherent feedback for player actions. This alignment with user expectations enhances overall gameplay satisfaction and immersion.
-
-### **Player Feedback Integration:**
-
-Players' experiences and perceptions can provide invaluable insights into the effectiveness of action feedback systems. Game developers should foster a direct channel for players to provide feedback on action feedback mechanisms. This feedback can then be used to make iterative improvements that align with player expectations.
-
-**Example:** In an open-world game with parkour mechanics, players express confusion about the responsiveness of the character's wall-running actions. They report instances where the character fails to grab ledges as expected, leading to frustration. In response, developers take this player feedback into account and embark on a refinement process, improving character animations for clearer wall-running actions.
-
-
-- **Accessible Feedback Channels:** Create accessible feedback channels such as forums, in-game feedback forms, or social media platforms where players can easily communicate their experiences and concerns.
-
-    - **Example:** In the parkour-focused open-world game, developers implement an in-game feedback form accessible from the main menu, allowing players to report specific issues related to character actions.
-        
-    - **Best Practice:** Make it convenient for players to provide feedback directly within the game, as well as through external channels like official forums or social media.
-
-- **Prompt Responsiveness:** Respond promptly to player feedback, acknowledging concerns raised and outlining plans for addressing them.
-
-    - **Example:** Upon receiving feedback about wall-running issues, the development team responds within a few days, thanking players for their input and explaining that they are actively investigating the reported problems.
-        
-    - **Best Practice:** Timely responses demonstrate that developers value the player community's input, fostering trust and engagement.
-
-- **Transparency:** Maintain transparency about changes made based on player feedback, demonstrating a commitment to aligning the game with player expectations.
-
-    - **Example:** After addressing wall-running concerns, developers release a patch note detailing changes made to character animations and action feedback. They explain that these improvements are a direct response to player feedback, reinforcing their dedication to enhancing the player experience.
-        
-    - **Best Practice:** Transparency builds player trust and keeps them informed about the game's ongoing development.
-
-
-Player Feedback Integration is pivotal in ensuring that action feedback systems in games align with player expectations. By establishing accessible feedback channels, responding promptly, and maintaining transparency, developers actively involve the player community in shaping the game's responsiveness and clarity. This iterative process strengthens the connection between developers and players, resulting in a gaming experience that resonates deeply with the desires and anticipations of its audience.
-
-### **User-Centric Testing:**
-
-In the pursuit of sustaining Clear Action Feedback, the practice of user-centric testing emerges as an indispensable tool during the game development process. This methodology revolves around usability testing, encompassing the meticulous observation of how players interact with the game and how they perceive and respond to action feedback. The ultimate goal is to pinpoint areas where action feedback can be honed to facilitate deliberate and immersive gameplay.
-
-**Example:** To illustrate the significance of user-centric testing, let's consider a scenario within a puzzle-solving adventure game. Usability testing uncovers a recurring player dilemma: uncertainty regarding whether their puzzle-solving actions, such as interacting with objects, are adequately registered by the game. Players, in response, resort to clicking or interacting multiple times due to this uncertainty. In response, developers embark on a mission to enhance the visual and auditory cues, ensuring that players receive immediate and unmistakable confirmation when they correctly place a puzzle piece.
-
-
-- **Early and Iterative Testing:** The foundation of user-centric testing rests on early initiation, commencing during the nascent stages of game development. This approach unfolds iteratively as the game evolves. Each testing session delves into specific facets of action feedback.
-
-    - **Example:** In the puzzle-solving adventure game, the journey of usability testing commences during the alpha phase, well before the game's full content materializes. Throughout the development journey, regular testing sessions occur, each with a unique focus on various elements of action feedback.
-        
-    - **Best Practice:** Early and iterative testing ensures that action feedback undergoes a continuous process of refinement. This proactive approach averts the embedding of issues deep within the game, accommodating adjustments based on player feedback at various developmental milestones.
-
-
-- **Objective Observation:** The crux of user-centric testing lies in the objective observation of player interactions with the game. Observers abstain from intervening or steering players, instead, they watch attentively, noting instances of hesitation or confusion. These observations form the compass guiding the enhancements to action feedback.
-
-    - **Example:** During a usability testing session dedicated to the puzzle-solving adventure game, keen-eyed observers discern a recurring pattern—players attempting to interact with objects repeatedly, even after the interaction has registered. This revelation initiates discussions on how to make action feedback more conspicuous and efficient.
-        
-    - **Best Practice:** Observers act as silent witnesses to player actions, allowing organic player behaviors to surface. This method facilitates a nuanced understanding of where action feedback might require refinement or where clarity may be lacking.
-
-
-User-Centric Testing stands as a cornerstone in the quest for clear and responsive action feedback within games. By commencing early and iterating throughout development and by objectively observing player interactions, developers carve a path to identify and address issues related to action feedback. This commitment to delivering a more intuitive and player-centric gaming experience establishes a profound connection between developers and players, resulting in a gaming landscape that consistently surpasses player expectations.
-
-
-Clear Action Feedback is a linchpin in the DORK model, acting as the bridge between player intention and in-game execution. By crafting and sustaining these dynamic feedback systems, game developers empower players to engage with intentionality, fostering experiences that seamlessly align with their expectations. This holistic approach, interwoven into the DORK model, ensures that every player-initiated action resonates with precision, creating immersive and player-driven gameplay that transcends expectations.
+- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
+- Swink, Steve. *Game Feel: A Game Designer's Guide to Virtual Sensation*. 2009.
+- Microsoft. *Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*. Xbox Accessibility Guidelines.

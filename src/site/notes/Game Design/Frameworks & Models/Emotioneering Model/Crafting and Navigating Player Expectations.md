@@ -2,96 +2,85 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/crafting-and-navigating-player-expectations/","dg-note-properties":{}}
 ---
 
-In the dynamic realm of game design, orchestrating the delicate interplay between player expectations, theme, and genre lays the foundation for an enthralling gaming experience. This document explores the nuances of Acknowledging, Meeting, and Surprising Player Expectations, unveiling the potential for emotional resonance through strategic design choices.
+> **Status: Under Review.** This is Crafting Play's guide to understanding, establishing and deliberately changing player expectations.
 
-## Acknowledging Player Expectations
+A player approaches a waist-high obstacle in an action game and presses jump. The character doesn't jump. The player tries again, then looks for another route.
 
-Understanding the Unspoken Contract: Navigating Genre-Specific Conventions. 
-- Acknowledging player expectations involves recognizing the implicit agreement between game creators and players within a specific genre. Each genre carries established conventions and norms that form the unspoken contract, defining what players anticipate in terms of gameplay mechanics, narrative structure, and overall experience.
+Perhaps jumping isn't part of the game. If so, the problem doesn't necessarily lie in the controls. The player formed an expectation about what they could do, and the game didn't give them a good reason to understand otherwise.
 
+That expectation might have come from the genre, another game, the way the obstacle was presented, or something the game taught them earlier.
 
-**Role-Playing Realms:**
- - _Player Expectation:_ Character Progression, Decision-Making, and Narrative Depth.
- - _Acknowledgment:_ Exemplified in #The_Witcher 3, where robust character development and impactful choices resonate with RPG enthusiasts.
- - _Best Practice:_ **Genre Harmony:** Recognize and embrace established genre norms to deliver a familiar and enjoyable experience.
+## Acknowledging player expectations
 
-**Firefights and Fast-Paced Action:**
- - _Player Expectation:_ Adrenaline-Pumping Gameplay in First-Person Shooters.
- - _Acknowledgment:_ #Call_of_Duty embraces fast-paced gameplay and intense multiplayer modes to satisfy FPS expectations.
- - _Best Practice:_ **Community Insight:** Actively engage with player feedback to refine game elements and meet expectations.
+An expectation is a prediction the player makes about what the game offers, how it works or what will happen next. Genre conventions contribute to those predictions, but aren't requirements every game has to follow.
 
-## Meeting Player Expectations
+| Source | Example | Design responsibility |
+| --- | --- | --- |
+| Previous games | An RPG player expects items to change character abilities. | Account for what the player may assume without introducing unnecessary systems. |
+| Product promise | Trailers emphasize open-ended exploration. | Make sure the actual game supports the advertised experience. |
+| Interface and world | A handle suggests a door may be usable. | Establish readable distinctions between usable and decorative objects. |
+| Earlier play | A particular surface has always been climbable. | Preserve the learned rule or communicate a meaningful exception. |
+| Story and culture | The player interprets a gesture, symbol or character role in a particular way. | Investigate different interpretations rather than relying on one assumed audience. |
 
-Balancing Act: Executing Expectations with Finesse. 
-- Meeting player expectations involves a delicate balancing act, where game designers meticulously execute anticipated elements with precision. It's about fulfilling promises made by the implicit contract while adding layers of creativity and quality to enhance the overall gaming experience.
+The [[Clarity Model]] explains how the game communicates possibilities and rules. The [[SSM Framework]] is useful for considering the relationship between simulation, presentation and the mental model players build from them.
 
+A player familiar with #The_Witcher 3 may expect character progression, exploration and consequential decisions in another RPG. A player of #Call_of_Duty may expect familiar movement and shooting controls, depending on the modes and entries they played. Neither tells us what every RPG or FPS player wants.
 
-**Vast Explorable Realms:**
- - _Player Expectation:_ Freedom and Discovery in Open-World Exploration.
- - _Meeting Expectation:_ #The_Legend_of_Zelda: Breath of the Wild fulfills expectations with expansive landscapes and hidden secrets.
- - _Best Practice:_ **Quality Assurance:** Ensure meticulous execution of gameplay mechanics, narrative elements, and design.
+## Meeting expectations
 
-**Survival Horror Intensity:**
- - _Player Expectation:_ Tension and Atmospheric Elements in Horror Survival.
- - _Meeting Expectation:_ #Resident_Evil 7 delivers intense survival horror experiences with atmospheric settings.
- - _Best Practice:_ **Thematic Cohesion:** Maintain thematic consistency to amplify the impact of met expectations.
+Decide which expectations are part of the experience your game promises, which are useful conventions, and which don't serve the game.
 
-## Subverting Player Expectations
+| Expectation | Design example |
+| --- | --- |
+| Familiar controls | Keep frequently used movement and interaction inputs readable, unless a different control scheme serves the design. |
+| Opportunities to explore | In #The_Legend_of_Zelda: Breath of the Wild, exploration involves choosing destinations and using a broad range of traversal and interaction tools. |
+| Vulnerability in horror | #Resident_Evil 7 combines confined spaces, threats and limited resources in a survival horror experience. |
+| Fair and reliable rules | Make sure established action requirements and consequences hold across comparable situations. |
 
-Elevating the Experience: Intentional Subversions and Narrative Twists. 
-- Surprising player expectations is an art form that involves intentional subversions and narrative twists. It goes beyond the predictable, introducing elements that challenge conventions and elevate the gaming experience to new heights.
+Fulfillment depends on implementation. A game may advertise exploration, but a level full of invisible boundaries and inaccessible destinations can undermine that promise. Use QA to verify behavior and player research to understand whether the experience communicates what it offers.
 
+You don't need to add a feature because people expect it. If a game has no jump, teach the player a useful traversal language early and build spaces that support it. See [[The Genre Execution and Scoping Blueprint]] for decisions about convention and scope.
 
-**Narrative Curveballs:**
- - _Player Expectation:_ Linear Storytelling with Predictable Outcomes.
- - _Surprising Expectation:_ #Spec_Ops: The Line introduces unexpected narrative twists to challenge conventions.
- - _Best Practice:_ **Strategic Subversion:** Deliberately deviate for impact, ensuring surprises contribute to the overall narrative.
+## Subverting expectations
 
-**Innovative Gameplay:**
- - _Player Expectation:_ Familiar Mechanics in Genre Gameplay.
- - _Surprising Expectation:_ #Portal surprises players with innovative portal-based puzzles, subverting traditional expectations.
- - _Best Practice:_ **Narrative Fusion:** Integrate surprising elements to add depth to the story and resonate emotionally.
+Surprise works when the player had a reason to predict something different. Peter Howell's *Schematically Disruptive Game Design* (2011) examines the possibility of challenging learned gameplay expectations instead of relying entirely on familiar patterns.
 
-## Consideration of Cultural Elements
+In #Spec_Ops: The Line, familiar military shooter actions take on a different meaning as the story develops. Its authored events and choices are useful examples of how a game can challenge the expectations surrounding a genre. #Portal introduces a distinctive spatial puzzle mechanic and gradually teaches players a new way to reason about rooms.
 
-Designing for Diversity: Culturally Aware and Inclusive Game Spaces. 
-- The consideration of cultural elements is pivotal in game design. It involves designing with cultural awareness and inclusivity, ensuring that the gaming space respects diverse cultural perspectives and backgrounds.
+Neither case means unfamiliarity alone is enough. A rule change needs a purpose and a way for the player to understand what happened, even when that understanding comes later.
 
+See [[The Convention Subversion Framework]] and [[Balancing Predictability and Surprise - A Delicate Dance]] for designing deliberate deviations.
 
-- **Cultural Respect:**
-    - _Definition:_ Understanding and Respecting Diverse Cultural Perspectives.
-    - _Application:_ Ensure content and themes respect cultural sensitivities, avoiding stereotypes.
+## Cultural context and inclusive design
 
-- **Inclusive Design:**
-    - _Definition:_ Designing with Awareness of Diverse Player Demographics.
-    - _Application:_ Strive for inclusive design that considers the cultural backgrounds of players.
+Players don't all interpret the same visual, narrative or social signal in the same way. Cultural experience, language, local conventions and familiarity with a genre can change what someone expects.
 
+#Ghost_of_Tsushima (Sucker Punch Productions) is a useful production example. Lead concept artist Ian Jun Wei Chiew describes research into the Kamakura period, museum references and assistance from cultural experts and Japan Studio. Environment art lead Joanna Wang describes visits to Tsushima and explains that the game combines selected characteristics of the real island with other influences. The work is historical fiction, not a documentary recreation.
 
-The consideration of cultural elements is essential to create inclusive and culturally aware gaming experiences. One noteworthy example that exemplifies this principle is the game #Ghost_of_Tsushima developed by Sucker Punch Productions.
+The game offers Japanese voice acting and subtitle options. These give players ways to experience the presentation in different languages, but they don't independently establish historical accuracy, cultural authenticity or universal accessibility.
 
-#Ghost_of_Tsushima is an action-adventure game set in feudal Japan during the Mongol invasion of the island of Tsushima. The game not only acknowledges the rich cultural history of Japan but also strives for an authentic and respectful representation of the samurai and Japanese culture.
+For a project involving a real culture, establish a research process, consult relevant expertise and listen to people with different perspectives. Give localization and accessibility work proper ownership and test how the material reads in context. Avoid reducing a culture to a set of visual motifs or treating one person's approval as representative of everyone.
 
-#### **Cultural Respect:**
+## A practical expectation review
 
-The developers demonstrated a deep understanding of Japanese history, traditions, and aesthetics. The game's visual design, architecture, and landscapes are meticulously crafted to reflect the beauty of feudal Japan. The portrayal of samurai principles and the moral dilemmas faced by the protagonist align with cultural nuances.
+Consider a survival adventure where a player can restore power to a station but isn't intended to fight every enemy.
 
-#### **Inclusive Design:**
+| Step | Question | Example |
+| --- | --- | --- |
+| Discover | What might players assume before playing? | Familiar shooters may have taught them that every threat can be defeated. |
+| Establish | What does the game actually offer? | Evasion, distraction, limited defense and route planning. |
+| Teach | How will players learn that? | Give them a manageable encounter with a reason to try an alternative. |
+| Fulfill | Does the game reliably support those actions? | Check detection, pathing, supplies and safety states. |
+| Challenge | Which expectation is worth changing? | Later, a familiar distraction attracts a different response. |
+| Verify | Can players understand and adapt? | Observe what they try, then ask why they expected it to work. |
 
-While staying true to Japanese culture, #Ghost_of_Tsushima also caters to a global audience by offering a dynamic language option. Players can experience the game with Japanese voiceovers and English subtitles, providing an authentic linguistic experience. This inclusive design choice allows players to immerse themselves in the cultural richness of the setting while ensuring accessibility for a diverse player base.
+Treat those predictions as hypotheses until you've tested them with players. Recruit people with varied genre experience and relevant access needs, not just the team or the most vocal community members.
 
-#### **Impact:**
+When an expectation is wrong, decide whether the game should support the expected action, communicate the existing limitation better, or intentionally challenge the assumption. See [[Building and Maintaining Player Trust]] and [[Aligning Player Expectations Through Iterative Prototyping]].
 
-The consideration of cultural elements in #Ghost_of_Tsushima enhances the overall gaming experience. Players not only engage with a compelling narrative and gameplay but also gain insights into Japanese history and culture. The inclusion of cultural elements contributes to the game's critical acclaim and establishes it as a respectful and culturally sensitive work of art.
+## Further reading
 
-#### **Best Practice Takeaways:**
-
-**Thorough Research:** Conduct in-depth research to understand the cultural context, history, and traditions relevant to the game's setting.
-
-**Collaboration with Cultural Experts:** Collaborate with cultural consultants or experts to ensure accurate representation and avoid perpetuating stereotypes.
-
-**Inclusive Features:** Implement features that enhance inclusivity, such as language options, diverse character representations, and respectful portrayal of cultural practices.
-
-
-By considering cultural elements with care and respect, game developers can create immersive and inclusive experiences that resonate positively with players from different cultural backgrounds. "Ghost of Tsushima" stands as a shining example of how cultural awareness can elevate a game, turning it into a bridge that connects players across diverse cultural landscapes.
-
-In the intricate tapestry of game design, the synergy between meeting, acknowledging, and surprising player expectations is an art form. Through deliberate and intentional design choices, games become immersive experiences that not only meet the desires of players but also leave a lasting emotional impact. The harmonious interplay between player expectations, theme, and genre transforms games into captivating journeys that linger in the hearts and minds of players long after the controller is set down.
+- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
+- Howell, Peter. *Schematically Disruptive Game Design*. DiGRA, 2011.
+- Chiew, Ian Jun Wei. *From Brush to Blade: The Concept Art Process Behind Ghost of Tsushima*. PlayStation Blog, 2020.
+- Wang, Joanna. *Crafting the World of Tsushima*. PlayStation Blog, 2020.

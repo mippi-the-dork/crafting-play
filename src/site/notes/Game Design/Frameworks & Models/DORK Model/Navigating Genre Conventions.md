@@ -2,37 +2,41 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/navigating-genre-conventions/","dg-note-properties":{}}
 ---
 
-Genre Conventions stand as pillars within Deliberate Design, shaping player expectations and providing a foundation for immersive gaming experiences. This comprehensive guide delves into the nuanced realm of addressing and adhering to Genre Conventions while navigating the delicate balance of evolution and innovation within the DORK model.
+**Status: Under Review.** This is a practical overview. The genre research pages cover individual genres and their conventions in more detail.
 
-At the heart of Deliberate Design lies the acknowledgment and incorporation of Genre Conventions. These conventions encapsulate the expectations ingrained in players based on the genre they are engaging with. While adhering to these conventions provides familiarity, there's also a strategic space for innovation and deviation to keep the gaming experience fresh and captivating.
+Players bring knowledge from other games into yours. If they see a health bar, an inventory grid or a familiar first-person weapon view, they start making assumptions about what they can do. Those assumptions can save you a lot of onboarding work, provided the game actually behaves the way its presentation suggests.
 
-## **Adhering to Established Conventions:**
+Under Deliberate Design in the [[DORK Model]], a genre convention is a design decision to keep, adapt or challenge. It's not a rule you must blindly follow. [[Genre Dissection]] and the [[Genre Glossary]] help separate the core activity, supporting mechanics and themes that players associate with particular genres.
 
-#### **Role-Playing Game (RPG) Example:**
-- In an RPG, players anticipate a rich narrative, character progression, and an expansive world. Adhering to these conventions ensures that players feel at home within the genre, knowing they can embark on quests, engage in character development, and immerse themselves in a captivating story.
-#### **Best Practice:**
-- Establish a checklist of core conventions associated with the chosen genre early in the design process. Regularly refer to this checklist to ensure that fundamental elements align with player expectations. This adherence forms the bedrock of a familiar and satisfying gaming experience.
+## Keep what's doing useful work
 
-## **Strategic Evolution and Innovation:**
+Consider an RPG. Character progression, quests and choices about how to develop a character are familiar patterns. A large open world and a long scripted story may be expected by fans of certain RPGs, but aren't requirements for every RPG. A small dungeon crawler can meet its intended fantasy without either.
 
-#### **Shooter Genre Evolution:**
-- The first-person shooter (FPS) genre has evolved from straightforward shooting galleries to encompass intricate narratives and open-world exploration. This evolution caters to changing player preferences without completely abandoning the core mechanics that define the genre.
-#### **Best Practice:**
-- Regularly evaluate emerging trends and player preferences within the genre. Identify opportunities for evolution that align with player expectations. Strive for innovation that enhances, rather than disrupts, the core experience associated with the genre.
+Build a list of conventions your particular audience is likely to recognize. For each one, identify the job it does. Familiar input patterns can make a game easier to learn. Familiar progression rules can help players plan. A known story trope may help establish tone quickly.
 
-## **Knowing When to Break Conventions:**
+## Change a convention with a purpose
 
-#### **Narrative-Driven Platformer Breaks Mold:**
-- A platformer genre known for its focus on gameplay mechanics may break conventions by introducing a narrative-driven experience. This departure, if executed thoughtfully, can create a unique and memorable gaming encounter.
-#### **Best Practice:**
-- Break conventions when there's a compelling design rationale. Player feedback, market trends, and the desire to carve a distinct identity within the genre can serve as justifiable reasons. Ensure that the deviation enhances, rather than compromises, the overall player experience.
+Shooters have taken many different forms, from arena combat and tightly scripted campaigns to exploration-focused games and large multiplayer spaces. Those aren't steps on a single ladder of progress. Each serves different player goals.
 
-## **Striking the Balance:**
+| Decision | Example | Question to test |
+|---|---|---|
+| Keep | Familiar aim and movement controls in a shooter | Can players focus on the new mechanics immediately? |
+| Adapt | An exploration shooter with fewer fights and more navigation | Does the new pacing support the fantasy, or do players keep waiting for combat? |
+| Break | A narrative platformer where retreat is sometimes the intended solution | Does the game teach the player to reconsider the usual goal? |
+| Combine | A strategy game with RPG-style character progression | Do the systems produce interesting choices, or does grinding undermine strategy? |
 
-#### **Hybrid Genre Example:**
-- Some games successfully blend genres, such as action-adventure and role-playing elements. While introducing new elements, these games maintain a delicate balance to preserve the essence of both genres.
-#### **Best Practice:**
-- Striking a balance requires meticulous design and constant iteration. Player feedback plays a pivotal role in gauging the success of this equilibrium. Regularly test and refine the game to ensure that the fusion of genres enhances, rather than dilutes, the gaming experience.
+A platformer that focuses on story instead of speed doesn't necessarily betray its genre. But if your levels and rewards tell players to race to the exit, don't be surprised when they skip conversations. Match the signals and incentives to the experience you're building.
 
+## Hybrid genres
 
-Navigating Genre Conventions in Deliberate Design is a nuanced dance between the familiar and the innovative. By understanding and adhering to established conventions while strategically evolving and, when necessary, breaking the mold, game developers can craft experiences that not only meet but exceed player expectations. This intentional and player-centric approach, integrated into the DORK model, propels games into a realm where innovation and tradition coexist harmoniously, resulting in gaming experiences that resonate deeply with diverse player communities.
+An action-adventure game might borrow RPG-style upgrades to give players more control over how they explore and fight. Test whether those upgrades complement the adventure instead of turning exploration into a checklist of stat requirements.
+
+Combining features is cheap on a pitch deck. In a build, the systems have to share the player's time, attention and goals. An upgrade system that rewards repetition may interfere with a competitive game built around equal starting conditions. Either adjust the upgrade rules or establish separate modes.
+
+Use [[The Hybridization Collision Matrix]] to look at those conflicts and [[The Genre Execution and Scoping Blueprint]] to assess what the idea costs to build. For purposeful departures, see [[The Convention Subversion Framework]] and [[Crafting and Navigating Player Expectations]].
+
+## A review exercise
+
+Pick three games that your intended players are likely to know. Write down the convention, its purpose, whether your game preserves it, and how you will communicate any changes. Ask new players what they expect to happen before an interaction. If their guesses are consistently wrong, decide whether that surprise is part of the intended experience or something you need to clarify.
+
+Peter Howell's *Schematically Disruptive Game Design* (2011) offers a research perspective on challenging learned expectations. It isn't a recipe for which conventions to change. Use it alongside the observed behavior of your own players.

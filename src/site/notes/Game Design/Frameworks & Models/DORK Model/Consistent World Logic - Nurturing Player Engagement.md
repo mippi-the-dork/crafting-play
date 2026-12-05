@@ -2,39 +2,82 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/consistent-world-logic-nurturing-player-engagement/","dg-note-properties":{}}
 ---
 
-  In the realm of game design, Consistent World Logic is an essential tenet that plays a pivotal role in the Deliberate Design facet of the DORK model. This principle is grounded in the commitment to align the game world with players' mental models, fostering an environment where in-game actions yield logical and predictable outcomes. The purpose of this document is to delve into the nuances of Consistent World Logic, providing comprehensive insights, real-world examples, and best practices to not only mitigate confusion but also elevate player engagement.
+> **Status: Under Review.** This page applies the Deliberate Design, Organic Integration and Reliable Consistency principles of Mippi's [[DORK Model]] to world rules.
 
-## **Understanding Consistent World Logic:**
-Consistent World Logic serves as the foundation upon which immersive and captivating gaming experiences are constructed. At its core, this principle advocates for the idea that players, when interacting with the game world, should be able to discern the consequences of their actions based on a comprehensible set of rules. By upholding internal coherence, developers establish a sense of trust, reducing player frustration and bewilderment. The intrinsic link between cause and effect within the game world is fundamental to this principle.
+A player burns a wooden barricade to reach a room. Later, they find another barricade made from the same material, use the same tool and get no reaction. Is this a different kind of wood? Is the tool out of fuel? Did the level designer forget to mark the object as flammable?
 
-## **Best Practices for Implementation:**
+From the player's perspective, those possibilities may look exactly alike.
 
-#### **Establish Clear Cause-Effect Relationships:**
- - Consider a role-playing game (RPG) where consistent positive interactions with non-playable characters (NPCs) result in better quest rewards. This alignment fortifies the cause-effect relationship and seamlessly meets player expectations.
- - Articulate and adhere to well-defined cause-effect relationships, ensuring that players can anticipate outcomes based on their actions. This transparency enhances player agency and engagement.
-#### **Align Environmental Elements with Narrative:**
- - In an adventure game, specific flora might be intrinsically tied to magical properties within the game's lore. Consistently encountering this flora sparks expectations of magical occurrences, harmonizing environmental elements with established narrative lore.
- - Immerse narrative elements into the game environment, ensuring that environmental cues align seamlessly with established lore, thereby cultivating a cohesive world logic that enhances player immersion.
-#### **Provide Feedback for Consistency:**
- - In a scenario where a character gains strength through training, the inclusion of consistent visual or auditory cues, such as character animations or sound effects, serves to reinforce this growth. Consistent feedback mechanisms communicate changes in the game world, aiding players in comprehending the cause-effect dynamics.
- - Incorporate robust feedback mechanisms that consistently and intuitively communicate changes in the game world. This not only reinforces Consistent World Logic but also contributes to a more engaging player experience.
-#### **Avoid Arbitrary Deviations:**
- - Imagine a simulation game where specific resource management strategies consistently lead to success. Introducing an unexpected failure without clear justification could confound players, leading to frustration.
- - Minimize arbitrary deviations from established rules, and when introducing changes, offer transparent justifications. This ensures that players can understand the reasoning behind unexpected outcomes, maintaining their trust in the game's internal logic.
-#### **Iterative Testing with Player Feedback:**
- - Through rigorous playtesting, if players frequently express confusion or frustration regarding unexpected outcomes, leverage this feedback iteratively to refine Consistent World Logic. Actively involving players in the testing process ensures that their perspectives are integral to the game's logical framework.
- - Actively involve players in the testing process, utilizing their feedback as a compass to navigate potential inconsistencies and refine the game's logical framework. Iterative testing not only identifies issues but also aligns the game more closely with player expectations.
+Consistent world logic means the game establishes relationships between objects, states, actions and consequences that players can learn and use. It doesn't require realistic physics or a complete simulation. A world where plants glow in the presence of magic can be internally consistent if the game follows its own rules.
 
-## **Building Consistency through Narrative Integration:**
+## The rule, the state and the player's understanding
 
-In addition to the core principles outlined above, the integration of narrative elements into Consistent World Logic is crucial for creating a rich and engaging gaming experience. Narrative Integration ensures that the game world's logic not only aligns with mechanical interactions but also resonates with the overarching story, fostering a deeper connection between players and the virtual universe they inhabit.
+The [[SSM Framework]] distinguishes the simulation, its presentation and the player's mental model. A mental model is a working explanation of how the player believes the game operates. That explanation may differ from the rules actually implemented.
 
-#### **Narrative-Driven World Building:**
- - In a science fiction game, consistent application of futuristic technology within the game world not only adheres to Consistent World Logic mechanically but also weaves seamlessly into the narrative, enriching the overall storytelling experience.
- - Develop a comprehensive narrative that informs the game world's rules and logic. This approach ensures that the consistency extends beyond mechanics, enhancing the player's sense of immersion in a logically coherent virtual universe.
-#### **Character Arcs and Logical Progression:**
- - If a character gains new abilities throughout the game, ensuring these enhancements align logically with the character's story arc reinforces both narrative coherence and Consistent World Logic.
- - Craft character arcs that seamlessly integrate with game mechanics. The progression of characters, both in terms of story and abilities, should adhere to a logical and consistent framework, contributing to a harmonious player experience.
- 
+| Layer | Example |
+| --- | --- |
+| Rule | Dry wood can ignite when exposed to a suitable source of heat. |
+| Current state | The wooden barricade has become wet from rain. |
+| Presentation | The wood looks wet, and steam appears when heat is applied. |
+| Player understanding | This material generally burns, but its condition matters. |
 
-Consistent World Logic in Deliberate Design stands as a linchpin for crafting captivating and immersive gaming experiences. The meticulous adherence to established best practices, including defining cause-effect relationships, integrating narrative elements, providing feedback mechanisms, avoiding arbitrary deviations, and embracing iterative testing, ensures the game world remains coherent, logical, and a source of delight for players. By prioritizing Consistent World Logic, game developers can forge stronger connections with their audience, fostering an environment where players feel empowered, engaged, and eager to explore the intricacies of the virtual worlds they inhabit.
+A different outcome can be consistent if the relevant state is different. The difficulty is making the difference available to the player at the right time.
+
+See [[Clarity Model]] for the game's shared language of rules and signals.
+
+## Establish cause and effect
+
+Design the rule before authoring the content that uses it. Define its conditions, outcome and important exceptions. The player doesn't need every internal parameter, but the team needs a shared understanding of what the system is meant to do.
+
+| Situation | Rule to establish | Useful feedback |
+| --- | --- | --- |
+| RPG character relationship | Repeated helpful actions may change a character's willingness to assist. | New behavior, dialogue or opportunities when the relationship changes. |
+| Magical flora | A plant responds to a particular magical influence. | A recognizable change of color, movement, sound or other state indication. |
+| Character training | Practice or progression unlocks an ability under defined conditions. | A readable change in ability availability and its effect in play. |
+| Resource management | Income and consumption depend on known systems and circumstances. | Explain an unexpected shortage through relevant state or event information. |
+| Science fiction equipment | Certain devices require a compatible source of power. | Shared indications of connection, failure and operation. |
+
+These are illustrative rules, not prescriptions. A character may dislike being helped, and a magical plant may have several effects. Decide what makes the rule meaningful and avoid treating every positive interaction as an automatic reward.
+
+## Design shared patterns
+
+When dozens of features rely on the same relationship, don't force every level designer to implement it independently. Work with engineering to define a shared gameplay component or rule interface where appropriate.
+
+A simple pattern record might look like this:
+
+| Field | Example for a powered door |
+| --- | --- |
+| Purpose | Gate access until a power circuit is restored. |
+| Valid states | Unpowered, powered and closed, opening, open, blocked. |
+| Player action | Request an interaction with the door. |
+| Rule | Opening requires power and a clear path for the door. |
+| Signals | Recognizable power indicator, opening behavior and a distinct obstruction response. |
+| Exceptions | A manual override may bypass the power condition on designated doors. |
+| Ownership | Design owns the behavior requirements, engineering implements and tests shared logic with QA, art and audio define compatible presentation. |
+
+This record is a working example, not an engine-specific architecture. Reuse the rules where they serve the experience and allow authored exceptions that have a recognizable purpose.
+
+Test state combinations early. A door might work in an isolated map but fail when the player restores power while it is obstructed, reloads a checkpoint, or activates a remote switch. Shared logic reduces duplicated implementation work but doesn't remove the need to verify the actual encounter.
+
+## World building and character progression
+
+Narrative can give the rules context. If electricity is scarce, a level might show islands of working technology connected to a particular power source. The player learns about the world by observing which devices operate and understanding why.
+
+Character progression can work in much the same way. A character learns to use a new tool through an encounter, and that capability becomes available in later spaces. Not every ability needs an elaborate story justification, but changes should be compatible with the player's understanding of the character and the game.
+
+Sometimes the design deliberately contradicts a familiar rule. A magical storm could change the behavior of equipment, or an unreliable narrator might misrepresent an event. Establish the new conditions when the experience requires it and let the player learn from the change. See [[Thematic Consistency]] and [[Balancing Predictability and Surprise - A Delicate Dance]].
+
+## Testing world logic
+
+Ask a playtester to predict what will happen before they act. Then watch what happens and ask them to explain the result.
+
+If they predict the wrong outcome, investigate the source of their expectation. Did the game teach an inaccurate rule? Did a similar object behave differently? Is the current state unreadable? Did the mechanic simply fail?
+
+| Finding | First step |
+| --- | --- |
+| Comparable objects behave differently without a meaningful distinction. | Inspect their rule definitions and implementation. |
+| Players can't identify which condition changed. | Improve the relevant state signals. |
+| A readable exception invalidates a useful strategy everywhere else. | Revisit the scope and purpose of the exception. |
+| The story implies a consequence the mechanics never support. | Agree on whether to change the story, the rule or the expectation. |
+
+Use [[Building and Maintaining Player Trust]] to examine the expectations involved and [[Design Health Check Workbook]] to record the correction and follow-up test.
