@@ -55,7 +55,7 @@ Learn the production side as well. A change to the story can introduce new anima
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.

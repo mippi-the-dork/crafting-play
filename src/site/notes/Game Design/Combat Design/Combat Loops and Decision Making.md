@@ -71,4 +71,4 @@ Prototype a recovery opportunity that changes the next decision without simply r
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

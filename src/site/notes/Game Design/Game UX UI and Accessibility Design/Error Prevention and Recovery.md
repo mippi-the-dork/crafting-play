@@ -44,7 +44,7 @@ Now compare it with deleting a character save. The cost of a mistaken activation
 | Irreversible action | Explain consequence before commitment |
 | Unknown transaction outcome | Check authoritative result before retrying |
 
-Microsoft's XAG 115 addresses error messages and destructive actions. Use it as guidance alongside the actual game's recovery rules.
+Microsoft's [XAG 115](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-115-error-messages) addresses error messages and destructive actions. Use it as guidance alongside the actual game's recovery rules.
 
 ## Test an interrupted recovery
 
@@ -54,4 +54,4 @@ In a networked inventory flow, Undo needs a defined transaction. It may not be p
 
 ## Further reading
 
-- Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).

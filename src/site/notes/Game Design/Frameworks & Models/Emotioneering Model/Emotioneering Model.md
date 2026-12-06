@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotioneering-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
+> **Status: Under Review.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070) (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
 
 Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech. The [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative and quest design study path]] puts those emotional techniques alongside playable objectives, character actions and consequences.
 
@@ -699,6 +699,6 @@ This is a Crafting Play application inspired by Freeman's character and emotiona
 
 ## Further Reading
 
-- Freeman, David E. (2003, copyright 2004). *Creating Emotion in Games: The Craft and Art of Emotioneering*. New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.
-- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*. A K Peters. A different framework for analyzing emotions and motivations in games.
-- Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press. A practical approach to player experience goals, prototyping and testing.
+- Freeman, David E. (2003, copyright 2004). [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.
+- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters. A different framework for analyzing emotions and motivations in games.
+- Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. A practical approach to player experience goals, prototyping and testing.

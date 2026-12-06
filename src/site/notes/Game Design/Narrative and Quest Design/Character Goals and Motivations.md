@@ -55,7 +55,7 @@ Motivation doesn't always require an AI simulation. A small conditional dialogue
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Player empathy and connection]].
 - [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player motivations and goals]].
 

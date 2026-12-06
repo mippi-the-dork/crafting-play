@@ -8,6 +8,8 @@ Calling a game a shooter tells you something about how it plays. Calling it horr
 
 Genre dissection is the process of separating those characteristics so you can make better design decisions. You're looking at what players actually do, what the rules make possible, what players expect and why the experience matters to them. The labels are useful when they help you ask the right questions. If you're studying the subject for the first time, the [[Game Design/Welcome\|Welcome page]] provides a route through the basic design concepts and genre analysis. [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|Core Mechanics and Systems Design]] helps you translate those activities and expectations into rules you can build. The [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design section]] shows how to make those activities possible within playable spaces.
 
+[[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains how to apply genre research and developer accounts without assuming they predict what your audience will enjoy.
+
 ## What is a genre?
 
 A genre is a recognizable grouping of games based on shared patterns. Depending on the context, people may group games by interaction, structure, theme, experience, audience or platform conventions. The boundaries overlap and change over time.
@@ -255,6 +257,6 @@ See [[Game Design/Genre Dissection/Game Genres/Action#A playable action loop: th
 
 - Thomas H. Apperley, *Genre and Game Studies: Toward a Critical Approach to Video Game Genres* (2006), *Simulation & Gaming*.
 - Dominic Arsenault, *Video Game Genre, Evolution and Innovation* (2009), *Eludamos*.
-- Jesse Schell, *The Art of Game Design: A Book of Lenses*.
-- Peter Howell, *Schematically Disruptive Game Design* (2011).
+- Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059).
+- Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
 - Supergiant Games, *Hades FAQ* and *Hades: Now Out of Early Access!* (2020). Mega Crit, *Slay the Spire* press kit. SUPERHOT Team, official game description.

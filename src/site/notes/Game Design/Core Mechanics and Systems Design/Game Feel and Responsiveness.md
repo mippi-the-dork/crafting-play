@@ -133,7 +133,7 @@ Design owns the target interaction feel and decision cost. Audio, animation and 
 
 ## Further reading
 
-- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008).
-- Don Norman, *The Design of Everyday Things*, revised edition (2013).
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] support consistent motion and feedback, but they still need playtesting.

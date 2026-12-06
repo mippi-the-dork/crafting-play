@@ -8,7 +8,7 @@ A player can jump, dash and climb. Those are actions. Using them to navigate a r
 
 The important difference is that a list of actions doesn't tell us what players do with them. And knowing what they do doesn't automatically tell us how they'll feel about it. If you need to work out how an individual action behaves, start with [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|player actions and interactions]]. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|interviews]] offer different evidence about actions, activities and experience.
 
-Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, *Towards the Definition of a Framework and Grammar for Game Analysis and Design*, explicitly connects the layers through rules and goals. It also uses his [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to describe experience.
+Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content), explicitly connects the layers through rules and goals. It also uses his [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to describe experience.
 
 ## A.G.E. Architectural Pipeline
 
@@ -380,7 +380,7 @@ Greybox both routes using the same movement and interaction contract. Record the
 
 ## Further Reading
 
-- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*.
-- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*. International Journal of Computer and Information Technology, 3(2). See the proposed layers, rules and goals, and case studies.
+- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891).
+- Dillon, Roberto (2014). [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content). International Journal of Computer and Information Technology, 3(2). See the proposed layers, rules and goals, and case studies.
 - Dillon, Roberto (2020). *Analyzing Games with the AGE and 6-11 Frameworks*. In *The Digital Gaming Handbook*.
-- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).

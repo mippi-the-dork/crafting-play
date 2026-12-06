@@ -74,6 +74,6 @@ Don't turn understanding motivation into a way to exploit players' vulnerabiliti
 
 ## Further reading
 
-- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.
-- Ryan, Richard M. and Edward L. Deci. *Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*. Contemporary Educational Psychology, 2000.
+- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.
+- Ryan, Richard M. and Edward L. Deci. [*Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*](https://doi.org/10.1006/ceps.1999.1020). Contemporary Educational Psychology, 2000.
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.

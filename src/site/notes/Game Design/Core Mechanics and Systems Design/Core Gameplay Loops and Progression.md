@@ -119,5 +119,5 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016), ACE conference proceedings.
-- Carlo Fabricatore, *Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay* (2018).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Carlo Fabricatore, [*Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay*](https://pure.hud.ac.uk/en/publications/underneath-and-beyond-mechanics-an-activity-theoretical-perspecti/) (2018).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

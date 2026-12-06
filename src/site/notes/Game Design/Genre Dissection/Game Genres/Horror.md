@@ -24,7 +24,7 @@ Give players enough evidence to understand their options without revealing every
 
 A useful greybox exercise is a small route through three rooms with a threat that enters from two possible directions. Give the player one way to observe it and one way to avoid it. Test how they describe their decisions before and after a failure. Are they afraid of what might happen, or irritated because they don't know which action the game recognizes?
 
-For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* (2015) discusses the design goal of a single threatening creature and a vulnerable player. Peter Howell's *Schematically Disruptive Game Design* (2011) examines how disrupting learned expectations can be applied to horror. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for adjacent labels.
+For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* (2015) discusses the design goal of a single threatening creature and a vulnerable player. Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) examines how disrupting learned expectations can be applied to horror. See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for adjacent labels.
 
 **Games to study**
 

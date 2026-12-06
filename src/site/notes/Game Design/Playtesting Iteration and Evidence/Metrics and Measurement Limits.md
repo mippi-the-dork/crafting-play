@@ -60,8 +60,8 @@ The observed completion fraction by the cutoff is 12 of 20, or 60%. Among the 17
 
 ## Further reading
 
-- NIST/SEMATECH, *e-Handbook of Statistical Methods*, confidence intervals for proportions and exploratory data analysis.
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), confidence intervals for proportions and exploratory data analysis.
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.
 

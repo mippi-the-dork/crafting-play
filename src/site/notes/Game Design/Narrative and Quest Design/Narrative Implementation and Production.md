@@ -79,7 +79,7 @@ See [[Game Design/Narrative and Quest Design/Quest States and Dependencies#Keep 
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - inkle, *Writing with Ink* and *Running Your Ink*.
 
 Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] to agree which deliverables narrative, design, art, engineering and QA need from each other.

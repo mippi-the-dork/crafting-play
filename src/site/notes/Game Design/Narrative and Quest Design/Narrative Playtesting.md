@@ -83,5 +83,5 @@ See [[Game Design/Narrative and Quest Design/Player Identity and Role#Make the r
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
-- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).

@@ -8,7 +8,7 @@
 
 Chess is a two-player, turn-based strategy game. Both players can see the board. Their legal moves depend on the current position, and a move changes what their opponent can do next. The usual scoring system rewards a win with 1 point, a draw with half a point and a loss with 0. Compare the fixed rules and opposing outcomes with the [[Game Design/Theory/Case Studies/Upcoming Case Studies/Civilization - Game Theory\|Civilization case study]], where resources, diplomacy and several players complicate the model.
 
-The FIDE *Laws of Chess* effective January 1, 2023, specify legal moves, checkmate and drawing conditions. A particular digital adaptation or tournament may add time controls and administrative rules.
+The FIDE [*Laws of Chess*](https://handbook.fide.com/chapter/e012023) effective January 1, 2023, specify legal moves, checkmate and drawing conditions. A particular digital adaptation or tournament may add time controls and administrative rules.
 
 ## Game theory lens: Perfect information
 
@@ -75,4 +75,4 @@ For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of 
 
 ### References
 
-International Chess Federation (FIDE), *Laws of Chess* (2023). John Nash (1950), *Equilibrium Points in N-Person Games*. The game tree is original and does not describe a specific actual chess position.
+International Chess Federation (FIDE), [*Laws of Chess*](https://handbook.fide.com/chapter/e012023) (2023). John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). The game tree is original and does not describe a specific actual chess position.

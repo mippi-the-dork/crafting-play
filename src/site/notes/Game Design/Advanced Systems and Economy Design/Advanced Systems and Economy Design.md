@@ -42,9 +42,9 @@ Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simul
 
 ## Further reading
 
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
-- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+- Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 
 Changes to shared economy rules can affect every reward and price. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] before committing a change to production.
 

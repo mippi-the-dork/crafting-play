@@ -138,5 +138,5 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 ## Further reading
 
 - Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.
-- Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*.
-- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006). See the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] for its application to player motivation.
+- Tracy Fullerton, [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009).
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006). See the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] for its application to player motivation.

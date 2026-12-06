@@ -483,8 +483,8 @@ These are hypotheses informed by 6-11, not categories you can reliably assign to
 
 ## Further Reading
 
-- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*. A K Peters.
-- Dillon, Roberto (2011). *The 6-11 Framework: A New Approach to Video Game Analysis and Design*. GAMEON Asia 2011, 25-29.
+- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters.
+- Dillon, Roberto (2011). [*The 6-11 Framework: A New Approach to Video Game Analysis and Design*](https://researchonline.jcu.edu.au/24659/). GAMEON Asia 2011, 25-29.
 - Dillon, Roberto (2020). *Analyzing Games with the AGE and 6-11 Frameworks*. In *The Digital Gaming Handbook*, 3-17. CRC Press.
 - Teoh, Ai Ni, Divjyot Kaur, Roberto Dillon and Dayana Hristova (2020). *Developing Gaming Instinctual Motivation Scale (GIMS): Item Development and Pre-Testing*. In *Game User Experience and Player-Centered Design*, 163-182. Springer.
 - Teoh, Ai Ni, Roberto Dillon and Divjyot Kaur (2023). *The Validation and Psychometric Properties of the Gaming Instinctual Motivation Scale*. European Journal of Investigation in Health, Psychology and Education, 13(9), 1895-1908.

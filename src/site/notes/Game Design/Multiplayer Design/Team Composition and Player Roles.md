@@ -78,4 +78,4 @@ See [[Game Design/Advanced Systems and Economy Design/Character Builds and Speci
 
 ## Further reading
 
-- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
+- Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

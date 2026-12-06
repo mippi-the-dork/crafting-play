@@ -6,7 +6,7 @@
 
 Agency isn't the number of branches on a dialogue graph. It's the ability to act with intent and see that the action makes a meaningful difference within the game. The game can constrain a choice and still support agency. It can also promise a hundred choices that have no recognizable effect.
 
-Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali's *Agency Reconsidered* (2009) investigates agency through the relationship between what players want to do and what the game supports. That makes the player's expectations and the underlying rules important.
+Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali's [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009) investigates agency through the relationship between what players want to do and what the game supports. That makes the player's expectations and the underlying rules important.
 
 ## What does a choice affect?
 
@@ -47,7 +47,7 @@ A strategic choice makes a different promise. If the player is told a battery ca
 > [!NOTE] Agency isn't the same as branch count
 > A small number of understandable choices can support more agency than dozens of options that lead to indistinguishable results.
 
-Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine the relationship between a player's desires and the actions a game supports in *Agency Reconsidered* (2009). Use that relationship to check whether a choice is communicating an action the game can actually resolve.
+Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine the relationship between a player's desires and the actions a game supports in [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009). Use that relationship to check whether a choice is communicating an action the game can actually resolve.
 
 ## Audit the promise and acknowledgment
 
@@ -62,5 +62,5 @@ A long-term consequence can remain uncertain. Don't confuse that uncertainty wit
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
-- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009).
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].

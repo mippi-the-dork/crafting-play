@@ -95,7 +95,7 @@ See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness
 
 ## Further reading
 
-- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).
-- Microsoft, *Xbox Accessibility Guidelines*, 103 (Additional channels for visual and audio cues).
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues).
 
 The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] connect combat response to the character, the input path and the view of threats.

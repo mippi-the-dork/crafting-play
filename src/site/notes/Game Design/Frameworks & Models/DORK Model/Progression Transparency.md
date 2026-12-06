@@ -56,7 +56,7 @@ A game built around discovery may deliberately hide future content. You can comm
 
 An unlock can help a player set a goal. It can also turn an enjoyable activity into work if the reward is the only reason left to do it. In the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]], competence concerns the experience of effectiveness, autonomy concerns volition, and relatedness concerns meaningful connection. Progression can support those needs, but earning XP isn't the same as becoming competent or having a meaningful choice.
 
-Penelope Sweetser and Peta Wyeth's *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005) includes clear goals, feedback, challenges and skills among its eight elements. The paper's initial evaluation concerns expert reviews of two real-time strategy games. Use these ideas as review questions, not a formula that guarantees enjoyment across genres.
+Penelope Sweetser and Peta Wyeth's [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005) includes clear goals, feedback, challenges and skills among its eight elements. The paper's initial evaluation concerns expert reviews of two real-time strategy games. Use these ideas as review questions, not a formula that guarantees enjoyment across genres.
 
 Balance reward and effort around what you're trying to encourage. If collecting resources is meant to support exploration, don't make the most efficient way to progress repeating the same short route for hours. If difficulty rises with character stats, make sure the player still has a reason to improve their capabilities or learn new strategies.
 
@@ -111,7 +111,7 @@ Use [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progre
 
 ## Further reading
 
-- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005), *ACM Computers in Entertainment*.
-- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).
+- Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005), *ACM Computers in Entertainment*.
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
 - PlayStation, *Fight Like a God: A Combat Guide for God of War Ragnarök* and *10 Gameplay Tips for God of War Ragnarök* (2022).
 - Wizards of the Coast, *Magic: The Gathering Arena*, getting-started and ranked-season documentation.

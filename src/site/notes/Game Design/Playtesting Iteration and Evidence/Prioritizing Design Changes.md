@@ -77,7 +77,7 @@ Don't prioritize by adding unrelated numbers into a single score. Explain what t
 
 ## Further reading
 
-- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 When changes compete for limited staff and time, combine your evidence with [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]].

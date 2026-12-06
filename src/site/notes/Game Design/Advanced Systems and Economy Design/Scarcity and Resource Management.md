@@ -45,4 +45,4 @@ Take the [[Game Design/Advanced Systems and Economy Design/Economy Design Practi
 ## Further reading
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

@@ -93,6 +93,6 @@ Use a participant code rather than collecting unnecessary identifying data. Reta
 
 ## Further reading
 
-- Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in *Games User Research*.
-- Tom Knoll, *The think-aloud protocol* (2018), in *Games User Research*.
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Tom Knoll, *The think-aloud protocol* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

@@ -672,7 +672,7 @@ This is a filled-in example for the fictional FPS, RTS and automation pitch. The
 
 ## Further Reading
 
-Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press.
+Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press.
 
 Fullerton's book teaches a playcentric, iterative approach that includes player experience goals, prototyping and playtesting. This workbook is Crafting Play's own approach to evaluating hybrid genre concepts. Its named protocols and sample thresholds are not attributed to Fullerton.
 

@@ -87,7 +87,7 @@ See [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Des
 
 ## Further reading
 
-- Hunicke, Robin, Marc LeBlanc and Robert Zubek. *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI, 2004.
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek. [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI, 2004.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
 - Hope, Alistair. *Building Fear in Alien: Isolation*. Game Developers Conference, 2015.
 - Ridge, Simon and Tobias Kleanthous. *How Creative Assembly Brought an Iconic Monster to Life in Alien: Isolation*. PlayStation Blog, 2014.

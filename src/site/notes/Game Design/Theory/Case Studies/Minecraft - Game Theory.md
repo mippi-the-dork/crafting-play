@@ -113,7 +113,7 @@ Repeated interactions can make future trade, assistance or retaliation matter mo
 
 ### 2. Tit-for-Tat and Reputation Enforcement
 
-Tit-for-tat begins with cooperation and then mirrors the other player's previous action. Axelrod and Hamilton (1981), *The Evolution of Cooperation*, examine repeated cooperation using particular assumptions. Such a policy can also create retaliatory cycles when people misinterpret accidents. Real communities need proportionate responses, forgiveness and dispute resolution. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]].
+Tit-for-tat begins with cooperation and then mirrors the other player's previous action. Axelrod and Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396), examine repeated cooperation using particular assumptions. Such a policy can also create retaliatory cycles when people misinterpret accidents. Real communities need proportionate responses, forgiveness and dispute resolution. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]].
 
 ## Signaling Theory and Costly Signaling in Faction Diplomacy
 
@@ -260,4 +260,4 @@ Test a visible stock meter, an enforced quota and a voluntary agreement separate
 
 ### References
 
-Mojang Studios, *All Game Modes in Minecraft* and *Spawning and Dying in Minecraft*. Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), *Equilibrium Points in N-Person Games*. Robert Axelrod and William D. Hamilton (1981), *The Evolution of Cooperation*. John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
+Mojang Studios, *All Game Modes in Minecraft* and *Spawning and Dying in Minecraft*. Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.

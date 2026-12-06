@@ -12,7 +12,7 @@ Subversion means deliberately challenging one of those expectations. It's a desi
 
 The genre contract is shorthand for the expectations a game establishes through its presentation, rules, prior examples and promises. It's not a literal contract, and not every player arrives with the same expectations. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].
 
-A mental model is a player's working explanation of how the game works. When the game introduces a familiar situation, players apply that explanation. Peter Howell's *Schematically Disruptive Game Design* (2011) considers deliberate disruption of learned gameplay expectations, particularly in horror. The following framework applies that idea to practical design decisions.
+A mental model is a player's working explanation of how the game works. When the game introduces a familiar situation, players apply that explanation. Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) considers deliberate disruption of learned gameplay expectations, particularly in horror. The following framework applies that idea to practical design decisions.
 
 | Type of convention | Example | Risk when changing it |
 |---|---|---|
@@ -178,7 +178,7 @@ See [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward di
 
 ## Further reading
 
-- Peter Howell, *Schematically Disruptive Game Design* (2011).
-- Don Norman, *The Design of Everyday Things* (2013), for conceptual models and signifiers.
-- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009).
+- Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/) (2013), for conceptual models and signifiers.
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 - Mobius Digital, official *Outer Wilds* game description.

@@ -182,6 +182,6 @@ When you investigate quitting or win trading, specify which rewards players can 
 
 ## Further Reading
 
-- Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press. A formal treatment of strategic games and equilibria.
+- Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. A formal treatment of strategic games and equilibria.
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.

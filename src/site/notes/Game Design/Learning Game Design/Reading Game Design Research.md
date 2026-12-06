@@ -1,0 +1,54 @@
+---
+{"dg-publish":true,"permalink":"/game-design/learning-game-design/reading-game-design-research/","dg-note-properties":{}}
+---
+
+> **Status: Guide.** Use this page when a framework, study or example informs a design decision.
+
+A source is useful when you know what it can tell you. A paper about player motivation can help you ask why someone plays. It can't tell you that a particular reward will make your game fun.
+
+## Know what kind of evidence you have
+
+- **Published research:** Read the question, method, participants and result. Check what the authors measured and where they say the findings may not apply.
+- **Design framework:** Use its terms to organize a question. A framework may be a proposed way to analyze games rather than an experimentally tested prediction.
+- **Developer account:** A talk, postmortem or interview explains an approach in a particular production context. It may not establish how well that approach works in other games.
+- **Official documentation:** A manual or guideline describes a rule, feature or recommended practice. Check the game version or platform when the details matter.
+- **Crafting Play example:** The fictional games, worksheets, payoff tables and interactive models on this site are teaching tools. Their values are design assumptions unless the text identifies actual data.
+
+These sources answer different questions. A book on usability helps you design a readable interface. A recording of somebody using your interface helps you decide whether they understood it. Neither replaces the other.
+
+## Separate the source from the design proposal
+
+The [original MDA paper](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) introduces Mechanics, Dynamics and Aesthetics as a way to examine games. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|The handbook's MDA guide]] applies those terms to design reviews and fictional examples. Those exercises are ours, not experiments reported in the paper.
+
+The [2006 study by Ryan, Rigby and Przybylski](https://doi.org/10.1007/s11031-006-9051-8) investigated motivation and psychological need satisfaction in games. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS guide]] uses that research to raise questions about player experience. An informal checklist is not the same as a validated questionnaire, and a change in retention does not establish why people played again.
+
+[[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] is an original Crafting Play model. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] adapts ideas from the [Clarity Design System](https://clarity.design/documentation/) to games. The [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]], [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|Collision Matrix]], [[Game Design/Genre Dissection/The Convention Subversion Framework\|Convention Subversion Framework]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|Scoping Blueprint]] are Crafting Play tools. Research can inform these models without validating their ratings or worksheets.
+
+## Follow a useful reference
+
+When a chapter names a source, start with the original publication or official documentation. Some links lead to the publisher's abstract or catalog entry rather than the complete work. If the full text requires access, don't assume the abstract establishes every detail.
+
+Try these starting points:
+
+- [Games User Research](https://academic.oup.com/book/26677), edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Start with the chapter that matches your research method.
+- [What Do Prototypes Prototype?](https://doi.org/10.1016/B978-044481862-1/50082-0), Stephanie Houde and Charles Hill. Choose what the prototype must answer.
+- [Xbox Accessibility Guidelines](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), Microsoft. Look up the specific barrier you are addressing.
+- [Game Mechanics: Advanced Game Design](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273), Ernest Adams and Joris Dormans. Examine the rules that connect system behavior.
+
+You don't need to follow every reference before trying an exercise. Pick a source because it helps you resolve a question.
+
+## Turn a source into a design test
+
+Imagine players leave a puzzle after a failed attempt. A motivation study might suggest examining whether they feel capable of making progress. A usability guide might suggest examining whether the failure is explained. Neither establishes the cause in this game.
+
+Write down the following before changing it:
+
+- Source and the specific idea you want to apply.
+- What that source studied or described.
+- What differs in your game.
+- Your prediction about what a player will do.
+- The observation that would make you change your mind.
+
+Show the same puzzle to players with and without a clearer failure cue. Watch whether they understand why the attempt failed and what they try next. Follow [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]] to turn that prediction into a test, or use the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|Playtesting Practice Exercise]] to try the process with an existing example. Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement Limits]] when deciding how far to generalize what you observed.
+
+The goal is not to prove that a framework is right. It's to make a better decision about the game you're building.

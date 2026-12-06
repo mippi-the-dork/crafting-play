@@ -64,6 +64,6 @@ Start with [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Mul
 
 ## Further reading
 
-- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
-- Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
-- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+- Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
+- Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

@@ -638,7 +638,7 @@ Don't call a successful transfer test a GEB score. The rubric evaluates the game
 
 ## Further Reading
 
-- Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). *A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*. Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.
+- Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). [*A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*](https://doi.org/10.3390/app122211757). Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.
 - Rooney, Pauline (2012). *A Theoretical Framework for Serious Game Design: Exploring Pedagogy, Play and Fidelity and their Implications for the Design Process*. International Journal of Game-Based Learning, 2(4), 41-60. A separate framework covering teaching, play and how closely a simulation represents its intended subject.
 - Pashler, Harold, Mark McDaniel, Doug Rohrer, and Robert Bjork (2008). *Learning Styles: Concepts and Evidence*. Psychological Science in the Public Interest, 9(3), 105-119. A review of the evidence required to justify matching instruction to learning-style categories.
 - Dillon, Roberto (2013). *Serious Games and Fun: An Analysis*. International Journal of Innovative Research and Development, 2(5), 1046-1063. An application of the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to serious game examples.

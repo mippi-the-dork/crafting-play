@@ -74,5 +74,5 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Further reading
 
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
-- Robert Yang and collaborators, *The Level Design Book*, introduction and layout chapters.
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), introduction and layout chapters.

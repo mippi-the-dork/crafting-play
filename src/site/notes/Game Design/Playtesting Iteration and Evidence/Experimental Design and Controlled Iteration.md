@@ -56,9 +56,9 @@ If B improves discovery but slows traversal, report both outcomes. A small group
 
 ## Further reading
 
-- NIST/SEMATECH, *e-Handbook of Statistical Methods*, experimental design chapters.
+- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), experimental design chapters.
 - Ronny Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing* (2020).
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 During full production, changes can affect the work of several departments. [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative design in production]] describes ways to contain experiments and retest shared behavior.
 

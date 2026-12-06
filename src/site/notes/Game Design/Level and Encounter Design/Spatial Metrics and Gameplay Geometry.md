@@ -69,6 +69,6 @@ Build three door frames around the dimensions of your actual character, not a de
 
 ## Further reading
 
-- Robert Yang and collaborators, *The Level Design Book*, metrics and modular kit design chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), metrics and modular kit design chapters.
 - Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

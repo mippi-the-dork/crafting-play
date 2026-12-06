@@ -6,7 +6,7 @@
 
 A player walks up to a door, sees a handle, presses interact, and nothing happens. Is the door locked? Is it decorative? Did the input fail? The game knows exactly what happened. The player doesn't. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics, rules and game state]] explains how to model the conditions that determine what the door does.
 
-Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article *The SSM Framework of Game Design*. It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
+Thomas Grip of Frictional Games introduced the System, Story and Mental Model (SSM) framework in his 2017 article [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). It's a way to separate what a game actually does from what the player thinks it does. Grip builds on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]], particularly its distinction between mechanics and dynamics, but makes the player's interpretation a separate space.
 
 | Space | What belongs here | Door example |
 |---|---|---|
@@ -296,8 +296,8 @@ You can have a correct mental model without knowing every number. Knowing the br
 
 ## Further Reading
 
-- Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.
+- Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
 - Grip, Thomas (2017). *Mental Models*. Frictional Games developer blog.
 - Grip, Thomas (2017). *Planning: The Core Reason Why Gameplay Feels Good*. Frictional Games developer blog.
-- Norman, Don (2013). *The Design of Everyday Things*, revised and expanded edition.
-- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.
+- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).

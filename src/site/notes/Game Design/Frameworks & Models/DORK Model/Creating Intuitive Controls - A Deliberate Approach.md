@@ -12,7 +12,7 @@ An intuitive control scheme is one players can understand, learn and use to carr
 
 ## Understanding player expectations
 
-Research the activities players need to perform before choosing physical inputs. Don Norman's *The Design of Everyday Things* discusses mapping, signifiers, constraints and feedback as important aspects of interaction design. In a game, these help connect a control to an action and make its purpose understandable.
+Research the activities players need to perform before choosing physical inputs. Don Norman's [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/) discusses mapping, signifiers, constraints and feedback as important aspects of interaction design. In a game, these help connect a control to an action and make its purpose understandable.
 
 | Consideration | What to investigate |
 | --- | --- |
@@ -125,7 +125,7 @@ Refer to [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success 
 
 ## Further reading
 
-- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
-- Microsoft. *Xbox Accessibility Guideline 107: Input*. Xbox Accessibility Guidelines.
+- Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.
+- Microsoft. [*Xbox Accessibility Guideline 107: Input*](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input). Xbox Accessibility Guidelines.
 
 [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control design for play]] expands the movement reference frame, input curves and context changes that affect how intuitive controls feel.

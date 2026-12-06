@@ -26,7 +26,7 @@ The fantasy fulfillment gap is the difference between the promised experience an
 
 ## Motivation mapping: SDT and player clusters
 
-Self-Determination Theory (SDT) distinguishes three basic psychological needs. Ryan, Rigby and Przybylski's *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006) investigates their relationship with game experience. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] covers how these needs have been applied to games.
+Self-Determination Theory (SDT) distinguishes three basic psychological needs. Ryan, Rigby and Przybylski's [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006) investigates their relationship with game experience. The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] covers how these needs have been applied to games.
 
 | Need | Meaning | Possible design support |
 |---|---|---|
@@ -369,10 +369,10 @@ Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#
 
 ## Further reading
 
-- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).
-- Nick Yee, *Motivations for Play in Online Games* (2006).
-- Quantic Foundry, *Gamer Motivation Model* and *How We Developed the Gamer Motivation Profile v2* (2015).
-- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
+- Nick Yee, [*Motivations for Play in Online Games*](https://doi.org/10.1089/cpb.2006.9.772) (2006).
+- Quantic Foundry, *Gamer Motivation Model* and [*How We Developed the Gamer Motivation Profile v2*](https://quanticfoundry.com/2015/07/20/how-we-developed-the-gamer-motivation-profile-v2/) (2015).
+- Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).
 - Mihaly Csikszentmihalyi, *Flow: The Psychology of Optimal Experience* (1990).
 
 Translate the player fantasy into [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction\|design pillars]] that help the team choose between competing mechanics and content.

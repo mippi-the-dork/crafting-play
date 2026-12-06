@@ -8,6 +8,8 @@ Watching someone play your game can be painful. You've spent a week building a m
 
 Playtesting is not about getting someone to agree that your game is fun. It's a way of finding out what happens when people interact with it, what they understand, what gets in their way and whether the design is producing the experience you intended.
 
+[[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains how to turn a published finding into a testable question without treating it as proof of what players will do in your game.
+
 ## Three different questions
 
 | Question | Example | Appropriate evidence |
@@ -60,9 +62,9 @@ Use the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Ex
 
 ## Further reading
 
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
 
 Use [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews and feedback]] to communicate playtest findings and distinguish observations from proposed changes.
 

@@ -71,4 +71,4 @@ See [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Cho
 ## Further reading
 
 - inkle, *Writing with Ink*, sections on choices, conditional text and variables.
-- Noah Wardrip-Fruin and colleagues, *Agency Reconsidered* (2009).
+- Noah Wardrip-Fruin and colleagues, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).

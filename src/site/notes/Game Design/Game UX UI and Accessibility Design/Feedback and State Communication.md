@@ -58,7 +58,7 @@ A success cue needs to be recognizable in the middle of real play. Start with it
 
 These are examples, not a requirement that every state makes a sound. Repetition can bury the most important signals. If a dozen projectiles hit at once, protect the cues that communicate a change of state or an immediate threat. Confirmed success should stay distinguishable from a local prediction.
 
-Microsoft's *Xbox Accessibility Guidelines* 103 and 110 discuss alternatives across sensory channels and haptic settings. Not every controller supports vibration and not every player can feel it. Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] to test signal timing and intensity separately.
+Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) and [110](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-110-haptic-feedback) discuss alternatives across sensory channels and haptic settings. Not every controller supports vibration and not every player can feel it. Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] to test signal timing and intensity separately.
 
 ## Design a hierarchy for competing feedback
 
@@ -77,7 +77,7 @@ Make a distinction between urgency and importance. A key may be important to pro
 
 If a door opens while the player is looking away, a sound may communicate the change. If several nearby doors use the same sound, players may not know which one opened. Pair the event with an appropriate directional cue or persistent state that can be inspected.
 
-Microsoft's *Xbox Accessibility Guidelines*, particularly XAG 103, describe alternatives for important visual and audio information. Don't assume a different visual shape is enough for someone who can't see the display, or that a vibration alone communicates the same detailed meaning.
+Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), particularly [XAG 103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues), describe alternatives for important visual and audio information. Don't assume a different visual shape is enough for someone who can't see the display, or that a vibration alone communicates the same detailed meaning.
 
 Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] to prioritize signals and test them with sound disabled, camera motion and overlapping events.
 

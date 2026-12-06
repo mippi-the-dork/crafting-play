@@ -59,7 +59,7 @@ A systems designer owns design intent, rule behavior, design variables, expected
 
 ## Reading beyond Crafting Play
 
-For broader foundations, see Katie Salen Tekinbaş and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003), and Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012). Their approaches give you different ways to examine games as designed systems. The following chapters identify more specific sources where they are useful. The examples and exercises in this section are original teaching material, not reproduced designs or claims about a shipped game's private implementation.
+For broader foundations, see Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003), and Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012). Their approaches give you different ways to examine games as designed systems. The following chapters identify more specific sources where they are useful. The examples and exercises in this section are original teaching material, not reproduced designs or claims about a shipped game's private implementation.
 
 When these rules become shared production systems, use [[Game Design/Game Design Production and Collaboration/Game Design in Production\|game design in production]] to keep their intent and integration visible.
 

@@ -63,8 +63,8 @@ Use the map in [[Game Design/Level and Encounter Design/Level Design Practice Ex
 
 ## Further reading
 
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
-- Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), layout and flow chapters.
 
 [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|Traversal abilities]] change which routes are reachable and what it costs to use them. Test new combinations against the existing gates.
 

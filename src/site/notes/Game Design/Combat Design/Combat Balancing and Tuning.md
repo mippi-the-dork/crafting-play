@@ -85,11 +85,11 @@ Don't tune to this single target. Repeat against a sample of actual enemy health
 
 A player uses one ability in 80% of fights. That might mean it is too effective, or simply that the campaign uses the enemy role it was designed to counter in 80% of fights. Look at usage by enemy role, available alternatives, loadout and difficulty. Compare controlled situations before assuming that a high usage rate is a balance issue.
 
-Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to calculate the breakpoints and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] to examine the choices. Ian Schreiber and Brenda Romero's *Game Balance* is a useful study reference for comparing costs and values under specified conditions.
+Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to calculate the breakpoints and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] to examine the choices. Ian Schreiber and Brenda Romero's [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) is a useful study reference for comparing costs and values under specified conditions.
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Outcome distributions]] distinguishes expected damage from the number of attempts required to defeat a target. [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Balance models]] help keep the assumptions visible.

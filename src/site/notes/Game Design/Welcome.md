@@ -22,6 +22,8 @@ flowchart TD
 
 Try the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] exercise when you're ready to combine several disciplines.
 
+Use [[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] to distinguish published findings from the handbook's models and examples.
+
 ## Start here if you're new to game design
 
 You don't need to learn every framework at once. Start with a game you know well, or a tiny prototype with one action you can repeat.

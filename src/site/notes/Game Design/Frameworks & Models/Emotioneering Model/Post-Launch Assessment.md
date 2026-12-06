@@ -90,8 +90,8 @@ When players express attachment to a character or desire for more of a particula
 
 ## Further reading
 
-- Livingston, Ian. *Post-launch in Games User Research*. In *Games User Research*, edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.
-- Drachen, Anders and Shawn Connor. *Game Analytics for Games User Research*. In *Games User Research*. Oxford University Press, 2018.
+- Livingston, Ian. *Post-launch in Games User Research*. In [*Games User Research*](https://academic.oup.com/book/26677), edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.
+- Drachen, Anders and Shawn Connor. *Game Analytics for Games User Research*. In [*Games User Research*](https://academic.oup.com/book/26677). Oxford University Press, 2018.
 
 If the game remains in active development after launch, follow [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] for version-aware evidence and recurring changes.
 

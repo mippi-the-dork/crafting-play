@@ -96,7 +96,7 @@ Railroading is when the game appears to offer meaningful direction, then forces 
 
 If an authored story requires a bridge to collapse, that's fine. The player might still decide how to prepare, whom to rescue or which route to take afterward. But a choice labeled 'Save the bridge' that always causes the bridge to collapse for no understandable reason risks undermining the player's trust.
 
-Be honest about the scope of interaction. The game can offer expression, exploration and tactical freedom inside authored boundaries. Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali's *Agency Reconsidered* (2009) provides a useful research starting point for the relationship between player intentions and supported actions.
+Be honest about the scope of interaction. The game can offer expression, exploration and tactical freedom inside authored boundaries. Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali's [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009) provides a useful research starting point for the relationship between player intentions and supported actions.
 
 ## Software recommendations
 
@@ -134,5 +134,5 @@ For the next iteration, change the smallest thing that addresses a demonstrated 
 
 ## Further reading
 
-- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009), DiGRA.
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.
 - Twine, inklewriter, Ren'Py and articy:draft official product documentation for their respective authoring workflows.

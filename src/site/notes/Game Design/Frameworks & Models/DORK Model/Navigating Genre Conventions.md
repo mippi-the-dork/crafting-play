@@ -39,7 +39,7 @@ Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybri
 
 Pick three games that your intended players are likely to know. Write down the convention, its purpose, whether your game preserves it, and how you will communicate any changes. Ask new players what they expect to happen before an interaction. If their guesses are consistently wrong, decide whether that surprise is part of the intended experience or something you need to clarify.
 
-Peter Howell's *Schematically Disruptive Game Design* (2011) offers a research perspective on challenging learned expectations. It isn't a recipe for which conventions to change. Use it alongside the observed behavior of your own players.
+Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) offers a research perspective on challenging learned expectations. It isn't a recipe for which conventions to change. Use it alongside the observed behavior of your own players.
 
 ## Decide which expectation to preserve and which to challenge
 

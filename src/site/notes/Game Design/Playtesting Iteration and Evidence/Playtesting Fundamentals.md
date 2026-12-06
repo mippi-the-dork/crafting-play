@@ -40,7 +40,7 @@ See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|
 
 A player can struggle with a deliberate puzzle and enjoy solving it. Another may finish the puzzle while feeling that the solution was arbitrary. Completion isn't a measurement of enjoyment by itself.
 
-Penelope Sweetser and Peta Wyeth's *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005) proposes criteria involving attention, challenge, skill, control, goals, feedback, immersion and social interaction. The original investigation used expert reviews of two real-time strategy games. It's a useful set of prompts for studying experience, not a universal questionnaire that proves a game is fun.
+Penelope Sweetser and Peta Wyeth's [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005) proposes criteria involving attention, challenge, skill, control, goals, feedback, immersion and social interaction. The original investigation used expert reviews of two real-time strategy games. It's a useful set of prompts for studying experience, not a universal questionnaire that proves a game is fun.
 
 Observe whether an obstacle is part of the intended play or whether it prevents the player from participating. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objectives]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] help separate those questions.
 
@@ -50,6 +50,6 @@ Choose a mechanic. Write one functional test, one usability question and one exp
 
 ## Further reading
 
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
-- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
+- Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).

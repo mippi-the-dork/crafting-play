@@ -134,8 +134,8 @@ After release, use appropriate reporting channels to collect actionable examples
 
 ## Further reading
 
-- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
-- Swink, Steve. *Game Feel: A Game Designer's Guide to Virtual Sensation*. 2009.
-- Microsoft. *Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*. Xbox Accessibility Guidelines.
+- Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.
+- Swink, Steve. [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282). 2009.
+- Microsoft. [*Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues). Xbox Accessibility Guidelines.
 
 Use [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth detection and search]] to consider how feedback communicates changing awareness.

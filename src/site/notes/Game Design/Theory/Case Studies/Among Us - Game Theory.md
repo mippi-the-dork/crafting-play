@@ -179,4 +179,4 @@ See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|
 
 ### References
 
-Innersloth, *Among Us* official game overview and *FAQ*. John Nash (1950), *Equilibrium Points in N-Person Games*. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.
+Innersloth, [*Among Us* official game overview](https://www.innersloth.com/games/among-us/) and *FAQ*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.

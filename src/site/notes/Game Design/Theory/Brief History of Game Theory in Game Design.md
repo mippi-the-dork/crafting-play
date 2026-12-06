@@ -140,7 +140,7 @@ Von Neumann and Morgenstern's *Theory of Games and Economic Behavior* (1944) est
 
 #### 1950-1951: John Nash's "[Non-Cooperative Games](https://drive.google.com/file/d/17aiWF9p5RyTYU4H_jL38Zx3CJUvPHNM5/view?usp=drive_link)"
 
-Nash introduced his equilibrium result in *Equilibrium Points in N-Person Games* (1950) and developed non-cooperative games in his 1950 doctoral thesis. The linked journal paper, *Non-Cooperative Games*, was published in 1951. The supplied PDF contains that journal article.
+Nash introduced his equilibrium result in [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and developed non-cooperative games in his 1950 doctoral thesis. The linked journal paper, [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529), was published in 1951. The supplied PDF contains that journal article.
 
 A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a strategy profile where no player can improve their own expected payoff by changing strategy alone, given the other players' strategies. Every finite game has at least one Nash equilibrium when mixed strategies are available.
 
@@ -332,7 +332,7 @@ Try reading [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] and [[Game
 - John von Neumann, *On the Theory of Games of Strategy* (1928).
 - Frederik Zeuthen, *Problems of Monopoly and Economic Warfare* (1930).
 - John von Neumann and Oskar Morgenstern, *Theory of Games and Economic Behavior* (1944).
-- John F. Nash, *Equilibrium Points in N-Person Games* (1950) and *Non-Cooperative Games* (1951).
+- John F. Nash, [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529) (1951).
 - Merrill M. Flood, *Some Experimental Games* (1952 RAND memorandum, 1958 journal article).
 - Melvin Dresher, *Theory of Games of Strategy* (1956 RAND paper).
 - Lester B. Lave, *An Empirical Description of the Prisoner's Dilemma Game* (1960 RAND paper) and *An Empirical Approach to the Prisoners' Dilemma Game* (1962).

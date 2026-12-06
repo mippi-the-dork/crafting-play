@@ -69,5 +69,5 @@ In a greybox, record when the player becomes eligible to hear the line, when it 
 ## Further reading
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Jiuzhen Deng, *The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions* (2025).

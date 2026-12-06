@@ -57,5 +57,5 @@ Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Tra
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).
-- Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).
 - Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008).

@@ -115,5 +115,5 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Further reading
 
-- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.
+- Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.
 - Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.

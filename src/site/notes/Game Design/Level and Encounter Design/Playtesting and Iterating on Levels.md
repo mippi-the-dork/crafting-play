@@ -57,9 +57,9 @@ Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health C
 
 ## Further reading
 
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
-- Robert Yang and collaborators, *The Level Design Book*, process and learning chapters.
-- Don Norman, *The Design of Everyday Things*, revised edition (2013).
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), process and learning chapters.
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 
 If a player misses a jump or gets stuck at a corner, use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning and playtesting]] to separate geometry, camera and character behavior.
 

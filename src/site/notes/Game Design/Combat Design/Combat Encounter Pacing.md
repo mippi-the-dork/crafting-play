@@ -33,7 +33,7 @@ An opening isn't necessarily a pause in the action. It can be a moment when an e
 
 Decide what that recovery is meant to restore. Health, stamina, attention and confidence aren't interchangeable. A player may have full health but still need time to understand the situation.
 
-Tom Cole and Paul Cairns' *Emotional and Functional Challenge in Core and Avant-garde Games* (2015) distinguishes kinds of challenge discussed in game reviews. That's a useful reminder that the emotional demand of a fight isn't the same as its mechanical demand. Don't infer a causal relationship or a universal intensity curve from their qualitative analysis.
+Tom Cole, Paul Cairns and Marco Gillies' [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015) distinguishes kinds of challenge discussed in game reviews. That's a useful reminder that the emotional demand of a fight isn't the same as its mechanical demand. Don't infer a causal relationship or a universal intensity curve from their qualitative analysis.
 
 ## Exercise
 
@@ -61,7 +61,7 @@ Sketch intensity as expected moments of pressure, opportunity and recovery, then
 
 ## Further reading
 
-- Tom Cole and Paul Cairns, *Emotional and Functional Challenge in Core and Avant-garde Games* (2015).
+- Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).
 - Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
 
 [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] covers pacing decisions above the level of a single enemy.

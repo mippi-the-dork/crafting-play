@@ -60,8 +60,8 @@ Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exerci
 
 ## Further reading
 
-- Anders Drachen and Shawn Connor, *Game Analytics for Games User Research* (2018), in *Games User Research*.
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- Anders Drachen and Shawn Connor, *Game Analytics for Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 In a released game, version and observation-window differences can distort a measure. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
 

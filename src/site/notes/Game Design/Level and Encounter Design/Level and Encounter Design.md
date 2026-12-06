@@ -48,8 +48,8 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 ## Further reading
 
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
-- Robert Yang and collaborators, *The Level Design Book*, introduction and process chapters.
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), introduction and process chapters.
 - Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
 
 Plan the work between geometry, movement, encounter systems and art with [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].

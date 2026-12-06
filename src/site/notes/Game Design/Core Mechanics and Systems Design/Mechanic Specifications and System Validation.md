@@ -127,8 +127,8 @@ These cases establish behavior, not whether the player feels like a capable fiel
 
 ## Further reading
 
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*, second edition.
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*, second edition.
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 The wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] chapters explain how those system rules become a shared contract across the team.
 

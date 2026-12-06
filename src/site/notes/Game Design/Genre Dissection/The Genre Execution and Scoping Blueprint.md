@@ -201,8 +201,8 @@ See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the colli
 
 - Tony Cannon and contributors, GGPO networking SDK documentation, for one implementation of rollback.
 
-- Jesse Schell, *The Art of Game Design: A Book of Lenses*.
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
-- Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*.
+- Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059).
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
+- Tracy Fullerton, [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009).
 
 Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping and feasibility]] to translate the chosen experience into a workload that includes integration, authoring and verification.

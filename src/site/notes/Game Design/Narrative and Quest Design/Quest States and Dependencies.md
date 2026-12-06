@@ -108,7 +108,7 @@ Check whether directing players to Workshop serves the intended navigation exper
 
 ## Further reading
 
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - inkle, *Writing with Ink*, documentation on variables and conditional flow.
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] can expose blocked prerequisites. [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save and restore contracts]] help preserve quest changes consistently.

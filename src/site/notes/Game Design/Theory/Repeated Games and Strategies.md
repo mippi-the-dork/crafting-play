@@ -251,7 +251,7 @@ Compare a permanent penalty, a temporary penalty and an opportunity to repair th
 
 ## Further Reading
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press. See the sections on repeated games and extensive-form games.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See the sections on repeated games and extensive-form games.
 - Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. A study of repeated interaction and cooperation, including strategy comparisons.
 - Flood, Merrill M. (1952). *Some Experimental Games*. RAND Research Memorandum RM-789-1. Early experimental work on strategic interaction.
 - Valve. *The AI Systems of Left 4 Dead* (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.

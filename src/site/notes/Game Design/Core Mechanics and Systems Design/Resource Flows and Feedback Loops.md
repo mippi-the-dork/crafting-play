@@ -104,6 +104,6 @@ The sum of grants is 10, the sum of costs is 9 and the net change is 1. A resour
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates and time]], [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] make flows explicit and help check the units.

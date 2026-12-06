@@ -73,6 +73,6 @@ A programmer can choose how best to represent these rules. Design should own the
 ## Further reading
 
 - Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep the implemented attacks testable and maintainable.

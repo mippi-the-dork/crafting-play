@@ -37,7 +37,7 @@ See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 An adventure game's plot twist can surprise a player without changing the basic interaction rules. An unfamiliar enemy may create interest through a constraint or ability the player hasn't encountered. These are different design tools.
 
-Peter Howell's *Schematically Disruptive Game Design* (2011) explores the deliberate disruption of learned expectations. Use [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] to examine how a particular convention creates an expectation and how the design can challenge it.
+Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) explores the deliberate disruption of learned expectations. Use [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] to examine how a particular convention creates an expectation and how the design can challenge it.
 
 ## The social contract
 

@@ -8,6 +8,8 @@ Pick a game you know well. What decisions do you make repeatedly? What changes w
 
 [[Game Design/Theory/Game Theory\|Game Theory]] provides tools for analyzing strategic interaction, where the outcome depends on the choices of multiple decision-makers. It doesn't explain every reason a game works. Use the right tool for the design problem.
 
+[[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains how to distinguish documented game rules from design interpretations and hypothetical payoff models.
+
 ## Game Theory Principles in Successful Games
 
 ### Understanding the Core Concepts
@@ -154,6 +156,6 @@ See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Desi
 ### Further reading
 
 - Martin J. Osborne, *An Introduction to Game Theory* (2004).
-- Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
-- Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004).
+- Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
+- Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 - The individual case studies list sources for the game-specific rules and their illustrative models.

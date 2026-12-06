@@ -70,5 +70,5 @@ Use [[Game Design/Social and Community Systems Design/Interdependence and Shared
 
 ## Further reading
 
-- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
-- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).
+- Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+- Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).

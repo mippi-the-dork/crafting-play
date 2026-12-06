@@ -55,7 +55,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|
 
 ## Further reading
 
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 When a feature passes functional tests but players still struggle, take both findings into [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]] so the team can distinguish defects from experience problems.
 

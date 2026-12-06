@@ -25,7 +25,7 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 ## Use guidance, then test with players
 
-Microsoft's *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide* provide practical starting points for different barriers and interaction areas. Review the relevant guidance early and again as features develop.
+Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg) provide practical starting points for different barriers and interaction areas. Review the relevant guidance early and again as features develop.
 
 A checklist can help discover missing support. It cannot establish that a particular person can complete a task with their preferred setup. Recruit people with relevant lived experience and support their participation. A simulation of a disability or a nondisabled tester turning off sound can help find some issues, but isn't a replacement for lived experience.
 
@@ -64,8 +64,8 @@ Record the barrier, setting, task and consequence. An unreadable mandatory actio
 
 ## Further reading
 
-- Microsoft, *Xbox Accessibility Guidelines* (living developer guidance).
-- Microsoft, *Gaming and Disability Player Experience Guide* (living developer guidance).
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) (living developer guidance).
+- Microsoft, [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg) (living developer guidance).
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 Test supported camera and movement options with the relevant users. [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] covers the specific interaction concerns.

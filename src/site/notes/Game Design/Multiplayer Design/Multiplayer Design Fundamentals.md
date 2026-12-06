@@ -74,8 +74,8 @@ For a first prototype, record the player's action, intended effect, accepted eff
 
 ## Further reading
 
-- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
-- Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
+- Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+- Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 
 The coordination between network engineering, design and QA is part of [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]].
 

@@ -139,7 +139,7 @@ Record failures by activity rather than assigning them to a department on first 
 
 - Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.
 - Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021), Chapter 10.
-- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation*.
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282).
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

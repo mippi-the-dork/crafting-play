@@ -702,11 +702,11 @@ Test the pattern in a second location without teaching it again. See whether pla
 
 ## Further Reading
 
-- Clarity Design System team (originally VMware). *Clarity Design System* documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
+- Clarity Design System team (originally VMware). [*Clarity Design System*](https://clarity.design/documentation/) documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
 - Sweller, John, Jeroen J. G. van Merriënboer and Fred Paas (2019). *Cognitive Architecture and Instructional Design: 20 Years Later*. Educational Psychology Review, 31, 261-292.
-- Norman, Don (2013). *The Design of Everyday Things*, revised and expanded edition. See affordances, signifiers, feedback and conceptual models.
-- Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.
-- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*.
+- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition. See affordances, signifiers, feedback and conceptual models.
+- Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
+- Dillon, Roberto (2014). [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content).
 
 Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.
 

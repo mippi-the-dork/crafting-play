@@ -22,7 +22,7 @@ Start with a rule that can be learned and a goal that can be tested. A puzzle is
 
 Test without explaining the solution. Record actions and where the player changes strategies, rather than just completion time. Compare [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] for clue-based puzzles and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for clear interaction rules.
 
-For further study, Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition (2014), discusses puzzles as a design topic. Use the lenses as questions to test rather than fixed rules.
+For further study, Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition (2014), discusses puzzles as a design topic. Use the lenses as questions to test rather than fixed rules.
 
 **Games and related examples to study**
 

@@ -64,7 +64,7 @@ When the player reopens the conversation, show what's still available based on t
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - inkle, *Writing with Ink* and *Running Your Ink*.
 
 [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|Social NPCs and relationships]] explores the facts, relationships and availability that can inform dialogue selection.

@@ -66,8 +66,8 @@ Use [[Game Design/Combat Design/Attack Timing and Commitment#Interactive exercis
 
 ## Further reading
 
-- Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
 
 Combat features usually depend on several disciplines. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership and decision making]] helps clarify who is responsible for each decision.

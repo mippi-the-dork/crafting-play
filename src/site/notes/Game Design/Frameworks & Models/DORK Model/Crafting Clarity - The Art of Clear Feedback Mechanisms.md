@@ -95,5 +95,5 @@ See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\
 
 ## Further reading
 
-- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
-- Microsoft. *Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*. Xbox Accessibility Guidelines.
+- Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.
+- Microsoft. [*Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues). Xbox Accessibility Guidelines.

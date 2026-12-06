@@ -64,8 +64,8 @@ Write a one-page brief and draw the layout of one room. Include three functional
 ## Further reading
 
 - Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
-- Robert Yang and collaborators, *The Level Design Book*, process chapters.
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), process chapters.
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] to connect the level spec to the current project goals and feature contracts. [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature handoff]] covers the material another designer needs to continue authoring.
 

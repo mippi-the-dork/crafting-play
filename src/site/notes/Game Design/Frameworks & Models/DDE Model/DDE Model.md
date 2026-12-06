@@ -6,7 +6,7 @@
 
 A locked gate can be a line of code, a piece of environment art, a challenge the player needs to overcome, and an important moment in a story. Each discipline may describe the same gate differently. When the gate causes a problem, knowing which aspect to change matters.
 
-Wolfgang Walk, Daniel Görlich and Mark Barrett proposed Design, Dynamics and Experience (DDE) in their 2017 chapter *Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*. They build on #MDA, but broaden what counts as design and consider the player's experience over time more explicitly.
+Wolfgang Walk, Daniel Görlich and Mark Barrett proposed Design, Dynamics and Experience (DDE) in their 2017 chapter [*Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*](https://link.springer.com/chapter/10.1007/978-3-319-53088-8_3). They build on #MDA, but broaden what counts as design and consider the player's experience over time more explicitly.
 
 | Pillar | Design question |
 |---|---|
@@ -332,7 +332,7 @@ Capture a recording of the whole sequence, not just a screenshot of the junction
 
 ## Further Reading
 
-- Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). *Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*. In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.
-- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.
+- Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). [*Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*](https://link.springer.com/chapter/10.1007/978-3-319-53088-8_3). In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
 - Sicart, Miguel (2009). *The Ethics of Computer Games*. MIT Press.
-- Schell, Jesse. *The Art of Game Design: A Book of Lenses*, third edition.
+- Schell, Jesse. [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), third edition.

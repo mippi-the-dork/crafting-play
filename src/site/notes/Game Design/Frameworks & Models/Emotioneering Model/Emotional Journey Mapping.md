@@ -94,5 +94,5 @@ Keep the map manageable. Update it when the encounter changes, assign responsibi
 
 ## Further reading
 
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
-- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
+- Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.

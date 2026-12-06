@@ -89,8 +89,8 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
-- Joris Dormans, *Integrating Emergence and Progression* (2011).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
+- Joris Dormans, [*Integrating Emergence and Progression*](https://dl.digra.org/index.php/dl/article/view/593) (2011).
 
 Use [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and graphs]] to compare progression values over the entire supported range.
 

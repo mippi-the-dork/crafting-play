@@ -80,6 +80,6 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#The s
 
 ## Further reading
 
-- Katie Salen Tekinbaş and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - Greg Costikyan, *Uncertainty in Games* (2013).

@@ -14,7 +14,7 @@ It doesn't mean the game is balanced, that both players are happy or that they'v
 
 This distinction is one of the reasons [[Game Design/Theory/Game Theory\|game theory]] can be useful to a designer. It helps you examine the incentives your rules create, even when those incentives lead to behavior you didn't intend.
 
-John Nash introduced the concept in his 1950 paper, *Equilibrium Points in N-Person Games*, and developed it further in *Non-Cooperative Games* (1951).
+John Nash introduced the concept in his 1950 paper, [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48), and developed it further in [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529) (1951).
 
 ## The Concept of Nash Equilibrium
 
@@ -291,8 +291,8 @@ Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance
 
 ## References
 
-- Nash, John F., Jr. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Nash, John (1951). *Non-Cooperative Games*. Annals of Mathematics, 54(2), 286-295.
+- Nash, John F., Jr. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Nash, John (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
 
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
 

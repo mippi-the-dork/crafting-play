@@ -8,7 +8,7 @@ Giving a player a choice between two dialogue options doesn't necessarily give t
 
 Player agency concerns the player's ability to act with intent and make a meaningful difference within the game. It's broader than branching narrative. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] offers a way to trace actions into the activities and goals that make those actions meaningful. [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful decisions and trade-offs]] provides practical tests for whether alternatives matter. [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical paths and optional exploration]] considers how required progression and route choices affect what players can do.
 
-Janet H. Murray discusses agency as an experience of taking meaningful action and recognizing its results in *Hamlet on the Holodeck* (1997). Noah Wardrip-Fruin and colleagues' *Agency Reconsidered* (2009) describes agency as a relationship between the actions the player wants to take, the actions the game supports and the underlying computational model. Agency isn't simply the number of options provided.
+Janet H. Murray discusses agency as an experience of taking meaningful action and recognizing its results in *Hamlet on the Holodeck* (1997). Noah Wardrip-Fruin and colleagues' [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009) describes agency as a relationship between the actions the player wants to take, the actions the game supports and the underlying computational model. Agency isn't simply the number of options provided.
 
 The [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] describes autonomy as a related but different idea: the experience of acting willingly. A game can offer many consequential choices that a player doesn't want to make, or a narrow set of actions that a player willingly embraces.
 
@@ -105,5 +105,5 @@ Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player
 ## Further reading
 
 - Murray, Janet H. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace*. 1997.
-- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. *Agency Reconsidered*. DiGRA, 2009.
-- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.
+- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369). DiGRA, 2009.
+- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.

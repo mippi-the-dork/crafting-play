@@ -75,5 +75,5 @@ Test the same objective with markers hidden, if that's a supported option, and w
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
-- Don Norman, *The Design of Everyday Things*, revised edition (2013).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).

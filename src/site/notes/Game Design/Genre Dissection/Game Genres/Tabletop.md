@@ -22,7 +22,7 @@ A major design advantage of tabletop prototyping is that players can test rules 
 
 Build a small paper prototype and write an independent rules reference. Have a new group play without your explanation. Note what they disagree on and what needs automation in a digital version. See [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]], [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] and [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]].
 
-Further reading: Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003), for a shared vocabulary of rules and play across physical and digital games. Consult the particular game rulebook when examining a specific mechanic.
+Further reading: Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003), for a shared vocabulary of rules and play across physical and digital games. Consult the particular game rulebook when examining a specific mechanic.
 
 **Games and related examples to study**
 

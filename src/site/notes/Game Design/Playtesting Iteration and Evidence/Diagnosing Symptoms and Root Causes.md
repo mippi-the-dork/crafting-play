@@ -88,8 +88,8 @@ A problem can have more than one cause. A clear cue might improve comprehension 
 
 ## Further reading
 
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
-- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
+- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
 
 For movement-related symptoms, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] identifies which character, camera and control values might help isolate the cause.
 

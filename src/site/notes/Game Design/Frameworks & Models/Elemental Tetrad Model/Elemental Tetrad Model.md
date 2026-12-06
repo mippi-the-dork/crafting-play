@@ -6,7 +6,7 @@
 
 A perfectly tuned combat system can still feel terrible if the animation hides when an attack becomes dangerous. A beautifully lit level can be impossible to navigate. A great story can ask players to behave in a way the reward system actively discourages.
 
-Jesse Schell's Elemental Tetrad gives you four ways to look at these problems. In *The Art of Game Design: A Book of Lenses*, Schell describes mechanics, story, aesthetics and technology as interdependent elements of a game. None automatically gets priority over the others. His diamond diagram arranges the elements by how visible they tend to be to the player, not by importance or by the order in which a team should build them.
+Jesse Schell's Elemental Tetrad gives you four ways to look at these problems. In [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), Schell describes mechanics, story, aesthetics and technology as interdependent elements of a game. None automatically gets priority over the others. His diamond diagram arranges the elements by how visible they tend to be to the player, not by importance or by the order in which a team should build them.
 
 ## The four elements
 
@@ -213,7 +213,7 @@ Use [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] to exam
 
 ## Further reading
 
-- Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition, chapter The Game Consists of Elements, especially the four basic elements and Elemental Tetrad discussion. Chapter 5, pp. 51-53, Figure 5.3 and Lens 9.
-- Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004).
+- Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition, chapter The Game Consists of Elements, especially the four basic elements and Elemental Tetrad discussion. Chapter 5, pp. 51-53, Figure 5.3 and Lens 9.
+- Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 - Housemarque, *How Housemarque Created Returnal's Immersive DualSense Controller Effects* (2021).
 - CD Projekt RED, *New Witcher Saga Announced. CD PROJEKT RED Begins Development on Unreal Engine 5 as Part of a Strategic Partnership with Epic Games* (2022).

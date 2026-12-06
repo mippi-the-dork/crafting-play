@@ -52,10 +52,10 @@ Restore focus by stable item identity when the item still exists. If not, use a 
 
 Moving a cursor onto equipment shouldn't equip it unless your design deliberately uses preview-on-focus and distinguishes that from commitment. A controller user moving through a list and a pointer user hovering over rows need consistent information, even if their navigation differs.
 
-Microsoft's XAG 112 and 113 cover navigation and communicating focus. XAG 114 addresses giving players context before activation. Test that all intended paths are reachable with supported inputs and that focus is visible after screen transitions, dialog cancellation and content refresh.
+Microsoft's [XAG 112](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation) and [113](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-113-ui-focus-handling) cover navigation and communicating focus. [XAG 114](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-114-ui-context) addresses giving players context before activation. Test that all intended paths are reachable with supported inputs and that focus is visible after screen transitions, dialog cancellation and content refresh.
 
 Use [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] to model a small flow before adding more screens.
 
 ## Further reading
 
-- Microsoft, *Xbox Accessibility Guidelines*, 112 (UI navigation) and 114 (UI context).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [112](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation) (UI navigation) and [114](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-114-ui-context) (UI context).

@@ -24,7 +24,7 @@ A purchase should identify what will be received, the amount paid, the currency 
 
 Do not use confusing conversion layers, hidden charges, deceptive countdowns or input patterns that make unintended purchasing likely. Let players decline without interference. Give them clear transaction history and a usable way to seek help, cancel recurring services or request applicable refunds.
 
-The US Federal Trade Commission's *Bringing Dark Patterns to Light* (2022) discusses deceptive interface practices that impair consumer choice. Its guidance is useful for spotting design problems, but it isn't a universal legal compliance checklist.
+The US Federal Trade Commission's [*Bringing Dark Patterns to Light*](https://www.ftc.gov/reports/bringing-dark-patterns-light) (2022) discusses deceptive interface practices that impair consumer choice. Its guidance is useful for spotting design problems, but it isn't a universal legal compliance checklist.
 
 ## Design for children and vulnerable players
 
@@ -50,5 +50,5 @@ Work with product, engineering, UI, legal, customer support, accessibility and t
 
 ## Further reading
 
-- Federal Trade Commission, *Bringing Dark Patterns to Light*, staff report (2022).
-- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Federal Trade Commission, [*Bringing Dark Patterns to Light*](https://www.ftc.gov/reports/bringing-dark-patterns-light), staff report (2022).
+- Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

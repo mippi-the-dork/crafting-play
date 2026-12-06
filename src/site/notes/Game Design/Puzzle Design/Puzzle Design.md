@@ -46,7 +46,7 @@ This approach is useful even when the final puzzles are all handcrafted. Generat
 ## Further reading
 
 - Scott Kim, *The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*, GDC (2003).
-- Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition (2014).
+- Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition (2014).
 - Jeremy Gibson Bond, *Introduction to Game Design, Prototyping, and Development*, second edition (2017).
 
 A puzzle that works in isolation still needs to survive integration into its level. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps define that evidence.

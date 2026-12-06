@@ -151,4 +151,4 @@ For hands-on practice, start with the [[Game Design/Multiplayer Design/Multiplay
 ## Further Reading
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
-- Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.

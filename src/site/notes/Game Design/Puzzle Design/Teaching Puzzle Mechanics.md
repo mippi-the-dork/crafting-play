@@ -26,7 +26,7 @@ Imagine the tutorial has a green socket for a battery and a blue socket for a de
 
 List the important assumptions a tutorial might create. Retain consistent rule cues across the level, and explicitly communicate legitimate exceptions. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] offer ways to examine those expectations.
 
-A player can also carry assumptions from other games. Peter Howell described challenging those learned expectations in *Schematically Disruptive Game Design* (2011). For a puzzle, a useful application is to give players evidence that a familiar assumption is wrong. That is different from silently changing a rule they have already learned in your game.
+A player can also carry assumptions from other games. Peter Howell described challenging those learned expectations in [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011). For a puzzle, a useful application is to give players evidence that a familiar assumption is wrong. That is different from silently changing a rule they have already learned in your game.
 
 When testing, don't tell the player to repeat the lesson. Give them a new problem where the knowledge is useful but not announced. Watch the action they attempt first, whether they recognize the same rule, and how they adjust.
 
@@ -44,5 +44,5 @@ The finite variants in [[Game Design/Puzzle Design/Puzzle Design Practice Exerci
 
 ## Further reading
 
-- Peter Howell, *Schematically Disruptive Game Design* (2011).
+- Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
 - Ira Fay, Jesse Schell and Naomi Clark, *Teaching Puzzle Design*, GDC (2019).

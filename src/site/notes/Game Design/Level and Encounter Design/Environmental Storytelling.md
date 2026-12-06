@@ -53,5 +53,5 @@ Build a simple room and communicate one event through the arrangement of objects
 ## Further reading
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004), in *First Person: New Media as Story, Performance, and Game*.
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
 - [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] for related Crafting Play material.

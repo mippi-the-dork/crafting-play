@@ -607,7 +607,7 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 - **Primary Team Focus for Remaining Sprints:** [ ] Bug Fixing | [ ] Game Feel & Juice | [ ] Balance & Tuning
 ```
 
-After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008), for a deeper treatment of control and feedback.
+After each recovery pass, run the same task again with comparable players and conditions. Record both the intended improvement and any regressions. Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] when the underlying idea needs retesting, and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] when the project or milestone closes. See Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008), for a deeper treatment of control and feedback.
 
 If the diagnosis calls for changing a shared rule, use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to identify the affected content and teams before committing a fix.
 

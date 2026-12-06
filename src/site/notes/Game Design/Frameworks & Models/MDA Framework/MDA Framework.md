@@ -6,7 +6,7 @@
 
 You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you tools for tracing those interactions, and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] helps you test the effects of a parameter change. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] can help establish which changes produced different behavior. [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] offers a small original rule set for examining how specific mechanics produce different decision patterns.
 
-The #MDA framework gives us three ways to look at that problem. Robin Hunicke, Marc LeBlanc and Robert Zubek presented it in *MDA: A Formal Approach to Game Design and Game Research* (2004).
+The #MDA framework gives us three ways to look at that problem. Robin Hunicke, Marc LeBlanc and Robert Zubek presented it in [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 
 | Perspective | What you're examining | Example |
 |---|---|---|
@@ -642,6 +642,6 @@ The MDA question isn't whether both routes receive equal use. It's whether the r
 
 ## References
 
-- Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.
+- Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI.
 
 The application sections, checklist and hypothetical examples are Crafting Play interpretations.

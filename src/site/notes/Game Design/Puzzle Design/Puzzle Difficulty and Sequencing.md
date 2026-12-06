@@ -52,4 +52,4 @@ See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design P
 
 ## Further reading
 
-- Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005).
+- Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).

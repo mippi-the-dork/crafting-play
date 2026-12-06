@@ -89,8 +89,8 @@ Test different target integrity values and protection rules before concluding th
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
 
 For a movement-specific comparison, use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]].

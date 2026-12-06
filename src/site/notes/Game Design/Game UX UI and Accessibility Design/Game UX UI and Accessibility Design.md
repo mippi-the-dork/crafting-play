@@ -57,8 +57,8 @@ Prototype a complete task with [[Game Design/Game UX UI and Accessibility Design
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design* (2017).
-- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).
-- Microsoft, *Xbox Accessibility Guidelines*.
+- Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines).
 
 The [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration study path]] connects usability and accessibility requirements to feature ownership, scope, acceptance and delivery.
 

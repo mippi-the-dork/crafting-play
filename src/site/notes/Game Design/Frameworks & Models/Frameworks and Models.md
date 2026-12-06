@@ -10,6 +10,8 @@ A framework is a structured way to look at a problem. A model is a representatio
 
 Suppose players keep dying while managing their inventory during combat. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] can help you trace the behavior back to the rules. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] helps examine whether players understand the current threat and their available actions. [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] helps investigate whether the inventory and combat systems compete for attention at the wrong time. The models aren't competing answers. They ask different questions about the same problem.
 
+[[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains the difference between a proposed model, a research finding and an original Crafting Play exercise.
+
 ## Understanding the Foundations:
 
 Start with intent. Who does the game serve, what do they get to do, and what should the experience be like? If the goal is education, define what a learner should be able to do afterward, not just how many levels they finish. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] helps identify the intended experience. [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE]] gives you a way to trace verbs, rules and goals to that experience.
@@ -35,7 +37,7 @@ Imagine a locked gate that opens when a player restores power. Keep the input, r
 | Agency | The capacity to act with meaningful effects. | The player chooses which route to open based on what lies beyond it. |
 | Game feel | The experienced quality of controlling and interacting with the game. | The input response, timing, animation, sound and resistance of the lever. |
 
-These are working terms for Crafting Play, not definitions shared word for word by every researcher. Carlo Fabricatore's *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (2007) considers mechanics from the perspective of the activities players carry out with them. His *Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay* (2018) also considers why the activity matters to the person playing. The same gate can be a navigation obstacle, a tactical advantage or a meaningful story event.
+These are working terms for Crafting Play, not definitions shared word for word by every researcher. Carlo Fabricatore's [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007) considers mechanics from the perspective of the activities players carry out with them. His [*Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay*](https://pure.hud.ac.uk/en/publications/underneath-and-beyond-mechanics-an-activity-theoretical-perspecti/) (2018) also considers why the activity matters to the person playing. The same gate can be a navigation obstacle, a tactical advantage or a meaningful story event.
 
 For a more detailed breakdown of player actions, look at the [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]]. To examine what players learn from states and signals, see the [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]]. The [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] covers genre-specific vocabulary rather than general design terms.
 

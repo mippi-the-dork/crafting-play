@@ -50,7 +50,7 @@ A broad objective sets the tone. A more specific objective helps us construct a 
 
 Imagine an encounter where a player loses a companion. If the objective is sadness, the team might focus on music, acting and a quiet departure. If the objective is regret about the player's choice, the encounter also needs a decision, an understandable reason for choosing it and a consequence that connects the two. That's a gameplay requirement, not just a writing note.
 
-A character may feel sadness while the player feels anger, curiosity or relief. Write down whose emotion you're discussing. Jonathan Frome's *Eight Ways Videogames Generate Emotion* (2007) offers a useful distinction between emotional responses arising from the game as a game, narrative, simulation and crafted artwork. It also considers different roles the player occupies. You can care about a character's loss while enjoying solving the encounter around it.
+A character may feel sadness while the player feels anger, curiosity or relief. Write down whose emotion you're discussing. Jonathan Frome's [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325) (2007) offers a useful distinction between emotional responses arising from the game as a game, narrative, simulation and crafted artwork. It also considers different roles the player occupies. You can care about a character's loss while enjoying solving the encounter around it.
 
 Different emotions can coexist. Mekler and colleagues' 2016 workshop paper explores the design of emotional complexity through positive and negative affect. An experience doesn't have to feel pleasant at every moment to be worthwhile.
 
@@ -70,5 +70,5 @@ No single measurement gives us direct access to what someone feels. Use a combin
 
 - Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.
 - Barrett, Lisa Feldman. *The Theory of Constructed Emotion: An Active Inference Account of Interoception and Categorization*. Social Cognitive and Affective Neuroscience, 2017.
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
 - Mekler, Elisa D., Stefan Rank, Sharon T. Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.

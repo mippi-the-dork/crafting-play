@@ -59,5 +59,5 @@ Henry Jenkins' *Game Design as Narrative Architecture* (2004) is useful for thin
 
 ## Further reading
 
-- Steve Ince, *Writing for Video Games* (2006).
+- Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).

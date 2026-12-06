@@ -10,7 +10,7 @@ In the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], it
 
 ## Decide what you're testing
 
-Stephanie Houde and Charles Hill's *What Do Prototypes Prototype?* (1997) distinguishes between three purposes: the role of an interactive product, its look and feel, and its implementation. These aren't levels of polish. They're different questions that may require very different prototypes.
+Stephanie Houde and Charles Hill's [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997) distinguishes between three purposes: the role of an interactive product, its look and feel, and its implementation. These aren't levels of polish. They're different questions that may require very different prototypes.
 
 | Question | Cheap way to test it | What it won't tell you |
 |---|---|---|
@@ -67,7 +67,7 @@ At the end of a test, record the question, version, participants, observations, 
 
 ## Further reading
 
-- Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.
-- Tracy Fullerton, *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. A game-specific reference for prototyping, playtesting and iteration.
+- Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.
+- Tracy Fullerton, [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). A game-specific reference for prototyping, playtesting and iteration.
 
 For a concrete exercise in isolating character, camera and input changes, try [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]].

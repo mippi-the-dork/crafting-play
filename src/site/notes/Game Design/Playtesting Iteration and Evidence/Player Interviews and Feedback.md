@@ -67,6 +67,6 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Suppo
 
 ## Further reading
 
-- Steve Bromley, *How To Be A Games User Researcher* (2021).
-- Steve Bromley, *Interviewing players* (2018), in *Games User Research*.
+- Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
+- Steve Bromley, *Interviewing players* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
 - Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008), in *Human-Computer Interaction*.

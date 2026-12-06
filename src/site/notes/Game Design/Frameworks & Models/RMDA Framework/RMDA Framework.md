@@ -8,7 +8,7 @@ You're building a loot-driven action game. The desired experience is discovery a
 
 The problem isn't necessarily the shopping mechanic on its own. It's the behavior that emerges from the shop interacting with the rest of the economy. If buying equipment is always faster than hunting for it, the player has little reason to explore.
 
-Rogério Junior and Frutuoso Silva's 2021 paper, *Redefining the MDA Framework: The Pursuit of a Game Design Ontology*, proposes RMDA as a more explicit design vocabulary built on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]]. It gives developers a way to describe what an entity does, what behavior that produces during play, and what kind of experience that behavior is meant to support.
+Rogério Junior and Frutuoso Silva's 2021 paper, [*Redefining the MDA Framework: The Pursuit of a Game Design Ontology*](https://doi.org/10.3390/info12100395), proposes RMDA as a more explicit design vocabulary built on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]]. It gives developers a way to describe what an entity does, what behavior that produces during play, and what kind of experience that behavior is meant to support.
 
 ## 1. Objective and Context
 
@@ -270,7 +270,7 @@ Use the classification in a feature definition or tuning record, not as a requir
 
 ## Further Reading
 
-- Junior, Rogério, and Frutuoso Silva (2021). *Redefining the MDA Framework: The Pursuit of a Game Design Ontology*. Information, 12(10), 395. Sections 3 and 4 cover the taxonomy and its application.
-- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*.
-- Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*.
-- Schell, Jesse. *The Art of Game Design: A Book of Lenses*, third edition.
+- Junior, Rogério, and Frutuoso Silva (2021). [*Redefining the MDA Framework: The Pursuit of a Game Design Ontology*](https://doi.org/10.3390/info12100395). Information, 12(10), 395. Sections 3 and 4 cover the taxonomy and its application.
+- Hunicke, Robin, Marc LeBlanc and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/).
+- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891).
+- Schell, Jesse. [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), third edition.

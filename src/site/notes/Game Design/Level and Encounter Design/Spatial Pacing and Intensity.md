@@ -61,7 +61,7 @@ Record a playthrough of a small level. Mark activity changes, pauses, damage, re
 ## Further reading
 
 - Michael Booth, *The AI Systems of Left 4 Dead* (AIIDE 2009).
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
-- Robert Yang and collaborators, *The Level Design Book*, pacing and flow chapters.
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), pacing and flow chapters.
 
 At a larger scale, [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]] builds rhythms between travel, discovery, encounters and recovery.

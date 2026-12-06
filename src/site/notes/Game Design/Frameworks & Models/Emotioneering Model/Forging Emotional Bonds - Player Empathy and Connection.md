@@ -14,7 +14,7 @@ Empathy can involve understanding someone else's perspective or sharing somethin
 
 Don't confuse player empathy with the designer's empathy for the player. The latter involves understanding the needs and circumstances of your audience. See [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]]. This page is about the relationships and situations players experience within the game.
 
-David E. Freeman's *Creating Emotion in Games: The Craft and Art of Emotioneering* (published 2003, copyright 2004) discusses techniques for giving characters depth, developing relationships and deepening role identification. The following practices apply those broad concerns to gameplay and production.
+David E. Freeman's [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070) (published 2003, copyright 2004) discusses techniques for giving characters depth, developing relationships and deepening role identification. The following practices apply those broad concerns to gameplay and production.
 
 ## Emotional anchors
 
@@ -91,5 +91,5 @@ See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metri
 
 ## Further reading
 
-- Freeman, David E. *Creating Emotion in Games: The Craft and Art of Emotioneering*. New Riders, published 2003, copyright 2004.
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Freeman, David E. [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders, published 2003, copyright 2004.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.

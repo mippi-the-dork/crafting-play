@@ -12,7 +12,7 @@ An archetype isn't an identity. Someone can spend an afternoon building a base, 
 
 ## Where player archetypes come from
 
-Richard Bartle's 1996 article *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs* describes Achievers, Explorers, Socializers and Killers in the context of multiplayer text-based worlds (Multi-User Dungeons, or MUDs). His two axes distinguish acting on something from interacting with it, and interest in the world from interest in other players.
+Richard Bartle's 1996 article [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm) describes Achievers, Explorers, Socializers and Killers in the context of multiplayer text-based worlds (Multi-User Dungeons, or MUDs). His two axes distinguish acting on something from interacting with it, and interest in the world from interest in other players.
 
 | Bartle's type | Acts or interacts | Focus |
 | --- | --- | --- |
@@ -79,5 +79,5 @@ During a playtest, record the player's goals, experience with the genre, what op
 
 ## Further reading
 
-- Bartle, Richard A. *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*. Journal of MUD Research, 1996.
-- Yee, Nick. *Motivations for Play in Online Games*. CyberPsychology & Behavior, 2006.
+- Bartle, Richard A. [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1996.
+- Yee, Nick. [*Motivations for Play in Online Games*](https://doi.org/10.1089/cpb.2006.9.772). CyberPsychology & Behavior, 2006.

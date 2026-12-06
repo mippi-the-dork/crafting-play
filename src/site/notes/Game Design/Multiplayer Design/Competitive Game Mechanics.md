@@ -60,7 +60,7 @@ Counterplay can happen before, during or after an action.
 | After | Exploit a missed attack during its recovery |
 | Between encounters | Change equipment or coordinate around an opponent's strategy |
 
-Tom Cadwell's *Counterplay and Teamplay in Multiplayer Game Design* (GDC 2013) is useful for evaluating the experiences of participants other than the acting player. Apply it to map layout, ability timing and the incentives around the mechanic, not merely damage values.
+Tom Cadwell's [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer) (GDC 2013) is useful for evaluating the experiences of participants other than the acting player. Apply it to map layout, ability timing and the incentives around the mechanic, not merely damage values.
 
 ## Test whether the leading strategy ends the contest
 
@@ -72,5 +72,5 @@ Try a second version where reaching a target score ends play immediately. Check 
 
 ## Further reading
 
-- Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).
-- John F. Nash, *Non-Cooperative Games* (1951).
+- Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+- John F. Nash, [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529) (1951).

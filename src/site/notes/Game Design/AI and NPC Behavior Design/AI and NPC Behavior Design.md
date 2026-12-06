@@ -64,7 +64,7 @@ For a more production-oriented study of AI, read [[Game Design/AI and NPC Behavi
 
 ## Further reading
 
-- Steve Rabin (editor), *Game AI Pro: Collected Wisdom of Game AI Professionals* and subsequent volumes.
+- Steve Rabin (editor), [*Game AI Pro: Collected Wisdom of Game AI Professionals*](https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968) and subsequent volumes.
 - Jeff Orkin, *Three States and a Plan: The AI of F.E.A.R.* (GDC, 2006).
 - Martin Walsh, *Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist*, *Game AI Pro 2*.
 - Alex J. Champandard and Philip Dunstan, *The Behavior Tree Starter Kit*, *Game AI Pro*.

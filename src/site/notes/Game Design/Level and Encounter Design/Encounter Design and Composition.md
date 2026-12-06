@@ -55,8 +55,8 @@ Build one encounter and play it several times. Remove a threat, then add a wall 
 
 ## Further reading
 
-- Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).
-- Robert Yang and collaborators, *The Level Design Book*, combat and layout chapters.
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), combat and layout chapters.
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|Combat AI and tactical positioning]] develops agents' decisions within these spaces. [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group coordination]] covers shared pressure and occupancy.

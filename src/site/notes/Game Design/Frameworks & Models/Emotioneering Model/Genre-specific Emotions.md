@@ -75,7 +75,7 @@ This doesn't mean the player needs unlimited choices or control over every event
 
 ## Subverting genre expectations
 
-Sometimes the emotion you're looking for comes from an expectation that doesn't hold. In *Schematically Disruptive Game Design* (2011), Peter Howell discusses a proposed approach to challenging learned expectations in games, particularly in horror. This supports thinking about prior knowledge as something the design can work with, rather than simply meeting or discarding it.
+Sometimes the emotion you're looking for comes from an expectation that doesn't hold. In [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011), Peter Howell discusses a proposed approach to challenging learned expectations in games, particularly in horror. This supports thinking about prior knowledge as something the design can work with, rather than simply meeting or discarding it.
 
 | Game | Familiar expectation | What to examine |
 | --- | --- | --- |
@@ -103,6 +103,6 @@ If the player describes the intended fear as frustration, inspect the mechanics 
 
 ## Further reading
 
-- Howell, Peter. *Schematically Disruptive Game Design*. DiGRA, 2011.
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
-- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.
+- Howell, Peter. [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536). DiGRA, 2011.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
+- Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.

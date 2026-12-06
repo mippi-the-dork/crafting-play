@@ -301,7 +301,7 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared obj
 
 ## Further Reading
 
-- Nash, John F. (1951). *Non-Cooperative Games*. Annals of Mathematics, 54(2), 286-295.
-- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press. The sections on strategic and coalitional games treat the two model families separately.
+- Nash, John F. (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. The sections on strategic and coalitional games treat the two model families separately.
 - Shapley, Lloyd S. (1953). *A Value for n-Person Games*. In *Contributions to the Theory of Games II*, 307-317. Princeton University Press.
 - Games in the examples are Crafting Play's illustrative design readings, not claims about the developers' use of formal game theory. Exact rules vary by edition and mode.

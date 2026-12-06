@@ -235,7 +235,7 @@ See [[Game Design/Theory/Nash Equilibrium\|equilibrium]], [[Game Design/Framewor
 ## Further Reading
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
-- Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press.
-- Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Bartle, Richard (1996). *Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*. Journal of MUD Research, 1(1).
-- Fullerton, Tracy (2024). *Game Design Workshop: A Playcentric Approach to Creating Innovative Games*. 5th edition. CRC Press. Separate player-centered design and testing methods.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press.
+- Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
+- Bartle, Richard (1996). [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1(1).
+- Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. Separate player-centered design and testing methods.

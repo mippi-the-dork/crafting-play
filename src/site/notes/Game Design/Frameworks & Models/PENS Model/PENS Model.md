@@ -8,7 +8,7 @@ PENS stands for Player Experience of Need Satisfaction. It's a way to understand
 
 Those are different experiences. The number of wins won't tell you which one happened.
 
-Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski applied Self-Determination Theory (SDT) to video games in their 2006 paper *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. PENS builds on three psychological needs from SDT: autonomy, competence and relatedness. Research on games links satisfaction of these needs with outcomes such as enjoyment and intention to play again. That doesn't mean the model predicts everyone's behavior or guarantees retention. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] examines how a reward can support a choice or make a player feel obliged to repeat an activity they dislike.
+Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski applied Self-Determination Theory (SDT) to video games in their 2006 paper [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). PENS builds on three psychological needs from SDT: autonomy, competence and relatedness. Research on games links satisfaction of these needs with outcomes such as enjoyment and intention to play again. That doesn't mean the model predicts everyone's behavior or guarantees retention. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] examines how a reward can support a choice or make a player feel obliged to repeat an activity they dislike.
 
 Use PENS alongside the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] when you want to investigate why a particular mechanic and its resulting player behavior feel rewarding. Where MDA helps trace the relationship between mechanics, dynamics and aesthetics, PENS provides a specific psychological lens.
 
@@ -255,8 +255,8 @@ If your question is why the player returns for another rescue reward, [[Game Des
 
 ## Further reading
 
-- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.
-- Ryan, Richard M. and Edward L. Deci. *Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*. Contemporary Educational Psychology, 2000.
+- Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.
+- Ryan, Richard M. and Edward L. Deci. [*Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*](https://doi.org/10.1006/ceps.1999.1020). Contemporary Educational Psychology, 2000.
 - Deci, Edward L., Richard Koestner and Richard M. Ryan. *A Meta-Analytic Review of Experiments Examining the Effects of Extrinsic Rewards on Intrinsic Motivation*. Psychological Bulletin, 1999.
 - Chen, Beiwen, et al. *Basic Psychological Need Satisfaction, Need Frustration, and Need Strength Across Four Cultures*. Motivation and Emotion, 2015.
 - Csikszentmihalyi, Mihaly. *Flow: The Psychology of Optimal Experience*. 1990.

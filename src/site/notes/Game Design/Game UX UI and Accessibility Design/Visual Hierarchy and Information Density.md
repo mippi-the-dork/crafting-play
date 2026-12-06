@@ -44,12 +44,12 @@ Imagine an equipment view with eight stats for each of twenty items. Cards may h
 
 Clarity Design System's *Density* documentation uses shared spacing and size values to support different layout modes. In a game, apply the same discipline to related screens rather than inventing a unique compact layout for every menu.
 
-Test larger text and longer localized labels. If a compact layout can't fit them, allow it to reflow or switch presentation rather than clipping the information. Preserve navigation and focus visibility when the layout changes. Microsoft's XAG 101 and 102 provide guidance on text display and contrast.
+Test larger text and longer localized labels. If a compact layout can't fit them, allow it to reflow or switch presentation rather than clipping the information. Preserve navigation and focus visibility when the layout changes. Microsoft's [XAG 101](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-101-text-display) and [102](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-102-contrast) provide guidance on text display and contrast.
 
 Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for the wider design-system philosophy and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] for access requirements.
 
 ## Further reading
 
-- Microsoft, *Xbox Accessibility Guidelines*, 101 (Text display), 102 (Contrast) and 103 (Additional channels for visual and audio cues).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [101](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-101-text-display) (Text display), [102](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-102-contrast) (Contrast) and [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues).
 
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] helps make relevant gameplay information available without assuming every important subject should be centered.

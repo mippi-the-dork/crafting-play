@@ -54,7 +54,7 @@ A slow response might be caused by a demanding timing window, an unfamiliar cue,
 | Player loses sight of threats | Camera or indicator options. |
 | Recovery from defeat is costly | Shorter retry, checkpoint or other recovery option. |
 
-Treat these as hypotheses, not diagnoses. Microsoft's *Xbox Accessibility Guidelines* 108 discusses difficulty options as a way to support a range of players. Work with people who use the options and investigate whether they can experience the intended gameplay.
+Treat these as hypotheses, not diagnoses. Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) discusses difficulty options as a way to support a range of players. Work with people who use the options and investigate whether they can experience the intended gameplay.
 
 ## Keep comparable evidence
 
@@ -80,7 +80,7 @@ Design reviews the experience, animation and audio help diagnose readable cues, 
 ## Further reading
 
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).
-- Microsoft, *Xbox Accessibility Guidelines*, 103, 107 and 108.
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options).
 - Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).
 
 Use [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] to isolate decision, execution and information failures before changing difficulty.

@@ -71,4 +71,4 @@ See [[Game Design/Theory/Nash Equilibrium\|mixed strategies]] and [[Game Design/
 
 ### References
 
-Nintendo, *Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals* and *How to Start a Local or Online Multiplayer Game (Mario Kart 8 Deluxe)*. The payoff matrix is original and hypothetical.
+Nintendo, [*Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals*](https://www.nintendo.com/jp/ichikara/aabpa/index_en.html) and *How to Start a Local or Online Multiplayer Game (Mario Kart 8 Deluxe)*. The payoff matrix is original and hypothetical.

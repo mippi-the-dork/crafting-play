@@ -243,6 +243,6 @@ Octalysis can help you name proposed incentives. It doesn't establish the psycho
 ## Further reading
 
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.
-- Chou, Yu-kai. *The Octalysis Framework: 8 Core Drives of Gamification*. Author's online framework documentation.
+- Chou, Yu-kai. [*The Octalysis Framework: 8 Core Drives of Gamification*](https://octalysisgroup.com/octalysis-framework/). Author's online framework documentation.
 - Chou, Yu-kai. *4 Experience Phases of a Player's Journey*. Author's online framework documentation.
-- Ryan, Richard M. and Edward L. Deci. *Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*. Contemporary Educational Psychology, 2000.
+- Ryan, Richard M. and Edward L. Deci. [*Intrinsic and Extrinsic Motivations: Classic Definitions and New Directions*](https://doi.org/10.1006/ceps.1999.1020). Contemporary Educational Psychology, 2000.

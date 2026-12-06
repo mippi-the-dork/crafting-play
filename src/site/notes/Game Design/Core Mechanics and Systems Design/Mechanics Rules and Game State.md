@@ -6,7 +6,7 @@
 
 A designer says, "The player can open the door." An engineer asks, "Can they open it while it's locked? While it's moving? While someone else is operating it?" The answers aren't implementation details. They're part of the design. Quest progression is one application of this model. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest states and dependencies]] uses explicit transitions, optional flags and terminal states. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] applies these rules to accepted hits, protection and defeat conditions. [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared resources]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] examine cases where these actions can conflict. For puzzles, [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|rules and solution spaces]] shows how these state changes define which outcomes are reachable. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and state communication]] shows how the interface can expose those rules without revealing information the game intentionally hides.
 
-A mechanic is a designed way for an agent or a system to interact with and change the game. A rule is a condition or relationship governing what can happen. A state is the relevant information about the game at a particular moment. The terms overlap depending on the author. In *Defining Game Mechanics* (2008), Miguel Sicart describes mechanics in terms of methods used by agents to interact with the game, distinguishing them from the rules that constrain those interactions. Carlo Fabricatore's *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (2007) examines mechanics through the activities players carry out with them. Both are useful when thinking about what a player can actually do.
+A mechanic is a designed way for an agent or a system to interact with and change the game. A rule is a condition or relationship governing what can happen. A state is the relevant information about the game at a particular moment. The terms overlap depending on the author. In *Defining Game Mechanics* (2008), Miguel Sicart describes mechanics in terms of methods used by agents to interact with the game, distinguishing them from the rules that constrain those interactions. Carlo Fabricatore's [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007) examines mechanics through the activities players carry out with them. Both are useful when thinking about what a player can actually do.
 
 ## Break down a mechanic
 
@@ -90,8 +90,8 @@ Try it with a friend using paper tokens. Ask them to perform actions you didn't 
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008), Game Studies 8(2).
-- Carlo Fabricatore, *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (2007).
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Carlo Fabricatore, [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion states and transitions]] applies these rules to grounded movement, airborne movement, hanging and other movement states.
 

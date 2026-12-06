@@ -65,5 +65,5 @@ For a review, ask the player to identify possible actions and dangerous states w
 
 ## Further reading
 
-- Don Norman, *The Design of Everyday Things*, revised and expanded edition (2013), for signifiers and feedback.
-- Microsoft, *Xbox Accessibility Guideline 102: Contrast* and *Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*.
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013), for signifiers and feedback.
+- Microsoft, [*Xbox Accessibility Guideline 102: Contrast*](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-102-contrast) and [*Xbox Accessibility Guideline 103: Additional Channels for Visual and Audio Cues*](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues).

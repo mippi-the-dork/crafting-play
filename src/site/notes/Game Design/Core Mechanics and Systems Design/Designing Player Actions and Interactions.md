@@ -127,8 +127,8 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008).
-- Roberto Dillon, *Towards the Definition of a Framework and Grammar for Game Analysis and Design* (2014).
-- Donald A. Norman, *The Design of Everyday Things*, revised and expanded edition (2013), for affordances, signifiers and feedback in interaction design.
+- Roberto Dillon, [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content) (2014).
+- Donald A. Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013), for affordances, signifiers and feedback in interaction design.
 
 For movement actions, [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] covers the interpretation of direction and input, while [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]] defines permissions and interruptions.
 

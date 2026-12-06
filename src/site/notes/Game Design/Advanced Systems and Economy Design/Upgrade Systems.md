@@ -64,7 +64,7 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Suppo
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Diminishing returns]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|bonus stacking]] help compare upgrade paths without accidentally introducing a second stacking rule.

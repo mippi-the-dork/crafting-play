@@ -75,7 +75,7 @@ Create three paper objects that share one rule. Make a fourth object that intera
 
 - Jesper Juul, *The Open and the Closed: Games of Emergence and Games of Progression* (2002), Computer Games and Digital Cultures conference proceedings.
 - Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
-- Joris Dormans, *Integrating Emergence and Progression* (2011), DiGRA conference proceedings.
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
+- Joris Dormans, [*Integrating Emergence and Progression*](https://dl.digra.org/index.php/dl/article/view/593) (2011), DiGRA conference proceedings.
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] provide implementation and authoring patterns for shared rules.

@@ -48,4 +48,4 @@ Choose three resources and draw their possible conversions. Follow every short c
 
 ## Further reading
 
-- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

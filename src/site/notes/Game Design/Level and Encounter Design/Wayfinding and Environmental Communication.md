@@ -63,8 +63,8 @@ Level design owns spatial communication. Art helps establish a consistent visual
 ## Further reading
 
 - Kevin Lynch, *The Image of the City* (1960).
-- Don Norman, *The Design of Everyday Things*, revised edition (2013).
-- Robert Yang and collaborators, *The Level Design Book*, layout and flow chapters.
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), layout and flow chapters.
 
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects how early a player can see a cue, while [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] connects environmental signifiers to actual movement permissions.
 

@@ -43,7 +43,7 @@ You don't need to add a feature because people expect it. If a game has no jump,
 
 ## Subverting expectations
 
-Surprise works when the player had a reason to predict something different. Peter Howell's *Schematically Disruptive Game Design* (2011) examines the possibility of challenging learned gameplay expectations instead of relying entirely on familiar patterns.
+Surprise works when the player had a reason to predict something different. Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) examines the possibility of challenging learned gameplay expectations instead of relying entirely on familiar patterns.
 
 In #Spec_Ops: The Line, familiar military shooter actions take on a different meaning as the story develops. Its authored events and choices are useful examples of how a game can challenge the expectations surrounding a genre. #Portal introduces a distinctive spatial puzzle mechanic and gradually teaches players a new way to reason about rooms.
 
@@ -80,7 +80,7 @@ When an expectation is wrong, decide whether the game should support the expecte
 
 ## Further reading
 
-- Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.
-- Howell, Peter. *Schematically Disruptive Game Design*. DiGRA, 2011.
+- Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.
+- Howell, Peter. [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536). DiGRA, 2011.
 - Chiew, Ian Jun Wei. *From Brush to Blade: The Concept Art Process Behind Ghost of Tsushima*. PlayStation Blog, 2020.
 - Wang, Joanna. *Crafting the World of Tsushima*. PlayStation Blog, 2020.

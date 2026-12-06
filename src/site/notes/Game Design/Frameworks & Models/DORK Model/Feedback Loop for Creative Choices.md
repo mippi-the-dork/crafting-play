@@ -46,7 +46,7 @@ Players may enjoy a creative solution because it saved time, made a fight easier
 
 A rewarding result can include a cost. A player who talks their way past a guard might owe that guard a favor. A player who sneaks through a vent avoids combat but leaves a companion behind. Each approach has its own result instead of one receiving a bigger score just because it was less obvious.
 
-In *Agency Reconsidered* (2009), Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine agency in relation to actions people want to take and those a system supports. More actions don't automatically make the player feel more in control. Give the player meaningful opportunities within the experience you're actually building. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
+In [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine agency in relation to actions people want to take and those a system supports. More actions don't automatically make the player feel more in control. Give the player meaningful opportunities within the experience you're actually building. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
 ## Consistency, surprise and challenge
 
@@ -91,5 +91,5 @@ The goal isn't to implement every idea that comes up in a playtest. Figure out w
 
 ## Further reading
 
-- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, *Agency Reconsidered* (2009), DiGRA.
-- Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004), for the relationship between rules, emergent behavior and experience.
+- Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.
+- Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004), for the relationship between rules, emergent behavior and experience.

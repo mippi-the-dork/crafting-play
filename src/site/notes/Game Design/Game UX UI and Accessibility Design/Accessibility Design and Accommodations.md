@@ -53,7 +53,7 @@ A player enables enlarged text and uses digital-only navigation. A menu may work
 
 Include representative combinations in the test plan. Review required tasks from startup through gameplay, settings, failure recovery and save management. Include players with relevant access needs and work with specialists to understand findings.
 
-Microsoft's *Gaming and Disability Player Experience Guide* organizes barriers and related guidance by access needs. Its *Xbox Accessibility Guidelines* cover specific game features. These resources support design and verification, but don't prove a game's accessibility or replace applicable platform checks.
+Microsoft's [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg) organizes barriers and related guidance by access needs. Its [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) cover specific game features. These resources support design and verification, but don't prove a game's accessibility or replace applicable platform checks.
 
 See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
@@ -76,6 +76,6 @@ If the hold is not intended to be a skill challenge, compare a supported toggle 
 
 ## Further reading
 
-- Microsoft, *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide*.
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg).
 
 [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] addresses adjustable camera behavior and movement input barriers. Test alternatives with the actual game and the people who need them.

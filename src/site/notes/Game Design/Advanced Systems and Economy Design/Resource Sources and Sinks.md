@@ -67,7 +67,7 @@ When a balance belongs to a group, access and authority affect the resource rule
 
 ## Further reading
 
-- Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
-- Vili Lehdonvirta and Edward Castronova, *Virtual Economies: Design and Analysis* (2014).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+- Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
 
 [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental conditions]] can change access to resources, so test availability across world states.

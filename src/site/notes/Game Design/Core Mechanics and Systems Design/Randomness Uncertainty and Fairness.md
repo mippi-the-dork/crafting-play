@@ -74,4 +74,4 @@ Shuffle six cards, four marked success and two marked failure. Draw one after ea
 ## Further reading
 
 - Greg Costikyan, *Uncertainty in Games* (2013).
-- Ian Schreiber and Brenda Romero, *Game Balance* (2021).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
