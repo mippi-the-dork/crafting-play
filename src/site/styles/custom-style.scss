@@ -20,6 +20,12 @@ body {
 /* Article annotations follow the active site theme. Keep semantic callout
    colors (warning, error, success) intact. */
 body.markdown-preview-view main.content {
+    /* Code and copy-ready templates use the active theme's neutral text.
+       Mermaid has its own rendering and styling. */
+    pre:not(.mermaid) > code {
+        color: var(--text-normal);
+    }
+
     mark {
         background-color: color-mix(in srgb, var(--text-accent, #669edb) 23%, var(--background-primary, #1e1e1e));
         color: var(--text-normal);
