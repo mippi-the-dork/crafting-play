@@ -30,6 +30,24 @@ Test with the intended age group and a subject expert. Compare starting knowledg
 
 **Brain Age: Train Your Brain in Minutes a Day! (2005)**: Short cognitive exercises and tracking illustrate practice design. Do not treat game performance or its marketing claims as evidence of general cognitive improvement.
 
+## Test whether a player learned the concept
+
+Design a fictional water distribution puzzle that teaches how a limited supply can be divided between competing demands. A reservoir supplies six units per turn. Two gardens need two units each and a workshop needs three. The player can store unused water.
+
+The learning activity is to predict, allocate, observe and revise. A level ends once the player satisfies a sequence of demands. Later tasks change the quantities and layout, requiring the same reasoning in an unfamiliar setting.
+
+| Test stage | Task |
+|---|---|
+| Before play | Predict whether six units can satisfy all three demands in one turn |
+| During play | Allocate supply across three turns with a storage option |
+| After play | Solve a new distribution problem without the original layout or hints |
+
+The demands total seven, so the player cannot satisfy them all from six new units in a single turn. Stored water changes the problem if it is already available. Ask the learner to explain the constraint, not just identify a correct allocation.
+
+If learners click every valve until a success animation appears, they may complete the level without understanding the shortage. Try having them predict the result before committing. Compare that with a version that immediately reveals the answer. Neither a faster completion time nor a higher score proves learning. Keep a subject expert involved when interpreting improvement.
+
+Use [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB]] to assess the relationship between the gameplay and learning objective. [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|The mathematics practice exercise]] illustrates how to make an underlying quantitative rule testable.
+
 # Learning Adventures
 
 Learning adventures place subject knowledge within an exploratory story or problem. The learner should use the target skill to make progress, not merely answer unrelated questions to unlock a cutscene.

@@ -30,6 +30,24 @@ Build a small system with one intervention and one automated process. Compare ac
 
 **Rusty's Retirement (2024)**: A small desktop farming experience combines automation and optional intervention rather than demanding continuous attention.
 
+## Design a return that does not demand constant attention
+
+Imagine a calm garden simulation. At the start of a session, the player chooses one of two seed types and decides where to plant it. Growth continues without input. After a chosen interval, the plant becomes a new shape that the player can inspect or rearrange.
+
+The small activity is select, place and observe. A visit lets the player compare growth and make a new arrangement. Repeated visits develop a garden shaped by previous choices. There is no daily streak, timed loss or reward for staying online.
+
+| Return state | What the player should see |
+|---|---|
+| Plant still growing | What changed and whether any input is useful |
+| Plant mature | The outcome of the earlier choice |
+| Long absence | A stable garden that can be understood without reviewing every event |
+
+Prototype three plants with different appearances and growth patterns. Support a time skip for testing so you can evaluate returning without waiting for real time. Compare an uninterrupted visit with a return after a simulated day.
+
+If a player asks what they missed, investigate whether the game communicates the changes clearly. If they feel they have to keep checking the screen, ask which rule or signal created that expectation. The solution may be to remove a deadline rather than add notifications. If observation is the intended experience, let inaction remain a valid choice.
+
+See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|progression transparency]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] when intervention becomes the main source of decisions.
+
 # Idle Games
 
 Idle games allow progress without constant input. They may continue while the game is open, use elapsed time to calculate offline progress or require periodic decisions. The player usually influences what the automated system does.

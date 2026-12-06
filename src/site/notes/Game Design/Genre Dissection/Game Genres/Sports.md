@@ -30,6 +30,25 @@ Prototype a short match or single scoring opportunity before building leagues, r
 
 **MLB The Show 24 (2024)**: MLB The Show 24 uses batting, pitching, fielding and management with different control options.
 
+## Prototype the decision before adding the roster
+
+Build a small fictional court game with two attackers and two defenders. A player can carry the ball, pass or shoot through a target. Teammates move to defined support positions that change in response to the ball carrier.
+
+The moment loop is read the positions, choose an action and execute it. A possession ends in a score, turnover or reset. A match gives the player repeated opportunities to adapt to how defenders respond.
+
+| Situation | Intended decision |
+|---|---|
+| Defender blocks the direct route | Pass to the free teammate |
+| Teammate is marked | Move to create space |
+| Defenders leave the target unprotected | Attempt a shot |
+| Possession changes | Transition from attack to defense |
+
+Record why players choose to pass and how often teammates are available when needed. If passing is rarely useful, check whether defensive behavior creates actual space for teammates. Increasing pass speed may not fix the problem.
+
+Compare a version with stationary support positions against one with context-sensitive support. Keep the input and scoring rules identical. Watch whether the player anticipates a teammate's movement rather than needing to directly control both characters at once. Review matches from beginners and practiced players before expanding to additional teams, abilities or sports rules.
+
+See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|the AI behavior practice exercise]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition and player roles]]. Compare [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] for individual exchanges.
+
 # Soccer - Football
 
 Soccer games model or reinterpret passing, movement off the ball, shooting, defending and possession. A single controlled player operates within a larger team that may be controlled by AI or other players.

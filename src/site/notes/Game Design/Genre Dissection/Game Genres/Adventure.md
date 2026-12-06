@@ -33,6 +33,24 @@ Use [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] to find neig
 
 **What Remains of Edith Finch (2017)**: Individual family stories use different controls and interactive vignettes. Study how the setting, mechanic and point of view work together without making every story an inventory puzzle.
 
+## A playable investigation: the missing signal
+
+A remote station has gone silent. The player can find a damaged antenna, interview a mechanic and read the maintenance log. The goal is to restore contact, not to collect three designated quest items.
+
+| Discovery | Inference | Possible action |
+|---|---|---|
+| Antenna cable is intact | The problem may be elsewhere | Inspect the power supply |
+| Mechanic reports intermittent outages | Failure may depend on another machine | Observe the generator cycle |
+| Log records a mismatched switch position | Power is being routed incorrectly | Correct the routing |
+
+The moment-to-moment loop is observe, interpret and try an action. The investigation loop connects clues to a new goal. Later investigations should let the player apply knowledge of the station rather than start from nothing.
+
+Build two independent ways to learn that the generator is involved. Allow the player to solve the problem before meeting the mechanic. If the system checks whether the player spoke to the mechanic instead of whether the switches are correct, the apparent freedom is fictional.
+
+Test the scenario with the log discovered first, last and not at all. Ask the player why they are going to the generator. If they say the objective marker told them to go there, you have evidence of navigation, not deduction. A hint that suggests looking for interrupted power is a different intervention from revealing the correct switch.
+
+See [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]] for alternate quest states and [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|clue design]] for incomplete information. Compare [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] when the investigation itself becomes the main activity.
+
 # Point-and-Click
 
 Point-and-click describes an interaction format as much as a genre. Players select locations, characters and objects, often using context-sensitive verbs or an inventory. The design work sits in the relationship between what looks interactive, what actions are possible and what state the puzzle is in.

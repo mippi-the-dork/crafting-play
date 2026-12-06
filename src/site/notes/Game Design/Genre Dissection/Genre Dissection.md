@@ -56,32 +56,32 @@ The category pages include mechanics, common conventions, hybridization and desi
 
 ### Interaction families
 
-| Family | Typical activity | Questions to investigate |
-|---|---|---|
-| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Execute and respond to changing situations | Timing, movement, control and recovery |
-| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Explore, discover, solve or progress through events | Guidance, obstacles, context and discovery |
-| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Compete in direct combat using distinct actions | Spacing, timing, counterplay and readability |
-| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music - Rhythm]] | Engage with musical or rhythmic patterns | Timing windows, feedback, audio and accessibility |
-| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Infer rules and solve constraints | Information, reasoning and failure recovery |
-| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Drive, pilot or otherwise compete in movement and speed | Handling, routes, opposition and time |
-| [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]] | Aim and use ranged attacks | Target selection, mobility, positioning and feedback |
-| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Interact with a model of a process or fictional system | Rules, feedback, degree of abstraction |
-| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Play or manage activities modeled on sports | Rules, tactics, physical execution or management |
-| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Allocate resources, plan and respond to opposition | Decision timing, information, trade-offs |
+| Family | Typical activity | Questions to investigate | Worked example |
+|---|---|---|---|
+| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Execute and respond to changing situations | Timing, movement, control and recovery | [[Game Design/Genre Dissection/Game Genres/Action#A playable action loop: the moving platform rescue\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Explore, discover, solve or progress through events | Guidance, obstacles, context and discovery | [[Game Design/Genre Dissection/Game Genres/Adventure#A playable investigation: the missing signal\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Compete in direct combat using distinct actions | Spacing, timing, counterplay and readability | [[Game Design/Genre Dissection/Game Genres/Fighting#Diagnose a defensive option using one exchange\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music - Rhythm]] | Engage with musical or rhythmic patterns | Timing windows, feedback, audio and accessibility | [[Game Design/Genre Dissection/Game Genres/Music - Rhythm#Separate a timing problem from a reading problem\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Infer rules and solve constraints | Information, reasoning and failure recovery | [[Game Design/Genre Dissection/Game Genres/Puzzle#Diagnose the difference between solving and discovering the rules\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Drive, pilot or otherwise compete in movement and speed | Handling, routes, opposition and time | [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward different driving decisions\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]] | Aim and use ranged attacks | Target selection, mobility, positioning and feedback | [[Game Design/Genre Dissection/Game Genres/Shooter#Make weapon selection matter inside an encounter\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Interact with a model of a process or fictional system | Rules, feedback, degree of abstraction | [[Game Design/Genre Dissection/Game Genres/Simulation#Choose a model that exposes useful consequences\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Play or manage activities modeled on sports | Rules, tactics, physical execution or management | [[Game Design/Genre Dissection/Game Genres/Sports#Prototype the decision before adding the roster\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Allocate resources, plan and respond to opposition | Decision timing, information, trade-offs | [[Game Design/Genre Dissection/Game Genres/Strategy#Make the opportunity cost visible before the result\|Worked example]] |
 
 ### Experience, structure and format
 
-| Category | Common emphasis | Questions to investigate |
-|---|---|---|
-| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational - Informative]] | Learning or communicating a subject | Does the activity support the intended learning? |
-| [[Game Design/Genre Dissection/Game Genres/Gambling\|Gambling]] | Games involving wagers and outcomes with chance or uncertainty | Separate simulated play from real-money gambling, disclose rules and consider harm |
-| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Fear, dread, discomfort or tension | How do uncertainty, vulnerability and pacing interact? |
-| [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online\|Massively Multiplayer Online]] | Large-scale shared online play | Shared state, social systems, moderation and scale |
-| [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]] | Group play, social interaction or board game patterns | Turn structure, inclusion and social dynamics |
-| [[Game Design/Genre Dissection/Game Genres/Passive\|Passive]] | Low-input, observation or idle activities | What does the player decide, and when? |
-| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] | Character role, development or consequential choices | Identity, progression, quest or systemic decisions |
-| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] | Flexible activities or relatively open spatial structure | Goals, navigation, simulation and persistence |
-| [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]] | Tabletop rules, adaptations or tools | Turn structure, components, social play and usability |
+| Category | Common emphasis | Questions to investigate | Worked example |
+|---|---|---|---|
+| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational - Informative]] | Learning or communicating a subject | Does the activity support the intended learning? | [[Game Design/Genre Dissection/Game Genres/Educational - Informative#Test whether a player learned the concept\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Gambling\|Gambling]] | Games involving wagers and outcomes with chance or uncertainty | Separate simulated play from real-money gambling, disclose rules and consider harm | [[Game Design/Genre Dissection/Game Genres/Gambling#Review an uncertain outcome without real stakes\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Fear, dread, discomfort or tension | How do uncertainty, vulnerability and pacing interact? | [[Game Design/Genre Dissection/Game Genres/Horror#A playable threat loop: the service corridor\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online\|Massively Multiplayer Online]] | Large-scale shared online play | Shared state, social systems, moderation and scale | [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#Test persistence before increasing population\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]] | Group play, social interaction or board game patterns | Turn structure, inclusion and social dynamics | [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Find out who is playing between turns\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Passive\|Passive]] | Low-input, observation or idle activities | What does the player decide, and when? | [[Game Design/Genre Dissection/Game Genres/Passive#Design a return that does not demand constant attention\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] | Character role, development or consequential choices | Identity, progression, quest or systemic decisions | [[Game Design/Genre Dissection/Game Genres/Role-playing#Test whether two builds actually play differently\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] | Flexible activities or relatively open spatial structure | Goals, navigation, simulation and persistence | [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World#Test whether a small world supports self-directed goals\|Worked example]] |
+| [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]] | Tabletop rules, adaptations or tools | Turn structure, components, social play and usability | [[Game Design/Genre Dissection/Game Genres/Tabletop#Find timing ambiguity before writing the digital rules\|Worked example]] |
 
 These families aren't exclusive. Horror may be built around action, adventure, puzzles or simulation. A sandbox isn't necessarily open world, and an open world doesn't necessarily provide sandbox-like freedom.
 
@@ -224,6 +224,34 @@ If the intent is sustained vulnerability, investigate scaling, reward sources an
 | Test | Build a small version that answers the largest unresolved question |
 
 Choose the project you're actually building rather than trying to satisfy every convention. Use the [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]] to describe its intended experience and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] to test whether that description matches the audience.
+
+## Compare the same premise as three different games
+
+Imagine a game about restoring a network of abandoned lighthouses. The fictional role and setting stay the same. The player activity changes.
+
+| Design version | Immediate decision | Repeated activity | Longer-term purpose |
+|---|---|---|---|
+| Action | Time a jump across a moving walkway | Reach and repair each lighthouse under pressure | Learn new movement combinations |
+| Adventure | Infer the cause of a failed beacon | Investigate islands, resolve clues, restore services | Understand what happened to the network |
+| Strategy | Allocate repair crews and supplies | Plan work across several islands | Maintain reliable coverage of shipping lanes |
+
+None of these designs needs the mechanical structure of the other two to fulfill the premise. Adding the strategy layer to the action version might create meaningful preparation, or it might interrupt the movement challenge. The relationship between the activities is what needs testing.
+
+For the action version, build one crossing and one repair interaction. For adventure, use a clue that leads to a repair decision rather than an objective marker that reveals the answer. For strategy, represent three lighthouses with competing demands and see whether the order of repairs matters.
+
+```mermaid
+flowchart TD
+    A["Shared lighthouse premise"] --> B["Action: crossing"]
+    A --> C["Adventure: investigation"]
+    A --> D["Strategy: allocation"]
+    B --> E["Measure route and execution"]
+    C --> F["Measure inference and discovery"]
+    D --> G["Measure planning and consequences"]
+```
+
+When reviewing a pitch, ask the team to show the smallest complete loop for each proposed activity. For each, record the decision, feedback, failure and reason to repeat it. If the loops require three entirely different prototypes, consider whether the project can support them before building production systems.
+
+See [[Game Design/Genre Dissection/Game Genres/Action#A playable action loop: the moving platform rescue\|the action rescue example]] and [[Game Design/Genre Dissection/Game Genres/Adventure#A playable investigation: the missing signal\|the adventure investigation example]], and [[Game Design/Genre Dissection/Game Genres/Strategy#Make the opportunity cost visible before the result\|the strategy allocation example]]. Use [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|the scoping blueprint]] to decide what to prove first.
 
 ## Further reading
 

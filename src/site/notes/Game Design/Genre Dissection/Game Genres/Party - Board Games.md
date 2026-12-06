@@ -32,6 +32,25 @@ Donald X. Vaccarino, *Dominion* (2008), original published rulebook, provides a 
 
 **Pummel Party (2018)**: Board traversal and competitive minigames create alternating interaction formats for a group.
 
+## Find out who is playing between turns
+
+Prototype a group game with four players moving cargo to shared docks. On a turn, one player chooses two cargo tokens and one dock. Other players can predict the destination for a point awarded only if the prediction is correct. Begin with open information and no eliminated players.
+
+The immediate activity is choose, predict and reveal. A round ends once each person has chosen cargo. Across rounds, players learn patterns in one another's choices and adapt. Test whether predictions create enjoyable conversation or just a second task players ignore.
+
+| Observation | Possible design problem |
+|---|---|
+| The active player spends a minute calculating | Choice complexity is too high for the social setting |
+| Everyone watches but nobody predicts | The prediction has no interesting basis |
+| One person directs every choice | Individual decisions may not be independent |
+| A player falls far behind and stops trying | The remaining rounds offer no meaningful goal |
+
+Start with tokens and a timer for observation, not an enforced turn limit. Record time actually spent choosing, waiting and reacting. Compare a version where predictions are simultaneous with one where the group takes turns declaring guesses. Keep the scoring and cargo choices unchanged.
+
+One fast round may work because the group already knows the designer. Ask a second group to teach the rules to a newcomer. Watch for misunderstandings and whether players not currently winning still have meaningful things to do.
+
+Use [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|the social design practice exercise]] for group relationships and [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]] for independent rules testing. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] offers a way to investigate connection and agency without assuming all groups want the same social experience.
+
 # Board Game Adaptations
 
 Board game adaptations translate a physical ruleset into a digital interface. The design challenge is to preserve the decisions while changing how players inspect the state, take actions and understand consequences.

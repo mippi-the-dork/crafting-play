@@ -32,6 +32,24 @@ Ian Bogost, *Persuasive Games: The Expressive Power of Videogames* (2007), is us
 
 **Farming Simulator 22 (2021)**: Machinery, crop cycles and equipment economics connect operating vehicles to a larger production process.
 
+## Choose a model that exposes useful consequences
+
+Create a small fictional greenhouse with two growing beds. The water tank starts with eight units and receives three units each turn. Each bed can consume up to two units per turn. The player decides how much to distribute before the turn resolves.
+
+The immediate activity is inspect, adjust and observe. A growing cycle asks the player to plan around the shared supply. Later cycles introduce different conditions rather than merely bigger numbers.
+
+| Turn | Start | Supply | Both beds consume | Remaining |
+|---|---:|---:|---:|---:|
+| 1 | 8 | 3 | 4 | 7 |
+| 2 | 7 | 3 | 4 | 6 |
+| 3 | 6 | 3 | 4 | 5 |
+
+This is a deliberately simplified model. If consumption stays above supply by one unit per turn, the reserve gradually falls. Show the reserve and the change per turn. Do not imply these quantities model real greenhouse operation.
+
+Test whether the player can explain why the tank falls, then let them adjust one bed's allocation. If they believe the water is disappearing at random, the state feedback may be at fault. Add another variable only when it changes a meaningful decision. For example, storage capacity may create a reason to save water during a period of surplus. A decorative temperature statistic with no gameplay consequence is not a deeper simulation.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|economy modeling]] and [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|the systems design practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] when opposition creates the main planning problem.
+
 # Life Simulation
 
 Life simulation models aspects of daily life, relationships, schedules, development and personal needs. Some games let the player directly control characters, while others ask the player to influence routines or allocate time.

@@ -158,6 +158,24 @@ These are examples to study, not proof that a given method produced commercial s
 
 When reviewing a proposed subversion, use [[Game Design/Frameworks & Models/DORK Model/Navigating Genre Conventions\|Navigating Genre Conventions]] to identify the convention's existing job, [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate system conflicts and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] to estimate the production cost. For the wider research workflow, see [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]].
 
+## Remove the racing minimap without removing anticipation
+
+Imagine a racing prototype where the team wants drivers to look at the environment rather than a minimap. A conventional minimap communicates curves, relative position and sometimes route choices. Turning it off removes several functions at once.
+
+| Function | Proposed replacement | Failure to watch for |
+|---|---|---|
+| Anticipate a sharp curve | Advance signs and readable terrain | Player discovers the curve too late to react |
+| Understand route choices | Distinct road layouts and directional clues | Player takes an unwanted route unknowingly |
+| Understand relative position | Clear race position information | Player mistakes a nearby opponent for the leader |
+
+Start by testing a two-corner track with the map enabled. Record where players look and what they know before braking. Next, remove only the map and retain the original track cues. Finally, introduce the alternative track cues. Test with different players to reduce the effect of memorization.
+
+If the third version restores anticipation without drawing attention away from the road, you have a useful reason to continue investigating it. If newcomers still overshoot blind corners, don't assume they simply need more practice. The replaced convention may have performed a function that the new signs do not yet support.
+
+Players who know the original rule will have different expectations from people learning the game for the first time. Give both groups a way to understand the replacement. Accessibility options may preserve some redundant information without undoing the design goal.
+
+See [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward different driving decisions\|the racing corner prototype]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]. [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|The game UX practice exercise]] provides a way to investigate information and interaction.
+
 ## Further reading
 
 - Peter Howell, *Schematically Disruptive Game Design* (2011).

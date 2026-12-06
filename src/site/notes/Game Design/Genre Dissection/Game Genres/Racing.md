@@ -30,6 +30,25 @@ Build a short track with a straight, a tight corner and a sweeping corner. Compa
 
 **Gran Turismo 4 (2004)**: Gran Turismo 4 emphasizes vehicle differences, licenses, track familiarity and handling calibration.
 
+## Make two corners reward different driving decisions
+
+Create a short time trial with a straight, a tight hairpin and a wide bend. Both corners lead onto a straight of equal length. Give the player one vehicle and a reset that returns them to the same starting point.
+
+| Segment | Intended choice |
+|---|---|
+| Approach | Choose when to brake |
+| Hairpin | Trade entry speed for a controlled exit |
+| Wide bend | Maintain speed while managing the line |
+| Next lap | Compare sector times and try a different approach |
+
+Record entry speed, steering input, brake input, exit speed and time through each sector. The fastest lap may contain the slowest corner entry because early braking allowed a faster exit. Test which behavior your actual handling model rewards instead of prescribing a single correct driving style.
+
+If holding full throttle is fastest around both corners while bouncing against walls, examine the collision penalty and the relationship between speed and steering. Do not automatically add a penalty. If vehicle contact is part of the intended arcade play, it may be valid. If the intended experience is precision driving, the rule is undermining that goal.
+
+Try changing one variable, such as lateral grip, with everything else fixed. Check whether the two corners respond differently, and whether the camera reads changes at the new speeds. If both turn into the same decision, the track or the handling needs more contrast.
+
+Read [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|vehicle handling and game feel]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for fidelity decisions.
+
 # Simulative Racing
 
 Simulative racing attempts to represent selected aspects of real vehicle performance and race operation. No simulation reproduces every variable. The desired fidelity depends on whether the audience is learning driving technique, motorsport strategy or simply enjoying a believable vehicle.

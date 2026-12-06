@@ -178,6 +178,25 @@ For authored puzzles such as *The Witness* and *Baba Is You*, a reusable mechani
 
 Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] for a pre-production review and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] once the team has production evidence. If there's a conflict with the intended player experience, return to [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] before committing to a technical solution.
 
+## Build the smallest version of the expensive relationship
+
+A proposed settlement game alternates between real-time deliveries and a management phase. The designer wants delivery conditions to affect what can be built, while construction changes later delivery routes. A prototype that demonstrates each mode independently cannot prove that relationship.
+
+| Work item | Minimum representation | Reason to include now |
+|---|---|---|
+| Delivery | One route with two cargo choices | Test whether carrying different supplies changes the run |
+| Construction | Two possible improvements | Test what supplies are actually worth |
+| Shared state | One inventory and persistent route condition | Prove that both modes read the same result |
+| Transition | Complete one delivery, build, start the next | Test the full consequence of the earlier decision |
+
+Use placeholders for the vehicle, settlement and interface. Ask engineering for enough shared state to preserve cargo across the transition. Save and reload, interrupt a delivery and attempt to build with insufficient supplies. These tests expose the integration cost before the team invests in a roster of vehicles or buildings.
+
+Observe whether players change their construction plan after encountering a delivery problem. If the same improvement is always the obvious choice, the loop may not need a separate management mode. Try moving the construction choice to the delivery endpoint before building a larger management interface.
+
+Budget the prototype around unknowns, not presentation fidelity. Once the combined activity works, estimate the work required to create a second route and a second improvement. That gives you a basis for testing content authoring cost rather than assuming the first hand-built example will scale.
+
+See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the collision matrix]], [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]].
+
 ## Further reading
 
 - Tony Cannon and contributors, GGPO networking SDK documentation, for one implementation of rollback.

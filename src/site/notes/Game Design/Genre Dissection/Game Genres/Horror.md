@@ -34,6 +34,29 @@ For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* 
 
 **Amnesia: The Dark Descent (2010)**: Darkness, sanity and hiding create pressure without conventional direct combat. Study how the player's need to see can conflict with the desire to remain concealed.
 
+## A playable threat loop: the service corridor
+
+The player needs to carry a fuse across a dark service corridor. They can hear a creature through the vents, see open vents in the ceiling and shelter in a maintenance alcove. The intended experience is anticipation followed by a decision to expose themselves, not a continuous chase.
+
+```mermaid
+flowchart LR
+    A["Hear a possible threat"] --> B["Look for evidence"]
+    B --> C{"Cross or wait?"}
+    C -->|Cross| D["Expose yourself"]
+    C -->|Wait| E["Observe from shelter"]
+    E --> B
+    D --> F["Reach shelter or escape"]
+    F --> A
+```
+
+Use a short corridor with a single threat and no combat. Give the creature a patrol rule that changes when the player makes noise. Provide at least one cue before it enters the crossing. Build a second crossing where the same rule applies but the geometry changes.
+
+Record the time spent waiting, what the player is looking at before starting to move and whether they understand why the creature appeared. A player who refuses to leave a shelter may be frightened, or they may think the game has no viable opening. Ask them what they expect to happen if they leave.
+
+If the creature always arrives after the player passes a hidden trigger, waiting cannot help. Either communicate that crossing commits the player to a chase or implement a threat state that rewards observation. Keep the choice consistent with the kind of vulnerability you're designing.
+
+See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|the AI behavior practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]] when reliable combat changes the balance of power.
+
 # Survival Horror
 
 Survival horror connects fear to resource scarcity and vulnerable decisions. Limited ammunition, healing, inventory space or safe locations can make avoidance as valuable as combat. The player doesn't have to be powerless. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] considers how limited protection and recovery can support vulnerability without making every fight mandatory.

@@ -36,6 +36,32 @@ For further study, Subset Games' official Into the Breach description identifies
 
 **Age of Empires II: Definitive Edition (2019)**: Town economies, age advancement, unit counters and map control create competing investments in growth and defense.
 
+## Make the opportunity cost visible before the result
+
+In a fictional settlement defense game, the player starts a round with six construction units. A wall costs four units and slows an incoming threat. A workshop costs three and produces two additional units after each completed round. The player cannot buy both in round one.
+
+```mermaid
+flowchart LR
+    A["Read next threat"] --> B["Allocate construction"]
+    B --> C["Resolve round"]
+    C --> D["Update defenses and resources"]
+    D --> A
+```
+
+An allocation is the immediate decision. Each round reveals the consequences of previous spending. The campaign loop is the changing relationship between capacity, risk and long-term objectives.
+
+| Opening | Remaining units | Main consequence |
+|---|---:|---|
+| Wall | 2 | Better immediate delay |
+| Workshop | 3 | Higher future production |
+| Save | 6 | More flexibility, no immediate improvement |
+
+Prototype three rounds. Keep the incoming threats known in the first test. If building the workshop always wins, compare the information the player had and the immediate threat. It might be better to change round composition so investment is a conditional choice, rather than arbitrarily lowering workshop yield.
+
+Then vary the announced threat while retaining identical costs. Test whether decisions change with conditions and whether players can explain what they sacrificed. Avoid treating an equal selection rate as proof of balance. A good strategy may deliberately be common when the situation calls for it.
+
+Read [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity and resource management]] and use [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|the economy design practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for resource production and [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] for persistent development choices.
+
 # Real-Time Strategy
 
 Real-time strategy (RTS) games allow processes and actions to unfold continuously. Production, combat, economy and movement may all demand attention at the same time. Time spent issuing an order has a cost even when the game doesn't charge a resource for it.

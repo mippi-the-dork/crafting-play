@@ -32,6 +32,25 @@ For a developer perspective, Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Tak
 
 **Teardown (2022 full release)**: Destructible environments and tools turn planning routes through a space into an objective-based sandbox problem.
 
+## Test whether a small world supports self-directed goals
+
+Build a small valley with a river, a broken bridge, a hill, a supply shed and tools to move lightweight objects. There are two authored objectives, but the player can also choose to create a crossing or reach the hill to gain a view of the valley.
+
+The immediate loop is perceive an opportunity, act and inspect the result. A journey connects activities and discoveries. Across visits, a persistent world lets the player build on earlier changes.
+
+| Behavior | What it might tell you |
+|---|---|
+| Player uses crates to cross the river | The object and traversal rules combine usefully |
+| Player follows only the objective marker | The goal may be clear, but other opportunities may not be readable |
+| Player moves crates to reach the hill | A rule intended for one obstacle transfers to another |
+| Player abandons an activity and cannot resume it | Persistence or navigation needs review |
+
+Ask players what they would like to do before assigning an objective. Observe whether the tools allow a reasonable version of that goal. Then have them leave the valley and return. Are their changes still present? Can they understand the world after an interruption?
+
+If every object is a special-case scripted prop, adding more terrain will not solve the lack of freedom. First make two or three rules work in multiple contexts. Evaluate unintended solutions as candidates for useful systemic play before removing them.
+
+See [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|the world design practice exercise]] and [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|exploration loops and discovery]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for model fidelity.
+
 # Open World RPG
 
 Open world RPGs combine character growth, quests and systemic or authored exploration in a relatively open environment. The map may also contain restricted regions, instanced dungeons or gated progression.

@@ -34,6 +34,24 @@ See [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for related 
 
 **Half-Life 2 (2004)**: The Gravity Gun, physical objects and first-person storytelling connect shooting with environmental interaction and authored pacing.
 
+## Make weapon selection matter inside an encounter
+
+Build an encounter with two approaches to an objective: a wide lane with intermittent cover and a close route with short sightlines. Supply two fictional weapons, one effective at extended range but slow to reload, and another effective nearby with quicker handling. Tune against a common target set.
+
+| Loop | Decision |
+|---|---|
+| Exposure | Aim, fire, reposition or reload |
+| Encounter | Choose an approach, manage ammunition and deal with threats |
+| Mission | Adapt equipment to the next expected activity |
+
+A short-range weapon should not merely be worse at all distances. Test enemy exposure windows and the time the player spends looking for a shot. Measure missed opportunities caused by reload timing separately from missed shots. Change only the long-range weapon's reload duration first.
+
+If players use the long-range weapon everywhere, inspect the close route. Maybe its geometry never provides an advantage or target reactions make close-range action too risky. If that is the cause, changing weapon statistics alone may damage the experience on the wide lane.
+
+Next, shift the cover positions without changing weapon values. If the preferred weapon changes with the geometry, you have evidence that the intended situational roles exist. For multiplayer, repeat the encounter with engineers' agreed network test conditions before treating local hit confirmation as representative.
+
+Use [[Game Design/Combat Design/Ranged Combat Design\|ranged combat design]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]]. See [[Game Design/Genre Dissection/Game Genres/Action\|Action]] for execution-focused problems that are independent of aiming.
+
 # First-Person Shooter
 
 First-person shooters place the viewpoint close to the character's eyes. The player usually aims through the camera, so viewing, movement and weapon control are tightly connected. This perspective can hide the player's own body, nearby obstacles and threats outside the field of view.

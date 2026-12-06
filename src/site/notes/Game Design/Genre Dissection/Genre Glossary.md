@@ -955,3 +955,20 @@ A genre label is the start of a design question. Compare a few games that share 
 Treat the gambling and randomized acquisition entries as descriptive vocabulary, not recommendations for monetization. Real-money wagering, simulated gambling and randomized virtual rewards are distinct structures with different risks. Avoid assuming that a virtual reward has no cost or that a game mechanic establishes a learning or health benefit.
 
 For deliberate departures from an established convention, see [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]]. For player goals rather than genre labels, see [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]] and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]].
+
+## Turn labels into a research note
+
+Suppose a concept is described as an open-world survival horror RPG. Don't treat that phrase as a feature list. Separate the labels by the claims they make about play.
+
+| Label | Claim to investigate | Evidence needed |
+|---|---|---|
+| Open world | Players have choices about routes or objectives | More than one viable route through a representative area |
+| Survival | Scarce resources and environmental conditions matter | Decisions about preparation, consumption and recovery |
+| Horror | The game creates a particular kind of vulnerability or dread | Observed behavior and player accounts of the threat |
+| RPG | Character choices or development change what happens | Two viable character approaches with different consequences |
+
+A prototype might deliver all four, or reveal that two are incidental. If the player can visit anywhere but has no meaningful reason to vary their route, the world structure may not support the intended exploration experience. If supplies are plentiful, the survival label alone will not produce resource tension.
+
+Record the relevant version or mode of each game you study. Avoid assuming that two games sharing a tag have identical rules. Write down one observed decision and one question that the label helped you ask. That is more useful to a production team than an ever-growing list of tags.
+
+Start with [[Game Design/Genre Dissection/Genre Dissection\|the main analysis page]], then compare [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]], [[Game Design/Genre Dissection/Game Genres/Adventure#Survival\|Survival]], [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] and [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]].

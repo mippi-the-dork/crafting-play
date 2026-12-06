@@ -32,6 +32,25 @@ Further reading: Katie Salen and Eric Zimmerman, *Rules of Play: Game Design Fun
 
 **Arkham Horror: The Card Game (2016)**: Cooperative scenarios, deck construction and campaign consequences combine narrative and card-based decisions.
 
+## Find timing ambiguity before writing the digital rules
+
+Build a paper cooperative game with a rescue crew, a hazard track and two action cards. Repair reduces the hazard by one. Reinforce prevents the next increase. At the end of each round the hazard rises by one, and the crew loses if it reaches five.
+
+| Rule timing | Specification |
+|---|---|
+| Choose | Each player picks a card |
+| Reveal | Cards become public at the same time |
+| Resolve | Resolve Repair first, then Reinforce |
+| Round end | Hazard rises unless prevented, then the loss condition is checked |
+
+The action loop is select and resolve. A round changes the shared problem. A scenario requires the group to spend several rounds progressing toward a rescue rather than merely preventing loss. Give each player a separate rescue action in the prototype so they must choose how to contribute.
+
+Test the edge case where the hazard begins at four and one player repairs while another reinforces. Can two independent groups reach the same result using the rule sheet alone? What happens if two Reinforce cards are played? Decide whether protection stacks or is a single pending state. Then try changing the timing of the loss check from round end to after each effect and document the difference.
+
+A facilitator can silently make these decisions at a physical table. A digital system cannot rely on that improvisation. Record disputed interpretations and revise the rules before implementing the card animations.
+
+Use [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]] to specify state and timing, and [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]] to consider group participation.
+
 # Digital Board Games
 
 Digital board games represent board-like rules through software. Some adapt physical games, while digital-native titles use the format without needing a physical original.

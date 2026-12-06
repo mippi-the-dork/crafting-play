@@ -151,6 +151,35 @@ The titles are reference points for design analysis, not proof each uses the exa
 
 For each reference, trace a complete loop in the actual game. Record what the player knows, the action they take, resource changes, and what becomes possible next. Then build the smallest prototype that tests your proposed solution. [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|The Genre Execution and Scoping Blueprint]] covers its production implications, and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] covers changes to learned rules.
 
+## Trace the reward collision across two loops
+
+Imagine a rescue game combining exploration and weapon-based action. During an encounter the player can use two ammunition units to defeat a threat or take an alternate path without fighting. Defeating the threat awards five upgrade points. Reaching the objective awards three points regardless of route.
+
+| Route | Ammunition cost | Upgrade points |
+|---|---:|---:|
+| Fight and rescue | 2 | 8 |
+| Bypass and rescue | 0 | 3 |
+
+If upgrades permanently increase combat power and ammunition is easy to replace, defeating every threat may become the obvious long-term plan. The exploration route may be mechanically valid but economically unattractive. This is a possible collision between local resource costs and longer-term progression, not proof that all players will prefer fighting.
+
+```mermaid
+flowchart LR
+    A["Choose route"] --> B["Fight"]
+    A --> C["Bypass"]
+    B --> D["Combat reward"]
+    D --> E["Stronger weapons"]
+    E --> B
+    C --> F["Preserve resources"]
+    B --> G["Complete rescue"]
+    C --> G
+```
+
+Compare two versions: one with the original rewards and another where the rescue awards eight points and defeating the threat grants none. Keep ammunition and routes unchanged. Observe whether players consider both paths, when they fight and what they think progression rewards. If bypassing is now always faster and safer, the revised reward may have exposed a separate encounter design problem.
+
+The goal is not equal route use. It is a decision that fits the player fantasy. A combat-first game may deliberately reward fighting. A rescue-first game may want progress to depend on people rescued, while ammunition and geometry make combat situational.
+
+See [[Game Design/Genre Dissection/Game Genres/Shooter#Make weapon selection matter inside an encounter\|the shooter encounter]], [[Game Design/Genre Dissection/Game Genres/Adventure#A playable investigation: the missing signal\|the adventure investigation]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design and incentives]]. Compare with [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|the motivation framework]].
+
 ## Further reading
 
 - Robin Hunicke, Marc LeBlanc and Robert Zubek, *MDA: A Formal Approach to Game Design and Game Research* (2004), for the connection between rules, behavior and experience.

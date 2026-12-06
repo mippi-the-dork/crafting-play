@@ -34,6 +34,24 @@ For further study, Capcom's Street Fighter 6 online manual describes Classic and
 
 **Guilty Gear -Strive- (2021)**: Roman Cancels let players modify attack sequences, while wall breaks change the spatial state of a round. Study how meter turns a commitment into a choice.
 
+## Diagnose a defensive option using one exchange
+
+Prototype a duel with a quick strike, a committed heavy strike and a guard. At a fictional fixed 60-step-per-second simulation rate, a blocked heavy strike leaves the attacker unable to act for 18 steps. The defender recovers from guard in 8 steps and has a quick strike with 6 startup steps.
+
+The defender has 10 steps of advantage after recovering. If the quick strike reaches the opponent and hits at step 6, it can land before the attacker can act. Spacing, pushback and the actual frame convention still matter. Check the interaction in the build rather than treating arithmetic as a guaranteed punish.
+
+| Loop | What the player learns |
+|---|---|
+| Exchange | Read range and commitment, choose an attack or defense, respond |
+| Round | Adapt to the opponent's previous choices |
+| Match | Recognize repeated habits and change the approach |
+
+Try the same blocked heavy strike at contact range and at maximum reach. If the punish is available only at contact range, decide whether that is the intended relationship between spacing and commitment. Record actual recovery, distance and hit confirmation.
+
+If new players always guard, don't immediately reduce guard's effectiveness. Find out whether they know the counterattack exists. Give them a short training situation with a reproducible opponent action. For experienced players, test whether the opponent has a reason to change their behavior once the punish is learned.
+
+Read [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing and commitment]] and use [[Game Design/Combat Design/Combat Design Practice Exercise\|the combat design practice exercise]] to specify and test the exchange. Compare [[Game Design/Genre Dissection/Game Genres/Action\|Action]] when enemies and spatial threats replace a single human opponent.
+
 # Traditional 2D Fighter
 
 Combat takes place primarily along a flat fighting plane even when the characters are modeled in 3D. Distance, jumping, blocking, cross-ups, throws and attack priority matter more than navigating around an opponent in depth.

@@ -30,6 +30,24 @@ Chart a short musical phrase at multiple difficulty levels. Test the same chart 
 
 **Beat Saber (2018)**: Directional cuts, obstacle avoidance and musical cues connect timing with motion and spatial perception.
 
+## Separate a timing problem from a reading problem
+
+Create an original eight-beat pattern at 120 beats per minute. Each beat is 500 milliseconds apart. The player taps on beats one, three, four and seven. A test hit window accepts inputs within 80 milliseconds on either side of each target. These are illustrative test settings, not general difficulty recommendations.
+
+| Loop | Activity |
+|---|---|
+| Beat | Anticipate the cue, tap, perceive confirmation |
+| Phrase | Read a pattern, perform it, adjust timing |
+| Track | Combine learned phrases and evaluate the performance |
+
+Start with the beat audible and a clear visual pulse. Then compare an audio-only cue, where appropriate, with a version that includes advance visual information. Offer accessible alternatives rather than assuming one sensory channel suits everyone.
+
+Log the signed timing difference between judged input and target. If valid attempts repeatedly land about 60 milliseconds late, investigate whether display or audio latency explains the offset. A mixture of early and late errors around a particular syncopation suggests a different question about reading or anticipation. Neither pattern alone proves the cause.
+
+Replay the same chart with calibration or a corrected device configuration, without changing the rhythm. If errors remain clustered at one transition, adjust cue lead time or practice that phrase. Widening every window might hide both a technical problem and an interesting musical challenge.
+
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for input acknowledgement and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] for the cues. Compare [[Game Design/Genre Dissection/Game Genres/Action\|Action]] when timing is only one part of a spatial decision.
+
 # Dance
 
 Dance games translate choreographed steps, poses or body movements into control. Some judge directional contact, while others estimate body motion from cameras or tracked controllers.

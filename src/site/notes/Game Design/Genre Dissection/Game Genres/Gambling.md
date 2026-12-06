@@ -30,6 +30,25 @@ Build a prototype using fictional, non-purchasable points with no cash-out or re
 
 **Balatro (2024)**: A fictional poker-inspired deckbuilding roguelike. Its hand categories and score combinations don't make it a conventional real-money gambling game.
 
+## Review an uncertain outcome without real stakes
+
+Use a classroom demonstration with three marked tokens in a bag: two circles and one triangle. Draw one token, show it and put it back. There is no purchase, wager, prize, progression or reason to continue after the demonstration.
+
+The interaction is predict, observe and explain. A sequence of circles does not change the composition of the bag. The chance of drawing a triangle on the next independent draw stays one in three. This example is about probability literacy, not a method for improving gambling returns.
+
+| Review | Evidence to look for |
+|---|---|
+| Disclosure | Can a participant explain the outcome before taking part? |
+| Independence | Do they understand that previous draws do not change this bag? |
+| Presentation | Is a circle shown as a circle, rather than as an almost-won triangle? |
+| Exit | Can the participant stop without losing anything? |
+
+If someone expects a triangle because several circles appeared in a row, explain the replacement rule and let them inspect the bag. Do not use the misconception to encourage repeated participation. In a digital presentation, ensure the actual outcome and displayed result agree and avoid misleading animations.
+
+A game with random events does not need wagers or purchases. Designers studying chance can work with fictional weather, variable puzzle states or shuffled encounter cards instead. The purpose of this exercise is transparent communication and harm prevention.
+
+See [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|responsible monetization]] and [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational - Informative]] for learning-oriented uses of uncertainty.
+
 # Casino Simulation
 
 Casino simulations reproduce casino environments, table games or the management of a venue. A venue-management simulation and a collection of casino-style interactions are different design problems.

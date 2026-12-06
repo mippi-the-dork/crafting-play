@@ -217,6 +217,24 @@ This table provides hypotheses to test, not player profiles or validated SDT cla
 
 Learning-oriented software should be evaluated on whether people learn the intended skills, not only whether they complete activities or earn points. A motivation profile does not establish transfer to real-world competence.
 
+## The same action can serve two different fantasies
+
+Consider a courier game where the player can deliver a fragile package using a quick, risky shortcut or a longer safe route. Two testers deliver all packages intact. One enjoys learning the controls and shaving seconds from the route. The other enjoys feeling responsible for the delivery.
+
+| Possible experience | Hypothesis | Evidence to collect |
+|---|---|---|
+| Mastery | Players enjoy improving route execution | Voluntary retries and explanations of handling choices |
+| Responsibility | Players enjoy preserving entrusted cargo | Decisions to protect packages when speed offers no extra benefit |
+| Discovery | Players enjoy finding unexpected routes | Exploration beyond marked paths and descriptions of discoveries |
+
+Completion does not establish which experience a player values. A mastery-focused player may choose the safe route while learning. A responsibility-focused player may also use the shortcut once they trust their skill.
+
+Compare a timed version with one that removes the speed bonus while retaining the damage risk. Ask players to describe what a successful delivery means to them before presenting these possible motivations. If the change makes one version less appealing, identify which part of the activity that group misses. Avoid assigning a fixed motivation label to a person based on a single decision.
+
+If the intended fantasy is careful stewardship, consider whether escalating time pressure supports the experience or fights it. If the intended fantasy is mastery, the comparison between previous and current execution might matter more. Neither choice is automatically better.
+
+Use [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] for questions about need satisfaction and [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] to examine the emotional purpose of the cargo. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] and [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward different driving decisions\|the racing prototype]].
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).

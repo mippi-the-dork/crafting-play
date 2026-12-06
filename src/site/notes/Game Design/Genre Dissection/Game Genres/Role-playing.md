@@ -36,6 +36,24 @@ Read [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] for related
 
 **Rogue (1980)**: Turn-based dungeon exploration, randomized items and permanent character loss make knowledge and risk management central. It is also the historical namesake of roguelikes.
 
+## Test whether two builds actually play differently
+
+In a fictional expedition RPG, create two character specializations. A guardian can protect an ally and hold a narrow passage. A scout can bypass hazards and identify hidden routes. Equip both with a basic attack so either can complete a short expedition.
+
+| Loop | Guardian example | Scout example |
+|---|---|---|
+| Encounter | Hold a passage while an ally repairs a gate | Find the alternate route and avoid confrontation |
+| Expedition | Choose supplies for defending others | Choose supplies for exploration |
+| Character development | Add a new protective action | Unlock a new observation or traversal option |
+
+Use one location with two obstacles and one objective. The guardian and scout should encounter the same world rules. Let both complete the objective without requiring an inventory full of equipment or a dozen levels of progression.
+
+If every obstacle can be handled more quickly by the character with higher attack damage, the fictional roles are not expressed by the rules. Compare completion routes, resource use and reasons for choosing an action. Ask players to describe how their character would handle a different obstacle.
+
+Do not require both builds to finish in exactly the same time. A difference in cost or risk may be useful if the player understands it and feels the specialization matters. Ensure there is a reasonable route for each intended build and that the reward does not invalidate one of them.
+
+See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|character builds and specialization]] and [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] where move timing may dominate character statistics.
+
 # Western RPG
 
 Western RPG is a historical and stylistic label, not a rule about where a game must be made. Games associated with the tradition often emphasize character creation, systemic choice, quest resolution or player-directed exploration. There are many exceptions.

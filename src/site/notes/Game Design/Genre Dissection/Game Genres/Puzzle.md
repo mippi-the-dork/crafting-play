@@ -32,6 +32,28 @@ For further study, Jesse Schell, *The Art of Game Design: A Book of Lenses*, sec
 
 **The Witness (2016)**: Panels introduce rule systems through examples and increasingly complicated combinations. Observe which earlier puzzle teaches a rule needed later.
 
+## Diagnose the difference between solving and discovering the rules
+
+Build three rooms with a movable block, two switches and a door. A switch stays active only while something rests on it. The first room demonstrates one switch and one block. In the second, the player must leave a block on one switch and stand on the other to illuminate a shared indicator. In the third, provide two blocks and place both switches far enough from the door that standing on either switch cannot keep it open while crossing. The player must work out how to leave the blocks on the switches.
+
+```mermaid
+flowchart LR
+    A["Observe state"] --> B["Form hypothesis"]
+    B --> C["Try a move"]
+    C --> D["Read the result"]
+    D --> E{"Goal reached?"}
+    E -->|No| B
+    E -->|Yes| F["Apply rule in a new room"]
+```
+
+The moment loop is hypothesis and test. The room loop is solve a constraint. The puzzle sequence develops a mental model that later rooms can challenge. Do not change what activates the switches between rooms without introducing a new rule.
+
+Suppose players solve room two by pushing the block randomly and later fail room three. The completion data hides the fact that they did not learn the rule. Ask what they expect to happen when stepping off the switch before they try it.
+
+Change one cue so that the door's connection to both switches is visible, then retest with new players. If they know the rule but cannot find a solution, the reasoning may be working as intended. If they still misunderstand the switch state, revise the communication before changing the puzzle layout.
+
+Use [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|the Switchyard Nine practice exercise]] and [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|teaching puzzle mechanics]]. Compare [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] when knowledge of the fictional world matters more than a formal set of constraints.
+
 # Logic Puzzles
 
 Logic puzzles depend on reasoning from constraints rather than necessarily manipulating physical objects. A player should have enough information to infer a valid next step, even when several solutions are acceptable.

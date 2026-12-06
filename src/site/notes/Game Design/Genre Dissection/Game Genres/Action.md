@@ -86,6 +86,24 @@ id Software's campaign uses combat to replenish combat resources. A player short
 | Vanquish | Mobility and aiming | Boost and AR share a limited resource | A mobility resource can make positioning an offensive and defensive decision. |
 | Doom Eternal | Resource-driven arena combat | Combat replenishes resources | Resource acquisition can create a reason to engage rather than disengage. |
 
+## A playable action loop: the moving platform rescue
+
+Imagine an action game where the player crosses moving platforms to rescue stranded workers. One tool retracts a platform, another briefly stops its movement. The player should feel capable of reading moving hazards and committing to a route, rather than simply reacting faster than the machinery.
+
+| Time scale | Decisions |
+|---|---|
+| Seconds | Judge the gap, choose a tool, jump or wait |
+| Rescue attempt | Choose a route, reach a worker, return to safety |
+| Later rescues | Learn new combinations of platform movement and tool use |
+
+Prototype a single crossing with two routes: three small moving platforms or one long platform with a dangerous stop point. Give both routes the same destination and make the geometry visually readable. Avoid adding enemies until the crossing itself requires an interesting decision.
+
+Suppose players repeatedly miss the long platform by a small amount. Log actual jump start, landing position and platform phase. Compare the moment the player initiates the jump with the animation and camera view. A landing that fails because movement was blocked is different from a correctly executed jump based on a mistaken estimate of the gap.
+
+Try changing the stop tool's duration without changing the jump. If the player has time to stop every platform indefinitely, the timing problem disappears. If the tool expires before the player sees its effect, it becomes unreliable. The useful range is where using it changes the route decision without replacing execution.
+
+Use [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]] to measure the crossing and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] to separate action timing from presentation. Compare [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] if the primary challenge becomes figuring out the route rather than executing it.
+
 # Arcade
 
 Arcade originally refers to a place and a commercial form of play, but developers also use it to describe games built around immediately recognizable goals, repeatable attempts and score or survival mastery. These qualities aren't limited to games in cabinets. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] separates a scoring rule, the behaviors it creates and the experience of mastery.

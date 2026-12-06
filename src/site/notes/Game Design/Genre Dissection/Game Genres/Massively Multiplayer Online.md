@@ -30,6 +30,24 @@ Prototype one shared activity with observable contributions from several players
 
 **Final Fantasy XIV: A Realm Reborn (2013)**: An authored narrative, persistent characters and group duties demonstrate different forms of shared and individually experienced play.
 
+## Test persistence before increasing population
+
+Imagine a shared settlement where players deliver materials to repair a public bridge. The bridge requires 12 bundles. Players can contribute at different times, and successful repair opens a route for the entire settlement.
+
+The local loop is collect and deliver. The group loop is coordinate, see the combined progress and use the repaired bridge. The persistent loop is return to a world changed by other people.
+
+| Initial state | Event | Expected result |
+|---|---|---|
+| 9 bundles delivered | Two players deliver 2 each at the same time | Bridge completes once, and the extra bundle follows a defined overflow rule |
+| Bridge completed | A third player arrives later | They see the repaired bridge and can use it |
+| Delivery in progress | A client disconnects before confirmation | On return, the state is reconciled without duplicating the contribution |
+
+Start with two clients and a simulated third participant. Ask engineering to provide a reliable event log and a way to reproduce delayed arrival or reconnection. Design owns the overflow rule, contribution eligibility and the information players receive. Engineering owns the authoritative state and synchronization implementation.
+
+If the bridge opens only for the final contributor, the shared objective has become a personal quest. If people join after completion and can't work out what changed, the social accomplishment loses context. Test those conditions before assuming that a larger population will improve the experience.
+
+Use [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|the multiplayer practice exercise]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|the social design practice exercise]] to specify player relationships. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]].
+
 # MMORPG
 
 MMORPGs combine persistent online relationships and communities with character progression and role-playing. They can have authored story content, open zones, instanced activities or a mix.
