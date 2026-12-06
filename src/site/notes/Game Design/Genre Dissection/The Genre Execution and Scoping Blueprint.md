@@ -108,12 +108,29 @@ The examples are design reference points. No private engine details are inferred
 
 Fast execution and strategic planning have different information needs. Both need clear signals. A fighter may require timing and hit confirmation, while a colony sim may need alerts, hierarchy and time to inspect changing systems.
 
-| Genre | Feedback priority | Failure to look for | Study games |
-|---|---|---|---|
-| Fighting/brawler | Anticipation, contact and recovery | Attacks feel disconnected or visually misleading | *Street Fighter 6*, *Tekken 8* |
-| Action RPG/Soulslike | Attack poses, effects, sound and spatial danger | Effects hide threats | *Elden Ring*, *Nioh 2* |
-| RTS | Unit, objective and resource state | Important alerts lost in noise | *StarCraft II* |
-| Colony sim/grand strategy | Readable hierarchy, drill-down detail, meaningful alerts | Vital facts buried in menus | *RimWorld*, *Crusader Kings III* |
+**Fighting/brawler**
+
+- **Feedback priority:** Anticipation, contact and recovery
+- **Failure to look for:** Attacks feel disconnected or visually misleading
+- **Study games:** *Street Fighter 6*, *Tekken 8*
+
+**Action RPG/Soulslike**
+
+- **Feedback priority:** Attack poses, effects, sound and spatial danger
+- **Failure to look for:** Effects hide threats
+- **Study games:** *Elden Ring*, *Nioh 2*
+
+**RTS**
+
+- **Feedback priority:** Unit, objective and resource state
+- **Failure to look for:** Important alerts lost in noise
+- **Study games:** *StarCraft II*
+
+**Colony sim/grand strategy**
+
+- **Feedback priority:** Readable hierarchy, drill-down detail, meaningful alerts
+- **Failure to look for:** Vital facts buried in menus
+- **Study games:** *RimWorld*, *Crusader Kings III*
 
 A game running at 60 frames per second presents a frame about every 16.7 milliseconds, but that is not the entire input-to-display latency and is not a universal timing window. Establish measured performance and responsiveness targets with engineering. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] cover the presentation, rules and implementation relationship.
 

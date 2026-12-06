@@ -86,18 +86,22 @@ These twelve rows are synthetic. No person was recruited and no playtest actuall
 | P11 | B | Yes | Yard | Independent win | 0 |
 | P12 | B | Yes | Hall | Independent win | 0 |
 
-| Measure | A | B |
-|---|---:|---:|
-| Correct understanding | 2 of 6 | 5 of 6 |
-| Independent wins | 3 of 6 | 5 of 6 |
-| Assisted wins | 1 of 6 | 0 of 6 |
-| Losses | 2 of 6 | 1 of 6 |
-| Invalid requests, total | 6 | 2 |
-| First approach, hall | 3 of 6 | 3 of 6 |
+Count the outcomes for both versions from the raw rows above. Write down an interpretation and one alternative explanation before revealing the comparison.
 
-Version B has more correct answers and independent wins in this invented example. The number choosing the hall is unchanged. That's useful because comprehension doesn't require everyone to make the same choice. One participant in A succeeds despite an incorrect initial explanation, and one in B still fails.
-
-The sample is far too small to make a confident population claim. The synthetic rows do not establish any real preference, causal effect or player behavior. They are a way to practice interpreting mixed outcomes and examining exceptions. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+> [!EXAMPLE]- Reveal the example analysis
+>
+> | Measure | A | B |
+> |---|---:|---:|
+> | Correct understanding | 2 of 6 | 5 of 6 |
+> | Independent wins | 3 of 6 | 5 of 6 |
+> | Assisted wins | 1 of 6 | 0 of 6 |
+> | Losses | 2 of 6 | 1 of 6 |
+> | Invalid requests, total | 6 | 2 |
+> | First approach, hall | 3 of 6 | 3 of 6 |
+>
+> Version B has more correct answers and independent wins in this invented example. The number choosing the hall is unchanged. That's useful because comprehension doesn't require everyone to make the same choice. One participant in A succeeds despite an incorrect initial explanation, and one in B still fails.
+>
+> The sample is far too small to make a confident population claim. The synthetic rows do not establish any real preference, causal effect or player behavior. They are a way to practice interpreting mixed outcomes and examining exceptions. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
 
 ## Make a decision
 

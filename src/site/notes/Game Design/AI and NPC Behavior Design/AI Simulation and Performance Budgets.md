@@ -50,7 +50,18 @@ Suppose 40 nearby agents each perform 10 perception queries per second. Another 
 | All detailed | 400 | 1600 | 2000 |
 | Split detail | 400 | 320 | 720 |
 
-The split reduces query count by 64% in this example. It doesn't establish a 64% improvement in CPU time. Query costs vary with the scene, agent state, implementation and what other work the agents perform. A costly navigation search and a cheap cached fact check shouldn't be treated as equivalent operations.
+```mermaid
+xychart-beta
+    title "Query count by policy"
+    x-axis ["All detailed", "Split detail"]
+    y-axis "Queries/s" 0 --> 2000
+    bar [2000, 720]
+```
+
+The counts include both nearby and distant queries. These are model outputs, not measured frame costs.
+
+> [!note] Query count is not CPU time
+> The split reduces query count by 64% in this example. It doesn't establish a 64% improvement in CPU time. Query costs vary with the scene, agent state, implementation and what other work the agents perform. A costly navigation search and a cheap cached fact check shouldn't be treated as equivalent operations.
 
 ## Budget spikes and transitions
 

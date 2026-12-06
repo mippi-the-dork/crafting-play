@@ -28,7 +28,16 @@ An investment late in an eight-round scenario may not have enough time to produc
 
 ## Watch the stacking rules
 
-Suppose a base shield holds 100 energy. Two upgrades each add 20% of base capacity. Additive stacking yields 140. Multiplying the current amount by 1.2 twice gives 144. If the game uses modifiers with different scopes, specify the order and rounding.
+Suppose a base shield holds 100 energy. Two upgrades each add 20% of base capacity. For base capacity $B=100$ and two modifiers of $r=0.20$:
+
+$$
+\begin{aligned}
+B(1+2r)&=140\\
+B(1+r)^2&=144
+\end{aligned}
+$$
+
+The first rule adds percentages of base capacity. The second multiplies the current capacity. If the game uses modifiers with different scopes, specify the order and rounding.
 
 Check breakpoints. A cooldown that changes from 3.1 to 2.9 seconds may fit an extra action in a six-second encounter window depending on the actual activation timing. Measure that interaction instead of comparing raw percentages.
 

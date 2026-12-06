@@ -132,12 +132,29 @@ If an upgrade only allows a player to do the same task five percent faster, it m
 
 These examples apply the framework to observable mechanics. They don't establish intent, prove that a drive caused a game to succeed or tell us how every player feels.
 
-| Game | Observable design | Possible drives | Design question |
-| --- | --- | --- | --- |
-| Minecraft | Players collect materials, build structures and experiment with interacting systems. Survival introduces resource constraints and risks. | CD3, CD4, CD7, CD8, and CD5 in multiplayer. | Does the game provide enough direction to get started without removing creative options? |
-| Genshin Impact | Exploration, character progression, limited-time events and a chance-based character and weapon acquisition system coexist. | CD2, CD4, CD6, CD7. | Separate the value of exploration and combat from purchase incentives and limited-time pressure. Can players comfortably ignore optional systems? |
-| Escape from Tarkov | Players enter raids with equipment at risk and attempt to extract with items they've acquired. | CD2, CD4, CD7, CD8. | Do players understand what they stand to lose, why they failed and what they can learn? |
-| Balatro | Players build combinations from a changing selection of cards and modifiers to meet rising score targets. | CD2, CD3, CD7. | Can players adapt to random options by making informed decisions, or are outcomes too dependent on inaccessible information? |
+**Minecraft**
+
+- **Observable design:** Players collect materials, build structures and experiment with interacting systems. Survival introduces resource constraints and risks.
+- **Possible drives:** CD3, CD4, CD7, CD8, and CD5 in multiplayer.
+- **Design question:** Does the game provide enough direction to get started without removing creative options?
+
+**Genshin Impact**
+
+- **Observable design:** Exploration, character progression, limited-time events and a chance-based character and weapon acquisition system coexist.
+- **Possible drives:** CD2, CD4, CD6, CD7.
+- **Design question:** Separate the value of exploration and combat from purchase incentives and limited-time pressure. Can players comfortably ignore optional systems?
+
+**Escape from Tarkov**
+
+- **Observable design:** Players enter raids with equipment at risk and attempt to extract with items they've acquired.
+- **Possible drives:** CD2, CD4, CD7, CD8.
+- **Design question:** Do players understand what they stand to lose, why they failed and what they can learn?
+
+**Balatro**
+
+- **Observable design:** Players build combinations from a changing selection of cards and modifiers to meet rising score targets.
+- **Possible drives:** CD2, CD3, CD7.
+- **Design question:** Can players adapt to random options by making informed decisions, or are outcomes too dependent on inaccessible information?
 
 A useful deconstruction starts with the activity, then identifies the reason different players might value it, the cost of participating and the player's alternatives. The same mechanic can involve multiple drives, including ones that conflict with each other.
 

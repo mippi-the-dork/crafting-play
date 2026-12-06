@@ -61,11 +61,23 @@ Every phase in this workbook uses a standardized 3-step loop:
 
 Use these three classifications to organize your findings. A system may fit more than one, or remain unclassified while evidence is incomplete. The rows are working examples, not findings about an actual game.
 
-|**Classification**|**Definition**|**Analytical Focus**|**Team Outcome**|
-|---|---|---|---|
-|**1. Load-Bearing Win**|A system or loop that directly drove player satisfaction and fulfilled the core fantasy.|Why did this work? How did feedback and math align?|**Archive & Replicate:** Turn into a standard design rule for future projects.|
-|**2. Systemic Friction**|A collision between mechanics, camera views, or pacing structures that caused player fatigue or drop-off.|Where did the systems clash? Was it an attention split or cognitive overload?|**Redesign Protocol:** Execute a theoretical fix pass in Phase 4.|
-|**3. Subversion Failure**|A broken or subverted genre rule that caused confusion rather than novelty.|Did the subversion break legibility without offering an equal payoff?|**Revert or Re-anchor:** Document the lesson to avoid fake innovation traps.|
+**1. Load-Bearing Win**
+
+- **Definition:** A system or loop that directly drove player satisfaction and fulfilled the core fantasy.
+- **Analytical Focus:** Why did this work? How did feedback and math align?
+- **Team Outcome:** **Archive & Replicate:** Turn into a standard design rule for future projects.
+
+**2. Systemic Friction**
+
+- **Definition:** A collision between mechanics, camera views, or pacing structures that caused player fatigue or drop-off.
+- **Analytical Focus:** Where did the systems clash? Was it an attention split or cognitive overload?
+- **Team Outcome:** **Redesign Protocol:** Execute a theoretical fix pass in Phase 4.
+
+**3. Subversion Failure**
+
+- **Definition:** A broken or subverted genre rule that caused confusion rather than novelty.
+- **Analytical Focus:** Did the subversion break legibility without offering an equal payoff?
+- **Team Outcome:** **Revert or Re-anchor:** Document the lesson to avoid fake innovation traps.
 
 
 
@@ -227,11 +239,23 @@ Treating the symptom (e.g., adding more enemy types or lowering enemy health) wi
 
 #### Phase 2 Audit Table (Systemic Collision Diagnostic)
 
-|**Observed Player/Review Symptom**|**Surface Level Complaint**|**Underlying Systemic Collision**|**Root Design Cause**|
-|---|---|---|---|
-|**Pacing Drop-off at Hour 10**|_"Game turns into a tedious chore list."_|**Pacing Contradiction:** High-urgency action vs. high-friction manual resource gathering.|Forcing real-time combat players to manually micro-manage factory lines without automation.|
-|**Combat Fatigue / Frustration**|_"Boss fights feel cheap and overwhelming."_|**Attention Split:** 3rd-person reflex combat vs. full-screen skill tree selection.|Requiring real-time stance switching through multi-tier sub-menus during active boss attacks.|
-|**High Player Drop-off at Chapter 2**|_"Stealth mechanics felt terrible and clunky."_|**Camera & Control Conflict:** Top-down tactical vision forced into 1st-person camera.|Demanding precision line-of-sight sneaking without providing spatial vision tools (e.g., radar/minimap).|
+**Pacing Drop-off at Hour 10**
+
+- **Surface Level Complaint:** _"Game turns into a tedious chore list."_
+- **Underlying Systemic Collision:** **Pacing Contradiction:** High-urgency action vs. high-friction manual resource gathering.
+- **Root Design Cause:** Forcing real-time combat players to manually micro-manage factory lines without automation.
+
+**Combat Fatigue / Frustration**
+
+- **Surface Level Complaint:** _"Boss fights feel cheap and overwhelming."_
+- **Underlying Systemic Collision:** **Attention Split:** 3rd-person reflex combat vs. full-screen skill tree selection.
+- **Root Design Cause:** Requiring real-time stance switching through multi-tier sub-menus during active boss attacks.
+
+**High Player Drop-off at Chapter 2**
+
+- **Surface Level Complaint:** _"Stealth mechanics felt terrible and clunky."_
+- **Underlying Systemic Collision:** **Camera & Control Conflict:** Top-down tactical vision forced into 1st-person camera.
+- **Root Design Cause:** Demanding precision line-of-sight sneaking without providing spatial vision tools (e.g., radar/minimap).
 
 #### Red Flag Diagnostic 2.1: Fatal Systemic Friction
 
@@ -504,11 +528,23 @@ An if-then rule can be useful, but a hypothesis, counterexample or unresolved qu
 
 #### Phase 5 Audit Table (Rule Extraction Matrix)
 
-|**Source Teardown Finding**|**Original Context**|**Transferable Design Rule (Vault Directive)**|**Application to Future Projects**|
-|---|---|---|---|
-|**Parry Feedback Win** (Phase 1)|High-risk timing window with instant posture reward.|**Rule 1:** In fast melee combat, try giving a narrow parry window an immediate counterattack opportunity.|Test in future melee/action prototypes with similar pacing.|
-|**Menu Death Collision** (Phase 2)|Player dying while managing inventory in combat.|**Rule 2:** Where menu use isn't meant to be a combat risk, protect players from unavoidable damage during full-screen navigation.|UI/UX and gameplay review item.|
-|**Minimap Subversion** (Phase 3)|Removing minimap caused spatial disorientation.|**Rule 3:** When removing navigation HUD elements, test alternate cues, such as landmarks or compass cues.|Pre-production checklist item for open-world design.|
+**Parry Feedback Win** (Phase 1)
+
+- **Original Context:** High-risk timing window with instant posture reward.
+- **Transferable Design Rule (Vault Directive):** **Rule 1:** In fast melee combat, try giving a narrow parry window an immediate counterattack opportunity.
+- **Application to Future Projects:** Test in future melee/action prototypes with similar pacing.
+
+**Menu Death Collision** (Phase 2)
+
+- **Original Context:** Player dying while managing inventory in combat.
+- **Transferable Design Rule (Vault Directive):** **Rule 2:** Where menu use isn't meant to be a combat risk, protect players from unavoidable damage during full-screen navigation.
+- **Application to Future Projects:** UI/UX and gameplay review item.
+
+**Minimap Subversion** (Phase 3)
+
+- **Original Context:** Removing minimap caused spatial disorientation.
+- **Transferable Design Rule (Vault Directive):** **Rule 3:** When removing navigation HUD elements, test alternate cues, such as landmarks or compass cues.
+- **Application to Future Projects:** Pre-production checklist item for open-world design.
 
 #### Red Flag Diagnostic 5.1: The Design Amnesia Trap
 

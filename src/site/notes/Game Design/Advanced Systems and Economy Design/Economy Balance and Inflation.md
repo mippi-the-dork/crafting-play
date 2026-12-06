@@ -31,7 +31,13 @@ Imagine three goods that players buy one unit of each. These are synthetic price
 | Common part | 30 | 36 |
 | Basket total | 60 | 72 |
 
-For this fixed basket, price change is (72 - 60) / 60 = 20%. A balance of 120 coins buys two baseline baskets but only 1.67 current baskets in continuous purchasing-power terms. If baskets are indivisible, it buys only one complete basket at the current prices.
+Let $B_0$ be the baseline cost of the fixed basket and $B_1$ its current cost, in the same currency.
+
+$$
+\frac{B_1-B_0}{B_0}=\frac{72-60}{60}=0.20
+$$
+
+The basket price rose by 20%. A balance of 120 coins buys two baseline baskets but only 1.67 current baskets in continuous purchasing-power terms. If baskets are indivisible, it buys only one complete basket at the current prices.
 
 This tiny example is not a market-wide inflation measure. A real index needs a representative basket, comparable items and clear weighting. Trade volume, missing listings and changes in quality matter.
 
@@ -43,11 +49,11 @@ Pay attention to the transitions between player groups. A new player who must bu
 
 ## Plan the response
 
-- Define which player decision or market behavior is being harmed.
-- Identify likely causes using [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource flows]], actual transaction prices and activity data.
-- Model an intervention across different starting balances and player behaviors.
-- Check migration, existing purchases and player trust with the people responsible for the live game.
-- Monitor the intended outcome and unintended changes after deployment.
+- [ ] Define which player decision or market behavior is being harmed.
+- [ ] Identify likely causes using [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource flows]], actual transaction prices and activity data.
+- [ ] Model an intervention across different starting balances and player behaviors.
+- [ ] Check migration, existing purchases and player trust with the people responsible for the live game.
+- [ ] Monitor the intended outcome and unintended changes after deployment.
 
 Avoid removing existing resources just because the number looks large. Durable investments and promises matter. A change that seems harmless in a fresh simulation can invalidate an established player's plans.
 

@@ -32,13 +32,13 @@ The same goes for the camera. A room that technically allows the character to mo
 
 Make reusable fixtures with labels or measured dimensions. Don't require a full level to reproduce each problem.
 
-- A row of doors with several widths and heights, plus corners and low beams.
-- Ramps, steps and narrow ledges around the actual movement limits.
-- Gaps with adjustable width, landing depth and elevation.
-- Takeoff and stopping markers, a straight run and a reversal lane.
-- Camera obstruction fixtures with a variety of wall angles, moving doors and overhead obstacles.
-- Interaction targets with marked distances and approach angles.
-- Traversal combinations, including interruption and recovery.
+- [ ] A row of doors with several widths and heights, plus corners and low beams.
+- [ ] Ramps, steps and narrow ledges around the actual movement limits.
+- [ ] Gaps with adjustable width, landing depth and elevation.
+- [ ] Takeoff and stopping markers, a straight run and a reversal lane.
+- [ ] Camera obstruction fixtures with a variety of wall angles, moving doors and overhead obstacles.
+- [ ] Interaction targets with marked distances and approach angles.
+- [ ] Traversal combinations, including interruption and recovery.
 
 Keep a representative slice of actual content too. A fixture isolates behavior, while a level shows the combined demands of space, threats, cues and player attention.
 
@@ -52,6 +52,25 @@ Suppose a player moves toward a barrier at 4 m/s, takes 0.25 s from seeing it to
 |---:|---:|---:|---:|
 | 4 | 1 | 1 | 2 |
 | 6 | 1.5 | 2.25 | 3.75 |
+
+For approach speed $v$ in meters per second, delay $t_r$ in seconds and positive braking magnitude $a$ in meters per second squared:
+
+$$
+d_{\mathrm{total}}=vt_r+\frac{v^2}{2a}
+$$
+
+Both terms are distances in meters. For the same 0.25-second delay and braking magnitude of 8 m/s², the total at 2, 4, 6 and 8 m/s is 0.75, 2, 3.75 and 6 m respectively.
+
+```mermaid
+xychart-beta
+    title "Reaction and stopping space"
+    x-axis "Speed (m/s)" [2, 4, 6, 8]
+    y-axis "Distance (m)" 0 --> 8
+    bar [0.5, 1, 1.5, 2]
+    line [0.75, 2, 3.75, 6]
+```
+
+Bars show reaction distance alone. The line shows total ideal distance including braking. It grows faster than speed under these assumptions.
 
 These are hypothetical agreed test conditions, not measured human reaction times or real-world vehicle safety guidance. The camera must reveal the barrier before the applicable distance. If players still miss it, check attention, cue contrast, actual speed and the stopping rule. See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
 

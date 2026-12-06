@@ -33,7 +33,14 @@ Don't assume that raising the payout fixes boredom. First observe what happens w
 
 Imagine an activity drops a useful part with an independent 25% chance per successful completion. The expected number of completions until the first part is four, but that isn't a guarantee.
 
-The chance of no part in four completions is 0.75^4, about 31.6%. Nearly a third of independent four-attempt sequences have no part under those assumptions. If the item is required for progression, this creates a substantial spread in progress times.
+For a fixed independent success chance $p$ over $n$ completions, the probability of no part is
+
+$$
+P(\text{no part})=(1-p)^n
+$$
+
+> [!note] A probability is not a guarantee
+> At $p=0.25$ and $n=4$, this is $0.75^4\approx0.316$. Nearly a third of independent four-attempt sequences have no part under those assumptions. If the item is required for progression, this creates a substantial spread in progress times.
 
 Consider guaranteed alternatives, a known maximum number of attempts or a deterministic reward where reliability matters. [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness and fairness]] covers the relationship between uncertainty and player expectations. This example concerns earned in-game rewards, not paid chance-based products.
 

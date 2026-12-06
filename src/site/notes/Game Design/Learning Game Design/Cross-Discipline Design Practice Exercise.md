@@ -34,12 +34,16 @@ A new player should be able to tell the exit requires the relay, how much charge
 
 ## Compare two routes
 
-| Route | Actions |
-|---|---:|
-| C, F, R, restore, E | 4 |
-| C, F, W, R, restore, E | 5 |
+Find a route with and without the workshop, then count moves and restore actions. Repeat with one starting charge.
 
-The workshop is optional with full starting charge. Change the starting charge to 1 for a second variant. Now the player needs to recharge, and the shortest valid route is C, F, W, recharge, R, restore, E (6 actions).
+> [!EXAMPLE]- Reveal the routes
+>
+> | Route | Actions |
+> |---|---:|
+> | C, F, R, restore, E | 4 |
+> | C, F, W, R, restore, E | 5 |
+>
+> The workshop is optional with full starting charge. Change the starting charge to 1 for a second variant. Now the player needs to recharge, and the shortest valid route is C, F, W, recharge, R, restore, E (6 actions).
 
 ## Make the prototype
 

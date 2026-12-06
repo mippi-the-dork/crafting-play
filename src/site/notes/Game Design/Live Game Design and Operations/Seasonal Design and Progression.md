@@ -29,6 +29,17 @@ Suppose a four-week season requires 400 points. A player can earn 160 points eac
 | 3 | 480 |
 | 4 | 640 |
 
+```mermaid
+xychart-beta
+    title "Season completion path"
+    x-axis "Weeks played" [1, 2, 3, 4]
+    y-axis "Points" 0 --> 800
+    bar [160, 320, 480, 640]
+    line [400, 400, 400, 400]
+```
+
+Bars are cumulative points. The line is the 400-point requirement. The third ordinary week crosses it without requiring a perfect season.
+
 These are fictional design values, not telemetry. Check actual activity duration, accessibility and whether progression favors one repetitive strategy. Read [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
 
 Test someone who starts late, someone who reaches the cap early and someone who claims a reward after the event ends. Coordinate with [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] on the exact cutoff.

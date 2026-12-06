@@ -48,11 +48,11 @@ The last operation must be atomic in a real implementation. Checking a key and g
 
 ## Test the release
 
-- Try all six account/day combinations with each revision. Five keys are eligible.
-- Retry every accepted claim. Check that total doesn't change.
-- Test concurrent requests for one key. Only one grant can succeed.
-- Test a missing eligible key after event end. Normal claims must fail, only verified recovery may grant 10.
-- Check the ledger and balances after each step.
+- [ ] Try all six account/day combinations with each revision. Five keys are eligible.
+- [ ] Retry every accepted claim. Check that total doesn't change.
+- [ ] Test concurrent requests for one key. Only one grant can succeed.
+- [ ] Test a missing eligible key after event end. Normal claims must fail, only verified recovery may grant 10.
+- [ ] Check the ledger and balances after each step.
 
 Write a player-facing patch note without promising help to ineligible accounts. Build a config contract and rollback plan using [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]]. Identify which tests can be modeled on paper and which require actual service implementation.
 

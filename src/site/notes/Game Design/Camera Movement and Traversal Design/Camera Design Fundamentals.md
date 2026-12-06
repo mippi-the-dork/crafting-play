@@ -33,7 +33,13 @@ Not all information needs to be visible at once. An intentional surprise can be 
 
 Moving a perspective camera backward and increasing its field of view may both reveal more of the scene, but they don't have the same perspective or occlusion consequences. Orthographic view size is a different parameter from perspective FOV.
 
-For a perspective camera with horizontal field of view f, a plane perpendicular to its forward axis at distance d has a visible width of 2 × d × tan(f/2), assuming a centered symmetric projection. Convert degrees if your math function expects radians. This does not describe the visible width on angled ground or through obstacles.
+For a perspective camera with horizontal field of view $f$, distance $d$ along its forward axis and a centered symmetric projection, the visible width $W$ on a perpendicular plane is
+
+$$
+W=2d\tan\left(\frac{f}{2}\right)
+$$
+
+Use the same distance unit for $d$ and $W$. Convert degrees if your math function expects radians. This does not describe the visible width on angled ground or through obstacles.
 
 ## Define player and system authority
 
@@ -65,6 +71,16 @@ Say an approaching enemy must remain in view at a perpendicular plane 5 m from t
 | 60 degrees | 5.77 m |
 | 75 degrees | 7.67 m |
 | 90 degrees | 10.00 m |
+
+```mermaid
+xychart-beta
+    title "Visible width at 5 m"
+    x-axis "Horizontal FOV (deg)" [60, 75, 90]
+    y-axis "Width (m)" 0 --> 12
+    line [5.77, 7.67, 10]
+```
+
+These are three sampled widths on a plane perpendicular to the viewing direction. This is not a measurement of screen readability or visibility through walls.
 
 A wider image may preserve awareness but lose the detail needed to read an attack. Test both the presence of the enemy and whether its wind-up is recognizable at the target display size. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]].
 

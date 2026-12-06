@@ -84,6 +84,7 @@ body.markdown-preview-view main.content {
 
     /* Scroll the content, not the article. Do not scale long equations down. */
     .table-wrapper,
+    pre:not(.mermaid),
     mjx-container[display="true"] {
         max-width: 100%;
         overflow-x: auto;
@@ -96,7 +97,7 @@ body.markdown-preview-view main.content {
     }
 
     .table-wrapper:focus-visible,
-    pre.mermaid:focus-visible,
+    pre:focus-visible,
     mjx-container[display="true"]:focus-visible,
     .callout-title[role="button"]:focus-visible {
         outline: 2px solid var(--text-accent, #669edb);

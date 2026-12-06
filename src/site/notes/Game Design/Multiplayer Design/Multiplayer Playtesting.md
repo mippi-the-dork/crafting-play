@@ -31,11 +31,11 @@ Four players in one match aren't four independent observations of match quality.
 
 ## Try to break the rules
 
-- Two players request the final shared item.
-- A participant leaves during a transition or reward grant.
-- A teammate joins who hasn't completed onboarding.
-- One person ignores the plan and uses a different valid strategy.
-- Both sides score during the final timing window.
+- [ ] Two players request the final shared item.
+- [ ] A participant leaves during a transition or reward grant.
+- [ ] A teammate joins who hasn't completed onboarding.
+- [ ] One person ignores the plan and uses a different valid strategy.
+- [ ] Both sides score during the final timing window.
 
 Record the expected state before the test. Was the problem that the rules were wrong, unclear or implemented incorrectly?
 

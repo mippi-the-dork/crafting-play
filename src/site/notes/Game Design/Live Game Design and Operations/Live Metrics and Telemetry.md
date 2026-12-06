@@ -31,7 +31,15 @@ flowchart TD
 
 ## Pick a denominator
 
-Suppose 200 eligible accounts see an event, 100 start and 75 finish. The start rate is 100/200 = 50%. Completion among starters is 75/100 = 75%. Completion among eligible accounts is 75/200 = 37.5%. All three describe different steps.
+Suppose 200 eligible accounts see an event, 100 start and 75 finish. Let $N$ be the eligible account count, $S$ the number starting and $F$ the number finishing after a recorded start.
+
+| Question | Calculation | Rate |
+|---|---|---:|
+| Start among eligible | $S/N=100/200$ | 50% |
+| Finish among starters | $F/S=75/100$ | 75% |
+| Finish among eligible | $F/N=75/200$ | 37.5% |
+
+All three rates are dimensionless proportions shown as percentages. They describe different steps.
 
 Test duplicate events, replays, offline buffering, missing events and delayed data. Don't mistake missing telemetry for zero activity. Read [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry and Gameplay Analytics]], [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
 

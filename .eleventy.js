@@ -700,6 +700,14 @@ module.exports = function(eleventyConfig) {
 
   function transformTables(parsed) {
     for (const t of parsed.querySelectorAll(".cm-s-obsidian > table, .cm-s-obsidian .callout-content > table")) {
+      // A simple header row describes the columns, including in callouts.
+      if (t.querySelectorAll("thead > tr").length === 1) {
+        for (const th of t.querySelectorAll("thead > tr > th")) {
+          if (!th.hasAttribute("scope") && !th.hasAttribute("colspan") && !th.hasAttribute("rowspan")) {
+            th.setAttribute("scope", "col");
+          }
+        }
+      }
       let inner = t.innerHTML;
       t.tagName = "div";
       t.classList.add("table-wrapper");

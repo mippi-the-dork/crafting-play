@@ -52,11 +52,23 @@ Every phase uses the same three steps. Work through the relevant phases in order
 
 A **Red Flag Warning** is a reason to investigate, not an automatic diagnosis. Choose a recovery path after checking the evidence, then test the smallest reversible change that could address the issue.
 
-|**Recovery Path**|**Operational Meaning**|**When to Use It**|**Team Consensus Rule**|
-|---|---|---|---|
-|**Path A: Isolate & Re-tune**|Timebox a pass on the core controls, feedback and feel. Coordinate dependencies with production.|When a mechanic is conceptually correct, but feels floaty, unresponsive, or dull to play in live sessions.|_"We will test the core action before expanding it."_|
-|**Path B: Mechanical Demotion**|Convert a complex, active player task into an automated or passive background system managed by code.|When a secondary feature forces players to multitask too much during high-stress combat moments.|_"If players ignore this menu during combat, test whether automation preserves the intended decisions."_|
-|**Path C: Surgical Cut**|Completely excise a feature from the build and re-route its resource inputs directly to systems that are already working.|When a feature takes massive programming/art time to maintain but adds almost no fun for the player.|_"If a feature absorbs disproportionate time, evaluate value, dependencies and removal cost."_|
+**Path A: Isolate & Re-tune**
+
+- **Operational Meaning:** Timebox a pass on the core controls, feedback and feel. Coordinate dependencies with production.
+- **When to Use It:** When a mechanic is conceptually correct, but feels floaty, unresponsive, or dull to play in live sessions.
+- **Team Consensus Rule:** _"We will test the core action before expanding it."_
+
+**Path B: Mechanical Demotion**
+
+- **Operational Meaning:** Convert a complex, active player task into an automated or passive background system managed by code.
+- **When to Use It:** When a secondary feature forces players to multitask too much during high-stress combat moments.
+- **Team Consensus Rule:** _"If players ignore this menu during combat, test whether automation preserves the intended decisions."_
+
+**Path C: Surgical Cut**
+
+- **Operational Meaning:** Completely excise a feature from the build and re-route its resource inputs directly to systems that are already working.
+- **When to Use It:** When a feature takes massive programming/art time to maintain but adds almost no fun for the player.
+- **Team Consensus Rule:** _"If a feature absorbs disproportionate time, evaluate value, dependencies and removal cost."_
 
 
 
@@ -232,11 +244,23 @@ Watch where players stop using a feature and ask what made it hard to use. An un
 
 #### Phase 2 Audit Table (Mid-Dev Collision Diagnostic)
 
-|**Clashing Mechanics**|**Playtest Symptom (What Players Do)**|**Internal Team Argument**|**Real Systemic Friction Type**|
-|---|---|---|---|
-|**FPS Shooting + RTS Squad Command**|Players ignore squad commands completely and play it as a pure FPS.|_"Engineers spent weeks on squad AI, but players never order them during combat!"_|**Attention Split:** The player cannot look down a sniper scope and scan a minimap simultaneously.|
-|**Direct Combat + Base Building**|Players get blown up while sitting motionless in a base-construction menu.|_"Artists want immersive menus. coders say players keep dying while browsing them."_|**Avatar Vulnerability:** The player's physical avatar is undefended while their mind is in a menu.|
-|**Action Fighting + Supply Automation**|Players run out of ammo mid-boss fight because a factory belt jammed miles away.|_"The economy is broken because players can't fix factory bottlenecks during boss fights."_|**Pacing Contradiction:** High-urgency survival vs. low-urgency maintenance.|
+**FPS Shooting + RTS Squad Command**
+
+- **Playtest Symptom (What Players Do):** Players ignore squad commands completely and play it as a pure FPS.
+- **Internal Team Argument:** _"Engineers spent weeks on squad AI, but players never order them during combat!"_
+- **Real Systemic Friction Type:** **Attention Split:** The player cannot look down a sniper scope and scan a minimap simultaneously.
+
+**Direct Combat + Base Building**
+
+- **Playtest Symptom (What Players Do):** Players get blown up while sitting motionless in a base-construction menu.
+- **Internal Team Argument:** _"Artists want immersive menus. coders say players keep dying while browsing them."_
+- **Real Systemic Friction Type:** **Avatar Vulnerability:** The player's physical avatar is undefended while their mind is in a menu.
+
+**Action Fighting + Supply Automation**
+
+- **Playtest Symptom (What Players Do):** Players run out of ammo mid-boss fight because a factory belt jammed miles away.
+- **Internal Team Argument:** _"The economy is broken because players can't fix factory bottlenecks during boss fights."_
+- **Real Systemic Friction Type:** **Pacing Contradiction:** High-urgency survival vs. low-urgency maintenance.
 
 #### Red Flag Diagnostic 2.1: The Human CPU Bottleneck
 
@@ -324,12 +348,19 @@ If an engineer spends 40% of their week fixing one feature, investigate its valu
 
 #### Phase 3 Audit Table (Feature ROI Matrix)
 
-|**Implemented Feature**|**Maintenance & Bug Effort**|**Playtest Value / Fun Output**|**Team Reality / Symptom**|**Feature Classification**|
-|---|---|---|---|---|
-|**Direct Vehicle Combat**|Low (Stable core code)|**High** (Players love it)|Primary driver of player engagement.|**Core Engine (Keep)**|
-|**Factory Conveyor Belts**|**High** (Spline bugs, pathing errors)|Medium (Niche appeal)|Eats 30% of engineering time. Causes performance drops.|**High-Debt Supporting**|
-|**Dynamic Weather & Mud**|**High** (Tire physics bugs, GPU load)|**Low** (Players don't care)|Constant physics glitches. zero impact on core tactics.|**Parasite Feature (Cut)**|
-|**Manual Ammo Crafting**|Medium (UI & inventory bugs)|**Low** (Annoys players)|Players run out of ammo mid-fight and complain about menus.|**Parasite Feature (Cut)**|
+| **Implemented Feature** | **Maintenance & Bug Effort** | **Playtest Value / Fun Output** |
+| --- | --- | --- |
+| **Direct Vehicle Combat** | Low (Stable core code) | **High** (Players love it) |
+| **Factory Conveyor Belts** | **High** (Spline bugs, pathing errors) | Medium (Niche appeal) |
+| **Dynamic Weather & Mud** | **High** (Tire physics bugs, GPU load) | **Low** (Players don't care) |
+| **Manual Ammo Crafting** | Medium (UI & inventory bugs) | **Low** (Annoys players) |
+
+| **Implemented Feature** | **Team Reality / Symptom** | **Feature Classification** |
+| --- | --- | --- |
+| **Direct Vehicle Combat** | Primary driver of player engagement. | **Core Engine (Keep)** |
+| **Factory Conveyor Belts** | Eats 30% of engineering time. Causes performance drops. | **High-Debt Supporting** |
+| **Dynamic Weather & Mud** | Constant physics glitches. zero impact on core tactics. | **Parasite Feature (Cut)** |
+| **Manual Ammo Crafting** | Players run out of ammo mid-fight and complain about menus. | **Parasite Feature (Cut)** |
 
 #### Red Flag Diagnostic 3.1: The Parasite Feature Trap
 
@@ -412,11 +443,23 @@ Phase 4 is about reducing dependencies safely. A stub (a temporary substitute fo
 
 #### Phase 4 Audit Table (Dependency Mapping)
 
-|**Target Feature to Cut**|**Connected Dependent Systems**|**Technical Breakage Risk**|**Decoupling / Bridge Solution**|
-|---|---|---|---|
-|**Manual Ammo Crafting Menu**|Weapons System, Loot Drops, Inventory UI|**High** (Guns crash if ammo pool isn't fed by crafting script).|**Stub & Bridge:** Remove the crafting menu. Make enemies drop flat ammo packs directly into the gun's existing ammo counter.|
-|**Custom Vehicle Physics Script**|Vehicle Health, Driving UI, Enemy Pathfinding|**High** (AI relies on custom raycasts to track vehicles).|**Reversion to Standard:** Replace custom physics script with standard engine vehicle controller. pass identical transform data to AI.|
-|**Complex Base Power Grid**|Turrets, Shield Generators, Factory Belts|**Medium** (Turrets check power grid state before firing).|**Static Override:** Remove power lines. Hard-code `isPowered = true` on all placed structures.|
+**Manual Ammo Crafting Menu**
+
+- **Connected Dependent Systems:** Weapons System, Loot Drops, Inventory UI
+- **Technical Breakage Risk:** **High** (Guns crash if ammo pool isn't fed by crafting script).
+- **Decoupling / Bridge Solution:** **Stub & Bridge:** Remove the crafting menu. Make enemies drop flat ammo packs directly into the gun's existing ammo counter.
+
+**Custom Vehicle Physics Script**
+
+- **Connected Dependent Systems:** Vehicle Health, Driving UI, Enemy Pathfinding
+- **Technical Breakage Risk:** **High** (AI relies on custom raycasts to track vehicles).
+- **Decoupling / Bridge Solution:** **Reversion to Standard:** Replace custom physics script with standard engine vehicle controller. pass identical transform data to AI.
+
+**Complex Base Power Grid**
+
+- **Connected Dependent Systems:** Turrets, Shield Generators, Factory Belts
+- **Technical Breakage Risk:** **Medium** (Turrets check power grid state before firing).
+- **Decoupling / Bridge Solution:** **Static Override:** Remove power lines. Hard-code `isPowered = true` on all placed structures.
 
 #### Red Flag Diagnostic 4.1: Cascade Dependency Risk
 
@@ -503,12 +546,19 @@ Agree what alpha means for this project. Many teams use it for a feature-complet
 
 #### Phase 5 Audit Table (Alpha Scope Alignment)
 
-|**Feature / System**|**Current Build Status**|**Production Bottleneck Created**|**Playtest Necessity**|**Alpha Scope Action**|
-|---|---|---|---|---|
-|**Primary Vehicle Weapons**|80% Complete|Low (Stable code. Needs balancing)|**Critical** (Core combat)|**Lock & Polish**|
-|**Secondary Tech Tree Menu**|30% Complete|**High** (UI blocked waiting on final design rules)|Low (Confuses players)|**Quarantine / Cut**|
-|**Destructible Terrain Physics**|50% Complete|**High** (Causes frame drops. Blocks level art)|Medium (Nice to have)|**Freeze & Static Replace**|
-|**Custom Emote / Cosmetic System**|0% (Planned)|Medium (Demands 3D animation time)|Unverified (Cosmetic)|**Hard Quarantine**|
+| **Feature / System** | **Current Build Status** | **Production Bottleneck Created** |
+| --- | --- | --- |
+| **Primary Vehicle Weapons** | 80% Complete | Low (Stable code. Needs balancing) |
+| **Secondary Tech Tree Menu** | 30% Complete | **High** (UI blocked waiting on final design rules) |
+| **Destructible Terrain Physics** | 50% Complete | **High** (Causes frame drops. Blocks level art) |
+| **Custom Emote / Cosmetic System** | 0% (Planned) | Medium (Demands 3D animation time) |
+
+| **Feature / System** | **Playtest Necessity** | **Alpha Scope Action** |
+| --- | --- | --- |
+| **Primary Vehicle Weapons** | **Critical** (Core combat) | **Lock & Polish** |
+| **Secondary Tech Tree Menu** | Low (Confuses players) | **Quarantine / Cut** |
+| **Destructible Terrain Physics** | Medium (Nice to have) | **Freeze & Static Replace** |
+| **Custom Emote / Cosmetic System** | Unverified (Cosmetic) | **Hard Quarantine** |
 
 #### Red Flag Diagnostic 5.1: Post-Slice Scope Creep
 

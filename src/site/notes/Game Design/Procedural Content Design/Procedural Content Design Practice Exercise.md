@@ -40,10 +40,10 @@ A module's requirement is checked against the item granted by the approach. Item
 
 ### Set the contract
 
-- Each slot contains exactly one module from its own list.
-- Challenge and extraction requirements must be satisfied.
-- The total pressure of the three selected modules must not exceed 5.
-- The beacon remains between challenge and extraction.
+- [ ] Each slot contains exactly one module from its own list.
+- [ ] Challenge and extraction requirements must be satisfied.
+- [ ] The total pressure of the three selected modules must not exceed 5.
+- [ ] The beacon remains between challenge and extraction.
 
 Pressure is an authored estimate, not measured difficulty. The goal of the validator is to enforce the stated requirements, not prove that the resulting mission is enjoyable.
 

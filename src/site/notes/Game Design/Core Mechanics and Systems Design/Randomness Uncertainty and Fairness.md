@@ -28,11 +28,13 @@ See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Tra
 
 Suppose the player can recover a guaranteed three salvage points, or attempt a risky repair with an 80% chance of gaining five and a 20% chance of losing two.
 
-```text
-Expected value = sum of (probability × outcome)
-Risky repair = (0.8 × 5) + (0.2 × -2) = 3.6
-Guaranteed recovery = 3
-```
+Let $p_i$ be the probability of outcome $x_i$ and $E[X]$ the average outcome over repeated trials under these rules.
+
+$$
+E[X]=\sum_i p_i x_i
+$$
+
+For the risky repair, $0.8(5)+0.2(-2)=3.6$ salvage points. The guaranteed recovery has expected value 3.
 
 The risky repair gives a higher average result over repeated trials. That doesn't make it the right choice in every situation. If losing two points means losing the mission, the risk matters more than the average. If three points aren't enough to win, the guaranteed option may be useless.
 

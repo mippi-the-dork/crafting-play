@@ -19,7 +19,16 @@ Damage is a change to a target's ability to continue, often represented by healt
 | Applied damage | How much does the target's state actually change? |
 | Consequence | Does the target react, lose a capability, become defeated or remain active? |
 
-A simple hypothetical rule applies a flat reduction of 4, then a percentage reduction of 25%, rounding down once at the end. A 24-damage hit becomes (24 - 4) x 0.75 = 15. A different order would yield 14. Neither order is inherently correct. Specify it.
+A simple hypothetical rule applies a flat reduction of 4, then a percentage reduction of 25%, rounding down once at the end. For incoming damage $D=24$, flat reduction $F=4$ and fractional reduction $r=0.25$:
+
+$$
+\begin{aligned}
+\lfloor(D-F)(1-r)\rfloor&=15\\
+\lfloor D(1-r)-F\rfloor&=14
+\end{aligned}
+$$
+
+The second calculation applies the percentage first. Both round down once at the end. Neither order is inherently correct. Specify it.
 
 ## Calculate hits and time separately
 

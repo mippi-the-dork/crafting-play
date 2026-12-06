@@ -26,6 +26,17 @@ Don't silently remove people who didn't complete the task when reporting complet
 
 Five players finish a task in 20, 22, 24, 26 and 108 seconds. The mean is 40 seconds. The median, the middle value when sorted, is 24 seconds. The range is 20 to 108.
 
+```mermaid
+xychart-beta
+    title "Five completion times"
+    x-axis "Sorted observation" [1, 2, 3, 4, 5]
+    y-axis "Seconds" 0 --> 120
+    bar [20, 22, 24, 26, 108]
+    line [24, 24, 24, 24, 24]
+```
+
+Bars are the individual times and the line is the median of 24 seconds. The long completion time is visible rather than averaged away.
+
 All three are correct. The mean is affected by the long session. The median describes a typical observed middle but hides the exceptional difficulty. Look at individual values or distributions when a few severe issues matter.
 
 ## Small samples and uncertainty

@@ -31,22 +31,39 @@ See [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identify
 
 The first four examples draw loosely from Bartle's labels. The rest are additional working categories for design discussions. Some describe goals, others describe ways of playing or the circumstances under which people play. They aren't fourteen separate psychological types.
 
-| Archetype | What they may value | Design opportunities | What can get in the way |
-| --- | --- | --- | --- |
-| Achiever | Making progress and meeting a goal. | Challenges, milestones, meaningful unlocks. | Goals whose difficulty or requirements are unclear. |
-| Explorer | Finding new places, systems or information. | Optional routes, secrets, discovery through experimentation. | Overly prescriptive navigation or unexplained boundaries. |
-| Socializer | Spending time with people and forming connections. | Shared spaces, communication, voluntary group activities. | Hostility, poor communication tools or compulsory competition. |
-| Killer (Competitor) | Influencing or defeating others, or testing skill in competition. | Fair matches, clear stakes, meaningful counterplay. | Imbalanced competition or mechanics that reward harassment. |
-| Storyteller | Experiencing or creating compelling stories. | Character development, expressive activities, meaningful narrative choices. | Story and mechanics that work against each other. |
-| Collector | Acquiring and organizing items they find interesting. | Collections, display options, discoverable items. | Unclear availability or pressure to purchase or play on a schedule. |
-| Strategist | Planning and understanding trade-offs. | Interacting systems, anticipation, meaningful information. | Dominant strategies or decisions made without usable information. |
-| Casual Player | Enjoying accessible, flexible play, sometimes with limited time or energy. | Readable onboarding, save and resume, adjustable commitment. | Long compulsory sessions or needless complexity. |
-| Speedrunner | Finishing a route or game quickly under agreed rules. | Consistent mechanics, route planning, time tracking where appropriate. | Unpredictable interruptions, unreliable resets or inaccessible timing information. |
-| Role-Player | Expressing a character or acting within a chosen role. | Character customization, coherent world rules, choices. | Being forced to act against an established role without a meaningful reason. |
-| Tech Enthusiast | Understanding, modifying or experimenting with technology and systems. | Modding support where viable, debug-friendly tools, systemic interactions. | Unclear rules or restrictions that prevent useful experimentation. |
-| Completionist | Meeting a defined set of completion goals. | Clear completion criteria, revisitable content, progress information. | Unannounced missable requirements or contradictory completion rules. |
-| Loyal Fan | Returning to a familiar world, franchise or community. | A recognizable identity, continuity and respectful changes. | Breaking established expectations without preparation or explanation. |
-| Collaborator | Achieving something together and contributing to a shared effort. | Complementary roles, shared objectives, visible contributions. | One person doing all the meaningful work or forced dependencies. |
+| Archetype | What they may value | Design opportunities |
+| --- | --- | --- |
+| Achiever | Making progress and meeting a goal. | Challenges, milestones, meaningful unlocks. |
+| Explorer | Finding new places, systems or information. | Optional routes, secrets, discovery through experimentation. |
+| Socializer | Spending time with people and forming connections. | Shared spaces, communication, voluntary group activities. |
+| Killer (Competitor) | Influencing or defeating others, or testing skill in competition. | Fair matches, clear stakes, meaningful counterplay. |
+| Storyteller | Experiencing or creating compelling stories. | Character development, expressive activities, meaningful narrative choices. |
+| Collector | Acquiring and organizing items they find interesting. | Collections, display options, discoverable items. |
+| Strategist | Planning and understanding trade-offs. | Interacting systems, anticipation, meaningful information. |
+| Casual Player | Enjoying accessible, flexible play, sometimes with limited time or energy. | Readable onboarding, save and resume, adjustable commitment. |
+| Speedrunner | Finishing a route or game quickly under agreed rules. | Consistent mechanics, route planning, time tracking where appropriate. |
+| Role-Player | Expressing a character or acting within a chosen role. | Character customization, coherent world rules, choices. |
+| Tech Enthusiast | Understanding, modifying or experimenting with technology and systems. | Modding support where viable, debug-friendly tools, systemic interactions. |
+| Completionist | Meeting a defined set of completion goals. | Clear completion criteria, revisitable content, progress information. |
+| Loyal Fan | Returning to a familiar world, franchise or community. | A recognizable identity, continuity and respectful changes. |
+| Collaborator | Achieving something together and contributing to a shared effort. | Complementary roles, shared objectives, visible contributions. |
+
+| Archetype | What can get in the way |
+| --- | --- |
+| Achiever | Goals whose difficulty or requirements are unclear. |
+| Explorer | Overly prescriptive navigation or unexplained boundaries. |
+| Socializer | Hostility, poor communication tools or compulsory competition. |
+| Killer (Competitor) | Imbalanced competition or mechanics that reward harassment. |
+| Storyteller | Story and mechanics that work against each other. |
+| Collector | Unclear availability or pressure to purchase or play on a schedule. |
+| Strategist | Dominant strategies or decisions made without usable information. |
+| Casual Player | Long compulsory sessions or needless complexity. |
+| Speedrunner | Unpredictable interruptions, unreliable resets or inaccessible timing information. |
+| Role-Player | Being forced to act against an established role without a meaningful reason. |
+| Tech Enthusiast | Unclear rules or restrictions that prevent useful experimentation. |
+| Completionist | Unannounced missable requirements or contradictory completion rules. |
+| Loyal Fan | Breaking established expectations without preparation or explanation. |
+| Collaborator | One person doing all the meaningful work or forced dependencies. |
 
 These aren't genre assignments. A Strategist can enjoy a fast action game, a casual player can enjoy complicated systems, and a Role-Player can care about competitive performance. Don't confuse time commitment or skill level with motive.
 

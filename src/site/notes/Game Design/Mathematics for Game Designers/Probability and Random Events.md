@@ -38,6 +38,17 @@ A different implementation shuffles one rare token and three common tokens into 
 | 3 | 57.81% | 75% |
 | 4 | 68.36% | 100% |
 
+```mermaid
+xychart-beta
+    title "Chance of at least one rare"
+    x-axis "Kills from fresh start" [1, 2, 3, 4]
+    y-axis "Chance (%)" 0 --> 100
+    bar [25, 43.75, 57.81, 68.36]
+    line [25, 50, 75, 100]
+```
+
+Bars show independent drops and the line shows the shuffled bag. The points represent completed kills, not elapsed time.
+
 The bag has memory. After three common rewards in a fresh bag, the next reward must be rare. Across arbitrary windows that cross bag boundaries, four draws need not contain exactly one rare item.
 
 Choose which experience the game needs, then specify when a bag is created, whether it survives saves and how eligibility changes affect its remaining tokens. See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|Randomness Uncertainty and Fairness]] and [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]].

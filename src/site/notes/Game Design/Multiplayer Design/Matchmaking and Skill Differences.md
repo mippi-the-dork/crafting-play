@@ -59,6 +59,16 @@ Suppose a fictional queue handles 100 completed search attempts. Eighty find a m
 | 60 seconds | 15 |
 | 180 seconds | 5 |
 
+```mermaid
+xychart-beta
+    title "Completed search waits"
+    x-axis ["10 s", "60 s", "180 s"]
+    y-axis "Attempts" 0 --> 100
+    bar [80, 15, 5]
+```
+
+The bars are exact wait categories for the fictional completed attempts, not a histogram of continuous wait times.
+
 The mean wait is 26 seconds, while the median is 10 seconds. Under the nearest-rank percentile method, the 95th percentile is 60 seconds and the 99th is 180 seconds. A report that says players typically wait 26 seconds doesn't describe either the majority experience or the worst waits.
 
 If those five long waits are for the same role, investigate role demand before widening skill tolerances for everyone. Include cancelled searches in the measurement plan. Excluding people who gave up can make a queue appear healthier than it is.

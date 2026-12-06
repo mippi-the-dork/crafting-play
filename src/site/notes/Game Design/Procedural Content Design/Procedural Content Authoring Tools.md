@@ -40,11 +40,11 @@ A designer selects a beacon room and pins its reveal. They then want to replace 
 
 A good tool session has an explicit scope.
 
-- Preview the new approach and challenge.
-- Highlight the pieces that will be replaced and the dependencies that will change.
-- Preserve pinned relationships, including the entrance orientation.
-- Validate the candidate and report any conflict.
-- Accept the new version as one undoable operation.
+- [ ] Preview the new approach and challenge.
+- [ ] Highlight the pieces that will be replaced and the dependencies that will change.
+- [ ] Preserve pinned relationships, including the entrance orientation.
+- [ ] Validate the candidate and report any conflict.
+- [ ] Accept the new version as one undoable operation.
 
 A pin is not a promise that a valid candidate always exists. If every compatible approach violates a new restriction, report that the pinned configuration cannot be satisfied under the current rules. Let the designer decide what to relax.
 

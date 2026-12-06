@@ -202,19 +202,33 @@ Sensory pleasure may contribute to joy or excitement. Hades and Persona 5 use di
 
 Use this table to identify candidates for testing. These are illustrative associations, not deterministic psychological pathways.
 
-| Instinct label | Example interaction | Possible emotional response | Possible outcome |
-|---|---|---|---|
-| Survival | Health, stamina, limited inventory, stealth, cover, evasive movement and the consequences of failure. | Fear may shift to excitement or relief. | Reaching safety or changing tactics |
-| Self-Identification | Character creation, cosmetic choices, class builds, dialogue and affiliation. | Expression may lead to pride or attachment. | Role expression or attachment |
-| Collecting | Item logs, pets, cards, resources, achievements and collections. | Discovery may lead to satisfaction, joy or completion. | Completion of a set or a new collection goal |
-| Greed | Treasure, stash capacity, loot, score and resource spending. | Anticipation may become excitement or satisfaction, or disappointment. | A decision to spend, save or stop |
-| Protection / Care / Nurture | Companions, healing, shielding, shelters, rescue and escort tasks. | Concern can become fear, relief, attachment or pride. | A rescued companion or an accepted loss |
-| Aggressiveness | Attacks, combos, destruction and pushing an opponent out of a position. | Combat may produce excitement, anger or satisfaction. | A successful attack or a revised approach |
-| Revenge | Rival encounters, rematches, bounties and persistent adversaries. | Anger may lead to resolve, excitement or pride. | A rematch or moving on |
-| Competition | Ranked play, score comparisons, tournaments and time trials. | Anticipation may become pride, disappointment or excitement. | A changed rank or a new practice goal |
-| Communication | Pings, chat, emotes, signals and cooperative tasks. | Successful coordination may produce relief, connection or shared joy. | Successful coordination or a communication breakdown |
-| Exploration / Curiosity | Hidden routes, clues, unusual objects, puzzles and discoveries. | Uncertainty may become excitement, surprise or joy. | A discovery or a new question |
-| Color / Sensory Appreciation | Color, contrast, animation, composition, audio, rhythm and touch feedback where supported. | Sensory pleasure may contribute to joy or excitement. | Enjoyment of presentation or sensory overload |
+| Instinct label | Example interaction | Possible emotional response |
+| --- | --- | --- |
+| Survival | Health, stamina, limited inventory, stealth, cover, evasive movement and the consequences of failure. | Fear may shift to excitement or relief. |
+| Self-Identification | Character creation, cosmetic choices, class builds, dialogue and affiliation. | Expression may lead to pride or attachment. |
+| Collecting | Item logs, pets, cards, resources, achievements and collections. | Discovery may lead to satisfaction, joy or completion. |
+| Greed | Treasure, stash capacity, loot, score and resource spending. | Anticipation may become excitement or satisfaction, or disappointment. |
+| Protection / Care / Nurture | Companions, healing, shielding, shelters, rescue and escort tasks. | Concern can become fear, relief, attachment or pride. |
+| Aggressiveness | Attacks, combos, destruction and pushing an opponent out of a position. | Combat may produce excitement, anger or satisfaction. |
+| Revenge | Rival encounters, rematches, bounties and persistent adversaries. | Anger may lead to resolve, excitement or pride. |
+| Competition | Ranked play, score comparisons, tournaments and time trials. | Anticipation may become pride, disappointment or excitement. |
+| Communication | Pings, chat, emotes, signals and cooperative tasks. | Successful coordination may produce relief, connection or shared joy. |
+| Exploration / Curiosity | Hidden routes, clues, unusual objects, puzzles and discoveries. | Uncertainty may become excitement, surprise or joy. |
+| Color / Sensory Appreciation | Color, contrast, animation, composition, audio, rhythm and touch feedback where supported. | Sensory pleasure may contribute to joy or excitement. |
+
+| Instinct label | Possible outcome |
+| --- | --- |
+| Survival | Reaching safety or changing tactics |
+| Self-Identification | Role expression or attachment |
+| Collecting | Completion of a set or a new collection goal |
+| Greed | A decision to spend, save or stop |
+| Protection / Care / Nurture | A rescued companion or an accepted loss |
+| Aggressiveness | A successful attack or a revised approach |
+| Revenge | A rematch or moving on |
+| Competition | A changed rank or a new practice goal |
+| Communication | Successful coordination or a communication breakdown |
+| Exploration / Curiosity | A discovery or a new question |
+| Color / Sensory Appreciation | Enjoyment of presentation or sensory overload |
 
 ## Cross-Framework Systemic Integrations
 

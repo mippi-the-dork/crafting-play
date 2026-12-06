@@ -41,12 +41,29 @@ A dependable sanctuary, such as a familiar *Resident Evil* save room, illustrate
 
 These four categories overlap. Use them to identify what expectation you're targeting.
 
-| Kind | Target | Example to study | Design question |
-|---|---|---|---|
-| Mechanical | Rules, goals and interaction verbs | *Undertale*, *Shadow of the Colossus*, *Sifu* | What does an alternative rule make possible? |
-| Narrative and ludonarrative | Character motives, authored events, relationship between actions and story | *BioShock*, *Spec Ops: The Line* | Does the game make its commentary understandable, even if the player has limited control? |
-| Interface and meta | HUD, menus, fourth-wall expectations | *Eternal Darkness*, *Inscryption* | Does the disturbance stay inside safe, understandable software boundaries? |
-| Spatial and progression | Navigation, gating, unlocks and information | *Outer Wilds*, *The Legend of Zelda: Breath of the Wild* | Can players form a useful model of where to go and what they need? |
+**Mechanical**
+
+- **Target:** Rules, goals and interaction verbs
+- **Example to study:** *Undertale*, *Shadow of the Colossus*, *Sifu*
+- **Design question:** What does an alternative rule make possible?
+
+**Narrative and ludonarrative**
+
+- **Target:** Character motives, authored events, relationship between actions and story
+- **Example to study:** *BioShock*, *Spec Ops: The Line*
+- **Design question:** Does the game make its commentary understandable, even if the player has limited control?
+
+**Interface and meta**
+
+- **Target:** HUD, menus, fourth-wall expectations
+- **Example to study:** *Eternal Darkness*, *Inscryption*
+- **Design question:** Does the disturbance stay inside safe, understandable software boundaries?
+
+**Spatial and progression**
+
+- **Target:** Navigation, gating, unlocks and information
+- **Example to study:** *Outer Wilds*, *The Legend of Zelda: Breath of the Wild*
+- **Design question:** Can players form a useful model of where to go and what they need?
 
 ### Mechanical
 

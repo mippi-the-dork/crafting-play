@@ -111,12 +111,29 @@ A session horizon is the amount of time a player expects or can afford to spend 
 
 Mobile and handheld players can play long sessions. PC and console players may have five minutes. Gacha, arcade, puzzle, battle royale, MOBA, CRPG and MMO structures can all be designed for different time horizons. Validate with the actual audience and expected circumstances.
 
-| Genre | Example pacing problem | Candidate response | Save/exit consideration |
-|---|---|---|---|
-| Roguelike deckbuilder | Repeated complex comparisons | Shops, rest sites, readable summaries | Preserve run state where supported |
-| Extraction shooter | Long high-stakes encounters | Stash or preparation spaces | Communicate expected match length and exit rules |
-| Grand strategy | Many ongoing decisions | Pause, filters, alerts and planning tools | Save policies appropriate to simulation and multiplayer |
-| Precision action/Soulslike | Repeated execution can be tiring | Checkpoints, practice tools, safe hubs | Clear consequences of interruption |
+**Roguelike deckbuilder**
+
+- **Example pacing problem:** Repeated complex comparisons
+- **Candidate response:** Shops, rest sites, readable summaries
+- **Save/exit consideration:** Preserve run state where supported
+
+**Extraction shooter**
+
+- **Example pacing problem:** Long high-stakes encounters
+- **Candidate response:** Stash or preparation spaces
+- **Save/exit consideration:** Communicate expected match length and exit rules
+
+**Grand strategy**
+
+- **Example pacing problem:** Many ongoing decisions
+- **Candidate response:** Pause, filters, alerts and planning tools
+- **Save/exit consideration:** Save policies appropriate to simulation and multiplayer
+
+**Precision action/Soulslike**
+
+- **Example pacing problem:** Repeated execution can be tiring
+- **Candidate response:** Checkpoints, practice tools, safe hubs
+- **Save/exit consideration:** Clear consequences of interruption
 
 Flow theory describes states of absorption and includes a relationship between perceived challenge and skill. It doesn't establish that equal levels always cause flow or that all high-challenge situations cause anxiety. See [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] and the GameFlow paper by Penelope Sweetser and Peta Wyeth (2005) for game-specific discussion of challenge, skill, clear goals and feedback.
 
@@ -181,12 +198,29 @@ A revised paper rating of 18/20 doesn't validate the design. Prototype the inter
 
 ## Patterns for fantasy fulfillment
 
-| Pattern | Purpose | Candidate method | Games to study |
-|---|---|---|---|
-| Competence ramp | Help players develop skill | Introduce actions, provide practice and test their use in new situations | *Sekiro*, *Hollow Knight* |
-| Fantasy anchor | Keep abstract rules understandable in context | Tie important actions or presentation to the player's intended role | *Dead Space*, *Metroid Prime* |
-| Cognitive release valve | Allow recovery or change of focus | Safe rooms, a quieter phase or optional pause | *Resident Evil*, *Hades* |
-| Expression sandbox | Support self-directed experiments | Shared rules, alternative approaches and useful feedback | *Dishonored*, *Tears of the Kingdom* |
+**Competence ramp**
+
+- **Purpose:** Help players develop skill
+- **Candidate method:** Introduce actions, provide practice and test their use in new situations
+- **Games to study:** *Sekiro*, *Hollow Knight*
+
+**Fantasy anchor**
+
+- **Purpose:** Keep abstract rules understandable in context
+- **Candidate method:** Tie important actions or presentation to the player's intended role
+- **Games to study:** *Dead Space*, *Metroid Prime*
+
+**Cognitive release valve**
+
+- **Purpose:** Allow recovery or change of focus
+- **Candidate method:** Safe rooms, a quieter phase or optional pause
+- **Games to study:** *Resident Evil*, *Hades*
+
+**Expression sandbox**
+
+- **Purpose:** Support self-directed experiments
+- **Candidate method:** Shared rules, alternative approaches and useful feedback
+- **Games to study:** *Dishonored*, *Tears of the Kingdom*
 
 These are options, not genre mandates. A single-solution puzzle such as some puzzles in *Baba Is You* may need focused constraints rather than a wide expression space, while short games can still benefit from quiet transitions. A competitive UI may be more useful when it's clearly abstract rather than presented as part of the fiction.
 

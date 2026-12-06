@@ -32,18 +32,25 @@ All information is public. The storm is represented by the time counter.
 
 ## Play three routes
 
-Record the state after each action. Compare your results against the table.
+Record the state after each action. Try these four routes, then compare your results against the table.
 
-| Route | Energy after exit | Time after exit | Salvage | Result |
-|---|---:|---:|---:|---|
-| A, C, Exit | 1 | 0 | 6 | Win |
-| B, C, Exit | 0 | 1 | 7 | Win |
-| A, B, Exit | 0 | 1 | 5 | Lose |
-| B, C, Recharge, Exit | 2 | 0 | 7 | Win |
+- A, C, Exit
+- B, C, Exit
+- A, B, Exit
+- B, C, Recharge, Exit
 
-Collecting all three caches consumes five time before you exit. You can't pay the exit's time cost even if you could solve the energy problem.
-
-Notice that the first two successful routes trade different reserves. If the only objective is to win, each is equally successful. If the player values salvage beyond the requirement, the exposed cache becomes more attractive. Extra time and extra energy have no scoring value at present. Don't claim one route is objectively best without defining what best means.
+> [!EXAMPLE]- Reveal the route results
+>
+> | Route | Energy after exit | Time after exit | Salvage | Result |
+> |---|---:|---:|---:|---|
+> | A, C, Exit | 1 | 0 | 6 | Win |
+> | B, C, Exit | 0 | 1 | 7 | Win |
+> | A, B, Exit | 0 | 1 | 5 | Lose |
+> | B, C, Recharge, Exit | 2 | 0 | 7 | Win |
+>
+> Collecting all three caches consumes five time before you exit. You can't pay the exit's time cost even if you could solve the energy problem.
+>
+> Notice that the first two successful routes trade different reserves. If the only objective is to win, each is equally successful. If the player values salvage beyond the requirement, the exposed cache becomes more attractive. Extra time and extra energy have no scoring value at present. Don't claim one route is objectively best without defining what best means.
 
 ## Trace the system
 

@@ -87,19 +87,23 @@ xychart-beta
 
 The following counts come from enumerating all valid action histories, merging identical end-of-round states only for the distinct-state count. Every history counts once, not according to how likely a player is to choose it.
 
-| Completed rounds | Distinct states | Valid histories |
-|---:|---:|---:|
-| 0 | 1 | 1 |
-| 1 | 2 | 2 |
-| 2 | 4 | 5 |
-| 3 | 9 | 17 |
-| 4 | 21 | 66 |
-| 5 | 47 | 269 |
-| 6 | 96 | 1,111 |
-| 7 | 179 | 4,618 |
-| 8 | 310 | 19,236 |
+Enumerate valid actions for each reachable state. Keep counts of distinct states and histories separate.
 
-At round eight, 19 distinct states meet the contract. There are 2,004 valid histories that produce those states. This isn't a success percentage for real players. The histories are a property of the rules, not a model of how humans choose.
+> [!EXAMPLE]- Reveal the enumeration totals
+>
+> | Completed rounds | Distinct states | Valid histories |
+> |---:|---:|---:|
+> | 0 | 1 | 1 |
+> | 1 | 2 | 2 |
+> | 2 | 4 | 5 |
+> | 3 | 9 | 17 |
+> | 4 | 21 | 66 |
+> | 5 | 47 | 269 |
+> | 6 | 96 | 1,111 |
+> | 7 | 179 | 4,618 |
+> | 8 | 310 | 19,236 |
+>
+> At round eight, 19 distinct states meet the contract. There are 2,004 valid histories that produce those states. This isn't a success percentage for real players. The histories are a property of the rules, not a model of how humans choose.
 
 To reproduce the counts, start with the initial state and a history count of one. For every valid action, apply income and the action, then add the incoming state's history count to the resulting state. Repeat for eight rounds. Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|the spreadsheet guide]] for a single path.
 

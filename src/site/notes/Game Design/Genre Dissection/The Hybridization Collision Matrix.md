@@ -18,11 +18,23 @@ A collision is a situation where two systems undermine each other's intended beh
 
 An economy is a set of resources and the rules governing how they're gained, spent, lost or transformed. A game can have several linked economies, including health, ammunition, action points, time, money and long-term rewards.
 
-| Tier | Scope | Collision example | Possible response |
-|---|---|---|---|
-| Micro | Moment-to-moment decisions, such as stamina or ammunition | Cards consume the same stamina needed to dodge, leaving no useful defensive option | Separate or deliberately balance costs and recovery |
-| Meso | A match, encounter, expedition or run | Base management interrupts a tense raid before it can resolve | Move planning into a protected phase or make short decisions part of play |
-| Macro | Persistent progression, gear and world state | Damage upgrades trivialize tactical or survival constraints | Use utility upgrades, bounded scaling or changing challenges |
+**Micro**
+
+- **Scope:** Moment-to-moment decisions, such as stamina or ammunition
+- **Collision example:** Cards consume the same stamina needed to dodge, leaving no useful defensive option
+- **Possible response:** Separate or deliberately balance costs and recovery
+
+**Meso**
+
+- **Scope:** A match, encounter, expedition or run
+- **Collision example:** Base management interrupts a tense raid before it can resolve
+- **Possible response:** Move planning into a protected phase or make short decisions part of play
+
+**Macro**
+
+- **Scope:** Persistent progression, gear and world state
+- **Collision example:** Damage upgrades trivialize tactical or survival constraints
+- **Possible response:** Use utility upgrades, bounded scaling or changing challenges
 
 These tiers are organizational aids, not fixed durations. Map the gains, costs, conversions and reset rules for each. If a card changes damage in combat and affects persistent upgrades, trace both.
 

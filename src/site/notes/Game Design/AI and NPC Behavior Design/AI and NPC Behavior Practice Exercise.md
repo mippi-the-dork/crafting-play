@@ -51,21 +51,39 @@ The model never receives the hidden current player position. It only receives th
 
 At the start, the player is hidden from the guard. A disturbance occurs at the mill. Later the guard sees the player at the ridge, loses sight and receives a different sound.
 
-| Tick | Sight | Sound | Expected output |
-|---:|---|---|---|
-| 1 | None | M | Investigate, M, 1 |
-| 2 | None | None | Investigate, M, 0 |
-| 3 | R | M | Chase, R, 2 |
-| 4 | None | M | Search, R, 1 |
-| 5 | None | None | Search, R, 0 |
-| 6 | None | M | Investigate, M, 1 |
-| 7 | None | None | Investigate, M, 0 |
-| 8 | None | None | Patrol, H, 0 |
-| 9 | M | None | Chase, M, 2 |
-| 10 | Disabled event | | Disabled, none, 0 |
-| 11 | R | None | Disabled, none, 0 |
+| Tick | Sight | Sound |
+| ---: | --- | --- |
+| 1 | None | M |
+| 2 | None | None |
+| 3 | R | M |
+| 4 | None | M |
+| 5 | None | None |
+| 6 | None | M |
+| 7 | None | None |
+| 8 | None | None |
+| 9 | M | None |
+| 10 | Disabled event |  |
+| 11 | R | None |
 
-The sight event at tick 3 wins over sound. The sound at tick 4 doesn't silently replace confirmed memory. The sound at tick 6 becomes relevant after the search expires.
+Predict the mode, target and remaining memory after each tick.
+
+> [!EXAMPLE]- Reveal the expected outputs
+>
+> | Tick | Expected output |
+> | ---: | --- |
+> | 1 | Investigate, M, 1 |
+> | 2 | Investigate, M, 0 |
+> | 3 | Chase, R, 2 |
+> | 4 | Search, R, 1 |
+> | 5 | Search, R, 0 |
+> | 6 | Investigate, M, 1 |
+> | 7 | Investigate, M, 0 |
+> | 8 | Patrol, H, 0 |
+> | 9 | Chase, M, 2 |
+> | 10 | Disabled, none, 0 |
+> | 11 | Disabled, none, 0 |
+>
+> The sight event at tick 3 wins over sound. The sound at tick 4 doesn't silently replace confirmed memory. The sound at tick 6 becomes relevant after the search expires.
 
 ## 4. Test unexpected situations
 

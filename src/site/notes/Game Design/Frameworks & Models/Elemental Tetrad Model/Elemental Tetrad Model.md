@@ -40,12 +40,19 @@ A single mechanic, such as a parry, may involve all four elements. The rule defi
 
 When you change something, check which other parts of the game depend on it. Not every change requires work in every other element, but you want to know which ones actually do before the team commits.
 
-| Change | Mechanics | Story | Aesthetics | Technology |
-|---|---|---|---|---|
-| Switch from desktop controls to motion VR | Revisit interaction reach, precision, movement and comfort | Check what physical agency fits the role | Readable interfaces and spatial feedback | Tracking, rendering and performance |
-| Change high fantasy to post-apocalyptic survival | Decide whether magic, scarcity and abilities still fit | New setting and character goals | Palette, materials, audio mood | Asset and content production implications |
-| Add inventory encumbrance | Carry limits, movement and trade-offs | Does burden fit the fantasy? | Explain weight and movement changes | State, inventory, persistence |
-| Move from stylized art to ray-traced lighting | Test visibility and actual responsiveness | Check whether tone benefits | New material and light targets | Profile GPU, hardware and fallback settings |
+| Change | Mechanics | Story |
+| --- | --- | --- |
+| Switch from desktop controls to motion VR | Revisit interaction reach, precision, movement and comfort | Check what physical agency fits the role |
+| Change high fantasy to post-apocalyptic survival | Decide whether magic, scarcity and abilities still fit | New setting and character goals |
+| Add inventory encumbrance | Carry limits, movement and trade-offs | Does burden fit the fantasy? |
+| Move from stylized art to ray-traced lighting | Test visibility and actual responsiveness | Check whether tone benefits |
+
+| Change | Aesthetics | Technology |
+| --- | --- | --- |
+| Switch from desktop controls to motion VR | Readable interfaces and spatial feedback | Tracking, rendering and performance |
+| Change high fantasy to post-apocalyptic survival | Palette, materials, audio mood | Asset and content production implications |
+| Add inventory encumbrance | Explain weight and movement changes | State, inventory, persistence |
+| Move from stylized art to ray-traced lighting | New material and light targets | Profile GPU, hardware and fallback settings |
 
 A different visual style doesn't demand a different mechanic, and photorealism doesn't require a particular frame rate. Test the actual consequences rather than assuming they follow from the change.
 

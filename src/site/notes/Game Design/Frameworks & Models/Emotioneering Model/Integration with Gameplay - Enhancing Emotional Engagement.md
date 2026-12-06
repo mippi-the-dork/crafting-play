@@ -14,13 +14,35 @@ Start with what the player is doing and why it matters. Emotional design works t
 
 The [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] describes how rules and mechanics give rise to patterns of play and contribute to the player's experience. The [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] helps trace actions, rules, gameplay, goals and experience. Use them to turn an emotional objective into something you can prototype.
 
-| Emotional objective | Gameplay condition | Player activity | Possible failure |
-| --- | --- | --- | --- |
-| Dread | A threat may be nearby, but its exact location is uncertain. | Listen, investigate or avoid a route. | The player can't distinguish the threat from unrelated ambient sounds. |
-| Relief | A credible threat has ended or become manageable. | Reach shelter, reassess resources and regroup. | The supposed safe space doesn't communicate that the situation changed. |
-| Pride | The player has a chance to overcome a demanding challenge. | Practice, adapt and make effective decisions. | Success depends on an unexplained random outcome. |
-| Attachment | A relationship has meaning through play. | Help, cooperate, disagree or share an experience. | The character's actions don't reflect the relationship described by the story. |
-| Regret | A decision had a consequence the player didn't want. | Consider alternatives and respond to the outcome. | The game forced the decision while pretending there was a choice. |
+**Dread**
+
+- **Gameplay condition:** A threat may be nearby, but its exact location is uncertain.
+- **Player activity:** Listen, investigate or avoid a route.
+- **Possible failure:** The player can't distinguish the threat from unrelated ambient sounds.
+
+**Relief**
+
+- **Gameplay condition:** A credible threat has ended or become manageable.
+- **Player activity:** Reach shelter, reassess resources and regroup.
+- **Possible failure:** The supposed safe space doesn't communicate that the situation changed.
+
+**Pride**
+
+- **Gameplay condition:** The player has a chance to overcome a demanding challenge.
+- **Player activity:** Practice, adapt and make effective decisions.
+- **Possible failure:** Success depends on an unexplained random outcome.
+
+**Attachment**
+
+- **Gameplay condition:** A relationship has meaning through play.
+- **Player activity:** Help, cooperate, disagree or share an experience.
+- **Possible failure:** The character's actions don't reflect the relationship described by the story.
+
+**Regret**
+
+- **Gameplay condition:** A decision had a consequence the player didn't want.
+- **Player activity:** Consider alternatives and respond to the outcome.
+- **Possible failure:** The game forced the decision while pretending there was a choice.
 
 Treat each connection as a hypothesis, not a guaranteed emotional trigger. Some players find stealth relaxing because they enjoy planning. Others find it stressful because they don't know how the detection rules work.
 

@@ -58,11 +58,11 @@ Consider the player's interpretation, their relationship to the characters, the 
 
 ## Testing the emotional objective
 
-- Establish what the player needs to know or care about before the moment occurs.
-- Make a prototype that includes the decision, interaction or context responsible for the intended feeling.
-- Observe what players do. Ask afterward what they felt and which moment contributed to it before naming the intended emotion.
-- Look for unintended reactions. Frustration with the controls, for instance, can spoil a scene intended to evoke grief.
-- Adjust the context, mechanics, presentation or pacing rather than assuming stronger music or brighter effects will solve the problem.
+- [ ] Establish what the player needs to know or care about before the moment occurs.
+- [ ] Make a prototype that includes the decision, interaction or context responsible for the intended feeling.
+- [ ] Observe what players do. Ask afterward what they felt and which moment contributed to it before naming the intended emotion.
+- [ ] Look for unintended reactions. Frustration with the controls, for instance, can spoil a scene intended to evoke grief.
+- [ ] Adjust the context, mechanics, presentation or pacing rather than assuming stronger music or brighter effects will solve the problem.
 
 No single measurement gives us direct access to what someone feels. Use a combination of observation and voluntary player feedback, and compare the result with the objective in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]].
 

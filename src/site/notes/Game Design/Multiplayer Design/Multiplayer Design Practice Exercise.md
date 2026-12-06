@@ -63,21 +63,25 @@ flowchart TD
 
 ## Two successful plans
 
-| Round | Plan A Operator / Courier | Battery | Cargo | Delivered | Calibrated |
-|---:|---|---:|---:|---:|---|
-| 1 | K / G | 0 | 1 | 0 | Yes |
-| 2 | C / D | 1 | 0 | 1 | Yes |
-| 3 | W / G | 1 | 1 | 1 | Yes |
-| 4 | C / D | 2 | 0 | 2 | Yes |
+Write four rounds of requests for each role. Trace battery, cargo, deliveries and calibration after every round before checking the examples.
 
-| Round | Plan B Operator / Courier | Battery | Cargo | Delivered | Calibrated |
-|---:|---|---:|---:|---:|---|
-| 1 | C / G | 3 | 1 | 0 | No |
-| 2 | K / D | 1 | 0 | 1 | Yes |
-| 3 | C / G | 3 | 1 | 1 | Yes |
-| 4 | W / D | 2 | 0 | 2 | Yes |
-
-Both reach the same terminal state using different requests. Plan B depends on calibration resolving before delivery in round 2. Plan A also works if the last Charge is replaced with Wait, but that ends with zero battery instead of two.
+> [!EXAMPLE]- Reveal two successful plans
+>
+> | Round | Plan A Operator / Courier | Battery | Cargo | Delivered | Calibrated |
+> |---:|---|---:|---:|---:|---|
+> | 1 | K / G | 0 | 1 | 0 | Yes |
+> | 2 | C / D | 1 | 0 | 1 | Yes |
+> | 3 | W / G | 1 | 1 | 1 | Yes |
+> | 4 | C / D | 2 | 0 | 2 | Yes |
+>
+> | Round | Plan B Operator / Courier | Battery | Cargo | Delivered | Calibrated |
+> |---:|---|---:|---:|---:|---|
+> | 1 | C / G | 3 | 1 | 0 | No |
+> | 2 | K / D | 1 | 0 | 1 | Yes |
+> | 3 | C / G | 3 | 1 | 1 | Yes |
+> | 4 | W / D | 2 | 0 | 2 | Yes |
+>
+> Both reach the same terminal state using different requests. Plan B depends on calibration resolving before delivery in round 2. Plan A also works if the last Charge is replaced with Wait, but that ends with zero battery instead of two.
 
 ## Check the rule space
 

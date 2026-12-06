@@ -3,7 +3,7 @@
     document.addEventListener('DOMContentLoaded', () => {
         const article = document.querySelector('main.content');
         if (!article) return;
-        const selector = '.table-wrapper, pre.mermaid, mjx-container[display="true"]';
+        const selector = '.table-wrapper, pre, mjx-container[display="true"]';
         const areas = Array.from(article.querySelectorAll(selector));
         const initial = new Map(areas.map(area => [area, {
             tabindex: area.getAttribute('tabindex'),
@@ -15,11 +15,12 @@
             else area.setAttribute(attribute, value);
         }
         function update(area) {
-            if (area.scrollWidth > area.clientWidth + 2) {
+            if (area.clientWidth > 0 && area.scrollWidth > area.clientWidth + 2) {
                 area.tabIndex = 0;
                 area.setAttribute('role', 'region');
                 area.setAttribute('aria-label', area.matches('.table-wrapper') ? 'Scrollable table' :
-                    area.matches('pre.mermaid') ? 'Scrollable diagram' : 'Scrollable equation');
+                    area.matches('pre.mermaid') ? 'Scrollable diagram' :
+                    area.matches('pre') ? 'Scrollable code or template' : 'Scrollable equation');
             } else {
                 const previous = initial.get(area);
                 restore(area, 'tabindex', previous.tabindex);
@@ -34,6 +35,7 @@
         }
         window.addEventListener('resize', refresh);
         window.addEventListener('cp-diagrams-rendered', refresh);
+        window.addEventListener('cp-callout-changed', refresh);
         refresh();
     });
 </script>

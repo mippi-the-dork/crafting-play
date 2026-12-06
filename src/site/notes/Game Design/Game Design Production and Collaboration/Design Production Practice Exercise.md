@@ -45,17 +45,21 @@ Before looking at the worked plan, draw seven columns and schedule each task. Id
 
 ## 3. Worked baseline
 
-| Day | Design | Engineering | Level design | UX | Audio | QA |
-|---|---|---|---|---|---|---|
-| 1 | A | | | | | |
-| 2 | | B (1/2) | C (1/2) | D | | |
-| 3 | | B (2/2) | C (2/2) | | | |
-| 4 | | F | | | E | |
-| 5 | | | | | | G |
-| 6 | | H | | | | |
-| 7 | | | | | | I |
+Schedule the tasks yourself. Compare the earliest start of each task with the dependency list, then compare your result with one valid schedule.
 
-There are 11 person-days of effort across the team. The seven-day chain A, B, F, G, H, I is a lower bound on completion, and this schedule meets it. The chain through E instead of F also takes seven days. Level placement and UX can proceed against the approved contract in parallel with B. G needs both E and F, so neither is sufficient alone.
+> [!EXAMPLE]- Reveal the baseline schedule
+>
+> | Day | Design | Engineering | Level design | UX | Audio | QA |
+> |---|---|---|---|---|---|---|
+> | 1 | A | | | | | |
+> | 2 | | B (1/2) | C (1/2) | D | | |
+> | 3 | | B (2/2) | C (2/2) | | | |
+> | 4 | | F | | | E | |
+> | 5 | | | | | | G |
+> | 6 | | H | | | | |
+> | 7 | | | | | | I |
+>
+> There are 11 person-days of effort across the team. The seven-day chain A, B, F, G, H, I is a lower bound on completion, and this schedule meets it. The chain through E instead of F also takes seven days. Level placement and UX can proceed against the approved contract in parallel with B. G needs both E and F, so neither is sufficient alone.
 
 ## 4. Handle a late request
 

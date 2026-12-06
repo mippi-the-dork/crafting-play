@@ -228,11 +228,26 @@ If the player needs to line up a precise shot while a factory belt far away has 
 
 #### Phase 2 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**Target Player Fantasy**|**Intended motivation (hypothesis)**|**Associated Genre**|**Required Pacing Mode**|**Cognitive Attention Profile**|
-|---|---|---|---|---|
-|**Frontline Ace**|Execution mastery, excitement|First-Person Action|High-Urgency Real-Time|**Hyper-Local:** Crosshair, threats and nearby cover|
-|**Field Commander**|Planning and command|Real-Time Strategy|Medium-to-High Real-Time|**Broad-Map:** Unit positions, routes and map threats|
-|**Factory Engineer**|Optimization and system building|Factory Automation|Low-Urgency / Reflective|**Deep-Systemic:** Input/output rates and logistics|
+**Frontline Ace**
+
+- **Intended motivation (hypothesis):** Execution mastery, excitement
+- **Associated Genre:** First-Person Action
+- **Required Pacing Mode:** High-Urgency Real-Time
+- **Cognitive Attention Profile:** **Hyper-Local:** Crosshair, threats and nearby cover
+
+**Field Commander**
+
+- **Intended motivation (hypothesis):** Planning and command
+- **Associated Genre:** Real-Time Strategy
+- **Required Pacing Mode:** Medium-to-High Real-Time
+- **Cognitive Attention Profile:** **Broad-Map:** Unit positions, routes and map threats
+
+**Factory Engineer**
+
+- **Intended motivation (hypothesis):** Optimization and system building
+- **Associated Genre:** Factory Automation
+- **Required Pacing Mode:** Low-Urgency / Reflective
+- **Cognitive Attention Profile:** **Deep-Systemic:** Input/output rates and logistics
 
 #### Red Flag Diagnostic 2.1: Cognitive Discord & Pacing Collision
 
@@ -516,13 +531,21 @@ The **Minimum Viable Genre (MVG)** is the smallest prototype that can answer you
 
 #### Phase 5 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**System / Feature**|**Full Dream Vision**|**Minimum Viable Prototype (MVG)**|**Estimated tech risk**|**Scope Action**|
-|---|---|---|---|---|
-|**Playable Vehicles**|12 custom chassis types with upgrade trees|2 distinct classes (1 Light Scout, 1 Heavy Tank)|Low|**Keep (MVG)**|
-|**Resource & Factory**|15 resource types, complex logistics belts|1 resource (Ore) feeding a central automatic ammo depot|Medium|**Trim to MVG**|
-|**Enemy AI & Factions**|3 asymmetric AI factions with tech trees|1 basic wave-spawner with simple "Attack HQ" pathfinding|Medium|**Trim to MVG**|
-|**Multiplayer / Co-op**|4-player online co-op with dedicated servers|Single-player local offline sandbox testbed|**Critical**|**Defer to Post-MVG**|
-|**Base Building**|Modular walls, power grids, and custom turrets|Pre-placed turret pads where player deposits Ore|High|**Trim to MVG**|
+| **System / Feature** | **Full Dream Vision** | **Minimum Viable Prototype (MVG)** |
+| --- | --- | --- |
+| **Playable Vehicles** | 12 custom chassis types with upgrade trees | 2 distinct classes (1 Light Scout, 1 Heavy Tank) |
+| **Resource & Factory** | 15 resource types, complex logistics belts | 1 resource (Ore) feeding a central automatic ammo depot |
+| **Enemy AI & Factions** | 3 asymmetric AI factions with tech trees | 1 basic wave-spawner with simple "Attack HQ" pathfinding |
+| **Multiplayer / Co-op** | 4-player online co-op with dedicated servers | Single-player local offline sandbox testbed |
+| **Base Building** | Modular walls, power grids, and custom turrets | Pre-placed turret pads where player deposits Ore |
+
+| **System / Feature** | **Estimated tech risk** | **Scope Action** |
+| --- | --- | --- |
+| **Playable Vehicles** | Low | **Keep (MVG)** |
+| **Resource & Factory** | Medium | **Trim to MVG** |
+| **Enemy AI & Factions** | Medium | **Trim to MVG** |
+| **Multiplayer / Co-op** | **Critical** | **Defer to Post-MVG** |
+| **Base Building** | High | **Trim to MVG** |
 
 #### Red Flag Diagnostic 5.1: Multiplicative Scope Explosion
 

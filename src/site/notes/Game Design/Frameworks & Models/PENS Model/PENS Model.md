@@ -148,12 +148,29 @@ Consider a restrictive inventory in a survival game. It can support autonomy whe
 
 These are readings of shipped mechanics through the PENS lens, not claims about the developers' intentions or measured player experience.
 
-| Game | Observable design | PENS interpretation | What to test in your own version |
-| --- | --- | --- | --- |
-| The Legend of Zelda: Tears of the Kingdom | Players combine objects, construct devices and approach traversal in different ways. | Tool flexibility may support autonomy. Seeing a construction work can support competence. | Can players discover more than one workable solution without guessing undocumented rules? |
-| Helldivers 2 | Teammates share objectives, use equipment with different capabilities and can reinforce one another. | Interdependence can offer a route to relatedness and competence through contribution. Friendly fire can also create conflict. | Do players understand one another's contribution? Are errors recoverable without encouraging blame? |
-| Balatro | Players construct combinations of Jokers, hands and other modifiers to meet escalating score requirements. | Selecting a strategy may support autonomy. Reading interactions and adapting a build can support competence. | Can players explain why an upgrade helped, and identify alternatives when a planned combination doesn't appear? |
-| Baldur's Gate 3 | Players make dialogue, exploration and combat decisions within character builds and encounter rules. Companion interactions can change over time. | Decisions can support autonomy, tactical learning can support competence, and companion attachment can support felt connection. | Do players understand the consequences enough to own a choice without knowing every outcome in advance? |
+**The Legend of Zelda: Tears of the Kingdom**
+
+- **Observable design:** Players combine objects, construct devices and approach traversal in different ways.
+- **PENS interpretation:** Tool flexibility may support autonomy. Seeing a construction work can support competence.
+- **What to test in your own version:** Can players discover more than one workable solution without guessing undocumented rules?
+
+**Helldivers 2**
+
+- **Observable design:** Teammates share objectives, use equipment with different capabilities and can reinforce one another.
+- **PENS interpretation:** Interdependence can offer a route to relatedness and competence through contribution. Friendly fire can also create conflict.
+- **What to test in your own version:** Do players understand one another's contribution? Are errors recoverable without encouraging blame?
+
+**Balatro**
+
+- **Observable design:** Players construct combinations of Jokers, hands and other modifiers to meet escalating score requirements.
+- **PENS interpretation:** Selecting a strategy may support autonomy. Reading interactions and adapting a build can support competence.
+- **What to test in your own version:** Can players explain why an upgrade helped, and identify alternatives when a planned combination doesn't appear?
+
+**Baldur's Gate 3**
+
+- **Observable design:** Players make dialogue, exploration and combat decisions within character builds and encounter rules. Companion interactions can change over time.
+- **PENS interpretation:** Decisions can support autonomy, tactical learning can support competence, and companion attachment can support felt connection.
+- **What to test in your own version:** Do players understand the consequences enough to own a choice without knowing every outcome in advance?
 
 ### Genre and player development
 
