@@ -35,3 +35,31 @@ A surface frame can use a normalized tangent t, the normal n and a sideways dire
 Two edge cases matter. A requested direction parallel to the normal projects to zero, and tiny changes in surface normals across mesh triangles can make the frame flicker. Handle the first explicitly and investigate the second with [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]]. Whether movement should respect this slope at all belongs in [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Construct a direction perpendicular to a surface
+
+The cross product takes two 3D vectors and creates a vector perpendicular to both if they aren't parallel. In the convention used here,
+
+$$
+\mathbf{a}\times\mathbf{b}=
+(a_yb_z-a_zb_y,\ a_zb_x-a_xb_z,\ a_xb_y-a_yb_x)
+$$
+
+Suppose the ground normal is (0, 0, 1), and the desired travel direction is (1, 0, 0). Normal crossed with travel gives (0, 1, 0). That is a sideways direction for this mathematical convention. Reversing the operands gives (0, -1, 0).
+
+A designer working on wall-running, sliding or custom gravity may need a stable local frame when the surface changes. Construct a tangent by removing the component along the unit normal.
+
+$$
+\mathbf{t}=\mathbf{v}-(\mathbf{v}\cdot\mathbf{n})\mathbf{n}
+$$
+
+If the desired direction is parallel to the normal, the tangent is zero. You need a fallback such as the last valid tangent or a suitable reference axis. Normalization cannot recover a direction from zero.
+
+### Practice problem
+
+A wall normal points along +x and the requested displacement is (2, 3, 1). What displacement lies along the wall?
+
+> [!EXAMPLE]- Worked answer
+> The normal is (1, 0, 0), and the dot product is 2. Remove (2, 0, 0) from the request, leaving (0, 3, 1). This is the projected displacement, not a unit direction.
+
+A slope or changing gravity direction can expose problems that never appear on flat ground. Test the sign convention and degenerate cases against [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|movement]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]].

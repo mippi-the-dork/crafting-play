@@ -41,3 +41,33 @@ Clamp the combined input length to 1 if diagonals should have the same maximum s
 For a pitched 3D camera, decide how to construct a ground-plane basis. Projecting the view forward onto the ground can produce a nearly zero vector when looking straight down. Define a fallback or use camera yaw. Don't normalize every nonzero analog input, since that would turn a gentle stick tilt into full-speed movement. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] and [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|Player Movement Fundamentals]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Build a world direction from a local input
+
+Suppose a top-down camera has unit right vector $\mathbf{r}=(0,1)$ and unit forward vector $\mathbf{f}=(-1,0)$ on the movement plane. The input has right component $h$ and forward component $v$.
+
+$$
+\mathbf{w}=h\mathbf{r}+v\mathbf{f}
+$$
+
+If the player applies 0.5 right and 0.25 forward, the requested world direction and magnitude are represented by (-0.25, 0.5). The length is approximately 0.559, so a rule that only clamps inputs above length 1 leaves this input unchanged.
+
+At a maximum movement speed of 4 m/s, the requested velocity becomes (-1, 2) m/s. Actual movement may still depend on the character controller.
+
+| Quantity | Space |
+|---|---|
+| Stick input | Input coordinates |
+| Camera right and forward | World directions |
+| Combined request | World displacement direction and magnitude |
+| Resolved position | World coordinates |
+
+Don't add the camera position to the movement direction. That would make the direction depend on where the camera is located.
+
+### Practice problem
+
+If the camera cuts to an opposite viewpoint while forward stays held, compare immediately updating the basis with retaining the old basis until the input returns to neutral.
+
+> [!EXAMPLE]- Worked answer
+> An immediate camera-relative rule reverses the requested world direction. Retaining the old basis preserves the direction until the next fresh input. Neither changes actual velocity instantly unless the movement controller permits it.
+
+See [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person camera]] and [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] for cases where the active camera and input basis should be considered separately.

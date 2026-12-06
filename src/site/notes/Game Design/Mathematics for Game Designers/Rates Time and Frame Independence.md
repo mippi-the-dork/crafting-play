@@ -45,3 +45,36 @@ The game still needs a policy if it can't process every overdue event safely. Ap
 In a test fixture, compare regular updates against uneven updates with the same total elapsed time. Under a no-drop schedule and exact arithmetic, both should cross the same boundaries. Allow for numerical precision around exact tick times and document which clock advances during pauses. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. Glenn Fiedler's *Fix Your Timestep!* explains why arbitrary time steps are also a simulation stability problem.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Keep fractional progress when the display shows integers
+
+Suppose a repair tool restores 7 integrity points per second, but integrity is applied only in whole points. At each update, add the new fractional amount to an accumulator. Apply its whole part, then keep the fraction for the next update.
+
+$$
+c_{\text{added}}=r\Delta t
+$$
+
+In this formula $r$ is points per second and $\Delta t$ is elapsed seconds. With an accumulator $a$ that begins at zero, apply the following after adding each update's amount.
+
+$$
+n=\lfloor a\rfloor
+$$
+
+$$
+a_{\text{next}}=a-n
+$$
+
+The floor operation rounds down to an integer. This example assumes no cap has been reached and the recipient remains eligible throughout.
+
+| Update duration (s) | Newly accrued | Whole points applied | Fraction kept |
+|---:|---:|---:|---:|
+| 0.2 | 1.4 | 1 | 0.4 |
+| 0.1 | 0.7 | 1 | 0.1 |
+| 0.7 | 4.9 | 5 | 0 |
+
+The total elapsed time is one second, producing seven points. Rounding away the fraction after each update would change the result.
+
+> [!WARNING] A rate is not a discrete event schedule
+> Multiplying by elapsed time works for this constant rate, but not every rule can be evaluated once per frame. Decide how missed event boundaries, pauses and resource caps affect the accumulator.
+
+Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]] to define the clock. Glenn Fiedler's *Fix Your Timestep!* explains the separate issue of numerical simulation behavior at different step sizes.

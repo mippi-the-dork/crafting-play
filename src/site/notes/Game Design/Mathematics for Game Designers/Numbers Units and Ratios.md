@@ -44,3 +44,38 @@ If the feature moves 3 centimeters instead of 3 meters, the arithmetic might be 
 Watch for ratios too. Damage per shot and damage per second are not interchangeable. A weapon that deals 30 damage every 0.6 seconds has a sustained ideal rate of 50 damage per second, before misses, reloads or interruptions. Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] to document the assumptions.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Work backward from the value you want
+
+A level designer needs the player to cross a 12-meter walkway in three seconds at constant speed. We're given distance and time, so divide to find the speed.
+
+$$
+v = \frac{d}{t} = \frac{12}{3}=4
+$$
+
+The result is 4 m/s. If a sprint should be 25% faster, multiply by 1.25 to get 5 m/s. Under the same constant-speed assumptions, the sprint takes 12 / 5 = 2.4 seconds. Speed increases 25%, but travel time decreases 20%.
+
+A relative change from an original value $a$ to a new value $b$, with nonzero original value, is
+
+$$
+\text{relative change}=\frac{b-a}{a}
+$$
+
+Multiply the result by 100 to express it as a percentage. If your baseline is zero, report the absolute change rather than inventing a relative percentage.
+
+| Change | Old | New | Relative change |
+|---|---:|---:|---:|
+| Speed (m/s) | 4 | 5 | +25% |
+| Crossing time (s) | 3 | 2.4 | -20% |
+| Success chance | 20% | 25% | +25% |
+
+That last row is an increase of five percentage points.
+
+### Practice problem
+
+A repair station charges 240 credits. A discount reduces the price by 15%, then a fee adds 10% of the discounted price. What is the final price before rounding?
+
+> [!EXAMPLE]- Worked answer
+> 240 × 0.85 × 1.10 = 224.4 credits. If credits must be integers, define whether the game rounds the intermediate result, the final result or both.
+
+See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|game economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates]] for applications of these conventions.

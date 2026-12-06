@@ -36,3 +36,40 @@ With four projectiles, the offsets are -30, -10, 10 and 30 degrees. There is no 
 A full radial pattern uses a different rule. Its first and last directions must not represent the same location on the circle. See [[Game Design/Combat Design/Ranged Combat Design\|Ranged Combat Design]] and [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]]. For tuning, show the actual shot directions in the editor instead of expecting a designer to infer them from a count and angle.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Start with a triangle, not a memorized list
+
+Imagine a character looks across a room toward a target 3 meters to the right and 4 meters ahead on a mathematical 2D plane. The distance is 5 meters. The angle measured counterclockwise from positive x is about 53.13 degrees.
+
+$$
+\cos\theta=\frac{3}{5}=0.6
+$$
+
+$$
+\sin\theta=\frac{4}{5}=0.8
+$$
+
+The sine and cosine describe the two components of a unit direction. Multiplying each by distance returns the displacement. Use atan2 with the displacement components to recover the angle, following the engine's convention.
+
+If the functions expect radians, convert degrees first.
+
+$$
+\theta_{\text{rad}}=\theta_{\text{deg}}\frac{\pi}{180}
+$$
+
+For a full ring of $N$ evenly spaced directions with $N>0$, the offset of direction $i$ is
+
+$$
+\theta_i=\frac{2\pi i}{N}
+$$
+
+Use indices 0 through N minus 1. This avoids duplicating the first direction at the end.
+
+### Practice problem
+
+Place six evenly spaced markers on a circle of radius 2 meters, starting at angle zero. Where is the marker at index 1?
+
+> [!EXAMPLE]- Worked answer
+> The angle is 60 degrees. Its coordinates are (2 × cos 60°, 2 × sin 60°), or approximately (1, 1.732).
+
+The question is about placement in a fictional game, not actual projectile mechanics. Use [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|camera geometry]] to connect the calculations to visual and gameplay decisions.

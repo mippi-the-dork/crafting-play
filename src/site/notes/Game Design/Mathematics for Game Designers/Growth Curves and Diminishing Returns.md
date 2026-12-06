@@ -75,3 +75,38 @@ For the earlier formula B(x) = 100x / (x + 50), if B is damage reduction in perc
 Use the outcome players care about when choosing a balance curve. An integer hit model still needs breakpoint tests, and a healing or regeneration system changes survivability. See [[Game Design/Combat Design/Damage Health and Survivability\|Damage Health and Survivability]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Balancing and Tuning Mechanics]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Inspect the cost of reaching the next level
+
+A level upgrade costs 100 credits at level one, then increases by 20 credits for each subsequent upgrade. The cost of upgrade number $n$, starting with $n=1$, is
+
+$$
+C(n)=100+20(n-1)
+$$
+
+The total cost to purchase all upgrades through number $n$ forms an arithmetic series.
+
+$$
+T(n)=\frac{n}{2}(C(1)+C(n))
+$$
+
+For five upgrades, the costs are 100, 120, 140, 160 and 180 credits. The total is 700 credits.
+
+| Upgrade number | Next cost | Total spent |
+|---:|---:|---:|
+| 1 | 100 | 100 |
+| 2 | 120 | 220 |
+| 3 | 140 | 360 |
+| 4 | 160 | 520 |
+| 5 | 180 | 700 |
+
+A designer might compare each individual cost to the income per mission and forget that several previous purchases are required. If the player earns 100 credits per mission with no other spending or income, they need seven missions to buy all five upgrades in order. With a required competing purchase, that estimate changes.
+
+### Practice problem
+
+How many credits are needed for the first ten upgrades under the same rule?
+
+> [!EXAMPLE]- Worked answer
+> Upgrade ten costs 280 credits. Ten times the average of 100 and 280 gives 1,900 credits.
+
+Use [[Game Design/Advanced Systems and Economy Design/Upgrade Systems\|upgrade systems]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]] to compare cumulative availability as well as the shape of the individual cost curve.

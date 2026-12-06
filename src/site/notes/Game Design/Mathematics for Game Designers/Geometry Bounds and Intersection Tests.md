@@ -35,3 +35,30 @@ For a target at (5, 2), the closest point is still (5, 0), but the distance is 2
 A segment test models a point moving along a line. If the projectile has volume, use a suitable swept shape or expand the simple static target shape by the projectile radius where that geometry permits it. For moving targets, collision timing gets more involved. Work with engineering to resolve which hit happened first, especially when a wall and a target share a step. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Distinguish a point inside a sphere from an overlap
+
+Suppose a pickup's influence is a sphere of radius 2 meters. A character's center is 2.4 meters from the pickup center. If the rule uses center distance alone, the character is outside. If the character is represented by a sphere of radius 0.5 meters and the rule uses overlap, it may be eligible.
+
+For two spheres with centers $\mathbf{a}$ and $\mathbf{b}$ and nonnegative radii $r_a,r_b$, contact counts when
+
+$$
+\|\mathbf{b}-\mathbf{a}\|^2\leq(r_a+r_b)^2
+$$
+
+In the example, squared center distance is 5.76 and the squared sum of radii is 6.25, so the spheres overlap. A real character might use a capsule rather than a sphere. This equation doesn't describe every engine collision check.
+
+| Center distance | Center-only radius 2 | Overlap radius sum 2.5 |
+|---:|---|---|
+| 1.9 m | Eligible | Eligible |
+| 2.0 m | Eligible | Eligible |
+| 2.4 m | Ineligible | Eligible |
+| 2.5 m | Ineligible | Eligible |
+| 2.6 m | Ineligible | Ineligible |
+
+The example includes boundary contact for both rules. Write the convention in the interaction specification and verify it instead of tuning the radius until one test happens to work.
+
+> [!TIP] Draw the shapes the game actually checks
+> Show origins, bounds and contact points in a development build. The rendered mesh may not match the collision or interaction volume.
+
+See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|spatial combat]] and [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character collision]].

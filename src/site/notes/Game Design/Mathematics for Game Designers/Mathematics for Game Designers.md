@@ -69,6 +69,33 @@ Write down what each number means, including units, and which parts of the examp
 
 The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practicum]] also combines range, angle, obstruction, timing and random damage.
 
+## Read a formula as a design rule
+
+Don't worry about memorizing the symbols. Most of the mathematics in this section describes a relationship you can test. A useful formula tells you what goes in, how those values are combined and what comes out.
+
+For example, suppose a character travels at constant speed along a straight, unobstructed path.
+
+$$
+d = vt
+$$
+
+Here $d$ is distance, $v$ is speed and $t$ is elapsed time. If the character travels at 4 m/s for 0.5 seconds, movement covers 2 meters. That answer follows from the conditions in the example. It doesn't account for acceleration, obstacles or limits imposed by an animation.
+
+| Symbol | Read it as |
+|---|---|
+| $=$ | Equals |
+| $\approx$ | Approximately equals |
+| $\leq$ | Less than or equal to |
+| $\sqrt{x}$ | Square root of x |
+| $x^2$ | x multiplied by itself |
+| $\Delta t$ | A change or interval in time |
+| $\sum$ | Add the indicated terms together |
+
+> [!TIP] Put the units next to the numbers
+> Before solving an equation, write down what each input means and which units it uses. A correct calculation with the wrong units is still a wrong answer for your game.
+
+Try using this approach with [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|movement]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Relay Turret]]. Use the result as a prediction for a prototype, not a replacement for testing.
+
 ## Further reading
 
 - Fletcher Dunn and Ian Parberry, *3D Math Primer for Graphics and Game Development*, second edition. The authors also make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.

@@ -90,3 +90,37 @@ If the firing timer should instead reset whenever a target is lost, specify when
 Apply this exercise to [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Variant: increase the target's integrity
+
+Return to the original unobstructed Relay Turret exercise. Keep the 0.5-second shot interval, independent ticket draws and all geometry unchanged. The target's starting health is now 32 rather than 24. A low shot still deals 8 and a high shot deals 18.
+
+Predict the possible stopping times before running a simulation. The first shot can't defeat this target. Two shots suffice only when both are high. Three shots suffice when at least one is high. Four low shots already deal 32 damage.
+
+The chance of two high shots is $0.2^2=0.04$. The chance of three low shots is $0.8^3=0.512$. We need to account for the runs that already ended on the second shot.
+
+| First defeat on shot | Probability | Elapsed time |
+|---:|---:|---:|
+| 2 | 4% | 1.0 s |
+| 3 | 44.8% | 1.5 s |
+| 4 | 51.2% | 2.0 s |
+
+The expected defeat time is the sum of each time multiplied by its probability.
+
+$$
+E[t]=0.04(1)+0.448(1.5)+0.512(2)=1.736
+$$
+
+The result is 1.736 simulation seconds. The original model averaged 1.32 seconds, so an average-damage shortcut would miss the exact effect of the discrete hit thresholds.
+
+### Verify your model
+
+- [ ] Every accepted shot draws exactly one ticket.
+- [ ] The run ends immediately when cumulative damage meets the health threshold.
+- [ ] No further shots or ticket draws occur after defeat.
+- [ ] The probabilities of first defeat on shots two, three and four sum to one.
+- [ ] Replaying the original 24-health case gives the original distribution.
+
+If a target becomes ineligible and shots are skipped, the distribution of accepted shots isn't necessarily the distribution of elapsed time. Return to the obstruction and timing exercise to define that schedule separately.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|combat breakpoints]] for how the model informs designer decisions.

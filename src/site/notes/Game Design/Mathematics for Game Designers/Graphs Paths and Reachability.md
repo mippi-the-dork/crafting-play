@@ -58,3 +58,32 @@ If a reachability tool marks Entry as visited without recording key possession, 
 Think about consumable keys, switches, unlocked shortcuts and one-way drops the same way. Don't represent irrelevant details that make the state space enormous. See [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]], [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]] and Amit Patel's Introduction to the A\* Algorithm (Red Blob Games) for the underlying graph search.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Test a graph against the state changes it represents
+
+Consider a mission where the player needs a battery to open the exit. The battery can be used to power a lift or unlock the exit. Each use consumes the single available battery. Being able to reach the lift and exit independently doesn't mean the player can use both.
+
+```mermaid
+flowchart TD
+    A["Start with battery"] --> B{"Spend on which device?"}
+    B -->|Lift| C["Lift powered, battery gone"]
+    B -->|Exit| D["Exit unlocked, battery gone"]
+    C --> E["Exit still locked"]
+    D --> F["Reach exit"]
+```
+
+A reachability check should follow transitions from a state containing location, remaining battery and device status. A node representing only a location can't distinguish the two different futures.
+
+| Starting situation | What to verify |
+|---|---|
+| Battery available | Both spending choices are legal. |
+| Lift powered first | Exit can't open unless another valid route or resource exists. |
+| Exit powered first | Exit is accessible under the stated rules. |
+| Attempt to spend twice | Second action is rejected. |
+
+If the lift route is supposed to lead to the exit, the first choice is a softlock in this simplified model. If failure is intended, provide recovery, communicate the consequence or reset through the game's defined rules.
+
+> [!TIP] Track only state that matters to reachability
+> A character's current costume may be irrelevant to route access, while a consumed key changes the available edges.
+
+Amit Patel's *Introduction to the A\* Algorithm* illustrates choosing a graph representation and searching it. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] for applying reachability testing to authored content.

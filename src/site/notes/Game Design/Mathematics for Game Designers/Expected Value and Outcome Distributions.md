@@ -47,3 +47,44 @@ The random model fails whenever all three missions pay nothing, which has probab
 If the tool is optional, that variability might support different strategies. If it's needed to continue the story, you've tied access to a random event. Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|Progression Curves and Gates]] to decide which rewards can vary. When tuning the economy, report the share of players able to pay a required cost, not just average balances.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Calculate the risk of falling short
+
+Expected value helps compare outcomes, but a progression gate may depend on whether the player reaches a threshold. Consider two fictional three-mission reward systems.
+
+- Reliable: each mission pays 10 credits.
+- Variable: each mission independently pays 20 credits half the time, otherwise zero.
+
+For a discrete random outcome $X$ with probabilities $p_i$, the expected value is
+
+$$
+E[X]=\sum_i p_i x_i
+$$
+
+Both models have expected total income of 30 credits after three missions. The variable distribution is different.
+
+| Total credits | Probability in variable model |
+|---:|---:|
+| 0 | 12.5% |
+| 20 | 37.5% |
+| 40 | 37.5% |
+| 60 | 12.5% |
+
+```mermaid
+xychart-beta
+    title "Three-mission reward totals"
+    x-axis "Credits" [0,20,40,60]
+    y-axis "Probability (%)" 0 --> 50
+    bar [12.5,37.5,37.5,12.5]
+```
+
+If the next required item costs 30 credits, the reliable system always reaches that threshold. In the variable system, only outcomes of 40 or 60 succeed, totaling 50% of players under the stated model.
+
+### Practice problem
+
+If the required item costs 20 credits instead, what is the variable model's chance of affording it?
+
+> [!EXAMPLE]- Worked answer
+> Only the zero-credit outcome fails. Subtract 12.5% from 100% to get 87.5%.
+
+A reward system with bad luck protection or player-selected missions will need different assumptions. See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|progression gates]] for why the whole distribution matters.

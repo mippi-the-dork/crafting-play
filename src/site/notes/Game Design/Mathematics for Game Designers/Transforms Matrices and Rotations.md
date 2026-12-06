@@ -47,3 +47,36 @@ Attach the same ladder to two copies of the platform at different rotations. If 
 See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|Coordinate Systems and Reference Frames]] and [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|Climbing Mantling and Vaulting]] for the design implications. Dunn and Parberry cover affine transforms in the matrices chapters of *3D Math Primer for Graphics and Game Development*.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Compose two transformations in the right order
+
+Imagine a socket attached to a rotating platform. For the 2D column-vector convention used in this chapter, a rotation followed by a translation can be written as
+
+$$
+\mathbf{p}_{w}=\mathbf{R}\mathbf{p}_{l}+\mathbf{t}
+$$
+
+Here $\mathbf{p}_{l}$ is the local point, $\mathbf{R}$ rotates it and $\mathbf{t}$ is the world translation. A 90-degree counterclockwise rotation has the following matrix.
+
+$$
+\mathbf{R}=
+\begin{pmatrix}
+0 & -1\\
+1 & 0
+\end{pmatrix}
+$$
+
+Let the local point be (3, 2) and the world translation be (8, 1). Rotation produces (-2, 3). Translation produces (6, 4).
+
+To recover a local point from a world point under a pure rotation and translation, subtract the translation and apply the inverse rotation.
+
+$$
+\mathbf{p}_{l}=\mathbf{R}^{-1}(\mathbf{p}_{w}-\mathbf{t})
+$$
+
+For a pure orthonormal rotation matrix, its inverse equals its transpose. That shortcut doesn't apply to arbitrary scaled matrices.
+
+> [!WARNING] Don't mix matrix conventions
+> Some references and engine APIs use row vectors and others use column vectors. Check multiplication order before copying a formula. The same physical transformation may be written differently.
+
+Try transforming the socket to world space and back, then rotate the platform to another angle. Fletcher Dunn and Ian Parberry discuss those conventions in *3D Math Primer for Graphics and Game Development*, chapters 4 through 6. See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for related use cases.

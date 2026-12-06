@@ -59,3 +59,36 @@ If horizontal speed stays at 5 m/s, the theoretical range is 4 meters. Don't bui
 Draw the target envelope in a greybox, then test the available jump from different approach speeds and input times. [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump Design and Trajectories]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] are where the reference model becomes level design guidance.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Predict stopping space before building the level
+
+A character travels at speed $v_0$ along a straight path. Braking applies constant acceleration opposite the motion, with magnitude $b>0$. Under these ideal conditions, the time and distance needed to stop are
+
+$$
+t_{\text{stop}}=\frac{v_0}{b}
+$$
+
+$$
+d_{\text{stop}}=\frac{v_0^2}{2b}
+$$
+
+For speed 6 m/s and braking magnitude 12 m/s², the stop takes 0.5 seconds and travels 1.5 meters.
+
+If the player cannot begin braking until 0.2 seconds after a cue first appears, and speed stays constant during that interval, another 1.2 meters passes before braking begins. The total is 2.7 meters, before adding body clearance or another margin required by the design.
+
+| Starting speed | Braking time | Braking distance |
+|---:|---:|---:|
+| 3 m/s | 0.25 s | 0.375 m |
+| 6 m/s | 0.50 s | 1.5 m |
+| 9 m/s | 0.75 s | 3.375 m |
+
+The important difference is that braking distance increases with speed squared. A modest change to sprint speed might invalidate an existing route.
+
+### Practice problem
+
+Your fictional character travels at 8 m/s and must stop within 2 meters once braking begins. What constant braking magnitude would be required in this ideal model?
+
+> [!EXAMPLE]- Worked answer
+> Rearranging the distance equation gives braking magnitude 64 / 4 = 16 m/s². The character takes 0.5 seconds to stop. Measure the actual controller instead of assuming it'll match this estimate.
+
+Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level integration]] for the production implications.

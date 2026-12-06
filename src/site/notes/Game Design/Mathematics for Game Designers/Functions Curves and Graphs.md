@@ -64,3 +64,29 @@ These samples use unequal distance steps at the ends. The table gives the exact 
 Don't feed a negative distance or an outer radius equal to the inner one into a division and hope the outcome is useful. Decide whether a zero-width falloff should be rejected or interpreted as an instant cutoff. Tie the visible effect to the actual damage rule using [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]]. See [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] for how to enforce these conditions in a tool.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Read a piecewise function
+
+Sometimes the shortest way to write a gameplay rule is to describe its behavior in separate regions. Consider the earlier pulse, with full damage through 2 meters, linear falloff to 6 meters and nothing beyond that.
+
+$$
+D(d)=
+\begin{cases}
+40 & 0\leq d\leq 2\\
+10(6-d) & 2<d<6\\
+0 & d\geq 6
+\end{cases}
+$$
+
+Read each row as a separate condition. For distance $d$ of 3 meters, use the middle row, giving 30 damage. At 6 meters, use the final row. At 2 meters, the full-damage row applies. Negative distance isn't part of this model.
+
+A graph of the function can help you spot an unintended jump between regions. The falloff formula has the same value as the neighboring rules at each boundary.
+
+### Practice problem
+
+Change the outer radius to 10 meters while keeping the inner radius at 2 meters and full damage at 40. What is the damage at 6 meters?
+
+> [!EXAMPLE]- Worked answer
+> The falloff spans 8 meters. A distance of 6 is halfway through that falloff, so damage is 20. The new slope is -5 damage per meter rather than -10.
+
+This change makes the attack deal more damage across much of its old range. If you wanted to expand the radius without changing the slope, you would need another control or a different rule. See [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]].

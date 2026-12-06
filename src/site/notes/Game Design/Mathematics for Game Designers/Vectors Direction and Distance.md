@@ -39,3 +39,37 @@ Never set the NPC's position directly through walls merely because the target is
 See [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI Navigation and Movement]] and [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]]. Test zero distance, blocked motion and the behavior at the arrival tolerance. A target position is not the same as a confirmed arrival.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Split movement into direction and magnitude
+
+A point tells you where something is. A vector can describe how far and in which direction it moves. For two points A and B, the displacement from A to B is
+
+$$
+\mathbf{d}=\mathbf{B}-\mathbf{A}
+$$
+
+For a three-dimensional displacement $\mathbf{d}=(d_x,d_y,d_z)$, its length is
+
+$$
+\|\mathbf{d}\|=\sqrt{d_x^2+d_y^2+d_z^2}
+$$
+
+Dividing a nonzero displacement by its length gives a unit vector, written here as $\hat{\mathbf{d}}$.
+
+$$
+\hat{\mathbf{d}}=\frac{\mathbf{d}}{\|\mathbf{d}\|}
+$$
+
+Now suppose an interaction socket is at (1, 2, 3) and the character is at (4, 2, 7). Displacement from the socket to the character is (3, 0, 4). Its length is 5, so the unit direction is (0.6, 0, 0.8). Reversing the subtraction reverses the direction without changing distance.
+
+> [!WARNING] Normalize only when appropriate
+> A zero vector has no direction. Normalizing a small analog input can also throw away the magnitude that the player was using to walk slowly.
+
+### Practice problem
+
+A robot at (1, 1) needs to travel toward (1, 5) at 3 m/s. What displacement should it attempt in 0.5 seconds if the path is unobstructed?
+
+> [!EXAMPLE]- Worked answer
+> The displacement to the target is (0, 4), giving direction (0, 1). Travel distance is 3 × 0.5 = 1.5 meters, so the requested displacement is (0, 1.5). The new position is (1, 2.5).
+
+See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|controls]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI movement]] for why direction and speed need separate handling. Fletcher Dunn and Ian Parberry's *3D Math Primer for Graphics and Game Development*, chapter 2, covers vector operations in more detail.

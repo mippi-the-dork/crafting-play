@@ -56,3 +56,41 @@ That curve never reaches the target exactly in finite time in the mathematical m
 Try the same fixed target at 30 and 120 updates per second. Then try sudden reversals and collisions separately, since obstacle handling and a moving target change the assumptions. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|Camera Assistance and Player Control]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Compare a fixed transition with a repeated lerp
+
+A camera needs to move from position 0 to 10 meters. A fixed-duration transition lasting one second uses normalized elapsed time and a stored starting point.
+
+$$
+x(t)=a+(b-a)t
+$$
+
+Here $t$ is a fraction from 0 to 1, not an unbounded time in seconds. At the halfway point the linear position is 5 meters.
+
+A different rule moves halfway toward the target every update. After four updates its remaining error is 0.625 meters. Doubling the update rate removes that error much faster in real time, because the fraction is applied more often.
+
+For a fixed target, a half-life $h$ provides a way to express that behavior in seconds.
+
+$$
+e(t)=e_0\,2^{-t/h}
+$$
+
+The remaining error $e(t)$ begins at $e_0$. Suppose the initial error is 10 meters and the half-life is 0.5 seconds.
+
+| Elapsed seconds | Remaining error (m) |
+|---:|---:|
+| 0 | 10 |
+| 0.5 | 5 |
+| 1.0 | 2.5 |
+| 1.5 | 1.25 |
+| 2.0 | 0.625 |
+
+```mermaid
+xychart-beta
+    title "Remaining follow error"
+    x-axis "Seconds" [0,0.5,1,1.5,2]
+    y-axis "Meters" 0 --> 10
+    line [10,5,2.5,1.25,0.625]
+```
+
+The camera doesn't reach its target exactly in finite time under this ideal model. Define a snap tolerance if it must settle. A moving target, restrictions or collisions change the behavior. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assistance]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|collision recovery]].

@@ -65,3 +65,32 @@ The incoming projectile's velocity can point in the opposite direction from the 
 Decide whether to sample facing at the moment of impact or at the beginning of an attack. A shield can look correct in a static test and still feel broken if you sample the wrong frame during a turn. Try both directions of the same attack in [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]] and log the values in [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Use the dot product to measure a component
+
+Alignment is one useful application of the dot product. It can also tell you how much of a vector points along a unit direction.
+
+$$
+\mathbf{a}\cdot\mathbf{b}=a_xb_x+a_yb_y+a_zb_z
+$$
+
+For nonzero vectors, the relationship to their angle $\theta$ is
+
+$$
+\mathbf{a}\cdot\mathbf{b}=\|\mathbf{a}\|\|\mathbf{b}\|\cos\theta
+$$
+
+If a character moves at velocity (3, 4) m/s and faces unit forward (0, 1), the forward component of velocity is 4 m/s. It isn't the character's total speed, which is 5 m/s. The dot result has speed units because only the facing direction was normalized.
+
+This can help animation distinguish forward movement from sideways movement. It can also help a rule decide whether a character is moving toward or away from something.
+
+## Compare a cone boundary without rounding it early
+
+An NPC faces (1, 0) with a 60-degree half-angle. The threshold for two unit vectors is $\cos(60^\circ)=0.5$.
+
+A target at relative position (2, 3) has length $\sqrt{13}$ and a normalized dot result of approximately 0.5547. It falls inside the angular test. A target at (1, 3) has normalized dot approximately 0.3162, outside.
+
+> [!TIP] Test behind, at the boundary and at zero distance
+> Handle nonzero normalization, exact angle boundaries and the numerical tolerance explicitly. Don't replace the actual threshold with a rounded value used in the UI.
+
+See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/Combat Design/Defense and Counterplay\|directional defense]] for why collision, obstruction and eligibility remain separate conditions.

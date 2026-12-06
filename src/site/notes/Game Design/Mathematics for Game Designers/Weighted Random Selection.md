@@ -57,3 +57,34 @@ A designer who adds the sword without reviewing the rest of the table has effect
 To preserve a fixed 10% crystal chance, you could first roll whether crystal is selected and then draw from the remaining eligible items if it isn't. That is a two-stage distribution, not the original single weighted draw. Define what happens if the second stage has no eligible items. See [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]]. A loot table editor should preview effective chances after all eligibility filters, not just display the authored weights.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+## Distinguish a table's weights from the final chance
+
+A loot system first selects a category and then selects an item inside it. The category weights are 3 for materials and 1 for equipment. Inside equipment, a tool has weight 3 and a module has weight 1.
+
+For a single uniform weighted draw within an eligible list,
+
+$$
+P(i)=\frac{w_i}{\sum_j w_j}
+$$
+
+The equipment category has a 25% chance. Given equipment, the module has a 25% chance. The overall probability of drawing the module follows from multiplying those two probabilities.
+
+$$
+P(\text{module})=\frac{1}{4}\times\frac{1}{4}=\frac{1}{16}
+$$
+
+That gives 6.25%, not 25% or 1%. The module's weight is relative to other equipment, not to every item in the game.
+
+| Outcome | Final probability |
+|---|---:|
+| Materials category | 75% |
+| Equipment tool | 18.75% |
+| Equipment module | 6.25% |
+
+If the module becomes ineligible but the equipment category remains eligible, the tool receives the full equipment-category chance under this particular selection rule. If all equipment becomes ineligible, you need to choose whether to remove the entire category, reroll or produce a fallback.
+
+> [!WARNING] Decide where filtering occurs
+> Filtering before category selection isn't always equivalent to filtering after it. Test the actual implementation with unavailable categories and zero eligible weight.
+
+Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]] for the consequences of changing eligibility.
