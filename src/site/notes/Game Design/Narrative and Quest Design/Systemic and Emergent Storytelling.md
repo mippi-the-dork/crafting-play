@@ -61,6 +61,10 @@ Keep a small event history for debugging the prototype. Record whether a change 
 
 A sequence can be surprising without being random. Use [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] to build rules that can produce recognizable consequences.
 
+## Give local events a lasting fact when needed
+
+A player lights a beacon and the harbor scene immediately shows it glowing. Later, when the ferry departs, the crew should be able to recognize the same fact if the game promised that consequence. A transient animation alone won't support a later acknowledgment. Preserve the fact at the appropriate scope and let presentation derive from it. See [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for a small example that combines a shared milestone with state-driven responses.
+
 ## Further reading
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).

@@ -1,0 +1,76 @@
+---
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/consequences-without-branching//","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on recognizing player decisions through state, presentation and authored responses without duplicating whole story paths.
+
+A quest always ends with the same ferry departing. That doesn't mean every player has the same experience. What they accomplished before departure can affect the world, the people they leave behind and how they understand the ending.
+
+Don't confuse the endpoint with the consequence.
+
+## Keep separate records of what changes
+
+| Record | What it represents | Example |
+| --- | --- | --- |
+| Quest milestone | Required progression | Ferry is ready to depart. |
+| Durable fact | Something the player accomplished | Pump was repaired. |
+| World condition | A system or simulation result | Workshop remained dry. |
+| Presentation | How the game communicates those facts | Dry equipment and a worker's acknowledgment. |
+
+An authored scene can read those facts and react locally. You don't need to maintain a separate copy of the entire quest for each combination. But the facts that matter must survive the transition into that scene.
+
+## Worked example: Harbor Relay departure
+
+Use the rules from [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]]. With three starting work tokens, the radio takes one and two remain for optional tasks.
+
+| Optional work completed | Workshop | Shelter | Beacon |
+| --- | --- | --- | --- |
+| None | Flooded | Closed | Unlit |
+| Pump | Dry | Closed | Unlit |
+| Shelter | Flooded | Open | Unlit |
+| Beacon | Flooded | Closed | Lit |
+| Shelter and beacon | Flooded | Open | Lit |
+
+There are five legal ending profiles, including departing with unused tokens. These are world states, not five separately written endings.
+
+In every profile the ferry departs. Keep one authored scene for the departure and use a small number of state-driven responses. The workshop can be dry or flooded. Residents can wait under cover or remain outside it. The beacon can be visible or dark. Each presentation change has a specific condition.
+
+These examples describe consequences of this fictional prototype only. They don't imply that an unlit beacon causes injury or that a closed shelter causes anyone to miss the ferry. Don't introduce additional outcomes without writing their rules.
+
+## Choose the acknowledgment that fits the decision
+
+A player cannot always see the workshop from the ferry. A crew member could mention the condition after returning. The response needs to happen where the player can understand the connection. A delayed consequence isn't a problem if the game preserves the relevant fact until it matters.
+
+A line thanking the player for opening the shelter should not play when the shelter is closed. A line saying the player protected everyone is also too broad if it implies outcomes the system doesn't track.
+
+> [!WARNING] Don't promise consequences you can't preserve
+> A shared ending is fine. Silently discarding a choice the game presented as a lasting commitment is not. If the player was offered an expressive response, a local acknowledgment may be enough. If they were offered a change to the world, preserve that change as long as the promise requires.
+
+## Specify the scene contract
+
+```text
+Required milestone:
+Persistent facts consumed:
+World conditions derived from those facts:
+Shared scene content:
+Conditional response for each fact:
+Priority when several responses apply:
+Save/load and revisit behavior:
+Fallback when a character is absent:
+What the player cannot change:
+```
+
+If responses overlap, establish a selection rule. It could show all three visual results and allow only one spoken acknowledgment based on relevance. Don't let the absence of an extra line incorrectly imply that its underlying effect did not occur.
+
+## Test reconvergence
+
+For the five profiles, verify the same departure milestone is reached. Verify each optional effect independently, including that unrelated work doesn't change it. Save and resume after each completed task if the game supports that flow. Retest the scene if you add another objective that reads the same facts.
+
+The paper exercise checks the intended state model. A real build still needs tests for presentation, saving, timing, and player understanding.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] for persistent state rules, [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and Reactive Narratives]] for larger story structures and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for assessing the player's experience.
+
+## Further reading
+
+- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. *Agency Reconsidered*. DiGRA, 2009.
+- [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]]

@@ -68,6 +68,10 @@ A rule-driven scripting tool can make this manageable. Inkle's *Writing with Ink
 
 See [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|choice promises]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|state combinations]].
 
+## Count states separately from authored scenes
+
+The Harbor Relay exercise in [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] has five legal world profiles under its initial resource limit and one shared departure scene. It doesn't require five independently maintained script copies. It does require testing every legal profile against the shared scene and any response conditions. If an acknowledgment needs different wording for each combination, budget that content explicitly rather than assuming reactivity removes all authoring work.
+
 ## Further reading
 
 - inkle, *Writing with Ink*, sections on choices, conditional text and variables.

@@ -1,0 +1,66 @@
+---
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-expression-and-constraints//","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on allowing players to express intentions through rules, actions and constraints.
+
+Two players complete the same mission. One carefully avoids damage to the town. The other makes the fastest possible rescue. If the game recognizes both approaches, the mission can support different ways of playing without needing two entirely different stories.
+
+Player expression is the opportunity to communicate or act on a preference, style, identity or intention through play. Agency is related, but the two aren't identical. A character's outfit can express a preference without changing the combat rules. An effective emergency repair can change the world without saying much about the player's identity.
+
+## Decide what can be expressed
+
+| Form | Design decision | Example |
+| --- | --- | --- |
+| Appearance | Which elements can the player combine? | Build a recognizable outfit. |
+| Approach | Which methods work in a situation? | Sneak, distract or confront. |
+| Priorities | What can the player preserve or give up? | Spend resources protecting people or property. |
+| Relationships | Which responses can the player choose? | Reassure, challenge or disagree. |
+| Artifact | What can the player make? | Construct a shelter from a limited set of parts. |
+
+These are practical categories for design discussion, not a psychological classification. A game can mix them. Don't infer a person's real values from a fictional decision.
+
+Adam Jerrett, Peter Howell and Neil Dansey's 2020 paper on values-driven design consolidates design principles from related research. It asks designers to consider how mechanics, context and choices communicate values. It's a proposed set of design considerations, not a study establishing how a particular choice changes a player's beliefs.
+
+## Design the constraint around the intended expression
+
+Imagine a building game in which every object is free. A player can create any layout within the available space. Add a budget and the task changes. The player now has to decide what matters enough to spend resources on.
+
+Neither design is inherently more expressive. The budget may help make priorities visible, but it may also prevent someone from making the building they want. Decide what kind of expression the feature is meant to support.
+
+> [!TIP] Don't balance everything into the same result
+> If two approaches serve different player goals, they don't need identical rewards. Check that each is viable for its intended purpose and that the game communicates the trade-off.
+
+## Practice example: Harbor Relay
+
+A storm is approaching a fictional harbor. The player has three work tokens before the ferry leaves. Restoring the radio uses one token and is required before the ferry can depart. Once the radio is restored, the player can spend the two remaining tokens on optional work.
+
+| Task | Work cost | Effect when completed |
+| --- | ---: | --- |
+| Restore radio | 1 | Ferry departure becomes available. |
+| Repair pump | 2 | The workshop remains dry during the storm. |
+| Open shelter | 1 | Waiting residents have a covered place to stay. |
+| Light beacon | 1 | The incoming crew has a visible guide to the harbor. |
+
+All effects are deterministic in this paper prototype. Each task can be completed once. Optional tasks are unavailable until the radio is restored. Departure ends the exercise and prevents further work. Work is committed immediately and cannot be undone. If a task costs more than the remaining tokens, reject it without changing state. After radio restoration, the player can depart at any time, even with unused tokens. There is no extra score for unused tokens.
+
+Ask what the player wants to accomplish before evaluating which work is best. Repairing the pump protects equipment. Opening the shelter and lighting the beacon supports people and incoming traffic. Neither choice makes the ferry arrive sooner. Everyone sees the same departure scene.
+
+This exercise deliberately avoids a combined morality or efficiency score. A real game might need an economic value for preserving the workshop. If so, specify it as another consequence instead of treating it as neutral.
+
+See [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for recognizing the resulting state and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for evaluating whether the choice achieves its intended purpose.
+
+## Exercise: change one constraint
+
+Change the initial supply to four work tokens. After repairing the radio, the player can now repair the pump and one other task, or open the shelter and light the beacon with a token left over. They still can't do everything.
+
+Then try five tokens. All tasks are affordable. Observe whether the original decision about priorities still exists. If the goal is meaningful scarcity, five may remove it. If the goal is completing a harbor of the player's own design, the extra freedom may be useful.
+
+> [!EXAMPLE]- Worked answer
+> The optional tasks cost four tokens together. With the mandatory radio cost of one, all tasks require five tokens. With three starting tokens, no player can repair the pump and complete either one-token optional task. Increasing the starting amount to four allows those combinations, but not all three optional tasks together. The arithmetic establishes feasibility, not whether a person prefers any of the choices.
+
+## Further reading
+
+- Jerrett, Adam, Peter Howell and Neil Dansey. *Creating Meaningful Games through Values-Driven Design Principles*. DiGRA, 2020, Consolidated Design Principles.
+- [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]]
+- [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]

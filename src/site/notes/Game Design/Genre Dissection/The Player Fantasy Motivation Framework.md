@@ -373,6 +373,12 @@ A player might love the idea of being a field specialist and still dislike spend
 
 Gordon Calleja's *Emotional involvement in digital games* (2011) distinguishes involvement during play from longer-term involvement, including thinking about the game while away from it. In Marsh Warden, a player might plan an expedition between sessions but struggle to read creature behavior once they return. The two problems call for different tests. The distinction doesn't let us infer involvement from session length alone.
 
+## Identify the choices that express the role
+
+A role can be expressed through decisions about what to preserve, not just what abilities a character has. In a harbor maintenance fantasy, helping residents and maintaining infrastructure might both matter. Design situations that allow those priorities to shape action. If the game only rewards one of them, be clear about the fantasy it actually supports.
+
+See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] for the Harbor Relay example and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for testing whether players could act on their own intentions.
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).

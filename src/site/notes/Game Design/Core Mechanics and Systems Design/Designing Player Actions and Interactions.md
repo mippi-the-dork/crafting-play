@@ -124,6 +124,10 @@ If a player understands the correct placement but can't execute it with the cont
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]]. Use [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|the systems design practice exercise]] for shared state rules and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for action feedback.
 
+## Give the role useful ways to express its priorities
+
+A maintenance role may need a way to release a commitment as well as make one. If every input spends a work token irreversibly, choosing to wait or inspect might be meaningful actions too. Don't add a cancel interaction that promises recovery after commitment if the rule forbids it. See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] for a small fixed-budget example and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for testing whether players understand their available influence.
+
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008).

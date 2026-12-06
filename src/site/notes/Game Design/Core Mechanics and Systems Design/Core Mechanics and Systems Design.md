@@ -82,3 +82,7 @@ A player may be able to perform an action and still struggle with the decision t
 ## Study how players learn your rules
 
 The player doesn't see the mechanic specification. They form an explanation from what the game lets them do and what happens afterward. Read [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] to design demonstrations and test a rule in a new situation. Use [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] to make the results of unsuccessful attempts useful, then use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] to evaluate the lesson.
+
+## Design room for player expression
+
+When two players complete the same objective in different ways, investigate what those approaches let them express. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] includes a small allocation exercise that separates a shared objective from personal priorities. [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] shows how to compare the player's intent with the actual result.

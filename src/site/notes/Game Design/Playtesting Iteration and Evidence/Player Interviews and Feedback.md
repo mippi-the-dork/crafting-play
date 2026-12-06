@@ -65,6 +65,10 @@ Sometimes a tester values something the team didn't intend. That is useful evide
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Support more than one fantasy without losing the game\|supporting more than one fantasy]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Separate intent from successful execution\|the observation example]].
 
+## Ask what the player wanted to do
+
+When a player says a decision didn't matter, ask what they expected to influence and what changed. Avoid telling them which ending was intended to be better. Their account might reveal a missing action or an effect that was present but not communicated. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|the agency review]] to pair that account with a check of the actual state.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

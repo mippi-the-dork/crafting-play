@@ -102,6 +102,12 @@ If players understand the choice and voluntarily accept the limitation, the cons
 
 Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] when a feature establishes promises about choices and consequences, and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] when evaluating agency through research. A player isn't required to feel immersion, attachment or satisfaction simply because the game provided a decision.
 
+## Investigate the intention, not just the option count
+
+If the player wants to protect the residents and every supported action concerns a machine, adding a fifth machine may not give them the influence they were looking for. Identify which intentions belong within the role. Give those intentions useful actions and effects, and communicate constraints that the role cannot change.
+
+[[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] separates the available action, actual system response and the player's interpretation. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] addresses expression through resource limits and alternate approaches.
+
 ## Further reading
 
 - Murray, Janet H. *Hamlet on the Holodeck: The Future of Narrative in Cyberspace*. 1997.

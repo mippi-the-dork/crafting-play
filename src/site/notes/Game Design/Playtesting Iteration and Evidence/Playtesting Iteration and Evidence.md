@@ -64,6 +64,10 @@ Use the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Ex
 
 If a new mechanic requires players to understand a relationship, measure that separately from successful execution. [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] provides a small paper test with a facilitator's answer key, a transfer task and a record for predictions, actions and hints. Use it when a completion metric wouldn't distinguish someone following directions from someone planning independently.
 
+## Investigate the player's influence
+
+If a player describes a choice as meaningless, don't add another choice until you understand why. [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] connects the intended action, system response and player interpretation. It includes a small comparison that changes the visibility of consequences without changing the rules.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).

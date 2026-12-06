@@ -50,3 +50,7 @@ Give the room a small contract. It needs a completed challenge, a safe observati
 An authored moment can itself contain systemic gameplay. The player may choose when to activate the beacon, where to stand and which route to take afterward. Don't confuse deliberate placement with a cutscene.
 
 Inspect the scene from each supported arrival direction after generating the surroundings. If the generator can't place a valid reveal, reject that placement rather than quietly sacrificing the moment. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
+
+## Keep authored meaning when prior events vary
+
+An authored line saying the workshop was saved should depend on whether it was actually saved. If a procedural approach can make the pump unavailable, the subsequent scene must support that state or the generator must prevent it when the pump is required. Keep the story's fixed milestone separate from the facts that can vary. The [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay scene contract]] offers a compact way to document those responsibilities.

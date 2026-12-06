@@ -59,6 +59,10 @@ Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine the relat
 
 A long-term consequence can remain uncertain. Don't confuse that uncertainty with hiding the fact that the action consumes a unique resource. Use [[Game Design/Narrative and Quest Design/Objective Design and Communication\|objective communication]] to explain the commitment and [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|reactivity]] to recognize the consequences without unnecessarily duplicating scenes.
 
+## Separate influence over events from influence over the ending
+
+A scene can have a fixed ending while allowing the player to decide what to preserve along the way. Name the scope of the promise. If the choice concerns the workshop, the ending needn't change as long as the workshop does. [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay departure]] provides a small state model and a reconciliation test. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] to see whether players connect the effect to their action.
+
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).

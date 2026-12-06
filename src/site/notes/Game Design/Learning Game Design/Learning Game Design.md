@@ -76,3 +76,7 @@ Change one condition at a time and predict what should happen. For more examples
 ## Practice teaching a mechanic
 
 Try [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Relay Workshop]] with someone who hasn't seen the answer key. The exercise is small enough to run with paper and tokens. Change the feedback for a rejected attempt, then test whether a new player can apply the rule to a different combination. The goal is to practice designing and observing a lesson, not to produce a finished puzzle game.
+
+## Practice designing a meaningful choice
+
+Try the paper exercise in [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], then change the work budget and compare the legal ending states in [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]]. Ask a new player to explain what they were trying to accomplish. The goal is to learn what makes a choice relevant to the player rather than simply adding more buttons.

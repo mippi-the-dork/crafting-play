@@ -78,6 +78,10 @@ A feature can add difficulty without adding a relevant decision. A random obstac
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#The same action can serve two different fantasies\|player fantasy and motivation]] and [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|randomness and fairness]].
 
+## Compare choices against the player's objective
+
+An option can be inferior for speed but valuable for protecting another resource. In [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], repairing a pump and opening a shelter serve different purposes. Neither is a universal best answer. If the mission later rewards only speed, the reward structure may contradict the reasons the optional work was introduced. Review the intended player goals before making every alternative compete on one number.
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).

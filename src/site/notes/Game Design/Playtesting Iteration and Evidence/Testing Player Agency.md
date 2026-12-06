@@ -1,0 +1,81 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-agency//","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on testing whether a game supports the player's intentions and makes the effects of their decisions understandable.
+
+A playtester says the game didn't let them make the decision they wanted. A designer points at the four available choices. Both can be right. None of those choices may have pursued the player's actual goal.
+
+Agency is not something we can calculate by counting buttons. First determine what the player was trying to do, then examine whether an available action could accomplish it and whether the response matched the game's promise.
+
+## Separate the three questions
+
+| Question | Possible evidence |
+| --- | --- |
+| Could the player act on their intent? | They recognized an available option that served the goal they describe. |
+| Did the system resolve the action correctly? | The actual state changed according to the specified rules. |
+| Did the player recognize their influence? | They could identify the result and relate it to their decision. |
+
+These questions distinguish technical correctness from the experience. A broken state transition can invalidate a meaningful choice. A technically correct response can remain invisible to a player.
+
+Jonathan Frome's 2007 model of emotions in games distinguishes responses to what a player observes from responses arising through their own activity. It gives us a way to ask whether the player is reacting to a story event, their own performance or another aspect of play. It is a descriptive model, not a tool that measures agency from a player's emotional report.
+
+## Exercise: Harbor Relay
+
+Use the rules from [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]]. The player must restore the radio, then has two work tokens left. They can repair the pump, open the shelter, light the beacon or depart. The ferry departs in all legal ending profiles.
+
+Compare two versions after the optional work is committed.
+
+| Version | Consequence | Presentation |
+| --- | --- | --- |
+| A | The same legal ending profiles apply. | A generic departure scene, with no readable optional effects before the test ends. |
+| B | The same legal ending profiles apply. | The departure scene lets the player see or learn the effects of their choices. |
+
+The comparison holds the underlying rules fixed and changes the available evidence. It doesn't compare a game with meaningful consequences against a game with no consequences. That's a different question.
+
+Ask players what they hoped to accomplish before they commit, when doing so won't spoil the experience you're studying. After departure, ask what changed and why. Don't explain the optional effects until you've recorded their account.
+
+| Example observation | Candidate investigation |
+| --- | --- |
+| Wanted to protect residents but chose the pump. | Check whether the options communicated their effects. |
+| Chose the shelter and saw it open, but couldn't tell who it was for. | Check the context for the effect. |
+| Wanted to do all three optional tasks. | Check whether the resource limit was understood and whether it serves the intended experience. |
+| Chose the beacon and recognized its effect. | The scene communicated that result. Investigate whether it mattered to the player separately. |
+
+These are hypothetical observations, not target answers. A person who doesn't care about the shelter isn't necessarily confused. They may be expressing a different priority.
+
+## Ask without supplying the answer
+
+- What were you trying to accomplish?
+- Were there things you wanted to try that the game didn't allow?
+- What did you expect would happen?
+- What changed when you acted?
+- Which part, if any, felt like your decision?
+
+Avoid questions that suggest the desired response, such as asking whether the player felt guilty for not repairing the pump. Use an observation record alongside their answers. A player might describe a consequence that the simulation never produced, or overlook one that did occur.
+
+See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] for choosing a method appropriate to the game.
+
+## Copy-ready agency review
+
+```text
+Situation and intended experience:
+Player's stated goal:
+Supported action:
+Available information:
+Commitment and trade-off:
+Expected consequence:
+Actual system change:
+What the player noticed:
+What they attributed to their decision:
+Alternative explanation:
+Next design change and test:
+```
+
+If the game already supports the desired action but the player couldn't discover it, investigate readability. If it doesn't support the action, decide whether adding it serves the design. Not every requested action needs to exist. A limited role can be intentional and meaningful when its limits are understood.
+
+## Further reading
+
+- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]
+- [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]]

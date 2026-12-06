@@ -71,6 +71,10 @@ Separating the two approaches helps avoid building a generic system for an inter
 
 Create three paper objects that share one rule. Make a fourth object that interacts with two of them. Write down five outcomes the rules allow and try to achieve an objective in two different ways without adding another rule. Mark the outcomes that should be supported, those that are harmless and those that can break the game.
 
+## Preserve the independent effects of combined actions
+
+If one system recognizes a repaired pump and another recognizes an open shelter, their responses can coexist without specifying a separate quest for the combination. Write each effect against its authoritative fact. Check whether their interactions create unintended costs or override each other. See [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for a five-profile paper model where the effects are independent. Real simulations may need tests for effects that interact rather than simply coexist.
+
 ## Further reading
 
 - Jesper Juul, *The Open and the Closed: Games of Emergence and Games of Progression* (2002), Computer Games and Digital Cultures conference proceedings.

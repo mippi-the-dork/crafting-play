@@ -53,6 +53,10 @@ This isn't a requirement to design every story around choices and multiple endin
 
 Learn the production side as well. A change to the story can introduce new animation, voice, localization or level dependencies. [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|Narrative implementation]] helps identify those costs before the team commits to content.
 
+## Keep the meaning of a choice when story paths meet
+
+Use [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] when a quest has one required endpoint but decisions change the journey or world state. The Harbor Relay example separates durable facts, the shared scene and acknowledgment. It pairs with [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for evaluating whether the player understood their contribution.
+
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).

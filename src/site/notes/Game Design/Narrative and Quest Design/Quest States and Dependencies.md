@@ -106,6 +106,10 @@ These text strings are examples. Narrative and UX can refine their wording while
 
 Check whether directing players to Workshop serves the intended navigation experience. If this is an exploration challenge, the UI may instead communicate the missing charge and leave the route decision open. Design and narrative decide how much information the player should have. Engineering connects the state to the objective system. See [[Game Design/Narrative and Quest Design/Narrative Implementation and Production#Give narrative authors a stable condition\|the authoring example]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]].
 
+## Test optional commitments before a mandatory exit
+
+A quest can allow the player to depart before completing optional work. Specify what departure locks and what completed work persists. In [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay]], the radio must be restored before departure. Optional tasks consume a limited budget and are performed once. Test attempting departure too early, spending more than remains, repeating a completed action and departing with unused work tokens. Each has a defined result separate from the scene presentation.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

@@ -60,3 +60,7 @@ A choice of build should communicate what changes about play, not only statistic
 In a cooperative version, give both specialists a way to contribute when their partner is absent. Don't create a mandatory pairing unless coordinating those two roles is a deliberate requirement.
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles#Let each specialist make a meaningful contribution\|team roles]].
+
+## Check expression independently of optimization
+
+If a medic build is always graded by damage output, players who want to protect teammates may have little scope to express that intention. Evaluate contribution against the role's purpose, while checking that the build doesn't invalidate other roles. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] separates distinct player priorities from a single universal score. Aesthetic choices, mechanical specialization and role preference may overlap, but aren't interchangeable.

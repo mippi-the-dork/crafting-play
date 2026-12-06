@@ -49,3 +49,7 @@ In a second version, B identifies which brace is under strain and A adjusts tens
 Interdependence can be optional, too. A solo repair might take a different route through the puzzle, while a team can coordinate to open a shortcut. Choose whether the intended challenge is access, efficiency or a different set of decisions. See [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative Game Mechanics]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]].
 
 Watch each participant separately. If only one can explain what happened, the other may have been following orders rather than making useful decisions.
+
+## Recognize distinct contributions to a shared result
+
+Two players may both help the ferry depart while pursuing different useful tasks. If the shared result is recorded but neither person's contribution is visible, they may not understand how they helped. A team result doesn't require individual ranking. Show the actions and effects that matter to the role. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] to investigate whether players understand their own and others' influence. The Harbor Relay example is single-player, so a shared version would need explicit rules for simultaneous spending and ownership.

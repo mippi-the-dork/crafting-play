@@ -89,6 +89,12 @@ Record the action, the expected result from the player's perspective, the actual
 
 The goal isn't to implement every idea that comes up in a playtest. Figure out which missing interactions indicate a misleading rule, which new possibilities are worth supporting and which limits simply need to be clearer.
 
+## Acknowledge a result without grading a preference
+
+A player makes a shelter with a particular arrangement of parts. A success score based only on floor area may discourage choices made for shade, appearance or personal meaning. If expression is the goal, provide feedback about the consequences of the construction without grading every result against one hidden preference.
+
+In [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], different allocations communicate different priorities. The world can respond to those allocations without labeling one player morally better. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for finding out what the result meant to the player.
+
 ## Further reading
 
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.

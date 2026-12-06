@@ -52,6 +52,10 @@ The approach isn't a requirement to use one generation technique, nor does it pr
 
 See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]], [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls\|Parameterization and Designer-Facing Controls]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]].
 
+## Specify freedom within the authored premise
+
+A designer can require a ferry to depart at the end of a sequence while leaving the work leading to departure open to the player. Write the fixed milestone, the variable decisions and the effects that must remain intact. Procedural placement or variation should not remove access to a promised option. Use [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for a small shared-milestone example and check generated versions against the same conditions.
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
