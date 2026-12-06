@@ -42,6 +42,14 @@ Use an unfamiliar second layout to check transfer. If the player remembers a rou
 
 The finite variants in [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] let you inspect this difference without writing a new game system. See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] for protecting specific teaching moments.
 
+## Teach the difference between two plausible explanations
+
+When designing a demonstration, write the intended rule and one believable wrong rule. Make sure the lesson eventually presents a case where those rules predict different outcomes.
+
+In [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop]], powering one and two-unit machines is consistent with either a two-machine limit or a four-unit load limit. An attempted two plus three-unit combination distinguishes them. A different workshop checks whether the player has learned the capacity relationship rather than a button sequence.
+
+Don't introduce an unrelated timer or change the controls during that test. You need to be able to tell whether the player learned the rule or simply learned to avoid a particular object.
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).

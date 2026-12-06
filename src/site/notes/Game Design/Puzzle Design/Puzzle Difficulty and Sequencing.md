@@ -50,6 +50,12 @@ Try ordering the variants by the evidence available from the starting position. 
 
 See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
 
+## Check learning prerequisites on every route
+
+If two branches teach different mechanics, a later puzzle that combines them must account for players who only visited one branch. Mark each idea as required, optional or available in the later puzzle itself. Don't assume the player learned it just because a room exists.
+
+For example, a mandatory door needs knowledge of a shared power limit and a way to read an inactive machine. A branch that only teaches the second idea isn't enough on its own. Provide the first idea on the required route or make the final room itself teach it. Test arrival from each branch with first-time players. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]].
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).

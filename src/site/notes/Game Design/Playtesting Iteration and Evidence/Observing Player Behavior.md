@@ -91,6 +91,12 @@ In a fictional crossing session, the player puts a lure behind a screen, the gra
 
 Use a participant code rather than collecting unnecessary identifying data. Retain the conditions that matter to the design question. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Run a session\|the session exercise]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] when the observations are ready for review.
 
+## Record a prediction without leading the player
+
+If you're investigating a mistaken explanation, ask what the player thinks will happen before they commit. Don't ask whether they remembered the shared power limit, because that supplies the rule you're trying to investigate.
+
+For a task where stopping to ask would change its pacing, let the player act and ask them to reconstruct the decision afterward. Record the limitation of that method. Compare the account with what you saw and what happened in the game. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|the learning record]] for a short prediction-based exercise.
+
 ## Further reading
 
 - Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).

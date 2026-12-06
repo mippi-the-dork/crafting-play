@@ -1,0 +1,83 @@
+---
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-understanding/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** Working chapter on observing what players have learned rather than assuming that completion establishes understanding.
+
+A player finishes a tutorial without making a mistake. Was it because they understood the rules, because they followed the prompts, or because the tutorial prevented every other action?
+
+If the design depends on players learning a rule, test that rule in a situation where remembering the last answer doesn't solve the problem.
+
+## Decide what counts as evidence
+
+| Evidence | What it can tell us |
+| --- | --- |
+| Completion with prompts | The player could follow the instructions in that situation. |
+| Correct prediction before acting | They may understand the relationship or have guessed correctly. |
+| Unprompted action in a different layout | They may be applying learned knowledge to a changed situation. |
+| Explanation or demonstration of the rule | Helps identify which information and assumptions guided their decision. |
+| Application after a delay | Can help investigate whether knowledge persists under the tested conditions. |
+
+These observations are not scores on a universal knowledge scale. Look for agreement across them. A player might understand a rule without being able to describe it in your preferred vocabulary. Let them demonstrate it, point at the relevant information or show how their plan works.
+
+## Exercise: Relay Workshop transfer test
+
+Read the rules in [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop]] first if you're facilitating the exercise. Keep the answer key out of the participant's view. A learner can use the tables independently to practice making predictions, but won't be a useful first-time playtest participant afterward.
+
+Record what the player has been shown. Use the same control and feedback rules throughout. Reset the board to the listed state for each case.
+
+| Case | Active machines (load) | Attempt | Prediction before action |
+| --- | ---: | --- | --- |
+| 1 | One (1) | Add the two-unit machine | |
+| 2 | Two (2) | Add the three-unit machine | |
+| 3 | Three (3) | Add the one-unit machine | |
+| 4 | One and three (4) | Add a machine not already on | |
+| 5 | None (0) | In workshop two, activate both two-unit machines | |
+| 6 | None (0) | In workshop two, activate the four-unit machine, then either other machine | |
+
+Cases 1-4 use the original workshop (loads 1, 2 and 3). Case 4 can start with the one-unit and three-unit machines on, leaving the two-unit machine off. Cases 5-6 change the load values, not the capacity. Record predictions for each action before resolving it.
+
+> [!EXAMPLE]- Answer key for the facilitator
+> | Case | Result | Ending load |
+> | --- | --- | ---: |
+> | 1 | Accept | 3 |
+> | 2 | Reject | 2 |
+> | 3 | Accept | 4 |
+> | 4 | Reject | 4 |
+> | 5 | Accept both | 4 |
+> | 6 | Accept four, reject two | 4 |
+>
+> The rule is a maximum combined load of four, including an exact match. A rejected action doesn't change any previously active machine. In every case, switching an active machine off is allowed.
+
+Don't show all the cases as a continuous test if practice effects will compromise your question. For example, if you need to know what players infer from the first two demonstrations, collect their initial prediction before showing the rejection. Then collect later predictions after they have had a chance to learn.
+
+The transfer cases are deliberately close to the lesson. A delayed or more structurally different task would test different claims. If there is only one gate to open in an actual game, consider how much evidence you really need before adding a formal test.
+
+## Compare two teaching versions
+
+A design question: Does readable feedback after the rejection help first-time players predict the next valid combination?
+
+Build versions A and B from the [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|failure feedback example]]. Assign different new players to the versions, with similar starting knowledge or a way to account for that difference. Give each the same initial demonstrations and opportunity to attempt the rejected combination. Record the prediction before displaying its result.
+
+On a later case with different machine loads, compare correct unprompted predictions and the reasons players give. Record hints, incomplete attempts and access barriers separately. Don't interpret every wrong answer as a misconception. A player may misread a label or misunderstand the question.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] for choosing how to assign participants. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] covers the difference between observation and interpretation.
+
+## Copy-ready first-time learning record
+
+```text
+Rule being tested:
+Knowledge assumed at entry:
+What was demonstrated:
+Prediction before acting:
+Action taken:
+Observed result:
+Next prediction:
+Help or hint given:
+New situation:
+Evidence of understanding:
+Other possible explanations:
+Next test:
+```
+
+A single player can reveal a design problem worth investigating. They don't establish the proportion of your audience who will have that problem. Judge the strength of the evidence against the decision you're trying to make.

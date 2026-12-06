@@ -86,6 +86,12 @@ Start with one event, not one preferred explanation. Add a row for any plausible
 
 A problem can have more than one cause. A clear cue might improve comprehension without improving a poor risk/reward choice. When you change either, record a functional check and an experience check. Carry the finding into [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check]] or use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] to clarify the intended rule.
 
+## Check which explanation the player is using
+
+A player repeatedly operates an inactive console. They might think it controls the wrong machine, believe it needs a longer hold, or expect a delayed result. Each explanation suggests a different fix.
+
+Use a small situation in which two plausible explanations would predict different results. Observe what the player expects before making the change. If they know exactly what should happen but the input isn't accepted, inspect the system before changing the lesson. The [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop example]] introduces this kind of test.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

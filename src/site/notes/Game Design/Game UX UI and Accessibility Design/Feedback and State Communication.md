@@ -97,3 +97,9 @@ Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise
 The HUD is not a second authority for these states. It should not display success because its own progress animation reached the end. Confirm the state from the gameplay result. Audio can support recognition without being the only way a player learns the result.
 
 If a tester interprets the cue incorrectly, ask what they thought happened before prescribing a treatment. The problem may be the sequence, the priority of competing cues or the player's understanding of the rule. See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations#Keep the gameplay meaning available without sound\|the accessibility example]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis card]].
+
+## Show the evidence behind a rejected action
+
+For a shared-load generator, distinguish which machine is currently active, how much capacity remains and how much the attempted machine requires. A generic rejection means the action didn't happen. It doesn't help the player distinguish an overloaded generator from a broken switch.
+
+If the design depends on discovering the exact reason, preserve the evidence through the attempt, and provide a safe way to repeat it. The [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|rejection feedback comparison]] separates whether useful information is available from the cost of trying again.

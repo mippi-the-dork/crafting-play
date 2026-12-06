@@ -51,6 +51,12 @@ A solver can find a legal next step, but a useful hint may instead identify the 
 
 See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]].
 
+## Give the smallest hint that repairs the missing knowledge
+
+A player might need to know where to look, which relationship matters or how to carry out a step. Those are different hints. In Relay Workshop, a first hint could point out the load labels. A stronger one could ask what the active loads add up to. Only the last hint needs to identify a valid combination.
+
+After a hint, offer another situation that uses the same rule without the hint. Don't count completing the suggested move as independent understanding. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]].
+
 ## Further reading
 
 - Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).

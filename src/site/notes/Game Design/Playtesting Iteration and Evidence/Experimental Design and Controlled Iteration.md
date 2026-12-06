@@ -54,6 +54,12 @@ Imagine a playtest comparing two gate locations. Six participants try version A 
 
 If B improves discovery but slows traversal, report both outcomes. A small group can help find problems and generate hypotheses, but it doesn't establish a universal effect size. Document assignment, missing observations, device configuration and changes made during testing. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].
 
+## Account for knowledge that carries between builds
+
+Teaching version A can change the starting knowledge of a player who later sees version B. Counterbalancing the order can help when order effects are manageable, but it won't restore a first-time player to their original knowledge. For an unprompted first-use comparison, consider separate groups of new players. If you reuse participants, choose a different question and record which rules they're now familiar with.
+
+The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Relay Workshop transfer test]] provides matched examples for investigating the same rule in a changed context. Matching the rule alone doesn't guarantee equal difficulty. Check layout, cues and the number of plausible actions as well.
+
 ## Further reading
 
 - NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), experimental design chapters.

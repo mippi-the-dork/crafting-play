@@ -54,3 +54,9 @@ Specify what reset means before letting other systems use the battery. The simpl
 Test recovery from the initial configuration, a partially completed puzzle, a missing battery and a completed puzzle. Decide what should happen to permanent completion and earned rewards rather than automatically resetting those too.
 
 A generated variant should not rely on hidden recovery to compensate for an invalid layout. Validate the normal solution path separately from reset behavior. See [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]].
+
+## Preserve what makes a failed attempt informative
+
+Undo and reset can be generous without revealing the solution. If a player makes an illegal move, keep the preceding valid state where the design permits it. Show which part of the move was rejected. This is different from automatically repairing a bad move and quietly producing a successful result.
+
+The [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Relay Workshop rejection example]] compares a generic error cue with feedback showing the cause, then separately changes the recovery cost. Choose which question is important to the puzzle before changing both at once.

@@ -54,6 +54,10 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 Prototype a complete task with [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] and then test it with players using realistic inputs and display conditions.
 
+## Treat learning as part of using the game
+
+Players learn rules from affordances, prompts and responses, even when you haven't made a tutorial. [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] helps identify the explanation a feature may teach by accident. [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] separates recognizing the interaction from knowing what it does. Both matter when deciding whether to add instructions or change the interaction itself.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design* (2017).

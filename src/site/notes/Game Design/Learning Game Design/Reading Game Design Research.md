@@ -64,3 +64,9 @@ Three papers can use the word challenge while providing different kinds of evide
 | Mekler and colleagues, *Designing for Emotional Complexity in Games* (2016) | Proposed a workshop on mixed emotional experiences. | Ask about competing and simultaneous reactions. |
 
 None of these methods measures how a change to your own prototype affects your players. Follow the [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow review]] or [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Last Ferry exercise]] to see how the ideas become original Crafting Play tests rather than claims that a study proved the example.
+
+## Check which kind of learning a study assessed
+
+A theoretical framework can help us identify an expectation. A study comparing two designed activities can help us investigate how particular design changes affect observed learning-related behavior. Neither guarantees that a player learned the rule in your game.
+
+Howell, Stevens and Eyles (2014) propose a model of disruption and knowledge construction. Gauthier and Jenkinson (2018) analyze recordings from a randomized comparison of a serious game and simulation. Khaled (2018) proposes a design approach for reflective experiences. These are three different kinds of research contributions. For examples of using them in design practice, see [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].

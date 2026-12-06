@@ -50,6 +50,14 @@ Test whether the game appropriately handles skipped tutorials, returning players
 
 Use a mechanic from your prototype. Build a first room where the mechanic can be observed and attempted with little consequence. Build a second where it's useful in a different arrangement, and a third where it interacts with another rule. Observe a new player without speaking. At each room, record what they tried before they succeeded. If they cannot apply the rule in the third room, investigate which earlier evidence they missed.
 
+## Protect the learning opportunity on alternate routes
+
+A lesson is only useful to a player who encounters the relevant evidence. If a scanner tutorial can be bypassed by using a side passage, a later mandatory scanner shouldn't depend on having observed that first room.
+
+Draw the possible entrances to the later encounter. For each entrance, ask which rule the player has been able to observe, whether there's an opportunity to try it safely and whether a mistake gives them information. Add a short self-contained opportunity to learn the missing rule rather than requiring a return to a skipped room.
+
+See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] for distinguishing a learned prediction from a remembered route.
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).

@@ -43,3 +43,13 @@ In a second layout, put the affected gate elsewhere. Observe whether players ope
 Avoid adding an unrelated state change during the demonstration. If a timer opens a third gate at the same moment, players may associate that gate with the switch too.
 
 See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
+
+## Give observation and prediction a place in the loop
+
+Emmanuel Guardiola's 2016 gameplay activity model distinguishes actions with direct game representation from perceptual and cognitive activities that may not appear as an input. Searching and making a plan can be part of gameplay even when no button is pressed.
+
+When reviewing a puzzle trace, record how long the player had a view of the relevant information and what they did next. A pause might be reasoning, confusion or distraction. You can't identify which from the pause alone.
+
+Use the prediction cases in [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] to investigate an explanation without assuming that every moment spent outside an input is wasted.
+
+Reference: Guardiola, Emmanuel. *The Gameplay Loop: a Player Activity Model for Game Design and Analysis*. ACE, 2016, Methodology for a Gameplay Loop.

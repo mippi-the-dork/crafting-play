@@ -52,6 +52,12 @@ Suppose a player changes a display setting and can no longer see the interface. 
 
 In a networked inventory flow, Undo needs a defined transaction. It may not be possible to reverse a trade after another player has spent the item. Don't advertise an undo that can't be honored. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]].
 
+## Don't confuse a safeguard with the lesson
+
+Automatically correcting a bad machine combination can be useful in a tool whose purpose is to keep a workshop running. In a game where the task is to understand the load relationship, that same correction can hide the consequence of the player's prediction.
+
+Try a reversible rejection that keeps valid settings and explains the constraint instead. Keep the safeguard if the original action could cause serious unintended loss. Learning the rule isn't a reason to remove essential access or recovery options. See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).

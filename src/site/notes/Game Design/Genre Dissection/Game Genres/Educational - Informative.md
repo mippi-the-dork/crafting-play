@@ -201,3 +201,11 @@ Make sponsorship and the advertising purpose clear, particularly for young audie
 **Pepsiman (1999)**: A recognizable brand character is placed within obstacle-dodging and running stages.
 
 **I Love You, Colonel Sanders! A Finger Lickin' Good Dating Simulator (2019)**: A promotional visual novel adopts dating-sim conventions and comedic storytelling.
+
+## Test conceptual change separately from game progress
+
+Gauthier and Jenkinson compared a molecular biology serious game with a similar interactive simulation in a randomized trial. Their 2018 analysis found different patterns of exploration and productive negative experiences. Their result is specific to the activity and controlled study conditions. It doesn't establish that every game mechanic improves learning.
+
+For an educational game, test the intended subject knowledge independently of the score. If the lesson is a capacity constraint, give learners an unfamiliar allocation problem where the correct reasoning is needed, not another picture of the same room. A subject expert can help judge whether the new task measures the desired knowledge. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
+
+Reference: Gauthier, Andrea and Jodie Jenkinson. *Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*. Computers & Education, 127, 2018.

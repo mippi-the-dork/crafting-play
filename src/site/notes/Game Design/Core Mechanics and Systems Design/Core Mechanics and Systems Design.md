@@ -78,3 +78,7 @@ Start with [[Game Design/Core Mechanics and Systems Design/Game Feel and Respons
 ## What kind of difficulty are we designing?
 
 A player may be able to perform an action and still struggle with the decision to perform it. Start with [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] when a design calls for a difficult judgment, interpersonal conflict or an uncomfortable consequence. The Last Ferry exercise there compares added execution demands with changes in the player's information.
+
+## Study how players learn your rules
+
+The player doesn't see the mechanic specification. They form an explanation from what the game lets them do and what happens afterward. Read [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] to design demonstrations and test a rule in a new situation. Use [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] to make the results of unsuccessful attempts useful, then use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] to evaluate the lesson.

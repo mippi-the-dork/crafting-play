@@ -88,6 +88,12 @@ Test with newcomers and people familiar with the genre. Offer useful assistance 
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]].
 
+## Test whether prompts can be removed
+
+A prompt that highlights the correct button can help a new player get started, but a sequence of prompts may be doing all the planning for them. Give the player a small unprompted decision after a guided action. Keep necessary accessibility cues available. Removing a control label isn't the same as removing the answer to a problem.
+
+A player who can't remember a button assignment may understand the mechanic perfectly. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] for gathering evidence of rule knowledge without grading a player's ability to recall your preferred controls.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).

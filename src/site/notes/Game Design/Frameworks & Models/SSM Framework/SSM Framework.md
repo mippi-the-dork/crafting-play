@@ -294,6 +294,12 @@ Change the presentation to distinguish a damaged but usable bridge from an impas
 
 You can have a correct mental model without knowing every number. Knowing the bridge is slower but saves the battery may be enough to plan. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] helps turn that finding into a repeatable information pattern, while [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]] offers a way to test whether players can reason from cues.
 
+## Test a mental model without changing the system
+
+When a player thinks a door opens on a timer rather than as a response to a switch, the system and their mental model disagree. Don't assume the fix is another explanation. Make the relationship observable, then offer a second situation where a timer and switch would predict different results.
+
+The [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop exercise]] demonstrates the method with a shared generator. The underlying rules remain stable while the player gets evidence that distinguishes two competing explanations. Howell, Stevens and Eyles' 2014 work on knowledge of game components is a related research approach, not a source of Thomas Grip's SSM framework.
+
 ## Further Reading
 
 - Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.

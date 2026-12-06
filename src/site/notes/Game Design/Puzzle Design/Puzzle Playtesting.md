@@ -46,3 +46,9 @@ Give one group the baseline layout first and another group a variant first. Keep
 Ask players afterward why they changed modes at a particular moment. Someone may complete the puzzle by following a familiar route without understanding the gate relationship. Someone else may understand it but choose a longer path.
 
 A shortest-path solver verifies a different property than a first-time player test. Use both. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle Difficulty and Sequencing]].
+
+## Separate remembering the answer from learning the rule
+
+Record whether the player has seen the puzzle before. If you're testing a new clue, repeating the same arrangement may let them use yesterday's solution even if the clue is worse. Create an equivalent arrangement that requires the same knowledge but a different answer, and test whether it remains equivalent in the ways that matter.
+
+The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Relay Workshop transfer test]] includes concrete predictions that distinguish a device-count rule from a total-load rule. A correct attempt is more informative when you also know which result the player expected.
