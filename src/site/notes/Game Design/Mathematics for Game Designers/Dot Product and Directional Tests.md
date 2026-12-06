@@ -94,3 +94,15 @@ A target at relative position (2, 3) has length $\sqrt{13}$ and a normalized dot
 > Handle nonzero normalization, exact angle boundaries and the numerical tolerance explicitly. Don't replace the actual threshold with a rounded value used in the UI.
 
 See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/Combat Design/Defense and Counterplay\|directional defense]] for why collision, obstruction and eligibility remain separate conditions.
+
+## Interactive exercise: test angle and range
+
+The guard faces right in a horizontal plane. Change target direction, half-angle, distance and maximum range. The shaded sector shows the region that satisfies both angle and range. The target marker shows the selected displacement.
+
+At 45 degrees with a 45-degree half-angle, the normalized dot product is about 0.7071 and the angular test passes on the boundary. At 50 degrees it fails. Move an otherwise eligible target beyond the range and the combined result fails. At zero distance, this example rejects the test because the direction is undefined.
+
+The angular comparison uses the unrounded values and a small numerical tolerance. It does not check walls, visibility or other gameplay requirements. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]] and [[Game Design/Combat Design/Defense and Counterplay\|directional defense]].
+
+```play-lab
+directional-test
+```

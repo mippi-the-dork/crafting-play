@@ -66,3 +66,7 @@ flowchart TD
 Use the [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|contract page]] to document the request and result, then [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] to separate the lift's facts from its animation. Write two successful cases and three failure cases in [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|a test fixture]].
 
 Build a rough prototype. If it doesn't feel right, change the design and test again. If another system receives an incorrect result, inspect the contract before adding new logic. This is a useful small portfolio exercise because it demonstrates how you work through both questions.
+
+## Step through a gameplay contract
+
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: step through restoration\|the relay restoration model]] to test valid, rejected and cancelled requests. The tool separates a request from the committed result and exposes repeated attempts. It does not simulate networking or real input timing. Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] to turn that rule into implementation requirements.

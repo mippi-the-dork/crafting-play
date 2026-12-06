@@ -43,6 +43,8 @@ Once you have a small prototype, work through [[Game Design/Core Mechanics and S
 
 ## Find the topic you need
 
+Try the [[Game Design/Learning Game Design/Learning Game Design#Try an interactive design exercise\|interactive design exercises]] to change rules and inspect their effects. The [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers#Try the interactive examples\|interactive math reference]] collects the numerical tools.
+
 If you're trying to solve a problem right now, start wherever it makes sense. These are routes into the handbook, not a mandatory curriculum.
 
 | I'm trying to... | Good starting points |

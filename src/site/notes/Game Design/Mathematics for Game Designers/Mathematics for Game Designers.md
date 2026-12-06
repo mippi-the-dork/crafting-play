@@ -96,6 +96,19 @@ Here $d$ is distance, $v$ is speed and $t$ is elapsed time. If the character tra
 
 Try using this approach with [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|movement]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Relay Turret]]. Use the result as a prediction for a prototype, not a replacement for testing.
 
+## Try the interactive examples
+
+Use these small tools to inspect a result while changing its inputs. Each example includes the rules, a manual check and the limits of the model.
+
+- [[Game Design/Mathematics for Game Designers/Weighted Random Selection#Interactive exercise: change the reward table\|Weighted rewards]] changes relative weights and compares a sample with exact probabilities.
+- [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns#Interactive exercise: compare investment and effective health\|Diminishing returns]] compares the displayed benefit with effective health.
+- [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum#Interactive exercise: tune stopping distance\|Stopping distance]] examines speed and braking together.
+- [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests#Interactive exercise: test angle and range\|Directional test]] separates angle and range.
+- [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing#Interactive exercise: compare interpolation curves\|Interpolation]] compares two curves with the same endpoints.
+- [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: test the route\|Signal Crossing routes]] tests reachability with a resource cost.
+
+Predict the result before moving a control. If it surprises you, compare the result to the written equations or rules.
+
 ## Further reading
 
 - Fletcher Dunn and Ian Parberry, *3D Math Primer for Graphics and Game Development*, second edition. The authors also make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.

@@ -60,6 +60,10 @@ The order isn't a rigid production schedule. Use it to locate the question you h
 
 For a concrete example, Mihir Sheth's GDC 2019 talk about *God of War* examines the redesign of combat in conjunction with a change in perspective. Kurt Loudy's *Embracing Push Forward Combat in 'DOOM'* (GDC 2018) is useful for studying how systems can support an aggressive combat identity. Compare the design objectives rather than copying either game's numbers.
 
+## Inspect timing before tuning
+
+Use [[Game Design/Combat Design/Attack Timing and Commitment#Interactive exercise: inspect an attack window\|the interactive attack window]] to compare windup, active and recovery boundaries, then compare [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests#Interactive exercise: test angle and range\|the directional test]] to see how one spatial condition changes eligibility. Neither model establishes whether combat feels fair or satisfying. Test the combined behavior in a representative encounter.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).

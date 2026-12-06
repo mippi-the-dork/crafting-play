@@ -68,6 +68,18 @@ Check conservation, invalid actions, boundary values and a few manually calculat
 
 Then ask whether the model captures the decisions that matter. Players may prefer a visually satisfying action over an efficient strategy, or misunderstand the cost entirely. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting]] investigates behavior the model cannot establish by itself.
 
+## Interactive exercise: inspect a resource balance
+
+Set starting credits, income and desired spending per round. Income arrives before spending. In this simplified economy, spending can be partially fulfilled up to the available balance and unmet spending is recorded separately. The balance cannot fall below zero.
+
+Start with 20 credits, earn 12 and spend 10 for ten rounds. The ending balance is 40. Change the spend target to 15. The balance runs out before the last round and some spending remains unmet. If a real purchase requires payment in full, this partial-spend model would need a different affordability rule.
+
+Compare the resulting balance and actual spending rather than only income minus requested spending. See [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]] for the limits of this small model.
+
+```play-lab
+economy-balance
+```
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

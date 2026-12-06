@@ -179,3 +179,27 @@ Record the changed contract, affected partners, tests and evidence. Do not chang
 - A handoff record explaining how a second author can use the feature.
 
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]], [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype test card]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] instead of recreating those documents.
+
+## Interactive exercise: test the route
+
+Test the paper model above one action at a time. Start with one or two charge, and choose whether the Workshop to Relay connection costs charge. Changing either rule restarts the route. Inspect the shortest remaining path and try to reach Exit without wasting actions.
+
+With one starting charge and free connections, the shortest route takes six actions: Fork, Workshop, Recharge, Relay, Restore, Exit. Enable the shortcut cost, then try the same route. It leaves one charge at Relay, so Restore cannot be completed. Return to Workshop, recharge and go through Fork instead. From a fresh start that free route takes seven actions.
+
+This model counts abstract actions, not travel time. A valid shortest path does not prove that the player will recognize it in a real level. Compare [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|graphs and reachability]].
+
+```play-lab
+signal-crossing
+```
+
+## Interactive exercise: step through restoration
+
+This smaller model isolates restoration from the route. Recharge supplies two charge as if the player had visited Workshop. Start requests restoration, and Advance adds 0.3 seconds of uninterrupted interaction. Four steps commit the restoration. Cancel or Leave range returns a pending attempt to Ready without spending charge.
+
+Try to start with one charge, then recharge, start, advance twice and cancel. The relay is not restored and both units of charge remain. Start again, advance four times and try another request. The exit is now available, zero charge remains and the commit count is one.
+
+These buttons intentionally expose rejected requests and step through logic rather than simulating actual controller input, animation or networking. Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the relay acceptance matrix]] for the corresponding test cases.
+
+```play-lab
+relay-restoration
+```

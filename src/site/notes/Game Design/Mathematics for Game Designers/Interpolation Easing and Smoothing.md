@@ -94,3 +94,15 @@ xychart-beta
 ```
 
 The camera doesn't reach its target exactly in finite time under this ideal model. Define a snap tolerance if it must settle. A moving target, restrictions or collisions change the behavior. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assistance]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|collision recovery]].
+
+## Interactive exercise: compare interpolation curves
+
+Compare linear movement and smoothstep for a door moving from zero to two meters in one second. Change the normalized elapsed fraction to inspect the two positions.
+
+At 0.25, linear interpolation produces 0.5 m and smoothstep produces 0.3125 m. At 0.5, both reach 1 m. At 0.75, the smoothstep position is 1.6875 m while linear is 1.5 m. Both arrive at 2 m at the end.
+
+The graph describes position over elapsed fraction. It does not simulate collision, physical forces or following a changing target. See [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and curves]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation and gameplay integration]].
+
+```play-lab
+interpolation
+```

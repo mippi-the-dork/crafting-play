@@ -6,6 +6,10 @@ permalink: "notes/{{ page.fileSlug | slugify }}/"
   <head>
     <title>{% if title %}{{ title }}{% else %}{{ page.fileSlug }}{% endif %}</title>
     {%include "components/pageheader.njk"%}
+    {% if "data-play-lab=" in content %}
+      <script defer src="/scripts/play-lab-models.js"></script>
+      <script defer src="/scripts/play-labs.js"></script>
+    {% endif %}
     {% set slotName = "common.head" %}{% include "components/pluginSlot.njk" %}
     {% set slotName = "notes.head" %}{% include "components/pluginSlot.njk" %}
     {% for imp in dynamics.common.head %}

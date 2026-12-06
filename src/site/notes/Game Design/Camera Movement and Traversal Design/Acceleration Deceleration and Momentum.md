@@ -87,3 +87,15 @@ The character is still to the right of where the reversal began at the end of th
 Try stopping without changing facing, then turning without stopping fully. On a two-dimensional movement plane, changing the velocity direction and reducing its magnitude are distinct operations. A controller can retain forward motion while applying sideways acceleration, which produces a curved path.
 
 Keep a separate test for analog releases, digital reversals and movement on slopes. Work with [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation]] on readable anticipation and foot contact, and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|playtesting]] on whether the overshoot supports the intended challenge.
+
+## Interactive exercise: tune stopping distance
+
+Adjust starting speed and braking magnitude. The graph shows ideal stopping distance for the selected braking value. The selected point corresponds to the current speed.
+
+At 4 m/s and 10 m/s² braking, stopping takes 0.4 seconds and covers 0.8 m. Double speed to 8 m/s without changing braking. The time doubles but the distance quadruples to 3.2 m. Consider what that means for the distance between a visible hazard and a ledge.
+
+This is constant braking on a flat unobstructed path, with no reaction delay, collision or controller-specific rules. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] to check the actual level and controller.
+
+```play-lab
+stopping-distance
+```

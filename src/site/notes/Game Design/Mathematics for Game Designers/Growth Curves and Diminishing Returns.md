@@ -110,3 +110,15 @@ How many credits are needed for the first ten upgrades under the same rule?
 > Upgrade ten costs 280 credits. Ten times the average of 100 and 280 gives 1,900 credits.
 
 Use [[Game Design/Advanced Systems and Economy Design/Upgrade Systems\|upgrade systems]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]] to compare cumulative availability as well as the shape of the individual cost curve.
+
+## Interactive exercise: compare investment and effective health
+
+Change investment and the cost at which the benefit reaches 50%. The model uses B(x) = 100x / (x + k), with a positive half-benefit cost k. The graph shows benefit in percentage points, and the next ten units of investment show the marginal gain.
+
+At k = 50, investing 50 gives 50% and investing 100 gives about 66.67%. If that percentage is damage reduction applied to 100 health with no other modifiers, effective health becomes 200 and 300 respectively. A saturating displayed statistic can still produce linear growth in the outcome.
+
+This is an ideal model without rounding, caps, other mitigation or healing. Read [[Game Design/Combat Design/Damage Health and Survivability\|damage and survivability]] before adopting it as a combat rule.
+
+```play-lab
+diminishing-returns
+```

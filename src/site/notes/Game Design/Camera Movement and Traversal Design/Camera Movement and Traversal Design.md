@@ -74,6 +74,10 @@ The last row describes camera arrangements rather than another grammatical perso
 
 For your first 3Cs prototype, pick one action and one obstacle that exposes its weakness. Build the obstacle at several dimensions, change the camera view and test a held input through the transition. Don't start by making a full traversal map. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared contract]] gives you the information to carry the working version into level production.
 
+## Inspect movement and transition models
+
+Before tuning a controller, try [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum#Interactive exercise: tune stopping distance\|the stopping distance tool]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing#Interactive exercise: compare interpolation curves\|the interpolation tool]]. They show ideal reference behavior with declared assumptions. Compare their outputs to measurements in a playable controller gym rather than treating their numbers as implementation guarantees.
+
 ## Further reading
 
 - Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.

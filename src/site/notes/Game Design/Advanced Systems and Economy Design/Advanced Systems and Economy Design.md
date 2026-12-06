@@ -36,6 +36,10 @@ A puzzle may need a model of three consumable items. A strategy game may need a 
 
 Don't add a currency just because other games have one. Every resource adds another relationship to teach, tune and maintain. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to make those relationships readable and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] to connect them to the experience you're designing.
 
+## Explore the numerical rules
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Interactive exercise: inspect a resource balance\|the resource balance model]] to compare sources and spending, [[Game Design/Mathematics for Game Designers/Weighted Random Selection#Interactive exercise: change the reward table\|weighted rewards]] to check the chances in a small loot table, and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns#Interactive exercise: compare investment and effective health\|diminishing returns]] to examine marginal gains. Each isolates one rule, not a complete economy. Use the existing workbooks when the decision depends on player behavior or development cost.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

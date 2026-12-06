@@ -272,6 +272,7 @@ module.exports = function(eleventyConfig) {
     })
     .use(namedHeadingsFilter)
     .use(basesPlugin)
+    .use(require("./src/helpers/playLabPlugin"))
     .use(function(md) {
       //https://github.com/DCsunset/markdown-it-mermaid-plugin
       const origFenceRule =

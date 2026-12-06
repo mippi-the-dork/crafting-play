@@ -98,3 +98,15 @@ Declare the active interval as at least 0.60 and less than 0.80 seconds in this 
 Run a test against a stationary target at a known position, then introduce defense and movement. Ask engineering and animation to establish how the actual game synchronizes with the declared timing. Test the supported frame rates and simulation conditions rather than inferring hit results from a video alone.
 
 The values are test inputs, not standards for attack readability. If players can read the attack but the defense is too costly, that is a tuning decision. If the pose communicates a hit outside the declared interval, investigate synchronization. See [[Game Design/Combat Design/Combat Playtesting#Separate recognizing an attack from defending against it\|the combat test]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Cover the behavior that matters\|acceptance criteria]].
+
+## Interactive exercise: inspect an attack window
+
+Adjust windup, active window and recovery to examine how the hit interval changes. The inspect time is measured from the accepted start. The active window includes its start and excludes its end.
+
+With the Foundry Guard example, windup is 0.6 seconds, the active window lasts 0.2 seconds and recovery lasts 0.5 seconds. At 0.6 seconds the attack is active. At 0.8 seconds it is recovering. Increase windup to 0.8 seconds and inspect the same two times to see how the boundary moves.
+
+The bar shows timing, not hit geometry or a player's reaction. Compare the intended counterplay with [[Game Design/Combat Design/Telegraphing and Combat Readability#Read the attack before choosing the defense\|the attack readability example]].
+
+```play-lab
+attack-timing
+```

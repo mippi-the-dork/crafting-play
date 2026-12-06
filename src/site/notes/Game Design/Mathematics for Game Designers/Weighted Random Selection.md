@@ -88,3 +88,15 @@ If the module becomes ineligible but the equipment category remains eligible, th
 > Filtering before category selection isn't always equivalent to filtering after it. Test the actual implementation with unavailable categories and zero eligible weight.
 
 Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]] for the consequences of changing eligibility.
+
+## Interactive exercise: change the reward table
+
+Change the three integer weights and compare their exact chances. Sample 100 draws to see one repeatable sequence with replacement. Sample again to use another seed. Changing a weight clears the prior sample. If all weights are zero, no reward can be selected.
+
+At weights 6, 3 and 1, Wood has 60%, Ore 30% and Crystal 10%. Double the crystal weight to 2 and the total becomes 11. Crystal now has about 18.18%, rather than 20%, and the other chances fall.
+
+The sample demonstrates variation in finite draws. It is not a guarantee of reward pacing or a production random generator. Use [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] to decide which distribution serves the experience.
+
+```play-lab
+weighted-rewards
+```
