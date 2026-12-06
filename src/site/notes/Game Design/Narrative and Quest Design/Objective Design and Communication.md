@@ -52,6 +52,27 @@ A player receives the objective to reach a relay. While they are on the way, a s
 
 Prepare three test cases: the objective changes before the player sees the relay, while they are interacting with it and after they complete it. Define the journal state, world interaction state and feedback for each. If the reward is tied to the player completing the interaction, the external repair should not grant it unless that is explicitly intended. See [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest and Mission Design]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
 
+## Give the objective a reliable source
+
+Imagine the journal says "Find the replacement part." The player is already carrying it. That text was correct when the quest began, but it isn't correct now.
+
+Instead of treating objective text as a fixed sequence, define how the current world facts determine the next useful instruction. For a simple repair quest:
+
+| State | Current instruction |
+|---|---|
+| Device broken, part unavailable | Obtain a replacement part. |
+| Device broken, part owned | Restore the device. |
+| Device restored, report required | Report the result. |
+| Quest resolved | Show completed outcome. |
+
+The report is only required in this example if the rules support it. If repairing the device completes the quest, don't introduce an extra return task just to clear the journal.
+
+==An objective describes what remains to be done.== It can also preserve a record of past events, but separate that record from active instructions.
+
+Give players ways to recover context after time away. A map marker alone might tell them where to go but not why. A journal alone might tell them why but not how to recognize the target. Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|state communication]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|environmental cues]] to establish the information available when they act.
+
+Test the same objective with markers hidden, if that's a supported option, and with the relevant accessibility settings enabled. Don't make a color change the only sign that the task has changed.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

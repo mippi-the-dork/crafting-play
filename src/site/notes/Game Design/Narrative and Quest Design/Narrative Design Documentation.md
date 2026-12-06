@@ -55,3 +55,23 @@ Document a two-outcome quest on one page. Give it a stable ID, define the rules 
 Link the approved quest rules to the wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] rather than duplicating shared decisions in several specs.
 
 [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Stable IDs]] protect references through dialogue or quest renames. [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Validation]] helps catch missing targets before playtesting.
+
+## Write the expected behavior at the edge of the story
+
+A one-page quest specification can be enough to start production. What it needs is a clear separation between the authored intent, the runtime state and the evidence used to verify it.
+
+For each consequential action, record its prerequisites, state changes, resource changes, presentation and recovery rules. Keep dialogue IDs stable so a script edit doesn't break a reference to recorded audio. If the effect changes, document that change before assuming an existing line still fits.
+
+Use this checklist during a quest review. In a vault it can be marked as you work, while on a published reference page it serves as a checklist to copy into your own project.
+
+- [ ] Every required action has an explicit completion condition.
+- [ ] Early and out-of-order completion have a policy.
+- [ ] Each irreversible choice communicates its cost before acceptance.
+- [ ] Optional information is not falsely presented as required.
+- [ ] Dialogue and journal entries read the correct underlying facts.
+- [ ] Abandonment and reset behavior are defined.
+- [ ] Save and load preserve the accepted outcome.
+- [ ] Each commissioned asset has a purpose and an owner.
+- [ ] Repeated events cannot grant the same reward twice.
+
+Don't fill the spec with every line of final dialogue if the dialogue database already owns it. Reference the stable identifiers and include only the material needed to explain the decision. See [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|production]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]].

@@ -69,6 +69,27 @@ A state graph is not a substitute for testing the combinations. If two independe
 
 Draw the quest state graph and a separate list of persistent facts. Trace every permitted transition from the initial state. Then attempt every transition in a state where it should be unavailable. Use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical path analysis]] for dependencies involving access to a space.
 
+## Separate durable facts from temporary interaction state
+
+A player highlights a radio recipient, then opens a confirmation prompt. Has the choice been made? If the game treats highlighting a recipient as completion, simply inspecting an option could consume the last cell.
+
+Track selection separately from commitment. For Last Transmission, a pending recipient could exist while the quest is Active. Cancelling the prompt clears it with no effect. Confirming validates the current cell and selected recipient before applying the normal transmission rule. A save and reload may restore the prompt or return to a neutral radio interaction, according to the documented save policy.
+
+| Data | Example owner |
+|---|---|
+| Quest progression | Quest state |
+| Available power cell | Inventory or resource state |
+| Selected recipient before confirmation | Temporary interaction state |
+| Committed recipient | Durable quest outcome |
+| Journal text | Derived presentation |
+
+> [!WARNING] A displayed objective isn't a completed objective
+> Don't use the journal, dialogue playback or a map marker as the authoritative record of success. They should reflect the accepted gameplay result.
+
+If the resource disappears while a confirmation is open, recheck the condition before committing. An invalid confirmation shouldn't produce a resolved quest or consume another item. Define whether the prompt remains open, returns to selection or closes.
+
+Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore]] to decide which values survive a reload. Try the confirmation extension in [[Game Design/Narrative and Quest Design/Quest Design Practicum#Variant: confirm before spending the cell\|Last Transmission's confirmation exercise]].
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

@@ -40,6 +40,28 @@ If players consistently misunderstand a choice, first check the labels, feedback
 
 Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] to define the uncertainty, and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to compare presentations when that comparison is useful. For accessibility, test whether important narrative information is available through usable channels rather than relying on one sensory cue. See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]].
 
+## Follow understanding through the decision
+
+A player says they liked the station story. That's useful, but it doesn't tell you whether the resource choice was understood. Ask them what they thought the last cell would do and what they expected to happen to the alternative recipient.
+
+Record the observed action, their explanation and the actual state. Keep these as separate fields.
+
+| Observation | Competing explanations |
+|---|---|
+| Player selects crew immediately | Clear preference, assumed best reward, or missed alternative. |
+| Player inspects every object | Curiosity, confusion, or fear of missing a required clue. |
+| Player walks away from radio | Intentional abandonment, interruption, or unclear interaction. |
+| Player expects station repaired | Overpromising feedback or misunderstanding the report. |
+
+Use open questions rather than asking if they noticed a specific intended detail. "What did the message accomplish?" tells you more than "Did you understand that it only sent a report?"
+
+In a second test, change only the option labels or confirmation wording. Keep the actual outcomes unchanged. If understanding improves, you've learned something about presentation rather than proving the decision is more emotionally compelling.
+
+> [!TIP] Test the return visit
+> Save after a meaningful outcome, then ask someone to resume later. Check whether the journal and world state help them reconstruct what happened without replaying the entire conversation.
+
+See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] for practical test setup.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

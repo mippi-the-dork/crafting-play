@@ -34,6 +34,25 @@ Start with [[Game Design/Narrative and Quest Design/Narrative Design Fundamental
 
 This section builds on the [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]], and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting]] foundations. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] offers ways to think about emotional relationships. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] help you connect intent, reliable rules and communication. Use those models as tools rather than requirements for every story.
 
+## Study a single story problem across the disciplines
+
+Start with a situation that offers the player a decision. Use a short playable exercise to see how writing, rules, world state and presentation support it.
+
+| Study step | Practice |
+|---|---|
+| [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|Define the situation]] | Identify who wants what and why the player's actions matter. |
+| [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Design the decision]] | Decide which alternatives are real and what the player can know. |
+| [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Make it playable]] | Build a sequence of actions and meaningful completion conditions. |
+| [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Specify the rules]] | Test early, late, repeated and unexpected actions. |
+| [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Test the experience]] | Check how players interpret the situation and its consequences. |
+
+> [!TIP] Learning exercise
+> Use [[Game Design/Narrative and Quest Design/Quest Design Practicum#Last Transmission\|Last Transmission]] as a common reference while studying these chapters. Change one rule in the exercise and follow its effects through the story, objectives, dialogue and tests.
+
+This isn't a requirement to design every story around choices and multiple endings. A fixed narrative can still benefit from separating required information from optional context and accounting for player behavior.
+
+Learn the production side as well. A change to the story can introduce new animation, voice, localization or level dependencies. [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|Narrative implementation]] helps identify those costs before the team commits to content.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

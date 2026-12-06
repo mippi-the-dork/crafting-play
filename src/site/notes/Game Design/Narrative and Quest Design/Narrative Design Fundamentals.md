@@ -39,6 +39,24 @@ A story beat should have a job. It might establish stakes, explain a rule, chang
 
 Design a situation where a character has to give up one thing to get another. Write a short playable sequence using three actions and one consequential state change. Remove all dialogue, then ask whether someone can still understand what happened. Add only the information they need to understand the situation.
 
+## Make the story visible in the rules
+
+A game tells the player that power is scarce. But every device in the level operates forever, batteries are free and the player's actions never affect the supply. The setting and the rules tell different stories. That mismatch may be intentional, but if scarcity is supposed to influence decisions, give the player a rule they can actually experience.
+
+Imagine the player repairs a remote station with one spare battery. They can restore the lift or the radio, but not both immediately. The lift creates access to another area. The radio reestablishes contact with someone outside. The same premise supports a meaningful decision even without a cinematic.
+
+| Design responsibility | What to establish |
+|---|---|
+| Worldbuilding | Why the station is isolated and why power matters. |
+| Writing | How people describe the situation and reveal character. |
+| Narrative design | How the player's choices affect the story and its delivery. |
+| Quest design | The available actions, requirements and response to completion. |
+| Level design | Where the devices are and what the routes communicate. |
+
+Those roles overlap. The narrative designer doesn't need to own the electrical simulation or every animation. They should help establish the story implications of the systems before production depends on them.
+
+Henry Jenkins' *Game Design as Narrative Architecture* (2004) is useful for thinking about space as part of story delivery, rather than assuming narrative happens only in dialogue. See [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|environmental storytelling]] and [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]] for practical ways to make those relationships playable.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

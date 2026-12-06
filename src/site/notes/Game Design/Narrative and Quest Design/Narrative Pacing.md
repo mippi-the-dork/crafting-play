@@ -46,6 +46,26 @@ A triggered conversation needs clear rules for interruption, resumption and canc
 
 Write five beats for a short mission. Mark what the player is doing and what each beat asks them to understand or feel. Estimate the range of time between beats rather than one ideal duration. Prototype the sequence at both fast and slow play speeds. Look for information that arrives too early, too late or during another demand for attention.
 
+## Build a delivery priority rather than a fixed timeline
+
+Imagine a character is explaining a station fault while the player approaches a door. When the door opens, something blocks the route. If the game continues the explanation over the new warning, both lines may become difficult to understand.
+
+| Information | Example policy |
+|---|---|
+| Immediate hazard | Interrupt optional speech and signal the danger. |
+| Required next-task instruction | Deliver in a usable window, keep a persistent reminder. |
+| Character commentary | Pause, resume or replace if the context is still relevant. |
+| Optional background | May be deferred or skipped. |
+
+If the interrupted line is no longer relevant, don't play it simply because it was in the queue. A character warning that a door is locked shouldn't continue after the player opens it.
+
+Support the player who arrives early, late or while busy. A trigger based on arrival and current state often works better than a timer that assumes a particular movement speed. If a story beat requires the player to see an event, coordinate with [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] and [[Game Design/Combat Design/Combat Encounter Pacing\|combat pacing]].
+
+> [!TIP] Leave room for the player
+> Put the information needed for an irreversible choice before the choice, not during its consequence. Let optional context remain optional.
+
+In a greybox, record when the player becomes eligible to hear the line, when it actually plays and when they first act on it. That shows whether the delivery problem is timing, competing activity or comprehension.
+
 ## Further reading
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).

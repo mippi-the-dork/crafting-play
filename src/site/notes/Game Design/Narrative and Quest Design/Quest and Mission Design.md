@@ -58,6 +58,30 @@ Keep the world state separate from the sequence of journal entries. Decide wheth
 
 Tim Stobo's GDC session *Game Narrative Summit: Pitching and Workshopping Side Quests for 'Horizon Forbidden West'* is further reading on a team's side quest pitching and workshopping process.
 
+## Design the route to completion, not a list of chores
+
+Start with the goal and the actions the player already knows. A station needs a new component. The player can obtain it from a storage room or exchange supplies for one with a trader. Both approaches can use the same repair interaction.
+
+A common production mistake is to create the quest around the designer's preferred sequence. The journal tells the player to visit the trader even after they've already found the part elsewhere. If either source is valid, the completion condition should check whether the player has an eligible component, not whether a particular dialogue happened.
+
+```mermaid
+flowchart TD
+    A["Need replacement part"] --> B{"Player has part?"}
+    B -->|Yes| E["Repair device"]
+    B -->|No| C["Search storage or trade"]
+    C --> D["Acquire part"]
+    D --> E
+    E --> F["Confirm restored device"]
+```
+
+The routes are hypothetical. If a particular component has narrative importance, track its identity or provenance rather than accepting any equivalent item.
+
+## Build exceptions into the first playable version
+
+Test arriving with the part, repairing early and leaving before the quest giver's response. Decide whether the world remains restored if the player abandons the quest. If the repair itself is meaningful, don't undo it merely to reset the journal.
+
+Paweł Sasko's *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'* (GDC 2023) is a useful production reference when considering quest design beyond an isolated sequence. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest dependency rules]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] to test how alternatives interact with progression.
+
 ## Further reading
 
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.

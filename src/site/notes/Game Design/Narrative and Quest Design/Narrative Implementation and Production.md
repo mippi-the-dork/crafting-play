@@ -42,6 +42,24 @@ Stable line IDs, speaker metadata, conditions and context notes are useful befor
 
 Test placeholders for behavior before treating the final assets as proof that the experience works. Validate the implemented interactions with [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]].
 
+## Design the authoring workflow with the people who use it
+
+One of the best ways to test a narrative tool is to ask a designer to build an actual quest with it. Give them a small set of supported operations and watch where they need to stop and ask someone else for help.
+
+| Authoring task | Useful tool behavior |
+|---|---|
+| Set a condition | Show available facts and valid operators. |
+| Change a line | Preserve its ID and show localization or recording status. |
+| Connect two states | Detect a missing destination or invalid transition. |
+| Test a branch | Start from a chosen fixture without replaying the entire quest. |
+| Inspect a broken quest | Show current state, recent events and rejected transition reasons. |
+
+Validation can find a missing line or an unreachable node. It can't establish whether a character's response is believable. Use the tool to catch mistakes that can be checked without a person, then have narrative and design review the actual experience.
+
+Inkle's *Writing with Ink* and *Running Your Ink* demonstrate the distinction between authoring interactive text and integrating it into a game. Don't expect a conversation graph alone to own an inventory item, objective state or networked reward.
+
+When localization is involved, give translators the speaker, listener, action context and intended meaning of ambiguous lines. Avoid assembling sentences from tiny fragments when language structure might require a different order. Work with localization and audio before committing a large recording batch. Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|production dependencies]] to manage the handoff.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

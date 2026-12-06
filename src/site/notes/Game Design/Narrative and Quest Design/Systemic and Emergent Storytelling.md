@@ -42,6 +42,25 @@ Shared rules save some content work but create combinations that need testing. E
 
 Build a tiny example first. Let a player interact with three objects governed by two shared rules. Record the sequence they describe afterward. Did their account match the events that actually occurred?
 
+## Give world events a readable cause and effect
+
+A player reroutes power from a workshop to a radio. The workshop lights go out and its workers stop using machinery. A nearby character later mentions that the radio is working. These responses can be authored as separate pieces, provided they read the same underlying power state.
+
+The story becomes harder to follow if the radio plays its restored sound but the objective still says it's broken. A shared rule doesn't guarantee a readable result. Each participating system needs to know how to recognize the event.
+
+| Event | Authoritative change | Readable consequence |
+|---|---|---|
+| Power diverted | Workshop unpowered | Lights and machines stop |
+| Radio energized | Radio powered | Ready cue and interaction |
+| Worker notices outage | Worker belief changes | Responds to loss of power |
+| Power restored | Workshop powered | Work resumes if otherwise possible |
+
+The worker's knowledge should not automatically change just because the world state changed. If their behavior matters to the story, define how they discover the outage.
+
+Keep a small event history for debugging the prototype. Record whether a change was caused by the player, simulation or authored script. This can help you explain an incident when a participant tells a story you didn't expect.
+
+A sequence can be surprising without being random. Use [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] to build rules that can produce recognizable consequences.
+
 ## Further reading
 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).

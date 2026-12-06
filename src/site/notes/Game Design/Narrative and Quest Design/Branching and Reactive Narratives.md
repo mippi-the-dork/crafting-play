@@ -41,6 +41,33 @@ Check these against state rather than just the order in which the designer expec
 
 Write a story with three binary choices. Draw all eight combinations, then identify what information each later scene actually requires. Create a shared scene with conditional acknowledgments. Verify that it doesn't contradict any permitted combination. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] to document the conditions.
 
+## Reconverge the scene, preserve the facts
+
+Two routes reach the same station. In one, the player helps a courier. In the other, they take a shortcut and arrive first. The same entrance scene can still apply, but the courier's availability and the player's relationship with them may differ.
+
+```mermaid
+flowchart TD
+    A["Approach station"] --> B{"Choose route"}
+    B -->|Help courier| C["Store helped fact"]
+    B -->|Shortcut| D["Keep fact unset"]
+    C --> E["Arrival scene"]
+    D --> E
+    E --> F["Conditional acknowledgment"]
+```
+
+A shared scene must not erase a promised consequence. If the original choice changed an entire region, a single conditional greeting may not be enough. But if the choice only changed the journey and how someone feels about the player, sharing the arrival scene can be appropriate.
+
+## Estimate content without confusing it with states
+
+Four independent binary facts permit up to 16 combinations, assuming all combinations are reachable. A later scene might need only two of those facts, giving four relevant combinations for that scene. If each fact can be acknowledged independently, it may require fewer authored lines than a bespoke scene for every combination. Still test the lines together for contradictory meaning.
+
+A rule-driven scripting tool can make this manageable. Inkle's *Writing with Ink* documents choices, conditional text, variables and flow between sections. Use those tools to make the author's intent easier to express, not as a substitute for the game's authoritative quest state.
+
+> [!WARNING] Don't merge away the choice
+> Reconvergence saves duplicated content. It doesn't justify forgetting a consequence the player was promised.
+
+See [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|choice promises]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|state combinations]].
+
 ## Further reading
 
 - inkle, *Writing with Ink*, sections on choices, conditional text and variables.

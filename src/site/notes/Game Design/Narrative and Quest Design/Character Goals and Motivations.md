@@ -36,6 +36,23 @@ Voice, animation, behavior, timing and environment all contribute to characteriz
 
 Give two characters different goals that depend on the same resource. Write one request from each. Define what happens if the player helps one, helps neither or tries to help both. Identify what the player needs to know to make the decision and what each character can reasonably know about the outcome.
 
+## Give a character an action when their request fails
+
+A repair technician asks the player for a component. What happens if the player refuses? If the character simply repeats the same request forever, their motivation may feel less believable than the biography suggests. That repetition may be acceptable for a simple quest giver, but decide what the game actually needs.
+
+Consider a station engineer who wants to restore the communications system and has a backup plan. They know the fault location but can't leave their post. If the player agrees, they provide the location. If the player refuses, they seek help from another crew when that behavior is supported. If the station is already repaired, they acknowledge that fact and stop requesting the component.
+
+| Situation | Character's knowledge | Possible response |
+|---|---|---|
+| Fault discovered | Knows source of failure | Request help |
+| Player refuses | Knows the refusal | Offer alternative or accept loss |
+| Repair completed unseen | Doesn't know yet | Continue until informed |
+| Repair confirmed | Knows system restored | Change goal |
+
+Define how knowledge is acquired. A character can infer, guess or misinterpret an event. If they respond to a hidden global flag they couldn't know about, the result may contradict the story.
+
+Motivation doesn't always require an AI simulation. A small conditional dialogue set may be enough. Use [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] for behavior and [[Game Design/Narrative and Quest Design/Dialogue Design\|dialogue design]] for conveying the character's response. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] is another useful lens for checking consistent expectations and character behavior.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

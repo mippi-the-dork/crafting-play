@@ -100,3 +100,42 @@ Change one part of the presentation, then test it again. Use [[Game Design/Narra
 Choose one extension after the base version works. Add an explicit confirmation step, a new recipient with different information needs, or an actual time constraint. Update the transition model and tests before writing new content.
 
 A third recipient changes the consequence matrix. A timer changes when actions are valid. A confirmation step may change the interaction without changing the durable quest state. Treat each as a different design problem.
+
+## Variant: confirm before spending the cell
+
+Return to the original 17-state model. Add a confirmation prompt without changing the two available recipients, the cost or the actual quest outcomes.
+
+While Active, selecting a recipient now creates a temporary pending selection. This does not consume the cell, set the committed recipient or change the quest's durable progression state. While a selection is pending, only Confirm or Cancel is permitted. All other requests are rejected without changing state.
+
+| Action | Effect |
+|---|---|
+| Select settlement | Set pending recipient to Settlement. |
+| Select crew | Set pending recipient to Repair Crew. |
+| Cancel | Clear pending recipient, remain Active. |
+| Confirm | Recheck cell and recipient, apply the original send operation and clear pending selection. |
+
+For this exercise, there are no external resource changes. A save and reload clears the pending prompt while preserving the durable quest state. The optional facts are independent and can't change while the prompt is open.
+
+### Count the reachable states
+
+How many distinct runtime states are reachable if the temporary selection is included in the state description? How many durable states remain if that selection is excluded?
+
+> [!EXAMPLE]- Worked answer
+> There are four Active flag combinations. Each can have no pending selection, Settlement pending or Repair Crew pending. That gives 12 Active runtime states.
+>
+> Offered still has one state, Resolved has eight and Abandoned has four. There are 25 distinct runtime states in total.
+>
+> The durable state count remains 17 because the pending selection isn't stored in a save. Confirm and Cancel must still be tested even though they don't create new story endings.
+
+### Test the confirmation contract
+
+- [ ] Selecting either recipient leaves the cell unspent.
+- [ ] Cancelling returns to Active with the same flags and resource.
+- [ ] Confirming spends one cell and resolves the selected recipient.
+- [ ] Confirming again after resolution does nothing.
+- [ ] Abandon requests while a prompt is open are rejected.
+- [ ] Reloading with a pending selection clears the prompt without spending the cell.
+
+A confirmation could reduce accidental commitment, but it also adds a step to every transmission. Test whether it helps players understand the irreversible choice or merely makes a fully understood action slower. The mathematical state count doesn't answer that design question.
+
+Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|choice commitment]] and [[Game Design/Narrative and Quest Design/Dialogue Design\|interaction rules]] to decide whether this variation serves the experience.

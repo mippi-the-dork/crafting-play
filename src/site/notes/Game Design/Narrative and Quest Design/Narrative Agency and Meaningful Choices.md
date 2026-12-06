@@ -38,6 +38,27 @@ That acknowledgment should match the promise made by the choice. A major sacrifi
 
 List all choices, the information available at commitment, the immediate consequence and the later consequence. Mark choices that exist only to express a response. Decide whether their presentation matches their actual role. Change one misleading option rather than adding another branch.
 
+## Decide what the choice promises
+
+An expressive choice can be meaningful even when it doesn't change quest progression. A player might choose whether to reassure a colleague or admit they're frightened. Both lead to the same next task, but the character's response helps establish the relationship.
+
+A strategic choice makes a different promise. If the player is told a battery can power either medical equipment or a radio, they expect the selected use to have a consequence. A shared scene afterward can work, but it should account for which device received power.
+
+> [!NOTE] Agency isn't the same as branch count
+> A small number of understandable choices can support more agency than dozens of options that lead to indistinguishable results.
+
+Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali examine the relationship between a player's desires and the actions a game supports in *Agency Reconsidered* (2009). Use that relationship to check whether a choice is communicating an action the game can actually resolve.
+
+## Audit the promise and acknowledgment
+
+| Choice | Before commitment | Immediately after | Later, if promised |
+|---|---|---|---|
+| Reassure colleague | Attitude expressed | Colleague responds | Relationship cue if tracked |
+| Spend battery on radio | Cost and alternative known | Message sent | Relevant recipient response |
+| Leave station | Understand remaining obligation | Objective abandoned | World remembers departure if supported |
+
+A long-term consequence can remain uncertain. Don't confuse that uncertainty with hiding the fact that the action consumes a unique resource. Use [[Game Design/Narrative and Quest Design/Objective Design and Communication\|objective communication]] to explain the commitment and [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|reactivity]] to recognize the consequences without unnecessarily duplicating scenes.
+
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).

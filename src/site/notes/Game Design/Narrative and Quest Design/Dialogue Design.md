@@ -38,6 +38,30 @@ Coordinate with writing, localization, audio, cinematics and UI. Longer translat
 
 Write a four-option conversation with one information choice, one expressive choice, one action that changes state and one exit. Specify the conditions, exact effects and repeated-use behavior. Run it in both normal and unexpected order. Remove a line that repeats information without serving the character or task.
 
+## Establish who owns the conversation
+
+A player enters a conversation, asks about a fault and walks away while the reply is playing. If that reply carries a required fact, don't assume that starting its audio means the player has received it. Define when the fact becomes available and how they can retrieve it.
+
+| Event | Possible policy |
+|---|---|
+| Question selected | Record selection, begin response. |
+| Required information delivered | Set the relevant knowledge flag. |
+| Player leaves before delivery | Stop the response and permit retrieval. |
+| Player returns after delivery | Offer a shorter reminder. |
+| Quest resolves during dialogue | Re-evaluate available lines at a safe interruption point. |
+
+The point of delivery might be a particular line, a journal entry, an animation or another reliable interaction. Avoid tying the fact to the end of an audio asset if a muted or skipped version of the conversation must also support it.
+
+Inkle's developer article *Autocut!* (2023) describes interruptible dialogue that responds to the player moving away during a conversation. It's a useful example of treating exit behavior as part of the interaction rather than assuming every line will finish playing.[^autocut]
+
+## Write options according to their effect
+
+A conversational question, an expressive response and a state-changing commitment should not appear interchangeable if the differences matter. "Ask about the cell" shouldn't spend the cell. "Send the message" should communicate the irreversible action.
+
+When the player reopens the conversation, show what's still available based on the current state. Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|agency]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication\|objective communication]] to establish which facts must remain available outside the conversation.
+
+[^autocut]: inkle, *Autocut!* (2023), developer article about responsive dialogue interruption in Highland.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

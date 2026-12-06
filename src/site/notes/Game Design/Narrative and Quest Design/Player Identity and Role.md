@@ -41,6 +41,28 @@ A player should be able to form reasonable expectations about what they can expr
 
 Choose a scenario with one mandatory objective. Write three possible player roles and three actions that would make each role distinct. Then decide which information and commitments belong to the character and which decisions belong to the player.
 
+## Establish a role contract
+
+The player is told they're a trained technician, but the game asks them to solve every repair as if they have no prior knowledge. This can work if the character is learning a new machine. If the equipment is familiar to them, withholding its basic operation from the player can make the character seem incompetent.
+
+Write down what belongs to the character, what the player chooses and which decisions the rules support.
+
+| Role question | Example answer |
+|---|---|
+| Background | The technician has worked at the station before. |
+| Known facts | Recognizes common equipment and local routes. |
+| Player expression | Decide whom to prioritize and how to speak to colleagues. |
+| Fixed commitments | Cannot intentionally sabotage the station in this version. |
+| Mechanical capability | Inspect faults, route power and operate devices. |
+
+If the game requires the technician to protect the station, don't present sabotage as a supported choice unless you're prepared to account for it. Constraints can be part of the role, provided the game communicates them.
+
+## Perspective changes the player's knowledge
+
+A character may know something the player hasn't learned, or the player may see something the character cannot. In a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person camera]] sequence, the player sees through another subject while still acting through their original character. That changes what the player knows without necessarily changing their role.
+
+Decide what information a later conversation can assume. Did the character witness the event, hear about it or merely benefit from a player's knowledge? See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|knowledge and beliefs]] and [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|character motivations]] for specifying those differences.
+
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
