@@ -67,3 +67,23 @@ Observe where the intended relationship between action and experience breaks dow
 Check whether players recognize consequences through actual state changes and character behavior. A notification about a relationship doesn't necessarily communicate what the relationship means. For more on feedback, see [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]].
 
 Use [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to record the specific mismatch, responsible owner and follow-up test. Fix the underlying disagreement instead of adding another layer of explanation to a contradictory system.
+
+## Review a contradiction without flattening the experience
+
+Imagine a game where a companion sacrifices their escape opportunity so the player can leave. The scene communicates loss and the player expects the companion to remain behind. Then the next combat encounter loads with the companion's usual support ability enabled.
+
+The problem is not that the next encounter lacks sad music. The game has contradicted an important consequence.
+
+| Discipline | Decision to review |
+|---|---|
+| Narrative | What was the actual consequence of the sacrifice? |
+| Systems | Is the support ability available without the companion? |
+| Level design | Can the next encounter be completed without their assistance? |
+| UX and presentation | How will the player recognize which abilities are still available? |
+| Engineering and QA | Does the correct state persist through checkpoints, reloads and alternate routes? |
+
+A reasonable solution might be to remove the companion's ability for the next section and provide enough room for the player to learn how to operate alone. But if the ability is essential to core combat, you may need a different story consequence or a different source for that ability. Don't assign the issue to the narrative designer alone.
+
+Choose an owner for the cross-disciplinary design decision and record the expected player-facing effect. Test the transition from the earlier scene into the encounter, including what happens when a player resumes from a checkpoint.
+
+Use [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|the Elemental Tetrad]] to review the four elements and [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to track the affected systems. This is a good problem to work through in the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|cross-discipline practice exercise]].

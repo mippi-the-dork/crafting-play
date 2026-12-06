@@ -40,3 +40,21 @@ Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybri
 Pick three games that your intended players are likely to know. Write down the convention, its purpose, whether your game preserves it, and how you will communicate any changes. Ask new players what they expect to happen before an interaction. If their guesses are consistently wrong, decide whether that surprise is part of the intended experience or something you need to clarify.
 
 Peter Howell's *Schematically Disruptive Game Design* (2011) offers a research perspective on challenging learned expectations. It isn't a recipe for which conventions to change. Use it alongside the observed behavior of your own players.
+
+## Decide which expectation to preserve and which to challenge
+
+Imagine a third-person action game where you want heavy attacks to involve commitment rather than animation cancelling out of every mistake. Your audience may bring expectations from several different combat games. Some expect a dodge to cancel an attack immediately. Others expect to be committed once the attack begins.
+
+Before choosing a rule, document the situations that need to behave consistently.
+
+| Attack phase | Proposed dodge rule | Why |
+|---|---|---|
+| Wind-up | Cancel into dodge | Let the player reconsider before committing. |
+| Active strike | No cancel | Preserve the timing and risk of the attack. |
+| Recovery | Cancel after an authored window | Reward timing without removing the cost of a miss. |
+
+These are example rules, not a genre-wide standard. Don't make the player discover an exception during a boss attack that they cannot survive. Introduce the rule in a low-risk encounter and use a readable change in animation or feedback to indicate commitment.
+
+Try a test with players who regularly play action games and others who don't. Ask each group what they expect to happen when they press dodge during an attack. Record when the input occurred and whether the rules accepted it. Different expectations may explain why the same rule feels natural to one group and unresponsive to another.
+
+If the intended trade-off works but input feels unreliable, investigate input buffering and cancellation feedback before relaxing the commitment. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation and gameplay integration]], [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] and [[Game Design/Genre Dissection/The Convention Subversion Framework\|the convention subversion framework]].

@@ -269,6 +269,31 @@ Use SSM when a feature technically works but players aren't experiencing it as i
 
 Example: if three players think a locked door is decorative, test its visual and audio response to attempted interaction before changing the entire level layout. If the system never receives the request, solve that problem with engineering first.
 
+## Floodline Rescue: test the player's prediction
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue example]], the bridge takes 18 seconds and the lift takes 12 seconds at the cost of a battery. Both are passable when the player arrives with 24 seconds remaining. A tester takes the lift because they think the flooded-looking bridge is blocked.
+
+| SSM space | What we know |
+|---|---|
+| System | Both routes are navigable. The bridge preserves the battery. |
+| Story | The bridge is portrayed as wet and damaged, and the lift has a visible battery socket. |
+| Mental model | The tester believes the bridge cannot be crossed. |
+
+Before changing the rules, show the player the junction in a separate test session and ask them to predict which route is usable and why. Don't tell them whether they're right yet. Then let them try their chosen route and observe when their understanding changes.
+
+```mermaid
+flowchart TD
+    A["Actual route state"] --> B["Perceivable cues"]
+    B --> C["Player expectation"]
+    C --> D["Route choice"]
+    D --> E["Observed result"]
+    E --> C
+```
+
+Change the presentation to distinguish a damaged but usable bridge from an impassable one. Keep the timer, travel times and costs unchanged. If players now recognize that both routes are possible, you have reason to investigate the original presentation as a cause.
+
+You can have a correct mental model without knowing every number. Knowing the bridge is slower but saves the battery may be enough to plan. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] helps turn that finding into a repeatable information pattern, while [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]] offers a way to test whether players can reason from cues.
+
 ## Further Reading
 
 - Grip, Thomas (2017). *The SSM Framework of Game Design*. Frictional Games developer blog.

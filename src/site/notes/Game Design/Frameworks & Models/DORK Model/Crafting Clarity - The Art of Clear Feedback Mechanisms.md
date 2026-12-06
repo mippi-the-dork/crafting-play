@@ -68,6 +68,31 @@ Check each important state in a representative playable situation.
 
 Prototype the cue and test it with players. Avoid fixing a misleading rule by making its feedback louder. Sometimes the problem is what the game is doing, not how it's telling the player about it.
 
+## Design feedback for interrupted actions
+
+A player holds interact to repair a broken generator. The animation starts, the progress bar fills and the generator eventually powers another system. What happens if the player releases the button halfway through, receives damage or loses power while interacting?
+
+Define the action lifecycle before designing the effects.
+
+```mermaid
+flowchart TD
+    A["Request repair"] --> B{"Eligible?"}
+    B -->|No| C["Explain rejection"]
+    B -->|Yes| D["Repair in progress"]
+    D --> E["Interrupted"]
+    D --> F["Complete"]
+    E --> G["Communicate retained progress"]
+    F --> H["Confirm powered state"]
+```
+
+The start of the animation should confirm that the interaction has begun, not that the generator is repaired. The completion cue should respond to the authoritative gameplay result. If progress is lost on interruption, that should be clear. If retained, the player should know where they'll resume.
+
+Design and engineering should agree on which events are emitted by the interaction state and which cues are purely decorative. Art and audio can then respond to those events without inventing different completion rules for each generator.
+
+Test rejected requests, interruptions at the final frame, restarting and reloading a saved state where applicable. A successful repair test alone won't expose a cue that plays when the action has already been cancelled.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|gameplay state ownership]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]] for the state contract. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for timing and responsiveness.
+
 ## Further reading
 
 - Norman, Don. *The Design of Everyday Things*. Revised and expanded edition, 2013.

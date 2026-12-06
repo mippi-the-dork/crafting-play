@@ -678,6 +678,28 @@ Transparency alone doesn't make a system ethical. A clear but coercive consequen
 | Affordance and intent | Available action and rules | Exploration/Curiosity | Mechanics, story and technology | Mechanics | Autonomy | Empowerment of Creativity and Feedback (CD3) |
 | Audiovisual and tactile | Action and experience | Multiple possible emotions | Presentation and technology | Dynamics and experience | Competence | Accomplishment (CD2) |
 
+## Floodline Rescue: turn a local fix into a shared pattern
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue prototype]], players choose between a 12-second lift that spends a battery and an 18-second footbridge that preserves it. Both can be crossed with 24 seconds remaining. One tester believes the bridge is blocked.
+
+You could tell the level designer to add a sign at that bridge. But another designer may build a flooded passage next week. What language will they use to communicate its state?
+
+Define a traversable-route pattern for the game.
+
+| State | Meaning | Example signal |
+|---|---|---|
+| Available | The player and survivor can pass | Visible continuous walkway and usable entry |
+| Conditional | A known requirement must be met | Lift socket, power indicator and accessible requirement cue |
+| Blocked | No traversal is currently possible | Physical obstruction and a distinct blocked-state signal |
+
+The cues are examples, not mandatory visual tokens for every game. Make the meaning consistent, and give players a way to recognize the difference without relying on color or text alone.
+
+Create a reusable route-state component or shared authoring contract with the team. It should expose the authoritative state and allow environment art, audio and interface to react to it. If a designer marks a passage Available but collision prevents passage, flag the discrepancy in the level review or an automated validation check where feasible.
+
+Test the pattern in a second location without teaching it again. See whether players can infer its meaning and whether a different designer can author it correctly. A successful local fix is not enough to establish a reusable pattern.
+
+[[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] helps identify the mismatch between the actual rule and the player's belief. Clarity goes further by asking how that meaning remains reliable across content and across production. See [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable gameplay patterns]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|the design tooling practice exercise]].
+
 ## Further Reading
 
 - Clarity Design System team (originally VMware). *Clarity Design System* documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.

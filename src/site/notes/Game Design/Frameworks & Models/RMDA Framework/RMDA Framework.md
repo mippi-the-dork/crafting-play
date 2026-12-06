@@ -248,6 +248,26 @@ The following checklist is a Crafting Play production application.
 
 [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful for recording the experience hypothesis before implementation. [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help when revisiting a shipped system.
 
+## Floodline Rescue: make the design vocabulary useful to the team
+
+The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue prototype]] has a 24-second deadline, a lift that takes 12 seconds and consumes a battery, and a bridge that takes 18 seconds without consuming it.
+
+Drawing on the published RMDA categories, here's one possible classification for this particular game. The importance of a mechanic depends on the design. It isn't an inherent property of a verb.
+
+| Authored mechanic | Classification in this prototype |
+|---|---|
+| Move and stop | Implied, but document speed and stopping distance |
+| Guide a survivor | Core |
+| Spend a battery to operate the lift | Core |
+| Retain an unused battery across encounters | Core |
+| Mark a desired route with a waypoint | Extra, if introduced as an aid |
+
+Moving a survivor along a single route produces a relatively simple dynamic. Planning to save the battery for a future obstacle while managing the deadline is a more complex dynamic involving travel, resource persistence and time.
+
+Suppose the team shortens the bridge. A level designer changes distance, a programmer checks the travel-time logic, and a systems designer checks whether the saved battery remains worth the choice. Give everyone the same behavior hypothesis: players should compare time against later resource value. If they still never choose the bridge, check the evidence before adding another route.
+
+Use the classification in a feature definition or tuning record, not as a requirement to fill every category. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] provides the broader rules-to-experience view, while [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|parameters and tuning ranges]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]] help turn the vocabulary into decisions that the team can implement.
+
 ## Further Reading
 
 - Junior, Rogério, and Frutuoso Silva (2021). *Redefining the MDA Framework: The Pursuit of a Game Design Ontology*. Information, 12(10), 395. Sections 3 and 4 cover the taxonomy and its application.

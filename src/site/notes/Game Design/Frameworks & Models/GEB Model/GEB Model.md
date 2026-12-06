@@ -618,6 +618,24 @@ Use the following checklist as an applied design review. It does not replace the
 - [ ] Review play and learning outcomes after changes.
 - [ ] Record decisions, content versions and follow-up tests.
 
+## Floodline Rescue: can players win without learning?
+
+The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue prototype]] is an entertainment scenario. Imagine adapting it for a classroom exercise whose learning objective is comparing resource costs and time constraints. It isn't a simulation of real flood evacuation, and its fictional route rules should not be taught as safety guidance.
+
+The player starts with 24 seconds. The lift takes 12 and spends a battery. The bridge takes 18 and preserves it. In later examples, vary the available time and resource requirements.
+
+| Scenario | Time available | Later resource need | Expected reasoning |
+|---|---:|---|---|
+| Original | 24s | Battery useful later | Both routes can succeed. Compare cost and time margin. |
+| Short deadline | 15s | Battery useful later | Only the lift fits the deadline. |
+| Longer deadline | 30s | Battery required after rescue | The bridge can preserve a resource needed for the next task. |
+
+If the player always uses the lift, they might finish the original rescue without evaluating any trade-off. The third scenario tests a consequence of that habit.
+
+GEB's distinction between optional learning and learning needed to succeed is useful here. Review the published rubric for the game overview, educational content and overall balance. Then assess the learning goal separately. Give learners an unfamiliar scenario with different numbers, no route labels from the game, and ask them to explain which route is viable and why. This tests whether they can apply the idea beyond the original layout.
+
+Don't call a successful transfer test a GEB score. The rubric evaluates the game's design characteristics, while the transfer task provides evidence about what the learner understands. See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful trade-offs]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|the game mathematics practice exercise]].
+
 ## Further Reading
 
 - Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). *A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*. Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.

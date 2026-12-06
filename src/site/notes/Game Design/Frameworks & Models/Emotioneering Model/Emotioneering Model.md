@@ -677,6 +677,26 @@ Use the following checklist when the corresponding feature is relevant. Record t
 - [ ] Share evidence and decision ownership.
 - [ ] Consult qualified experts on sensitive material.
 
+## Floodline Rescue: give the player a reason to care
+
+The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue prototype]] asks the player to move a survivor to refuge under a deadline. The lift is quick and consumes a battery. The bridge is slower and preserves the battery.
+
+The rules can support urgency, but they don't establish a relationship. If this survivor is introduced at the junction with a label that says Rescue Target, the player may feel little beyond the challenge of finishing on time.
+
+Consider two versions that leave the route mechanics unchanged.
+
+| Moment | Functional version | Relationship-driven version |
+|---|---|---|
+| Before the junction | The survivor joins the player. | The survivor has previously helped the player through a small obstacle. |
+| At the junction | A waypoint indicates the refuge. | The survivor recognizes the route and shows concern about the incoming water. |
+| At safety | A completion message appears. | The survivor checks on the player and responds to the outcome. |
+
+The second version offers the player a reason to interpret the rescue as an act of care or reciprocity. It doesn't guarantee that they will. Avoid treating gratitude as a purchase or telling a player how they're supposed to feel.
+
+If you test the relationship intervention, keep essential route information equivalent between versions. Otherwise, different success rates may come from better instructions rather than a stronger connection. Observe whether the survivor's identity influences how players describe the experience, not just whether more players complete it.
+
+This is a Crafting Play application inspired by Freeman's character and emotional design work, not a named technique from his book. [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11]] can help identify candidate motivations, and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|emotional bonds]] examines the relationship itself. Try applying the approach in [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]].
+
 ## Further Reading
 
 - Freeman, David E. (2003, copyright 2004). *Creating Emotion in Games: The Craft and Art of Emotioneering*. New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.

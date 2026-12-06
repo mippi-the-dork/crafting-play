@@ -311,6 +311,25 @@ This is a Crafting Play working checklist, built around the published three pill
 
 [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] provides a structure for investigating an existing design. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] helps turn an early idea into a testable hypothesis.
 
+## Floodline Rescue: review the experience as it unfolds
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue scenario]], the player has 24 seconds to take a survivor to safety. The lift is faster but consumes a battery. The bridge takes longer and preserves it.
+
+The blueprint describes why the station is flooding, who needs help, what's at stake and the intended choice. The mechanics define the timer, travel and battery rules. The interface includes the visible water, lift controls, survivor movement, sound and any HUD information. These are all parts of Design in DDE.
+
+Now look at what the experience becomes over time.
+
+| Moment | Sensory experience | Thought and possible feeling |
+|---|---|---|
+| Arrive at junction | Water audible below, two visible routes | Assess options, anticipate danger |
+| Choose route | Battery slot or bridge entrance | Weigh resource cost against time |
+| Travel | Survivor follows, water continues rising | Track progress, feel urgency |
+| Reach safety | Refuge closes against water, survivor recovers | Recognize success, possible relief |
+
+Timing matters. Suppose the survivor thanks the player before reaching refuge because a dialogue trigger fires as the route starts. That changes the sensory and emotional journey even though the rescue rules are correct. Or a long forced camera shot cuts across the decision window and prevents the player from assessing the routes.
+
+Capture a recording of the whole sequence, not just a screenshot of the junction. Annotate when information arrives, when decisions occur and when the player reports a change in feeling. [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|The Elemental Tetrad]] helps review dependencies across disciplines, while DDE gives you a way to inspect how the authored elements turn into the experience over time. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|the cross-discipline exercise]].
+
 ## Further Reading
 
 - Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). *Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*. In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.

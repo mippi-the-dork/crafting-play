@@ -49,3 +49,20 @@ Record behavior, self-reported emotion and the relevant game state separately. A
 Narrative context, the player's understanding and the systems available to them change over time. An early enemy that feels threatening may become familiar once players learn how it works. That's often appropriate. But if the design still depends on fear, the encounter may need a different source of uncertainty, or the emotional objective needs to change.
 
 Write down what you learned in playtests and what the next build will change. Check interpretations across different players, including people with different accessibility needs and familiarity with the genre. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] to track changes across the experience instead of trying to maximize emotional intensity in every scene.
+
+## Check whether the situation supports the intended feeling
+
+Imagine you want players to feel relief after crossing a dangerous flooded station. The timer, audio and rising water suggest urgency. But an experienced player knows the layout so well that the crossing becomes routine. A new player may spend most of the encounter trying to understand the controls.
+
+| Player report | Plausible explanation | Next investigation |
+|---|---|---|
+| "I was worried about the survivor." | The stakes mattered to them. | Ask what they were trying to protect. |
+| "I was stressed about the controls." | Input uncertainty competed with the intended threat. | Observe interaction attempts and rejected actions. |
+| "I knew I had plenty of time." | Prior knowledge reduced uncertainty. | Compare the first visit with a repeat visit. |
+| "I didn't really care." | The consequence or relationship lacked meaning. | Examine prior context before increasing the timer pressure. |
+
+These explanations are hypotheses, not classifications of players. A single person can experience several of them at once.
+
+Don't try to make every return visit feel exactly like the first. The same hazard can provide fear during a first encounter, confidence on a second and satisfaction after mastering a more demanding variant. Decide whether that change supports the game's intended experience.
+
+Use [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|the 6-11 Framework]] to explore different motivations, and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] to test whether the player's own account supports your interpretation. The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|Floodline Rescue example]] gives you a small scenario for comparing those lenses.

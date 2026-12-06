@@ -237,6 +237,22 @@ There isn't a one-to-one mapping between the eight Octalysis drives and the thre
 
 Relatedness is not a requirement that all players talk or group. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] for practical social participation choices.
 
+## Floodline Rescue: separate taking the action from owning the outcome
+
+The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue example]] gives the player a faster battery-powered lift and a slower bridge. The deadline creates a challenge, but the challenge alone doesn't tell you whether playing it supports psychological need satisfaction.
+
+| Need | Design opportunity | Potential frustration |
+|---|---|---|
+| Autonomy | Choose the route based on a personally meaningful trade-off | The visually blocked-looking bridge makes the choice feel forced |
+| Competence | Learn the routes and make a plan that works | Unreliable survivor movement invalidates a plan the player understands |
+| Relatedness | The survivor or a cooperating teammate responds meaningfully to the player's help | A teammate can't contribute or is blamed for a failure they couldn't prevent |
+
+Now compare a version with an automated evacuation against the version where the player chooses the route. Both might have the same completion rate. Ask whether players felt responsible for the outcome and able to carry out their plan.
+
+These are informal interview questions based on the needs studied by PENS researchers, not the validated PENS questionnaire or a way of assigning a numerical need-satisfaction score. A player may prefer the automated version for accessibility, pacing or story reasons. Choice quantity alone isn't autonomy.
+
+If your question is why the player returns for another rescue reward, [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]] offers a different vocabulary. If you're examining the behavior produced by the timer and travel rules, start with [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]]. For test design and interpretation, see [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the UX practice exercise]].
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. *The Motivational Pull of Video Games: A Self-Determination Theory Approach*. Motivation and Emotion, 2006.

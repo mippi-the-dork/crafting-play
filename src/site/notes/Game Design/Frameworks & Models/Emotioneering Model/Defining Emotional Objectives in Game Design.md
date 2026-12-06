@@ -46,3 +46,24 @@ Give emotionally demanding moments space. #Final_Fantasy_X offers examples of em
 Use mechanics as well as presentation. #Hollow_Knight is useful for studying how exploration, tension, isolation and relief can change across interconnected areas. #Minecraft is useful for looking at how consistent visual language and rules give players room to find their own meaning through play. Neither example establishes how the original studio documented or revised emotional objectives.
 
 Write the objective into the feature or encounter brief. Assign ownership for the relevant work, build a prototype and use feedback to revise it. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for placing changes in emotional intensity across the game.
+
+## Turn an emotional objective into a production brief
+
+An objective should give the team enough information to act without prescribing every asset. Suppose your target for a rescue encounter is concern for a survivor, followed by relief when they reach safety.
+
+Write the brief around the experience rather than a shopping list of effects.
+
+| Requirement | What the team needs to know |
+|---|---|
+| Trigger | The player finds the injured survivor before the route decision. |
+| Stakes | The survivor may not reach refuge in time without help. |
+| Agency | The player chooses how to evacuate them. |
+| Resolution | Safety is confirmed only after the survivor arrives. |
+| Non-goal | Don't use an unavoidable loss to force the intended response. |
+| Evidence | Players can explain the stakes, and describe the outcome in their own words. |
+
+The level designer can arrange the junction, the AI designer can define survivor behavior, and art and audio can support readable threat and relief cues. Engineering needs the expected state transitions and interruption rules. None of them need to be told that the player will feel relief at precisely 18 seconds.
+
+If the prototype shows players worrying only about losing a currency reward, revise the relationship or consequence before commissioning more dramatic presentation. If they don't recognize the rescue as complete, fix the state communication first.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] for the surrounding experience and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|the cross-discipline practice exercise]] to rehearse a handoff. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|defining success metrics]] before assigning a numerical target to an emotional response.

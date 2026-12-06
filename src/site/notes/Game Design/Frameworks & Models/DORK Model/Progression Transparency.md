@@ -90,6 +90,25 @@ Test the system at the beginning, midway through and after a long absence. Ask p
 
 Compare those findings with your intended experience and make targeted changes. See [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] and [[Game Design/Frameworks & Models/DORK Model/Player-Centric Decision Making\|Player-Centric Decision Making]] for the process.
 
+## Handle progress that doesn't count twice
+
+Imagine a cooperative challenge that unlocks a tool after three distinct rescue missions. A player completes missions A and B, leaves the game, then repeats B with a friend. Repeating a mission helps the friend but doesn't advance the first player's unlock.
+
+| Event | Player's progress | Message |
+|---|---:|---|
+| Complete A | 1/3 | Mission credited |
+| Complete B | 2/3 | Mission credited |
+| Repeat B | 2/3 | Already credited for this unlock |
+| Complete C | 3/3 | Tool unlocked |
+
+If the game only shows a progress bar, the repeated mission looks like a bug. Explain the eligibility rule before players commit their time, and confirm after the mission whether credit was new, already earned or ineligible.
+
+Shared progress adds more edge cases. Can a player join near the end? What happens if they disconnect before completion? Which event writes the persistent credit? Engineering needs to ensure repeated completion messages don't award the same unlock twice, while design defines the actual eligibility rules.
+
+Don't hide these conditions in a long tooltip that nobody sees at the point of decision. Test the mission selection view and the completion screen together. Keep the current state available when players return after an interruption.
+
+Use [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] for shared credit, [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for implementation boundaries, and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the UX practice exercise]] to test whether the player can explain why their progress changed or didn't.
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, *GameFlow: A Model for Evaluating Player Enjoyment in Games* (2005), *ACM Computers in Entertainment*.

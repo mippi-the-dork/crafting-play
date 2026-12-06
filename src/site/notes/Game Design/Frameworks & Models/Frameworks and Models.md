@@ -102,3 +102,60 @@ Some of these tools describe player experience, some organize game elements, and
 For a first design exercise, choose one model, write a hypothesis, and test it. If the question changes, choose another model rather than forcing the first one to explain everything.
 
 Use the [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] to apply a small number of these lenses to a first prototype, rather than reading every model before making anything.
+
+## One design problem, thirteen ways to examine it
+
+### Floodline Rescue
+
+Use this small fictional prototype to compare the frameworks without changing the game each time. You're evacuating an injured survivor from a flooding station. There are two ways out, and the player has one battery.
+
+| Route | Travel time | Cost |
+|---|---:|---|
+| Powered lift | 12 seconds | One battery |
+| Footbridge | 18 seconds | None |
+
+The player has 24 seconds when they reach the junction. These times include the survivor's travel. The battery can be used in the next encounter if saved. Neither route contains another random hazard. Start with paper, tokens and a timer, or greybox the two routes if you need to test movement and communication.
+
+```mermaid
+flowchart TD
+    A["Junction: 24s left"] --> L["Lift: 12s, spend battery"]
+    A --> B["Bridge: 18s, keep battery"]
+    L --> S["Survivor reaches safety"]
+    B --> S
+```
+
+The intended experience is tension from deciding what to spend now and relief when the survivor reaches safety. A playtester takes the lift immediately, then says they thought the bridge was blocked. That's an observation from an invented test, not evidence that the lift is overpowered.
+
+| Model | First question to investigate |
+|---|---|
+| [[Game Design/Frameworks & Models/MDA Framework/MDA Framework#Floodline Rescue: separate the rule from its effect\|MDA]] | Does the cost and timer create a trade-off people actually consider? |
+| [[Game Design/Frameworks & Models/AGE Framework/AGE framework#Floodline Rescue: build from actions to an activity\|AGE]] | Can the player perform the actions needed for each route? |
+| [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework#Floodline Rescue: make the design vocabulary useful to the team\|RMDA]] | Which authored mechanics and combined behaviors produce route choice? |
+| [[Game Design/Frameworks & Models/DDE Model/DDE Model#Floodline Rescue: review the experience as it unfolds\|DDE]] | Does the player's sensory and decision-making experience unfold as planned? |
+| [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model#Floodline Rescue: align all four elements before tuning\|Elemental Tetrad]] | Do the world, rules, presentation and technology support the same rescue? |
+| [[Game Design/Frameworks & Models/SSM Framework/SSM Framework#Floodline Rescue: test the player's prediction\|SSM]] | Why does the player believe the bridge is blocked? |
+| [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Floodline Rescue: turn a local fix into a shared pattern\|Clarity]] | How do we communicate route availability consistently across the game? |
+| [[Game Design/Frameworks & Models/DORK Model/DORK Model#Floodline Rescue: make a decision worth keeping\|DORK]] | Does the choice serve the design, fit the other systems, stay reliable and occur at the right moment? |
+| [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework#Floodline Rescue: similar behavior, different reasons\|6-11]] | Do care and survival provide reasons for the player to act? |
+| [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model#Floodline Rescue: give the player a reason to care\|Emotioneering]] | Does this survivor matter to the player beyond the timer? |
+| [[Game Design/Frameworks & Models/PENS Model/PENS Model#Floodline Rescue: separate taking the action from owning the outcome\|PENS]] | Does the rescue support autonomy, competence or relatedness? |
+| [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework#Floodline Rescue: audit the incentive before adding another one\|Octalysis]] | What drives participation, and what pressure does the reward create? |
+| [[Game Design/Frameworks & Models/GEB Model/GEB Model#Floodline Rescue: can players win without learning?\|GEB]] | If this were a learning game, could the player succeed without learning the intended skill? |
+
+The individual pages contain their own Floodline Rescue analysis. The example is a Crafting Play teaching scenario, not a case study published by any of the framework authors.
+
+### Choose the next test, not another framework
+
+Start with SSM if a player misunderstands the bridge. Observe their prediction before revealing the rule. Use Clarity if the same misunderstanding appears elsewhere or needs a shared solution. Once both routes are understood, use MDA or AGE to examine whether the choice produces the behavior you want. Use PENS or an emotional design lens if the choice works but the experience still misses its target.
+
+```mermaid
+flowchart TD
+    A{"Understand the choice?"} -->|No| B["SSM or Clarity"]
+    A -->|Yes| C{"Behavior as intended?"}
+    C -->|No| D["AGE or MDA"]
+    C -->|Yes| E["PENS or emotional lenses"]
+```
+
+This isn't a required order. If the survivor cannot enter the lift because of a collision problem, fix that with the appropriate developer before trying to measure player motivation.
+
+Record your hypothesis, the one change you're testing, the evidence and the decision owner in the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]]. For hands-on practice with interdisciplinary constraints, try the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|cross-discipline design practice exercise]]. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to avoid changing every suspect rule at once.

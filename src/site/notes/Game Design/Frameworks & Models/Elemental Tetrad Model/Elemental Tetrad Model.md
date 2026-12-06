@@ -192,6 +192,25 @@ Schell's Lens of the Elemental Tetrad invites designers to consider the four ele
 
 Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] or [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] to record unresolved dependencies, the evidence needed and who owns the next test.
 
+## Floodline Rescue: align all four elements before tuning
+
+The [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue prototype]] gives the player 24 seconds to evacuate a survivor. The lift takes 12 seconds and consumes a battery. The bridge takes 18 seconds and preserves the battery.
+
+Say the bridge is presented as a broken structure because the art team received an earlier version of the level layout. The mechanic allows passage and the player believes it doesn't. That is not a reason to increase the reward for crossing.
+
+| Element | What must agree with the design |
+|---|---|
+| Mechanics | Both routes permit the survivor to travel under the specified costs and timing. |
+| Story | The station's condition explains why each route is available or restricted. |
+| Aesthetics | The bridge looks passable, and the lift communicates its power requirement. |
+| Technology | Navigation, collision, interaction and timekeeping support both routes. |
+
+Invite the relevant disciplines to review the junction together. The level designer owns the spatial design, but may need a programmer to investigate survivor navigation and an environment artist to correct the broken-looking bridge. The narrative designer can establish what the survivor knows without turning dialogue into the only source of essential information.
+
+Don't assume every discrepancy is a conflict. A route can look dangerous and still be usable. If the player needs to distinguish danger from impossibility, the game must support that distinction.
+
+Use [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] to examine the player's interpretation and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to establish reusable cues. Schell's four elements give you a way to notice the dependency before assigning work. The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|cross-discipline practice exercise]] is a good way to rehearse this kind of review.
+
 ## Further reading
 
 - Jesse Schell, *The Art of Game Design: A Book of Lenses*, second edition, chapter The Game Consists of Elements, especially the four basic elements and Elemental Tetrad discussion. Chapter 5, pp. 51-53, Figure 5.3 and Lens 9.

@@ -622,6 +622,24 @@ Imagine a prototype where players can dodge twice before recovering stamina. The
 
 Don't assume the stamina meter is the problem. If players cannot read the enemy, making dodge cheaper might hide the issue rather than fix it. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] offer related ways to examine player expectations and feedback. Record the question and the results in the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]].
 
+## Floodline Rescue: separate the rule from its effect
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared Floodline Rescue example]], a player has 24 seconds to evacuate a survivor. The lift takes 12 seconds and spends a battery. The bridge takes 18 seconds and preserves it for later.
+
+Imagine that every tester uses the lift, even when they understand both routes. You want players to weigh immediate safety against saving the battery. Instead, the rule combination is producing an automatic choice.
+
+| Test version | Mechanics change | Predicted dynamics |
+|---|---|---|
+| A | Original rules | Players may prefer the extra six seconds of safety. |
+| B | Lift takes 15 seconds | Players may give up the smaller time saving to keep the battery. |
+| C | Original timing, show a later use for the battery | Players may plan beyond the current rescue. |
+
+Run B and C as separate comparisons against A. Measure route choice, decision time and arrival time. After play, ask what players thought they were giving up and whether they felt tension or merely wanted to finish quickly.
+
+If players didn't know the bridge was available, changing travel times is premature. [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] helps investigate their understanding, while [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] helps define how the game communicates the route state.
+
+The MDA question isn't whether both routes receive equal use. It's whether the rules generate meaningful behavior and support the intended experience. A 90/10 split may be entirely reasonable if different player priorities or encounter states explain it. Try the [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|systems design practice exercise]] and use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] before treating a route distribution as evidence of enjoyment.
+
 ## References
 
 - Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). *MDA: A Formal Approach to Game Design and Game Research*. AAAI Workshop on Challenges in Game AI.

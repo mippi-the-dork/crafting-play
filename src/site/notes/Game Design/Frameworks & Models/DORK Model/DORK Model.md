@@ -646,3 +646,21 @@ A player says an action feels heavy. Deliberate Design asks whether the commitme
 
 [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] gives you the diagnostic stages and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] provides a controlled example that separates eligibility from confirmation delay.
 
+## Floodline Rescue: make a decision worth keeping
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue example]], the lift costs a battery and takes 12 seconds. The bridge takes 18 seconds for no battery cost. The player has 24 seconds to reach safety with the survivor.
+
+Suppose someone proposes awarding extra currency if the player takes the bridge. Before implementing that request, put the decision through the four DORK lenses.
+
+| Lens | Question to resolve |
+|---|---|
+| Deliberate Design | Is the desired behavior resource planning, or are we trying to make both routes equally popular? |
+| Organic Integration | Does a currency payout fit the rescue and the existing economy, or is the saved battery already the reward? |
+| Reliable Consistency | Will players understand why the apparently slower route earns more? Do similar resource choices follow compatible rules? |
+| Kairos Moments | When should the player learn the value of the saved battery, and when should its later opportunity occur? |
+
+The first useful change might be communicating the future battery use before the route decision. That would give the player a reason to consider it without introducing an extra currency.
+
+Record the decision as a hypothesis: making the battery's future value readable will lead more players to consider the bridge without increasing confusion or undermining the urgency of the rescue. Keep the travel times and costs unchanged for that first test. Watch for hesitation, route choice and whether the player can explain what they intended to save.
+
+DORK isn't a score that tells you which feature wins. These four principles help you identify what needs to be true for a decision to fit the game. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] can help test the resulting behavior and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] can help establish the information language. See [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|the Concept Stress-Test Workbook]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]].

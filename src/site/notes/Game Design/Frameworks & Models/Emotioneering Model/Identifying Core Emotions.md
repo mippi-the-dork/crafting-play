@@ -84,3 +84,22 @@ Meaningful feedback lets players understand the effects of their choices. That's
 | Feedback systems | Signals that help players understand actions, changes and consequences. |
 
 Use the language the team already understands. A one-sentence target with a testable scenario is more useful than a long glossary copied into every feature document.
+
+## Separate sustained feelings from moments of contrast
+
+Imagine a horror level that should create dread during exploration. An enemy appears unexpectedly and the player experiences a short burst of fear. After escaping, they reach a shelter and have time to recover.
+
+Dread is the recurring target, while fear and relief support it at particular moments. You don't need every room to increase the same emotional intensity.
+
+| Beat | Source of the feeling | Design choice |
+|---|---|---|
+| Approach | Uncertainty about what is ahead | Partial evidence and a readable route |
+| Encounter | A threat becomes immediate | Clear attack cues and useful defensive actions |
+| Escape | The player acts under pressure | A viable retreat with a cost or time limit |
+| Shelter | The threat is no longer immediate | A dependable safe state and room to plan |
+
+If the shelter can be invaded without warning, it may lose the ability to provide relief. That could be an intentional change in one exceptional encounter, but it shouldn't become the accidental rule everywhere.
+
+When you review the level, mark each beat with the intended feeling, its reason and the player's available response. Ask what would happen if you removed the music, changed the resource constraint or made the threat fully visible. The answers help identify which design elements actually support the emotional target.
+
+See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]], [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]].

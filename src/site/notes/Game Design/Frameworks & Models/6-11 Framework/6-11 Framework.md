@@ -462,6 +462,25 @@ Use the checklist with a small prototype and record a concrete piece of evidence
 - [ ] Distinguish frustration with the interface from frustration with the challenge.
 - [ ] Check visual and audio feedback for clarity, intensity and sensory access.
 
+## Floodline Rescue: similar behavior, different reasons
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue exercise]], the player can take a quick lift by spending a battery or a slower bridge and preserve the resource. Both routes are viable at the beginning of the encounter.
+
+Two players choose the lift. One is worried about the survivor. The other is collecting mission completions as quickly as possible. Their action is identical, but their reasons may not be.
+
+Use Dillon's categories to form alternative hypotheses.
+
+| Possible motivation | What might support it | What to investigate |
+|---|---|---|
+| Protection / care / nurture | The survivor depends on the player's help | Did concern for the survivor influence the choice? |
+| Survival | The station is flooding and the player risks getting trapped | Was the player protecting themselves? |
+| Greed or collecting | The saved battery has later value | Did preserving resources matter to their plan? |
+| Exploration / curiosity | The bridge provides another route through the station | Did the player want to see what lay beyond it? |
+
+Try asking the player what they were considering at the junction, before introducing a list of emotions or motivations. If a tester says they felt fear, ask what they thought could happen. Fear of failing an arbitrary timer is not necessarily the same experience as fear of losing someone.
+
+These are hypotheses informed by 6-11, not categories you can reliably assign to a person from one action. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] helps examine how the relationship gives the rescue meaning, and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] provides a separate account of need satisfaction. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]].
+
 ## Further Reading
 
 - Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*. A K Peters.

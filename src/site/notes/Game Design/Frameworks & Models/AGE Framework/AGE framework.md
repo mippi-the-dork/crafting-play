@@ -358,6 +358,26 @@ For the same encounter, a player interested in exploration may react differently
 | Rules and gameplay | Mechanics, dynamics | Context for instincts and emotion | Mechanics, story, presentation | Goals, rules and threats | Autonomy, competence, relatedness hypotheses |
 | Goals and experience | Aesthetics | Emotional experience | All four aspects | Meaningful interpretation | Reported need satisfaction |
 
+## Floodline Rescue: build from actions to an activity
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared Floodline Rescue example]], the player leads a survivor to safety before 24 seconds expire. The battery-powered lift costs the battery and takes 12 seconds. The bridge costs nothing and takes 18 seconds.
+
+Before creating the station, list the actions you actually need. Moving, guiding a survivor and inserting a battery are player actions. Choosing an evacuation route is a gameplay activity built from those actions under rules. The objective is to reach safety, and the intended experience is tension followed by relief.
+
+| Element | Prototype requirement |
+|---|---|
+| Actions | Guide, move, insert battery |
+| Rules | A powered lift requires a battery. The bridge remains passable. |
+| Gameplay | Assess and execute a route while managing the survivor and resource. |
+| Goal | Reach refuge before the timer expires. |
+| Experience | A meaningful decision under time pressure, followed by relief. |
+
+If the survivor must be carried, rather than guided, you have changed the available actions and potentially the whole activity. Can the player insert the battery while carrying? Will dropping the survivor cost time? Can the survivor climb onto the bridge?
+
+Greybox both routes using the same movement and interaction contract. Record the actual actions required and the time each takes. If a route requires an unintended sequence of drop, interact and pick up, the reported 12-second travel time may not represent the activity you're asking players to perform.
+
+[[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] helps investigate how the rules combine to produce route preferences. AGE is especially useful here when you need to specify the verbs and the activity before tuning them. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|designing player actions]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]].
+
 ## Further Reading
 
 - Dillon, Roberto (2010). *On the Way to Fun: An Emotion-Based Approach to Successful Game Design*.

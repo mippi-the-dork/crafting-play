@@ -220,6 +220,26 @@ These are different frameworks with different origins. Don't merge their categor
 | Experience phases | What changes as players become familiar with the game? | Expectations, learning, choices and what happens at completion. |
 | CD3 (creative feedback) | Can an informed player express an idea and test it? | Available systemic interactions and how the game communicates their consequences. |
 
+## Floodline Rescue: audit the incentive before adding another one
+
+In the [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|shared rescue example]], the player chooses between spending a battery to save time or taking the longer bridge and keeping it for later. The rescue already provides several reasons to participate.
+
+Imagine a producer asks for a bonus streak that resets if the player fails to rescue someone. Before adding it, use Octalysis to inspect the motives the feature might support or interfere with.
+
+| Core drive | Possible contribution to the rescue |
+|---|---|
+| CD1: Epic Meaning and Calling | Helping someone because the situation matters to the player |
+| CD2: Development and Accomplishment | Learning the routes and improving execution |
+| CD3: Empowerment of Creativity and Feedback | Discovering useful plans and seeing their effects |
+| CD5: Social Influence and Relatedness | Coordinating or caring about another character |
+| CD8: Loss and Avoidance | Wanting to protect the current survivor or preserve an earned streak |
+
+A deadline inside the rescue and a penalty for not returning tomorrow are different design choices. The first can support a bounded challenge. The second may create pressure outside the play session. A longer streak doesn't establish that the rescue became more enjoyable.
+
+Compare the base encounter with an optional mastery goal, such as demonstrating two successful routes across separate attempts. Let players stop without losing prior progress. Investigate whether they return because the activity still interests them or because they're afraid of losing a reward.
+
+Octalysis can help you name proposed incentives. It doesn't establish the psychological effect of a particular implementation. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] offers a separate research-based perspective on need satisfaction, and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] examines how the payout changes decisions. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|healthy engagement]].
+
 ## Further reading
 
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.
