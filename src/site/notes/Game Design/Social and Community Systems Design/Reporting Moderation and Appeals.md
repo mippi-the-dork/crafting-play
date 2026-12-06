@@ -52,3 +52,33 @@ Offer relevant categories and a description field where appropriate. Explain wha
 Avoid designing public punishment feedback that lets a group infer which person reported them. A report ID can help support locate a case without exposing the contents to other players.
 
 Electronic Arts' *Positive Play Charter* and its account restriction appeal documentation are examples of distinguishing conduct expectations, protection and enforcement processes. They aren't a substitute for policies tailored to your game. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
+
+## Trace a report without exposing a player
+
+In this hypothetical multiplayer game, A reports unwanted contact from B after a match. A chooses to block B at the same time. The report and block are distinct operations. The block takes effect according to the approved contact policy, whether or not the report succeeds.
+
+| Stage | Player-facing result |
+| --- | --- |
+| Submit | Show what will be sent |
+| Receipt | Confirm accepted report ID |
+| Triage | No public declaration of guilt |
+| Review | Restricted to authorized staff |
+| Decision | Share only approved outcome information |
+| Appeal, where available | A separate reviewed process |
+
+The receipt lets A know the concern was accepted, not that B was found responsible. If the report response is lost, retry with the same submission identity or provide a safe route to check receipt. Do not create duplicate cases from one request by accident.
+
+A review may establish a policy violation, determine that the evidence does not support one, or require more information. The designers do not define sanctions alone. Safety, privacy and moderation specialists own decisions about evidence requirements, authorized access, retention and review policy. Do not specify a universal retention duration or appeal entitlement without their guidance.
+
+## Review the experience from both sides
+
+- [ ] The reporter can obtain protection without waiting for review.
+- [ ] The reporter can distinguish submitted from unconfirmed.
+- [ ] Other participants cannot see who filed the report.
+- [ ] The reported person receives only the information permitted by policy.
+- [ ] The appropriate review or appeal route is discoverable when offered.
+- [ ] A closed case does not silently lift an individual's block.
+
+Test a false report in a synthetic environment, alongside duplicate submissions and a genuine report. Verify that staff tools and player-facing responses distinguish these cases without exposing protected evidence.
+
+Use [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing#Write a test for each affected person\|the social test matrix]] when specifying protection and review.

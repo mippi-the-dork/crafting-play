@@ -52,3 +52,28 @@ Compare return patterns against a clearly defined population and the reason for 
 In a playtest, let participants choose when to stop. Give them an option to continue with no extra reward and ask what they would choose and why. That's not a substitute for live data, but it can uncover motivations a return rate can't explain. See [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]].
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Read a cohort grid
+
+Consider three fictional first-play cohorts. Every cell contains the count of unique accounts with at least one qualifying session in that exact day window. A dash means the observation window has not finished.
+
+| Cohort | Eligible | Day 1 | Day 7 | Day 30 |
+| --- | ---: | ---: | ---: | ---: |
+| A | 100 | 50 | 25 | 12 |
+| B | 80 | 44 | 24 | - |
+| C | 60 | 30 | - | - |
+
+For day 7, both A and B have complete windows. The combined observed day 7 rate is (25 + 24) / (100 + 80) = 27.2%. Cohort C is excluded because it has not reached that window. Including C would report 49/240 = 20.4%, incorrectly treating unobserved return opportunities as absences.
+
+A blank window is not zero. If a day 7 window is complete with no qualifying returns, zero is valid. If data collection failed, mark the count unavailable and investigate.
+
+## Choose a second measure that tests the design intent
+
+An activity designed to give players a satisfying place to stop might reduce repeated check-ins while improving satisfaction. Imagine 30 of 100 participants return the next day under each of two versions. In one version, players describe a desire to try another route. In the other, they describe fear of losing earned progress. The identical rate cannot distinguish those motivations.
+
+Ask what happened when people stopped, whether rewards are durable, and whether their next session begins with interesting choices. When surveying, record who responded. People who no longer play may be less reachable.
+
+> [!TIP] Measure the choice, not just the return
+> A player who finishes an experience and chooses not to play again can be a successful outcome. Define the type of game and the reason to return before choosing the metric.
+
+See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry#Practice example: make a small funnel\|the sample event dataset]] for event quality and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|the interview chapter]] for evidence about motivations.

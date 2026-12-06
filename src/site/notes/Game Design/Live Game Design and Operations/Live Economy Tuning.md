@@ -49,3 +49,40 @@ In an economy with trade, extra currency may also change the asking prices of sc
 Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]] to trace consequences and [[Game Design/Multiplayer Design/Multiplayer Progression\|Multiplayer Progression]] to check advantages that carry into competitive activities. Compare changes to earning rate, item cost and access criteria before selecting an intervention.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Compare players behind the average
+
+The shop example above assumes identical income. For a different fictional economy, take five accounts in each of three groups. Every account begins the comparison at its observed balance. A four-day event grants an extra 5 credits per day to every account that participates on all four days. In this paper model, normal sources and sinks remain unchanged.
+
+| Group | Starting balances | Daily source / sink |
+| --- | --- | --- |
+| New | 0, 5, 10, 15, 20 | 12 / 10 |
+| Regular | 60, 80, 100, 120, 140 | 20 / 15 |
+| Established | 200, 250, 300, 350, 900 | 40 / 25 |
+
+For each account, calculate balance after four days as its starting balance plus four times daily net income. Compare baseline with an event that adds 20 credits per account.
+
+| Group | Baseline median | Event median |
+| --- | ---: | ---: |
+| New | 18 | 38 |
+| Regular | 120 | 140 |
+| Established | 360 | 380 |
+
+The established group ends the event with balances of 280, 330, 380, 430 and 980. Its greatest balance is far above the median. Stockpiles matter in an economy that lets players buy power or trade limited resources, even when new earning rates look fair.
+
+Total supply across these fifteen accounts begins at 2550. The ordinary four-day net flow is 440 credits. The event adds 300 more, ending at 3290. These are changes in credit supply, not evidence about actual market prices or player behavior.
+
+## Build your own tuning sheet
+
+Use one row per synthetic account. Columns can hold group, starting balance, base source per day, base sink per day, event participation days and extra grant per day. Compute baseline and event balances with separate formulas. Compare medians within each group and inspect the smallest and largest balances.
+
+Test these changes separately:
+
+- Double the extra grant.
+- Make participation optional and unequal across groups.
+- Let accounts spend a portion of surplus on a new sink.
+- Remove the event grant for future days without changing existing ownership.
+
+Write down assumptions about spending, eligibility and caps. If the model permits a sink larger than available funds, add a rule for rejected or partial spending rather than allowing a negative wallet by accident.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Resource Sources and Sinks]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|the balance modeling chapter]] for additional modeling guidance.

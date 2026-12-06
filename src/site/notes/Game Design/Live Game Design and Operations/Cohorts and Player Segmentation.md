@@ -40,3 +40,35 @@ When you investigate live data, preserve the population snapshot used to evaluat
 A useful segment has a clear design reason. For example, compare players who entered with the required tool equipped versus those who didn't. Avoid slicing the population into dozens of categories until an exciting difference turns up. Use [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] to assess a finding before changing rules.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Compare the same population mix
+
+The tutorial example above tells us what happened in the two observed populations. It does not tell us what would have happened if both versions had been played by the same mix of new and experienced players.
+
+For a second comparison, choose a fixed reference population with 50% new and 50% experienced players. This is a hypothetical reference population, not a claim about the actual player base.
+
+| Measure | Before | After |
+| --- | ---: | ---: |
+| New player rate | 20% | 30% |
+| Experienced rate | 80% | 85% |
+| Equal-weight estimate | 50% | 57.5% |
+
+The calculation for the first version is 0.5 × 20% + 0.5 × 80% = 50%. The second is 0.5 × 30% + 0.5 × 85% = 57.5%. The difference is 7.5 percentage points for this particular reference mix.
+
+Change the weights to match the original population, 10% new and 90% experienced. The before estimate is 74% and the after estimate is 79.5%. Both are useful answers to different questions. Neither removes all possible differences between the groups.
+
+> [!TIP] Keep actual counts beside adjusted rates
+> A weighted estimate is a model of a population mix. Do not replace observed counts with it. Record which weights were chosen, why, and how much evidence supports each group.
+
+## Plan the comparison before collecting results
+
+- [ ] Define the question, eligible population and observation window.
+- [ ] Freeze segment membership at a relevant point before the outcome.
+- [ ] Choose and record any reference weights.
+- [ ] Keep numerator, denominator and missing data visible.
+- [ ] Review small groups with the privacy and data owners before reporting them.
+- [ ] Record alternative explanations and what evidence would test them.
+
+A small segment may be too sparse to interpret or report safely. There is no universal safe group size. Limit access and choose aggregation rules with the responsible specialists.
+
+See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails#Choose the unit and the decision\|the experiment decision plan]] before treating differences between cohorts as evidence of causation.

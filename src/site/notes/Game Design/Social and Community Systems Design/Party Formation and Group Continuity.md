@@ -53,3 +53,38 @@ flowchart TD
 If a teammate disconnects during the search, define whether the party returns to forming, waits for reconnect or can continue with consent. The party and the matchmaking request are different pieces of state. Don't make one disappear just because the other failed.
 
 Check leader departure, changing the proposal while a confirmation is in flight and cancellation while a match is being offered. See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
+
+## Specify ready-state changes
+
+A fictional harbor crew consists of A, B, C and D. Each confirmation applies to the current proposal and membership. The proposal includes the mission, its duration and the difficulty. A starts as leader. The party exists independently of a matchmaking request.
+
+| Action | Rule for this exercise |
+| --- | --- |
+| All four confirm proposal 1 | Search may start |
+| D leaves during a search | Cancel request, keep party |
+| C changes difficulty as authorized leader | Create new proposal, clear confirmations |
+| B loses connection before match | Hold place briefly, invalidate search |
+| A leaves and C becomes leader | Reconfirm if proposal or membership changes |
+| Search finds no match | Remain together with explicit retry option |
+| A player declines rematch | Retain earned rewards and do not requeue them |
+
+In the first trace, everyone confirms proposal 1. D leaves while the matching service is searching. Cancel that request. The remaining three are still a party, but they haven't all agreed to a three-person mission. Create proposal 2 and request new confirmations.
+
+A delayed match offer for proposal 1 arrives after cancellation. It must not start an activity. Match offers and ready confirmations need to carry the identities of the intended group and proposal. Engineering defines the authoritative checks and race handling.
+
+## Prepare a party transition fixture
+
+```text
+Initial members and leader:
+Proposal and membership revision:
+Confirmation state per member:
+Current search request:
+Incoming action or delayed result:
+Expected party state:
+Expected search state:
+Expected player feedback:
+```
+
+Run the fixture again with leader departure, a failed search and a disconnect after a match actually starts. A party may reserve a slot while a match has different reconnect rules. Specify both rather than assuming they are interchangeable.
+
+See [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] for the match lifecycle and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery#Choose a decision rule for a shared resource\|the shared resource decision]] for group agreement.

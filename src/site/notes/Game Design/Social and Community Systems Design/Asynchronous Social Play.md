@@ -47,3 +47,35 @@ Record accepted contributions and the resulting eligibility separately from onli
 When a replay or marker becomes obsolete, hiding it may be less confusing than showing a path that no longer exists. Where historical comparisons matter, label the old rules instead of presenting them as current.
 
 Test a contribution, logout, completion by someone else and a later claim. Try duplicate submissions and a privacy change before the interaction is shown. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] to specify what persists.
+
+## Design a gift that can outlive a session
+
+In this fictional game, A can offer B one spare plank. The service reserves the plank while the offer is pending. B has 24 hours to accept, provided both accounts remain eligible and contact is permitted. No item is owned by B until acceptance commits. A can cancel before acceptance, and expiration returns the reservation to A.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Pending: Reserve plank
+    Pending --> Delivered: Accept
+    Pending --> Returned: Cancel or expire
+    Delivered --> [*]
+    Returned --> [*]
+```
+
+An offline recipient is not an error. The pending offer can be discovered later if it is still valid. If the recipient is deleted or becomes ineligible before acceptance, the offer is closed and the reservation is released under this example's rules.
+
+| Event | Expected result |
+| --- | --- |
+| Sender retries the same offer | One reservation |
+| Recipient logs out | Offer remains pending |
+| Recipient accepts before expiry | A loses one plank, B gains one |
+| Acceptance arrives at expiry | Offer has expired, reservation released |
+| Accept succeeds but response is lost | Retry returns delivered, no second plank |
+| Block takes effect before acceptance | Offer closes under contact policy |
+| Block takes effect after delivery | Ownership remains, further contact restricted |
+
+These are not universal gift rules. Some games use a mail system with different delivery guarantees. They must still specify when ownership changes and what makes an interaction no longer valid.
+
+> [!TIP] Separate delivery from acknowledgment
+> A recipient can receive something without being required to thank the sender or open a message. A gift is not permission for future requests.
+
+Use [[Game Design/Social and Community Systems Design/Social Affordances and Consent#Trace competing offers\|the permission trace]] to design acceptance and revocation, and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] for retry behavior. Test with synthetic accounts before supporting transfers that carry economic value.

@@ -42,3 +42,35 @@ Show concrete expectations. A learning room might allow retries, optional guidan
 Don't force players to disclose their experience level publicly to access basic activities. Let them choose a suitable activity and change their mind.
 
 Test the lobby twice with new players. First, let them rely on labels alone. Then include concrete expectations and a practice activity. Compare whether they pick a suitable group and can explain how to leave. See [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]] and [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]].
+
+## Follow a voluntary first group activity
+
+Imagine a small harbor repair game. Players can enter a practice dock alone or join a group repairing a bridge. The repair lobby previews the expected activity, communication options, reward ownership and exit policy. No voice or public experience declaration is required.
+
+| Step | New player | Returning player |
+| --- | --- | --- |
+| Discover | Find learning activity | Find changed activity rules |
+| Preview | Learn repair and time expectations | Compare changes to prior play |
+| Join | Choose a role or observe | Select familiar or new role |
+| Participate | Use signals and optional guidance | Relearn changed mechanics |
+| Finish or leave | Know earned rewards and next step | Know what still persists |
+
+Test the same activity with voice disabled. Show joint repair progress and meaningful signals such as "ready", "need help" and "stop". A silent player should not need to guess whether their action is helping. The team should also be able to distinguish no response from agreement.
+
+If a newcomer declines an invitation, the dock remains accessible. A declined player can later start their own activity or choose another group. On leaving the bridge at a safe checkpoint, the player retains already earned rewards. Unfinished repair work follows the stated policy.
+
+## Observe the first decision
+
+```text
+What the player expects:
+What information they use to choose:
+Whether the group requires optional communication:
+How a request is declined:
+What happens after a mistake:
+What the player understands about leaving:
+Evidence of a voluntary next interaction:
+```
+
+Test whether players choose a suitable activity and can explain the group rules, not whether they always accept an invitation. More invitations accepted does not automatically mean better belonging.
+
+Link to [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity#Specify ready-state changes\|the party state test]] when defining the join flow and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] for protective defaults.

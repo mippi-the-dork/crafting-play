@@ -57,3 +57,41 @@ See [[Game Design/Live Game Design and Operations/Live Game Design and Operation
 
 Social metrics depend on interaction exposure, reporting access and the precise meaning of recognition. See [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
 
+## Practice example: make a small funnel
+
+The following records describe one fictional event. Five accounts are eligible and all have completed observation windows. The activity supports multiple attempts, but the question is whether each account finishes at least once. A finish belongs to an attempt with the same account and attempt ID. Event IDs are unique per logical event.
+
+| Event ID | Account | Attempt | Event |
+| --- | --- | --- | --- |
+| 1 | A | a1 | Start |
+| 2 | A | a1 | Finish |
+| 2 | A | a1 | Finish |
+| 3 | B | b1 | Start |
+| 4 | B | b2 | Start |
+| 5 | B | b2 | Finish |
+| 6 | C | c1 | Start |
+| 7 | D | d1 | Finish |
+
+Account E has no events. Event 2 is a repeat delivery. The finish for D has no corresponding start record. Do not invent one.
+
+After deduplication there are seven records, four start records and three finish records. Three distinct accounts have a recorded start. Two have a finish with a matching start. D is a data-quality exception. Account E is not observed starting, but whether it actually started depends on instrumentation reliability.
+
+| Measure | Observed result |
+| --- | ---: |
+| Eligible accounts | 5 |
+| Accounts with start record | 3 |
+| Accounts with linked finish | 2 |
+| Observed start rate | 60% |
+| Observed linked finish among starters | 66.7% |
+| Observed linked finish among eligible | 40% |
+| Unmatched finish records | 1 |
+
+The observed rates do not certify actual completion rates while the missing-link issue remains unresolved.
+
+## Reproduce the result in a spreadsheet
+
+Create a raw-events tab with the four fields from the table. Keep the original data. On a second tab, remove duplicate event IDs only after checking that records with the same ID have identical meaning. Join finish records to start records using account and attempt ID. Flag unmatched finishes rather than deleting them.
+
+Create an eligible-account tab containing A through E and mark whether each has a recorded start and linked finish. Count the marked rows and divide by the relevant denominator. A missing or zero denominator needs its own result, not a false 0%.
+
+Try changing event 7 into a matching finish after adding a start for D. The observed linked finish count becomes three, and there are four starters. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|the cohort chapter]] to compare populations and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] to verify the event contract before deployment.

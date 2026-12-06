@@ -44,3 +44,31 @@ Now consider attaching 100 currency to each thanks. A premade group can repeated
 If you use recognition to help people discover communities, explain the specific activity it represents. Don't label someone safe simply because they have many commendations.
 
 Try a prototype with acknowledgment alone before adding progression. Observe whether players understand the categories and whether quieter contributors get noticed. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
+
+## Model unequal opportunities to be recognized
+
+Suppose a cooperative game allows one optional commendation per eligible sender-recipient-match combination. Three fictional players receive different numbers of opportunities.
+
+| Player | Opportunities | Thanks | Observed rate |
+| --- | ---: | ---: | ---: |
+| A | 100 | 30 | 30% |
+| B | 10 | 8 | 80% |
+| C | 40 | 16 | 40% |
+
+The total ranks A above C above B. The rate ranks B above C above A. Both answer different questions. Rate alone still ignores the context of each interaction, repeated partners and willingness to use the feature.
+
+```mermaid
+xychart-beta
+    x-axis ["A", "B", "C"]
+    y-axis "Thanks per eligible opportunity (%)" 0 --> 100
+    bar [30, 80, 40]
+```
+
+The comparison is descriptive, not a rating of helpfulness. B's eight votes may come from one recurring partner across matches. A may have had more opportunities in a mode where players disagree about what good cooperation means.
+
+An experiment can separate exposure from incentives. In one prototype the thank-you has no reward. In another, each thanks grants currency. Observe whether recognition becomes reciprocal or players feel pressured to vote. Do not test a system that is known to create harmful pressure on unsuspecting players.
+
+> [!TIP] Acknowledgment can be the reward
+> Let people recognize a contribution without converting approval into access, currency or an obligation to reciprocate.
+
+Use [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]] for useful measures and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the weighted population comparison]] for interpreting group differences. Keep recognition separate from policy enforcement and skill-based matchmaking.

@@ -48,3 +48,36 @@ An incident record should distinguish the scope confirmed by evidence from the s
 After the incident, turn the missing protection into a test or tool requirement. For example, a test that submits the same reward request twice and checks inventory would directly address a duplicate grant. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. For broader operational context, Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy edited *Site Reliability Engineering: How Google Runs Production Systems* (2016).
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Record the decision and the evidence
+
+Use the festival duplicate-reward example. QA reproduces the issue under revision 5. Revision 4 is confirmed to award one item. Support has four reports from revision 5, but the total affected population is not yet known. Engineering confirms a control exists to stop new claims without removing existing ownership.
+
+| Decision | Owner | Evidence or condition |
+| --- | --- | --- |
+| Containment | Incident lead with engineering | New claims can be paused independently |
+| Player impact | Design with support | Intended reward and known affected progression |
+| Scope | Engineering and data | Verified grant keys and rule revisions |
+| Recovery policy | Accountable feature owner with relevant teams | Approved treatment of missing and excess grants |
+| Reopen | Incident lead and QA | Validated fixed path and monitoring plan |
+
+The numbers in reports are not the number of affected accounts. A report might be duplicated, while another affected player may never report the problem. Keep unknown scope explicitly marked unknown.
+
+```text
+Player impact:
+Confirmed evidence:
+Suspected scope:
+Immediate containment and owner:
+Known safe alternatives:
+Decision and reason:
+Recovery approval:
+Verification and reopening criteria:
+Follow-up owner:
+```
+
+> [!TIP] Separate decisions from observations
+> "Four reports received" is an observation. "Pause new claims until reward correctness is verified" is a decision. "All affected players received two items" is not established by either statement.
+
+QA can rehearse the recovery using synthetic histories. Verify legitimate rewards remain usable, repeated requests never produce another grant, and the expected migration or fallback works on supported versions. Reopening is a separate decision from merging a fix.
+
+Use [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] to test correction rules and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility#Specify the release boundary\|the release boundary worksheet]] for the safe rollout.

@@ -46,3 +46,35 @@ Run these with scripted synthetic accounts in a controlled test environment. Che
 Write separate notes for design problems, implementation defects and conduct policy questions. A designer can change an incentive or clarify a rule, but shouldn't improvise moderation sanctions for real players.
 
 For playtests with people, describe the scenario in advance, provide a way to stop and avoid asking participants to endure harmful interactions. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+
+## Write a test for each affected person
+
+Social tests often need more than one viewpoint. Take the shared traversal boost in [[Game Design/Social and Community Systems Design/Social Affordances and Consent#Trace competing offers\|Trace competing offers]]. A is the sender, B is the recipient, and C observes the activity. All accounts are synthetic and are used in an approved environment.
+
+| Condition | Sender A | Recipient B | Observer C |
+| --- | --- | --- | --- |
+| Valid offer accepted | Sees reserved action | Knows what is accepted | Sees permitted gameplay state |
+| Decline | Receives neutral result | Retains full movement | No private refusal detail |
+| Offer expires | Cannot start boost | Pending prompt closes | No change to movement |
+| Block before commit | No approved action | Contact protected | No block notification |
+| Reconnect after cancellation | No active reservation | No stale prompt | No phantom animation |
+
+Specify exact preconditions before running each row. Clear prior offers, give the accounts the same map and rules, and establish range and permissions. Test the accepted state as well as the display. A missing prompt is not proof that the request cannot commit.
+
+## Copy-ready social test case
+
+```text
+Interaction promise:
+Actor, recipient and observer:
+Preconditions and permissions:
+Action and ordering:
+Expected authoritative state:
+Expected feedback for each participant:
+Expected protection and recovery:
+Evidence to collect:
+Responsible owner:
+```
+
+For repeated unwanted offers, test the declared request limits without exposing real players to harassment. Include legitimate accessibility input patterns so the test does not accidentally penalize someone for interacting slowly or differently.
+
+A product may need specialist safety testing beyond a designer's game mechanic fixture. Do not treat a table of expected outcomes as an approved conduct policy. See [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals#Trace a report without exposing a player\|the report flow]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|the fixture chapter]].

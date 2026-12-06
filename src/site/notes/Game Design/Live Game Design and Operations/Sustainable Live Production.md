@@ -36,3 +36,37 @@ This doesn't mean a designer and QA tester can always substitute for each other.
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] to define the tool's job and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] to measure whether the workflow improved. Keep a rotating release owner and backup rather than relying on a single person who knows the hidden steps.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Plan against capacity by discipline
+
+The earlier example estimates five person-days of recurring labor. Suppose design owns the two configuration days and one description day, while QA owns two verification days. The team has four person-days from design and three from QA available each week for this event after other commitments.
+
+| Work | Design days | QA days |
+| --- | ---: | ---: |
+| One event | 3 | 2 |
+| Reserved interruptions | 1 | 1 |
+| Remaining capacity | 0 | 0 |
+| Two events, before interruptions | 6 | 4 |
+
+Even if there is unused time in another discipline, the two events cannot fit these design and QA budgets without changing scope, staffing or schedule. The reserve is capacity for unplanned work, not another recurring assignment.
+
+Consider the tool investment from the earlier example. It saves one design day and half a QA day per recurrence. Suppose ongoing maintenance costs 0.25 design days and 0.25 QA days per recurrence. Net savings are now 1 person-day per recurrence across both roles.
+
+| Recurrences | Savings before maintenance | Net savings after build and maintenance |
+| --- | ---: | ---: |
+| 4 | 6 | -2 |
+| 6 | 9 | 0 |
+| 8 | 12 | 2 |
+
+The revised break-even point is six recurrences under these assumptions. A team might still want the tool for reducing mistakes or making otherwise impossible changes. The labor model is one decision input.
+
+## Capacity review checklist
+
+- [ ] Count recurring work that happens after the initial feature ships.
+- [ ] Separate discipline capacity and dependencies.
+- [ ] Reserve support and interruption time.
+- [ ] Include authoring, testing, localization and maintenance.
+- [ ] Compare forecast with actual time and defects.
+- [ ] Reduce scope or frequency if there is no responsible way to deliver.
+
+Design can propose simpler event rules and better tools. Production owns staffing and scheduling with the relevant leads, and engineering owns technical operations. Use [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|the content cadence chapter]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] when reviewing the plan.

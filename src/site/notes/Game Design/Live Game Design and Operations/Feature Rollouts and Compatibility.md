@@ -48,3 +48,39 @@ This assumes you can keep the old rule implementation available until active mat
 Canary releases expose a limited population to a change and evaluate its safety before widening release. Betsy Beyer and Steve Davidovic describe this process in *Canary Analysis Service* (2018). Adapt the principle to game-specific guardrails such as save integrity and reward correctness. A safe infrastructure rollout doesn't prove the design is good. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Work through a versioned release
+
+Consider a fictional cooperative festival match. This is a separate scenario from the daily delivery rules in Harbor Festival. Build A understands rule revision 4 only. Build B supports revisions 4 and 5. The service captures the rule revision when the match starts. Revision 4 requires ten contributions and revision 5 requires fifteen. A completed match earns one festival reward per eligible participant, identified by match and participant.
+
+| Situation | Intended result |
+| --- | --- |
+| A joins a revision 4 match | Allow |
+| B joins a revision 4 match | Allow |
+| A requests a revision 5 match | Reject with a supported update path |
+| B requests a revision 5 match | Allow |
+| B reconnects to revision 4 | Resume the captured revision |
+| Revision 5 rolled back before an active match ends | Follow the declared completion or cancellation policy |
+| A delayed claim arrives twice | Resolve the single entitlement once |
+
+For this exercise, returning to revision 4 stops new revision 5 matches. Existing revision 5 matches may finish unless the fault requires cancellation. Do not remove the revision 5 rule implementation until those matches have ended or been recovered.
+
+Check saved state as well. A participant who unlocked a reward under revision 5 might return using build A. If A cannot interpret that reward, either provide an approved representation or prevent that incompatible session. Never silently discard the reward.
+
+## Specify the release boundary
+
+```text
+Rule revision to capture:
+Supported client and rule combinations:
+Saved state compatibility:
+In-flight match and reward policy:
+What disables new exposure:
+Conditions requiring cancellation:
+Responsible decision owner:
+Recovery and verification evidence:
+```
+
+> [!WARNING] A flag is not a migration
+> Stopping the creation of new revision 5 matches does not undo saved rewards or end existing matches. The recovery path is separate.
+
+Compare the entitlement boundary in [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise#Extend Harbor Festival with a lost response\|the separate Harbor Festival lost-response exercise]]. Its grant key is based on an eligible day rather than a match. Use [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] for the delayed claim and [[Game Design/Live Game Design and Operations/Live Incident Triage#Record the decision and the evidence\|the incident decision record]] if the change needs to be contained.

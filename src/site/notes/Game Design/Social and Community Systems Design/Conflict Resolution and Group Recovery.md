@@ -47,3 +47,34 @@ A vote to remove a player carries different consequences. The target might lose 
 Provide alternatives before the conflict escalates. If a party can end at a checkpoint and retain completed rewards, players may not feel trapped in a disagreement over continuing.
 
 Test a split vote, no response before the deadline and someone disconnecting during a vote. Also check that protected players can use mute or block without having to convince the rest of the group. See [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
+
+## Choose a decision rule for a shared resource
+
+Four players escort a wagon and have one repair kit left. Two want to use the kit on the wagon now, one wants to save it for the final stretch, and one is unsure. The group agreed before departure that a repair decision can be made at a checkpoint, with no penalty for abstaining.
+
+Compare these possible rules before selecting one.
+
+| Rule | What happens with a 2-1 vote and one abstention |
+| --- | --- |
+| Three of four required | No decision yet |
+| Majority of votes cast | Repair approved 2-1 |
+| Delegated repair role | Assigned role decides |
+| Unanimous consent | No repair without all four agreeing |
+| Timeout with no decision | Keep the kit and offer next checkpoint |
+
+Each rule changes the experience. Majority of votes cast can keep play moving, whereas unanimity gives everyone a veto. Delegation can work if role authority was agreed in advance. An abstention is not an automatic yes.
+
+For this prototype, choose the three-of-four rule. The timer ends without a decision, the kit remains and the group can reconsider at the next checkpoint. If one player leaves, cancel the pending vote and explicitly recompute eligibility before another vote. Do not silently convert it into the majority-of-votes rule.
+
+## Test decision and safety separately
+
+- [ ] A tied vote preserves the agreed fallback.
+- [ ] Leaving cancels or resolves a vote as declared.
+- [ ] Repeated vote requests do not interrupt every action.
+- [ ] A disagreement does not remove a participant's earned reward.
+- [ ] Someone can mute, block or leave regardless of the vote result.
+
+> [!WARNING] Do not put personal protection to a vote
+> The wagon repair is a shared gameplay decision. The ability to stop unwanted contact belongs to the individual under the game's contact policy.
+
+Use [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity#Specify ready-state changes\|the group revision test]] for membership changes and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing#Write a test for each affected person\|the social test matrix]] to inspect repeated interruptions.

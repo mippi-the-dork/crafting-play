@@ -49,3 +49,36 @@ Define how long permission is valid and what makes it end. An offer might expire
 Do not make a generic interact button accept a surprising shared action by default. If a player is trying to pick up an item, it's a problem when the same input accepts an invitation they didn't notice.
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] to specify the interaction and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] to check what happens when permission changes between clients.
+
+## Trace competing offers
+
+Continue the shared traversal boost example. A and C both offer to boost B. An offer is identified by the sender, recipient and unique offer ID. It expires ten seconds after creation. Accepting an offer reserves that action for B and cancels any competing boost offers. The reserved action can be revoked before commitment.
+
+```mermaid
+stateDiagram-v2
+    [*] --> Offered
+    Offered --> Reserved: Accept
+    Offered --> Ended: Decline or expire
+    Reserved --> Ended: Revoke
+    Reserved --> Committed: Valid start
+    Committed --> Ended: Finish or safe stop
+    Ended --> [*]
+```
+
+Once committed, a boost resolves to a safe standing position if interrupted. The specific animation and collision handling are implementation work. The designer specifies the expected outcome and what the participants can control.
+
+| Incoming event | Expected result |
+| --- | --- |
+| Accept A while C is pending | Reserve A, close C |
+| Late accept for C | Reject closed offer |
+| Revoke A before commit | No movement starts |
+| Block A before commit | Close reservation |
+| Accept at the exact expiry | Reject expired offer |
+| Repeated start request after commit | No second boost |
+
+Resolve acceptance and commitment at the authoritative boundary under the contact policy. Check range and eligibility when committing, not just when offering. Delayed UI feedback cannot authorize a stale action.
+
+> [!WARNING] Acceptance is not permanent
+> A player agrees to a particular action with a particular participant. A completed boost does not give the other player control over another movement.
+
+Test a sequence where B accepts A, revokes the offer, and then receives A's delayed start request. The expected result is no movement. Test the same sequence after commitment under the defined safe interruption policy. Use [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing#Write a test for each affected person\|the social test matrix]] to check other entry points.

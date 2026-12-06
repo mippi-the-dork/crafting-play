@@ -52,3 +52,54 @@ The high-probability group won fewer matches than the model expected. That's a r
 A well-calibrated model should predict outcomes that line up with observed frequencies over enough comparable matches. It doesn't guarantee that any one match will feel fair. A close score can still come from frustrating gameplay, and a lopsided match can happen even when estimates were reasonable.
 
 Track performance by mode, map, party size and experience where those factors are relevant. Avoid comparing training data with predictions made on that same data as if it were an independent test. Read [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]].
+
+## Walk through a small rating model
+
+Start with a deliberately simplified Elo-style learning rule for a head-to-head game. It is not TrueSkill or a production matchmaking formula. The model only exists to show the difference between an estimate and confidence in that estimate.
+
+A new player starts at rating 1000 with a provisional label. All four opponents are held at rating 1000 for this exercise. Against each opponent the model computes an expected score using:
+
+$$
+E = \frac{1}{1+10^{(R_o-R)/400}}
+$$
+
+Here $R$ is the current rating and $R_o$ is the opponent's fixed rating. A win has score $S=1$, a loss has $S=0$. The next estimate is $R'=R+K(S-E)$. Set $K=40$ for the first three matches, then $K=20$ for the fourth. Keep intermediate values unrounded and round only for display.
+
+| Match | Result | Rating before | Rating after |
+| --- | --- | ---: | ---: |
+| 1 | Win | 1000.0 | 1020.0 |
+| 2 | Win | 1020.0 | 1038.8 |
+| 3 | Loss | 1038.8 | 1016.6 |
+| 4 | Win | 1016.6 | 1026.1 |
+
+The provisional label is a design choice in this toy model, not a computed uncertainty. The smaller update factor makes the estimate less responsive. It doesn't prove the player is now understood accurately. To see why, imagine the player returns after changing input devices or after a long absence. Their performance may change while the estimate lags.
+
+A real uncertainty-aware rating model chooses a representation for uncertainty and updates it with evidence. Herbrich, Minka and Graepel's *TrueSkill: A Bayesian Skill Rating System* (2007) models uncertainty and team results. Minka, Cleven and Zaykov's *TrueSkill 2: An Improved Bayesian Skill Rating System* (2018) describes a different model using additional match information. Neither is the update rule above.
+
+## An estimate can become more certain without changing its center
+
+For a different toy model, assume matches are independent against a fixed opponent with an unknown but constant win probability. Start with a uniform Beta(1, 1) prior on that probability. After observing $w$ wins and $l$ losses, the posterior is Beta($1+w$, $1+l$).
+
+| Observations | Posterior | Mean win probability | Standard deviation |
+| --- | --- | ---: | ---: |
+| None | Beta(1, 1) | 50% | 28.9 points |
+| 3 wins, 1 loss | Beta(4, 2) | 66.7% | 17.8 points |
+| 39 wins, 19 losses | Beta(40, 20) | 66.7% | 6.0 points |
+
+For a Beta distribution with parameters $a$ and $b$, the mean is $a/(a+b)$ and the standard deviation is:
+
+$$
+\sqrt{\frac{ab}{(a+b)^2(a+b+1)}}
+$$
+
+The last two estimates have the same mean but different uncertainty. The standard deviation describes spread, not a prediction interval or a guarantee of accuracy. If the opponent or the player's ability changes, the constant-probability assumption no longer describes the situation. A real matchmaking model must account for that possibility.
+
+This is an illustration of uncertainty about a binary outcome probability, not a model of general player skill or the TrueSkill algorithm.
+
+## Evaluate the experience as well as the estimate
+
+Check the predicted win rates against held-out matches, separated by relevant modes and groups. Look for changes in performance after a break, new players with highly uncertain estimates, and cases where equal skill estimates do not lead to suitable matches.
+
+Ask players whether they understood why the match was made, whether it offered useful decisions and whether the outcome felt recoverable. A calibrated model and a good experience are separate requirements.
+
+See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|the matchmaking constraints chapter]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails#Choose the unit and the decision\|the experiment decision plan]] for evaluation.

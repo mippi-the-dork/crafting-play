@@ -45,3 +45,32 @@ The team may choose to preserve excess items, correct only specific proven cases
 Use stable correction IDs so a recovery operation can be retried without issuing the same compensation again. Rehearse on representative synthetic account histories and compare the final inventory, transaction records and ownership. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]].
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Trace the recovery ledger
+
+In a separate fictional festival scenario, one credit token is awarded per eligible completed match. The rules here allow crafting, unlike the Harbor Festival daily-grant exercise. During a faulty revision, account A receives two tokens, B receives nothing, and C receives one. A spends both tokens on a legitimate two-token recipe before the incident is contained.
+
+For this fictional scenario the approved policy is to preserve committed recipes and restore missing rewards. It does not reclaim the extra token from A. The team has explicitly accepted the remaining discrepancy for this example.
+
+| Account | Awarded | Spent | Current balance |
+| --- | ---: | ---: | ---: |
+| A | 2 | 2 | 0 |
+| B | 0 | 0 | 0 |
+| C | 1 | 0 | 1 |
+
+Verify entitlement independently of wallet balance. A zero balance doesn't mean a grant is missing. C already has its legitimate award.
+
+| Account | Approved correction | Final balance |
+| --- | --- | ---: |
+| A | None | 0 |
+| B | Grant one token | 1 |
+| C | None | 1 |
+
+A's crafted item remains. At the end, four tokens have been created in total, two have been consumed and two remain in wallets. Under correct original rules only three would have been created. Record the extra token as an accepted policy exception, not a magically corrected economy.
+
+B's correction has a stable recovery identifier linked to the original entitlement. If the service applies it and loses the response, a retry must return the previous result. No second token is created.
+
+> [!WARNING] Do not use the current balance as an entitlement ledger
+> The balance is a result of many transactions. It cannot prove which rewards were earned, granted, traded or consumed.
+
+Test a retry before commit, after commit with lost response, and after a player spends the corrected grant. Verify both the correction and the entitlement policy. Engineering must define how a restored entitlement prevents a later ordinary claim from awarding it again. See [[Game Design/Live Game Design and Operations/Live Incident Triage#Record the decision and the evidence\|the incident decision record]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry#Trace attempts and outcomes separately\|the event outcome example]].

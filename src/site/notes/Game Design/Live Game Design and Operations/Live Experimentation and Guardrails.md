@@ -42,3 +42,38 @@ Also check that allocation behaved as intended. If a supposedly equal split prod
 Widad Machmouchi, Somit Gupta and Ruhan Zhang's *Patterns of Trustworthy Experimentation: During-Experiment Stage* and Pavel Dmitriev, Somit Gupta, Dong Woo Kim and Garnet Vaz's *A Dirty Dozen: Twelve Common Metric Interpretation Pitfalls in Online Controlled Experiments* (2017) describe checks for trustworthy result interpretation. Apply them alongside [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Choose the unit and the decision
+
+Suppose the objective marker experiment is limited to solo activities, so assigning by account avoids shared-match interference in this example. Each account has one first eligible attempt within a complete observation window. Assign 1000 accounts to A and 1000 to B before they can see either marker. The primary measure counts assigned accounts that finish within ten minutes.
+
+A holdout stays on the existing presentation. The treatment sees the new marker if it reaches the relevant objective. Record assignment and exposure separately. The primary analysis includes everyone assigned, following the chosen question about offering the new marker.
+
+For the 500/1000 and 530/1000 outcomes above, the estimated difference is 0.03. With independent assignments and one binary outcome per account, a simple approximate standard error for the difference in proportions is:
+
+$$
+SE = \sqrt{\frac{p_A(1-p_A)}{n_A}+\frac{p_B(1-p_B)}{n_B}}
+$$
+
+Here $p_A=0.50$, $p_B=0.53$, and $n_A=n_B=1000$. The standard error is about 0.0223. An approximate 95% interval using 1.96 standard errors is about -1.4 to +7.4 percentage points. It includes zero. This illustration assumes fixed sample size and a simple independent design. It is not suitable for every experiment or repeated interim decision.
+
+If the predeclared guardrail allows at most a 1-point observed increase in accidental danger entries, the measured 3.5-point rise triggers a pause regardless of the primary result.
+
+> [!WARNING] An inconclusive result is not evidence of no effect
+> The primary estimate is uncertain. That does not justify deployment and it does not prove the marker has no benefit. Check data quality, the predeclared decision rule and the safety result.
+
+## Experiment planning worksheet
+
+```text
+Design question and change:
+Eligible population:
+Randomization unit and interference:
+Exposure and assignment records:
+Primary measure and window:
+Meaningful effect and sample-size plan:
+Guardrails and immediate stop policy:
+Missing data and allocation checks:
+Decision rule and review owner:
+```
+
+Ask a qualified analyst to choose the inference method and sample requirements. For allocation checks, see Aleksander Fabijan and colleagues, *Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners*, KDD, 2019. The paper treats mismatch as an indicator of underlying data problems, not something to ignore by adjusting the final counts. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the cohort comparison]] to understand how composition can distort descriptive comparisons.

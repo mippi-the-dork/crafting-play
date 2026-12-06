@@ -50,3 +50,37 @@ An authoring preview should show what a player will encounter at several times, 
 Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]] to design these checks. Ask QA to load an otherwise valid draft containing one invalid relationship and verify the service keeps the last accepted revision.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Build a draft validator
+
+Continue the example of a maximum daily grant of 40 credits. The event runs from hour 0 through hour 24, with the end excluded. Eligible accounts may complete the activity four times. The grant is 10 credits per completion. There is also a two-hour claim period for rewards earned during participation.
+
+| Input | Accepted example |
+| --- | --- |
+| Grant per completion | 10 credits |
+| Maximum completions | 4 |
+| Daily grant limit | 40 credits |
+| Participation window | [0, 24) hours |
+| Claim deadline | Hour 26, excluded |
+| Required reward definition | Existing supported ID |
+| Rules version | Supported by target build |
+
+The maximum possible grant is 10 × 4 = 40 credits. The draft is valid under these rules. The claim window doesn't allow another completion after hour 24.
+
+| Change one input | Expected validation |
+| --- | --- |
+| Grant becomes 15 | Reject, maximum is 60 |
+| Claim deadline becomes hour 23 | Reject, before participation closes |
+| Reward ID doesn't exist | Reject unknown reference |
+| Event starts at hour 24 | Reject zero-length window |
+| Another event shares an exclusive slot | Reject overlapping participation |
+| Target build lacks the rules | Reject incompatible target |
+
+For the last two checks, declare which slots are exclusive and supported combinations in the authoring contract. Two events that are designed to run together need not conflict.
+
+You can construct a simple spreadsheet preview. Put grant, completion count and daily limit in cells B2, B3 and B4. Put participation start, end and claim deadline in B5 through B7. In B8 calculate =B2*B3. In B9 use =AND(B8<=B4,B5<B6,B6<=B7) to check the listed numeric relationships. This simplified sheet is not a full validator. Separate integer, field range, reference and compatibility checks still apply.
+
+> [!TIP] Preview the boundary
+> At hour 23.99, an eligible completion may count. At hour 24 it cannot. An already earned reward may be claimed before hour 26. At hour 26 the claim period is closed.
+
+Record why a draft failed and retain the last accepted version. Use [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility#Work through a versioned release\|the versioned release example]] to test publication separately from the draft.
