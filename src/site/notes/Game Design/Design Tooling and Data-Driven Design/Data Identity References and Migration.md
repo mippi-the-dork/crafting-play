@@ -55,4 +55,24 @@ Keep a reference inventory so authors can see which quests, rewards and assets d
 
 Test a save created before the rename, another using the old weapon before replacement and a duplicate ID at import. Work with engineering on a compatible migration rather than treating display labels as a substitute for stable IDs. See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]].
 
+## Split a record without guessing what old saves mean
+
+Suppose a single medkit definition becomes two records, a field medkit and a trauma kit. Older saves store the ID medkit_01 and a quantity. Neither the label nor the quantity tells you which new item the player should own.
+
+Choose a compatibility policy with the game and economy designers.
+
+| Policy | Effect |
+|---|---|
+| Convert to field medkit | Predictable mapping, healing may change |
+| Keep legacy definition | Preserves behavior, adds maintenance |
+| Exchange for a defined reward | Changes inventory, may introduce exploits |
+| Ask player to choose | Adds interaction and needs a recovery path |
+
+A migration from schema 2 to schema 3 should handle an older record once. If the game loads that already migrated save again, it shouldn't grant another exchange reward.
+
+> [!WARNING] A redirect isn't always harmless
+> A map from old IDs to new IDs may be enough for an equivalent asset replacement. It isn't a substitute for deciding how saved quantities, upgrades and quest requirements change.
+
+Create fixtures with zero and several medkits, a quest that requests the old item and a save that already uses the new IDs. Check the output and reload it. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save migration]] and [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource sources and sinks]] for economic consequences.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

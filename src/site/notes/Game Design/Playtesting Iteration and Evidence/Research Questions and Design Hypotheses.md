@@ -10,7 +10,7 @@ Start with a decision the team needs to make. Maybe you're deciding whether the 
 
 ## From intent to evidence
 
-| Piece | Relay Annex example |
+| Piece | [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] example |
 |---|---|
 | Intent | The player weighs time against energy when choosing a route. |
 | Assumption | Players recognize both costs before commitment. |
@@ -24,7 +24,7 @@ A hypothesis is a provisional explanation or prediction that evidence could chal
 
 ## Make the terms observable
 
-"Players understand the rules" is too broad. Decide what behavior would indicate understanding. In Relay Annex, a player might correctly explain that the yard is faster but consumes more energy before they commit to it. They might also recognize that the exit requires the relay.
+"Players understand the rules" is too broad. Decide what behavior would indicate understanding. In [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]], a player might correctly explain that the yard is faster but consumes more energy before they commit to it. They might also recognize that the exit requires the relay.
 
 That evidence supports a particular claim about comprehension. It doesn't prove they'll remember it ten minutes later, or that the decision is satisfying. Test transfer if remembering and applying rules later matters. See [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|teaching mechanics]].
 

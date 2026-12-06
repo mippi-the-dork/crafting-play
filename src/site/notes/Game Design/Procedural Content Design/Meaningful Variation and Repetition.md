@@ -34,7 +34,7 @@ See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and F
 
 ## Count the decisions a generator actually changes
 
-The baseline Field Station model has seven accepted combinations. Three contain Survey and four contain Cache. None contains Ravine.
+The baseline [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]] model has seven accepted combinations. Three contain Survey and four contain Cache. None contains Ravine.
 
 That means changing the visual details of a Ravine module is irrelevant to the baseline mission distribution. It cannot appear under the current contract. Adding a key to Ravine's granted item makes one new combination valid, but whether that feels distinct depends on the activity used to acquire the key.
 

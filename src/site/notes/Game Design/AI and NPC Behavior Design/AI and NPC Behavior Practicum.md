@@ -6,7 +6,7 @@
 
 ## Gatehouse Watch
 
-This exercise uses a guard from Tidebreak Basin. The guard's job is to notice disturbances, respond to a confirmed threat and return to a routine when evidence runs out.
+This exercise uses a guard from [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]]. The guard's job is to notice disturbances, respond to a confirmed threat and return to a routine when evidence runs out.
 
 Don't simulate the guard's physical position yet. We're testing the decision layer: which action and destination it requests based on the facts it receives. A movement system would need its own route, completion and failure rules. The model is deliberately separate from the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] route graph.
 

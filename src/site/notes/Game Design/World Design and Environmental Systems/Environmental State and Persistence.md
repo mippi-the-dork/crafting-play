@@ -30,7 +30,7 @@ Test save and load immediately before and after a change. Return to old regions 
 
 ## Restore the world from facts, not its appearance
 
-A player activates the mill pump in Tidebreak Basin, saves, reloads and returns through the gatehouse. The four visible changes don't need four independently saved Boolean values.
+A player activates the mill pump in [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], saves, reloads and returns through the gatehouse. The four visible changes don't need four independently saved Boolean values.
 
 ```mermaid
 flowchart TD

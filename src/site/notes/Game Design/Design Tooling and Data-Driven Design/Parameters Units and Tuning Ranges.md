@@ -75,4 +75,32 @@ Show the derived speed and explain the constraint. A mathematically valid value 
 
 This simplified model ignores acceleration, obstruction and moving targets. Test the implementation at its real supported boundaries with engineering. See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|Numbers Units and Ratios]] and [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry Bounds and Intersection Tests]].
 
+## Know whether a multiplier is additive or multiplicative
+
+Two upgrades each increase movement speed by 20%. If the base speed is 5 m/s, adding both bonuses before applying them gives
+
+$$
+v=5(1+0.2+0.2)=7
+$$
+
+Applying them independently in sequence gives
+
+$$
+v=5(1.2)(1.2)=7.2
+$$
+
+Neither rule is automatically correct. The difference grows with more stacking bonuses. Write the stacking policy near the values, not just in an unrelated implementation comment.
+
+| Rule | Two bonuses | Three bonuses |
+|---|---:|---:|
+| Additive to base | 7 m/s | 8 m/s |
+| Multiplicative | 7.2 m/s | 8.64 m/s |
+
+Display the base speed, active modifiers, final speed and any cap in the debug view. If a cap is reached, players and designers need to understand why another upgrade doesn't increase movement. Make sure the tooltip describes the same operation as the game.
+
+> [!EXAMPLE]- Practice
+> At base speed 5, one +20% modifier and one -20% modifier cancel under additive stacking. With multiplicative stacking the result is 4.8 m/s, because 1.2 × 0.8 = 0.96.
+
+See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|percentages]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

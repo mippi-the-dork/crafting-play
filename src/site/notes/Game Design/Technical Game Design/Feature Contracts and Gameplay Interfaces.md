@@ -60,6 +60,26 @@ If an earlier operation is cancelled and a new one starts, a delayed callback fr
 
 Test a repeated request, an interruption and a result arriving after the owner has changed state. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]].
 
+## Make retries safe when a result arrives late
+
+A player requests a purchase. The operation succeeds, but the caller doesn't receive the result in time and retries. If the inventory treats every retry as a new purchase, the player might pay twice.
+
+Assign an operation identity before the original request. Retrying the same intended purchase uses the same identity. Initiating another purchase uses a new one.
+
+| Request | Expected result |
+|---|---|
+| Buy, ID 71 | Spend currency and grant item |
+| Retry ID 71, same payload | Return original result, no new grant |
+| ID 71, different payload | Reject identity conflict |
+| Buy, ID 72 | Evaluate as a new purchase |
+
+A repeated request that doesn't repeat its effect is often called idempotent. The contract needs a scope and lifetime for the remembered operation IDs. A local cache may not survive a service restart or save reload.
+
+> [!WARNING] A timeout isn't a rejection
+> The caller might not know whether the operation completed. Define how to recover the confirmed result instead of assuming nothing happened.
+
+Work with engineering to guarantee that charging, granting and recording the outcome stay consistent. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|durable results]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event delivery]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 For the pickup example, the inventory owns the accepted quantity. The world object consumes only what the inventory actually accepted.

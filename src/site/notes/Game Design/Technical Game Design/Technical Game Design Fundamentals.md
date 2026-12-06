@@ -31,4 +31,22 @@ Don't solve an architecture problem by creating a special script in every level 
 
 A useful handoff includes a working example, supported parameters, failure rules and a way for another designer to test the feature. See [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]].
 
+## Document the boundary between design and implementation
+
+A designer specifies that a player can release a grapple at any point and retain momentum. That leaves several decisions to work through. What happens when the grapple target disappears? What if an incoming hit interrupts the player? Does the camera need to blend out before the next action begins?
+
+Technical design helps turn those questions into a small set of behavior contracts. For the grapple, the designer establishes the intended control and feel, technical design prototypes the interactions and engineering helps choose a supported runtime architecture.
+
+| Output | What it communicates |
+|---|---|
+| Reference prototype | Intended feel under known conditions |
+| State and action contract | Eligibility, results, interruptions |
+| Authoring example | How a level designer creates a valid target |
+| Test fixture | How a known result can be reproduced |
+| Dependencies | Who owns movement, animation and collision |
+
+Ask which parts need to be shared before implementing a one-off. A quick test can be disposable. A reusable interaction used by several levels needs an agreed support boundary.
+
+See [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|prototype hardening]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|authoring UX]] for the transition from experiment to feature.
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

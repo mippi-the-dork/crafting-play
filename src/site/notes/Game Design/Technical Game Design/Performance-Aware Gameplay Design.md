@@ -36,4 +36,28 @@ If a sensor can react up to 0.1 seconds later at 10 Hz under an ideal periodic s
 
 See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]].
 
+## Separate average workload from peak workload
+
+A room has 120 NPCs. Each performs one decision update every six simulation ticks. Suppose each decision has comparable cost for this simple workload model.
+
+| Scheduling rule | Average per tick | Peak per tick |
+|---|---:|---:|
+| All NPCs update together | 20 | 120 |
+| Six evenly sized groups | 20 | 20 |
+
+```mermaid
+xychart-beta
+    title "Decision updates per tick"
+    x-axis "Tick" [1,2,3,4,5,6]
+    y-axis "Decisions" 0 --> 120
+    bar [120,0,0,0,0,0]
+    line [20,20,20,20,20,20]
+```
+
+The bars show synchronized updates, and the line shows the staggered schedule. Total decisions remain 120 across six ticks. The game may still have other workload peaks, and this chart doesn't predict frame time.
+
+Staggering shifts when each NPC receives new information. If a guard's reaction to a player is required within a measured time, verify that the schedule preserves that constraint. Some interactions need immediate evaluation while background decisions can wait.
+
+Use [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI budgets]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing boundaries]] to define a representative stress fixture. Ask engineering to profile actual work instead of using decision counts as a substitute for measurement.
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

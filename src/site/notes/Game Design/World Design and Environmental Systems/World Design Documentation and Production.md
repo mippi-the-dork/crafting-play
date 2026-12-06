@@ -31,7 +31,7 @@ Joel Burgess's *How We Used Iterative Level Design to Ship Skyrim and Fallout 3*
 
 ## Make a route contract the team can actually maintain
 
-For Tidebreak Basin, give the lower connection a stable identifier, such as Route_Mill_Gatehouse. Use that identifier in design tools and tests rather than treating the display name as its identity.
+For [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], give the lower connection a stable identifier, such as Route_Mill_Gatehouse. Use that identifier in design tools and tests rather than treating the display name as its identity.
 
 | Field | Example |
 |---|---|

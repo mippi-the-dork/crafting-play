@@ -33,7 +33,7 @@ Resolved and Abandoned are terminal in this example. A quest can support restart
 
 Separate the state from evidence flags. Two independent flags can produce four evidence combinations without needing four different versions of the Active state. If an optional flag doesn't affect anything, consider whether it's useful to track.
 
-This is the quest status graph from Last Transmission. Evidence and consultation flags can change while the quest stays Active. The state table above remains authoritative.
+This is the quest status graph from [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]]. Evidence and consultation flags can change while the quest stays Active. The state table above remains authoritative.
 
 ```mermaid
 stateDiagram-v2
@@ -73,7 +73,7 @@ Draw the quest state graph and a separate list of persistent facts. Trace every 
 
 A player highlights a radio recipient, then opens a confirmation prompt. Has the choice been made? If the game treats highlighting a recipient as completion, simply inspecting an option could consume the last cell.
 
-Track selection separately from commitment. For Last Transmission, a pending recipient could exist while the quest is Active. Cancelling the prompt clears it with no effect. Confirming validates the current cell and selected recipient before applying the normal transmission rule. A save and reload may restore the prompt or return to a neutral radio interaction, according to the documented save policy.
+Track selection separately from commitment. For [[Game Design/Narrative and Quest Design/Quest Design Practicum#Variant: confirm before spending the cell\|Last Transmission]], a pending recipient could exist while the quest is Active. Cancelling the prompt clears it with no effect. Confirming validates the current cell and selected recipient before applying the normal transmission rule. A save and reload may restore the prompt or return to a neutral radio interaction, according to the documented save policy.
 
 | Data | Example owner |
 |---|---|

@@ -42,6 +42,24 @@ This is a simplified successful request path. A real transaction also needs a po
 
 Write a lifetime for every fact. Which values reset at respawn, which remain with the world and which exist only during an interaction? See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
 
+## Distinguish a requested state from a committed state
+
+A player requests sprint. The sprint button is held, but the character might be crouched, out of stamina or blocked by an animation transition. The requested action and the actual locomotion mode are separate facts.
+
+| Fact | Example owner |
+|---|---|
+| Sprint input held | Input interpreter |
+| Sprint eligibility | Movement or ability rules |
+| Actual movement mode | Locomotion system |
+| Stamina remaining | Resource owner |
+| Sprint visual cue | Presentation derived from actual mode |
+
+If the UI assumes the character is sprinting whenever the button is held, it can display a false result. If animation writes the locomotion mode whenever the sprint animation starts, it can bypass the rules that rejected the request.
+
+Decide when each fact resets. Releasing the button clears the input request. Taking away the current character may clear the requested action under the game's possession policy. Stamina might survive a movement mode change, but reset at a checkpoint.
+
+Test stopping, cancellation, character replacement and resuming from a save where supported. Use [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|state restoration]] to define the handoff. A state machine can represent the transitions, but it doesn't decide who owns each fact.
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 One owner changes the authoritative fact. Other systems can request changes and consume results without independently rewriting the same state.

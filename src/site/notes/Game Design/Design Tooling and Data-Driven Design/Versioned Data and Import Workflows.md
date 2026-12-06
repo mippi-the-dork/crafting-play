@@ -48,6 +48,24 @@ For an approved change, display added IDs, removed IDs, modified fields and affe
 
 Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
 
+## Compare three versions when authors edit the same record
+
+A two-way difference tells you the candidate differs from the current table. It doesn't tell you which author changed the field. A three-way comparison includes the shared base revision.
+
+| Field | Base | Current | Candidate |
+|---|---:|---:|---:|
+| Coil cost | 25 | 30 | 25 |
+| Beacon cost | 50 | 50 | 60 |
+| Lamp cost | 10 | 12 | 15 |
+
+The first field only changed in Current. The second only changed in Candidate. The third changed differently on both sides and needs a resolution.
+
+If your tool supports merging independent changes, the first two can become 30 and 60. Leave the lamp conflict unresolved until the author chooses the intended value. Don't treat absence in a full-replacement file as a harmless empty cell. It may represent deletion.
+
+Once the merge is complete, validate the whole result again. Individually acceptable edits can create an invalid relationship when combined. Commit against the current revision, not the original base.
+
+Microsoft's *ETags and concurrency control in Economy v2* describes a related version-checking approach for service writes. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] for a smaller local exercise and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable identities]] for matching records.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
 A published data revision can affect persistent player state. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]].

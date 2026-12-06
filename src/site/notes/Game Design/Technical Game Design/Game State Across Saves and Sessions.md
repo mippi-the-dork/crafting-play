@@ -50,6 +50,26 @@ Test a save before activation, during the charge, after cancellation and after c
 
 The [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] includes an end-of-tick restore model. It doesn't establish how a particular save system handles interrupted writes. Engineering and QA need to verify that implementation separately. See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]].
 
+## Restore dependencies before announcing readiness
+
+The player loads into a room containing a door controlled by a quest. The door's saved open state is restored before the quest system finishes loading. If the door asks the quest system for permission during initialization, the answer may be a default value rather than the restored fact.
+
+Define a loading boundary where gameplay requests are not yet accepted. Restore authoritative records, resolve references, then rebuild derived state such as collision, navigation and presentation. Only announce that gameplay is ready when required dependencies are available.
+
+```mermaid
+flowchart TD
+    A["Read saved records"] --> B["Migrate and resolve references"]
+    B --> C["Restore authoritative state"]
+    C --> D["Rebuild dependent state"]
+    D --> E["Enable gameplay"]
+```
+
+If an optional decoration fails to load, the recovery may be different from a missing quest definition. Don't let a missing mandatory reference leave the player in a room with no usable exit.
+
+Test the same save with the door initialized before and after the quest system. The final access rules should agree. Check that restoring the door does not replay a historical reward or one-time dialogue.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|reference migration]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world persistence]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 Live reward recovery needs a stable claim identity across revisions. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and try [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].

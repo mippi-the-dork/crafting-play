@@ -40,4 +40,23 @@ Prototype two or three actual use cases and see which relationships repeat. Engi
 
 See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]].
 
+## Define compatibility between reusable components
+
+A reusable damage receiver accepts health changes, a shield component absorbs some incoming damage, and an invulnerability component rejects damage during a dodge. Simply placing all three on an actor doesn't establish the order they run in.
+
+Consider this fictional policy: check immunity, then resolve shields, then commit health. With 10 incoming damage and 6 shield points, a vulnerable actor loses 6 shield and 4 health. An invulnerable actor loses neither.
+
+| Composition | Expected result |
+|---|---|
+| Health only | Lose 10 health |
+| Health and shield | Lose 6 shield and 4 health |
+| Health, shield and immunity | No change while immune |
+| Shield without a receiver | Invalid in this example |
+
+Expose supported combinations and reject unsupported ones before content is placed across dozens of levels. The damage owner should coordinate those rules rather than having each component independently subtract health.
+
+Robert Nystrom's *Game Programming Patterns*, particularly the Component chapter, is useful background on separating responsibilities across reusable objects.
+
+See [[Game Design/Combat Design/Damage Health and Survivability\|damage rules]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

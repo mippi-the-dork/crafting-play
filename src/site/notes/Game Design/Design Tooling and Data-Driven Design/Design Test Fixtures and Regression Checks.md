@@ -42,4 +42,22 @@ An assertion should compare the relevant resulting state and reported outcome, n
 
 Automated rule checks cover the modeled behavior. A designer still needs to inspect pickup cues and feel in the actual game. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
 
+## Test the same behavior at different layers
+
+A test for an attack can pass when called directly but fail during actual gameplay. Maybe the animation never sends the contact event. Maybe the collision query doesn't include the target.
+
+| Layer | Example assertion |
+|---|---|
+| Rule | Damage 12 against 30 health leaves 18 |
+| Integration | Valid contact reaches the damage owner once |
+| Scene | Attack reaches the target using real collision |
+| Manual playtest | The wind-up gives a readable dodge opportunity |
+
+These tests answer different questions. A direct rule test is fast and precise, but doesn't prove the input, animation or collision path works. A full scene test catches more integration problems, but takes longer to set up and can be harder to diagnose.
+
+> [!TIP] Make a failure useful
+> Record the starting fixture, build, action, observed value and expected value. If randomness matters, record the seed and relevant inputs. A seed alone may not reproduce a run when event ordering changes.
+
+Start by testing the smallest layer that owns the rule, then add scene coverage for the supported gameplay routes. Epic Games' *Automation Test Framework* documentation distinguishes several kinds of automated tests in Unreal Engine. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debug traces]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to connect the tests to a feature contract.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

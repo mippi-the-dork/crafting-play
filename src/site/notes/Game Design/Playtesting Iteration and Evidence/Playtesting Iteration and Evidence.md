@@ -36,7 +36,7 @@ The [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and 
 | [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] | Compare alternatives fairly and manage confounds, order effects and test validity. |
 | [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] | Find barriers in the game's actual interactions and test with relevant players. |
 | [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|Prioritizing Design Changes]] | Decide what to fix, defer, investigate or leave alone. |
-| [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practicum]] | Run a small original research cycle using Relay Annex. |
+| [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practicum]] | Run a small original research cycle using [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. |
 
 ## How the work fits together
 

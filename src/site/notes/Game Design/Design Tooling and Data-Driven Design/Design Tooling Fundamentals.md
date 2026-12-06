@@ -35,4 +35,25 @@ Start with a representative task, including correction and review. Katharine Nei
 
 See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].
 
+## Choose the smallest tool that removes a recurring obstacle
+
+A level designer needs to find every climbable ledge lower than the supported vault height. That might be a report, not an entire ledge editor.
+
+| Tool | Useful when |
+|---|---|
+| Saved editor filter | Existing metadata already answers the question |
+| One-off script | A known conversion is unlikely to recur |
+| Validator | Authors repeatedly submit invalid configurations |
+| Visual authoring tool | Placement and spatial feedback are part of the task |
+| Shared editor workflow | Several roles need safe, repeated editing |
+
+Ask what the author does with the output. A list of invalid ledges is much more useful when each entry opens or selects the relevant object. If the author still needs to search a map manually, the report hasn't removed the whole obstacle.
+
+Before requesting development, make a small example using current tools. Show the original task, desired result and known failure cases. Estimate how often it happens and whether the team already has a supported solution.
+
+> [!TIP] A tool needs an owner
+> Agree who updates it when the data format, engine or gameplay rules change. A useful tool that becomes unreliable midway through production creates a new bottleneck.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] for two different ways to make that request concrete.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

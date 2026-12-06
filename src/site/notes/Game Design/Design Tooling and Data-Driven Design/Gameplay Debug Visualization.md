@@ -54,4 +54,23 @@ Capture the values used by the actual query, including the simulation time. A sc
 
 Test a target exactly at the range boundary, just outside the angle and behind a wall. See [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|Dot Product and Directional Tests]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]].
 
+## Build a replayable view of a short-lived error
+
+An attack occasionally hits a target outside the visible range. By the time you pause, both actors have moved. Drawing their current attack radius only shows their current positions.
+
+Capture a short history around the hit with the attack instance ID, simulation time, source transform, target transform and result. Keep the recorded hit geometry separate from the live actor geometry so you can see which one the rules actually used.
+
+| Display mode | Useful question |
+|---|---|
+| Live | What is happening now? |
+| Frozen sample | What did this specific check see? |
+| Timeline | What changed before the unexpected result? |
+| Comparison | Does prediction match resolved behavior? |
+
+Use a small bounded history rather than retaining every query forever. Allow selection by actor, attack or timestamp. Include an explicit legend and text labels so the result isn't encoded solely in red and green.
+
+Unreal Engine's *Using the Gameplay Debugger* documentation shows how teams can expose gameplay data in a development view. The same approach works in a smaller custom test tool.
+
+See [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|first divergence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|simulation timing]] to establish which state to capture.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

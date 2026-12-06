@@ -34,7 +34,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Lim
 
 ## Test content families rather than a convenient collection of seeds
 
-A designer wants to see whether a new approach module adds useful planning. In Field Station, build one representative mission for the original approach and one for the new approach. Keep the challenge and extraction matched where the rules allow it.
+A designer wants to see whether a new approach module adds useful planning. In [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]], build one representative mission for the original approach and one for the new approach. Keep the challenge and extraction matched where the rules allow it.
 
 Run a separate generator test that checks how often the new approach appears, and whether it ever appears with unintended combinations. This answers a different question from whether the new approach is enjoyable.
 

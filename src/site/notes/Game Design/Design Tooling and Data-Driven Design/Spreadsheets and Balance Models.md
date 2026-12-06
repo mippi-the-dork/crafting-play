@@ -39,4 +39,37 @@ Put the inputs in separate cells, calculate damage per second and hits required 
 
 Use a manually calculated row as a test fixture. The premade model in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]] is a more detailed example of separating editable assumptions from an inspectable sequence of state changes. See [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]].
 
+## Calculate breakpoints rather than relying on averages
+
+Continue with the two weapons mentioned earlier. Weapon A deals 12 damage every 0.25 seconds and B deals 20 every 0.4 seconds. Keep the first shot at one full interval and assume every shot hits.
+
+For positive health $h$, positive shot damage $d$ and interval $t$, the defeat time is
+
+$$
+T(h)=\left\lceil\frac{h}{d}\right\rceil t
+$$
+
+The ceiling operation rounds up to the next integer. A target with 25 health needs three shots from A, not 2.08 shots.
+
+| Health | A (s) | B (s) |
+|---:|---:|---:|
+| 12 | 0.25 | 0.4 |
+| 20 | 0.5 | 0.4 |
+| 25 | 0.75 | 0.8 |
+| 41 | 1.0 | 1.2 |
+| 60 | 1.25 | 1.2 |
+
+```mermaid
+xychart-beta
+    title "Time to defeat"
+    x-axis "Target health" [12,20,25,41,60]
+    y-axis "Seconds" 0 --> 1.5
+    line [0.25,0.5,0.75,1,1.25]
+    line [0.4,0.4,0.8,1.2,1.2]
+```
+
+The first line is A and the second is B. These are sampled points, not a continuous interpolation of the actual stepwise rule.
+
+Create a health column and calculate hits using a ceiling function supported by your spreadsheet, then multiply by interval. Test health at and immediately above each damage multiple. See [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|piecewise rules]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

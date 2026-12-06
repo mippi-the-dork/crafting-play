@@ -42,7 +42,7 @@ Try [[Game Design/World Design and Environmental Systems/World Design Practicum\
 
 ## Build a small region before building a world
 
-Use Tidebreak Basin as a study project, not a required template for every game. Start with six locations and a route table. Decide what the player can do there, which states change access and what they're supposed to understand at each junction.
+Use [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] as a study project, not a required template for every game. Start with six locations and a route table. Decide what the player can do there, which states change access and what they're supposed to understand at each junction.
 
 | Work to do | Relevant chapter |
 |---|---|

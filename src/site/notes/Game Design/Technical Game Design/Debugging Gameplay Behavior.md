@@ -59,4 +59,25 @@ Don't change collision settings across the entire game to fix one door. Identify
 
 See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
 
+## Compare a successful trace against a failing one
+
+A grapple sometimes detaches immediately after starting. The successful and failing cases use the same input, target type and tuning. Give each grapple attempt its own operation ID so events from previous attempts don't get mixed into the trace.
+
+| Event | Working attempt | Failing attempt |
+|---|---|---|
+| Start request | Accepted, ID 41 | Accepted, ID 42 |
+| Target validated | Valid | Valid |
+| Movement begins | ID 41 | ID 42 |
+| Target lost callback | None | ID 40 |
+| Movement ends | Target reached | Unexpected cancel |
+
+The callback for ID 40 is from an earlier operation. The current action should ignore it if the contract says a callback can only change its own operation. The issue isn't grapple distance or target selection.
+
+Try producing the same case on demand by cancelling and immediately restarting a grapple while an old result is pending. Test the fix with both a genuinely lost current target and a delayed old result.
+
+> [!TIP] Keep the original failure
+> Once a bug is understood, turn the shortest reproducible sequence into a fixture. A future change may reintroduce it.
+
+See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|operation identity]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression coverage]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

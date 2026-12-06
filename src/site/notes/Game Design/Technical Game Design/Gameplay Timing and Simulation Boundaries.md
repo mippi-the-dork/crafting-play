@@ -40,4 +40,26 @@ Now consider an explicit cancellation request at exactly 5 seconds. Does cancell
 
 For an implementation that uses integer simulation ticks, define which tick corresponds to the time boundary. Don't compare unrelated presentation and gameplay clocks. See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
 
+## Handle elapsed time without losing scheduled work
+
+A generator produces one unit every 0.25 simulation seconds. Updates reach it at irregular intervals. Assume every crossed production boundary is evaluated, no capacity limit and no initial unit.
+
+| Time reached | New units | Total |
+|---:|---:|---:|
+| 0.2 | 0 | 0 |
+| 0.65 | 2 | 2 |
+| 0.8 | 1 | 3 |
+| 1.15 | 1 | 4 |
+
+A timer that simply adds one unit whenever enough time has passed loses a unit on the second update. It also loses the fractional time already accumulated if it resets elapsed time to zero.
+
+Under this example, the residual time at 1.15 seconds is 0.15 seconds. Preserve that residual until the next production boundary.
+
+> [!WARNING] Catch-up work needs a policy
+> A long stall may cross many boundaries. Decide whether every effect must be resolved, whether equivalent operations can be batched, or whether elapsed time is intentionally discarded. Those choices can affect gameplay.
+
+For a resource generator, batching may work if no other action depends on intermediate units. For a damage-over-time ability, intermediate effects may trigger other state changes, so multiplying damage isn't always equivalent.
+
+See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rate accumulation]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|resolution ordering]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

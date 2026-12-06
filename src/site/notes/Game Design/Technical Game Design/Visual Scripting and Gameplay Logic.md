@@ -43,4 +43,25 @@ The graph is a conceptual flow, not an engine-specific Blueprint. Use functions 
 
 Epic's Blueprint Best Practices documentation is relevant for Unreal projects. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]].
 
+## Keep delayed actions tied to their original request
+
+A visual script starts an interaction, waits one second, and then opens a door. The player cancels halfway through the wait and starts again. The first delayed result may still arrive, causing the second action to finish early.
+
+Use an operation identifier or another supported cancellation mechanism. The delayed completion needs to know which action started it and whether that action is still valid.
+
+```mermaid
+flowchart TD
+    A["Start operation"] --> B["Store operation ID"]
+    B --> C["Wait for result"]
+    C --> D{"ID still active?"}
+    D -->|Yes| E["Resolve completion"]
+    D -->|No| F["Ignore stale result"]
+```
+
+Cancelling an operation should also release resources and remove any subscriptions that belong only to it. Don't rely on a single Boolean named Is Interacting when one interaction can replace another.
+
+Try this in a test graph. Start an action, cancel it before the wait finishes, and start a second. Inspect both completion callbacks. The first must not change the active action, while the second follows the normal eligibility and completion contract.
+
+See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|operation traces]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

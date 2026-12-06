@@ -39,7 +39,7 @@ Live communities introduce relationship and safety concerns beyond update cadenc
 
 ## Follow one change from idea to recovery
 
-Use Harbor Festival as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.
+Use [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.
 
 | Stage | Design deliverable |
 |---|---|

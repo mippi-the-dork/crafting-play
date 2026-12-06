@@ -47,3 +47,22 @@ Choose a small interaction that you can build without final animation or art. A 
 Use [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to see how related authored data can be validated before the runtime consumes it.
 
 Technical design is not measured by how complicated a graph looks. The useful result is a predictable feature that a team can understand, tune and maintain.
+
+## Study a feature from request to confirmed outcome
+
+Pick a single interactive object, such as a powered lift. Start with the rules it exposes to the player. Does it require power? Can it be called from either end? What happens if someone steps off while it is moving?
+
+Define what success means before wiring up the presentation. The lift being told to move is not the same as the lift arriving and becoming usable.
+
+```mermaid
+flowchart TD
+    A["Player intent"] --> B["Feature contract"]
+    B --> C["State owner resolves request"]
+    C --> D["Confirmed outcome"]
+    D --> E["Feedback and dependent systems"]
+    E --> F["Test and tune"]
+```
+
+Use the [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|contract page]] to document the request and result, then [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] to separate the lift's facts from its animation. Write two successful cases and three failure cases in [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|a test fixture]].
+
+Build a rough prototype. If it doesn't feel right, change the design and test again. If another system receives an incorrect result, inspect the contract before adding new logic. This is a useful small portfolio exercise because it demonstrates how you work through both questions.

@@ -39,7 +39,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|
 
 ## Compare two layouts without accidentally teaching the answer
 
-The Switchyard Nine variants all have the same minimum solution length. Test whether a relocated switch changes first-time reasoning.
+The [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]] variants all have the same minimum solution length. Test whether a relocated switch changes first-time reasoning.
 
 Give one group the baseline layout first and another group a variant first. Keep the written rules, mode cues and starting state equivalent. Observe the first meaningful choice, unsuccessful gate attempts, switch use and hint requests. If players play both, keep first-attempt and repeat-attempt results separate.
 

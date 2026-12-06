@@ -81,4 +81,30 @@ Record a command outcome separately from the unlock event in a small test script
 
 This is one authored policy, not a claim that Cancel should always win in games. Try changing priority or selecting the first eligible command instead. Those alternatives need their own trace and tests. A real multiplayer implementation would also need an authority and timing rule for collecting requests. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
 
+## Variant: restore the lock between ticks
+
+Use the original one-command rules. Save the complete state after tick 1, when Start has spent one charge and the remaining countdown is 1. The saved state is (1, 1, false). Restore that state in a fresh instance before submitting the next command.
+
+| Next command | Expected end state |
+|---|---|
+| Wait | 1, 0, true |
+| Start | 1, 0, true |
+| Cancel | 1, 0, false |
+| Recharge | 1, 0, true |
+
+Start and Recharge are rejected while busy, but the countdown completes as normal. Cancel prevents completion. No restored instance spends another charge merely because it loaded an in-progress action.
+
+### Verify restoration
+
+- [ ] Restoring records does not advance the clock.
+- [ ] State after restore matches the saved state.
+- [ ] The next command and countdown match uninterrupted execution.
+- [ ] Restoring an already unlocked state does not emit a new unlock event.
+- [ ] Invalid saved combinations are rejected or normalized under a documented policy.
+
+> [!EXAMPLE]- Challenge: compare every reachable state
+> There are seven reachable end-of-tick states under the original rules. For each state and each of the four commands, compare the restored model with the uninterrupted model. That gives 28 comparisons.
+
+This is a test of the rule model, not proof of reliable file storage. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|persistent state]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

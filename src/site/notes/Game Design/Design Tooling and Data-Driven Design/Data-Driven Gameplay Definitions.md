@@ -43,6 +43,30 @@ Unreal Engine's Data Driven Gameplay Elements documentation is a useful implemen
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]].
 
+## Keep variation readable when definitions inherit values
+
+A weapon family might supply defaults, while individual weapons override a few fields. That can reduce duplication, but it can also hide why a weapon behaves differently from the designer's expectation.
+
+| Field | Family | Variant override | Effective |
+|---|---:|---:|---:|
+| Damage | 12 | 15 | 15 |
+| Reload (s) | 2 | None | 2 |
+| Spread (degrees) | 3 | 0 | 0 |
+
+Zero is an intentional override here. An absent value means inherit. Don't use zero to mean both.
+
+When the family reload duration changes to 1.8 seconds, a variant inheriting it should also change. A variant with an explicit 2-second override stays at 2. Show the effective value and its origin together in the editor. A flattened runtime definition may be useful, as long as the author can still trace it back to the source.
+
+```mermaid
+flowchart TD
+    A["Family defaults"] --> C["Resolve effective definition"]
+    B["Explicit variant overrides"] --> C
+    C --> D["Validate resolved values"]
+    D --> E["Runtime instance"]
+```
+
+Decide whether inheritance can be nested, how cycles are rejected and what happens when a base is removed. Keep the rules small enough that designers can predict the result. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|override editing]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|definition identity]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
 Runtime data changes need release controls and compatibility checks. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].

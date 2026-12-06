@@ -48,3 +48,22 @@ Pick a feature that needs several variations, such as weapons, abilities or enco
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to practice importing and validating a small table before making an editor. The expanded exercise also handles a stale revision, which matters when more than one person edits a shared source.
 
 The goal is not to build the largest possible tool. It is to give designers a dependable way to create, adjust and evaluate the content they need.
+
+## Build a tool around the cost of a real mistake
+
+Imagine a team authoring 40 patrol encounters. The patrol routes are placed in levels, enemy tuning comes from shared definitions and quest requirements refer to specific encounters. A request for a single editor that changes all three sounds convenient, but each has different ownership and failure rules.
+
+Start with the smallest shared problem. If missing IDs keep breaking quest tests, build a diagnostic that identifies the missing reference and selects the source object. That might solve the problem without creating another way to edit the data.
+
+```mermaid
+flowchart TD
+    A["Observe authoring work"] --> B["Identify repeated error"]
+    B --> C["Choose smallest useful tool"]
+    C --> D["Test with existing content"]
+    D --> E["Measure time and correctness"]
+    E --> F["Keep, revise or retire"]
+```
+
+Try this with a feature in your own prototype. Record the time it takes to place and tune one encounter, including the test and any repairs. Change the workflow, then repeat with comparable content.
+
+Work from [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]] to [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]]. The aim is to preserve the designer's ability to experiment while reducing avoidable maintenance.

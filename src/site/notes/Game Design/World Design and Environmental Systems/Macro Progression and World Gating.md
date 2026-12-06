@@ -29,7 +29,7 @@ A shortcut might depend on opening a gate from within a region rather than obtai
 
 ## A gate is a rule shared by several systems
 
-The pump is required to reach the beacon in Tidebreak Basin. The player can reach the gatehouse from the ridge without activating the pump, so the gatehouse approach needs to communicate the remaining condition.
+The pump is required to reach the beacon in [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]]. The player can reach the gatehouse from the ridge without activating the pump, so the gatehouse approach needs to communicate the remaining condition.
 
 | State | Mill tunnel | Beacon gate | Player response |
 |---|---|---|---|

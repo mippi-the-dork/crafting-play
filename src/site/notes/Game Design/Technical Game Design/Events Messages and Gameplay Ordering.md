@@ -34,6 +34,26 @@ Define the relevant order. Where a listener can issue another command, decide wh
 
 See [[Game Design/Combat Design/Damage Health and Survivability\|Damage Health and Survivability]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]].
 
+## Decide what a listener is allowed to do
+
+A shield breaks, sending a confirmed event. An ability listens for that event and wants to damage nearby enemies. If it resolves damage immediately, those enemies might break their shields and trigger more damage before the original operation returns.
+
+This is reentrancy, when an operation is entered again while a previous invocation is still processing. It can be intentional, but every involved rule needs to support it.
+
+```mermaid
+flowchart TD
+    A["Resolve current hit"] --> B["Commit shield break"]
+    B --> C["Notify listeners"]
+    C --> D["Queue secondary damage"]
+    D --> E["Resolve at next defined phase"]
+```
+
+In this example, new damage requests are queued. They can't alter the current hit's result. Define how long the queue can grow, whether duplicate requests are allowed and what happens when the target disappears before its request runs.
+
+Write a trace with two shield breaks and a triggered effect. Check that each event is emitted once, no target receives duplicate damage from one operation and the chain terminates under the intended rules.
+
+Robert Nystrom's *Game Programming Patterns* includes a chapter on Event Queue. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|workload at scale]] when a listener can trigger more work.
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
 The attack request and the confirmed result are separate messages. The health owner commits the change before presentation reacts.

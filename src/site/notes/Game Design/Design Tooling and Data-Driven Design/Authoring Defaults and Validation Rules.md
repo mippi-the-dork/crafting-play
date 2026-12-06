@@ -44,4 +44,26 @@ Report the first actionable reason without hiding independent failures. For exam
 
 Test the validator with valid boundaries, invalid relationships and missing data. See [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
 
+## Make warnings actionable without stopping exploration
+
+A patrol author places 12 guards in a small room. The game supports that number, but the encounter may be hard to read. That's different from a reference to an enemy definition that doesn't exist.
+
+Don't put those two conditions behind the same red error icon.
+
+| Diagnostic | Authoring behavior |
+|---|---|
+| Enemy ID missing | Block activation or publishing |
+| Guard capacity exceeds measured safe limit | Block or require a supported fallback |
+| Guard count exceeds recommended density | Warn, allow deliberate exception |
+| Guard count differs from preset | Inform, no action required |
+
+A good warning explains what the tool knows and what it doesn't. If it only knows the count, don't claim the fight will be unfair. Show the count, the recommended threshold and a way to inspect the room.
+
+> [!TIP] Separate defaults from constraints
+> A default count of 4 isn't a maximum. A designer should be able to build an unusual encounter without fighting a tool, provided it remains inside the supported rules.
+
+Track acknowledged warnings against the rule and relevant data revision if your team supports exceptions. Changing the affected data should trigger another evaluation. Don't hide all future warnings just because one was intentional.
+
+Use [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|measured runtime limits]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter design]] to decide which rules belong in a validator and which need review.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

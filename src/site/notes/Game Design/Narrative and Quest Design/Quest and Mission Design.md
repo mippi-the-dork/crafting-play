@@ -10,7 +10,7 @@ A mission often refers to a bounded assignment with a specific goal. A quest oft
 
 ## Begin with the situation
 
-| Element | Last Transmission example |
+| Element | [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] example |
 |---|---|
 | Situation | Communications are failing at the station. |
 | Stakes | Only one outbound transmission can be powered. |

@@ -43,4 +43,30 @@ Define what a time skip changes. If a player sleeps until morning, which service
 
 Try the timed route variant in [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] for a simpler periodic access rule. Use [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] to document boundary evaluation and clock ownership.
 
+## Make forecast and transition rules useful to players
+
+A valley has a river crossing that is safe in clear weather but closes during a flood. Players need to decide whether to cross now or take a longer path.
+
+Suppose clear conditions last for six simulation minutes, a warning lasts two minutes and flooding lasts four. Repeat the 12-minute cycle. At minute 6 the warning begins, at minute 8 the crossing closes and at minute 12 it reopens.
+
+| Phase | Accessible? | Useful cue |
+|---|---|---|
+| Clear, 0 to before 6 | Yes | Low water |
+| Warning, 6 to before 8 | Yes | Rising water and upstream rumble |
+| Flood, 8 to before 12 | No | Visible current and blocked approach |
+
+```mermaid
+flowchart TD
+    A["Clear: 6 minutes"] --> B["Warning: 2 minutes"]
+    B --> C["Flood: 4 minutes"]
+    C --> A
+```
+
+If crossing takes three minutes, arriving during the warning doesn't leave enough time to finish before closure. Decide whether players already on the crossing can finish, need to retreat or face an explicitly telegraphed hazard.
+
+> [!WARNING] Test skipping across a boundary
+> A fast travel or rest action may move the clock from minute 5 to minute 9. Restore the flood state even if the warning phase wasn't simulated in real time.
+
+For this example, do not confuse reconstruction of the current phase with simulation of all missed NPC or quest events. Those need their own time-skip rules. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|boundary evaluation]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world state]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|readable cues]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

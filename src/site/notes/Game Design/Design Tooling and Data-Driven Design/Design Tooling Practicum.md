@@ -82,4 +82,29 @@ Don't automatically merge all stale tables. If both authors changed coil cost to
 
 Write a test for a valid revision, stale revision, invalid candidate on the current revision and a retry after refreshing the base data. Compare every accepted row and revision after each attempt. See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
 
+## Variant: preview a migration without applying it
+
+Start a separate run with Workshop Ledger revision 1. Introduce schema 2 by renaming the Cost column to Price. Preserve IDs, prerequisite chains and integer bounds. The value is unchanged, so this is a field migration, not an economic rebalance.
+
+| Current row | Candidate after migration |
+|---|---|
+| lamp, cost 10 | lamp, price 10 |
+| coil, cost 25, lamp | coil, price 25, lamp |
+| beacon, cost 50, coil | beacon, price 50, coil |
+
+Define two actions: Preview and Apply. Preview produces the complete candidate, diagnostics and a change list. It never modifies accepted state. Apply validates again and checks the preview's base revision before committing.
+
+### Test the new workflow
+
+- [ ] Preview schema 1 data and compare the candidate with the table above.
+- [ ] Close the preview without applying. Revision and schema stay at 1.
+- [ ] Apply a valid candidate based on revision 1. Revision becomes 2 and schema becomes 2.
+- [ ] Attempt to apply the old preview again. The stale base is rejected.
+- [ ] Provide a schema 2 record with a missing Price. Reject it and preserve the accepted table.
+
+> [!EXAMPLE]- Extend the test
+> Change beacon's prerequisite to lamp during a fresh preview. The change list must include that relationship as well as the field migration. If another author commits before Apply, reject the stale preview.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|versioned imports]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|preview and recovery]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

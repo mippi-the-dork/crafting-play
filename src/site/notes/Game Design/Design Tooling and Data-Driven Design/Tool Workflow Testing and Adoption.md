@@ -34,4 +34,24 @@ Record completion, time, incorrect edits, recovery attempts and help requests. C
 
 A fast tool that regularly changes the wrong data can cost more time in review and repairs than it saves in editing. Keep a fallback and a migration plan until the new workflow is proven with real content. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]].
 
+## Test a tool with new and experienced authors
+
+An experienced level designer knows all the shortcuts in an existing placement workflow. A new designer doesn't. A replacement can be easier to learn while still being slower for the experienced author.
+
+Measure those separately. Give each participant comparable tasks with representative content and allow reasonable training. If testing both workflows repeatedly, vary the order so that familiarity with the task doesn't always benefit the second tool.
+
+| Task | What to observe |
+|---|---|
+| First placement | Can the author find and use the control? |
+| Repeated placement | How much effort remains once learned? |
+| Revisiting old content | Are existing settings preserved? |
+| Recovering from failure | Can the author correct the issue without help? |
+
+Keep the team involved in adoption. A small pilot group can report problems before a new workflow becomes mandatory. Establish who owns support and how authors can fall back safely while the replacement is being evaluated.
+
+> [!TIP] Measure time to a correct result
+> A tool that produces output in 30 seconds but takes five minutes to repair hasn't completed the task in 30 seconds.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|observational research]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|editor UX]] for designing the pilot.
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

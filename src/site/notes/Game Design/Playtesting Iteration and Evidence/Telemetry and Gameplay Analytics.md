@@ -10,7 +10,7 @@ Start with the design question, then ask what information you need.
 
 ## Design an event contract
 
-Suppose you're investigating players who try to leave Relay Annex before activating the relay. Record actions and relevant state transitions rather than logging everything.
+Suppose you're investigating players who try to leave [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] before activating the relay. Record actions and relevant state transitions rather than logging everything.
 
 | Event | When to record it | Useful properties |
 |---|---|---|

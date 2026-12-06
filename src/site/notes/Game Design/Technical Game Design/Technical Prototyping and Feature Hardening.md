@@ -55,4 +55,25 @@ The milestones can overlap, but don't confuse a successful feel test with a prod
 
 See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]].
 
+## Decide what gets tested before promoting the prototype
+
+A shield ability prototype reduces incoming damage while the input is held. The player likes how quickly they can react. Now the team wants enemies, status effects and multiplayer to interact with it.
+
+Don't stall every design test until all of those integrations exist. Separate the design questions from the technical risks and choose the next milestone.
+
+| Question | Evidence |
+|---|---|
+| Does the shield feel responsive? | Playtest with known input and attack cues |
+| Can it coexist with a dodge? | State and priority fixture |
+| Can enemies interrupt it? | Damage and cancellation tests |
+| Does everyone see the same outcome? | Network-aware integration test |
+| Can level designers tune it? | Valid authoring examples and preview |
+
+Track which parts of the prototype are temporary. If an engineer replaces the input processing, the design targets and reference test should survive. Don't ask every designer to learn the discarded implementation.
+
+> [!TIP] Preserve the useful evidence
+> Keep the build or recording, authored values and test scenario that established the intended feel. A screenshot of the graph rarely captures that.
+
+See [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]].
+
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].

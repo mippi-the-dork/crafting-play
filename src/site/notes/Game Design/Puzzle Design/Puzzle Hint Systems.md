@@ -36,7 +36,7 @@ See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue 
 
 ## Give a hint for the player's current state
 
-In Switchyard Nine, a player who hasn't collected either seal might need help recognizing that Circle mode leaves the southern seal accessible. A player who already has that seal needs a different hint.
+In [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], a player who hasn't collected either seal might need help recognizing that Circle mode leaves the southern seal accessible. A player who already has that seal needs a different hint.
 
 | Current state | Possible next hint |
 |---|---|

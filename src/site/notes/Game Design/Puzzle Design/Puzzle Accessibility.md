@@ -35,7 +35,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Acce
 
 ## Preserve the information when replacing a cue
 
-In Switchyard Nine, gate access depends on Circle or Triangle mode. A player needs to know the current mode and which gates are open, not merely whether a switch was activated.
+In [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], gate access depends on Circle or Triangle mode. A player needs to know the current mode and which gates are open, not merely whether a switch was activated.
 
 Use distinct shapes and text labels, supported by other appropriate cues. If the mode is announced through narration, name the new mode and, where useful, which group of gates changes. A sound that merely acknowledges a button press isn't equivalent information.
 

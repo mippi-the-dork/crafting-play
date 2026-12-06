@@ -23,7 +23,7 @@ These can be sections of one small document. A larger project may need separate 
 
 ## Example quest specification
 
-| Field | Last Transmission |
+| Field | [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] |
 |---|---|
 | Quest ID | LT_01 |
 | Intent | Make the player decide how to use a limited communication resource. |

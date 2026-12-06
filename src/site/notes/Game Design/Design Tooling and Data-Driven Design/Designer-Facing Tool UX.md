@@ -53,4 +53,25 @@ Test multi-selection with real mixed data. Change the default, create an overrid
 
 See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
+## Keep a preview separate from a committed edit
+
+A designer drags a slider to preview a projectile's speed. Dragging generates many intermediate values. The useful undo action is usually one edit from the original speed to the final speed, not a separate history entry for each pixel of mouse movement.
+
+Choose the transaction boundary. During a drag, show the candidate and update the preview at a supported rate. On release or Apply, commit the final value. On Cancel, restore the original state and any dependent data.
+
+| Interaction | Expected outcome |
+|---|---|
+| Begin editing | Capture original value and edit scope |
+| Drag or type | Preview candidate |
+| Confirm | Commit valid result |
+| Cancel | Restore original |
+| Undo | Restore committed transaction, including overrides |
+
+> [!WARNING] Don't confuse the preview with the game
+> If a preview doesn't run the same collision or simulation rules, label the difference. A convincing visual result can still be wrong.
+
+Test a canceled drag, an invalid typed value, a multi-selection with different overrides and undo after a successful commit. Make the focus and selection behavior predictable when using a keyboard as well as a mouse.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|preview accuracy]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|tuning controls]].
+
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].

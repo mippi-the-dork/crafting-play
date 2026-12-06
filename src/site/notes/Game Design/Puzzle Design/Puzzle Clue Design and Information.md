@@ -43,7 +43,7 @@ The exit of a room needs two seals. A central switch changes two groups of gates
 | A seal stays collected after switching | Persistent seal indicator. |
 | Current access depends on mode | Gate symbols and open or closed state. |
 
-The table is not a walkthrough. It describes which facts need to be discoverable so the player can work out their own route. In Switchyard Nine, all gate conditions are available from the start. The challenge is planning, not discovering the rules by trial and error.
+The table is not a walkthrough. It describes which facts need to be discoverable so the player can work out their own route. In [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], all gate conditions are available from the start. The challenge is planning, not discovering the rules by trial and error.
 
 Test the evidence at the point where it matters. If players think the seal disappears when they change modes, inspect the state feedback before simplifying the route. See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] and [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]].
 

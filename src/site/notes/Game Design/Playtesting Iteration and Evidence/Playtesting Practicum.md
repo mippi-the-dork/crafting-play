@@ -16,7 +16,7 @@ The hypothesis is that a concise decision-point cue improves comprehension witho
 
 ## Prepare two versions
 
-Use the exact paper rules from Relay Annex. Start at Entry with 10 time, 5 energy, an inactive relay and no salvage. Both versions use the same layout, costs, legal actions, win condition and publicly available rules.
+Use the exact paper rules from [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. Start at Entry with 10 time, 5 energy, an inactive relay and no salvage. Both versions use the same layout, costs, legal actions, win condition and publicly available rules.
 
 | Version | Material |
 |---|---|

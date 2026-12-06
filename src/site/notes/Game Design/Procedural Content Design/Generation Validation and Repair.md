@@ -55,7 +55,7 @@ Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and V
 
 ## Keep a repair from destroying the intended challenge
 
-In Field Station, a selected Locked Gate challenge requires a key. An approach without a key is invalid. If the generator automatically puts a key beside the gate, it solves the dependency but removes the reason to take the approach seriously.
+In [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]], a selected Locked Gate challenge requires a key. An approach without a key is invalid. If the generator automatically puts a key beside the gate, it solves the dependency but removes the reason to take the approach seriously.
 
 | Repair candidate | Design effect |
 |---|---|

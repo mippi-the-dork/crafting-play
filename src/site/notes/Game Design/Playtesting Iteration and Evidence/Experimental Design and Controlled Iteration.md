@@ -12,7 +12,7 @@ Controlled iteration is about making comparisons that help explain the result. Y
 
 A baseline is the version you are comparing against. A candidate is the version with a proposed change. Record the design question, versions, starting conditions, differences and measures before testing. [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] includes a controlled income change to compare valid action sequences without changing prices or the objective. [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] provides a deterministic example of changing one damage parameter and inspecting the resulting valid strategies.
 
-| Element | Relay Annex example |
+| Element | [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] example |
 |---|---|
 | Baseline A | Original rules table |
 | Candidate B | Same rules table plus a concise route comparison at the junction |

@@ -16,3 +16,78 @@ body {
         }
     }
 }
+
+/* Article annotations follow the active site theme. Keep semantic callout
+   colors (warning, error, success) intact. */
+body.markdown-preview-view main.content {
+    mark {
+        background-color: color-mix(in srgb, var(--text-accent, #669edb) 23%, var(--background-primary, #1e1e1e));
+        color: var(--text-normal);
+        border-radius: 3px;
+        padding: 0.05em 0.15em;
+        box-decoration-break: clone;
+        -webkit-box-decoration-break: clone;
+    }
+
+    .callout > .callout-content {
+        padding: 0.65rem 1rem 0.85rem;
+        box-sizing: border-box;
+
+        > :first-child {
+            margin-block-start: 0;
+        }
+
+        > :last-child {
+            margin-block-end: 0;
+        }
+    }
+
+    .callout.is-collapsed > .callout-content {
+        display: none;
+    }
+
+    .callout[data-callout="example"] {
+        background-color: color-mix(in srgb, var(--text-accent, #669edb) 9%, var(--background-primary, #1e1e1e));
+        border: 1px solid color-mix(in srgb, var(--text-accent, #669edb) 32%, var(--background-primary, #1e1e1e));
+
+        > .callout-title {
+            background-color: color-mix(in srgb, var(--text-accent, #669edb) 16%, var(--background-primary, #1e1e1e));
+            color: var(--text-accent, #669edb);
+
+            .callout-title-inner,
+            .callout-icon,
+            .callout-fold,
+            svg {
+                color: inherit;
+            }
+        }
+
+        > .callout-content {
+            background-color: transparent;
+        }
+
+        &.is-collapsible > .callout-title {
+            cursor: pointer;
+
+            &:hover {
+                background-color: color-mix(in srgb, var(--text-accent, #669edb) 23%, var(--background-primary, #1e1e1e));
+            }
+        }
+    }
+
+    .task-list-item {
+        input[type="checkbox"] {
+            cursor: pointer;
+            accent-color: var(--interactive-accent, var(--text-accent));
+
+            &:focus-visible {
+                outline: 2px solid var(--text-accent, #669edb);
+                outline-offset: 3px;
+            }
+        }
+
+        label {
+            cursor: pointer;
+        }
+    }
+}
