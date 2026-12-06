@@ -367,6 +367,12 @@ In Marsh Warden, a loud lure doesn't prove the player feels like a field special
 
 Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept worksheet]] to test the promise and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]] to decide what evidence would change the design.
 
+## Separate wanting to play from enjoying the current task
+
+A player might love the idea of being a field specialist and still dislike spending every expedition sorting equipment. Ask what draws them to the role, then observe the activities they actually repeat. The [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]] is useful for reviewing the conditions under which those activities take place. Check whether the task requires a relevant skill, gives useful feedback and leaves the player in control. A poor task doesn't automatically mean the larger fantasy is wrong.
+
+Gordon Calleja's *Emotional involvement in digital games* (2011) distinguishes involvement during play from longer-term involvement, including thinking about the game while away from it. In Marsh Warden, a player might plan an expedition between sessions but struggle to read creature behavior once they return. The two problems call for different tests. The distinction doesn't let us infer involvement from session length alone.
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).

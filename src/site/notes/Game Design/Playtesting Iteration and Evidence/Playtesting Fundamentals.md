@@ -48,6 +48,12 @@ Observe whether an obstacle is part of the intended play or whether it prevents 
 
 Choose a mechanic. Write one functional test, one usability question and one experience question. For a gate, the functional test might check activation and persistence. The usability test might ask whether a first-time player knows why it's locked. The experience question might ask whether paying to open it creates a useful decision. Try to answer each with different evidence.
 
+## Use GameFlow to choose a specific test
+
+The [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]] includes areas that overlap with ordinary usability reviews, such as feedback and clear goals, but it also addresses challenge, skills, concentration, control, involvement and social interaction. Its original evaluation used expert reviews of two strategy games. If a reviewer flags a problem, use that finding to choose a test rather than recording the review as a player enjoyment result.
+
+For example, a reviewer might say the first encounter is too easy. Test whether new players can explain their choices, whether experienced players have a reason to change strategy and whether either group wants another encounter. Those are separate observations. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] for making the test specific.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).

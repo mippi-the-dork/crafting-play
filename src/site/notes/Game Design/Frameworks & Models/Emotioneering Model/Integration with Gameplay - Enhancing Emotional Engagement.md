@@ -85,6 +85,23 @@ That distinction matters. The emotional conflict may come from being asked to pa
 
 See [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for examining the same encounter across disciplines and over time. Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to compare observed actions and reported experience with the original objective.
 
+## Find where the feeling comes from
+
+Jonathan Frome's 2007 model distinguishes observable aspects of the game from aspects experienced through acting in it. He considers four kinds of emotional inputs: the sensory or simulated environment, the events and people in the story, success or failure in the game, and the game as a designed work. His model is descriptive and focuses on individual single-player experiences.
+
+Consider a character crossing a collapsing bridge in a fictional rescue game.
+
+| What the player observes | What the player can act on |
+| --- | --- |
+| The bridge buckles and sounds unstable. | Keep their footing while moving across it. |
+| The injured survivor asks them not to leave. | Turn back and help the survivor. |
+| Another rescue attempt fails. | Choose a safer route and succeed on a second attempt. |
+| The scene uses a striking composition. | Explore the way the system lets them stage or resolve the situation. |
+
+These are our examples of possible sources of a response, not a reproduction of Frome's taxonomy or evidence that the player will feel a specific emotion. If the player says they were afraid, ask what they were afraid of losing. Fear of a missed jump and concern about the survivor are different problems for design.
+
+Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|emotional and functional challenge]] to decide whether the activity itself should be demanding or whether it needs to leave room for interpretation.
+
 ## Further reading
 
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek. [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI, 2004.

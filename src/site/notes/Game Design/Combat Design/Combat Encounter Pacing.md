@@ -59,6 +59,12 @@ A hybrid could allow a short recovery after the clear but enforce a minimum inte
 
 Sketch intensity as expected moments of pressure, opportunity and recovery, then mark actual encounter events underneath it. Avoid interpreting your sketch as measured player emotion. Use [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|director rules]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter design]] to adjust scheduling and spatial conditions.
 
+## Separate combat pressure from a difficult judgment
+
+A designer may want the player to regret pulling a trigger, but the combat encounter requires attention to ammunition, aim, damage and incoming attacks. There may be no opportunity to interpret the situation before the act. That's a pacing problem if the judgment is important to the design.
+
+Try moving the decision before the next wave, or give the player enough room to act without also defending against a new threat. Test both versions. Cole, Cairns and Gillies' 2015 study identifies emotional and functional challenge in critics' accounts of games. The finding gives us a question to investigate, not a rule that mechanics and emotion can't coexist. The [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Last Ferry exercise]] shows how to compare the demands separately.
+
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).

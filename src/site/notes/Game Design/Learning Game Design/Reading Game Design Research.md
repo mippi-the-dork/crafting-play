@@ -52,3 +52,15 @@ Write down the following before changing it:
 Show the same puzzle to players with and without a clearer failure cue. Watch whether they understand why the attempt failed and what they try next. Follow [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]] to turn that prediction into a test, or use the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|Playtesting Practice Exercise]] to try the process with an existing example. Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement Limits]] when deciding how far to generalize what you observed.
 
 The goal is not to prove that a framework is right. It's to make a better decision about the game you're building.
+
+## Read the method before using a finding
+
+Three papers can use the word challenge while providing different kinds of evidence.
+
+| Paper | What the researchers did | What you can take into a review |
+| --- | --- | --- |
+| Sweetser and Wyeth, *GameFlow* (2005) | Proposed criteria and compared two strategy games through expert review. | Identify areas to examine in a playable build. |
+| Cole, Cairns and Gillies, *Emotional and Functional Challenge in Core and Avant-garde Games* (2015) | Examined the language of critics' reviews. | Separate kinds of challenge in an encounter hypothesis. |
+| Mekler and colleagues, *Designing for Emotional Complexity in Games* (2016) | Proposed a workshop on mixed emotional experiences. | Ask about competing and simultaneous reactions. |
+
+None of these methods measures how a change to your own prototype affects your players. Follow the [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow review]] or [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Last Ferry exercise]] to see how the ideas become original Crafting Play tests rather than claims that a study proved the example.

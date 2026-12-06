@@ -1,0 +1,62 @@
+---
+{"dg-publish":true,"permalink":"/game-design/frameworks-and-models/gameflow-model/gameflow-model/","dg-note-properties":{}}
+---
+
+> **Status: Under Review.** An introduction to Sweetser and Wyeth's GameFlow model with original Crafting Play examples for reviewing prototypes.
+
+A player understands how to operate your game, finishes the first encounter and never makes a mistake. But they're bored. Another player struggles to learn the controls and leaves before reaching the part that makes the game interesting. Neither problem is solved by adding more enemies.
+
+Penelope Sweetser and Peta Wyeth proposed GameFlow in 2005 as a way to evaluate enjoyment in games, drawing on flow theory and game usability and experience research. It describes eight areas to examine. The original paper applied the criteria in expert reviews of two real-time strategy games with different review ratings. That's useful evidence for the model as an evaluation tool in that setting, not a validated universal formula for how much fun every player has.
+
+## The eight elements
+
+| Element | What to look for in a build |
+| --- | --- |
+| Concentration | Can the player devote attention to the activity without irrelevant interruptions? |
+| Challenge | Does the game offer demands appropriate to the player's developing skills? |
+| Player skills | Can players learn the skills they need through playing, guidance and feedback? |
+| Control | Can players make decisions and understand the effects of their actions? |
+| Clear goals | Do players know what they're trying to accomplish at the appropriate point? |
+| Feedback | Can players read the results of their actions and progress toward a goal? |
+| Immersion | Does the experience hold their attention and involvement? |
+| Social interaction | When relevant, can players interact with and respond to other people? |
+
+These are the original model's eight elements, with practical explanations written for this handbook. The paper's detailed criteria are more specific. For instance, its coverage of control includes consequential player actions as well as practical control over the interface. Don't treat the table as a reproduced assessment instrument.
+
+A solo puzzle doesn't need multiplayer just to meet the social interaction element. And a game may intentionally ask the player to question a goal. Review an element in the context of the intended experience.
+
+## Worked review: a rescue encounter
+
+Use Floodline Rescue, the fictional scenario from [[Game Design/Frameworks & Models/Frameworks and Models\|Frameworks and Models]]. A player needs to evacuate a survivor from a flooding station. The lift takes 12 seconds and consumes the only battery. The footbridge takes 18 seconds without consuming it. The player can see a second powered door beyond the exit.
+
+Imagine these three observations from a practice review. The responses are proposed changes, not study results.
+
+| Observation | Area to investigate | Candidate change |
+| --- | --- | --- |
+| Players approach the lift, then spend time searching for an interaction that isn't available. | Feedback and control | Show the battery requirement and the lift state at the control panel. |
+| Experienced players always choose the footbridge and stop inspecting the lift. | Challenge | Test a situation where taking six extra seconds has a meaningful cost. Keep the trade-off readable. |
+| Players hurry through the exit without noticing the second door. | Goals and concentration | Establish the second door's purpose before the choice. Check whether the flooding cues compete for attention. |
+
+Notice that the second change shouldn't be made until we know why players choose the bridge. If conserving the battery is the intended exercise, they may be playing well. If neither option matters, improve the situation instead of hiding information to make the decision harder.
+
+## Review a small section of your own game
+
+1. Pick a playable sequence with a clear start and end. Write what the player should be doing and why.
+2. Review the eight elements. Mark each applicable one as observed problem, no problem observed or not yet tested. Write a reason for each mark.
+3. Choose one problem and identify at least two possible causes.
+4. Make the smallest change that distinguishes those causes.
+5. Observe players in the revised build. Ask about what they understood, attempted and experienced before telling them what you expected.
+
+Don't add the marks into a fun score. An easy-to-use interface and a satisfying challenge are different things. A single blocked interaction may matter more than five areas working as planned.
+
+For a puzzle where a player gets stuck because they don't know how to rotate a piece, start with [[Game Design/Game UX UI and Accessibility Design/Game UX Fundamentals\|game UX fundamentals]]. If they understand rotation but can't find a solution, examine [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|puzzle difficulty and sequencing]]. If the decision is supposed to be emotionally difficult, see [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|emotional and functional challenge]].
+
+## What this model can't establish
+
+GameFlow gives you design review questions. It doesn't tell you whether a particular player entered flow, how long they should play or whether a mechanic caused enjoyment. For that, decide what evidence the question requires and use [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|playtesting]] or [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|a targeted design test]].
+
+A player can appreciate a game that makes them feel uncomfortable. An intended uncomfortable experience shouldn't be mistaken for an error just because it isn't pleasant. Nor should the designer use that intention to excuse an unreadable interface.
+
+## Further reading
+
+- Sweetser, Penelope and Peta Wyeth. *GameFlow: A Model for Evaluating Player Enjoyment in Games*. ACM Computers in Entertainment, Vol. 3, No. 3, 2005, Article 3A, sections 3-5.

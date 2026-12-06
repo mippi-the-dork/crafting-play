@@ -66,6 +66,14 @@ Consider the player's interpretation, their relationship to the characters, the 
 
 No single measurement gives us direct access to what someone feels. Use a combination of observation and voluntary player feedback, and compare the result with the objective in [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Defining Emotional Objectives in Game Design]].
 
+## Record mixed reactions separately
+
+The 2016 workshop paper by Mekler, Rank, Steinemann and Iacovides discusses positive and negative affect together as a design topic. It's a workshop proposal, not a controlled study establishing how to produce a particular emotional response.
+
+A player might report relief at getting through an encounter, disappointment at losing a companion and pride in a difficult decision. Don't average these into a single satisfaction number. Ask which part of the encounter each reaction refers to. If relief came from the fight ending because the controls felt awkward, that isn't necessarily the relief the story was aiming for.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|the measurement plan]] to record reports alongside the actions and game states that preceded them.
+
 ## Further reading
 
 - Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.

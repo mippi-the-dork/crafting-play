@@ -78,6 +78,12 @@ Treat those predictions as hypotheses until you've tested them with players. Rec
 
 When an expectation is wrong, decide whether the game should support the expected action, communicate the existing limitation better, or intentionally challenge the assumption. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]] and [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]].
 
+## Check the updated mental model
+
+After a deliberate surprise, ask what the player expects to happen in the next comparable situation. If they understand the new rule, their explanation and action should reflect it. If they simply avoid all similar objects, you might have taught a broader rule than intended.
+
+Howell, Stevens and Eyles' 2014 framework examines disruption of knowledge learned from this game, from other games and from outside games. It suggests ways to investigate relearning rather than presuming that surprise equals engagement. Try the valve exercise in [[Game Design/Genre Dissection/The Convention Subversion Framework\|the Convention Subversion Framework]] to identify which expectation your players brought into a room.
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.

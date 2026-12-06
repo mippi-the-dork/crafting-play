@@ -75,3 +75,6 @@ The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise
 
 Start with [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], then use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Signal Bench]] to compare action eligibility and feedback timing under controlled rules. The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] extend the practical work into motion, contact and production.
 
+## What kind of difficulty are we designing?
+
+A player may be able to perform an action and still struggle with the decision to perform it. Start with [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] when a design calls for a difficult judgment, interpersonal conflict or an uncomfortable consequence. The Last Ferry exercise there compares added execution demands with changes in the player's information.

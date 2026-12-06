@@ -101,6 +101,18 @@ Collect feedback at points that serve the research question, not wherever an int
 
 See [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for structuring a review and [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]] for using the same approach once a game is released.
 
+## Separate the feeling from the source
+
+When someone reports frustration, that word alone doesn't identify the design problem. Ask them to describe the moment, what they were trying to do and why it mattered. Two observers could see the same failure count yet hear very different explanations.
+
+| Observation | Player's account | Candidate investigation |
+| --- | --- | --- |
+| Three attempts at a rescue | I couldn't tell which input worked. | Input feedback and signage |
+| Three attempts at a rescue | I wanted to save both people. | Challenge and alternate strategies |
+| Three attempts at a rescue | I hated having to repeat the dialogue. | Retry boundaries and pacing |
+
+These are invented records to illustrate the method. Don't convert the categories into a diagnostic score or assume the account captures every cause. Frome's *Eight Ways Videogames Generate Emotion* (2007) offers a descriptive way to separate performance, story, presentation and other aspects of play. Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|the challenge exercise]] to test a proposed cause with a small build change.
+
 ## Further reading
 
 - Bradley, Margaret M. and Peter J. Lang. *Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*. Journal of Behavior Therapy and Experimental Psychiatry, 1994.

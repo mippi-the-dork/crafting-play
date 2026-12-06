@@ -54,6 +54,12 @@ A survival game might intentionally make equipment management slow during danger
 
 Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] to evaluate the choice, and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to check whether the player can act on it.
 
+## Don't confuse difficulty with an access problem
+
+If a task concerns a difficult choice, an inaccessible input or unreadable label can prevent the player from reaching that choice in the first place. Separate the demands before proposing a difficulty adjustment. In the Last Ferry example in [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]], the dilemma can remain intact when a player uses a different input method or has more time to read the available options.
+
+Use [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow]] to check other conditions that support the activity, then test whether the revised interaction still delivers the desired challenge. The paper's review criteria don't establish accessibility for a particular player.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).

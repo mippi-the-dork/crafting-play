@@ -105,6 +105,10 @@ For a first design exercise, choose one model, write a hypothesis, and test it. 
 
 Use the [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] to apply a small number of these lenses to a first prototype, rather than reading every model before making anything.
 
+## An extra lens for evaluating a playable build
+
+If you already have a playable sequence and need to investigate the conditions that support enjoyment, try the [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]]. It examines eight areas including challenge, control, goals and feedback. Use the Floodline Rescue review on that page alongside the thirteen-model comparison below. It isn't a requirement to evaluate all fourteen models every time you change a mechanic.
+
 ## One design problem, thirteen ways to examine it
 
 ### Floodline Rescue

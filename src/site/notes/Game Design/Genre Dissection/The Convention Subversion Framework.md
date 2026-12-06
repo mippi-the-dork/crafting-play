@@ -176,6 +176,24 @@ Players who know the original rule will have different expectations from people 
 
 See [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward different driving decisions\|the racing corner prototype]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]. [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|The game UX practice exercise]] provides a way to investigate information and interaction.
 
+## Test where the expectation came from
+
+Howell, Stevens and Eyles' 2014 paper *Disrupting the Player's Schematised Knowledge of Game Components* develops the earlier disruptive design approach. It distinguishes knowledge gathered from the current game, from other games and from experience outside games. The authors describe a proposed cognitive model and framework, with further work needed to assess the effects on player experience.
+
+Suppose a player sees a red valve beside a sealed maintenance door. In a fictional game, this might carry three different expectations.
+
+| Source of the expectation | What the player might believe |
+| --- | --- |
+| Earlier rooms in this game | Turning a valve opens the adjacent door. |
+| Familiar games | Red means danger or a locked interaction. |
+| Everyday experience | Turning a valve changes the flow of a liquid or gas. |
+
+If the valve now controls pressure in the room instead of opening the door, test whether the player can explain the new rule after seeing its effects. Change the warning, the pressure feedback or the preceding examples one at a time. Don't conclude that confusing all players is good subversion.
+
+The rule is easier to understand when learning it is an activity the player can perform. See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|teaching puzzle mechanics]] and [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations\|player expectations]] for ways to establish and revise that knowledge.
+
+Reference: Howell, Peter, Brett Stevens and Mark Eyles. *Disrupting the Player's Schematised Knowledge of Game Components*. DiGRA, 2014, Conclusion and Future Work.
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).

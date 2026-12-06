@@ -92,6 +92,14 @@ Compare the reported experience with the planned experience. A different emotion
 
 Keep the map manageable. Update it when the encounter changes, assign responsibilities to the relevant disciplines and verify major transitions as part of the next playtest. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for how to track the evidence.
 
+## Include the time between playable moments
+
+Gordon Calleja's *Emotional involvement in digital games* (2011, section 2) describes immediate involvement and longer-term involvement as two phases of his Player Involvement Model. A player can think about a game while not playing. A journey map that only tracks tension from the first minute of a mission to its final minute may miss why the player wants to return.
+
+In the expedition example, record what the player expects to find when they leave camp, what remains unresolved when they return and what they might want to do next. In a session study, ask what they remember without showing the previous map first. In a follow-up, ask what they were considering before coming back. Don't treat returning as proof that the planned experience occurred. A friend might have invited them, or they might simply want to finish an objective.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy and motivation]] for relating the activities to the broader experience.
+
 ## Further reading
 
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
