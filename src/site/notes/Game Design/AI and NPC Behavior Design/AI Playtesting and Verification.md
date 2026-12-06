@@ -25,7 +25,7 @@ Observe whether the agent's cues convey what it is doing. A correctly implemente
 
 Ask about the player's expectation before describing the internal system. Test several geometry configurations and roles, including non-combat activities. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] for investigation methods.
 
-Malte Skarupke's *Automated AI Testing: Simple tests will save you time* in the 2021 online edition of *Game AI Pro* is further reading. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise provides a small testable decision model rather than a full NPC implementation.
+Malte Skarupke's *Automated AI Testing: Simple tests will save you time* in the 2021 online edition of *Game AI Pro* is further reading. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise provides a small testable decision model rather than a full NPC implementation.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
@@ -50,6 +50,6 @@ The first five can produce explicit expected results. The last requires observin
 
 An invariant is a rule that should always hold. A disabled guard never initiates a new attack. A one-slot object never has two accepted owners. A sound never becomes confirmed sight just because both occurred at the same coordinates.
 
-Enumerate reachable states when the rule space is small, as in [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]]. For large systems, combine targeted tests with varied scenarios and controlled randomness. Retest interrupted actions, simultaneous events and missing dependencies.
+Enumerate reachable states when the rule space is small, as in [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]]. For large systems, combine targeted tests with varied scenarios and controlled randomness. Retest interrupted actions, simultaneous events and missing dependencies.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] to create fixtures the team can rerun when tuning changes. Then use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to distinguish a technically correct response from a good player experience.

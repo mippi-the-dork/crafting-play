@@ -19,7 +19,7 @@ Social design concerns the interactions between people, the relationships those 
 | Manage conflict and unwanted contact | [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]], [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]], [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]] |
 | Arrange suitable matches | [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|Matchmaking Constraints and Search]], [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]], [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]] |
 | Teach and evaluate social systems | [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]], [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]], [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] |
-| Practice the work | [[Game Design/Social and Community Systems Design/Social Design Practicum\|Harbor Crew]] |
+| Practice the work | [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Harbor Crew]] |
 
 ```mermaid
 flowchart TD

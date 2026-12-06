@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/combat-design/combat-design-practicum/","dg-note-properties":{},"title":"Combat Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/combat-design/combat-design-practice-exercise/","dg-note-properties":{},"title":"Combat Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original combat design exercise. This abstract model can be played on paper. It isn't a simulation of real combat or an existing video game's combat system.
@@ -173,7 +173,7 @@ Hand a participant the starting state, schedule, action table and resolution rul
 
 Record whether they noticed the current band, predicted which pulse would hit, understood the stamina cost and recognized the six-beat limit. If several players misunderstand what Move does, don't lower damage before checking how the band and telegraph are presented.
 
-You can build a second version with the same rules and a more readable presentation, then compare comprehension. Use [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]] to plan the study.
+You can build a second version with the same rules and a more readable presentation, then compare comprehension. Use [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]] to plan the study.
 
 ## Extend the drill
 

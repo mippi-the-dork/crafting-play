@@ -45,7 +45,7 @@ Braking doesn't need to use the same value as acceleration. You may want a heavi
 
 Momentum is mass times velocity in physics. Designers often use the word informally for retaining movement or speed. Be explicit about which behavior you're tuning. A moving platform can transfer velocity without simulating the full dynamics of mass.
 
-Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level integration]] to translate stopping and turning into content constraints. In [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]], a higher speed changes the landing range and the view distance needed for advance warning.
+Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level integration]] to translate stopping and turning into content constraints. In [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]], a higher speed changes the landing range and the view distance needed for advance warning.
 
 ## Compare time to stop and distance to stop
 

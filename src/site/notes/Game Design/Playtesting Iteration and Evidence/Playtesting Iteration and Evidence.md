@@ -36,7 +36,7 @@ The [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and 
 | [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] | Compare alternatives fairly and manage confounds, order effects and test validity. |
 | [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] | Find barriers in the game's actual interactions and test with relevant players. |
 | [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes\|Prioritizing Design Changes]] | Decide what to fix, defer, investigate or leave alone. |
-| [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practice Exercise]] | Run a small original research cycle using [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. |
+| [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|Playtesting Practice Exercise]] | Run a small original research cycle using [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]]. |
 
 ## How the work fits together
 
@@ -56,4 +56,4 @@ Use [[Game Design/Game Design Production and Collaboration/Design Reviews and Fe
 
 [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Regression checks]] establish whether a rule meets specified expectations. Use actual player observation to evaluate whether the rule works for the intended experience.
 
-The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing exercise]] gives you a small prototype with separate rule checks and player observation tasks.
+The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing exercise]] gives you a small prototype with separate rule checks and player observation tasks.

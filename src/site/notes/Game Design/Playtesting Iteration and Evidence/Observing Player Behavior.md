@@ -12,7 +12,7 @@ Write down what happened before deciding why.
 
 | Field | Example |
 |---|---|
-| Participant and build | P03, [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] version A |
+| Participant and build | P03, [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] version A |
 | Context and state | At junction, 9 time and 5 energy |
 | Observable behavior | Opens rules sheet, reads yard line, chooses yard |
 | Player statement | "I thought that meant three time." |

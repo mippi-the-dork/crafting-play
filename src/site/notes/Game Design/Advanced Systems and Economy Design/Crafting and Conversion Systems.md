@@ -20,7 +20,7 @@ Crafting turns existing resources into something new. It can be a single convers
 | Delivery | Kit added to available storage |
 | Repeatability | Repeatable while conditions hold |
 
-In [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]], four scrap becomes one kit. The player can keep it to satisfy a contract or ship it for credits in a separate action. That second step makes the recipe part of an economic decision rather than an isolated transaction.
+In [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]], four scrap becomes one kit. The player can keep it to satisfy a contract or ship it for credits in a separate action. That second step makes the recipe part of an economic decision rather than an isolated transaction.
 
 ## Map the chain
 

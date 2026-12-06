@@ -41,6 +41,6 @@ A room generator first chooses an approach, then a challenge, then an extraction
 
 One option is to assign separate deterministic random streams to layout and decoration. The layout stream is consumed only by layout choices. Decoration can then change without affecting those choices, provided the input contract and implementation also remain the same.
 
-Record enough information to reproduce a rejected candidate. For [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]], a candidate ID identifies an exact combination, but the rules version determines whether it is valid. A seed identifies a sequence under a particular generator, not the meaning of every resulting room.
+Record enough information to reproduce a rejected candidate. For [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]], a candidate ID identifies an exact combination, but the rules version determines whether it is valid. A seed identifies a sequence under a particular generator, not the meaning of every resulting room.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]]. When upgrading a generator, decide whether existing saved worlds retain their actual layouts or must reconstruct them with their original version.

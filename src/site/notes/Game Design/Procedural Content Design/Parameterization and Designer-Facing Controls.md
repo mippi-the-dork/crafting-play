@@ -37,7 +37,7 @@ Use [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|
 
 ## Expose a useful pacing constraint instead of a mystery slider
 
-[[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]] has a maximum total pressure of 5. A designer lowering it to 4 should see that the accepted candidate list shrinks from seven to four, not merely receive a less intense mission.
+[[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]] has a maximum total pressure of 5. A designer lowering it to 4 should see that the accepted candidate list shrinks from seven to four, not merely receive a less intense mission.
 
 | Control | Preview or explanation |
 |---|---|

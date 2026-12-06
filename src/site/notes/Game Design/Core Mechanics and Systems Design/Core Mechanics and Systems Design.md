@@ -41,7 +41,7 @@ These chapters can be read in order or used as a reference when something breaks
 | [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] | Tune the relationship between input, motion, timing and feedback. |
 | [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Balancing and Tuning Mechanics]] | Define balance goals, measure behavior, change parameters and compare outcomes. |
 | [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] | Turn design intent into behavior the team can build, test and maintain. |
-| [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Systems Design Practice Exercise]] | Build and test a small, original resource-management game on paper or in an engine. |
+| [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Systems Design Practice Exercise]] | Build and test a small, original resource-management game on paper or in an engine. |
 
 ## How to study the craft
 
@@ -69,9 +69,9 @@ When designing spatial actions, start with [[Game Design/Camera Movement and Tra
 
 Use [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]] to turn rule specifications into reliable behavior. [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]] covers the arithmetic, geometry and probability used when describing and tuning these rules.
 
-The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise connects a simple resource and interaction rule to world navigation, UX and playtesting.
+The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] exercise connects a simple resource and interaction rule to world navigation, UX and playtesting.
 
 ## Study game feel in practice
 
-Start with [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], then use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] to compare action eligibility and feedback timing under controlled rules. The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] extend the practical work into motion, contact and production.
+Start with [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], then use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Signal Bench]] to compare action eligibility and feedback timing under controlled rules. The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] extend the practical work into motion, contact and production.
 

@@ -22,7 +22,7 @@ Test the validator and the tool as well as the gameplay. For a data importer, in
 
 Automated checks establish defined properties. They don't establish that a dodge feels good or that a player understands the warning cue. Use manual gameplay checks and player observation for those questions. Specify inputs, scene, build, expected result and failure evidence for manual checks.
 
-Work with QA and engineering on scope, reliability and maintenance. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]], [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|player research]] and [[Game Design/Technical Game Design/Technical Design Practicum\|Capacitor Lock]] for a small finite model.
+Work with QA and engineering on scope, reliability and maintenance. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]], [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|player research]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|Capacitor Lock]] for a small finite model.
 
 ## Test the contract from a minimal starting state
 
@@ -40,7 +40,7 @@ Repeat the case with an empty inventory, an invalid item ID, and two requests co
 
 An assertion should compare the relevant resulting state and reported outcome, not merely whether a function returned success. Verify unrelated state remains unchanged where the contract requires it. If a failure leaves state behind, the next test may give an incorrect result.
 
-Automated rule checks cover the modeled behavior. A designer still needs to inspect pickup cues and feel in the actual game. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
+Automated rule checks cover the modeled behavior. A designer still needs to inspect pickup cues and feel in the actual game. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]].
 
 ## Test the same behavior at different layers
 

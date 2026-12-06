@@ -6,7 +6,7 @@
 
 > **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
-Tabletop games are played through shared physical or virtual components, rules and interactions. They include board games, card games, tabletop role-playing games, miniature games and other formats. A digital adaptation may reproduce the rules directly, alter them for a new interface or provide a tool for playing manually. The [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine exercise]] offers a small original paper exercise based on movement, constraints and state changes.
+Tabletop games are played through shared physical or virtual components, rules and interactions. They include board games, card games, tabletop role-playing games, miniature games and other formats. A digital adaptation may reproduce the rules directly, alter them for a new interface or provide a tool for playing manually. The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine exercise]] offers a small original paper exercise based on movement, constraints and state changes.
 
 A major design advantage of tabletop prototyping is that players can test rules before expensive implementation. A designer can modify a resource value, move a token or change a turn structure between tests. But human adjudication can hide ambiguity that a computer must eventually resolve. Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] to turn a paper rules experiment into a question about the eventual game instead of treating a digital implementation as the first test.
 

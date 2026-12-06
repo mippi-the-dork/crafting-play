@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** Working guide to using limits and recovery to shape resource decisions.
 
-Giving the player less ammunition won't automatically make a game tense. They might stop using the interesting weapons, run past encounters or reload a save every time they miss. [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] gives a small example of a resource budget competing with changing threat positions.
+Giving the player less ammunition won't automatically make a game tense. They might stop using the interesting weapons, run past encounters or reload a save every time they miss. [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] gives a small example of a resource budget competing with changing threat positions.
 
 Scarcity means a resource is limited relative to the things the player wants or needs to do. It matters because of what that limitation does to behavior.
 
@@ -40,7 +40,7 @@ An uncertain outcome can be part of the challenge. An unclear resource cost usua
 
 ## Exercise
 
-Take the [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] model and reduce income from three scrap per round to two. Before testing, predict which actions become unavailable and which paths can still satisfy the contract. Don't increase the reward just to restore the old result. First decide which decision the lower supply should change.
+Take the [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] model and reduce income from three scrap per round to two. Before testing, predict which actions become unavailable and which paths can still satisfy the contract. Don't increase the reward just to restore the old result. First decide which decision the lower supply should change.
 
 ## Further reading
 

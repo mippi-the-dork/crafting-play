@@ -27,7 +27,7 @@ Multiplayer design starts with what people can do to and with one another. Their
 | [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] | Define joining, readiness, disconnects, recovery and results. |
 | [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] | Specify shared state, timing and behavior under network constraints. |
 | [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] | Test interactions, player groups and network conditions. |
-| [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Multiplayer Design Practice Exercise]] | Build an original two-player coordination exercise. |
+| [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|Multiplayer Design Practice Exercise]] | Build an original two-player coordination exercise. |
 
 ## Start small
 
@@ -37,7 +37,7 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 
 Multiplayer isn't an engineering feature you add when the single-player game is finished. It changes what the rules mean. Work with engineering, online services, QA and player safety specialists early.
 
-For designing relationships, voluntary cooperation and community safety, study [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] or try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
+For designing relationships, voluntary cooperation and community safety, study [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] or try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
 
 ## Follow a mechanic through three perspectives
 
@@ -60,7 +60,7 @@ Use this progression when learning the discipline:
 4. Introduce realistic timing, connection conditions and interruption cases.
 5. Test whether people can still understand and enjoy the original interaction.
 
-Start with [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Multiplayer Design Fundamentals]], use [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Relay Pair]] to exercise shared rules, then use [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] to investigate the implemented experience. Competitive and cooperative rules aren't separate from the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs]]. A readable opponent, responsive local input and a camera that shows useful information all affect what choices players can make.
+Start with [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Multiplayer Design Fundamentals]], use [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|Relay Pair]] to exercise shared rules, then use [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] to investigate the implemented experience. Competitive and cooperative rules aren't separate from the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs]]. A readable opponent, responsive local input and a camera that shows useful information all affect what choices players can make.
 
 ## Further reading
 

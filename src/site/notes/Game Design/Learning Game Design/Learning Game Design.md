@@ -14,7 +14,7 @@ This path starts with a tiny playable interaction. It builds toward a space, a r
 |---|---|
 | Understand what a game designer actually does | [[Game Design/Learning Game Design/Game Design in Practice\|Game Design in Practice]] |
 | Study in a practical order | [[Game Design/Learning Game Design/Beginner Study Path\|Beginner Study Path]] |
-| Build an example that combines design disciplines | [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] |
+| Build an example that combines design disciplines | [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] |
 | Analyze games you already play | [[Game Design/Theory/Analysis of Successful Game Designs\|design analysis]] and [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] |
 | Improve a particular skill | The related discipline in [[Game Design/Welcome\|the handbook index]] |
 
@@ -33,7 +33,7 @@ flowchart TD
 
 Use [[Game Design/Frameworks & Models/Frameworks and Models\|the frameworks and models]] as lenses for questions you encounter. They're useful when a design problem gives them a job. You don't need to memorize all of them before making your first game.
 
-For a first engine-based movement feature, read [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] together. If you want a paper exercise, try [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] or [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]]. When you feel stuck, [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnose the problem]] before adding more features.
+For a first engine-based movement feature, read [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] together. If you want a paper exercise, try [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]] or [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]]. When you feel stuck, [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnose the problem]] before adding more features.
 
 ## Choose a project that teaches the skill you want
 
@@ -41,14 +41,14 @@ You don't have to make a full game to study game design. You might want to learn
 
 | Skill you want to practice | Small project | Exercise to try |
 |---|---|---|
-| Rules and trade-offs | A paper game with limited actions and resources | [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] |
-| Movement and camera | A playable character and a short obstacle route | [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] |
-| Level layout | Two routes to the same objective | [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] |
-| Combat | An encounter with readable attack choices | [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] |
-| Quest design | A situation with two meaningful outcomes | [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] |
-| Tools and implementation | A feature with repeatable rules or a small importer | [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] |
-| Economy | A short resource and investment model | [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] |
-| Player feedback | Compare two ways of communicating the same rules | [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practice Exercise]] |
+| Rules and trade-offs | A paper game with limited actions and resources | [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]] |
+| Movement and camera | A playable character and a short obstacle route | [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] |
+| Level layout | Two routes to the same objective | [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] |
+| Combat | An encounter with readable attack choices | [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] |
+| Quest design | A situation with two meaningful outcomes | [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] |
+| Tools and implementation | A feature with repeatable rules or a small importer | [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Workshop Ledger]] |
+| Economy | A short resource and investment model | [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] |
+| Player feedback | Compare two ways of communicating the same rules | [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|Playtesting Practice Exercise]] |
 
 Start with the rules of the exercise, then change one thing. What happens if a resource becomes scarce? What if a player can cancel an interaction? What if the camera shows less of the upcoming route? Predict the result before testing it.
 

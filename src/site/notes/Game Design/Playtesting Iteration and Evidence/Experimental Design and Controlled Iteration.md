@@ -4,15 +4,15 @@
 
 > **Status: Under Review.** Working notes on comparing design variants and learning from controlled changes.
 
-If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another. When participants affect one another, use [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to consider the group as part of the test conditions. For a small puzzle model where you can isolate one rule change, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]]. [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Procedural playtesting]] covers comparing changing generator settings across fixed and new inputs.
+If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another. When participants affect one another, use [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to consider the group as part of the test conditions. For a small puzzle model where you can isolate one rule change, try [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]]. [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Procedural playtesting]] covers comparing changing generator settings across fixed and new inputs.
 
 Controlled iteration is about making comparisons that help explain the result. You don't need a large formal experiment for every prototype. You do need to know how much your comparison can tell you.
 
 ## Establish a baseline and a candidate
 
-A baseline is the version you are comparing against. A candidate is the version with a proposed change. Record the design question, versions, starting conditions, differences and measures before testing. [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] includes a controlled income change to compare valid action sequences without changing prices or the objective. [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] provides a deterministic example of changing one damage parameter and inspecting the resulting valid strategies.
+A baseline is the version you are comparing against. A candidate is the version with a proposed change. Record the design question, versions, starting conditions, differences and measures before testing. [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] includes a controlled income change to compare valid action sequences without changing prices or the objective. [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] provides a deterministic example of changing one damage parameter and inspecting the resulting valid strategies.
 
-| Element | [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] example |
+| Element | [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] example |
 |---|---|
 | Baseline A | Original rules table |
 | Candidate B | Same rules table plus a concise route comparison at the junction |
@@ -46,7 +46,7 @@ Predefine the main outcome and what will inform the decision. Avoid repeatedly c
 
 ## Exercise: compare a cue
 
-Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
 
 ## Example: compare a layout change without confusing it with practice
 

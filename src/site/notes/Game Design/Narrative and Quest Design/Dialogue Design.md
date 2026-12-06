@@ -18,7 +18,7 @@ Dialogue can communicate character, clarify the current task, reveal information
 | Reminder | "One transmission. The choice is yours." |
 | Acknowledgment | "The settlement received the warning." |
 
-The lines are original examples for [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]]. They communicate immediate consequences without claiming that a distant settlement was saved.
+The lines are original examples for [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]]. They communicate immediate consequences without claiming that a distant settlement was saved.
 
 ## Design conversation state
 

@@ -45,7 +45,7 @@ Prototype two fictional ranged actions with similar nominal damage but different
 
 [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person camera design]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] discuss aim and view alignment.
 
-[[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] and [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|idealized projectile motion]] can establish a firing pattern before collision and presentation are added. Try [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Relay Turret]] for an abstract directional test.
+[[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] and [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|idealized projectile motion]] can establish a firing pattern before collision and presentation are added. Try [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Relay Turret]] for an abstract directional test.
 
 ## Decide when the player commits to the target
 

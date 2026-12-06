@@ -1,14 +1,14 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practicum/","dg-note-properties":{},"title":"AI and NPC Behavior Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practice-exercise/","dg-note-properties":{},"title":"AI and NPC Behavior Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise on perception, limited knowledge, priority and decision timing.
 
 ## Gatehouse Watch
 
-This exercise uses a guard from [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]]. The guard's job is to notice disturbances, respond to a confirmed threat and return to a routine when evidence runs out.
+This exercise uses a guard from [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]]. The guard's job is to notice disturbances, respond to a confirmed threat and return to a routine when evidence runs out.
 
-Don't simulate the guard's physical position yet. We're testing the decision layer: which action and destination it requests based on the facts it receives. A movement system would need its own route, completion and failure rules. The model is deliberately separate from the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] route graph.
+Don't simulate the guard's physical position yet. We're testing the decision layer: which action and destination it requests based on the facts it receives. A movement system would need its own route, completion and failure rules. The model is deliberately separate from the [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] route graph.
 
 ## 1. Define inputs and state
 

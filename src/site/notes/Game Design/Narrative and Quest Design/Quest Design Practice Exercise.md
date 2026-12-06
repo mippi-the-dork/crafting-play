@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/quest-design-practicum/","dg-note-properties":{},"title":"Quest Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/quest-design-practice-exercise/","dg-note-properties":{},"title":"Quest Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original practice project. Build this quest on paper or with simple prototype tools before adding production assets.
@@ -93,7 +93,7 @@ Ask a participant to play without an explanation beyond the offer. Observe wheth
 
 If they think the repair crew has already fixed the station, the feedback is communicating more than the state supports. If they look for a way to charge the cell, check whether the presentation implies that refilling is an option.
 
-Change one part of the presentation, then test it again. Use [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]] as guides for recording the observations. For the implementation specification, compare [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state]].
+Change one part of the presentation, then test it again. Use [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]] as guides for recording the observations. For the implementation specification, compare [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state]].
 
 ## Extend the prototype
 

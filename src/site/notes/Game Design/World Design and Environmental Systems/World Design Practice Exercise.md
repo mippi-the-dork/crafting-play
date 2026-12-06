@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-practicum/","dg-note-properties":{},"title":"World Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-practice-exercise/","dg-note-properties":{},"title":"World Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise on route graphs, gates, shortcuts and persistent world state.
@@ -110,7 +110,7 @@ Try one variant at a time. Increase the cost of the lower tunnel. Change the bri
 
 The last variant requires extra rules for time, waiting, player position when a closure occurs and whether the beacon stays lit. Don't assume the baseline safety checks still apply. Make a new state model and check that the player can recover.
 
-Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|topology]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|persistence]] and [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|validation]] to prepare the model for a prototype. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise adds a separate NPC decision model inspired by the same basin without changing the route costs.
+Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|topology]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|persistence]] and [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|validation]] to prepare the model for a prototype. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise adds a separate NPC decision model inspired by the same basin without changing the route costs.
 
 Build the locations in a greybox if you want to test travel time, hidden routes, landmarks, camera views, player understanding and whether the journey is interesting. The graph only proves the behavior of its defined rules.
 

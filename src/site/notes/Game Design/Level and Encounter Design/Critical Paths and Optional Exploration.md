@@ -59,7 +59,7 @@ A bypass isn't automatically a bug. If the design supports creative solutions, a
 
 ## Exercise: remove a connection
 
-Use the map in [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. Remove the connection between the service hall and relay. Which routes remain? Which optional decision disappears? Then add a one-way shortcut and test whether it can strand a player. Write down the changes to objective reachability before building the geometry.
+Use the map in [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]]. Remove the connection between the service hall and relay. Which routes remain? Which optional decision disappears? Then add a one-way shortcut and test whether it can strand a player. Write down the changes to objective reachability before building the geometry.
 
 ## Further reading
 

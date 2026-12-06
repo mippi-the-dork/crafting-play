@@ -40,7 +40,7 @@ The next step is to turn those observations into rules. Start with compatibility
 
 You can do this without coding a generator. The paper exercise helps separate design decisions from the implementation and makes it easier to discuss authoring costs with engineering.
 
-See [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] for an exact finite example.
+See [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] for an exact finite example.
 
 ## Further reading
 

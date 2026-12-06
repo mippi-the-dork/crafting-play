@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practicum/","dg-note-properties":{},"title":"Playtesting Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practice-exercise/","dg-note-properties":{},"title":"Playtesting Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
 
-This exercise takes the paper version of [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] and gives you a concrete research question. You don't need an engine, a research lab or a large audience to practice the process. You do need a consistent procedure and an honest account of what the evidence can tell you.
+This exercise takes the paper version of [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] and gives you a concrete research question. You don't need an engine, a research lab or a large audience to practice the process. You do need a consistent procedure and an honest account of what the evidence can tell you.
 
 ## The design question
 
@@ -16,7 +16,7 @@ The hypothesis is that a concise decision-point cue improves comprehension witho
 
 ## Prepare two versions
 
-Use the exact paper rules from [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]]. Start at Entry with 10 time, 5 energy, an inactive relay and no salvage. Both versions use the same layout, costs, legal actions, win condition and publicly available rules.
+Use the exact paper rules from [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]]. Start at Entry with 10 time, 5 energy, an inactive relay and no salvage. Both versions use the same layout, costs, legal actions, win condition and publicly available rules.
 
 | Version | Material |
 |---|---|

@@ -23,7 +23,7 @@ Record travel time, direction, restrictions, expected entry and exit, alternate 
 
 If a late-game dash increases jump reach, revisit barriers and shortcut endpoints. Players may reach an objective from above, bypass a door or leave the intended route. Some outcomes may be excellent discoveries. Others may break required states.
 
-Fast travel is another form of connection. It changes travel cost and access without necessarily removing the geography. Establish when it can be used, which world changes occur during it and what happens on arrival. See [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]], [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|macro progression]] and [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] for an example of changing route costs.
+Fast travel is another form of connection. It changes travel cost and access without necessarily removing the geography. Establish when it can be used, which world changes occur during it and what happens on arrival. See [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]], [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|macro progression]] and [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] for an example of changing route costs.
 
 ## Compare the value of a shortcut over repeated use
 

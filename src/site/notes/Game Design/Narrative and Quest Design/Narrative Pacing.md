@@ -32,7 +32,7 @@ Treat the arc as a planning tool, not a proven recipe for how every player will 
 
 Separate a required fact from optional context. A required fact needs to reach the player before an action depends on it. Optional context can enrich interpretation without blocking progress.
 
-In [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], the radio has one remaining transmission. The player needs to know that before choosing a recipient. The maintenance manifest provides optional context about the settlement, and the engineer explains what a fault report would enable.
+In [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]], the radio has one remaining transmission. The player needs to know that before choosing a recipient. The maintenance manifest provides optional context about the settlement, and the engineer explains what a fault report would enable.
 
 Don't deliver the resource constraint for the first time after the player presses Send. Don't force a long explanation every time they open the radio.
 

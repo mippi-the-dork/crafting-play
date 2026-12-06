@@ -20,7 +20,7 @@ Live operations (live ops) is the ongoing work of running, supporting and updati
 | Release safely | [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] |
 | Support players | [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]], [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]] |
 | Work sustainably | [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]], [[Game Design/Live Game Design and Operations/Sunset and Long-Term Access\|Sunset and Long-Term Access]] |
-| Practice | [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] |
+| Practice | [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]] |
 
 ```mermaid
 flowchart TD
@@ -39,7 +39,7 @@ Live communities introduce relationship and safety concerns beyond update cadenc
 
 ## Follow one change from idea to recovery
 
-Use [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.
+Use [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]] as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.
 
 | Stage | Design deliverable |
 |---|---|
@@ -52,4 +52,4 @@ Use [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Ha
 
 The feature isn't done when the event starts. It also needs to end correctly.
 
-A student can follow this example through [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]], then use [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] to budget the rewards and [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]] to test what happens when the release goes wrong. The same process applies to a small single-player game with downloadable updates. You may not need a live configuration service, but you still need to respect saves, communicate changes and verify existing ownership.
+A student can follow this example through [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]], then use [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] to budget the rewards and [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]] to test what happens when the release goes wrong. The same process applies to a small single-player game with downloadable updates. You may not need a live configuration service, but you still need to respect saves, communicate changes and verify existing ownership.

@@ -26,7 +26,7 @@ Narrative design is where those two parts meet. It isn't just deciding what happ
 | [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|Narrative Design Documentation]] | Communicate intent, state, content and dependencies. |
 | [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|Narrative Implementation and Production]] | Coordinate story, scripting, localization, art, audio and QA. |
 | [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative Playtesting]] | Investigate comprehension, agency, character and emotional response. |
-| [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Quest Design Practice Exercise]] | Build and test an original state-driven quest. |
+| [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Quest Design Practice Exercise]] | Build and test an original state-driven quest. |
 
 ## How to use this section
 
@@ -47,7 +47,7 @@ Start with a situation that offers the player a decision. Use a short playable e
 | [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Test the experience]] | Check how players interpret the situation and its consequences. |
 
 > [!TIP] Learning exercise
-> Use [[Game Design/Narrative and Quest Design/Quest Design Practicum#Last Transmission\|Last Transmission]] as a common reference while studying these chapters. Change one rule in the exercise and follow its effects through the story, objectives, dialogue and tests.
+> Use [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise#Last Transmission\|Last Transmission]] as a common reference while studying these chapters. Change one rule in the exercise and follow its effects through the story, objectives, dialogue and tests.
 
 This isn't a requirement to design every story around choices and multiple endings. A fixed narrative can still benefit from separating required information from optional context and accounting for player behavior.
 

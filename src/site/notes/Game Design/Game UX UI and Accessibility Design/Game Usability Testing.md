@@ -28,7 +28,7 @@ Paper prototypes can expose missing states and confusing labels. Interactive pro
 
 Test with relevant players, including those using the supported alternative inputs and accessibility options. Establish what the test can and can't tell you. Five people encountering a particular failure is useful evidence that it exists, not an estimate of how often it occurs across everyone's setup.
 
-Use [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting and Selecting Playtesters]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practice Exercise]].
+Use [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting and Selecting Playtesters]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Game UX Design Practice Exercise]].
 
 ## Keep completion separate from independence
 

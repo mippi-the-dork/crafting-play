@@ -34,7 +34,7 @@ Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]
 
 An authored character scene can establish why a place matters. Systemic behavior makes the place react. A subsequent authored acknowledgment can recognize a specific event, provided it checks the relevant condition.
 
-In [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], the quest's outcome is authored but depends on a small state model. The optional facts are tracked independently from the final recipient. That isn't a full emergent narrative simulation. It is a manageable way to practice the underlying relationship between state and story.
+In [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]], the quest's outcome is authored but depends on a small state model. The optional facts are tracked independently from the final recipient. That isn't a full emergent narrative simulation. It is a manageable way to practice the underlying relationship between state and story.
 
 ## Production considerations
 

@@ -60,7 +60,7 @@ Start with an original problem such as a lift that players consistently walk pas
 > [!EXAMPLE]- Example evidence
 > In a fictional test, a player followed the ground-floor hallway and never looked toward the lift. You add a visible landing above the lift and reposition a light. In the next session, a different player notices it before using the hallway. That's a reason to investigate the change further, not proof that the change will work for everyone. Record both observations and the differences between the participants.
 
-A case study can include a short gameplay clip, an annotated image, a concise explanation and a link to the playable build when sharing is permitted. Keep every part focused on the design question. For additional practice, try [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the related playtesting exercise]].
+A case study can include a short gameplay clip, an annotated image, a concise explanation and a link to the playable build when sharing is permitted. Keep every part focused on the design question. For additional practice, try [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the related playtesting exercise]].
 
 ## Know when to involve another discipline
 

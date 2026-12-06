@@ -41,7 +41,7 @@ The boundary rule is a design decision. Without it, a player might visually boar
 
 Define what a time skip changes. If a player sleeps until morning, which services, hazards and quest timers advance? If the game pauses simulation during a menu, the clock should follow the stated pause policy.
 
-Try the timed route variant in [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] for a simpler periodic access rule. Use [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] to document boundary evaluation and clock ownership.
+Try the timed route variant in [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] for a simpler periodic access rule. Use [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] to document boundary evaluation and clock ownership.
 
 ## Make forecast and transition rules useful to players
 

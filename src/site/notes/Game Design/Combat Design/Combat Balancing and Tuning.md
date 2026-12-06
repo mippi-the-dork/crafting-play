@@ -53,7 +53,7 @@ Don't assume that a high win rate proves a tool is overpowered. It may be used b
 
 Write down the baseline, predicted outcome, changed parameter and test condition. If an action needs coordinated timing and animation changes, record that group of changes together. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
 
-In [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], increasing near-zone damage from two to three changes which sequences survive. This creates a measurable balance change without requiring a claim about how much real players enjoy it.
+In [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]], increasing near-zone damage from two to three changes which sequences survive. This creates a measurable balance change without requiring a claim about how much real players enjoy it.
 
 ## Example: expose the design assumptions in a tuning comparison
 

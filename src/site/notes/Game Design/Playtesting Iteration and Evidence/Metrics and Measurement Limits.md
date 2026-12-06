@@ -44,7 +44,7 @@ Select measures that relate to the design intent and monitor trade-offs. The [[G
 
 ## Exercise: compare two summaries
 
-Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the exercise]]. Report independent completion counts, assisted completion and route comprehension separately. Write one statement supported by those data and one stronger statement that is not. Then identify what additional information would make the stronger statement testable.
+Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the exercise]]. Report independent completion counts, assisted completion and route comprehension separately. Write one statement supported by those data and one stronger statement that is not. Then identify what additional information would make the stronger statement testable.
 
 ## Example: separate failure from abandonment
 

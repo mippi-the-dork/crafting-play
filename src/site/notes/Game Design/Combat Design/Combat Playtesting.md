@@ -40,7 +40,7 @@ A player may understand exactly what to do but be unable to execute it within th
 
 If players identify the correct threat but frequently respond late, compare cue timing or response availability before changing damage. If the same threat goes unnoticed, investigate visual priority, sound and camera coverage first.
 
-Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] to plan the comparison. The [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] has deterministic rules so students can separate a failed plan from a real-time execution problem.
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] to plan the comparison. The [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] has deterministic rules so students can separate a failed plan from a real-time execution problem.
 
 ## Separate challenge from access barriers
 

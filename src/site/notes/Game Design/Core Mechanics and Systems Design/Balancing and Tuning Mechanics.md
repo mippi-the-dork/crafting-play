@@ -63,7 +63,7 @@ Avoid treating small playtest samples as proof that a number works for the entir
 
 ## Exercise: compare two balance proposals
 
-Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]]. Compare changing the exposed cache's energy cost against reducing its reward. Each change affects a different resource relationship. Predict which viable routes disappear, which remain and which become attractive. Enumerate the routes or simulate them, then ask players why they prefer one. The preferred option may depend on whether they care about collecting surplus salvage or escaping with more energy.
+Open [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]]. Compare changing the exposed cache's energy cost against reducing its reward. Each change affects a different resource relationship. Predict which viable routes disappear, which remain and which become attractive. Enumerate the routes or simulate them, then ask players why they prefer one. The preferred option may depend on whether they care about collecting surplus salvage or escaping with more energy.
 
 ## Compare breakpoints, not just percentage changes
 

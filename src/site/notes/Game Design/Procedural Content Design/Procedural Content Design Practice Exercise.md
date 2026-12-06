@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-design-practicum/","dg-note-properties":{},"title":"Procedural Content Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-design-practice-exercise/","dg-note-properties":{},"title":"Procedural Content Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise for designing a small mission generator. Every candidate and selection policy has been checked. The activity has not yet been playtested with human participants.

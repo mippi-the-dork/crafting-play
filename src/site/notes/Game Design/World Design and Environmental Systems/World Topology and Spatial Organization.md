@@ -37,7 +37,7 @@ A bottleneck connects otherwise separate parts of the graph. It can focus an enc
 
 A graph can reveal missing reverse routes and unreachable objectives. It cannot establish whether a path has sufficient clearance for the character or whether the player recognizes that it exists. Follow the graph with blockouts and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metric checks]].
 
-Start with the [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise for a small weighted graph with changing access. For authored and generated graph validation, see [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation and repair]].
+Start with the [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] exercise for a small weighted graph with changing access. For authored and generated graph validation, see [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation and repair]].
 
 Shared routes can create opportunities to meet without making interaction compulsory. See [[Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology\|Social Spaces and Encounter Topology]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]].
 

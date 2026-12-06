@@ -30,7 +30,7 @@ A risk describes something that might happen. An issue is already happening. Rec
 
 Identify likelihood and impact separately. Coarse labels can support discussion but don't magically become reliable probabilities. State the assumptions and when you'll review them.
 
-A timeboxed investigation of an unknown can make a plan more credible. If it doesn't resolve the question, decide whether to extend it, reduce scope or stop. Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping]] to revise the plan and [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|the Workshop Access exercise]] to try a small dependency schedule.
+A timeboxed investigation of an unknown can make a plan more credible. If it doesn't resolve the question, decide whether to extend it, reduce scope or stop. Use [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping]] to revise the plan and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the Workshop Access exercise]] to try a small dependency schedule.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
@@ -58,4 +58,4 @@ If the feature needs AI navigation through a door, verify whether the door can e
 
 Write a risk response as an action with a trigger. If three representative routes fail for the agreed agent type, stop final layout work and review the movement contract. The trigger makes it easier for people to know when the risk has become an issue.
 
-Use [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Workshop Access]] for a worked scheduling example and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] for effort estimates.
+Use [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|Workshop Access]] for a worked scheduling example and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] for effort estimates.

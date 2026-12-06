@@ -36,7 +36,7 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 | [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]] | Use a space and its changes to support the story players discover or create. |
 | [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]] | Communicate intent, layout, dependencies, constraints and acceptance conditions. |
 | [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|Playtesting and Iterating on Levels]] | Observe navigation, decisions, failure and pacing in a playable build. |
-| [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practice Exercise]] | Design, test and revise a small original station map. |
+| [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Level Design Practice Exercise]] | Design, test and revise a small original station map. |
 
 ## Where to begin
 
@@ -58,4 +58,4 @@ The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Trave
 
 The [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] study path builds from individual levels to routes, regions and persistent changes. [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] covers the agents that inhabit them.
 
-The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] establishes actions and movement metrics before building a level. [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] combines routing, interaction and resource state.
+The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] establishes actions and movement metrics before building a level. [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] combines routing, interaction and resource state.

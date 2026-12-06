@@ -35,13 +35,13 @@ Use [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Acce
 
 ## Preserve the information when replacing a cue
 
-In [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], gate access depends on Circle or Triangle mode. A player needs to know the current mode and which gates are open, not merely whether a switch was activated.
+In [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]], gate access depends on Circle or Triangle mode. A player needs to know the current mode and which gates are open, not merely whether a switch was activated.
 
 Use distinct shapes and text labels, supported by other appropriate cues. If the mode is announced through narration, name the new mode and, where useful, which group of gates changes. A sound that merely acknowledges a button press isn't equivalent information.
 
 Test the puzzle without color, without audio and with the available accessible controls. Don't assume that adding a second cue automatically makes the entire puzzle accessible. The navigation, symbol size, input and feedback all matter.
 
-Keep any optional route preview or assisted planning separate from the basic mode representation. A player should be able to perceive the same rules without being given an optimal solution. See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+Keep any optional route preview or assisted planning separate from the basic mode representation. A player should be able to perceive the same rules without being given an optimal solution. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
 
 ## Further reading
 

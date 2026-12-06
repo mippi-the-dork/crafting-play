@@ -43,7 +43,7 @@ Track encounter, session and long-term behavior separately. A resource can be sc
 
 ## Exercise
 
-Take one game you know and sketch a resource, two ways to earn it and two ways to use it. Mark which transactions create or remove the resource. Predict what becomes irrelevant if availability doubles. Compare your prediction with [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity]] and the [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch exercise]].
+Take one game you know and sketch a resource, two ways to earn it and two ways to use it. Mark which transactions create or remove the resource. Predict what becomes irrelevant if availability doubles. Compare your prediction with [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity]] and the [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch exercise]].
 
 ## Further reading
 
@@ -51,5 +51,5 @@ Take one game you know and sketch a resource, two ways to earn it and two ways t
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).
 - Ernest Adams, *Fundamentals of Game Design*, third edition (2014), chapter 14, Core Mechanics.
 
-Once the game is released, existing balances and ownership become part of any change. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practice Exercise]].
+Once the game is released, existing balances and ownership become part of any change. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Live Game Design Practice Exercise]].
 

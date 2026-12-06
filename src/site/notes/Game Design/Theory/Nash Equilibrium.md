@@ -274,5 +274,5 @@ Return to the dungeon coordination table. Suppose you want players to choose Lef
 
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
 
-Use payoff models to examine social incentives, not to predict friendship. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
+Use payoff models to examine social incentives, not to predict friendship. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
 

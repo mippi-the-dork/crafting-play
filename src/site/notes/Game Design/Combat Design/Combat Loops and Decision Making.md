@@ -41,7 +41,7 @@ A game may intentionally favor aggression, patient defense or changing between t
 
 A consistent pattern helps players learn. It becomes uninteresting if every situation asks the same question and has the same obvious answer. Try a threat that changes the value of the player's current favorite move without invalidating that move everywhere.
 
-The [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] exercise has a visible threat schedule, limited stamina and two distance bands. Acting early, waiting for an opening and repositioning all have different costs. It deliberately separates rule decisions from real-time execution.
+The [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] exercise has a visible threat schedule, limited stamina and two distance bands. Acting early, waiting for an opening and repositioning all have different costs. It deliberately separates rule decisions from real-time execution.
 
 ## Exercise
 

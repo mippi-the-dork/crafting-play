@@ -26,7 +26,7 @@ Designers may implement quests or own tools on a particular project. The point i
 
 The quest needs a single authoritative state. The journal, radio prompt and acknowledgments should refer to that state rather than keeping unrelated copies of completion flags.
 
-For [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], sending a message must validate the Active state, recipient and remaining cell, consume the cell and store the result as one logical transition. A rejected action doesn't make partial changes. Saving during or after the action must not cause the game to consume a second cell on load.
+For [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]], sending a message must validate the Active state, recipient and remaining cell, consume the cell and store the result as one logical transition. A rejected action doesn't make partial changes. Saving during or after the action must not cause the game to consume a second cell on load.
 
 The implementation details depend on the engine and save system. Work with engineering to define a safe commit point and recovery behavior. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest state]] describes the design side of that contract.
 

@@ -29,7 +29,7 @@ These are typical responsibilities, not rigid department boundaries. A small tea
 
 When a gameplay rule changes, update the associated UI states, prompts, narration and tests. Shared components help avoid implementing the same focus, confirmation and error behavior differently on every screen. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] extends this idea into the game's broader rules and interactions.
 
-See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practice Exercise]].
+See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Level and Encounter Design/Level Design Documentation\|Level Design Documentation]], [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Game UX Design Practice Exercise]].
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|design documentation]] to keep interaction contracts aligned with gameplay rules and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to make the states verifiable.
 

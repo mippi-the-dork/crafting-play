@@ -21,7 +21,7 @@ A partial import can be a legitimate feature. It needs an explicit result for ea
 
 Keep version control on the authoritative data and the importer code. A generated asset may also need to be tracked depending on how the build works. Agree with engineering on regeneration and merge behavior. Include the old and new schema versions when reporting migrations.
 
-See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and migration]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing changes]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]]. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|the tooling exercise]] gives a small example of an all-or-nothing import.
+See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|identity and migration]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing changes]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]]. [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|the tooling exercise]] gives a small example of an all-or-nothing import.
 
 ## Make the source of truth explicit
 
@@ -35,7 +35,7 @@ Two designers edit equipment data. One adds a new item to the spreadsheet. The o
 
 For a batch that fails validation, check more than the visible table. References, generated assets and cached preview data must remain consistent with the accepted version. If the implementation cannot roll back all of those effects, narrow the promised transaction scope and handle the remaining failures explicitly.
 
-[[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] is a small test of a full-replacement import. Expand it with two versions of the same record to practice conflict handling.
+[[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Workshop Ledger]] is a small test of a full-replacement import. Expand it with two versions of the same record to practice conflict handling.
 
 
 ## Preview the difference against the accepted revision
@@ -46,7 +46,7 @@ Carry the exported base revision with the candidate. If the base no longer match
 
 For an approved change, display added IDs, removed IDs, modified fields and affected references. Distinguish a preview of what would change from a successful committed import.
 
-Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
+Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Design Tooling Practice Exercise]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
 
 ## Compare three versions when authors edit the same record
 
@@ -64,7 +64,7 @@ If your tool supports merging independent changes, the first two can become 30 a
 
 Once the merge is complete, validate the whole result again. Individually acceptable edits can create an invalid relationship when combined. Commit against the current revision, not the original base.
 
-Microsoft's *ETags and concurrency control in Economy v2* describes a related version-checking approach for service writes. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] for a smaller local exercise and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable identities]] for matching records.
+Microsoft's *ETags and concurrency control in Economy v2* describes a related version-checking approach for service writes. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Workshop Ledger]] for a smaller local exercise and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable identities]] for matching records.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 

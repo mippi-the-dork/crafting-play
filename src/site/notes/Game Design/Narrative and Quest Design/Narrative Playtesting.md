@@ -26,7 +26,7 @@ Before a consequential choice, ask a separate test participant what they think w
 
 After the session, ask the player what the character wanted, what their options were and why they chose one. Avoid telling them the expected answer in the question.
 
-In [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]], a player may believe contacting the settlement guarantees its survival or contacting the crew guarantees an immediate repair. Those beliefs reveal potential communication problems. The actual quest confirms a transmitted message only.
+In [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]], a player may believe contacting the settlement guarantees its survival or contacting the crew guarantees an immediate repair. Those beliefs reveal potential communication problems. The actual quest confirms a transmitted message only.
 
 ## Exercise the bad paths
 
@@ -60,7 +60,7 @@ In a second test, change only the option labels or confirmation wording. Keep th
 > [!TIP] Test the return visit
 > Save after a meaningful outcome, then ask someone to resume later. Check whether the journal and world state help them reconstruct what happened without replaying the entire conversation.
 
-See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] for practical test setup.
+See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] for practical test setup.
 
 ## Further reading
 

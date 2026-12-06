@@ -60,7 +60,7 @@ Prototype gameplay landmarks with temporary shapes before asking animation to au
 
 Further study: Jonathan Cooper, *Game Anim: Video Game Animation Explained* (second edition). Travis McIntosh, *Animation and Player Control in Uncharted: Drake's Fortune and Uncharted II: Among Thieves* (GDC). Paul McComas and Jason Sanmiya, *Animation Warping for Responsiveness in FIFA Soccer* (GDC 2010).
 
-See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion States and Transitions]], [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
+See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion States and Transitions]], [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]].
 
 ## Diagnose feet that slide and actions that drift
 

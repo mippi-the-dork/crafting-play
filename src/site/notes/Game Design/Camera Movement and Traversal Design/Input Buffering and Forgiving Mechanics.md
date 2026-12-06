@@ -47,13 +47,13 @@ A precision platformer might use forgiving jump timing while still demanding acc
 
 Test just before, on and just after each threshold. Try held input, release, repeated presses, landing and stepping off a ledge. Test in the context of the other two Cs: assistance cannot compensate for a camera that hides the platform or an input mapping that turns the character unexpectedly.
 
-The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] exercise includes a small tick-based input timing model. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] and [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]] for other applications.
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] exercise includes a small tick-based input timing model. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] and [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]] for other applications.
 
 ## A boundary experiment
 
 In a fixed tick model, an input submitted on tick 1 with an inclusive lifetime of 3 ticks remains valid through tick 4. If the action first becomes available on tick 4 it executes once. A press on tick 0 expires before tick 4. If the order of processing is reversed and eligibility is checked before reading new inputs, a press on the final legal tick might behave differently.
 
-Write the processing order into the rule, not just a numeric buffer duration. [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] compares four versions of the same action, separating buffer lifetime and presentation delay. It is a useful test of whether a generous mechanic and a responsive-looking one are being confused.
+Write the processing order into the rule, not just a numeric buffer duration. [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Signal Bench]] compares four versions of the same action, separating buffer lifetime and presentation delay. It is a useful test of whether a generous mechanic and a responsive-looking one are being confused.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
@@ -75,4 +75,4 @@ Think of a pending request as a small record with its action, source context, cr
 
 A 100 ms window represents about six 60 Hz intervals or three 30 Hz intervals. That doesn't mean an implementation using a fixed number of rendered frames will behave consistently across both rates. Record time in a defined clock and test on different frame rates and update schedules.
 
-Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state transitions]] to define permissions and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|the timing fixture]] to check exact boundaries. Forgiveness should hide incidental timing friction, not silently remove the commitment that makes a decision interesting.
+Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state transitions]] to define permissions and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the timing fixture]] to check exact boundaries. Forgiveness should hide incidental timing friction, not silently remove the commitment that makes a decision interesting.

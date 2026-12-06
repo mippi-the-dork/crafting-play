@@ -8,7 +8,7 @@ You want the player to clear a gap, aim an attack, earn enough resources to upgr
 
 This study path uses engine-independent conventions and deliberately small examples. Start with [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and curves]]. For spatial design, work through [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate systems]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]]. For systems and economy design, start with [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]].
 
-Use a piece of paper, a spreadsheet, a graphing calculator or your game engine to reproduce the examples. The [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Relay Turret exercise]] combines geometry, probability and timing in a small design problem.
+Use a piece of paper, a spreadsheet, a graphing calculator or your game engine to reproduce the examples. The [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Relay Turret exercise]] combines geometry, probability and timing in a small design problem.
 
 ## Find the problem you are working on
 
@@ -31,7 +31,7 @@ Use a piece of paper, a spreadsheet, a graphing calculator or your game engine t
 | [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]] | Look beyond the average when evaluating rewards and damage. |
 | [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Growth Curves and Diminishing Returns]] | Tune how costs and benefits change across progression. |
 | [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] | Use nodes and connections to reason about routes and dependencies. |
-| [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practice Exercise]] | Original worked exercise connecting math, tuning and verification. |
+| [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Game Mathematics Practice Exercise]] | Original worked exercise connecting math, tuning and verification. |
 
 ## Related study paths
 
@@ -67,7 +67,7 @@ Don't start by trying to memorize all of linear algebra. Pick a feature, define 
 
 Write down what each number means, including units, and which parts of the example are assumptions. Change one input and predict the new output before running the test. If the prediction is wrong, find out which part of the calculation or implementation doesn't match the rule.
 
-The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practice Exercise]] also combines range, angle, obstruction, timing and random damage.
+The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Game Mathematics Practice Exercise]] also combines range, angle, obstruction, timing and random damage.
 
 ## Read a formula as a design rule
 
@@ -94,7 +94,7 @@ Here $d$ is distance, $v$ is speed and $t$ is elapsed time. If the character tra
 > [!TIP] Put the units next to the numbers
 > Before solving an equation, write down what each input means and which units it uses. A correct calculation with the wrong units is still a wrong answer for your game.
 
-Try using this approach with [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|movement]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Relay Turret]]. Use the result as a prediction for a prototype, not a replacement for testing.
+Try using this approach with [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|movement]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Relay Turret]]. Use the result as a prediction for a prototype, not a replacement for testing.
 
 ## Further reading
 
@@ -103,4 +103,4 @@ Try using this approach with [[Game Design/Mathematics for Game Designers/Vector
 
 A resource isn't a prerequisite to reading this handbook. If you're new to the subject, start with the example that solves your immediate design problem and come back to the more theoretical material as needed.
 
-The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] suggests when to use these calculations in a first project. The [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise uses a small route graph and discrete resource model.
+The [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] suggests when to use these calculations in a first project. The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] exercise uses a small route graph and discrete resource model.

@@ -25,7 +25,7 @@ A typical decision system receives information, evaluates possible actions, sele
 
 A decision to move to cover is different from finding a route there. Finding a route is different from physically following it. If an enemy never reaches cover, don't assume the decision is wrong until you check each stage.
 
-Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] to develop those layers. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise gives a small original behavior model to test.
+Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] to develop those layers. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise gives a small original behavior model to test.
 
 Steve Rabin's edited *Game AI Pro* series contains practitioner chapters on behavior, navigation and decision systems. It offers a range of approaches, not a single universal solution.
 

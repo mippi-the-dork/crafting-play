@@ -24,7 +24,7 @@ A guard may retain a last-known location for a search. If it finds no evidence a
 
 Decide who can share information and what the shared report means. Instant perfect squad knowledge can make stealth feel unfair if the game communicates individual sensing. A deliberate shared alarm may be a useful exception if players understand it.
 
-Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] for observations and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] for communication. In [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]], the agent pursues last-seen information without reading a hidden current player location.
+Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] for observations and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] for communication. In [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]], the agent pursues last-seen information without reading a hidden current player location.
 
 ## Give each observation a source and a lifetime
 

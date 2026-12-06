@@ -22,7 +22,7 @@ A benefit can have a measurable numerical effect without creating an interesting
 
 ## Calculate payback in the right units
 
-In [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]], an extractor installation costs four scrap, four credits and one action. Starting the following round, it produces two extra scrap per round. Recovering the four scrap component takes two subsequent income phases. That's not the total payback. Credits and the lost action still matter, and surplus scrap isn't automatically useful.
+In [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]], an extractor installation costs four scrap, four credits and one action. Starting the following round, it produces two extra scrap per round. Recovering the four scrap component takes two subsequent income phases. That's not the total payback. Credits and the lost action still matter, and surplus scrap isn't automatically useful.
 
 An investment late in an eight-round scenario may not have enough time to produce the benefit. In a persistent game, an early investment may have a much larger effect than the same investment later.
 

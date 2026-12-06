@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practicum/","dg-note-properties":{},"title":"Game UX Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practice-exercise/","dg-note-properties":{},"title":"Game UX Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper interaction-flow exercise. The finite state model and test cases have been checked. Human usability testing and actual device integration have not been performed.

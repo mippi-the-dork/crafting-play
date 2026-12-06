@@ -27,7 +27,7 @@ Puzzles can carry a whole game or occupy a five-minute stretch of an adventure. 
 | [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]] | Separate reasoning from unnecessary barriers. |
 | [[Game Design/Puzzle Design/Puzzle Documentation and Production\|Puzzle Documentation and Production]] | Communicate puzzle behavior and dependencies. |
 | [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]] | Observe what players understand and where they get stuck. |
-| [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] | Build and test an original paper puzzle. |
+| [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] | Build and test an original paper puzzle. |
 
 If you're studying puzzle games as a genre, start with [[Game Design/Genre Dissection/Game Genres/Puzzle\|the Puzzle genre reference]]. This section is about making puzzles, regardless of the game they're in.
 
@@ -39,7 +39,7 @@ Draw a room with one movable object, one switch and one exit. Decide what makes 
 
 Start with a single authored puzzle and write down the intended realization. Keep the rules and feedback stable while changing one relationship, such as the position of a switch. Then check whether the new layout supports a different reasoning path.
 
-The [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] has a small finite generator example that varies a switch location. Every candidate is checked for solvability and recovery. The accepted candidates still need to be played by people who haven't seen the answer.
+The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] has a small finite generator example that varies a switch location. Every candidate is checked for solvability and recovery. The accepted candidates still need to be played by people who haven't seen the answer.
 
 This approach is useful even when the final puzzles are all handcrafted. Generating several arrangements can expose interesting problems for the designer to refine. Use [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] to choose which parts of the problem can vary, and [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] to preserve the learning order.
 

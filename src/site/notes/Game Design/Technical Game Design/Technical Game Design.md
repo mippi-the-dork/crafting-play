@@ -6,7 +6,7 @@
 
 Technical game design is the work of getting design intent into the game in a form that can be tested, tuned and maintained. The role varies by studio. It might involve visual scripting, feature implementation, system specifications, debugging and helping other designers use shared systems.
 
-Start with [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|the role]], then learn [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|contracts]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]]. The [[Game Design/Technical Game Design/Technical Design Practicum\|Capacitor Lock exercise]] lets you trace an interaction through a small set of rules before using an engine.
+Start with [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|the role]], then learn [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|contracts]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]]. The [[Game Design/Technical Game Design/Technical Design Practice Exercise\|Capacitor Lock exercise]] lets you trace an interaction through a small set of rules before using an engine.
 
 ## Find the problem you are working on
 
@@ -23,7 +23,7 @@ Start with [[Game Design/Technical Game Design/Technical Game Design Fundamental
 | [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]] | Trace the first divergence instead of patching the symptom. |
 | [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|Technical Prototyping and Feature Hardening]] | Deliberately move an experiment toward maintainable production behavior. |
 | [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-Aware Gameplay Design]] | Define scale and degradation without guessing at runtime costs. |
-| [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practice Exercise]] | Original timed interaction contract exercise. |
+| [[Game Design/Technical Game Design/Technical Design Practice Exercise\|Technical Design Practice Exercise]] | Original timed interaction contract exercise. |
 
 ## Related study paths
 
@@ -31,7 +31,7 @@ Start with [[Game Design/Technical Game Design/Technical Game Design Fundamental
 
 Technical designers aren't expected to take over the entire engineering department. Agree on ownership, support and review for shared systems. Refer to Epic Games' *Balancing Blueprint and C++* documentation for an engine-specific discussion of implementation boundaries.
 
-Use [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] to practice specifying one feature in the context of world navigation and player feedback.
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] to practice specifying one feature in the context of world navigation and player feedback.
 
 ## Practice the complete path from rule to feature
 
@@ -44,7 +44,7 @@ Choose a small interaction that you can build without final animation or art. A 
 5. Test accepted requests, failure cases and interruption.
 6. Give another designer a reproducible example.
 
-Use [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practice Exercise]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] to see how related authored data can be validated before the runtime consumes it.
+Use [[Game Design/Technical Game Design/Technical Design Practice Exercise\|Technical Design Practice Exercise]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|Design Tooling Practice Exercise]] to see how related authored data can be validated before the runtime consumes it.
 
 Technical design is not measured by how complicated a graph looks. The useful result is a predictable feature that a team can understand, tune and maintain.
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practicum/","dg-note-properties":{},"title":"Game Feel Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practice-exercise/","dg-note-properties":{},"title":"Game Feel Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with practical examples and test cases.
@@ -91,7 +91,7 @@ Those are hypotheses, not results. Record actual accepted press times, missed at
 
 Extend the exercise by specifying a cancellation rule, an input device change or a second competing action. Define the rule before adding tests. This base model doesn't describe continuous input, multiple simultaneous presses, animation canceling or concurrency.
 
-Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] to move from this toy model into a real prototype. For longer movement and combat exercises, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] and [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]].
+Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] to move from this toy model into a real prototype. For longer movement and combat exercises, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] and [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]].
 
 ## Premade spreadsheet
 

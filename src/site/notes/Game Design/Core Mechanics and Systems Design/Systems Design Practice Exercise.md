@@ -1,10 +1,10 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practicum/","dg-note-properties":{},"title":"Systems Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practice-exercise/","dg-note-properties":{},"title":"Systems Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper prototype and exercises created for Crafting Play. The initial rules have been checked by enumerating their possible action sequences, not validated with players.
 
-Signal Station is a tiny resource-management game. You can play it with pencil and paper, build it in a spreadsheet or implement it in an engine. The point isn't to turn it into a commercial game. It's to practice defining rules, examining their interactions and changing them with a clear design goal. When you have tested these abstract resource decisions, try [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] to design routes and objectives in a space. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting fundamentals]] can help you plan a session with this prototype. For a longer-horizon resource exercise, [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] models investment, production and opportunity costs across eight rounds.
+Signal Station is a tiny resource-management game. You can play it with pencil and paper, build it in a spreadsheet or implement it in an engine. The point isn't to turn it into a commercial game. It's to practice defining rules, examining their interactions and changing them with a clear design goal. When you have tested these abstract resource decisions, try [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] to design routes and objectives in a space. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting fundamentals]] can help you plan a session with this prototype. For a longer-horizon resource exercise, [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] models investment, production and opportunity costs across eight rounds.
 
 ## Design brief
 

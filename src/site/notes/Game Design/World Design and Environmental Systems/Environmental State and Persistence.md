@@ -26,11 +26,11 @@ A single authoritative fact such as PumpActive can drive water level, route elig
 
 If a save records the pump as active, restoring it should restore the applicable route rules before allowing the player to continue. If the state can change while the player is absent, define whether elapsed time is simulated or a simpler rule applies.
 
-Test save and load immediately before and after a change. Return to old regions from several entrances. Investigate interrupted transitions, incompatible old saves and objects that are absent because their region is unloaded. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming and simulation boundaries]] and [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Workshop Access]] for a smaller persistence example.
+Test save and load immediately before and after a change. Return to old regions from several entrances. Investigate interrupted transitions, incompatible old saves and objects that are absent because their region is unloaded. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming and simulation boundaries]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|Workshop Access]] for a smaller persistence example.
 
 ## Restore the world from facts, not its appearance
 
-A player activates the mill pump in [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], saves, reloads and returns through the gatehouse. The four visible changes don't need four independently saved Boolean values.
+A player activates the mill pump in [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]], saves, reloads and returns through the gatehouse. The four visible changes don't need four independently saved Boolean values.
 
 ```mermaid
 flowchart TD

@@ -10,7 +10,7 @@ Start with the design question, then ask what information you need.
 
 ## Design an event contract
 
-Suppose you're investigating players who try to leave [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] before activating the relay. Record actions and relevant state transitions rather than logging everything.
+Suppose you're investigating players who try to leave [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] before activating the relay. Record actions and relevant state transitions rather than logging everything.
 
 | Event | When to record it | Useful properties |
 |---|---|---|
@@ -56,7 +56,7 @@ Analytics can identify patterns to investigate. It should be paired with [[Game 
 
 ## Exercise: instrument a paper game
 
-Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
 
 ## Further reading
 

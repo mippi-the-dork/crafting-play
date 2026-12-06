@@ -40,7 +40,7 @@ When generating practice variants, preserve the rule cues and ensure the require
 
 Use an unfamiliar second layout to check transfer. If the player remembers a route but cannot explain why a newly placed gate is closed, they may not have learned the rule.
 
-The finite variants in [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] let you inspect this difference without writing a new game system. See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] for protecting specific teaching moments.
+The finite variants in [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] let you inspect this difference without writing a new game system. See [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored Moments in Procedural Experiences]] for protecting specific teaching moments.
 
 ## Further reading
 

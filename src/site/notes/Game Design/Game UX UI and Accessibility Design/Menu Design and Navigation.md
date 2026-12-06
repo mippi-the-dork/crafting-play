@@ -32,7 +32,7 @@ A modal dialog temporarily takes over a task. If it asks the player to delete a 
 
 Test all supported navigation alternatives, including digital inputs where applicable. If a control can't receive focus because the normal path skips it, provide a readable explanation elsewhere or a way to inspect the unavailable choice. Don't rely on mouse hover alone.
 
-The [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench exercise]] gives you a small state model to build and test. See [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
+The [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench exercise]] gives you a small state model to build and test. See [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
 ## Define focus restoration when the content changes
 
@@ -54,7 +54,7 @@ Moving a cursor onto equipment shouldn't equip it unless your design deliberatel
 
 Microsoft's XAG 112 and 113 cover navigation and communicating focus. XAG 114 addresses giving players context before activation. Test that all intended paths are reachable with supported inputs and that focus is visible after screen transitions, dialog cancellation and content refresh.
 
-Use [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench]] to model a small flow before adding more screens.
+Use [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] to model a small flow before adding more screens.
 
 ## Further reading
 

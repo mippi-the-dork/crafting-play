@@ -26,7 +26,7 @@ Use [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Prog
 
 ## Stage 4. Add a meaningful trade-off
 
-Give the player a limited resource or two valid strategies. Try [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]], [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|trade-offs]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]]. Use [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game math]] as needed.
+Give the player a limited resource or two valid strategies. Try [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]], [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|trade-offs]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]]. Use [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game math]] as needed.
 
 **Make:** A table of rules and three contrasting play sequences. Identify an advantage and a cost for each choice.
 
@@ -38,7 +38,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Desi
 
 ## Stage 6. Connect the disciplines
 
-Try the [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]] exercise. Combine movement, spatial decisions, resources, feedback and state. Record a small feature contract and a test result.
+Try the [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] exercise. Combine movement, spatial decisions, resources, feedback and state. Record a small feature contract and a test result.
 
 If you want to specialize, choose one path from here.
 
@@ -90,7 +90,7 @@ For Stage 2, imagine you're building a locked door. You might get the door worki
 
 Adapt this list to the work you're doing. For a paper model, a valid action sequence can be enough to verify the rules. For a movement mechanic, you'll want a playable build and evidence of how it feels.
 
-Try explaining the feature aloud without relying on your notes. If you can explain it but can't build it, work on the implementation gap. If it works but you can't explain why players behave a certain way, use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|a focused research question]]. If you can support both, try [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]].
+Try explaining the feature aloud without relying on your notes. If you can explain it but can't build it, work on the implementation gap. If it works but you can't explain why players behave a certain way, use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|a focused research question]]. If you can support both, try [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]].
 
 ## Learn to ask for feedback
 
@@ -102,8 +102,8 @@ Record the feedback as an observation or question, not a command to implement so
 
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
 
-If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practice Exercise]].
+If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Live Game Design Practice Exercise]].
 
 
-To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
+To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
 

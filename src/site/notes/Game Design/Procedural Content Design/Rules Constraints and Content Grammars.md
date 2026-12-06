@@ -30,7 +30,7 @@ Local constraints can verify that two neighboring room sockets connect. Global c
 
 An invariant is a property that should hold across every accepted output. Make the invariant testable. "There is always a safe route from the entry to the first objective" needs definitions of safe, route, entry and objective. If a route is safe only for a particular player ability, the validator needs that context.
 
-Check whether your constraints can be satisfied together. Tightening one rule may eliminate an entire content family. Use [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]] for a small example, and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] for deciding how to handle impossible candidates.
+Check whether your constraints can be satisfied together. Tightening one rule may eliminate an entire content family. Use [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]] for a small example, and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] for deciding how to handle impossible candidates.
 
 ## Attach requirements to a grammar expansion
 
@@ -40,7 +40,7 @@ The grammar describes the available sequences. The dependency rule says Locked G
 
 You can generate the preparation first and restrict the challenge choices, or generate the challenge first and restrict preparation. Both can produce valid combinations. They may produce different distributions when the options have unequal weights or different numbers of compatible choices.
 
-Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
 ## Further reading
 

@@ -99,7 +99,7 @@ What's important is that a change to one C has a clear route to the people whose
 
 ## Study the Cs in more detail
 
-Start with [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|Character Design for Play]], [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera Design Fundamentals]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]]. Then work through [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] to compare a character change, a camera change and an input interpretation change against the same test conditions.
+Start with [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|Character Design for Play]], [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera Design Fundamentals]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]]. Then work through [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] to compare a character change, a camera change and an input interpretation change against the same test conditions.
 
 ## Read game feel as a combined result
 

@@ -51,7 +51,7 @@ Include accessibility in the test plan. Check important choices with supported o
 
 ## Exercise: compare a revision
 
-Test the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] blockout with a new player. Record where they hesitate and which route they choose. Select one problem, make one identifiable change and test the new version under comparable conditions with a fresh player. Compare the observations without declaring that a small sample represents every player.
+Test the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] blockout with a new player. Record where they hesitate and which route they choose. Select one problem, make one identifiable change and test the new version under comparable conditions with a fresh player. Compare the observations without declaring that a small sample represents every player.
 
 Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to record the decision and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to capture what the team learned.
 

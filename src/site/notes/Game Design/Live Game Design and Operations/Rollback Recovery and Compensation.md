@@ -25,7 +25,7 @@ Idempotency means repeating a request doesn't apply the effect more than once. F
 
 Record affected time and version, eligibility, ownership before and after, exceptions, approval and communication. Test repeated claims, partial failures, interruptions and concurrent operations.
 
-Engineering owns durable transactions and recovery mechanisms. Design specifies player-facing outcomes and reward policy. QA and support help verify that the right accounts are helped. See [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
+Engineering owns durable transactions and recovery mechanisms. Design specifies player-facing outcomes and reward policy. QA and support help verify that the right accounts are helped. See [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
 
 ## Recovery when other systems have already reacted
 

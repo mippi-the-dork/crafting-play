@@ -33,7 +33,7 @@ Don't confuse several kinds of uniqueness. A puzzle might have one final arrange
 
 For a finite model with completely specified rules, exhaustive search can establish whether a goal is reachable. It doesn't establish that a person can discover the solution from the available evidence. For physics or large continuous systems, exhaustive enumeration may not be practical. Use bounded tests and state what they cover.
 
-Try these ideas with [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]], then use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] to decide which legal alternate solutions to keep.
+Try these ideas with [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]], then use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]] to decide which legal alternate solutions to keep.
 
 ## Distinguish reachable goals from recoverable states
 

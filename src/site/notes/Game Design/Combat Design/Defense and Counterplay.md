@@ -29,7 +29,7 @@ Define which effects protection applies to. A dodge might prevent ordinary damag
 
 ## Create useful risk and reward
 
-In [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]], Guard spends one stamina and prevents the matching attack that beat. Move changes which threats can reach the player. Guard costs stamina, Move costs the one available action opportunity, and neither damages the opponent.
+In [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]], Guard spends one stamina and prevents the matching attack that beat. Move changes which threats can reach the player. Guard costs stamina, Move costs the one available action opportunity, and neither damages the opponent.
 
 A player who guards every beat may survive but fail to defeat the target before the limit. That's a deliberate pressure in the exercise, not a universal design prescription. Both survival and objective completion may matter.
 

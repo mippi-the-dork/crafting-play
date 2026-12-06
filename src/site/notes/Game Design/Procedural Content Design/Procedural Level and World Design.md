@@ -48,7 +48,7 @@ Treat the drop as a directed connection. If the return staircase is optional con
 
 Give each module connection metadata for direction, capability, clearance and relevant state. After laying out the geometry, verify that the actual character and camera can use the connections represented by the graph.
 
-Try the timed route in [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] as an example of why fixed connectivity isn't enough once access changes over time. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]].
+Try the timed route in [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] as an example of why fixed connectivity isn't enough once access changes over time. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]].
 
 ## Further reading
 

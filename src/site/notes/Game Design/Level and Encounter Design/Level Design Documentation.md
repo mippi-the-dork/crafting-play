@@ -8,7 +8,7 @@ A level document should help a team make a playable space. It isn't a novel desc
 
 ## Start with the brief
 
-| Field | Example from [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] |
+| Field | Example from [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] |
 |---|---|
 | Player goal | Restore the relay and escape |
 | Intended experience | Choose between a quick exposed crossing and a sheltered detour |

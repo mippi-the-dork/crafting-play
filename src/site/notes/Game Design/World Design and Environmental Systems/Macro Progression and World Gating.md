@@ -29,7 +29,7 @@ A shortcut might depend on opening a gate from within a region rather than obtai
 
 ## A gate is a rule shared by several systems
 
-The pump is required to reach the beacon in [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]]. The player can reach the gatehouse from the ridge without activating the pump, so the gatehouse approach needs to communicate the remaining condition.
+The pump is required to reach the beacon in [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]]. The player can reach the gatehouse from the ridge without activating the pump, so the gatehouse approach needs to communicate the remaining condition.
 
 | State | Mill tunnel | Beacon gate | Player response |
 |---|---|---|---|
@@ -40,6 +40,6 @@ The baseline pump action is irreversible. If you introduce a reversible pump, yo
 
 Consider a skilled player jumping over the gate. If this route is intentionally supported, the objective's prerequisites must account for it. If not, verify the barrier using actual maximum movement capabilities, not just the default walk speed.
 
-Create a test case for each entrance before and after activation. Observe whether the player understands why the route is closed and what can change it. A locked door with no feedback isn't automatically a useful goal. See [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
+Create a test case for each entrance before and after activation. Observe whether the player understands why the route is closed and what can change it. A locked door with no feedback isn't automatically a useful goal. See [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

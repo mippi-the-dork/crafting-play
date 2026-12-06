@@ -4,7 +4,7 @@
 
 > **Status: Under Review.** A practical workflow for early playable level construction.
 
-The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps decide which parts of the experience need representative fidelity. Try the [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] rules as a small exercise in separating combat decisions from real-time geometry before creating a blockout. For spaces built around manipulation and reasoning, see [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|spatial and environmental puzzles]]. For testing layouts produced by a generator, see [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]].
+The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps decide which parts of the experience need representative fidelity. Try the [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] rules as a small exercise in separating combat decisions from real-time geometry before creating a blockout. For spaces built around manipulation and reasoning, see [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|spatial and environmental puzzles]]. For testing layouts produced by a generator, see [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]].
 
 Greyboxing, also called whiteboxing or blockout, means building a playable approximation with simple geometry and placeholder elements. The goal is to answer design questions before committing to expensive content. It isn't a promise that the final level will look like the blocks.
 
@@ -50,7 +50,7 @@ Passing these questions reduces risk. It doesn't mean the art pass can't change 
 
 ## Exercise: two versions, one question
 
-In the [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex exercise]], try the direct route through the yard and the covered path around it. Make a rough layout of both, then build two versions of the yard with different approach positions. Keep travel costs and objective rules unchanged. Record why the player chooses one route over another. Don't polish either version until you have an answer worth keeping.
+In the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex exercise]], try the direct route through the yard and the covered path around it. Make a rough layout of both, then build two versions of the yard with different approach positions. Keep travel costs and objective rules unchanged. Record why the player chooses one route over another. Don't polish either version until you have an answer worth keeping.
 
 ## Further reading
 

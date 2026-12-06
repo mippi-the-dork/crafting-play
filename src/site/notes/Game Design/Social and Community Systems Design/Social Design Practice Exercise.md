@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-design-practicum/","dg-note-properties":{},"title":"Social Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-design-practice-exercise/","dg-note-properties":{},"title":"Social Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with practical examples and study activities.
@@ -49,7 +49,7 @@ Exactly two contributors and two tokens exist at completion. C helped but didn't
 
 Try all eight sequences of three distinct attempt-or-skip contribution opportunities using a fixed account order. Then try all six account orders when all three attempt. The first two distinct eligible requests accepted while open are the contributors. Check duplicates, departure after contribution, declined help and blocked contact.
 
-The finite reward model does not prove the consent interaction or server concurrency works. Real implementation needs atomic state changes, correct permissions, cancellation and a separate accessibility test. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]], [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]], [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]], [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] and [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]].
+The finite reward model does not prove the consent interaction or server concurrency works. Real implementation needs atomic state changes, correct permissions, cancellation and a separate accessibility test. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]], [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]], [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]], [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] and [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]].
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

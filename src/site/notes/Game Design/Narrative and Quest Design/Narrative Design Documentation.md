@@ -23,7 +23,7 @@ These can be sections of one small document. A larger project may need separate 
 
 ## Example quest specification
 
-| Field | [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] |
+| Field | [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] |
 |---|---|
 | Quest ID | LT_01 |
 | Intent | Make the player decide how to use a limited communication resource. |
@@ -34,7 +34,7 @@ These can be sections of one small document. A larger project may need separate 
 | Feedback | Confirm the selected message was received, not the distant outcome. |
 | Dependencies | Radio interaction, optional manifest and engineer interactions, state persistence, objective presentation. |
 
-The corresponding [[Game Design/Narrative and Quest Design/Quest Design Practicum\|exercise]] specifies the permitted actions and expected outcomes. If the narrative brief changes, update the state model and tests as part of the same change.
+The corresponding [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|exercise]] specifies the permitted actions and expected outcomes. If the narrative brief changes, update the state model and tests as part of the same change.
 
 ## Write conditions explicitly
 

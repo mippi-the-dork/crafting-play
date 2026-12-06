@@ -26,7 +26,7 @@ A dependency is a rule that one action or outcome relies on another. A hard depe
 
 Hard dependencies can create strong coordination moments. They can also bring play to a halt when someone leaves, doesn't understand the task or wants to explore. Decide which dependencies define the experience and which merely make participation inconvenient.
 
-[[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Relay Pair]] uses two complementary roles, a shared battery and a four-round limit. The operator can enable a delivery by charging the battery while the courier commits a delivery request. Neither player's action is sufficient on its own.
+[[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|Relay Pair]] uses two complementary roles, a shared battery and a four-round limit. The operator can enable a delivery by charging the battery while the courier commits a delivery request. Neither player's action is sufficient on its own.
 
 ## Design against the quarterback problem
 
@@ -42,7 +42,7 @@ Avoid requiring the same execution skill from every role unless that's central t
 
 See [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team roles]], [[Game Design/Multiplayer Design/Player Communication\|communication]] and [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|skill differences]].
 
-When designing dependencies, give each participant agency and a way to recover. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
+When designing dependencies, give each participant agency and a way to recover. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
 
 ## Design cooperation at more than one scale
 

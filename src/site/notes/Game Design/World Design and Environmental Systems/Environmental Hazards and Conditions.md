@@ -29,7 +29,7 @@ Test overlapping hazards. A slippery surface and strong wind may be manageable s
 
 ## Specify a hazard players can plan around
 
-In [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], imagine that a low industrial walkway becomes impassable when the water rises. The high path remains usable. Treat this as a route state rather than an arbitrary volume that immediately kills the player.
+In [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]], imagine that a low industrial walkway becomes impassable when the water rises. The high path remains usable. Treat this as a route state rather than an arbitrary volume that immediately kills the player.
 
 | Phase | Readable cue | Gameplay rule |
 |---|---|---|

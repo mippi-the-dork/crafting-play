@@ -48,7 +48,7 @@ For a cancel-on-load policy, decide whether the consumed charge remains spent or
 
 Test a save before activation, during the charge, after cancellation and after completion. In each case compare the resulting inventory, operation state and world access.
 
-The [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practice Exercise]] includes an end-of-tick restore model. It doesn't establish how a particular save system handles interrupted writes. Engineering and QA need to verify that implementation separately. See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]].
+The [[Game Design/Technical Game Design/Technical Design Practice Exercise\|Technical Design Practice Exercise]] includes an end-of-tick restore model. It doesn't establish how a particular save system handles interrupted writes. Engineering and QA need to verify that implementation separately. See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]].
 
 ## Restore dependencies before announcing readiness
 
@@ -72,5 +72,5 @@ See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
 
-Live reward recovery needs a stable claim identity across revisions. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and try [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practice Exercise]].
+Live reward recovery needs a stable claim identity across revisions. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and try [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Live Game Design Practice Exercise]].
 

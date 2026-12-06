@@ -47,15 +47,15 @@ Set an attempt or time budget. If no candidate meets the requirements, handle th
 
 Record the reason for rejection, any repair applied, and the final output. Revalidate after repair rather than assuming one fixed condition means the others still hold. If repairs are common, investigate which constraints and selection choices produce the failures.
 
-See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]], [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]].
+See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]], [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]], [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]] and [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]].
 
-The [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] exercise gives a small weighted state graph for testing access and recoverability.
+The [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] exercise gives a small weighted state graph for testing access and recoverability.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression fixtures]] to test input data, generated output and repairs separately.
 
 ## Keep a repair from destroying the intended challenge
 
-In [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]], a selected Locked Gate challenge requires a key. An approach without a key is invalid. If the generator automatically puts a key beside the gate, it solves the dependency but removes the reason to take the approach seriously.
+In [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]], a selected Locked Gate challenge requires a key. An approach without a key is invalid. If the generator automatically puts a key beside the gate, it solves the dependency but removes the reason to take the approach seriously.
 
 | Repair candidate | Design effect |
 |---|---|
@@ -67,4 +67,4 @@ No repair is automatically best. Identify which activities are pinned and which 
 
 Log the original candidate, failing rules, repair choice and revalidated result. Keep the counts before and after repair separate. A validator that only reports final success hides how often the generator fails.
 
-When repair is forbidden or no valid candidate exists, return a meaningful reason instead of just increasing the attempt budget. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+When repair is forbidden or no valid candidate exists, return a meaningful reason instead of just increasing the attempt budget. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].

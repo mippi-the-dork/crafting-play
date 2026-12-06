@@ -74,4 +74,4 @@ Capture requested direction, robot velocity, observer heading, visibility and th
 
 Keep the option to use a stable external view or another accessible alternative where the mechanic permits it. Unexpected observer motion can be uncomfortable, so test the presentation with [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]] and don't require people to continue if they feel unwell.
 
-For a related paper exercise, try the observer-basis variant of [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]]. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs interaction modes]] to plan entry, exit and restoring control when the observer is lost.
+For a related paper exercise, try the observer-basis variant of [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]]. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs interaction modes]] to plan entry, exit and restoring control when the observer is lost.

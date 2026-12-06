@@ -35,13 +35,13 @@ Start with [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game A
 | [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] | Defining acceptable agent detail and behavior at scale. |
 | [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] | Helping designers inspect, tune and maintain agent behavior. |
 | [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] | Testing agent decisions, execution and player interpretation. |
-| [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|AI and NPC Behavior Practice Exercise]] | Perception, limited knowledge, priority and decision timing. |
+| [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC Behavior Practice Exercise]] | Perception, limited knowledge, priority and decision timing. |
 
 ## Connect the study paths
 
 Use [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] for environmental rules and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] for the relationship between those rules and agents. [[Game Design/Combat Design/Combat Design\|Combat Design]] focuses on the player's encounter with threats, and [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative design]] covers character motivation and authored story.
 
-The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] exercise tests a finite agent decision model with limited information. Its world counterpart, [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]], models changing access and route costs.
+The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise tests a finite agent decision model with limited information. Its world counterpart, [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]], models changing access and route costs.
 
 ## Follow one NPC from design to production
 
@@ -58,7 +58,7 @@ Suppose a level designer needs a guard who makes a courtyard difficult to cross 
 
 If the guard walks into a wall, identify which stage failed. If it reaches the intended destination but players think it has perfect knowledge, inspect the information and feedback stages. A different planning algorithm may solve neither problem.
 
-Try [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] as a starting exercise, then build a small greybox with actual sight tests and blocked routes. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to inspect the decisions. Compare the original goal with player behavior before deciding whether further simulation detail is worthwhile.
+Try [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] as a starting exercise, then build a small greybox with actual sight tests and blocked routes. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to inspect the decisions. Compare the original goal with player behavior before deciding whether further simulation detail is worthwhile.
 
 For a more production-oriented study of AI, read [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Behavior Intent and Agent Roles]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI Decision Making and Behavior Architecture]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] together. An architecture needs to support the way your team will create, tune, verify and maintain NPCs, not just the initial prototype.
 

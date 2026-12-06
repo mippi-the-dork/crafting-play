@@ -30,11 +30,11 @@ For human tests, decide whether you're studying first-run comprehension, replaya
 
 A long play session might show someone becoming familiar with the generator's patterns. A short session might instead reveal whether they understand the first encounter. Both can help, but they answer different questions.
 
-Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]].
+Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]].
 
 ## Test content families rather than a convenient collection of seeds
 
-A designer wants to see whether a new approach module adds useful planning. In [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Field Station]], build one representative mission for the original approach and one for the new approach. Keep the challenge and extraction matched where the rules allow it.
+A designer wants to see whether a new approach module adds useful planning. In [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]], build one representative mission for the original approach and one for the new approach. Keep the challenge and extraction matched where the rules allow it.
 
 Run a separate generator test that checks how often the new approach appears, and whether it ever appears with unintended combinations. This answers a different question from whether the new approach is enjoyable.
 

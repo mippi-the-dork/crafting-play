@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-movement-and-traversal-practicum/","dg-note-properties":{},"title":"Camera Movement and Traversal Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-movement-and-traversal-practice-exercise/","dg-note-properties":{},"title":"Camera Movement and Traversal Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise on how character motion, camera framing and controls affect the same traversal task.

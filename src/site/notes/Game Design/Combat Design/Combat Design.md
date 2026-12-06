@@ -30,7 +30,7 @@ Combat design is the work of establishing those interactions, the decisions they
 | [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] | Compare tools and encounters under actual conditions. |
 | [[Game Design/Combat Design/Combat Documentation and Production\|Combat Documentation and Production]] | Specify behavior, dependencies and team ownership. |
 | [[Game Design/Combat Design/Combat Playtesting\|Combat Playtesting]] | Investigate execution, comprehension and experience. |
-| [[Game Design/Combat Design/Combat Design Practicum\|Combat Design Practice Exercise]] | Build and evaluate an original deterministic combat model. |
+| [[Game Design/Combat Design/Combat Design Practice Exercise\|Combat Design Practice Exercise]] | Build and evaluate an original deterministic combat model. |
 
 ## Where this fits
 
@@ -42,7 +42,7 @@ Combat isn't mandatory for games. These chapters deal with fictional game mechan
 
 ## Study the feel of contact
 
-Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for impact vocabulary and hit stop. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects animation landmarks with collision and committed actions, while [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] separates the result of an input from its presentation.
+Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for impact vocabulary and hit stop. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects animation landmarks with collision and committed actions, while [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] separates the result of an input from its presentation.
 
 ## Choose the kind of problem you're designing
 

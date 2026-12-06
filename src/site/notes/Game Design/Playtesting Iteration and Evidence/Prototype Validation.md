@@ -18,7 +18,7 @@ Stephanie Houde and Charles Hill distinguish questions about a product's purpose
 | Enemy behavior can't support the encounter | Small representative AI test | Large-scale performance and other contexts |
 | The story goal isn't understood | Dialogue and objective mockup | Full performance, pacing and final visuals |
 
-You can combine prototypes once their relationships matter. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] paper exercise isolates resource rules, while [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] adds location and route decisions. Neither proves the feel of a real-time controller.
+You can combine prototypes once their relationships matter. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]] paper exercise isolates resource rules, while [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] adds location and route decisions. Neither proves the feel of a real-time controller.
 
 ## Give the test enough fidelity
 
@@ -46,13 +46,13 @@ Choose one idea from a design brief. List its highest-risk assumptions. Pick the
 
 If a prototype tests whether an action is useful, keep the controls and feedback readable enough that failure can be attributed to the design question. If the prototype tests responsiveness, freeze the surrounding rules and vary one response stage at a time. A robust mechanic with temporary presentation may still need targeted feel experiments.
 
-[[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Signal Bench]] shows how to separate action eligibility and confirmation delay. Record actual events before asking participants about preference. Do not infer that a timing change caused a subjective rating difference when variants also changed geometry, sound or input mapping.
+[[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Signal Bench]] shows how to separate action eligibility and confirmation delay. Record actual events before asking participants about preference. Do not infer that a timing change caused a subjective rating difference when variants also changed geometry, sound or input mapping.
 
 ## Decide what a prototype is allowed to prove
 
 A one-room stealth prototype may test whether moving between cover creates an interesting decision. It doesn't prove the campaign can support that activity for ten hours. A polished camera demo may prove a transition is feasible without proving players enjoy the encounter that contains it.
 
-Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
+Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]].
 
 ## Further reading
 
@@ -61,4 +61,4 @@ Write one question, an observable success condition, a representative fixture an
 
 Match the prototype to the decision being made. [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and vertical slices]] distinguishes experience questions from production readiness questions.
 
-The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard exercise]] illustrates separating known mathematical motion from what a player can actually see and do.
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard exercise]] illustrates separating known mathematical motion from what a player can actually see and do.

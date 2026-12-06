@@ -1,12 +1,12 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-design-practicum/","dg-note-properties":{},"title":"Multiplayer Design Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-design-practice-exercise/","dg-note-properties":{},"title":"Multiplayer Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise for two players. The rule model and example outcomes have been checked, but the exercise still needs tests with human participants.
 
 ## Relay Pair
 
-Two players run a small cargo relay. One operates the station, the other carries cargo. They have four rounds to deliver at least two cargo units. Both players can discuss the plan, but each must lock their own action for the current round before either action is revealed. For a separate single-player exercise in reachability and route planning, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]].
+Two players run a small cargo relay. One operates the station, the other carries cargo. They have four rounds to deliver at least two cargo units. Both players can discuss the plan, but each must lock their own action for the current round before either action is revealed. For a separate single-player exercise in reachability and route planning, try [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]].
 
 You need paper, six counters and two sets of action cards or slips.
 

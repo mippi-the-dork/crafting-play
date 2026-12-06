@@ -32,17 +32,17 @@ Start with [[Game Design/World Design and Environmental Systems/World Design Fun
 | [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|Environmental Storytelling at World Scale]] | Communicating history and change across connected places. |
 | [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]] | Coordinating world structure, content and environmental rules across teams. |
 | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] | Testing connectivity, progression, pacing and player interpretation. |
-| [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] | Route graphs, gates, shortcuts and persistent world state. |
+| [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] | Route graphs, gates, shortcuts and persistent world state. |
 
 ## Connect the study paths
 
 The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] study path addresses the agents that inhabit the world. Use [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] to coordinate agent behavior with the environmental state. [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] addresses individual spaces, while [[Game Design/Procedural Content Design/Procedural Content Design\|procedural content]] covers generated content. [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]] establishes the player capabilities these routes depend on.
 
-Try [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] to test a small world graph before building geometry.
+Try [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] to test a small world graph before building geometry.
 
 ## Build a small region before building a world
 
-Use [[Game Design/World Design and Environmental Systems/World Design Practicum\|Tidebreak Basin]] as a study project, not a required template for every game. Start with six locations and a route table. Decide what the player can do there, which states change access and what they're supposed to understand at each junction.
+Use [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]] as a study project, not a required template for every game. Start with six locations and a route table. Decide what the player can do there, which states change access and what they're supposed to understand at each junction.
 
 | Work to do | Relevant chapter |
 |---|---|
@@ -53,7 +53,7 @@ Use [[Game Design/World Design and Environmental Systems/World Design Practicum\
 | Share environmental changes between systems | [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] |
 | Test the rules, geometry and player understanding | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] |
 
-Complete the baseline [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] before trying the repeating flood variant. Once the paper model works, build the routes at actual character scale. Use a rough camera, movement and collision setup so you can test views, crossings and return trips. Save detail work for after you understand how the locations relate.
+Complete the baseline [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] before trying the repeating flood variant. Once the paper model works, build the routes at actual character scale. Use a rough camera, movement and collision setup so you can test views, crossings and return trips. Save detail work for after you understand how the locations relate.
 
 Expand the world only when the small region demonstrates the experience and production workflow you're after. This doesn't mean every region needs identical activities. You're learning which pieces are reusable and which require their own authored work.
 

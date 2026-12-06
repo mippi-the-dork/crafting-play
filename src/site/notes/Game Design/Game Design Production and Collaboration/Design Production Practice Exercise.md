@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/design-production-practicum/","dg-note-properties":{},"title":"Design Production Practice Exercise"}
+{"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/design-production-practice-exercise/","dg-note-properties":{},"title":"Design Production Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise for planning a playable feature, handling dependencies and reviewing a scope change.

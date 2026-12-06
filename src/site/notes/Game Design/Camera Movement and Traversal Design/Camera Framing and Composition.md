@@ -26,7 +26,7 @@ Work backward from the decision the camera needs to support. A visible object is
 
 A camera might need different framing during aiming, sprinting or entering a narrow passage. Specify transitions and what happens if multiple requests compete. If the camera moves for cinematic composition while the player still has movement control, test whether the player's intended direction remains understandable.
 
-Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for environmental cues and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|visual hierarchy]] for competing information. The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] exercise compares centered and forward-offset framing using a simple measurable view.
+Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] for environmental cues and [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|visual hierarchy]] for competing information. The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] exercise compares centered and forward-offset framing using a simple measurable view.
 
 ## Example: reveal the decision before the turn
 

@@ -42,13 +42,13 @@ See [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spati
 
 ## A nine-action solution can hide different reasoning demands
 
-[[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]]'s generated switch locations all have a nine-action minimum, but the number of shortest sequences is not identical. Players still need to discover which gates depend on which mode and decide when to collect each seal.
+[[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]]'s generated switch locations all have a nine-action minimum, but the number of shortest sequences is not identical. Players still need to discover which gates depend on which mode and decide when to collect each seal.
 
 Instead of using the shortest path length as a difficulty rating, record the knowledge dependencies, opportunities to recover and decisions that appear plausible to a new player. An extra move along an obvious corridor can extend the solution without requiring more thought. A single switch with several changing connections might create a meaningful planning problem.
 
 Try ordering the variants by the evidence available from the starting position. If a player can see the relevant switch and gate relationship in one layout but not another, that can affect the learning curve without changing the underlying graph.
 
-See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
+See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
 
 ## Further reading
 

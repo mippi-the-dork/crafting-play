@@ -12,7 +12,7 @@ A quest state describes where the quest is in its progression. World facts descr
 
 ## Model the states
 
-The original [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] exercise uses this small state machine.
+The original [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] exercise uses this small state machine.
 
 ```text
 Offered -> Active -> Resolved
@@ -33,7 +33,7 @@ Resolved and Abandoned are terminal in this example. A quest can support restart
 
 Separate the state from evidence flags. Two independent flags can produce four evidence combinations without needing four different versions of the Active state. If an optional flag doesn't affect anything, consider whether it's useful to track.
 
-This is the quest status graph from [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]]. Evidence and consultation flags can change while the quest stays Active. The state table above remains authoritative.
+This is the quest status graph from [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]]. Evidence and consultation flags can change while the quest stays Active. The state table above remains authoritative.
 
 ```mermaid
 stateDiagram-v2
@@ -73,7 +73,7 @@ Draw the quest state graph and a separate list of persistent facts. Trace every 
 
 A player highlights a radio recipient, then opens a confirmation prompt. Has the choice been made? If the game treats highlighting a recipient as completion, simply inspecting an option could consume the last cell.
 
-Track selection separately from commitment. For [[Game Design/Narrative and Quest Design/Quest Design Practicum#Variant: confirm before spending the cell\|Last Transmission]], a pending recipient could exist while the quest is Active. Cancelling the prompt clears it with no effect. Confirming validates the current cell and selected recipient before applying the normal transmission rule. A save and reload may restore the prompt or return to a neutral radio interaction, according to the documented save policy.
+Track selection separately from commitment. For [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise#Variant: confirm before spending the cell\|Last Transmission]], a pending recipient could exist while the quest is Active. Cancelling the prompt clears it with no effect. Confirming validates the current cell and selected recipient before applying the normal transmission rule. A save and reload may restore the prompt or return to a neutral radio interaction, according to the documented save policy.
 
 | Data | Example owner |
 |---|---|
@@ -88,7 +88,7 @@ Track selection separately from commitment. For [[Game Design/Narrative and Ques
 
 If the resource disappears while a confirmation is open, recheck the condition before committing. An invalid confirmation shouldn't produce a resolved quest or consume another item. Define whether the prompt remains open, returns to selection or closes.
 
-Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore]] to decide which values survive a reload. Try the confirmation extension in [[Game Design/Narrative and Quest Design/Quest Design Practicum#Variant: confirm before spending the cell\|Last Transmission's confirmation exercise]].
+Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore]] to decide which values survive a reload. Try the confirmation extension in [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise#Variant: confirm before spending the cell\|Last Transmission's confirmation exercise]].
 
 ## Further reading
 

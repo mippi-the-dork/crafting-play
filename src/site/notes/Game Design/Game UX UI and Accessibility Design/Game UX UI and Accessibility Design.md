@@ -27,7 +27,7 @@ Game UX is about how people experience the entire game, not just the screens the
 | [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] | Protect players from unintended losses and blocked progress. |
 | [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production\|UX Documentation and Production]] | Specify states, flows and responsibilities for the team. |
 | [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] | Observe whether players can use the game as intended. |
-| [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Game UX Design Practice Exercise]] | Prototype and test an original equipment interaction flow. |
+| [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Game UX Design Practice Exercise]] | Prototype and test an original equipment interaction flow. |
 
 ## Work across disciplines
 
@@ -52,7 +52,7 @@ Use the task to establish which discipline needs to be involved. Redesigning a m
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] extends the philosophy of a software design system into game design. Its principles apply to the consistent meaning of traversal markings, attack signals, interaction rules and production components, not just UI colors and spacing. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] establishes much of the interaction foundation that players rely on.
 
-Prototype a complete task with [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practicum\|Equipment Bench]] and then test it with players using realistic inputs and display conditions.
+Prototype a complete task with [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] and then test it with players using realistic inputs and display conditions.
 
 ## Further reading
 

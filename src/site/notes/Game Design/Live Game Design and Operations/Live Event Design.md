@@ -33,7 +33,7 @@ Scheduled can mean visible but not playable. Active means eligible players can p
 
 Test a request arriving exactly at cutoff and one accepted before cutoff but resolved afterward. Define whether acceptance or completion controls eligibility. Give players enough time and information to choose.
 
-Build an event using [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Harbor Festival]]. Document success, rejection and cancellation with [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]]. Further study: Simon Hade, *Life After Launch: How to Grow Mobile Games with In-Game Events*.
+Build an event using [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]]. Document success, rejection and cancellation with [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]]. Further study: Simon Hade, *Life After Launch: How to Grow Mobile Games with In-Game Events*.
 
 ## Give the event a mechanical identity
 

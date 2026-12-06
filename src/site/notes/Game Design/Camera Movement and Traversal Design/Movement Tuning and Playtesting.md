@@ -34,7 +34,7 @@ A fixture test is useful but insufficient for the whole game. Test rapid movemen
 
 Keep versioned tuning values with each test result and rerun relevant cases after changes. If the character's motion is better but the camera now hides the exit, the player hasn't necessarily gained anything. Compare the result against the intended experience of [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|all three Cs]].
 
-The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] exercise shows a controlled comparison where changing camera framing affects advance information while leaving the jump physics unchanged.
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] exercise shows a controlled comparison where changing camera framing affects advance information while leaving the jump physics unchanged.
 
 ## Build a diagnostic course, not just a nice test level
 
@@ -48,7 +48,7 @@ Use temporary geometry with known distances and visible markers. Include a start
 | Ledge | Takeoff and landing position | Unreadable margin |
 | Interrupted traversal | State and input handoff | Lost control or stale requests |
 
-Capture enough repetitions to see variation across players and devices. Watch their hands or record input traces with permission when investigating control problems. Don't interpret a slower completion time by itself as worse game feel. A heavy character may be intentionally slow. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] to isolate timing effects, and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for a vehicle-specific course.
+Capture enough repetitions to see variation across players and devices. Watch their hands or record input traces with permission when investigating control problems. Don't interpret a slower completion time by itself as worse game feel. A heavy character may be intentionally slow. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] to isolate timing effects, and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for a vehicle-specific course.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

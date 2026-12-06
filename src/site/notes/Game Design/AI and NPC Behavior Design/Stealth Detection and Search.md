@@ -22,7 +22,7 @@ These are example states, not required parameters. Decide which cues let the pla
 
 A last-known position is a piece of memory, not the player's current hidden position. A search might check the last-known area, then nearby valid hiding places or exit routes. Limit it by time, evidence or defined behavior. Avoid using hidden player coordinates to silently guide the search unless omniscience is an intentional rule.
 
-When a sound occurs during a search, decide whether it overrides the current location or creates another candidate. Test two simultaneous stimuli, loss of line of sight, reacquisition and a blocked search route. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]] gives a small exact version of these rules.
+When a sound occurs during a search, decide whether it overrides the current location or creates another candidate. Test two simultaneous stimuli, loss of line of sight, reacquisition and a blocked search route. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] gives a small exact version of these rules.
 
 See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|memory and beliefs]] for the underlying information.
 
@@ -44,7 +44,7 @@ This is a basic search sequence, not the complete guard state machine. A confirm
 
 Watch the player during the search. They should be able to work out which space is dangerous without knowing the exact algorithm. Test from behind a wall and from a place where the player can see the guard but the guard can't see them. Record which cues tell the player the search is still active.
 
-A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practice Exercise]].
+A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Level Design Practice Exercise]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
@@ -67,4 +67,4 @@ A player who deliberately chooses an unexpected route should have a chance to es
 
 After losing sight, the guard may continue pursuing toward the last confirmed location, check the area and then return to patrol. Communicate the difference between an active chase and an uncertain search through movement, posture, dialogue or a readable interface.
 
-Test two hidden routes from the same last-seen point. With the same sensory events and controlled randomness, the guard should make the same initial search decisions in both cases unless the game explicitly has other evidence. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|Gatehouse Watch]].
+Test two hidden routes from the same last-seen point. With the same sensory events and controlled randomness, the guard should make the same initial search decisions in both cases unless the game explicitly has other evidence. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]].
