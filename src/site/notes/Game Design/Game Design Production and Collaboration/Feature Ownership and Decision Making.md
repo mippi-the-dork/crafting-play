@@ -56,3 +56,22 @@ Don't send animation an instruction to make the dash feel invulnerable before de
 A lead designer can approve a range of dash distances for an assigned designer to explore. Changes outside that range, or changes that invalidate established level metrics, may need a broader review. Write the boundary so the designer can continue finding the fun without waiting for permission on every small adjustment.
 
 If a conflict remains, identify the specific decision nobody is authorized to make and route it to the appropriate owner. See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|Cross-Disciplinary Collaboration]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|Design Reviews and Feedback]].
+
+## Decide who approves what
+
+The relay in [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]] can be evaluated by several leads without requiring them to approve every decision. Agree on who owns the specific choices before the team starts implementing them.
+
+| Decision | Example owner |
+|---|---|
+| Spend two charge only on success | Feature designer |
+| How to commit the result once | Engineering owner |
+| Interaction animation and transitions | Animation owner |
+| Which sounds are distinguishable in the level | Audio owner |
+| How to expose cost and progress accessibly | UX and accessibility owners |
+| Which build meets required release checks | Release owner with responsible leads |
+
+The feature designer remains accountable for the gameplay outcome even when another specialist owns the implementation. If engineering identifies a state problem, the designer clarifies which gameplay outcome must be preserved. If the owner needs to relax a requirement, make that explicit instead of letting it change through a technical workaround.
+
+In a small team, the same person may author the widget and define the rule. Still distinguish the hats. That person can evaluate whether the interface communicates the right information without confusing that with whether the underlying state is correct.
+
+When a proposed change affects multiple features, resolve the decision at the appropriate level. A change to one relay's progress indicator can stay within the feature team. A new rule for all hold interactions may need a wider input and accessibility review. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the shared rule change]].

@@ -55,6 +55,23 @@ Identify the minimum information a player needs to act. If a sound and a pose bo
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] provides a way to think about consistency and information density. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] to verify whether the cue is actually available when the player needs it.
 
+## Read the attack before choosing the defense
+
+Imagine a fictional enemy called the Foundry Guard. It raises a hammer before committing to a sweeping attack. The intended decision is whether the player blocks, retreats or moves around the swing, not whether the player recognizes a particular particle effect.
+
+In a first integrated test, the attack begins doing damage before the hammer appears dangerous. A proposal to make the attack slower may help, but it risks changing the combat rhythm. First compare the declared gameplay hit window with the read of the animation, audio and effects.
+
+| Partner | Problem to solve |
+|---|---|
+| Combat design | Define attack commitment, defense options and intended counterplay |
+| Animation | Communicate windup, sweep and recovery |
+| Audio and VFX | Reinforce the attack's meaning without hiding other threats |
+| Engineering | Ensure actual hit tests match approved timing and space |
+| QA | Reproduce the timing and hit behavior |
+| Research | Investigate whether players can recognize and respond |
+
+Measure timing from a shared gameplay reference. If the hit window is correct but unreadable, improve presentation and test it without changing damage or the window. If the intended response is impossible even when the attack is understood, revise the gameplay rule. See [[Game Design/Combat Design/Attack Timing and Commitment#Review one attack across disciplines\|the timing example]] and [[Game Design/Combat Design/Combat Playtesting#Separate recognizing an attack from defending against it\|the test example]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 103 (Additional channels for visual and audio cues), 107 (Input) and 108 (Game difficulty options).

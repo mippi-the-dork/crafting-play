@@ -74,6 +74,16 @@ For each feature, agree on the expected behavior with engineering. Identify whic
 
 Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for timing rules and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] for local control response. Designers should describe the experience and verify it with engineering, not promise that every machine sees everything at exactly the same time.
 
+## Choose the shared result before discussing replication
+
+Consider a separate multiplayer extension of [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]]. Two players can both attempt to restore the same relay. Assume they share one pool of two charge and the objective is to restore the relay once for the team. This is not a rule of the single-player exercise.
+
+The team must decide what happens when both requests arrive close together. For this example, accept the first eligible request processed by the gameplay authority. A second simultaneous request must not spend the charge or restart the attempt. If the accepted attempt is cancelled, the relay returns to Ready with both units of charge still available. If it completes, the charge becomes zero and the restored state is shared.
+
+Engineering determines request ordering, authority, replication and how predicted presentation is corrected. Design decides whether the second player can help, wait or attempt later. UX needs a readable indication that the other player is already restoring. Audio and world presentation should agree with the committed result.
+
+Do not promise a fixed ordering based on what each player sees on their screen. Test concurrent requests and supported network conditions with the engineers and QA. See [[Game Design/Multiplayer Design/Shared Objectives and Resources#Make concurrent resource spending a design decision\|the shared resource example]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the original contract]].
+
 ## Further reading
 
 - Epic Games, *Networking Overview for Unreal Engine* and *Networking and Multiplayer in Unreal Engine*, versioned product documentation. Useful for seeing how one engine approaches these concepts.

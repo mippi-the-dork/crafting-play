@@ -51,3 +51,18 @@ When the pump rule changes, the route contract gives quest, AI and environment t
 Test the workflow on one working region before expanding it. Joel Burgess's GDC 2014 presentation on iterative level design for Skyrim and Fallout 3 provides useful production context. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Specify shared spatial assumptions
+
+A creature encounter should not need its own undocumented navigation rules every time a new area is authored. In [[Game Design/AI and NPC Behavior Design/AI and World System Integration#Coordinate a lure with the environment\|the Marsh Warden lure proposal]], describe which surfaces are traversable, which screens block vision, how creature routes are authored and where the tool may be placed. A requirement about visual occlusion does not automatically define navigation or sound propagation.
+
+| Content question | Required handoff |
+|---|---|
+| Can the creature reach the source? | Supported navigation setup and known fallback |
+| Can the player observe the response? | Readable sightlines or approved alternate cues |
+| Can the player place the lure? | Placement rules and invalid cases |
+| Can a second author make the encounter? | Example layout, constraints and validation evidence |
+
+World, level and AI designers agree on spatial assumptions. Art checks that collision and visual treatment are consistent with the intended affordances. Engineering owns the underlying queries and implementation constraints. Test the example and a second layout before expanding content.
+
+If a new obstacle type violates an assumption, record the change where other content authors can discover it. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the handoff test]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks#Preserve a small set of integration fixtures\|regression fixtures]].

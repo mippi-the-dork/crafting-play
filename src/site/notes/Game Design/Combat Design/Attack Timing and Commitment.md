@@ -82,3 +82,19 @@ Suppose two fictional attacks both start at time zero. Quick contacts at 150 ms 
 This is a deliberately small timing fixture. It isn't a recommended reaction window. Write the tie-breaking rule and test one simulation step before and after the boundary. Include the case where the target moves outside reach during startup and the attack misses.
 
 A hit-confirm cancel is permission conditioned on a successful hit. A whiff cancel is permission even if the attack misses. The difference can make spacing matter, because a miss leaves the player committed. Check block, immunity and trade outcomes rather than treating every collision as a confirm. See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|contact resolution]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|input buffering]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]].
+
+## Review one attack across disciplines
+
+Use the fictional Foundry Guard from [[Game Design/Combat Design/Telegraphing and Combat Readability#Read the attack before choosing the defense\|the telegraphing example]]. For one test attack, choose these illustrative timings relative to its accepted start:
+
+| Stage | Interval in seconds |
+|---|---|
+| Windup | 0.00 to 0.60 |
+| Active hit | 0.60 to 0.80 |
+| Recovery | 0.80 to 1.30 |
+
+Declare the active interval as at least 0.60 and less than 0.80 seconds in this model. Agree on the spatial hit rule and what happens if the attack is interrupted before the hit. A candidate animation must make the active phase readable. Damage timing should not shift accidentally because one version of the animation was shortened.
+
+Run a test against a stationary target at a known position, then introduce defense and movement. Ask engineering and animation to establish how the actual game synchronizes with the declared timing. Test the supported frame rates and simulation conditions rather than inferring hit results from a video alone.
+
+The values are test inputs, not standards for attack readability. If players can read the attack but the defense is too costly, that is a tuning decision. If the pose communicates a hit outside the declared interval, investigate synchronization. See [[Game Design/Combat Design/Combat Playtesting#Separate recognizing an attack from defending against it\|the combat test]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Cover the behavior that matters\|acceptance criteria]].

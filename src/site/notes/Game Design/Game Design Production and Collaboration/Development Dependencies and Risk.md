@@ -59,3 +59,18 @@ If the feature needs AI navigation through a door, verify whether the door can e
 Write a risk response as an action with a trigger. If three representative routes fail for the agreed agent type, stop final layout work and review the movement contract. The trigger makes it easier for people to know when the risk has become an issue.
 
 Use [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|Workshop Access]] for a worked scheduling example and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] for effort estimates.
+
+## Identify which work can proceed without the final asset
+
+For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], final animation is useful for the integration review, but it is not required to verify the resource rule. Treat the gameplay contract as an early dependency. A placeholder device, temporary accepted cue and test map can support the first test while final presentation is being explored.
+
+| Deliverable | Depends on |
+|---|---|
+| First rule test | Approved state and resource contract |
+| Representative cues | Event meanings and supported access requirements |
+| Integrated review | Working gameplay plus representative presentation |
+| Second placement | Authoring instructions and validated configuration |
+
+A dependency is not a staffing estimate. If one person authors the test map and the widgets, work competing for that person may still need to be sequenced. Production and the responsible leads decide the plan.
+
+Don't declare the feature blocked because an asset is missing if a meaningful test can proceed. Don't use that same placeholder result to claim that final readability or polish is ready. See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices#Choose the readiness question before adding polish\|the slice example]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the handoff requirements]].

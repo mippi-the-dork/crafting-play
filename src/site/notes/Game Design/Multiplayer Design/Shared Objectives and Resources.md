@@ -71,3 +71,18 @@ flowchart TD
 If a player supplies material to a group objective, decide whether that material still belongs to the individual or becomes part of the project. A player leaving after a contribution shouldn't be able to receive the same material back and leave the project progress unchanged unless duplication is intentional.
 
 Test the resource ledger after cancellation, completion, repeated requests and simultaneous attempts. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|Resource Flows and Feedback Loops]].
+
+## Make concurrent resource spending a design decision
+
+Use the separate shared-charge relay extension from [[Game Design/Multiplayer Design/Network-Aware Game Design#Choose the shared result before discussing replication\|the network-aware example]]. The team's two charge should be spent only once. Two attempts should not produce a negative charge balance or open conflicting versions of the objective.
+
+| Case | Expected team state |
+|---|---|
+| Two eligible requests | One accepted attempt, two charge until commit |
+| Accepted attempt cancelled | Ready, two charge |
+| Accepted attempt completes | Restored, zero charge |
+| Other player tries again after success | No further spend or restoration |
+
+This is an example decision to serialize attempts, not a recommendation that all cooperative interactions forbid assistance. If the game should reward two players collaborating, design a different rule and test it separately.
+
+The feature designer owns the shared cost, success and cooperation rules. Networking specialists determine how to implement the authoritative result and reconcile delayed updates. UX communicates busy, cancelled and completed states to both players. QA checks the resulting behavior with supported network conditions. See [[Game Design/Multiplayer Design/Network-Aware Game Design#Choose the shared result before discussing replication\|the networking example]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting#Build a test matrix instead of changing everything at once\|multiplayer test matrix]].

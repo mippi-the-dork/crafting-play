@@ -90,6 +90,22 @@ If the resource disappears while a confirmation is open, recheck the condition b
 
 Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore]] to decide which values survive a reload. Try the confirmation extension in [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise#Variant: confirm before spending the cell\|Last Transmission's confirmation exercise]].
 
+## Keep objective progress tied to the world result
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], the objective is to restore the relay and reach the exit. The narrative layer must not advance the objective simply because a player started the restoration animation. They might cancel and leave the relay unrestored.
+
+| Gameplay state | Example objective |
+|---|---|
+| Ready, charge below two | Recharge at Workshop |
+| Ready, enough charge | Restore the relay |
+| Restoring | Restore the relay, progress shown |
+| Restored | Reach Exit |
+| Exit reached | Objective complete |
+
+These text strings are examples. Narrative and UX can refine their wording while keeping the meaning attached to the agreed world state. If a player recharges before reading an objective or returns after loading a completed relay, the current objective should already match the state. A transition should not be required to replay just to update a label.
+
+Check whether directing players to Workshop serves the intended navigation experience. If this is an exploration challenge, the UI may instead communicate the missing charge and leave the route decision open. Design and narrative decide how much information the player should have. Engineering connects the state to the objective system. See [[Game Design/Narrative and Quest Design/Narrative Implementation and Production#Give narrative authors a stable condition\|the authoring example]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]].
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, *Game Mechanics: Advanced Game Design* (2012).

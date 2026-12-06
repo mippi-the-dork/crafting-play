@@ -80,3 +80,24 @@ If the player loses health despite a successful dodge, record whether the dodge 
 Design can own the intended rule, QA can verify it and engineering can determine the appropriate implementation. The acceptance case should not prescribe an internal algorithm unless that algorithm is part of the actual requirement.
 
 See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+
+## Exercise: build a relay acceptance matrix
+
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]]. Prepare Workshop, Relay and Exit connections with the original free movement rules. Start with Ready, one charge and an available recharge action at Workshop. Use the declared 1.2-second hold duration.
+
+| Setup and action | Expected result |
+|---|---|
+| At relay, one charge, request | Rejected, one charge, Ready |
+| Recharge at Workshop | Charge becomes two |
+| Begin restore in range | Restoring, two charge |
+| Release before completion | Ready, two charge, exit unavailable |
+| Leave range before completion | Ready, two charge, exit unavailable |
+| Retry and complete | Restored, zero charge, exit available |
+| Request again after completion | No spend or new result |
+| Enter Exit after restoration | Objective completes |
+
+Also test a repeated request during Restoring. It must not restart the attempt or duplicate the commit. Check a completion request that no longer qualifies, and both settled save states if save and reload are implemented.
+
+Record the build, starting state, action sequence and actual result for each failed case. QA chooses appropriate automation or manual coverage in collaboration with implementation owners. Design supplies the expected behavior. Use known controlled input and state for functional checks before involving participants in a study.
+
+Now run a separate experience review. Can a new player identify the missing charge, predict whether cancellation costs anything and recognize that the exit is available? A build passing the matrix might still fail that review. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype card]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing#Test the same interaction with different access needs\|the access checks]].

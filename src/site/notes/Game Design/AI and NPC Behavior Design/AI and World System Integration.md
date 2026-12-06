@@ -49,3 +49,21 @@ Suppose a quest needs a merchant at a meeting point. The merchant is currently u
 A cinematic can use a special movement rule, but that rule should not accidentally grant ordinary NPCs access to a locked region. Test the state before and after the authored moment, including interrupted interactions and save/load.
 
 Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] to define the boundaries.
+
+## Coordinate a lure with the environment
+
+Return to [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden]]. A reed grazer follows a sound lure, while a screen blocks view. The designer wants players to create a safe crossing by predicting creature behavior. This does not mean the creature should walk through a screen or become stuck when the lure is on the other side.
+
+Before changing the AI behavior, identify what the environment provides and what the agent is supposed to do when it cannot reach the source.
+
+| Owner | Design or implementation question |
+|---|---|
+| AI design | How does the grazer react to a sound it cannot reach? |
+| Level design | What routes are available around obstacles? |
+| Engineering | Can the agent query reachability and recover from a blocked route? |
+| Animation and audio | How does the player recognize investigation or failure? |
+| QA | Can known blocked and unblocked situations be reproduced? |
+
+For one prototype rule, let the creature investigate the sound and stop at a reachable point if the destination is blocked. Do not assume this is the existing Marsh Warden rule. It is a separate proposal to test. Decide what the creature should do next, how a player reads its response and whether the gate is actually safe.
+
+Run the same lure placement in two layouts. If the creature fails only in one, check navigation and placement constraints before making the lure stronger. See [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification#Test one creature behavior in two layouts\|the AI test]] and [[Game Design/World Design and Environmental Systems/World Design Documentation and Production#Specify shared spatial assumptions\|the world handoff example]].

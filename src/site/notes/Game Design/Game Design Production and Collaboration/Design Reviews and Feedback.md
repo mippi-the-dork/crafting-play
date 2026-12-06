@@ -63,3 +63,18 @@ A useful decision record might say: reduce landing input lock for this test beca
 Record options that weren't chosen and the reason if it matters to future work. Don't treat the rejected idea as a personal defeat or add it to the backlog by default.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]].
+
+## Run a review from evidence rather than taste
+
+Invite the owners needed for a specific relay review. One person has observed repeated cancellations, another wants a shorter animation, and another wants a clearer success sound. Before choosing a solution, identify which moment is actually causing a problem.
+
+Start the shared build at the same state. Demonstrate one cancelled attempt and one completed attempt. Compare the visible progress with the declared result and the charge counter. Ask each owner what they observed and which decision would resolve the uncertainty.
+
+| Finding | How to follow it up |
+|---|---|
+| Charge spent during cancellation | Reproduce and fix against the approved rule |
+| Player expects immediate completion | Investigate the accepted and completed cues |
+| Hold is tiring even when understood | Evaluate timing and alternative supported inputs |
+| Animation owner needs a different duration | Review the intended commitment rule and presentation |
+
+The meeting ends when a decision or an investigation has an owner and an expected outcome. It does not need to end with a vote on every creative suggestion. Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|the integrated review]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].

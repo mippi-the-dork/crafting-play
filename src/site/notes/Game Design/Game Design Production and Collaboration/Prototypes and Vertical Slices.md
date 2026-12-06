@@ -61,3 +61,18 @@ Greg Donovan's *The Vertical Slice Challenge* (GDC 2015) discusses using a slice
 A throwaway prototype can use shortcuts to answer a design question quickly. A representative slice should make those shortcuts visible instead of allowing the team to mistake them for completed systems.
 
 Write the unanswered questions and decide which must be resolved before expanding content. Read [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]] to evaluate both play and production readiness.
+
+## Choose the readiness question before adding polish
+
+The relay paper model proves route availability under its declared rules. It cannot establish whether a player recognizes the Workshop in a real space, or whether an interaction feels responsive. In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], a playable rule fixture can answer some of those questions before the team makes final assets.
+
+| Question | Useful evidence |
+|---|---|
+| Can the player reach the exit under these rules? | Paper model and reachability checks |
+| Does interruption preserve the resources? | Playable functional fixture |
+| Is restoration readable and satisfying? | Representative controls and feedback |
+| Can the team author more encounters? | Second placement by another content author |
+
+A vertical slice should cover the representative production work the team needs to assess, not just a polished recording of one successful attempt. It may need to exercise authoring, integration and supported platform requirements as well as the player experience.
+
+Agree what the next review needs to decide before increasing fidelity. Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk#Identify which work can proceed without the final asset\|the dependency example]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the test card]].

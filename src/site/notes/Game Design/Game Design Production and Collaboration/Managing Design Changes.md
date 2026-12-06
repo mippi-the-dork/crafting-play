@@ -65,3 +65,22 @@ Record the previous behavior, proposed behavior and evidence supporting the chan
 A rollback may restore the old parameter, but it doesn't automatically undo all level changes made while testing the new one. Coordinate dependent content and revision boundaries before relying on rollback.
 
 See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]].
+
+## Work through a shared rule change
+
+The relay initially requires uninterrupted input for restoration. After the integrated review, someone proposes that a valid tap should begin the same 1.2-second process. That might reduce physical effort without reducing gameplay commitment, but only if the cancellation and other rules are explicit.
+
+Keep the hold version available for comparison. For the proposed tap version, define a second tap as cancellation before completion, and leaving range as cancellation in both versions. No cost is spent until successful completion. The example assumes one semantic interaction request, not a particular hardware device.
+
+| Partner | What needs review |
+|---|---|
+| Design | Is the commitment and cancellation behavior still intended? |
+| Engineering | How do start, cancel and repeated requests differ? |
+| UX and accessibility | Can players use either mode without confusing the prompt? |
+| Animation and audio | Do cues distinguish accepted, cancelled and committed? |
+| QA | Which cases need revision and regression checks? |
+| Production | What work is displaced by adding another mode? |
+
+This is new behavior, not an implementation bug in the original hold version. If the original build incorrectly spends charge when interrupted, fix that as a defect against the existing contract. Don't bundle both outcomes into one untracked rule change.
+
+Review the supported input configurations before approving a production change. Keep the proposed variant separate from the original acceptance matrix until agreement. See [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the original playable variant]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|the ownership example]].

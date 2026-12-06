@@ -115,6 +115,22 @@ For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Min
 
 The problem doesn't have to involve real-time movement. In a tactics game, the player may need time to consider a choice but shouldn't have to wait through the same cosmetic animation every time they confirm a familiar action. Separate time spent deciding from time spent waiting for the system. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] to isolate eligibility and presentation delay, then adapt the test to the genre.
 
+## Test feedback without changing the rule
+
+Imagine the playable relay from [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]]. The player holds the input for the required duration, but the first visible response is the finished animation. The designer reports that the control feels unreliable. Reducing the required hold from 1.2 to 0.6 seconds may help, but it also changes commitment time. That is a different test from making the initial response readable.
+
+Compare three small versions:
+
+| Version | Difference |
+|---|---|
+| A | Existing gameplay rule and feedback |
+| B | Same rule with an immediate accepted cue |
+| C | Same feedback as B with a shorter hold |
+
+Compare A with B to investigate the onset of feedback, then B with C to investigate commitment time. Keep the interaction range, resource cost and layout fixed. Observe early releases, repeated attempts and whether the player can anticipate completion. Don't use these invented variants as evidence that one duration is always better.
+
+Design owns the target interaction feel and decision cost. Audio, animation and UX propose ways to communicate acceptance and progress. Engineering measures when the request is accepted and when the result commits. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration#Separate the contact pose from the committed result\|animation and commitment]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction card]].
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2008).

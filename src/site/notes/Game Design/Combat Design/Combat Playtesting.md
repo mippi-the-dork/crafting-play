@@ -62,6 +62,21 @@ For example, 12 of 20 participants notice a warning in version A and 16 of 20 in
 
 Don't claim a general improvement from the percentages alone. Ask what the player thought the warning meant and whether their next action matched that interpretation. Run the chosen variant in a mixed encounter before accepting it. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]].
 
+## Separate recognizing an attack from defending against it
+
+Use one Foundry Guard attack with the rules in [[Game Design/Combat Design/Attack Timing and Commitment#Review one attack across disciplines\|the timing example]]. Suppose a tester is hit several times and says it feels unfair. That report is worth investigating, but it doesn't yet identify what needs changing.
+
+| Observation | Next question |
+|---|---|
+| No defense attempted | Did the player recognize the warning? |
+| Defense attempted outside the window | Did they understand the timing or input? |
+| Valid defense still takes damage | Does the functional hit rule match the contract? |
+| Successful defense leaves no useful response | Does the outcome support the intended counterplay? |
+
+Check functional behavior with known starting conditions. Then observe players with appropriate experience. Compare only one meaningful change at a time if you want to identify its effect. Don't replace the animation, damage, timing and controls in a single test and credit all improvement to the animation.
+
+Design reviews the experience, animation and audio help diagnose readable cues, QA isolates reproducible cases, and engineering verifies the hit implementation. See [[Game Design/Combat Design/Telegraphing and Combat Readability#Read the attack before choosing the defense\|the cross-discipline attack example]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].
+
 ## Further reading
 
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).

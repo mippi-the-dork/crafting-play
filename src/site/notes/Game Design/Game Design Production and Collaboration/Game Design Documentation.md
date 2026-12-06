@@ -65,3 +65,11 @@ The example fixes enough behavior for a developer to build and test a first vers
 Movement data, the specification and the task board often serve different purposes. A designer should be able to find the current dash distance in the authoritative tuning source, the rules for spending a charge in the feature spec, and the next piece of work in the task board. Repeating the same values in all three creates a maintenance problem.
 
 When a decision changes, write why and which other teams must know. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] to connect the spec to actual verification.
+
+## Write the player contract before the department tasks
+
+For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], the design document does not need to prescribe a rendering shader, an audio mixer configuration or the network data layout. It needs to describe the intended action, resource and state rules, expected feedback, supported contexts and exceptions.
+
+For example, "On cancellation, no charge is spent and the exit remains unavailable" gives QA an observable result and engineering a rule to implement. "Use this exact blueprint graph" may be useful in a technical implementation note, but it does not explain why cancellation should behave that way.
+
+Keep one approved feature contract and link the other disciplines' implementation guidance to it. When animation needs a longer transition or accessibility needs a different input mode, review the contract rather than silently updating conflicting copies. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the shared change example]].

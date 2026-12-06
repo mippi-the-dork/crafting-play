@@ -78,3 +78,20 @@ Suppose a locomotion animation visually covers 1.8 m per second at its authored 
 If an action uses a planted foot as a cue that movement has ended, make sure the controller doesn't continue drifting after that visual landmark unless the effect is intentional. Check curves on slopes, near walls and under speed modifiers. A gameplay hit should resolve from the defined collision and contact rules, not merely because a rendered limb appears to touch something.
 
 Use [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character design]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|tuning]] to separate the movement problem from its presentation.
+
+## Separate the contact pose from the committed result
+
+In the relay example, the interaction animation might show the character turning a lever. Decide which moment represents an attempt and which represents the actual gameplay result. A contact pose can show effort without spending charge or opening the gate.
+
+For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], suppose animation proposes a held pose followed by a short release. At 1.2 seconds the game commits the restoration if the request still qualifies. The final restored pose should agree with that result. If the player releases the input earlier, the animation returns cleanly to an appropriate pose and no resources are lost.
+
+| Case | Design requirement |
+|---|---|
+| Start | Readable effort, no completion implied |
+| Early cancellation | Recover control with the original charge |
+| Completion | The restored result is visible |
+| Revisit | Already restored pose, no repeat activation |
+
+Animation owns the poses, transitions and expressive detail. Engineering and animation agree on synchronization with the authoritative gameplay state. Design evaluates timing, cancellation and how the actions feel. The animator should not have to guess whether changing an animation length also changes the cost of a mechanic.
+
+See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|the integration review]] and [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness#Test feedback without changing the rule\|the feedback test]].

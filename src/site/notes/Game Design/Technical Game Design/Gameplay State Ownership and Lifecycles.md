@@ -71,3 +71,19 @@ flowchart TD
     S --> F["Feedback, persistence, observers"]
 ```
 
+## Keep a single source for the gameplay fact
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], the relay model, objective text, UI and gate all need to know whether restoration is complete. Giving each one a separate independently editable restored flag creates a risk that the player can see a completed objective while the gate remains closed.
+
+The gameplay state owner should expose the committed fact. Other components may keep presentation state for animation or transitions, but they should read or respond to the approved fact when they need to know whether the relay is restored.
+
+| Consumer | What it needs |
+|---|---|
+| Gate | Whether movement through Exit is allowed |
+| Objective | Whether restoration is still required |
+| HUD | Current charge and relay state |
+| Audio | The committed event, not repeated state refreshes |
+
+When loading a settled saved state, rebuild the presentation from the restored gameplay state. Do not trigger a second gameplay reward just because the presentation is being reconstructed. The design requirement is consistent behavior. Engineering determines how to persist the relevant state and protect its ownership.
+
+See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence#Build the world from the saved gameplay fact\|the world persistence example]].

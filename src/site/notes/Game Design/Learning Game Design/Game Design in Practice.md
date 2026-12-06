@@ -71,3 +71,13 @@ Start with the intended behavior, a reproducible case and the relevant constrain
 See [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|technical design responsibilities]], [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debugging gameplay]].
 
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
+
+## Practice communicating a problem to another discipline
+
+Pick one rule from [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]] and make a short handoff as if the next developer has not attended any of your meetings. Include the player intent, a state that can be reproduced, the expected result and a specific question for the owner.
+
+A useful example: "When the player cancels relay restoration before completion, it should leave both units of charge available and the exit closed. In the current hypothetical build the counter drops to zero. Can we determine which event spends it?" That gives engineering a concrete behavior to investigate without dictating how to fix the implementation.
+
+Follow with an experience question: "Can a player tell the difference between a cancelled attempt and a completed one?" That gives UX, audio and animation a meaningful problem. It is not enough to say the feature needs more polish.
+
+Try sending the same exercise to another developer or simulating the review with a classmate. Ask them to explain what they can decide independently and what they would need from design. Use [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|the ownership example]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Run a review from evidence rather than taste\|the review example]].

@@ -62,3 +62,21 @@ Keep the feature spec, supported variants, known limitations and relevant test r
 A handoff doesn't remove design responsibility for future consequences. If a shared repair rule changes, someone still needs to review the stations already used in content. Establish which owner receives new issues and how changes are communicated.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+
+## Hand off the second placement
+
+The first relay works in its original test level. Give another content author the task of placing a second relay in a different small layout with an independent exit connection. Observe without supplying undocumented steps. The goal is to test whether the feature and its workflow can be used by someone other than its creator.
+
+Provide the restoration contract, the supported initial states, an example setup, the required exit connection and the acceptance matrix. Explain which configuration values the author may change and which are shared gameplay rules.
+
+| Check | Expected result |
+|---|---|
+| Place and connect a new relay | Valid setup without hidden references |
+| Restore relay A | Exit A becomes available |
+| Inspect relay B | Still Ready, exit B unavailable |
+| Configure a missing exit link | Useful authoring warning or safe rejection |
+| Reopen the test map | Supported authored setup remains valid |
+
+The example uses separate relay fixtures with their own state. Agree on how player resources are reset between tests rather than assuming they are independent for each relay. If a missing reference silently creates a blocked objective, improve the authoring rule or tooling before asking level design to make dozens more.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks#Preserve a small set of integration fixtures\|the integration fixtures]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the functional checks]]. See [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the full production exercise]] for supported save conditions and the remaining review work.

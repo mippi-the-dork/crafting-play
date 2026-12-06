@@ -54,6 +54,20 @@ Follow [[Game Design/Game Design Production and Collaboration/Concept Developmen
 
 Richard Lemarchand's *A Playful Production Process* (2021) connects creative game design and project management. Use the process as a way to make better decisions, not a reason to spend more time maintaining documents than playing and improving the game.
 
+## Work through a feature with the other disciplines
+
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|Signal Crossing]] to follow a small design from a paper model into a playable feature. The exercise separates what the player needs from each discipline's implementation approach.
+
+| Problem | Worked example |
+|---|---|
+| Multiple parts disagree about the same moment | [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|Integration review]] |
+| Nobody knows who can decide | [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|Decision ownership]] |
+| Functional behavior and readability disagree | [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|Acceptance matrix]] |
+| Input rules change late | [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|Shared rule change]] |
+| Another author cannot use the feature | [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|Content handoff]] |
+
+There are other contexts where the needs change. Try [[Game Design/Combat Design/Telegraphing and Combat Readability#Read the attack before choosing the defense\|the Foundry Guard attack]], [[Game Design/AI and NPC Behavior Design/AI and World System Integration#Coordinate a lure with the environment\|the Marsh Warden lure]] and [[Game Design/Multiplayer Design/Network-Aware Game Design#Choose the shared result before discussing replication\|the cooperative relay extension]]. They illustrate different problems rather than requiring the same solution for every game.
+
 ## Further reading
 
 - Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021).
@@ -67,4 +81,3 @@ Richard Lemarchand's *A Playful Production Process* (2021) connects creative gam
 The [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] study paths address the work of putting feature definitions into practice, with shared ownership, debugging, authoring and validation.
 
 For an ongoing service, plan release support alongside content capacity. See [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]] and [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]].
-

@@ -55,3 +55,11 @@ Test a save made just before activation and one made just after it. Restore each
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save and restore rules]] for defining where persistent facts live and how they recover.
+
+## Build the world from the saved gameplay fact
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], a restored relay changes both the device and the exit. A save made after successful restoration in this prototype should reload with zero charge, a restored relay and an available exit. A save made after cancellation should preserve the unspent charge and the unrestored state. The location and other supported player state also need to be restored according to the project's save contract.
+
+Do not save an independent open or closed decoration as the sole evidence that the required restoration happened. Define which facts the world needs and which presentation can be reconstructed from them. If the animation needs to resume midway through a supported save, that is a separate requirement, not part of this settled-state prototype.
+
+Engineering owns the storage and reconstruction approach. World and narrative design define the consequences that players must see when they return. QA checks supported save and reload cases, including two different relay instances. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles#Keep a single source for the gameplay fact\|state ownership]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|relay acceptance cases]].

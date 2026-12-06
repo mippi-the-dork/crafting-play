@@ -47,6 +47,21 @@ A rare observed blocker can deserve immediate attention if it prevents access to
 
 Choose an important interaction. List the information a player must perceive, the decisions they must make and the inputs they must perform. Examine whether any requirement relies on a single channel or input pattern. Design an alternative that preserves the intended challenge and test it with relevant players when possible.
 
+## Test the same interaction with different access needs
+
+Use the relay test map in [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]]. The goal is to recharge and restore, not to prove that the player can use one particular cue or input. Establish the supported configurations with the appropriate owners. The following is a small example set, not an accessibility certification.
+
+| Setup | Evidence |
+|---|---|
+| Sound disabled | Player can identify acceptance, cancellation and completion |
+| No reliance on color | Player distinguishes ready from restored |
+| Supported alternate input | Same resource and gate rules apply |
+| Larger supported text | Cost, progress and recovery information remain readable |
+
+Check the actual build rather than only reading the UI mockup. QA can reproduce failures under known settings. User research can investigate the experience with participants who use relevant access options. Design, UX and responsible specialists assess the findings together. A tester using sound disabled is not a substitute for involving players with relevant access needs.
+
+Record the barrier, setting, task and consequence. An unreadable mandatory action deserves attention even if few participants encounter it. See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations#Keep the gameplay meaning available without sound\|the cues example]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines* (living developer guidance).

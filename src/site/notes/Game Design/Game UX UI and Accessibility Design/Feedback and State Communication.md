@@ -80,3 +80,20 @@ If a door opens while the player is looking away, a sound may communicate the ch
 Microsoft's *Xbox Accessibility Guidelines*, particularly XAG 103, describe alternatives for important visual and audio information. Don't assume a different visual shape is enough for someone who can't see the display, or that a vibration alone communicates the same detailed meaning.
 
 Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] to prioritize signals and test them with sound disabled, camera motion and overlapping events.
+
+## Communicate an attempt separately from success
+
+The relay's accepted cue should say that an action has begun. Its committed cue should say the world has changed. When the two cues are indistinguishable, players may assume they already paid the charge cost and can leave.
+
+Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]] to compare the feedback states. Start with temporary cues that are distinct in meaning. Then ask the audio, art and UX owners to choose a coherent treatment.
+
+| Event | Information needed |
+|---|---|
+| Ready but short of charge | Missing resource and how to recover |
+| Restoring | Attempt underway and progress |
+| Cancelled | Attempt ended, charge still available |
+| Committed | Relay restored, exit available |
+
+The HUD is not a second authority for these states. It should not display success because its own progress animation reached the end. Confirm the state from the gameplay result. Audio can support recognition without being the only way a player learns the result.
+
+If a tester interprets the cue incorrectly, ask what they thought happened before prescribing a treatment. The problem may be the sequence, the priority of competing cues or the player's understanding of the rule. See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations#Keep the gameplay meaning available without sound\|the accessibility example]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis card]].

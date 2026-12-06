@@ -53,3 +53,18 @@ An invariant is a rule that should always hold. A disabled guard never initiates
 Enumerate reachable states when the rule space is small, as in [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]]. For large systems, combine targeted tests with varied scenarios and controlled randomness. Retest interrupted actions, simultaneous events and missing dependencies.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] to create fixtures the team can rerun when tuning changes. Then use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to distinguish a technically correct response from a good player experience.
+
+## Test one creature behavior in two layouts
+
+For the proposed blocked-lure behavior in [[Game Design/AI and NPC Behavior Design/AI and World System Integration#Coordinate a lure with the environment\|the environment integration example]], establish a known starting position, reachable destination and creature response before inviting players to test it.
+
+| Fixture | Expected observation |
+|---|---|
+| Clear route | Grazer investigates the sound normally |
+| Obstacle with a valid alternate route | Grazer follows a valid route |
+| No path to the source | Grazer reaches the approved fallback or reports a defined failure |
+| Lure removed | Grazer transitions according to the approved end rule |
+
+Write the fallback and end rule with AI design and engineering before testing. Failing to find a path is not automatically a bad behavior. Getting stuck forever when the approved rule calls for recovery is a reproducible issue.
+
+Then watch players. Do they understand that the creature cannot reach the lure, or believe the tool did nothing? The gameplay behavior might be correct, while the player-facing investigation cue is missing. That belongs in a shared review with the relevant disciplines. See [[Game Design/AI and NPC Behavior Design/AI and World System Integration#Coordinate a lure with the environment\|the shared assumptions]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]].

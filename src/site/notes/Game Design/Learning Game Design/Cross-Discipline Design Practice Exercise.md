@@ -108,3 +108,74 @@ Test a communication change without changing the charge rule first. Then try a s
 Keep your two variants separate. Save the rules, route table and test observations so another designer can reproduce the result.
 
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
+
+## Production variant: take Signal Crossing into a playable build
+
+The earlier paper exercise remains unchanged. This is a separate playable variant using the original free movement connections and the one-charge starting condition. Do not use the costly shortcut variant for these tests. The player needs to visit the Workshop, recharge to two, restore the Relay and leave through Exit.
+
+The player should understand where to go, what resources are needed and why the exit becomes available. The player is not being tested on their ability to wait for an animation.
+
+### Agree on the gameplay contract
+
+For this prototype, restoring the relay takes 1.2 seconds of uninterrupted interaction. That is an example starting value for tuning, not a recommended duration for every game. The interaction may be cancelled before completion by releasing the input or leaving the interaction range. The player must not spend charge or unlock the exit on cancellation.
+
+| State | What the player can do |
+|---|---|
+| Ready | Request restoration with at least two charge and in range |
+| Restoring | Continue or cancel the interaction |
+| Restored | Use the exit, no further restoration requests |
+
+At completion, verify the request still qualifies. Spend two charge, set the relay to Restored and make the exit available as one committed gameplay result. Temporary presentation progress is not persisted as a completed result. If the result can't be committed, return to Ready with no spend and communicate the reason. For the single-player prototype, no other interaction spends charge during restoration.
+
+```mermaid
+flowchart TD
+    A["Ready"] -->|Valid request| B["Restoring"]
+    B -->|Cancel or fail| A
+    B -->|Commit| C["Restored"]
+```
+
+Rejected requests leave the current gameplay state unchanged. Repeated requests during restoration must not restart the interaction or spend resources. A second request after completion must not restore it again. Stop and restart the prototype from the initial state for another attempt.
+
+### Give each discipline a useful problem
+
+Each row is a responsibility in this example, not a mandatory studio job title. A small team may have one person filling more than one role.
+
+| Owner | Deliverable |
+|---|---|
+| Design | Intended decision, charge rules, interruption and completion conditions |
+| Engineering | Reliable state transitions and result events |
+| Level design | Readable Workshop, Relay and Exit routes |
+| Animation and art | Interaction progress and a readable restored device |
+| Audio | Distinct accepted, cancelled and completed cues |
+| UX and accessibility | Costs, availability, alternate feedback and supported inputs |
+| Narrative | Objective wording that follows the actual restored state |
+| QA | Reproducible tests for valid and invalid attempts |
+| Production | Integration plan, dependencies and scope decisions |
+
+Design can make a temporary animation or cue to test the behavior. That does not require design to own final animation, sound mixing or the runtime implementation. Discuss how much precision each team needs and share a test map before implementing the final assets.
+
+### Run three integration reviews
+
+**Review 1: the rules.** Use a rough relay model and temporary feedback. Approach with one charge, reject the request and recharge at Workshop. Start restoration with two charge, cancel, then retry and finish. Confirm the gate and charge agree with the committed result. Check repeated requests both during and after restoration.
+
+**Review 2: the communication.** Replace placeholder cues with representative ones. Without telling a new player the solution, see whether they understand that the Workshop supplies charge, that a restoration is in progress and that the gate is open after completion. Test with sound unavailable and with supported input settings. If the player completes the interaction but cannot explain the gate state, treat that as a separate design question.
+
+**Review 3: the handoff.** Ask another content author to place the relay and its exit connection in a second small layout, using the agreed setup guide. Make sure the original and new relay instances do not share restoration state by accident. Save and reload only settled states in this prototype. Testing saving during an active interaction is outside the current scope and would need an explicit rule before shipping a game that supports it.
+
+Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the relay acceptance matrix]] for a repeatable functional test and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the handoff test]] before treating this as reusable content.
+
+### Change one condition after integration
+
+Suppose the team wants to allow the player to let go of a button once restoration begins. This is a new interaction rule, not just an animation fix. Discuss whether the action should still cancel on leaving range, how a player stops an accidental activation, what supported hold and toggle modes mean, and how progress is presented.
+
+Record the changed contract, affected partners, tests and evidence. Do not change the original paper exercise to hide the distinction. Compare the prototype versions before asking for production assets. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the rule change example]].
+
+### Deliver the work
+
+- A one-page feature contract, including excluded scope.
+- A playable fixture or hand-executed state model for every functional case.
+- One annotated player observation and a proposed follow-up test.
+- A short list of ownership decisions and dependent work.
+- A handoff record explaining how a second author can use the feature.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]], [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype test card]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] instead of recreating those documents.

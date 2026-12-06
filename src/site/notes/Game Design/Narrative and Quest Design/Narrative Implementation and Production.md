@@ -60,6 +60,23 @@ Inkle's *Writing with Ink* and *Running Your Ink* demonstrate the distinction be
 
 When localization is involved, give translators the speaker, listener, action context and intended meaning of ambiguous lines. Avoid assembling sentences from tiny fragments when language structure might require a different order. Work with localization and audio before committing a large recording batch. Use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|tool workflow testing]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|production dependencies]] to manage the handoff.
 
+## Give narrative authors a stable condition
+
+Suppose a character in the camp says, "The crossing is open," as soon as a player begins restoration. The line was authored correctly for the success moment, but the triggering condition was wrong.
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], allow narrative to read whether the relay is restored. The owner of the quest or dialogue system can use the approved condition and choose whether to deliver a one-time reaction, a persistent conversation option or special wording after reload. Those are narrative decisions within the agreed gameplay rule.
+
+| Authoring case | Required behavior |
+|---|---|
+| Attempt cancelled | No success line |
+| Restore committed | Success reaction becomes eligible |
+| Return after restoration | Dialogue recognizes the current world state |
+| Reload restored save | Current dialogue conditions work without replaying rewards |
+
+Narrative authors should not need to know which internal animation notification started the interaction. A stable condition also makes localization and alternate delivery easier to test. Design specifies what happened and the meaning of the event. Narrative and audio own the authored response, and engineering owns the contract that exposes the relevant state.
+
+See [[Game Design/Narrative and Quest Design/Quest States and Dependencies#Keep objective progress tied to the world result\|objective progression]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the authoring handoff]].
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

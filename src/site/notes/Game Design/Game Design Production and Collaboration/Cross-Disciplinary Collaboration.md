@@ -58,3 +58,22 @@ Write the milestones in terms of player-facing meaning. Animation and engineerin
 Use a shared test map where the player can approach, activate, leave halfway through and return. If one department needs to change the timing, identify the other dependent events rather than approving an isolated asset change.
 
 Don't make the designer responsible for each department's implementation. Give each owner a clear question and enough context to solve it. Verify the integrated result together. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+
+## Review a feature where every part works alone
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], imagine a first integrated build where the relay light switches green when the interaction starts. The animation ends at 1.2 seconds, the gate opens when the sound finishes, and the UI charge counter changes only after the player takes a step. All of those parts may have passed their isolated checks, but the feature tells four different stories about the same result.
+
+Before adjusting individual assets, agree on the player-facing moments:
+
+| Event | Required meaning |
+|---|---|
+| Accepted | The player has begun an eligible attempt, not completed it |
+| Cancelled | The attempt ended without spending charge |
+| Committed | Charge was spent and the exit is now available |
+| Rejected | Nothing was spent, with a reason the player can act on |
+
+Engineering owns the reliable transition and event contract. Design owns what those events mean for gameplay. Audio, animation and UX decide how to convey them within their own disciplines. Art and level design check that the world presentation supports the same state. QA verifies the transition and its effects, while playtesting investigates what players understand.
+
+Bring a playable fixture to the review. Start with an invalid attempt, a cancelled attempt and a completed attempt. Check the feature as a whole before asking a partner to make something louder, faster or more dramatic. A better completion sound cannot fix a completion event that happens at the wrong moment.
+
+Read [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration#Separate the contact pose from the committed result\|the animation example]]. For another case where the implementation works but the player misreads the result, use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|the feedback example]].

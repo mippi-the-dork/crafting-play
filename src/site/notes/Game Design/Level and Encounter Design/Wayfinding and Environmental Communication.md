@@ -50,6 +50,16 @@ Use a map, objective marker or hint system when it serves the game. There's no s
 
 Build a junction with three exits. Choose a destination and give a player only the information they'd normally have. Watch where they stop, turn the camera or change direction. Ask what they thought was reachable after they play. Change one cue or sightline, then test with somebody who hasn't seen the first version.
 
+## Show the cost before the player commits
+
+In the original Signal Crossing paper exercise, a player can see all the connections in the diagram. That isn't what the player sees in a level. In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], they start with one charge and need two to restore the relay. If the Workshop is hidden behind an unmarked door, the shortest valid route may be obvious to the designer and invisible to the player.
+
+Make a rough blockout with a readable Fork, the Workshop branch and a visible goal. Show the recharge affordance before the player has to guess whether it exists. The relay itself can explain the missing resource without telling the player which exact route to take.
+
+Test two versions with the same topology and resource rules. One may make the Workshop visible from the junction, while another uses a sign and an environmental cue. Observe the initial route, whether the player recognized recharge as an option and how they recover from a rejected request.
+
+Level design owns spatial communication. Art helps establish a consistent visual language, UX defines the information the player needs at each moment, and systems design preserves the cost and rule. Don't lower the restore cost just because the first blockout hid the solution. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|the feedback states]] and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Variant: give the shortcut a resource cost\|the separate shortcut variant]].
+
 ## Further reading
 
 - Kevin Lynch, *The Image of the City* (1960).

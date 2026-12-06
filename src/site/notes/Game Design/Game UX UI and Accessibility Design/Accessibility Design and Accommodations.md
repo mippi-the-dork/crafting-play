@@ -57,6 +57,23 @@ Microsoft's *Gaming and Disability Player Experience Guide* organizes barriers a
 
 See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility Testing]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
+## Keep the gameplay meaning available without sound
+
+In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], imagine a relay confirmation sound that is clear when played alone. During play, ambient machinery can compete with it. A player who cannot hear the audio still needs to know whether restoration finished and whether the gate is available.
+
+Begin with required information rather than a list of accessibility features.
+
+| Required information | Example alternatives to compare |
+|---|---|
+| Attempt accepted | Readable progress indicator and distinct device motion |
+| Insufficient charge | Text or symbol with a clear recovery action |
+| Completion | Persistent restored appearance and objective state |
+| Cancellation | Progress ends without implying success |
+
+Check the cues in the supported settings and representative layouts. Avoid depending exclusively on color or on an animation that the camera can hide. Coordinate with audio and art on cue priority and with UX on readable labels and alternate inputs. Accessibility specialists help evaluate barriers and alternatives. Design owns the decision to preserve the gameplay meaning, not unilateral approval of all accessibility requirements.
+
+If the hold is not intended to be a skill challenge, compare a supported toggle mode with the same commitment duration and explicit cancellation. Agree on the rule first, then test both input modes. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the interaction change]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing#Test the same interaction with different access needs\|the test example]].
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines* and *Gaming and Disability Player Experience Guide*.

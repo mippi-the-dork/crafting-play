@@ -61,3 +61,19 @@ These tests answer different questions. A direct rule test is fast and precise, 
 Start by testing the smallest layer that owns the rule, then add scene coverage for the supported gameplay routes. Epic Games' *Automation Test Framework* documentation distinguishes several kinds of automated tests in Unreal Engine. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debug traces]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to connect the tests to a feature contract.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Preserve a small set of integration fixtures
+
+The relay from [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]] needs more than a successful example in one test map. Keep a few known layouts and initial states so later changes can be compared against the same requirements.
+
+| Fixture | Reason to keep it |
+|---|---|
+| Relay with one charge | Rejection provides a recoverable state |
+| Relay with two charge | Valid completion spends charge once |
+| Interruption path | Leaving range can cancel without a spend |
+| Two independent relay instances | Authoring does not share state by accident |
+| Broken exit reference | Invalid configuration can be identified |
+
+Store expected behavior and the relevant configuration version with the fixture. Prefer maintained test tools and let the implementation owner and QA agree on how to execute checks. A functional regression can establish whether state changed correctly, but it cannot measure whether players enjoy the feature.
+
+Content designers should be able to place a supported fixture or example without reconstructing the whole setup. Test this workflow along with the gameplay. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the content authoring check]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the acceptance matrix]].

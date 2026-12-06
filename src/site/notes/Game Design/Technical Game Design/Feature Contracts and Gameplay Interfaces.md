@@ -96,3 +96,19 @@ sequenceDiagram
 
 Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] when other systems must react to the confirmed transaction.
 
+## Agree on the committed result
+
+Use the relay from [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]] to separate a request from a gameplay result. A caller asking to restore the relay cannot assume a valid request has finished.
+
+| Contract element | In the playable variant |
+|---|---|
+| Request | Attempt to start restoration |
+| Accepted | Enter Restoring, no charge spent |
+| Rejected | No state change, report the relevant reason |
+| Cancelled | Return to Ready without spending charge |
+| Committed | Spend two charge and mark the relay restored |
+| Query | Read current charge, relay state and exit availability |
+
+The interface should allow a consumer to read current state even if it missed an earlier event. A relay that was already restored when the HUD was created should still display Restored. The one-time completion sound is different from the persistent restored state and should not replay merely because the HUD was rebuilt.
+
+Engineering chooses the interface and how it prevents a duplicate commit. The feature designer defines the behavior another system can rely on. A level author uses the approved contract instead of changing a private flag when an animation ends. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles#Keep a single source for the gameplay fact\|state ownership]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the acceptance cases]].
