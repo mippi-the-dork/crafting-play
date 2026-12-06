@@ -699,7 +699,7 @@ module.exports = function(eleventyConfig) {
   }
 
   function transformTables(parsed) {
-    for (const t of parsed.querySelectorAll(".cm-s-obsidian > table")) {
+    for (const t of parsed.querySelectorAll(".cm-s-obsidian > table, .cm-s-obsidian .callout-content > table")) {
       let inner = t.innerHTML;
       t.tagName = "div";
       t.classList.add("table-wrapper");

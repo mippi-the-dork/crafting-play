@@ -30,14 +30,23 @@ See [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary 
 
 Suppose you're building a survival adventure. The player and a companion explore a maintenance station, restore power and try to escape. Here's a possible journey map for the first prototype.
 
-| Moment | Player action and context | Intended experience | Design requirement | Risk to investigate |
-| --- | --- | --- | --- | --- |
-| Arrival | Enters with a companion and sees a powerless station. | Curiosity, mild unease. | Establish the destination and give the player a reason to explore. | Aimless wandering because the goal isn't clear. |
-| Investigation | Follows a damaged power cable into an unfamiliar room. | Dread building. | Indicate evidence of danger without revealing everything. | Player mistakes the warning for an irrelevant ambient sound. |
-| First threat | Hears the creature, decides whether to hide or run. | Fear and urgency. | Communicate useful choices and make responses reliable. | Frustration from an unreadable or unavoidable threat. |
-| Temporary safety | Restores power and reaches a secure room. | Relief, increased confidence. | Give the player a readable change of state and time to regroup. | Player still believes the creature can reach them. |
-| Separation | Realizes the companion isn't with them. | Concern and uncertainty. | Establish the relationship before separation and provide clues. | The player doesn't notice the absence or sees it as a bug. |
-| Reunion or escape | Chooses whether to search, then acts on the decision. | Attachment, regret or satisfaction depending on the outcome. | Make the consequences understandable and account for alternatives. | The choice feels forced or its result feels arbitrary. |
+| Moment | Player action and context | Intended experience |
+| --- | --- | --- |
+| Arrival | Enters with a companion and sees a powerless station. | Curiosity, mild unease. |
+| Investigation | Follows a damaged power cable into an unfamiliar room. | Dread building. |
+| First threat | Hears the creature, decides whether to hide or run. | Fear and urgency. |
+| Temporary safety | Restores power and reaches a secure room. | Relief, increased confidence. |
+| Separation | Realizes the companion isn't with them. | Concern and uncertainty. |
+| Reunion or escape | Chooses whether to search, then acts on the decision. | Attachment, regret or satisfaction depending on the outcome. |
+
+| Moment | Design requirement | Risk to investigate |
+| --- | --- | --- |
+| Arrival | Establish the destination and give the player a reason to explore. | Aimless wandering because the goal isn't clear. |
+| Investigation | Indicate evidence of danger without revealing everything. | Player mistakes the warning for an irrelevant ambient sound. |
+| First threat | Communicate useful choices and make responses reliable. | Frustration from an unreadable or unavoidable threat. |
+| Temporary safety | Give the player a readable change of state and time to regroup. | Player still believes the creature can reach them. |
+| Separation | Establish the relationship before separation and provide clues. | The player doesn't notice the absence or sees it as a bug. |
+| Reunion or escape | Make the consequences understandable and account for alternatives. | The choice feels forced or its result feels arbitrary. |
 
 This is a target map. It says what we want to happen, not what will happen. It gives level design, narrative, gameplay, audio and art requirements they can actually work with.
 

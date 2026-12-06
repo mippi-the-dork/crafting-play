@@ -6,7 +6,7 @@
 
 A puzzle asks the player to work out which circuits connect. The only way to distinguish the circuits is red versus green wiring. Color recognition has become a requirement even though the intended challenge is following the connections. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] provides broader methods for examining the barriers that can arise across the entire game.
 
-Change the presentation before changing the logic.
+==Change the presentation before changing the logic.==
 
 ## Identify every demand
 

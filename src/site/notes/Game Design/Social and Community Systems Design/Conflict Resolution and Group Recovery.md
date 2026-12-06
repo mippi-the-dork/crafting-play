@@ -19,10 +19,10 @@ A group vote can answer a legitimate design question. It can also let a majority
 ```mermaid
 flowchart TD
     A["Group problem"] --> B{"Safety concern?"}
-    B -->|Yes| C["Protect affected players"]
-    B -->|No| D["Offer coordination options"]
-    D --> E["Resume or leave safely"]
-    C --> F["Route for appropriate review"]
+    B -->|Yes| C["Protect<br/>affected players"]
+    B -->|No| D["Offer coordination<br/>options"]
+    D --> E["Resume or<br/>leave safely"]
+    C --> F["Route for<br/>appropriate review"]
 ```
 
 Never require a player to negotiate with someone who is harassing them. Give immediate protective tools independently of whether a formal review has finished.

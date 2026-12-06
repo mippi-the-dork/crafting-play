@@ -92,6 +92,9 @@ The observed rates do not certify actual completion rates while the missing-link
 
 Create a raw-events tab with the four fields from the table. Keep the original data. On a second tab, remove duplicate event IDs only after checking that records with the same ID have identical meaning. Join finish records to start records using account and attempt ID. Flag unmatched finishes rather than deleting them.
 
-Create an eligible-account tab containing A through E and mark whether each has a recorded start and linked finish. Count the marked rows and divide by the relevant denominator. A missing or zero denominator needs its own result, not a false 0%.
+Create an eligible-account tab containing A through E and mark whether each has a recorded start and linked finish. Count the marked rows and divide by the relevant denominator.
+
+> [!WARNING] Missing data is not zero
+> A missing or zero denominator needs its own result, not a false 0%.
 
 Try changing event 7 into a matching finish after adding a start for D. The observed linked finish count becomes three, and there are four starters. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|the cohort chapter]] to compare populations and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] to verify the event contract before deployment.

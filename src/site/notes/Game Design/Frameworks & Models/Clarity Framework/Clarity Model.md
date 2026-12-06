@@ -671,12 +671,19 @@ Transparency alone doesn't make a system ethical. A clear but coercive consequen
 
 ### 9.7 Synthesis Matrix: Cross-Framework Mapping Across Clarity Pillars
 
-| Pillar | AGE | 6-11 | Tetrad | MDA / RMDA | PENS | Octalysis |
-|---|---|---|---|---|---|---|
-| Visual and spatial | Activity and goal | Exploration/Curiosity | Presentation and technology | Mechanics, dynamics and experience | Autonomy | Curiosity (CD7) |
-| Mechanical and systemic | Rules and gameplay | Survival, Competition | Mechanics | Mechanics and dynamics | Competence | Accomplishment (CD2) |
-| Affordance and intent | Available action and rules | Exploration/Curiosity | Mechanics, story and technology | Mechanics | Autonomy | Empowerment of Creativity and Feedback (CD3) |
-| Audiovisual and tactile | Action and experience | Multiple possible emotions | Presentation and technology | Dynamics and experience | Competence | Accomplishment (CD2) |
+| Pillar | AGE | 6-11 | Tetrad |
+| --- | --- | --- | --- |
+| Visual and spatial | Activity and goal | Exploration/Curiosity | Presentation and technology |
+| Mechanical and systemic | Rules and gameplay | Survival, Competition | Mechanics |
+| Affordance and intent | Available action and rules | Exploration/Curiosity | Mechanics, story and technology |
+| Audiovisual and tactile | Action and experience | Multiple possible emotions | Presentation and technology |
+
+| Pillar | MDA / RMDA | PENS | Octalysis |
+| --- | --- | --- | --- |
+| Visual and spatial | Mechanics, dynamics and experience | Autonomy | Curiosity (CD7) |
+| Mechanical and systemic | Mechanics and dynamics | Competence | Accomplishment (CD2) |
+| Affordance and intent | Mechanics | Autonomy | Empowerment of Creativity and Feedback (CD3) |
+| Audiovisual and tactile | Dynamics and experience | Competence | Accomplishment (CD2) |
 
 ## Floodline Rescue: turn a local fix into a shared pattern
 

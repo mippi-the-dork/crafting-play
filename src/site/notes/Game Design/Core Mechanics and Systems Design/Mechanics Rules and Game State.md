@@ -61,10 +61,10 @@ A generic action-resolution pattern. Distinguish a rejected request from a commi
 ```mermaid
 flowchart TD
     A["Receive action request"] --> B{"Conditions met?"}
-    B -->|"No"| C["Reject and communicate reason"]
+    B -->|"No"| C["Reject and<br/>explain"]
     B -->|"Yes"| D["Resolve effect"]
     D --> E["Commit state change"]
-    E --> F["Communicate result"]
+    E --> F["Communicate<br/>result"]
 ```
 
 ## Constraints, continuous values and invariants

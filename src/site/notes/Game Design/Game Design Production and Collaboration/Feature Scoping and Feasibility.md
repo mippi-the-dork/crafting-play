@@ -55,12 +55,34 @@ Suppose the team wants ten destructible doors. A fictional estimate allocates si
 
 If the team hand-crafts a special destruction behavior for every door at four person-days each, the total reaches 40. Under these assumptions, the shared approach saves 14 person-days at ten doors. At three doors, both approaches cost 12. Beyond three, the shared approach is cheaper in this simplified model.
 
+Let $n$ be the number of doors built and $C$ the estimated cost in person-days.
+
+$$
+\begin{aligned}
+C_{\mathrm{shared}}(n)&=6+2n\\
+C_{\mathrm{bespoke}}(n)&=4n
+\end{aligned}
+$$
+
+Set the two expressions equal to find the break-even count, $n=3$.
+
 | Doors | Shared system | Bespoke work |
 |---:|---:|---:|
 | 1 | 8 | 4 |
 | 3 | 12 | 12 |
 | 5 | 16 | 20 |
 | 10 | 26 | 40 |
+
+```mermaid
+xychart-beta
+    title "Estimated production cost"
+    x-axis "Doors" [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    y-axis "Person-days" 0 --> 40
+    bar [6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26]
+    line [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40]
+```
+
+The bars show the shared system estimate, including the initial six person-days. The line shows bespoke work. Both meet at three doors. At zero doors, the shared estimate assumes the system has already been built.
 
 This isn't a rule that every mechanic needs a general system. The estimate excludes unknown integration and maintenance costs, and a shared system needs to support the actual differences between doors. A rare cinematic door may reasonably remain bespoke.
 

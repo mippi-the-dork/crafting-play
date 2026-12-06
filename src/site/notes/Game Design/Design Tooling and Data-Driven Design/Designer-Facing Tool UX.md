@@ -28,12 +28,12 @@ Imagine selecting five spawn points. Three use a default enemy definition, two u
 
 ```mermaid
 flowchart TD
-    A["Select several objects"] --> B["Show shared and mixed values"]
-    B --> C["Choose field and edit scope"]
+    A["Select several objects"] --> B["Show shared<br/>and mixed values"]
+    B --> C["Choose field<br/>and edit scope"]
     C --> D["Preview affected objects"]
     D --> E{"Apply?"}
-    E -->|"Yes"| F["Commit and permit undo"]
-    E -->|"Cancel"| G["Leave data unchanged"]
+    E -->|"Yes"| F["Commit and<br/>permit undo"]
+    E -->|"Cancel"| G["Leave data<br/>unchanged"]
 ```
 
 Keep the selection stable across the operation if possible. Show which fields were modified and don't quietly reset unrelated overrides. A preview that displays new values but doesn't explain their scope can be worse than no preview at all.

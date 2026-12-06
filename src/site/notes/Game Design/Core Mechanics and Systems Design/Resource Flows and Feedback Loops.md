@@ -98,7 +98,7 @@ xychart-beta
     line [4, 9, 6, 3, 8, 5]
 ```
 
-The sum of grants is 10, the sum of costs is 9 and the net change is 1. A resource balance is a stock, not a rate. If the third repair occurred before the second delivery, it would still be legal at a balance of 3, leaving zero. A fourth repair would be rejected until the next grant. Check sequence eligibility as well as aggregate totals. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Economy Design Practice Exercise]] for spreadsheet-based experiments. Ernest Adams and Joris Dormans' GDC presentation *Introducing Machinations: A New Way to Design Game Mechanics* covers visual models and simulation of game mechanics.
+The sum of grants is 10, the sum of costs is 9 and the net change is 1. ==A resource balance is a stock, not a rate.== If the third repair occurred before the second delivery, it would still be legal at a balance of 3, leaving zero. A fourth repair would be rejected until the next grant. Check sequence eligibility as well as aggregate totals. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Economy Design Practice Exercise]] for spreadsheet-based experiments. Ernest Adams and Joris Dormans' GDC presentation *Introducing Machinations: A New Way to Design Game Mechanics* covers visual models and simulation of game mechanics.
 
 ## Further reading
 

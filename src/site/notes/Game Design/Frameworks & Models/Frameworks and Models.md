@@ -156,10 +156,10 @@ Start with SSM if a player misunderstands the bridge. Observe their prediction b
 
 ```mermaid
 flowchart TD
-    A{"Understand the choice?"} -->|No| B["SSM or Clarity"]
-    A -->|Yes| C{"Behavior as intended?"}
+    A{"Understand<br/>the choice?"} -->|No| B["SSM or Clarity"]
+    A -->|Yes| C{"Behavior<br/>as intended?"}
     C -->|No| D["AGE or MDA"]
-    C -->|Yes| E["PENS or emotional lenses"]
+    C -->|Yes| E["PENS or<br/>emotional lenses"]
 ```
 
 This isn't a required order. If the survivor cannot enter the lift because of a collision problem, fix that with the appropriate developer before trying to measure player motivation.

@@ -59,11 +59,11 @@ A reservation blocks someone else from using part of the pool, so define what ha
 ```mermaid
 flowchart TD
     A["Request resource"] --> B{"Available?"}
-    B -->|No| C["Reject and explain"]
+    B -->|No| C["Reject<br/>and explain"]
     B -->|Yes| D["Reserve"]
     D --> E{"Action commits?"}
-    E -->|Yes| F["Consume reservation"]
-    E -->|No| G["Release reservation"]
+    E -->|Yes| F["Consume<br/>reservation"]
+    E -->|No| G["Release<br/>reservation"]
 ```
 
 ## Don't confuse shared contribution with shared ownership

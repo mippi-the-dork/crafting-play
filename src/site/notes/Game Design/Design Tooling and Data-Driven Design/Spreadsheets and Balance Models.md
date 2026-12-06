@@ -61,14 +61,14 @@ The ceiling operation rounds up to the next integer. A target with 25 health nee
 
 ```mermaid
 xychart-beta
-    title "Time to defeat"
-    x-axis "Target health" [12,20,25,41,60]
+    title "Time to defeat by test case"
+    x-axis ["12", "20", "25", "41", "60"]
     y-axis "Seconds" 0 --> 1.5
-    line [0.25,0.5,0.75,1,1.25]
+    bar [0.25,0.5,0.75,1,1.25]
     line [0.4,0.4,0.8,1.2,1.2]
 ```
 
-The first line is A and the second is B. These are sampled points, not a continuous interpolation of the actual stepwise rule.
+Bars are A and the line is B. The health values are discrete test cases, not evenly spaced positions on a numeric axis. Compare the two marks at each case. The line does not represent intermediate values of the actual stepwise rule.
 
 Create a health column and calculate hits using a ceiling function supported by your spreadsheet, then multiply by interval. Test health at and immediately above each damage multiple. See [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|piecewise rules]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]].
 

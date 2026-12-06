@@ -58,7 +58,17 @@ A fictional 480-meter survey route uses four 120-meter segments. The design call
 | 360-480 m | Anticipate arrival | 30 s | 15 s |
 | Total | | 120 s | 60 s |
 
-The estimate assumes a constant speed with no stops. If uninterrupted recovery needs twenty seconds in this design, the quiet stretch passes at 4 m/s but fails at 8 m/s. At the faster speed, a flat path would need at least 160 meters to provide twenty seconds of travel. Simply extending the path may damage the experience for slower players.
+The estimate assumes a constant speed with no stops.
+
+For segment length $d$ in meters, speed $v$ in meters per second and time $t$ in seconds:
+
+$$
+t=\frac{d}{v}
+$$
+
+To give the faster player twenty seconds, use $d=vt=8\times20=160$ m under the same assumptions.
+
+If uninterrupted recovery needs twenty seconds in this design, the quiet stretch passes at 4 m/s but fails at 8 m/s. Simply extending the path to 160 meters may damage the experience for slower players.
 
 Other options include changing where the next demanding event begins, permitting an optional rest or making the faster route a deliberate tradeoff. Test that decision against the intended player fantasy and the actual activity during the recovery segment.
 

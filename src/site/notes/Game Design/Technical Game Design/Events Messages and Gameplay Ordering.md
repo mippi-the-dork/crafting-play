@@ -59,15 +59,11 @@ For the study path, see [[Game Design/Technical Game Design/Technical Game Desig
 The attack request and the confirmed result are separate messages. The health owner commits the change before presentation reacts.
 
 ```mermaid
-sequenceDiagram
-    participant A as Attacker
-    participant R as Resolver
-    participant H as Health owner
-    participant F as Feedback
-    A->>R: Attack request
-    R->>R: Validate and calculate result
-    R->>H: Commit damage and death state
-    H-->>R: Confirmed result
-    R-->>F: Announce committed result
+flowchart TD
+    A["Attacker sends request"] --> R["Resolver validates<br/>and calculates"]
+    R --> H["Health owner commits<br/>damage and death state"]
+    H --> C["Health owner confirms<br/>result to resolver"]
+    C --> F["Resolver announces<br/>committed result"]
+    F --> P["Feedback reacts"]
 ```
 

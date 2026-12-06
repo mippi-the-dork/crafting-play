@@ -20,17 +20,33 @@
             }
         });
 
-        lucide.createIcons();
+        if (window.lucide) window.lucide.createIcons();
 
-        // Collapse callouts
-        Array.from(document.querySelectorAll(".callout.is-collapsible")).forEach((elem) => {
-            elem.querySelector('.callout-title').addEventListener("click", (event) => {
-                if (elem.classList.contains("is-collapsed")) {
-                    elem.classList.remove("is-collapsed");
-                } else {
-                    elem.classList.add("is-collapsed");
+        // Keep the existing callout appearance while exposing its controls
+        // to keyboard and assistive technology.
+        document.querySelectorAll(".callout.is-collapsible").forEach((elem, index) => {
+            const title = elem.querySelector('.callout-title');
+            const content = elem.querySelector('.callout-content');
+            if (!title || !content) return;
+            if (!content.id) content.id = 'cp-callout-content-' + index;
+            title.setAttribute('role', 'button');
+            title.tabIndex = 0;
+            title.setAttribute('aria-controls', content.id);
+            function sync() {
+                title.setAttribute('aria-expanded', String(!elem.classList.contains('is-collapsed')));
+            }
+            function toggle() {
+                elem.classList.toggle('is-collapsed');
+                sync();
+            }
+            title.addEventListener('click', toggle);
+            title.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    toggle();
                 }
             });
+            sync();
         });
     });
 </script>

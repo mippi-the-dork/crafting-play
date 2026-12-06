@@ -352,11 +352,17 @@ For the same encounter, a player interested in exploration may react differently
 
 ### 8.6 Synthesis Matrix: Cross-Framework Mapping Across A.G.E.
 
-| A.G.E. layer | MDA / RMDA | 6-11 | Tetrad | Clarity | PENS |
-|---|---|---|---|---|---|
-| Actions | Mechanics | Available actions that may support engagement | Mechanics, technology | Control and confirmation | Competence hypothesis |
-| Rules and gameplay | Mechanics, dynamics | Context for instincts and emotion | Mechanics, story, presentation | Goals, rules and threats | Autonomy, competence, relatedness hypotheses |
-| Goals and experience | Aesthetics | Emotional experience | All four aspects | Meaningful interpretation | Reported need satisfaction |
+| A.G.E. layer | MDA / RMDA | 6-11 |
+| --- | --- | --- |
+| Actions | Mechanics | Available actions that may support engagement |
+| Rules and gameplay | Mechanics, dynamics | Context for instincts and emotion |
+| Goals and experience | Aesthetics | Emotional experience |
+
+| A.G.E. layer | Tetrad | Clarity | PENS |
+| --- | --- | --- | --- |
+| Actions | Mechanics, technology | Control and confirmation | Competence hypothesis |
+| Rules and gameplay | Mechanics, story, presentation | Goals, rules and threats | Autonomy, competence, relatedness hypotheses |
+| Goals and experience | All four aspects | Meaningful interpretation | Reported need satisfaction |
 
 ## Floodline Rescue: build from actions to an activity
 

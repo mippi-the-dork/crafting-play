@@ -316,11 +316,26 @@ Map the interactions, then propose a rule you can test. Do not confuse a solutio
 
 #### Phase 3 Audit Table (Case Study Example: FPS / RTS / Automation Hybrid)
 
-|**Systemic Collision Point**|**Conflicting Genre Rules**|**Conflict Type**|**Impact on Player Experience**|**Proposed Systemic Rule**|
-|---|---|---|---|---|
-|**Direct Combat vs. Map Command**|Direct combat uses a local aiming view, while the RTS example uses an overhead map.|Perspective / Camera|Player feels blind to overall battle while driving, or blind to incoming threats while commanding.|**Possession Camera:** Try a zoom transition into map view or double-click a unit to return to a cockpit.|
-|**Player State During Map View**|RTS mode uses the inputs that previously controlled the tank.|Avatar Vulnerability|Player's tank gets destroyed while they are busy giving orders to squad B on the map view.|**Local AI Guard Duty:** Test a defensive autopilot while the player commands units.|
-|**Manual Combat vs. Factory Logistics**|Combat consumes ammo, while the factory requires belts to deliver ore.|Loop / Resource|Player runs out of ammo mid-fight because supply belts weren't manually hooked up to ammo depots.|**Standardized Supply Drops:** Route factory belts to depots and test tanks reloading when they drive nearby.|
+**Direct Combat vs. Map Command**
+
+- **Conflicting Genre Rules:** Direct combat uses a local aiming view, while the RTS example uses an overhead map.
+- **Conflict Type:** Perspective / Camera
+- **Impact on Player Experience:** Player feels blind to overall battle while driving, or blind to incoming threats while commanding.
+- **Proposed Systemic Rule:** **Possession Camera:** Try a zoom transition into map view or double-click a unit to return to a cockpit.
+
+**Player State During Map View**
+
+- **Conflicting Genre Rules:** RTS mode uses the inputs that previously controlled the tank.
+- **Conflict Type:** Avatar Vulnerability
+- **Impact on Player Experience:** Player's tank gets destroyed while they are busy giving orders to squad B on the map view.
+- **Proposed Systemic Rule:** **Local AI Guard Duty:** Test a defensive autopilot while the player commands units.
+
+**Manual Combat vs. Factory Logistics**
+
+- **Conflicting Genre Rules:** Combat consumes ammo, while the factory requires belts to deliver ore.
+- **Conflict Type:** Loop / Resource
+- **Impact on Player Experience:** Player runs out of ammo mid-fight because supply belts weren't manually hooked up to ammo depots.
+- **Proposed Systemic Rule:** **Standardized Supply Drops:** Route factory belts to depots and test tanks reloading when they drive nearby.
 
 #### Red Flag Diagnostic 3.1: The Unresolved Mechanical Contradiction
 

@@ -122,11 +122,26 @@ Before adding systems, check the primary action in context. A feedback problem i
 
 #### Phase 1 Audit Table (Playable Build Evaluation)
 
-|**Core Action Audited**|**Input Responsiveness**|**Feedback / "Juice" Level**|**Playtester Symptom / Feedback**|**Identified Chain Failure**|
-|---|---|---|---|---|
-|**Direct Combat / Firing**|Instant|Low (Quiet sound, no hit marker, no enemy flinch)|_"I can't tell if my shots are actually connecting."_|**Link 3 Failure (Feedback)**|
-|**Vehicle Piloting / Steering**|Sluggish (0.3s input lag before turn starts)|Low (No engine rumble, no camera lean on turns)|_"Driving feels slippery and hard to control."_|**Link 1 Failure (Input Delay)**|
-|**Issuing Squad Orders**|High Friction (Requires opening a menu & 3 clicks)|Medium (Unit moves, but no audio confirmation)|_"I stopped giving orders because it took too long during fights."_|**Link 1 & 4 Failure (Input Friction)**|
+**Direct Combat / Firing**
+
+- **Input Responsiveness:** Instant
+- **Feedback / "Juice" Level:** Low (Quiet sound, no hit marker, no enemy flinch)
+- **Playtester Symptom / Feedback:** _"I can't tell if my shots are actually connecting."_
+- **Identified Chain Failure:** **Link 3 Failure (Feedback)**
+
+**Vehicle Piloting / Steering**
+
+- **Input Responsiveness:** Sluggish (0.3s input lag before turn starts)
+- **Feedback / "Juice" Level:** Low (No engine rumble, no camera lean on turns)
+- **Playtester Symptom / Feedback:** _"Driving feels slippery and hard to control."_
+- **Identified Chain Failure:** **Link 1 Failure (Input Delay)**
+
+**Issuing Squad Orders**
+
+- **Input Responsiveness:** High Friction (Requires opening a menu & 3 clicks)
+- **Feedback / "Juice" Level:** Medium (Unit moves, but no audio confirmation)
+- **Playtester Symptom / Feedback:** _"I stopped giving orders because it took too long during fights."_
+- **Identified Chain Failure:** **Link 1 & 4 Failure (Input Friction)**
 
 #### Red Flag Diagnostic 1.1: The Flat Core Loop
 

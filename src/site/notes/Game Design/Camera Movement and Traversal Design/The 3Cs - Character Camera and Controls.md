@@ -48,11 +48,11 @@ The interaction loop keeps all three Cs connected. The camera is one source of f
 
 ```mermaid
 flowchart TD
-    P["Player intention"] --> I["Controls: interpret input"]
-    I --> C["Character: resolve action"]
-    C --> W["World and character state"]
-    W --> V["Camera: frame the action"]
-    V -.->|"If camera-relative"| I
+    P["Player intention"] --> I["Controls:<br/>interpret input"]
+    I --> C["Character:<br/>resolve action"]
+    C --> W["World and<br/>character state"]
+    W --> V["Camera:<br/>frame the action"]
+    V -.->|"Camera-relative"| I
     W --> F["Other feedback"]
     V --> J["Player interpretation"]
     F --> J

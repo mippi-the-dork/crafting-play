@@ -36,11 +36,11 @@ Imagine a director with a pressure estimate from 0 to 100. It can introduce an e
 
 ```mermaid
 flowchart TD
-    A["Evaluate pressure and context"] --> B{"Recovery required?"}
+    A["Evaluate pressure<br/>and context"] --> B{"Recovery required?"}
     B -->|Yes| C["No new encounters"]
-    C --> D["Wait for recovery conditions"]
+    C --> D["Wait for<br/>recovery conditions"]
     D --> A
-    B -->|No| E{"Pressure below 60 and legal?"}
+    B -->|No| E{"Pressure below 60<br/>and legal?"}
     E -->|Yes| F["Select encounter"]
     E -->|No| A
     F --> A

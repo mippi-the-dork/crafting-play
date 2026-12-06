@@ -57,9 +57,21 @@
 
     probe.remove();
 
+    // Render charts at a useful reading size instead of shrinking the default
+    // 700px canvas to the width of a phone. Keep a small minimum for axis labels.
+    const article = document.querySelector('main.content');
+    const chartWidth = Math.max(310, Math.min(560, article?.clientWidth || 560));
+
     mermaid.initialize({
         startOnLoad: false,
         theme: 'base',
+        xyChart: {
+            width: chartWidth,
+            height: 370,
+            titleFontSize: 16,
+            xAxis: {labelFontSize: 13, titleFontSize: 14},
+            yAxis: {labelFontSize: 13, titleFontSize: 14}
+        },
         themeVariables: {
             darkMode: dark,
             fontFamily: getComputedStyle(document.body).fontFamily,
@@ -105,9 +117,17 @@
     });
 
     await mermaid.run({ querySelector: 'pre.mermaid' });
+    // Preserve readable labels at narrow widths. Wide diagrams can scroll
+    // locally instead of shrinking the text until it becomes illegible.
+    document.querySelectorAll('pre.mermaid > svg').forEach(svg => {
+        const width = svg.viewBox.baseVal.width;
+        if (width > 0) svg.style.minWidth = Math.ceil(width * 0.86) + 'px';
+    });
+    window.dispatchEvent(new Event('cp-diagrams-rendered'));
 </script>
 
 {%include "components/calloutScript.njk"%}
+{%include "components/readingLayout.njk"%}
 
 <script defer src="https://fastly.jsdelivr.net/npm/@alpinejs/persist@3.11.1/dist/cdn.min.js"></script>
 <script defer src="https://fastly.jsdelivr.net/npm/alpinejs@3.11.1/dist/cdn.min.js"></script>

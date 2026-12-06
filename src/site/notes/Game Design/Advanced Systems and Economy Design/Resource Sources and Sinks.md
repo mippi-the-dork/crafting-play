@@ -24,9 +24,9 @@ A resource balance changes when the game grants or spends it. Transfers between 
 
 ```mermaid
 flowchart TD
-    S["Source: mission reward"] --> B["Player balance"]
-    B --> K["Sink: consumed repair cost"]
-    B --> O["Transfer to another player"]
+    S["Source:<br/>mission reward"] --> B["Player balance"]
+    B --> K["Sink: consumed<br/>repair cost"]
+    B --> O["Transfer to<br/>another player"]
     O --> P["Other player balance"]
 ```
 

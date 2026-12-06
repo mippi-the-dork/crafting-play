@@ -92,7 +92,19 @@ $$
 \sqrt{\frac{ab}{(a+b)^2(a+b+1)}}
 $$
 
-The last two estimates have the same mean but different uncertainty. The standard deviation describes spread, not a prediction interval or a guarantee of accuracy. If the opponent or the player's ability changes, the constant-probability assumption no longer describes the situation. A real matchmaking model must account for that possibility.
+The last two estimates have the same mean but different uncertainty.
+
+```mermaid
+xychart-beta
+    title "Uncertainty in win probability"
+    x-axis "Matches observed" [0, 4, 58]
+    y-axis "SD (percentage points)" 0 --> 40
+    bar [28.9, 17.8, 6.0]
+```
+
+Each bar shows the posterior standard deviation for the corresponding observation set, not an estimate of overall player skill.
+
+The standard deviation describes spread, not a prediction interval or a guarantee of accuracy. If the opponent or the player's ability changes, the constant-probability assumption no longer describes the situation. A real matchmaking model must account for that possibility.
 
 This is an illustration of uncertainty about a binary outcome probability, not a model of general player skill or the TrueSkill algorithm.
 

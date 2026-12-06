@@ -70,13 +70,9 @@ The methods express alternatives the designer wants the agent to consider. They 
 
 ```mermaid
 flowchart TD
-    A["Restore access task"] --> B{"Suitable method?"}
-    B -->|Key| C["Collect key and unlock"]
-    B -->|Passage| D["Approach and traverse"]
-    B -->|Assistance| E["Request and verify help"]
-    C --> F["Check actual outcome"]
-    D --> F
-    E --> F
+    A["Restore access"] --> B{"Suitable method?"}
+    B --> C["Choose one:<br/>Get key and unlock<br/>Traverse passage<br/>Request and verify help"]
+    C --> F["Check outcome"]
 ```
 
 This is a simplified method overview, not a full HTN search graph. Troy Humphreys' *Exploring HTN Planners through Example* in *Game AI Pro* works through task decomposition and planning concepts.

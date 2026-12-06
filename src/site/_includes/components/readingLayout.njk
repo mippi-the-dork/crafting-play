@@ -1,0 +1,39 @@
+<script>
+    // Only scroll areas with hidden content enter the keyboard tab order.
+    document.addEventListener('DOMContentLoaded', () => {
+        const article = document.querySelector('main.content');
+        if (!article) return;
+        const selector = '.table-wrapper, pre.mermaid, mjx-container[display="true"]';
+        const areas = Array.from(article.querySelectorAll(selector));
+        const initial = new Map(areas.map(area => [area, {
+            tabindex: area.getAttribute('tabindex'),
+            role: area.getAttribute('role'),
+            label: area.getAttribute('aria-label')
+        }]));
+        function restore(area, attribute, value) {
+            if (value === null) area.removeAttribute(attribute);
+            else area.setAttribute(attribute, value);
+        }
+        function update(area) {
+            if (area.scrollWidth > area.clientWidth + 2) {
+                area.tabIndex = 0;
+                area.setAttribute('role', 'region');
+                area.setAttribute('aria-label', area.matches('.table-wrapper') ? 'Scrollable table' :
+                    area.matches('pre.mermaid') ? 'Scrollable diagram' : 'Scrollable equation');
+            } else {
+                const previous = initial.get(area);
+                restore(area, 'tabindex', previous.tabindex);
+                restore(area, 'role', previous.role);
+                restore(area, 'aria-label', previous.label);
+            }
+        }
+        const refresh = () => areas.forEach(update);
+        if ('ResizeObserver' in window) {
+            const observer = new ResizeObserver(entries => entries.forEach(entry => update(entry.target)));
+            areas.forEach(area => observer.observe(area));
+        }
+        window.addEventListener('resize', refresh);
+        window.addEventListener('cp-diagrams-rendered', refresh);
+        refresh();
+    });
+</script>

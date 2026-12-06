@@ -27,13 +27,13 @@ A buffer lifetime of zero means the request is only valid on its press tick. A l
 
 ```mermaid
 flowchart TD
-    P["Press"] --> E{"Request still valid?"}
+    P["Press"] --> E{"Request<br/>still valid?"}
     E -->|No| X["Discard"]
-    E -->|Yes| L{"Action legal now?"}
+    E -->|Yes| L{"Action<br/>legal now?"}
     L -->|No| W["Wait one tick"]
     W --> E
-    L -->|Yes| A["Resolve once and consume"]
-    A --> F["Confirm after delay"]
+    L -->|Yes| A["Resolve once<br/>and consume"]
+    A --> F["Confirm<br/>after delay"]
 ```
 
 ## 2. Compare the accepted presses

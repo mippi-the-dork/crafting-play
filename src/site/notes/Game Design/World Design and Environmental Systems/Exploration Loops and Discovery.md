@@ -55,7 +55,10 @@ For the study path, see [[Game Design/World Design and Environmental Systems/Wor
 
 Discovery can mean finding a new location, but it can also mean changing your understanding of one you've already visited. A player's first visit to a maintenance room might teach them that the door is powered. Later they discover that two different routes draw from a shared supply, which changes what returning to the room means.
 
-Rilla Khaled's 2018 chapter on reflective game design proposes ways to invite people to reconsider assumptions, including through surprise and interpretation. A discovered rule and a reconsidered value aren't the same kind of insight. For a rule, test a new prediction. For a reflective scene, listen to the player's interpretation rather than grading it against a hidden answer.
+Rilla Khaled's 2018 chapter on reflective game design proposes ways to invite people to reconsider assumptions, including through surprise and interpretation.
+
+> [!TIP] Test the discovery you intended
+> A discovered rule and a reconsidered value aren't the same kind of insight. For a rule, test a new prediction. For a reflective scene, listen to the player's interpretation rather than grading it against a hidden answer.
 
 See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] for opportunities to revise a plan and [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] for a decision that doesn't need a single ideal answer.
 

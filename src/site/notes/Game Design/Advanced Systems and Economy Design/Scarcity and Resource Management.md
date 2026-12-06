@@ -52,7 +52,10 @@ Consider a small expedition. The player starts with four energy cells. Opening t
 | Open barrier first | 2 | Collect cache or open exit |
 | Buy lantern first | 1 | Can't open barrier |
 
-Buying the lantern before opening the barrier produces a trapped state if there is no other way to gain cells. The fact that a cache exists doesn't help because it is behind the barrier.
+Buying the lantern before opening the barrier produces a trapped state if there is no other way to gain cells.
+
+> [!WARNING] A resource source must be reachable
+> The fact that a cache exists doesn't help because it is behind the barrier.
 
 One possible recovery rule is a manual crank at the starting area. It adds one cell once, only when the player has fewer than two cells. The lantern-first route can now proceed: spend three cells, crank to two, open the barrier, collect the cache and open the exit. The recovery rule doesn't grant enough cells to make the lantern free. It changes the consequence from failure without recovery to a different route through the resource problem.
 

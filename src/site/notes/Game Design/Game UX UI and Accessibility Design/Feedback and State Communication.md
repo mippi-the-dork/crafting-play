@@ -28,10 +28,10 @@ An action can be eligible, rejected, in progress or resolved. Feedback should re
 ```mermaid
 flowchart TD
     A["Request"] --> B{"Accepted?"}
-    B -->|"No"| R["Rejection feedback"]
-    B -->|"Yes"| P["In progress feedback"]
-    P -->|"Completed"| S["Confirmed result"]
-    P -->|"Interrupted"| C["Cancellation feedback"]
+    B -->|"No"| R["Rejection<br/>feedback"]
+    B -->|"Yes"| P["In progress<br/>feedback"]
+    P -->|"Completed"| S["Confirmed<br/>result"]
+    P -->|"Interrupted"| C["Cancellation<br/>feedback"]
 ```
 
 ## Make feedback match the consequence

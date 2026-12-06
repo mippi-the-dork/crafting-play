@@ -58,6 +58,16 @@ Suppose a team measures reports per completed player-match exposure. Players lea
 
 Both periods have 20 reports per 1,000 completed exposures. Counting all started exposures gives 25/1050 and 50/1150, or about 23.8 and 43.5 reports per 1,000 started exposures. This assumes each listed departure is a distinct started exposure and all reports belong to those exposures.
 
+```mermaid
+xychart-beta
+    title "Two report-rate denominators"
+    x-axis ["A comp.", "B comp.", "A start", "B start"]
+    y-axis "Reports per 1,000" 0 --> 50
+    bar [20, 20, 23.8, 43.5]
+```
+
+The first pair excludes early departures. The second includes them and uses reports from the corresponding exposures.
+
 The second measure reveals a difference worth investigating. It still doesn't establish the cause of early departure or the number of harmed people. A better report screen could influence the result.
 
 Measure both types of exposure if the question requires it. Pair the rates with feedback from people who leave early, relevant match conditions and information about reporting availability. Use aggregate results rather than publishing personal histories. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].

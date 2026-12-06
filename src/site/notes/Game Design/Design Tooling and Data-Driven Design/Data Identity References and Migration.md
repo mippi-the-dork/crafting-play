@@ -28,9 +28,9 @@ A rename changes a label. A replacement changes the target identity. A migration
 
 ```mermaid
 flowchart TD
-    A["Quest reference: brass_key"] --> B["Definition ID: brass_key"]
-    B --> C["Display name: Old Key"]
-    B --> D["New display name: Brass Key"]
+    A["Quest reference:<br/>brass_key"] --> B["Definition ID:<br/>brass_key"]
+    B --> C["Display name:<br/>Old Key"]
+    B --> D["New display name:<br/>Brass Key"]
 ```
 
 The two display names are successive versions, not simultaneous item definitions. The quest keeps referring to the same record. If the old key is removed and a new item created, that is a different operation. Preserve the previous ID as a compatible alias only when the new meaning really is equivalent.

@@ -47,6 +47,14 @@ The tutorial example above tells us what happened in the two observed population
 
 For a second comparison, choose a fixed reference population with 50% new and 50% experienced players. This is a hypothetical reference population, not a claim about the actual player base.
 
+Let $p_N$ and $p_E$ be each group's completion rates, and $w$ the reference share of new players. Express proportions from zero to one.
+
+$$
+p_{\mathrm{ref}}=wp_N+(1-w)p_E
+$$
+
+Use the same $w$ for both versions. Here $w=0.5$.
+
 | Measure | Before | After |
 | --- | ---: | ---: |
 | New player rate | 20% | 30% |
@@ -54,6 +62,16 @@ For a second comparison, choose a fixed reference population with 50% new and 50
 | Equal-weight estimate | 50% | 57.5% |
 
 The calculation for the first version is 0.5 × 20% + 0.5 × 80% = 50%. The second is 0.5 × 30% + 0.5 × 85% = 57.5%. The difference is 7.5 percentage points for this particular reference mix.
+
+```mermaid
+xychart-beta
+    title "Completion rates"
+    x-axis ["Raw pre", "Raw post", "Ref pre", "Ref post"]
+    y-axis "Completed (%)" 0 --> 100
+    bar [74, 57.5, 50, 57.5]
+```
+
+Raw rates use the observed mix. Ref rates use the equal-weight reference mix. Pre and post mean before and after the change. The bars compare the same completion outcome under different weighting rules.
 
 Change the weights to match the original population, 10% new and 90% experienced. The before estimate is 74% and the after estimate is 79.5%. Both are useful answers to different questions. Neither removes all possible differences between the groups.
 

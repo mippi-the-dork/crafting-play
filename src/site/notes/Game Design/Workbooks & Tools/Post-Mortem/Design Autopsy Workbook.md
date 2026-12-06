@@ -130,11 +130,26 @@ For an internal post-mortem, compare controlled variants if possible. For an ext
 
 #### Phase 1 Audit Table (Load-Bearing Wins Audit)
 
-|**System / Loop Audited**|**Surface Polish Level (Art/FX/Audio)**|**Grey-Box Systemic Depth**|**Player / Review Reception**|**Systemic Classification**|
-|---|---|---|---|---|
-|**Parry & Counter System**|High (Sparks, slow-mo, heavy sound)|**High** (Tight timing windows, posture damage system, high risk/reward)|_"Combat feels insanely crisp and rewarding."_|**Load-Bearing Win (Archive)**|
-|**Loot & Inventory Manager**|Medium (Clean UI, rare item glows)|**Low** (Flat stat inflation, no meaningful mechanical choices)|_"Spent half the game sorting clutter for +2% stats."_|**Surface Mask (Do Not Copy)**|
-|**Base Building / Customization**|High (Beautiful modular art assets)|**High** (Unlocks new automation routes and tactical defense options)|_"Building felt meaningful and drove the late game."_|**Load-Bearing Win (Archive)**|
+**Parry & Counter System**
+
+- **Surface Polish Level (Art/FX/Audio):** High (Sparks, slow-mo, heavy sound)
+- **Grey-Box Systemic Depth:** **High** (Tight timing windows, posture damage system, high risk/reward)
+- **Player / Review Reception:** _"Combat feels insanely crisp and rewarding."_
+- **Systemic Classification:** **Load-Bearing Win (Archive)**
+
+**Loot & Inventory Manager**
+
+- **Surface Polish Level (Art/FX/Audio):** Medium (Clean UI, rare item glows)
+- **Grey-Box Systemic Depth:** **Low** (Flat stat inflation, no meaningful mechanical choices)
+- **Player / Review Reception:** _"Spent half the game sorting clutter for +2% stats."_
+- **Systemic Classification:** **Surface Mask (Do Not Copy)**
+
+**Base Building / Customization**
+
+- **Surface Polish Level (Art/FX/Audio):** High (Beautiful modular art assets)
+- **Grey-Box Systemic Depth:** **High** (Unlocks new automation routes and tactical defense options)
+- **Player / Review Reception:** _"Building felt meaningful and drove the late game."_
+- **Systemic Classification:** **Load-Bearing Win (Archive)**
 
 #### Red Flag Diagnostic 1.1: The False Positive Trap
 
@@ -289,11 +304,26 @@ However, if a game subverts a convention purely to be "different", or fails to p
 
 #### Phase 3 Audit Table (Subversion Evaluation Matrix)
 
-|**Subverted Genre Convention**|**Intended Design Goal**|**Player Legibility Impact**|**Observed Player / Review Result**|**Subversion Outcome**|
-|---|---|---|---|---|
-|**Removed UI Minimap in Open-World RPG**|Encourage organic environment exploration.|**High Friction** (Players lost spatial orientation).|_"I spent 30% of my playtime opening the main map menu."_|**Failed Subversion (High Legibility Tax)**|
-|**Replaced XP Levels with Item-Based Mastery**|Encourage build experimentation over grinding.|**High Clarity** (Clear, tangible item choices).|_"Loved that my power was tied to gear synergies rather than level numbers."_|**Successful Innovation (High Payoff)**|
-|**Removed Active Reloading Button**|Force strategic weapon-swapping in combat.|**Medium Friction** (Violated muscle memory).|_"Kept pressing 'R' by accident and dying during fights."_|**Gratuitous Innovation (Muscle Memory Conflict)**|
+**Removed UI Minimap in Open-World RPG**
+
+- **Intended Design Goal:** Encourage organic environment exploration.
+- **Player Legibility Impact:** **High Friction** (Players lost spatial orientation).
+- **Observed Player / Review Result:** _"I spent 30% of my playtime opening the main map menu."_
+- **Subversion Outcome:** **Failed Subversion (High Legibility Tax)**
+
+**Replaced XP Levels with Item-Based Mastery**
+
+- **Intended Design Goal:** Encourage build experimentation over grinding.
+- **Player Legibility Impact:** **High Clarity** (Clear, tangible item choices).
+- **Observed Player / Review Result:** _"Loved that my power was tied to gear synergies rather than level numbers."_
+- **Subversion Outcome:** **Successful Innovation (High Payoff)**
+
+**Removed Active Reloading Button**
+
+- **Intended Design Goal:** Force strategic weapon-swapping in combat.
+- **Player Legibility Impact:** **Medium Friction** (Violated muscle memory).
+- **Observed Player / Review Result:** _"Kept pressing 'R' by accident and dying during fights."_
+- **Subversion Outcome:** **Gratuitous Innovation (Muscle Memory Conflict)**
 
 #### Red Flag Diagnostic 3.1: The Gratuitous Innovation Trap
 
@@ -366,11 +396,26 @@ A successful redesign acts as surgical intervention: it isolates the broken syst
 
 #### Phase 4 Audit Table (Theoretical Redesign Matrix)
 
-|**Identified Systemic Failure**|**Original Broken Mechanic**|**Proposed Redesign Pass**|**Preserved Load-Bearing Win**|**Expected Outcome**|
-|---|---|---|---|---|
-|**Menu Death during Boss Fights** (Phase 2 Collision)|Full-screen skill tree and stance wheel required in real-time combat.|Convert stance switches to contextual 1-button triggers on dodge/parry.|Fast, fluid, visceral action combat.|Eliminates menu deaths while increasing combat momentum.|
-|**Pacing Crash in Chapter 2** (Phase 2 Collision)|Manual resource mining required to fuel weapon crafting.|Replace manual mining with automated "Supply Drops" awarded via combat performance.|Deep weapon customization and interaction theorycrafting.|Removes tedious harvesting grind while reinforcing the combat loop.|
-|**Spatial Disorientation** (Phase 3 Subversion)|Removed minimap and HUD navigation icons entirely.|Re-introduce a minimalist compass bar with distance pings. keep full minimap off screen.|Organic, immersive environmental discovery.|Restores navigation clarity without cluttering the screen view.|
+**Menu Death during Boss Fights** (Phase 2 Collision)**
+
+- **Original Broken Mechanic:** Full-screen skill tree and stance wheel required in real-time combat.
+- **Proposed Redesign Pass:** Convert stance switches to contextual 1-button triggers on dodge/parry.
+- **Preserved Load-Bearing Win:** Fast, fluid, visceral action combat.
+- **Expected Outcome:** Eliminates menu deaths while increasing combat momentum.
+
+**Pacing Crash in Chapter 2** (Phase 2 Collision)**
+
+- **Original Broken Mechanic:** Manual resource mining required to fuel weapon crafting.
+- **Proposed Redesign Pass:** Replace manual mining with automated "Supply Drops" awarded via combat performance.
+- **Preserved Load-Bearing Win:** Deep weapon customization and interaction theorycrafting.
+- **Expected Outcome:** Removes tedious harvesting grind while reinforcing the combat loop.
+
+**Spatial Disorientation** (Phase 3 Subversion)**
+
+- **Original Broken Mechanic:** Removed minimap and HUD navigation icons entirely.
+- **Proposed Redesign Pass:** Re-introduce a minimalist compass bar with distance pings. keep full minimap off screen.
+- **Preserved Load-Bearing Win:** Organic, immersive environmental discovery.
+- **Expected Outcome:** Restores navigation clarity without cluttering the screen view.
 
 #### Red Flag Diagnostic 4.1: The Over-Correction Trap
 

@@ -40,22 +40,24 @@ Try the puzzle before reading the worked routes.
 
 ## Worked routes (spoilers)
 
-The initial Circle mode allows the southern seal at G to be reached. The northern seal at C requires Triangle mode. To change modes, the player must visit E.
-
-| Action | Route A | Route B |
-|---:|---|---|
-| 0 | A, Circle | A, Circle |
-| 1 | D | D |
-| 2 | G (collect) | G (collect) |
-| 3 | D | H |
-| 4 | E | E |
-| 5 | Toggle to Triangle | Toggle to Triangle |
-| 6 | B | F |
-| 7 | C (collect) | C (collect) |
-| 8 | F | F |
-| 9 | I (complete) | I (complete) |
-
-Both routes end at I with both seals and Triangle mode. There are four shortest action sequences, not four different final arrangements. The four combinations come from choosing D or H between G and E, and B or F between E and C. After collecting C, go through F to I.
+> [!EXAMPLE]- Reveal two shortest routes
+>
+> The initial Circle mode allows the southern seal at G to be reached. The northern seal at C requires Triangle mode. To change modes, the player must visit E.
+>
+> | Action | Route A | Route B |
+> |---:|---|---|
+> | 0 | A, Circle | A, Circle |
+> | 1 | D | D |
+> | 2 | G (collect) | G (collect) |
+> | 3 | D | H |
+> | 4 | E | E |
+> | 5 | Toggle to Triangle | Toggle to Triangle |
+> | 6 | B | F |
+> | 7 | C (collect) | C (collect) |
+> | 8 | F | F |
+> | 9 | I (complete) | I (complete) |
+>
+> Both routes end at I with both seals and Triangle mode. There are four shortest action sequences, not four different final arrangements. The four combinations come from choosing D or H between G and E, and B or F between E and C. After collecting C, go through F to I.
 
 If you want to return to Circle mode before finishing, the shortest legal route takes 12 actions. Try finding one.
 

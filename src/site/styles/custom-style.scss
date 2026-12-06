@@ -5,6 +5,7 @@ body {
         border-radius: 0;
         padding: 16px 0;
         overflow-x: auto;
+        overscroll-behavior-inline: contain;
 
         > svg {
             display: block;
@@ -79,6 +80,31 @@ body.markdown-preview-view main.content {
                 background-color: color-mix(in srgb, var(--text-accent, #669edb) 23%, var(--background-primary, #1e1e1e));
             }
         }
+    }
+
+    /* Scroll the content, not the article. Do not scale long equations down. */
+    .table-wrapper,
+    mjx-container[display="true"] {
+        max-width: 100%;
+        overflow-x: auto;
+        overscroll-behavior-inline: contain;
+    }
+
+    mjx-container[display="true"] {
+        display: block;
+        padding-block: 0.25em;
+    }
+
+    .table-wrapper:focus-visible,
+    pre.mermaid:focus-visible,
+    mjx-container[display="true"]:focus-visible,
+    .callout-title[role="button"]:focus-visible {
+        outline: 2px solid var(--text-accent, #669edb);
+        outline-offset: 2px;
+    }
+
+    .callout-title[role="button"] {
+        cursor: pointer;
     }
 
     .task-list-item {

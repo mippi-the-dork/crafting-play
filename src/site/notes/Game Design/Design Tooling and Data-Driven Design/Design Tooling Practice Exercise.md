@@ -71,11 +71,11 @@ The final table contains lamp at 10, coil at 30 and beacon at 60, with the origi
 
 ```mermaid
 flowchart TD
-    A["Candidate and base revision"] --> B{"Base is current?"}
+    A["Candidate and<br/>base revision"] --> B{"Base is current?"}
     B -->|No| C["Report conflict"]
     B -->|Yes| D{"Candidate valid?"}
     D -->|No| E["Report data errors"]
-    D -->|Yes| F["Commit and advance revision"]
+    D -->|Yes| F["Commit and<br/>advance revision"]
 ```
 
 Don't automatically merge all stale tables. If both authors changed coil cost to different values, someone needs to resolve that conflict. A tool can show both edits without guessing which value was intended.

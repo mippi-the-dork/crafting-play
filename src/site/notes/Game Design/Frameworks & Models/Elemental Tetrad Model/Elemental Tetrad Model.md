@@ -83,12 +83,33 @@ Avoid optimizing one measurement in isolation. A higher frame rate is useful, bu
 
 These are design readings of observable features, not insider accounts of the teams' priorities or private engine architecture.
 
-| Game | Mechanics | Story | Aesthetics | Technology and design question |
-|---|---|---|---|---|
-| *Half-Life: Alyx* | Physical object manipulation, reloading and gravity gloves | Alyx's resistance against the Combine | Embodied interactions and spatial presentation | VR tracking and controllers. What must change when physical reach becomes part of the interaction? |
-| *Elden Ring* and *Dark Souls* | Stamina, timing, spatial positioning, recovery of dropped currency under defined conditions | Different worlds and reasons for recurring conflict and death | Enemy poses, sounds, world art | Input, animation and collision. How do timing and presentation communicate danger? |
-| *Returnal* | Mobile third-person combat, projectiles, repeated runs and alt-fire | Selene and a repeating cycle on Atropos | Projectile contrast, haptic and audio feedback | Housemarque's 2021 developer account describes using two stages of a DualSense trigger for aiming and alt-fire. What happens with another input device? |
-| *Cyberpunk 2077* | Cyberware, hacking, combat and dialogue choices | V, Johnny Silverhand and the biochip | Dense city environments, sound and interface | CD Projekt RED identified REDengine as the game's technology. UE5 was announced for later projects, not as the engine of the released game. How do streaming, quest state and visual density support different approaches? |
+**Half-Life: Alyx**
+
+- **Mechanics:** Physical object manipulation, reloading and gravity gloves
+- **Story:** Alyx's resistance against the Combine
+- **Aesthetics:** Embodied interactions and spatial presentation
+- **Technology and design question:** VR tracking and controllers. What must change when physical reach becomes part of the interaction?
+
+**Elden Ring* and *Dark Souls**
+
+- **Mechanics:** Stamina, timing, spatial positioning, recovery of dropped currency under defined conditions
+- **Story:** Different worlds and reasons for recurring conflict and death
+- **Aesthetics:** Enemy poses, sounds, world art
+- **Technology and design question:** Input, animation and collision. How do timing and presentation communicate danger?
+
+**Returnal**
+
+- **Mechanics:** Mobile third-person combat, projectiles, repeated runs and alt-fire
+- **Story:** Selene and a repeating cycle on Atropos
+- **Aesthetics:** Projectile contrast, haptic and audio feedback
+- **Technology and design question:** Housemarque's 2021 developer account describes using two stages of a DualSense trigger for aiming and alt-fire. What happens with another input device?
+
+**Cyberpunk 2077**
+
+- **Mechanics:** Cyberware, hacking, combat and dialogue choices
+- **Story:** V, Johnny Silverhand and the biochip
+- **Aesthetics:** Dense city environments, sound and interface
+- **Technology and design question:** CD Projekt RED identified REDengine as the game's technology. UE5 was announced for later projects, not as the engine of the released game. How do streaming, quest state and visual density support different approaches?
 
 The technology column is deliberately not a specification of proprietary internals. You can learn a lot from playing a game without guessing its exact networking model, collision solver, GPU particle count or timing code. A full technical case study needs the developer's own account or direct measurements.
 

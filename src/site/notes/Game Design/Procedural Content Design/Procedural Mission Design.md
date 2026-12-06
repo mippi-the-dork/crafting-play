@@ -52,7 +52,7 @@ Separate selection-time validation from execution-time checks. See [[Game Design
 
 A generated delivery mission binds a medicine package to a specific recipient at a field clinic. A bridge connects the player's current region to the clinic. At generation time, the route and recipient are valid.
 
-The mission has three stages: offered, accepted and delivered. Acceptance commits the recipient's identity and delivery requirement. A route can change without changing the recipient.
+The mission has three stages: offered, accepted and delivered. ==Acceptance commits the recipient's identity and delivery requirement.== A route can change without changing the recipient.
 
 | World change | Before acceptance | After acceptance |
 | --- | --- | --- |

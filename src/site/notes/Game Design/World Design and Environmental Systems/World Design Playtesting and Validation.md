@@ -18,11 +18,18 @@ Separate these questions before testing.
 | Weighted route comparison | Costs under the model's assumptions. |
 | Content data validation | References and required properties are present. |
 
-A graph test doesn't establish that the actual level has a usable path. Follow it with physical traversal, camera, collision and interaction tests.
+==A graph test doesn't establish that the actual level has a usable path.== Follow it with physical traversal, camera, collision and interaction tests.
 
 ## Observe the player
 
-Ask players to find destinations, return to a familiar region and investigate optional opportunities. Record wrong turns, missed cues, actual travel time and what people expected to find. Different approaches are often valuable information rather than errors.
+Ask players to find destinations, return to a familiar region and investigate optional opportunities. Record the following during each task:
+
+- [ ] Wrong turns and recovery attempts.
+- [ ] Missed cues.
+- [ ] Actual travel time.
+- [ ] What the player expected to find.
+
+Different approaches are often valuable information rather than errors.
 
 Test state changes and arrival from several directions. Include a player who skips the optional activities, one who explores extensively and one who returns after a long break. These are test scenarios, not claims about fixed player types.
 

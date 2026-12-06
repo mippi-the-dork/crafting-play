@@ -81,8 +81,8 @@ flowchart TD
     B -->|Yes| D["Repair in progress"]
     D --> E["Interrupted"]
     D --> F["Complete"]
-    E --> G["Communicate retained progress"]
-    F --> H["Confirm powered state"]
+    E --> G["Communicate<br/>retained progress"]
+    F --> H["Confirm<br/>powered state"]
 ```
 
 The start of the animation should confirm that the interaction has begun, not that the generator is repaired. The completion cue should respond to the authoritative gameplay result. If progress is lost on interruption, that should be clear. If retained, the player should know where they'll resume.

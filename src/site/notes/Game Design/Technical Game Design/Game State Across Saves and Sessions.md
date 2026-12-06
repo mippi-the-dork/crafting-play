@@ -28,8 +28,8 @@ The player earns a unique reward. A save is taken before the grant. Another is t
 flowchart TD
     A["Reward request"] --> B{"Already claimed?"}
     B -->|"Yes"| C["No new grant"]
-    B -->|"No"| D["Commit grant and claim consistently"]
-    D --> E["Restore committed state on load"]
+    B -->|"No"| D["Commit grant and<br/>claim consistently"]
+    D --> E["Restore committed<br/>state on load"]
     E --> B
 ```
 

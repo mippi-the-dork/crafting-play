@@ -41,12 +41,12 @@ Use discovery, stations, recipe unlocking or substitutions when they serve an in
 
 ## Test production edges
 
-- Insufficient inputs.
-- Full output inventory.
-- Duplicate craft request.
-- Cancelled jobs and partial completion.
-- Changing recipe definitions while a job is active.
-- Converting items back into ingredients.
+- [ ] Try crafting with insufficient inputs.
+- [ ] Fill output inventory and attempt another craft.
+- [ ] Send a duplicate craft request.
+- [ ] Cancel jobs before and after partial completion.
+- [ ] Change recipe definitions while a job is active.
+- [ ] Convert items back into ingredients.
 
 For a reversible chain, account for all costs and outputs. A deliberate productivity loop must still have its intended limits. See [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange\|exchange graphs]] and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|resilience]].
 
@@ -67,11 +67,13 @@ A fictional workshop uses the following recipes. All quantities are whole items,
 
 The player starts with 10 ore and 1 fiber, with no plates or slag. Slag storage holds at most 2 items. Other output storage is sufficient.
 
-| Step | Ore | Plates | Fiber | Slag | Housing |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Start | 10 | 0 | 1 | 0 | 0 |
-| Smelt twice | 4 | 4 | 1 | 2 | 0 |
-| Assemble once | 4 | 1 | 0 | 2 | 1 |
+| Inventory | Start | Smelt twice | Assemble once |
+| --- | ---: | ---: | ---: |
+| Ore | 10 | 4 | 4 |
+| Plates | 0 | 4 | 1 |
+| Fiber | 1 | 1 | 0 |
+| Slag | 0 | 2 | 2 |
+| Housing | 0 | 0 | 1 |
 
 The assembly needs three plates, so two smelting batches are required. The unused plate remains in inventory. A third smelting batch would have sufficient ore, but would exceed slag capacity. Reject the entire batch under these rules, rather than consume ore and discard its byproduct without telling the player.
 

@@ -75,15 +75,17 @@ This distinguishes where an object is from whether it can be used. The map isn't
 
 Find a route to complete the objective with the lowest total cost. Then find a route that includes repairing the bridge. Record all travel and action costs.
 
-| Route | Cost |
-|---|---:|
-| D, S, M, activate pump, G, B, light beacon | 10 |
-| Return B, G, M, S, D | 8 |
-| Complete baseline objective | 18 |
-| D, S, R, repair bridge, M, activate pump, G, B, light beacon, G, M, S, D | 22 |
-| D, S, M, activate pump, G, B, light beacon, G, R, repair bridge, M, S, D | 20 |
-
-The 22-cost route repairs the bridge on the outbound journey. The 20-cost route repairs it on the return journey. Repairing the bridge doesn't have to be part of the mandatory objective. It can pay off later in play. From R to M the original shortest route costs 6 through S (before the pump) and afterward a repaired bridge costs 1. A player may value that even if it isn't necessary for the beacon.
+> [!EXAMPLE]- Reveal the worked journey costs
+>
+> | Route | Cost |
+> |---|---:|
+> | D, S, M, activate pump, G, B, light beacon | 10 |
+> | Return B, G, M, S, D | 8 |
+> | Complete baseline objective | 18 |
+> | D, S, R, repair bridge, M, activate pump, G, B, light beacon, G, M, S, D | 22 |
+> | D, S, M, activate pump, G, B, light beacon, G, R, repair bridge, M, S, D | 20 |
+>
+> The 22-cost route repairs the bridge on the outbound journey. The 20-cost route repairs it on the return journey. Repairing the bridge doesn't have to be part of the mandatory objective. It can pay off later in play. From R to M the original shortest route costs 6 through S (before the pump) and afterward a repaired bridge costs 1. A player may value that even if it isn't necessary for the beacon.
 
 ## 4. Check every reachable state
 

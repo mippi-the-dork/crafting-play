@@ -56,7 +56,13 @@ A fictional economy has currencies A, B and C. All balances are integers. Each c
 | B to C | floor(2 × input / 3) | 0 |
 | C to A | floor(1.1 × input) | 0 |
 
-The nominal product of rates is 1.5 × 2/3 × 1.1 = 1.1. Ignoring fees and rounding, the cycle returns 110% of its starting amount. Now calculate the actual result using each conversion in order.
+The nominal product of the three rates is:
+
+$$
+r=\frac{3}{2}\cdot\frac{2}{3}\cdot\frac{11}{10}=1.1
+$$
+
+Here $r$ is the final amount of A per starting A, before fees and rounding. Ignoring those costs, the cycle returns 110% of its starting amount. Now calculate the actual result using each conversion in order.
 
 | Starting A | Received B | Received C | Final A | Net A |
 | ---: | ---: | ---: | ---: | ---: |

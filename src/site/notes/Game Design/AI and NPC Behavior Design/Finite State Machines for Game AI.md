@@ -66,9 +66,7 @@ Suppose Patrol, Investigate and Combat each need an immediate transition to Disa
 
 ```mermaid
 flowchart TD
-    A["Active"] --> B["Patrol"]
-    A --> C["Investigate"]
-    A --> D["Combat"]
+    A["Active<br/>Patrol, Investigate, Combat"]
     A -->|Disable from any child| E["Disabled"]
 ```
 

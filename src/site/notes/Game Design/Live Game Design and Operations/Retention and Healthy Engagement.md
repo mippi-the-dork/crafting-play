@@ -65,7 +65,17 @@ Consider three fictional first-play cohorts. Every cell contains the count of un
 
 For day 7, both A and B have complete windows. The combined observed day 7 rate is (25 + 24) / (100 + 80) = 27.2%. Cohort C is excluded because it has not reached that window. Including C would report 49/240 = 20.4%, incorrectly treating unobserved return opportunities as absences.
 
-A blank window is not zero. If a day 7 window is complete with no qualifying returns, zero is valid. If data collection failed, mark the count unavailable and investigate.
+==A blank window is not zero.==
+
+For a selected return day $d$, let $C_d$ contain only cohorts with a complete observation window. Let $R_c$ be qualifying returns on that day and $N_c$ the eligible accounts in cohort $c$.
+
+$$
+r_d=\frac{\sum_{c\in C_d}R_c}{\sum_{c\in C_d}N_c}
+$$
+
+Multiply by 100 to report a percentage. If the denominator is zero, the rate is undefined.
+
+If a day 7 window is complete with no qualifying returns, zero is valid. If data collection failed, mark the count unavailable and investigate.
 
 ## Choose a second measure that tests the design intent
 

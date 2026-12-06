@@ -65,9 +65,9 @@ Consider a mission where the player needs a battery to open the exit. The batter
 
 ```mermaid
 flowchart TD
-    A["Start with battery"] --> B{"Spend on which device?"}
-    B -->|Lift| C["Lift powered, battery gone"]
-    B -->|Exit| D["Exit unlocked, battery gone"]
+    A["Start with battery"] --> B{"Spend on<br/>which device?"}
+    B -->|Lift| C["Lift powered,<br/>battery gone"]
+    B -->|Exit| D["Exit unlocked,<br/>battery gone"]
     C --> E["Exit still locked"]
     D --> F["Reach exit"]
 ```

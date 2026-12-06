@@ -25,12 +25,12 @@ Generation, validation and repair are separate operations. Bound retries so an i
 
 ```mermaid
 flowchart TD
-    G["Generate candidate"] --> V{"Valid under rules?"}
+    G["Generate candidate"] --> V{"Valid<br/>under rules?"}
     V -->|"Yes"| A["Accept"]
-    V -->|"No"| B{"Retry or repair allowed?"}
-    B -->|"Yes"| R["Repair or regenerate"]
+    V -->|"No"| B{"Retry or repair<br/>allowed?"}
+    B -->|"Yes"| R["Repair or<br/>regenerate"]
     R --> V
-    B -->|"No"| F["Report failure or use valid fallback"]
+    B -->|"No"| F["Report failure<br/>or use valid fallback"]
 ```
 
 ## Choose a failure policy

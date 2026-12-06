@@ -88,10 +88,10 @@ For the pickup example, the inventory owns the accepted quantity. The world obje
 sequenceDiagram
     participant P as Pickup
     participant I as Inventory
-    P->>I: Request item and quantity
-    I->>I: Validate and resolve capacity
-    I-->>P: Accepted quantity and reason
-    P->>P: Remove accepted quantity only
+    P->>I: Item, quantity
+    I->>I: Check capacity
+    I-->>P: Quantity, reason
+    P->>P: Remove accepted
 ```
 
 Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|event ordering]] when other systems must react to the confirmed transaction.

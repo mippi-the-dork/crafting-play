@@ -25,6 +25,17 @@ Consider the following two sequences, using a hypothetical pressure scale from 0
 
 If the intent is to prevent two consecutive high-pressure sections, Route B violates the rule despite having the same total. A sliding window is one way to evaluate neighboring steps, such as limiting the sum of each pair to five. In this example Route A passes and Route B doesn't.
 
+```mermaid
+xychart-beta
+    title "Pressure by module"
+    x-axis "Module" [1, 2, 3, 4, 5]
+    y-axis "Estimated pressure" 0 --> 4
+    bar [1, 4, 0, 4, 1]
+    line [1, 4, 4, 0, 1]
+```
+
+Bars are Route A and the line is Route B. Each position is a module, not elapsed time. The adjoining peaks of Route B violate the pair limit.
+
 ## Preserve opportunities for recovery
 
 A low-pressure section can give players time to inspect equipment, plan or simply breathe. It doesn't have to feel empty. Consider what players can actually do there and whether threats can follow them into the space.
@@ -52,6 +63,14 @@ Treat pressure and recovery as authored constraints, then measure actual resourc
 Suppose a generator places three high-pressure modules (H, pressure 4) and two low-pressure modules (L, pressure 0). Every arrangement has total pressure 12. There are ten unique arrangements of these two module types.
 
 Apply a rolling two-module pressure limit of five.
+
+For estimated module pressures $p_i$, require
+
+$$
+p_i+p_{i+1}\leq 5
+$$
+
+for every adjacent pair $i$ in the sequence.
 
 | Sequence | Highest adjacent sum | Accepted |
 | --- | ---: | --- |

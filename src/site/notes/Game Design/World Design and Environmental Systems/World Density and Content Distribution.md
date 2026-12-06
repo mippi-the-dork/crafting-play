@@ -18,7 +18,17 @@ Density is the amount of content in a defined space or period of play. Decide wh
 | Content duration | Time spent when engaging with an opportunity. |
 | Choice density | How often players have consequential alternatives. |
 
-For a simple estimate, a 600 m road at a constant 5 m/s takes 120 seconds. Real travel may be slower because of slopes, turns, encounters or inspection. Use actual traversal traces before committing a content plan.
+For a simple estimate, a 600 m road at a constant 5 m/s takes 120 seconds.
+
+If positions $s_i$ and $s_{i-1}$ are measured along the route in meters, then the travel interval at constant positive speed $v$ is:
+
+$$
+\Delta t_i=\frac{s_i-s_{i-1}}{v}
+$$
+
+The result is in seconds if $v$ is measured in meters per second.
+
+Real travel may be slower because of slopes, turns, encounters or inspection. Use actual traversal traces before committing a content plan.
 
 A quiet route can establish scale and anticipation. A high-density region may provide variety or overload the player. Don't enforce a universal interval between points of interest.
 
@@ -58,6 +68,16 @@ Two fictional paths each have three optional opportunities visible from the main
 | Longest interval without an opportunity | 50 s | 187.5 s |
 
 The interval includes departure to first opportunity, gaps between opportunities and the final stretch to arrival. Route A has gaps of 25, 50, 50 and 25 seconds. Route B has gaps of 12.5, 12.5, 12.5 and 187.5 seconds.
+
+```mermaid
+xychart-beta
+    title "Travel gaps"
+    x-axis ["A1", "A2", "A3", "A4", "B1", "B2", "B3", "B4"]
+    y-axis "Seconds" 0 --> 200
+    bar [25, 50, 50, 25, 12.5, 12.5, 12.5, 187.5]
+```
+
+A1 through A4 are the four intervals on Route A, in travel order. B1 through B4 are the intervals on Route B. The last bar exposes the long stretch that a POI count hides.
 
 Although both routes contain three opportunities, Route B places most of its optional activity near the start. The last stretch may be a deliberate quiet journey or may be missing a useful navigation decision. The count doesn't tell us which interpretation is correct.
 
