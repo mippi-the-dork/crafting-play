@@ -151,6 +151,21 @@ Match summaries and observable local feedback should help players distinguish po
 
 Greybox a small map with two approaches, one objective and a limited utility resource. Test a rush and a hold against each other, then alter travel time or resource availability. Record objective contribution separately from eliminations. Reference [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] when comparing competing incentives.
 
+## When personal scoring works against the objective
+
+Imagine you're tuning a fictional team shooter and a player can either hold an objective or leave it to chase eliminations. In this snapshot, holding the objective generates 10 personal points and raises the team's chance of winning from 40% to 60%. Chasing eliminations earns 30 personal points on average.
+
+Now add a personal reward of W points for a team win. Assuming the player values points linearly, the expected personal reward is:
+
+- Hold: 10 + 0.6W
+- Chase: 30 + 0.4W
+
+Those rewards are equal when W = 100. Below that value, chasing is the better personal scoring choice in this example. Above it, holding is better.
+
+This isn't a recommendation to pay everyone for standing in a capture zone. Someone may need to leave the objective to intercept an opponent, and a player collecting points in safety may contribute very little. The win probabilities here are assumptions about a specific situation, not measured Call of Duty behavior.
+
+Try separating the events you reward from the events you measure. Record objective time, successful rotations, support actions and match outcomes. Examine the footage to see whether the player was doing useful work or simply following the scoring rules. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]], [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
+
 ### References
 
 Activision, *Modern Warfare III Multiplayer: How to Play*, *Multiplayer Mode: Hardpoint*, *Modern Warfare III Mode: Domination*, and *In-Game Terms* (Modern Warfare III, 2023). These describe specific player-facing rules rather than internal algorithms.

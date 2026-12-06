@@ -223,6 +223,32 @@ Keep rewards and task rules fixed. If you add a reputation score or persistent r
 
 In actual multiplayer design, cooperation depends on communication, state and context as well as the payoff model. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and [[Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design\|Sportsmanship and Competitive Social Design]].
 
+## What happens when a punishment is triggered by mistake?
+
+A strategy that never forgives a defection is easy to describe. It can also react badly to unreliable information.
+
+Suppose two players in the earlier sharing game cooperate every round, but one monitoring system has a 10% chance per round of incorrectly reporting a defection. Assume these errors are independent. Under a permanent punishment policy, the first false report ends cooperation.
+
+| Rounds completed | Chance of no false report |
+|---:|---:|
+| 1 | 90% |
+| 5 | 59.0% |
+| 10 | 34.9% |
+| 20 | 12.2% |
+
+The probability of avoiding a false report for n rounds is 0.9 raised to the power n. Even though each round has a low chance of error, the permanent penalty becomes increasingly likely to trigger over time.
+
+```mermaid
+xychart-beta
+    x-axis "Rounds" [1, 5, 10, 20]
+    y-axis "No false report (%)" 0 --> 100
+    bar [90, 59, 34.9, 12.2]
+```
+
+This is a model of an unreliable observation process, not a prediction of player misconduct. In a multiplayer prototype, a missed contribution could come from lag, a misunderstanding or an intentional choice. If the game treats all three the same way, the rule may punish players who are trying to help.
+
+Compare a permanent penalty, a temporary penalty and an opportunity to repair the relationship. Record how often cooperation resumes after an error and whether people can exploit the repair rule. See [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]] and [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]].
+
 ## Further Reading
 
 - Osborne, Martin J., and Ariel Rubinstein (1994). *A Course in Game Theory*. MIT Press. See the sections on repeated games and extensive-form games.

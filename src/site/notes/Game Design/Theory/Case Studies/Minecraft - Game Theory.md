@@ -234,6 +234,30 @@ Advancements, recipes, environmental cues and community tutorials can help playe
 | Can newcomers participate? | Entry time, trade access and participation |
 | Are conflicts manageable? | Disputes, resolution and repeat incidents |
 
+### Prototype a shared resource before you tune the server rules
+
+Imagine a custom server with a renewable resource pool, not a rule from vanilla Minecraft. The pool starts with 12 units. Each of two players takes either 2 or 4 units per round, provided enough stock remains for both requests. Four units regenerate after each round, up to the cap of 12.
+
+| A takes | B takes | Stock after first round | Change |
+|---:|---:|---:|---:|
+| 2 | 2 | 12 | 0 |
+| 2 | 4 | 10 | -2 |
+| 4 | 4 | 8 | -4 |
+
+If both players repeatedly take four units, the pool reaches 4 after the second round. At that point it can't fulfill two requests for four units. You need a rule for distributing scarce stock, not just a regeneration rate. For example, you could allocate an equal share of the remaining stock when demand exceeds supply.
+
+```mermaid
+flowchart TD
+    S["Shared stock"] --> H["Players harvest"]
+    H --> R["Remaining stock"]
+    R --> G["Regenerate up to cap"]
+    G --> S
+```
+
+In this setup, harvesting more benefits you immediately but reduces future availability. Whether restraint is worthwhile depends on how much future access matters, what other players do and whether players can coordinate.
+
+Test a visible stock meter, an enforced quota and a voluntary agreement separately. Record how soon scarcity occurs and who loses access when it does. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource sources and sinks]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
 ### References
 
 Mojang Studios, *All Game Modes in Minecraft* and *Spawning and Dying in Minecraft*. Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), *Equilibrium Points in N-Person Games*. Robert Axelrod and William D. Hamilton (1981), *The Evolution of Cooperation*. John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.

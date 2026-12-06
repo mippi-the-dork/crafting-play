@@ -211,6 +211,27 @@ Try the entrance example in a small greybox. Test three conditions with the same
 
 Record strategy choices, timing, actual outcomes and what players understood. Compare them with the model, then revise either the rules or your assumptions. Don't change every parameter at once. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] provides a structure for the next test, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help when examining an existing system.
 
+## Decide when a choice becomes irreversible
+
+Take the two-route attacker and defender matrix from earlier. The simultaneous model assumes neither side knows which route the other will choose. Under its symmetric payoffs, randomizing equally between routes prevents the other side from exploiting a predictable choice.
+
+Change one rule. In a theoretical prototype, let the defender see the attacker's route after the attacker commits, but before choosing which route to guard. The defender can always guard the chosen route, and the attacker receives -1 either way.
+
+```mermaid
+flowchart TD
+    A["Attacker commits"] --> B["Route revealed"]
+    B --> C["Defender guards it"]
+    C --> D["Attacker payoff -1"]
+```
+
+Reverse the order so the attacker can see the defender's irreversible commitment. Now the attacker can always take the unguarded route, earning +1.
+
+None of the terminal payoffs changed. The order of decisions and the information available changed the strategic problem. An actual combat or stealth system might allow both sides to revise their choices, introduce travel time or make the information imperfect.
+
+Before adjusting damage or score, draw a short timeline showing when each player receives information, chooses an action and can no longer cancel it. If one player always gets the last useful decision, test whether that advantage is intentional.
+
+See [[Game Design/Theory/Nash Equilibrium\|equilibrium]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Combat Design/Defense and Counterplay\|defense and counterplay]].
+
 ## Further Reading
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.

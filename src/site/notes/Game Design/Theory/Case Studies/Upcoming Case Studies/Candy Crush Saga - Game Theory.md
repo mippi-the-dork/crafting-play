@@ -48,6 +48,23 @@ Build one small matching board with an objective, a fixed move limit and a contr
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is useful for communicating goals and cascade results. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] can help separate completion, mastery and perceived fairness.
 
+## When the average is the wrong goal
+
+Imagine you're testing a board with four blockers left and one move remaining. You have two ways to resolve that move.
+
+| Move | Possible results | Average cleared | Chance of winning |
+|---|---|---:|---:|
+| Guaranteed clear | Clear two every time | 2 | 0% |
+| Cascade attempt | Clear four 45% of the time, none otherwise | 1.8 | 45% |
+
+The reliable move clears more on average. It can't win this board. The cascade attempt is the better choice if completion is the only goal and there are no other rewards at stake.
+
+This is why tuning around average tile removal alone is misleading. The value of a move depends on the objective and how much time remains. A move that would be sensible with five turns left may be useless on the last turn.
+
+In your puzzle prototype, record the remaining moves, the remaining objective and the options available before a player commits. Compare the completion chance for each option, not just the expected damage or clearance. If you find that the risky move is always necessary, check whether your board generator has left room for deliberate planning.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value and variance]] and try the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|puzzle design practice exercise]].
+
 ### References
 
 King, official Candy Crush Saga Help Center articles named above. The probabilities and payoff model are fictional teaching examples.

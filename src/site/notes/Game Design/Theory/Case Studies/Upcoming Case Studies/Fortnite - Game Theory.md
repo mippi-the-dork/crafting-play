@@ -49,6 +49,23 @@ Create a small map with three entry points and a closing safe region. Vary route
 
 Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to examine spatial threat communication and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] when comparing survival, combat and building structures.
 
+## When neither route should become routine
+
+In the route example, the best response to an opponent taking the direct route is to detour. If they detour, you're better off going direct. Imagine neither player can see the other's choice before committing.
+
+Let q be the probability that the other player goes direct. Your expected payoff for each route is:
+
+- Direct: q × 1 + (1 - q) × 4 = 4 - 3q
+- Detour: q × 2 + (1 - q) × 0 = 2q
+
+These are equal when q = 0.8. If both players choose the direct route 80% of the time and the detour 20% of the time, neither can improve their expected payoff by changing only their own route probabilities in this model.
+
+That doesn't mean you should tune your map for an 80/20 route split. These numbers came from fictional payoffs. Real players have different equipment, information and objectives, and may be able to change direction after committing.
+
+When you test a shrinking playable area, record route choices by starting equipment, travel time, available cover and what players can see before moving. If a route is too popular, first identify which advantage makes it worth taking. Test a change to that advantage before adding an arbitrary restriction.
+
+See [[Game Design/Theory/Nash Equilibrium\|mixed strategies]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|level design practice exercise]].
+
 ### References
 
 Epic Games, official *Fortnite Battle Royale* mode description. The route model is a fictional example, not match data.

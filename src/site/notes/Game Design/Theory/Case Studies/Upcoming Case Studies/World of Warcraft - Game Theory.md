@@ -48,6 +48,25 @@ Prototype a short group encounter with two different roles, a shared threat and 
 
 See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]]. Group formation, moderation and accessible communication deserve attention alongside encounter balance.
 
+## Make the individual incentive support the encounter
+
+In the earlier fictional Handle-or-Personal example, personal output can produce the higher individual payoff when a teammate handles the mechanic. The numbers are individual rewards or preferences, not a measure of whether the whole group survives.
+
+Suppose you tune the prototype so ignoring the mechanic when your teammate handles it earns 3 rather than 5. Keep everything else unchanged.
+
+| A / B | Handle | Personal |
+|---|---:|---:|
+| Handle | (4, 4) | (1, 3) |
+| Personal | (3, 1) | (0, 0) |
+
+Handling is now the strictly dominant choice. It pays more regardless of what the other player does. Both handling is the only Nash equilibrium in this simplified model.
+
+That's a useful diagnostic, but it doesn't mean every encounter should force the same action from everyone. If there's no meaningful judgment about when to interrupt damage output and when to handle a task, you've simply created another mandatory step.
+
+Test how the mechanic is communicated to each role, whether the assigned player can respond, and whether the rest of the group can recover from a mistake. Record encounter success separately from individual performance. You want to know whether the system rewards useful participation, rather than just the easiest contribution to count.
+
+See [[Game Design/Combat Design/Combat Design Practice Exercise\|combat design practice exercise]] and [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|social design fundamentals]].
+
 ### References
 
 Blizzard Entertainment, *New Players Starter Guide: Welcome to World of Warcraft*. The payoff matrix models a fictional contribution problem rather than an actual World of Warcraft reward system.

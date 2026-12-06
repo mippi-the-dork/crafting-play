@@ -50,6 +50,25 @@ Build a short track with an approach to a corner and one fictional temporary ite
 
 See [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] and [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
 
+## Work out how often a threat is worth using
+
+The earlier use-or-save matrix has no pure strategy equilibrium. You can still solve for a mixed strategy, a plan that selects between options with particular probabilities.
+
+Let q be the probability that the defender chooses Defend. The attacker's expected payoff from Use is 4(1 - q), while Save earns 2q + 1(1 - q), or 1 + q. These are equal when q = 0.6.
+
+For the defender, let p be the probability of Use. Defend earns 2p + 1(1 - p), while Attack earns 3(1 - p). These are equal when p = 0.5.
+
+| Role | First option | Second option |
+|---|---:|---:|
+| Item holder | Use 50% | Save 50% |
+| Other racer | Defend 60% | Attack 40% |
+
+The equilibrium depends on simultaneous decisions and the exact fictional payoffs. If the defender can see an incoming item and react in time, you'd need a different model.
+
+In your racing or combat prototype, examine how much time separates a threat cue from the moment a defensive action must be taken. A player may pick the right response but have no chance to execute it. Conversely, a defense that can always wait until the threat is confirmed may leave little reason to attack.
+
+See [[Game Design/Theory/Nash Equilibrium\|mixed strategies]] and [[Game Design/Combat Design/Combat Design Practice Exercise\|combat design practice exercise]].
+
 ### References
 
 Nintendo, *Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals* and *How to Start a Local or Online Multiplayer Game (Mario Kart 8 Deluxe)*. The payoff matrix is original and hypothetical.

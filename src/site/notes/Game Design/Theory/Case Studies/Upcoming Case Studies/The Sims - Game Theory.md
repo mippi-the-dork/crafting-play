@@ -48,6 +48,28 @@ Build a small household with two agents, one shared object and three activities.
 
 Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to evaluate the communication of autonomous actions, and [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] to trace rule changes into player-facing behavior.
 
+## Resolve contention before characters start moving
+
+Suppose two autonomous characters both rate the computer as their preferred object. They select it at the same time and walk across the house. One gets there first, while the other waits or abandons the action.
+
+You could give the object a reservation system in your own simulation. A reservation is a temporary claim on an interaction slot, distinct from actually occupying it.
+
+```mermaid
+flowchart TD
+    A["Choose an object"] --> B{"Slot available?"}
+    B -->|Yes| C["Reserve and approach"]
+    B -->|No| D["Choose another action"]
+    C --> E["Use or release slot"]
+```
+
+Set a timeout and release the reservation if the character can't reach the object, cancels the action or becomes unavailable. If you don't handle these cases, a character can effectively block an object without ever using it.
+
+There's also a fairness problem. If the same character always wins simultaneous reservation requests, other characters may rarely satisfy their needs. You could use waiting time as a tiebreaker, provided the priority rules still allow urgent needs to take precedence.
+
+Track abandoned actions, time spent waiting, and how long reservations go unused. This is an example of a design and engineering technique for resolving competition over resources, not an account of how Maxis implements object selection.
+
+See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
+
 ### References
 
 Maxis and Electronic Arts, *The Sims 4 Player's Guide* (2014) and *Whims, Aspirations, and Goals: A Quick Guide* (2014). The household payoff matrix is a hypothetical example, not the game's AI implementation.

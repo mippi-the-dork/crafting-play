@@ -47,6 +47,23 @@ A game with several competing civilizations is not inherently zero-sum just beca
 
 Prototype two settlements with one limited shared resource and a choice between production and defense. Run a single turn and then a sequence of turns with communication. Ask whether players can predict the cost of each choice and whether the results change when an agreement has consequences. Don't infer actual AI decision algorithms from player-facing rules.
 
+## Change what an agreement is worth
+
+The earlier develop-or-arm model gives a player 5 for arming against a neighbor who develops. That makes arming attractive even when both sides would benefit more from mutual development.
+
+In a fictional strategy prototype, introduce an enforceable treaty that costs a player two payoff units when they arm unilaterally. Leave the other outcomes unchanged.
+
+| A / B | Develop | Arm |
+|---|---:|---:|
+| Develop | (4, 4) | (0, 3) |
+| Arm | (3, 0) | (2, 2) |
+
+Now mutual development and mutual arming are both Nash equilibria. If your neighbor develops, developing earns you 4 instead of 3. If your neighbor arms, arming earns you 2 instead of 0.
+
+You haven't removed the incentive to protect yourself. You've changed the incentive to exploit a partner who honors the agreement. The result depends on reliable detection and enforcement, neither of which is guaranteed by a promise in chat.
+
+Test the same setup with public treaties and with private promises. Watch whether players change their initial actions, whether misunderstandings cause escalation, and whether the cost of breaking a treaty leaves any interesting reason to do so. This is a useful variation on [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|cooperation and binding agreements]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
 ### References
 
 Firaxis Games and 2K, *Civilization VI Online Manual* (2016), and *Civilization VI: Gathering Storm Manual* (2019). Numerical payoffs are hypothetical.

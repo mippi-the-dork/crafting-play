@@ -127,6 +127,30 @@ Story choices in Mass Effect can carry consequences across games. Environmental 
 
 **Try this on your own game.** Use two cases above to identify one decision players make, the information they use and the payoff they expect. Write a competing explanation for why the feature works. If your explanation is strategic, sketch a small payoff matrix and state its assumptions. If it concerns feel, narrative or learning, choose a playtest that can distinguish those explanations. Use [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] to record the observation, evidence and limits.
 
+## Compare the decision, not the reputation of the game
+
+A useful case study starts with a specific question. For example, why would someone commit to a shared task when they aren't sure their teammate will help?
+
+| Case | What makes cooperation uncertain? | Possible design lever |
+|---|---|---|
+| [[Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory\|League of Legends]] | A teammate may prefer another objective or arrive late | Coordination cues and timing |
+| [[Game Design/Theory/Case Studies/Among Us - Game Theory\|Among Us]] | Another player may have opposing goals that aren't known | Evidence and communication |
+| [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft]] | Individual priorities may conflict with group responsibilities | Contribution rules and feedback |
+
+These are different problems even though they all involve cooperation. More information may help teammates coordinate. In a social deduction game, removing too much uncertainty may undermine the reason to talk to each other.
+
+When you write your own analysis, try separating what you observed from what you inferred.
+
+- **Situation:** What were the game state, mode, version and available actions?
+- **Observation:** What did each player actually do?
+- **Interpretation:** What incentive or information could explain that behavior?
+- **Alternative explanation:** Could experience, input difficulty or a confusing cue explain the same behavior?
+- **Test:** Which isolated rule change would let you compare the explanations?
+
+A popular game isn't evidence that any one mechanic caused its success. Use the case study to form a design hypothesis you can investigate, not as proof that you should copy the mechanic.
+
+See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|design hypotheses]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observing behavior]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
+
 ### Further reading
 
 - Martin J. Osborne, *An Introduction to Game Theory* (2004).

@@ -162,6 +162,24 @@ Offer flexible approaches where they fit the core game and budget. Consider mode
 
 The key design question isn't whether the sum is zero. It's whether the incentives support the decisions and relationships you intend.
 
+## Measure the match and the progression system separately
+
+Imagine a two-player match where the winner earns one ranking point and the loser earns none. The ranking reward sums to one, so it's constant-sum. Subtracting 0.5 from each payoff gives an equivalent zero-sum model for those ranking points.
+
+Now introduce a separate progression reward of 20 experience points for completing the match. A player who quits early receives none, and the other player still receives the completion reward.
+
+| Outcome | Total ranking points | Total experience |
+|---|---:|---:|
+| A wins, both finish | 1 | 40 |
+| B wins, both finish | 1 | 40 |
+| A wins after B quits | 1 | 20 |
+
+The ranking payoff remains constant-sum, but the total experience awarded varies. If players value experience as well as ranking, their incentives may change. A player who's unlikely to win could still benefit from completing the match.
+
+That doesn't make the competitive match less competitive. You're measuring different things at different levels of the game. Don't combine ranking points and experience into a single utility number without deciding how players trade one for the other.
+
+When you investigate quitting or win trading, specify which rewards players can earn together and which rewards require someone else to lose. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy exploits]] and [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]].
+
 ## Further Reading
 
 - Nash, John F. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.

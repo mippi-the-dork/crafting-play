@@ -279,6 +279,26 @@ Prototype the same raid objective with two reward rules: personal loot only, and
 
 Make sure the experiment serves the wider experience. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] can help connect intended behavior to integration, reliability and timing. [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] examines how a future encounter can change today's incentives.
 
+## What happens when smaller groups become more productive?
+
+Return to the earlier coalition example. A single player can produce 2 units of value, a pair can produce 7, and all three can produce 12. Assume those units can be transferred between members and that agreements are binding.
+
+Now imagine you're tuning a party-size bonus and you increase what any pair can earn without changing the full group's reward.
+
+| Value produced by any pair | Full group value | Can the equal split of (4, 4, 4) satisfy every pair? |
+|---:|---:|---|
+| 7 | 12 | Yes |
+| 8 | 12 | Yes, each pair receives exactly 8 |
+| 9 | 12 | No |
+
+At a pair value of 9, can another split of 12 solve the problem? No. Any stable allocation must give at least 9 to A and B combined, at least 9 to A and C, and at least 9 to B and C. Adding the three requirements counts every player's allocation twice. Twice the full reward is 24, but the requirements add up to 27. The core is empty.
+
+If each pair can earn 9, the full group needs to produce at least 13.5 units to make an equal split satisfy all three pair constraints. That's a property of this symmetric, transferable reward model, not a rule for party-size scaling in every game.
+
+You don't have to solve retention solely with a larger reward. Smaller groups may lose access to certain content, take longer to find replacements or have fewer useful abilities. Those differences change the model. Decide which of them you actually want players to care about, then test whether groups of different sizes remain worth forming.
+
+See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives and resources]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
 ## Further Reading
 
 - Nash, John F. (1951). *Non-Cooperative Games*. Annals of Mathematics, 54(2), 286-295.

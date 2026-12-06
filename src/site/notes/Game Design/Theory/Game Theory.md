@@ -35,54 +35,54 @@ Start with the definition and basic concepts below, then look at the case studie
 ## 3. Player Decision-Making
 
 - ### Understanding Player Psychology
-    - Planned: distinguish player preferences, biases and observed behavior from model assumptions.
+    - Explore [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|player behavior]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]]. A dedicated treatment of strategic preferences and biases is planned.
 
 - ### Risk and Reward in Games
-    - Planned: model the possible outcomes of a choice, including uncertainty, cost and individual preferences.
+    - Start with [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|trade-offs]]. Further work will address risk preferences in strategic models.
 
 - ### Impact of Game Mechanics on Decision-Making
-    - Planned: examine how information, resources, timing and constraints affect decisions.
+    - See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] for information, resources, timing and constraints.
 
 ## 4. Strategy Development and Implementation
 
 - ### Building and Balancing Game Strategies
-    - Planned: identify dominant strategies, trade-offs and counterplay.
+    - Study [[Game Design/Theory/Nash Equilibrium\|best responses and dominant strategies]] alongside [[Game Design/Combat Design/Defense and Counterplay\|counterplay]].
 
 - ### Adaptive Strategies in Multiplayer Games
-    - Planned: examine learning, adaptation and shifts in player strategy over time.
+    - Start with [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|live balance changes]]. Further work will address changing strategies over time.
 
 - ### Examples of Strategic Gameplay in Popular Games
-    - Planned: explore worked examples with explicit players, choices and payoffs.
+    - Explore the [[Game Design/Theory/Analysis of Successful Game Designs\|case studies]] for worked examples with explicit players, choices and payoffs.
 
 ## 5. Game Balancing Through Game Theory
 
 - ### Ensuring Fair Play and Competitiveness
-    - Planned: separate strategic balance, competitive integrity and perceived fairness.
+    - Compare [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrity]] with [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and the strategic models above.
 
 - ### Balancing Game Mechanics and Player Abilities
-    - Planned: compare matchups and accessibility across skill levels and contexts.
+    - Start with [[Game Design/Combat Design/Combat Balancing and Tuning\|combat balancing]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|mechanic tuning]]. A dedicated treatment of strategic matchups across skill levels is planned.
 
 - ### Case Studies of Game Balancing
-    - Planned: analyze a balance decision using evidence and stated assumptions.
+    - Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to test a change in one of the [[Game Design/Theory/Analysis of Successful Game Designs\|case-study models]].
 
 ## 6. Economic Models and Resource Management
 
 - ### Economic Systems in Game Design
-    - Planned: examine incentives, scarce resources and exchange in game economies.
+    - Start with [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|economy fundamentals]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]].
 
 - ### Trade, Auctions, and Resource Allocation
-    - Planned: model bargaining, bids and resource allocation.
+    - See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity and resource allocation]]. A dedicated treatment of bargaining and auctions is planned.
 
 - ### Player Interaction through Economic Models
-    - Planned: design for trade and cooperation while considering exploitation and asymmetric information.
+    - See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy exploits]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]]. Further work will address asymmetric information in trade.
 
 ## 7. Artificial Intelligence and Game Theory
 
 - ### AI Decision Making in Games
-    - Planned: distinguish strategic models from other approaches to AI behavior, such as state machines and planning.
+    - Start with [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI decision making]] for the distinction between strategic models and other approaches to AI behavior.
 
 - ### Designing Intelligent and Adaptive AI Opponents
-    - Planned: investigate opponent behavior, uncertainty and difficulty without requiring optimal play.
+    - Use the [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI behavior practice exercise]] to test opponent behavior. A dedicated treatment of adaptive strategic opponents is planned.
 
 - ### Future Trends in AI and Game Design
     - Planned: examine game-theoretic AI research and its practical limits.
@@ -93,7 +93,7 @@ Start with the definition and basic concepts below, then look at the case studie
     - Planned: distinguish strategic interaction between characters from ordinary branching choices. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 - ### Dynamic Game Environments
-    - Planned: examine decisions whose consequences depend on an evolving game state.
+    - See [[Game Design/Theory/Repeated Games and Strategies\|repeated interaction]] and [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|the Breath of the Wild case study]]. Further work will address state-dependent strategic models.
 
 - ### Player Engagement through Interactive Design
     - Planned: investigate how strategic choices affect behavior, without assuming they produce engagement.
@@ -104,7 +104,7 @@ Start with the definition and basic concepts below, then look at the case studie
     - Apply the ideas to selected games as design interpretations, not claims about the developers' methods.
 
 - ### Lessons from Popular Video Games
-    - Planned: compare cases and identify lessons worth testing.
+    - Use the comparison method in [[Game Design/Theory/Analysis of Successful Game Designs\|case-study analysis]] to identify lessons worth testing.
 
 - ### Interviews with Game Designers
     - Planned: add attributed developer interviews where available.
@@ -129,7 +129,24 @@ Start with the definition and basic concepts below, then look at the case studie
     - Start with John Nash's 1950 paper and Martin Osborne's introductory text. Further citations appear in individual concept pages.
 
 - #### Game Theory Software and Tools
-    - Planned: evaluate tools for constructing payoff matrices, finding equilibria and simulating behavior.
+    - Start with [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|simulation]]. A dedicated comparison of equilibrium-solving tools is planned.
+
+## Pick a model based on the problem you're trying to solve
+
+If you're new to strategic models, don't try to read the entire history before applying one. Start with a design problem you can describe in a few sentences and pick the smallest model that captures it.
+
+| If you're asking... | Start here |
+|---|---|
+| Is there an option that beats every other choice? | [[Game Design/Theory/Nash Equilibrium\|Best responses and equilibrium]] |
+| Can both sides benefit from the same outcome? | [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Payoff structures]] |
+| Would a smaller group leave for a better reward? | [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Coalitions and agreements]] |
+| Does today's choice change tomorrow's behavior? | [[Game Design/Theory/Repeated Games and Strategies\|Repeated interaction]] |
+| Is the player making a choice under uncertainty without a strategic opponent? | [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and outcome distributions]] |
+| Does the player know enough to make the choice? | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] |
+
+Build a small payoff table, then give those choices to two testers. Write down their understanding of the situation before showing the calculated result. If their behavior differs from the model, find out whether they valued different things, misunderstood a rule or found an option you hadn't considered.
+
+For hands-on practice, start with the [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]] or the [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]]. The [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|game mathematics practice exercise]] is useful if the calculations themselves are unfamiliar.
 
 ## Further Reading
 

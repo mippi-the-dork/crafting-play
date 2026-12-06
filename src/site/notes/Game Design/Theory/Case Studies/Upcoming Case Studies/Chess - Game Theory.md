@@ -51,6 +51,28 @@ Chess shows how a small set of piece rules can create a large decision space thr
 
 Build a fictional two-player grid game with three piece roles and a short horizon. Draw its game tree by hand, compare best responses and test whether the rules produce predictable but interesting outcomes. Review [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]] and [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]].
 
+## Search depth is a design constraint
+
+Return to the earlier game tree. Suppose you're implementing a turn-based opponent and it has already evaluated move B, whose worst reply gives the maximizing player 0. It then explores move A and finds the reply worth -1.
+
+There's no need to examine A's other reply to know that A can't beat B under minimax. The opponent can choose the -1 reply, even if another reply would be worth +1. This is an example of alpha-beta pruning, which skips branches that can't change the minimax decision.
+
+```mermaid
+flowchart TD
+    S["Choose a move"] --> B["B: worst reply 0"]
+    S --> A["A: opponent reply -1"]
+    A --> C["Skip remaining replies"]
+    B --> D["Keep B"]
+```
+
+An AI with limited search time may stop before reaching the end of the game. It then needs an evaluation function, an estimate of the value of the current position. That estimate isn't the same as a known win or loss.
+
+If you're designing an opponent with adjustable difficulty, separate search depth from errors in evaluation. A shallow opponent can still make good local moves. An opponent using a poor evaluation function may repeatedly sacrifice useful pieces for no understandable reason.
+
+Try the same small board position with two different search limits. Record which moves change and whether those changes look believable to a player. See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
+
+For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of Alpha-Beta Pruning* (1975).
+
 ### References
 
 International Chess Federation (FIDE), *Laws of Chess* (2023). John Nash (1950), *Equilibrium Points in N-Person Games*. The game tree is original and does not describe a specific actual chess position.

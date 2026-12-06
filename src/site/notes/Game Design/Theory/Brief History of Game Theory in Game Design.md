@@ -301,6 +301,26 @@ Aumann's research on repeated games helps explain how the prospect of future int
 
 Schelling studied bargaining, threats, deterrence, commitments and coordination. A focal point (also called a Schelling point) is a choice people may coordinate on without explicit agreement because it stands out to them. Think of two separated teammates choosing to meet at the most recognizable landmark. A focal point can help people coordinate, but a credible promise or threat depends on whether carrying it out will actually make sense.
 
+## Which historical ideas belong in your design toolkit?
+
+The development of mathematical game theory wasn't driven solely by games as entertainment. Many of the tools came from research into economics, negotiation and conflict, then became useful for examining the decisions players make.
+
+| Research direction | Question you might ask in game design |
+|---|---|
+| Von Neumann's minimax (1928) | What can an opponent force regardless of my choice? |
+| Nash's equilibrium (1950-1951) | Can either player improve by changing their own strategy? |
+| Selten's subgame perfection (1965) | Would a planned threat still be worth carrying out when the time comes? |
+| Harsanyi's games of incomplete information (1967-1968) | What can a player infer about another agent's unknown preferences or type? |
+| Repeated interaction | Does today's decision change how others respond tomorrow? |
+
+Selten's work matters when the timing of decisions matters. A player might threaten to destroy a valuable structure after an opponent defects, but if that would hurt the player making the threat more than leaving it intact, the threat may not be credible when executed.
+
+Harsanyi's work helps distinguish uncertainty about the game itself, such as another player's type or payoff, from uncertainty about moves already made. These are different ways a strategic model can represent missing information.
+
+For the historical and formal context, see Reinhard Selten, *Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit* (1965), and John C. Harsanyi, *Games with Incomplete Information Played by "Bayesian" Players*, Parts I-III (1967-1968). Their 1994 Nobel lectures offer related explanations.
+
+Try reading [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] and [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] with the question of timing in mind, then compare [[Game Design/Theory/Case Studies/Among Us - Game Theory\|hidden roles in Among Us]].
+
 ## Further Reading
 
 - Paul Walker, *A Chronology of Game Theory* (September 2012).

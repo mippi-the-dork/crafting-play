@@ -267,6 +267,28 @@ Return to the dungeon coordination table. Suppose you want players to choose Lef
 
 **Check your reasoning:** The first change doesn't eliminate Right/Right. A player still drops from 3 to 0 by switching alone. In the second case, if switching alone gives a player 4 instead of 3, Right/Right is no longer an equilibrium. Communication or a shared route signal could help players coordinate in the third case, but the strategic model would need to specify how they use that information.
 
+## Solve a mixed equilibrium with unequal route values
+
+Suppose an attacker can enter from either the north or south, and a defender can guard one route. This fictional zero-sum model gives the attacker 3 for an unguarded north entry and 1 for an unguarded south entry. A guarded entry is worth -1. The defender receives the negative of each payoff.
+
+| Attacker / Defender | Guard north | Guard south |
+|---|---:|---:|
+| Enter north | -1 | 3 |
+| Enter south | 1 | -1 |
+
+If the defender guards north with probability q, entering north gives an expected payoff of 3 - 4q. Entering south gives -1 + 2q. Equating them gives q = 2/3.
+
+If the attacker enters north with probability p, guarding north leaves the attacker an expected payoff of 1 - 2p. Guarding south leaves them 4p - 1. Equating these gives p = 1/3.
+
+The equilibrium attacker payoff is 1/3. The defender's is -1/3. The attacker enters north less often despite its higher unguarded value because the defender has a stronger incentive to protect it.
+
+> [!example]- Try a different payoff
+> Change the unguarded north entry from 3 to 5. Keeping every other payoff the same, the defender must guard north with probability 3/4 to make the attacker indifferent. The attacker enters north with probability 1/4 to make the defender indifferent.
+
+Don't treat these frequencies as target usage rates. They rely on the payoffs being accurate, the players optimizing the stated objective and neither player observing the other's decision before committing. Real route frequency can vary with map knowledge, skill and equipment.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to change one payoff at a time and compare equilibria. For a related exercise, see [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|the Fortnite route model]].
+
 ## References
 
 - Nash, John F., Jr. (1950). *Equilibrium Points in N-Person Games*. Proceedings of the National Academy of Sciences, 36(1), 48-49.

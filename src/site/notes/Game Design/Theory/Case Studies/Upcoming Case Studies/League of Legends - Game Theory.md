@@ -48,6 +48,23 @@ Prototype a team objective with two roles, an alternate personal resource goal a
 
 See [[Game Design/Theory/Game Theory\|Game Theory]], [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]].
 
+## Lower the cost of trying to coordinate
+
+Use the earlier contest-or-farm matrix. If p is the chance your teammate contests, your expected payoff is 5p for contesting and 2 + p for farming. Contesting becomes the better choice above p = 0.5.
+
+Suppose you change a fictional objective so a lone contesting player can escape with a small benefit worth 1 instead of losing everything. Keep the other outcomes the same.
+
+| A / B | Contest | Farm |
+|---|---:|---:|
+| Contest | (5, 5) | (1, 3) |
+| Farm | (3, 1) | (2, 2) |
+
+The expected payoff for contesting is now 1 + 4p. It's better than farming when p exceeds 1/3. Both players farming remains an equilibrium, but a player needs less confidence in their teammate to justify trying to contest.
+
+You can also change what players know rather than changing the rewards. An early indication that a teammate intends to join might change their belief about p. That only helps if the indication is trustworthy and there's time to respond.
+
+Test the reward change and the communication change separately. Record aborted attempts, the time between a teammate's signal and their arrival, and the outcome when only one player commits. See [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]].
+
 ### References
 
 Riot Games, *How to Play League of Legends*. The model describes a simplified coordination problem, not empirical League of Legends rewards or developer intent.

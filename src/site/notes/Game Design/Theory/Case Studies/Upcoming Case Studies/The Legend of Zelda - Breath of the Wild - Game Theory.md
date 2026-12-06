@@ -48,6 +48,22 @@ Greybox a camp with two entry routes, a movable object and a shared interaction 
 
 Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]], [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] and [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] for related design considerations.
 
+## Put a value on scouting
+
+In the previous route model, let p be the chance the enemy is alerted. The direct route is worth 5 - 8p and the alternate route is worth 3 - p. They're equal at p = 2/7, or about 28.6%.
+
+Suppose p is 25%. Without more information, the direct route has an expected payoff of 3, compared with 2.75 for the alternate route.
+
+Now give the player a scouting action that reveals the enemy's state without changing it. If the information is perfect, they can take the direct route when the enemy is unaware and the alternate route when alerted.
+
+Expected payoff with scouting = 0.75 × 5 + 0.25 × 2 = 4.25.
+
+The extra information is worth 1.25 payoff units before accounting for its cost. If scouting costs more than that in the same units, a risk-neutral player who trusts the model would be better off choosing directly.
+
+In a game, scouting might cost time, a consumable or exposure. The warning signs might be imperfect too. Test what players actually learn from your environment, whether they can act on it, and what happens when the information is outdated.
+
+Try building an encounter with a readable lookout position and a riskier shortcut. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to assess the cues and the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|level design practice exercise]] to test route decisions.
+
 ### References
 
 Nintendo, *The Legend of Zelda: Breath of the Wild* official features overview. Dohta, Fujibayashi and Takizawa (2017), GDC presentation named above. The numerical decision model is a fictional teaching example.

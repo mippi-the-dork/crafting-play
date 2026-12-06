@@ -158,6 +158,25 @@ Use task feedback, meeting results and clear role information according to what 
 | Are both teams able to respond? | Win rates by settings, map, experience and role composition |
 | Is social play accessible? | Participation, communication barriers and moderation incidents |
 
+## Evidence should change suspicion, not settle it
+
+Imagine a social deduction prototype with four possible suspects, exactly one of whom is secretly hostile. Before seeing any evidence, you assign each suspect a 25% chance of being hostile.
+
+You then see a suspicious action from one suspect. For this fictional example, assume a hostile player would produce that clue 80% of the time and an innocent player would produce it 20% of the time.
+
+| Suspect state | Prior probability | Chance of clue | Joint probability |
+|---|---:|---:|---:|
+| Hostile | 0.25 | 0.8 | 0.20 |
+| Innocent | 0.75 | 0.2 | 0.15 |
+
+Given the clue, the chance the suspect is hostile is 0.20 / (0.20 + 0.15), or about 57%. This is Bayes' rule, a way to update a probability using new evidence.
+
+The clue is informative but isn't proof. It matters how often innocent players have legitimate reasons to behave suspiciously. The probabilities here aren't measured from Among Us, and you shouldn't assume separate clues are independent of one another.
+
+Test what changes when a clue is shared privately, announced to the group or revealed after a vote. Record false accusations separately from correct identifications. A clue that everyone interprets the same way may still introduce a poor social dynamic if the group has no useful way to investigate further.
+
+See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
 ### References
 
 Innersloth, *Among Us* official game overview and *FAQ*. John Nash (1950), *Equilibrium Points in N-Person Games*. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] for further study of repeated interactions.
