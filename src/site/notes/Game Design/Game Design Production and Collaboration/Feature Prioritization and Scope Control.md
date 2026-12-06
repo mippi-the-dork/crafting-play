@@ -73,3 +73,31 @@ Agree on the decision that cannot be removed without changing the intended exper
 The level designer should not have to personally solve every tool interaction or AI issue to preserve the experience. Agree on the shared gameplay requirements and let the relevant disciplines resolve the implementation. Use the smallest playable test that answers the remaining question before investing in content production.
 
 See [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction#Make the fantasy a decision rule\|the pillar example]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]].
+
+## Copy-ready feature trade-off card
+
+Compare a feature with the cheapest plausible alternative that preserves its intended outcome. A cut isn't free if it changes save data, network state, content, UI or other features. Ask the affected disciplines to estimate their own work.
+
+```markdown
+### Feature trade-off
+- Current problem or desired outcome:
+- Required player behavior:
+- Current feature:
+- Alternative or smaller version:
+- Evidence of value:
+- Build and upkeep cost:
+- Dependencies and required access:
+- What is lost if reduced or removed:
+- Work displaced by keeping it:
+- Decision and owner:
+- Migration and validation checks:
+- Conditions for revisiting:
+```
+
+| Option for the fictional tracker | Trade-off |
+|---|---|
+| Automatically recommend routes | Requires route evaluation and may remove player judgment |
+| Communicate creature behavior | Supports learning, requires readable cues |
+| Keep observation unaided | Lower feature cost, may leave information inaccessible |
+
+Compare the options against the intended experience, not the number of features. Confirm with engineering and UX what the options cost. If a required cue or accessibility feature is involved, preserve the outcome even if its implementation changes. Use [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check]] for changes to an existing build and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] to record the outcome.

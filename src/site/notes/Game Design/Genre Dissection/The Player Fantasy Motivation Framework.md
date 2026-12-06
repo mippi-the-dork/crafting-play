@@ -256,15 +256,17 @@ Express the desired experience in a sentence a team can test: "I want to feel li
 
 ```mermaid
 flowchart TD
-    A["Intended experience"] --> B["Situation the player faces"]
-    B --> C["Information and options"]
-    C --> D["Player decision"]
-    D --> E["Rules and outcome"]
-    E --> F["Player interprets the result"]
-    F --> G["Observe and ask what mattered"]
-    G --> H["Revise the design or the promise"]
+    A["Set intent"] --> B["Create situation"]
+    B --> C["Show options"]
+    C --> D["Player decides"]
+    D --> E["Rules resolve"]
+    E --> F["Player reads result"]
+    F --> G["Gather evidence"]
+    G --> H["Revise"]
     H --> B
 ```
+
+Gather evidence by observing the action and asking what mattered to the player. Revise the design or the promise based on what remains unsupported.
 
 The chain is a working design tool, not a theory about how every player develops a particular emotion. A designer can author the situation, rules and feedback. They cannot prescribe what someone must feel.
 
@@ -289,16 +291,17 @@ Give the player both tools and enough resources to use either. Show different tr
 | Revisit | Apply the learned behavior in changed terrain | Knowledge remains useful beyond the first job |
 
 ```mermaid
-flowchart LR
-    A["Observe behavior"] --> B["Choose an approach"]
-    B --> C["Use a tool"]
+flowchart TD
+    A["Observe behavior"] --> B["Choose approach"]
+    B --> C["Use tool"]
     C --> D{"Route safe?"}
-    D -->|No| E["Read the new situation"]
-    E --> B
-    D -->|Yes| F["Reopen the crossing"]
-    F --> G["Changed conditions"]
+    D -->|No| B
+    D -->|Yes| F["Reopen crossing"]
+    F --> G["Conditions change"]
     G --> A
 ```
+
+If the route is still unsafe, reassess the situation before choosing another approach.
 
 A designer could make the screen highlight the correct tool as soon as the tracks appear. That would remove the preparation decision but might help players learn the rule during an introductory job. A later job can remove the answer while preserving understandable clues. Decide when assistance teaches the player and when it makes the player unnecessary.
 
@@ -342,6 +345,27 @@ See [[Game Design/Advanced Systems and Economy Design/Character Builds and Speci
 | Check whether the fantasy survives progression | [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates#Check the experience at progression milestones\|The progression snapshots]] |
 | Give the team a shared decision rule | [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction#Make the fantasy a decision rule\|The pillar example]] |
 | Gather evidence without telling players what to feel | [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback#Find out what success meant to the player\|The interview example]] |
+
+## Copy-ready fantasy alignment worksheet
+
+Use this before adding a feature that claims to support a player fantasy. Describe the player's work, not just the character's abilities.
+
+```markdown
+### Fantasy alignment card
+- Intended experience:
+- Situation the player faces:
+- What the player can perceive:
+- Choice they make:
+- Action they perform:
+- Consequence they can understand:
+- Behavior that would support the promise:
+- Behavior that would challenge it:
+- Smallest test:
+```
+
+In Marsh Warden, a loud lure doesn't prove the player feels like a field specialist. The player needs enough information to predict its effect, decide where it belongs, act and learn from the result. If the game selects the placement, the player might feel well equipped but not particularly skilled at reading creature behavior.
+
+Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept worksheet]] to test the promise and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]] to decide what evidence would change the design.
 
 ## Further reading
 

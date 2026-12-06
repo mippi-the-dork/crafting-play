@@ -94,15 +94,16 @@ Ask players about specific moments in a follow-up interview. Look at their actio
 Marsh Warden can begin with quiet observation, move to a moment of risk while a tool is deployed, and end with relief when the crossing becomes safe. These moments aren't simply a schedule of music and lighting changes. They follow what the player is doing.
 
 ```mermaid
-flowchart LR
-    A["Observe from safety"] --> B["Recognize danger"]
-    B --> C["Commit to an approach"]
-    C --> D{"Result understood?"}
-    D -->|No| E["Clarify the state or recover"]
-    E --> B
-    D -->|Yes| F["Resolve the danger"]
-    F --> G["See the consequence"]
+flowchart TD
+    A["Observe safely"] --> B["Spot danger"]
+    B --> C["Choose approach"]
+    C --> D{"Result clear?"}
+    D -->|No| B
+    D -->|Yes| F["Resolve danger"]
+    F --> G["See consequences"]
 ```
+
+If the result isn't clear, the player needs a way to clarify the state or recover before making another attempt.
 
 A creature might move closer before the lure takes effect. This can create tension if the player knows what to watch for and understands their escape options. If the feedback is delayed or contradictory, the same moment may be frustrating because they cannot tell whether the tool worked.
 

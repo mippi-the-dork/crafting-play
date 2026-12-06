@@ -41,10 +41,10 @@ For further study, Subset Games' official Into the Breach description identifies
 In a fictional settlement defense game, the player starts a round with six construction units. A wall costs four units and slows an incoming threat. A workshop costs three and produces two additional units after each completed round. The player cannot buy both in round one.
 
 ```mermaid
-flowchart LR
-    A["Read next threat"] --> B["Allocate construction"]
+flowchart TD
+    A["Read next threat"] --> B["Plan construction"]
     B --> C["Resolve round"]
-    C --> D["Update defenses and resources"]
+    C --> D["Update defenses<br/>and resources"]
     D --> A
 ```
 

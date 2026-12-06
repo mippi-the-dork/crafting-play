@@ -202,6 +202,15 @@ Game theory is the formal study of strategic interaction. It isn't another name 
 - [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] - Investigate problems in a playable build and agree on tests, changes and production trade-offs.
 - [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy Workbook]] - Study a released game or closed milestone and document lessons with their evidence.
 
+For a shorter task during production, use these copy-ready tools:
+
+- [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question\|Idea card]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Copy-ready fantasy alignment worksheet\|fantasy alignment card]]
+- [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|Concept test card]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|prototype test card]]
+- [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|Mechanic contract]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|diagnosis card]]
+- [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|Prediction card]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|observation record]]
+- [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|Decision record]] and [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control#Copy-ready feature trade-off card\|feature trade-off card]]
+- [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook#Quick worksheet: extract a lesson you can reuse\|Design lesson card]]
+
 Use these in the order that fits your project. If you're already in production, you can start with the health check. If you're studying a shipped game, start with the autopsy.
 
 ### Analysis Papers

@@ -74,6 +74,27 @@ The prediction is supported only by the evidence you gather. A small early test 
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]]. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting practice exercise]] to record the observations and next question.
 
+## Write a testable prediction
+
+Use this when someone says a feature will be more fun, more readable or more satisfying. What would a player do differently if the claim were true? What would make the team change its mind?
+
+```markdown
+### Prediction card
+- Decision:
+- Hypothesis:
+- Alternative explanation:
+- Prediction if hypothesis is right:
+- Prediction if alternative is right:
+- Comparable starting conditions:
+- Observable measure:
+- Result needed for the next decision:
+- Limits:
+```
+
+Example: a better creature reaction cue should help players explain the grazer's movement after placing the lure. If the problem is instead a misunderstood sound rule, players may see the reaction but predict the wrong movement before using the device. Record both predictions and design the test to distinguish them.
+
+A prediction isn't a target to chase by excluding inconvenient observations. If the sample is small, the outcome can inform another test without establishing a population-wide effect. Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|the observation record]] to capture events and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]] if the result is ambiguous.
+
 ## Further reading
 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).

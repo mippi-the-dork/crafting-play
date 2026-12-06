@@ -95,6 +95,36 @@ If the rule changes during iteration, update the specification, the related test
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]].
 
+## Copy-ready mechanic contract
+
+Use this for a rule small enough to test on its own. A teammate should be able to reproduce the expected behavior without knowing what was said in the original meeting.
+
+```markdown
+### Mechanic contract
+- Intended player decision:
+- Inputs and eligibility:
+- Starting state:
+- Rule and units:
+- Expected state transition:
+- Feedback on success:
+- Feedback on rejection:
+- Interruptions and recovery:
+- Dependencies and ownership:
+- Functional cases:
+- Experience question:
+```
+
+For a sound lure, define placement eligibility, range, eligible creatures, what happens while the device is active, and what happens when its effect ends. Leave actual values to the project rather than copying arbitrary tuning from another game.
+
+| Test case | Expected result |
+|---|---|
+| Valid placement | Device activates once and applicable creatures react |
+| Invalid placement | No activation or resource spend, reason communicated |
+| Interruption | Defined cleanup, consistent device and creature states |
+| Repeated request | No duplicate spend or effect if the rule forbids it |
+
+These cases establish behavior, not whether the player feels like a capable field specialist. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype test card]] to investigate that question. If a case fails, use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]] before tuning.
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*, second edition.

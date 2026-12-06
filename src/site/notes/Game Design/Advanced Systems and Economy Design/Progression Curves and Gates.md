@@ -73,7 +73,7 @@ For Marsh Warden, define three test snapshots before building the entire campaig
 | Late | Combine knowledge and equipment across several jobs | Restore a larger route with changing conditions |
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Learn a rule"] --> B["Apply the rule"]
     B --> C["Combine rules"]
     C --> D["Choose a wider plan"]

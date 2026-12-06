@@ -69,6 +69,37 @@ Use these three classifications to organize your findings. A system may fit more
 
 
 
+## Quick worksheet: extract a lesson you can reuse
+
+A useful retrospective records the conditions where something worked or failed, not just whether a team liked it. Use one card per decision. Internal teams can cite their own builds and test records. External studies can record visible behavior and public evidence, but cannot establish a team's private reasoning.
+
+```markdown
+### Design lesson card
+- Game, build and situation:
+- Intended experience (documented or inferred):
+- What was observed:
+- Evidence and limitations:
+- Explanation and alternatives:
+- Change made or proposed:
+- Result after the change (if tested):
+- Lesson and where it applies:
+- Where it may not apply:
+- Next project question:
+- Confidence: Observed / Hypothesis / Supported / Unresolved
+```
+
+**Worked example: Marsh Warden.** Imagine the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|health check]] led to a cue that announces the grazer's reaction without suggesting a route. In a hypothetical follow-up, players in a new crossing describe why the device worked and make their own placement choices.
+
+| Record | Example |
+|---|---|
+| Observation | Players use the reaction cue to understand the effect |
+| Proposed lesson | Communicate the result of a tool without automatically solving the next decision |
+| Applies when | Learning and applying creature behavior is the intended challenge |
+| Does not automatically apply | A game whose intended challenge is rapid execution after a route is known |
+| Open question | Can players still perceive the cue with supported audio and visual settings? |
+
+This is a sample of how to write a lesson, not proof that one cue works for every audience. Preserve the link to the original question and its test conditions. In the next project, start from the lesson as a hypothesis rather than treating it as a universal rule. See [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question\|the idea card]] to capture that hypothesis and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]] to test it.
+
 # Phase 1: Core Fantasy & Load-Bearing Wins
 
 ### Step 1: Concept Guardrail
@@ -493,7 +524,6 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 > **Teardown Type:** [ ] Internal Post-Mortem | [ ] External Game Teardown  
 > **Core Genre Hybrid:** [e.g., FPS + RTS / Action RPG + Automation]  
 > **Auditors / Analysts:** [Names / Disciplines]  
-> **Date:** [YYYY-MM-DD]
 
 ---
 

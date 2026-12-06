@@ -239,15 +239,13 @@ None of these designs needs the mechanical structure of the other two to fulfill
 
 For the action version, build one crossing and one repair interaction. For adventure, use a clue that leads to a repair decision rather than an objective marker that reveals the answer. For strategy, represent three lighthouses with competing demands and see whether the order of repairs matters.
 
-```mermaid
-flowchart TD
-    A["Shared lighthouse premise"] --> B["Action: crossing"]
-    A --> C["Adventure: investigation"]
-    A --> D["Strategy: allocation"]
-    B --> E["Measure route and execution"]
-    C --> F["Measure inference and discovery"]
-    D --> G["Measure planning and consequences"]
-```
+The same lighthouse premise needs a different test for each genre.
+
+| Genre | What to measure |
+|---|---|
+| Action | Route choice and execution |
+| Adventure | Inference and discovery |
+| Strategy | Planning and consequences |
 
 When reviewing a pitch, ask the team to show the smallest complete loop for each proposed activity. For each, record the decision, feedback, failure and reason to repeat it. If the loops require three entirely different prototypes, consider whether the project can support them before building production systems.
 

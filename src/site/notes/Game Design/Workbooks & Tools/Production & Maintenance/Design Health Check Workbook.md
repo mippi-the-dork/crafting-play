@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review date and acceptance test for each change.
+> **Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review plan and acceptance test for each change.
 
 # How to Use This Workbook
 
@@ -59,6 +59,39 @@ A **Red Flag Warning** is a reason to investigate, not an automatic diagnosis. C
 |**Path C: Surgical Cut**|Completely excise a feature from the build and re-route its resource inputs directly to systems that are already working.|When a feature takes massive programming/art time to maintain but adds almost no fun for the player.|_"If a feature absorbs disproportionate time, evaluate value, dependencies and removal cost."_|
 
 
+
+## Quick worksheet: turn a symptom into a decision
+
+Use this for one specific problem in a playable build. Don't start by listing features to cut. Start with the intended experience and the actual event. This record can be completed by a designer and reviewed with the relevant implementation owner.
+
+```markdown
+### Design health card
+- Build and situation:
+- Intended behavior:
+- Observed behavior and evidence:
+- Expected versus actual rule:
+- Possible explanations:
+- Smallest test to distinguish them:
+- Proposed action and dependencies:
+- Owner:
+- Functional acceptance checks:
+- Player experience check:
+- Decision: Keep / Change / Investigate / Defer / Remove
+- Remaining risks and follow-up:
+```
+
+**Worked example: Marsh Warden.** In an invented prototype session, a player places the sound lure behind a screen and the grazer moves away. The player believes the lure failed because the screen blocked their view. That observation is not evidence that the lure needs more range.
+
+| Candidate cause | Check |
+|---|---|
+| Rule does not work | Verify creature response at known lure distances |
+| Hidden result | Keep rules unchanged and add a consistent readable cue |
+| Misunderstood tool | Ask the player to predict what happens before placement |
+| Poor encounter layout | Compare a layout with a clear view of the creature |
+
+Suppose the functional check passes. A plausible next test is a cue that communicates the creature's reaction without revealing the safest path. Design owns the intended information and behavior. Audio, UX and engineering determine how to implement a readable cue with supported settings. QA verifies predictable behavior and regressions. Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]] to track competing explanations and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] to record the action.
+
+This is an illustrative investigation, not a real playtest finding. After the fix, rerun the task with comparable conditions and include a new crossing. When the milestone closes, carry only supported findings into [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook#Quick worksheet: extract a lesson you can reuse\|the autopsy worksheet]].
 
 # Phase 1: Core Loop & Playtest Reception Audit
 
@@ -525,7 +558,6 @@ The **Mid-Dev Design Health Brief** records decisions, proposed cuts, owners and
 > **Build Version Audited:** [e.g., v0.4.2-alpha]  
 > **Target Milestone:** [e.g., Vertical Slice / Alpha Lock]  
 > **Lead / Team:** [Names / Disciplines Involved]  
-> **Date:** [YYYY-MM-DD]
 
 ---
 

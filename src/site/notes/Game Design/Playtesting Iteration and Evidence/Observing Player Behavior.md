@@ -67,6 +67,30 @@ Use test footage and event records only for the purpose agreed with participants
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback#Find out what success meant to the player\|player interviews]].
 
+## Copy-ready observation record
+
+Record one row per meaningful event. A tester's explanation belongs beside the event, not in place of it. Use sequence numbers to keep the order.
+
+```markdown
+### Session record
+- Build / fixture:
+- Participant code and relevant experience:
+- Task and instructions:
+- Starting state and settings:
+- Event number:
+- State before action:
+- Player action:
+- Game response:
+- Player explanation (if offered):
+- Moderator help:
+- Observation versus interpretation:
+- Follow-up question:
+```
+
+In a fictional crossing session, the player puts a lure behind a screen, the grazer moves, and the player says nothing happened. The observation is that the creature moved and the player reported no effect. The interpretation is that the response may be hard to perceive. A log could support the first statement, but the second needs another test.
+
+Use a participant code rather than collecting unnecessary identifying data. Retain the conditions that matter to the design question. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Run a session\|the session exercise]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] when the observations are ready for review.
+
 ## Further reading
 
 - Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in *Games User Research*.

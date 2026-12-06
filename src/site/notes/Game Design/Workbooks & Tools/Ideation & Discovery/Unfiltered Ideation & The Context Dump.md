@@ -32,6 +32,35 @@ Before proceeding to the exercises, adopt the following rules for this stage:
     
 - **Prioritize Raw Intent Over Organization:** Messy clarity is better than pristine ambiguity. Don't worry about formatting, grammar, or polished terminology during the dump phase.
 
+## Quick worksheet: turn an idea into a question
+
+Use this when someone has a pitch but the team isn't ready to commit to a feature. Fill one out for an idea that affects the way the game plays. Capture the idea without promising to build it.
+
+```markdown
+### Idea card
+- Idea or problem:
+- Intended player experience:
+- What the player would actually do:
+- Why this might support the experience:
+- Assumption we haven't tested:
+- What is outside this idea:
+- Smallest next investigation:
+- Decision owner:
+- Status: Exploring / Testing / Accepted / Rejected
+```
+
+**Worked example: Marsh Warden.** This fictional project carries through the four workbooks. See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|the original design example]] for its creature and tool rules. A team member proposes an automatic tracker that highlights the safest crossing.
+
+| Field | Example entry |
+|---|---|
+| Intended experience | Feel like a capable field specialist |
+| Player action | Observe a reed grazer and decide where to place a sound lure |
+| Assumption | An automatic tracker helps players learn without making observation unnecessary |
+| Out of scope | A full tracking upgrade tree |
+| Next investigation | Compare behavior clues with a direct route suggestion in one crossing |
+
+Keep the tracker in exploration until the question is answered. It is not a confirmed pillar just because it appears in the pitch. If the idea needs a playable test, continue to [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept worksheet]]. If the intent is still vague, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Turn a promise into playable work\|the player fantasy framework]].
+
 ## Phase 1: The Unfiltered Spew (Stream-of-Consciousness Capture)
 
 The goal is to capture ideas while they're fresh. Don't stop to polish sentences or turn them into tasks.
@@ -306,6 +335,6 @@ Using the 5 Context Buckets, the developer parses the raw dump:
   * *Current Hypotheses:* We cannot lock down component upgrade costs until average loot yield per run is benchmarked in greybox testing.
 ```
 
-Before sharing the brief, record the date, version, owner, evidence behind confirmed decisions and next review. If the audience or player fantasy is still unclear, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. For reading game states without relying on a single sensory cue, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
+Before sharing the brief, record the version, owner, evidence behind confirmed decisions and next review. If the audience or player fantasy is still unclear, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. For reading game states without relying on a single sensory cue, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
 Keep the brief separate from approved work. [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept development and pre-production]] explains how an idea moves into a test and then a production commitment.

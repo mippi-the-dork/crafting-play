@@ -37,13 +37,13 @@ For further study, Jesse Schell, *The Art of Game Design: A Book of Lenses*, sec
 Build three rooms with a movable block, two switches and a door. A switch stays active only while something rests on it. The first room demonstrates one switch and one block. In the second, the player must leave a block on one switch and stand on the other to illuminate a shared indicator. In the third, provide two blocks and place both switches far enough from the door that standing on either switch cannot keep it open while crossing. The player must work out how to leave the blocks on the switches.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Observe state"] --> B["Form hypothesis"]
     B --> C["Try a move"]
     C --> D["Read the result"]
     D --> E{"Goal reached?"}
     E -->|No| B
-    E -->|Yes| F["Apply rule in a new room"]
+    E -->|Yes| F["Apply rule elsewhere"]
 ```
 
 The moment loop is hypothesis and test. The room loop is solve a constraint. The puzzle sequence develops a mental model that later rooms can challenge. Do not change what activates the switches between rooms without introducing a new rule.

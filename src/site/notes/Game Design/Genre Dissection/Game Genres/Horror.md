@@ -39,15 +39,16 @@ For further study, Alistair Hope's GDC talk *Building Fear in Alien: Isolation* 
 The player needs to carry a fuse across a dark service corridor. They can hear a creature through the vents, see open vents in the ceiling and shelter in a maintenance alcove. The intended experience is anticipation followed by a decision to expose themselves, not a continuous chase.
 
 ```mermaid
-flowchart LR
-    A["Hear a possible threat"] --> B["Look for evidence"]
+flowchart TD
+    A["Hear threat"] --> B["Seek evidence"]
     B --> C{"Cross or wait?"}
-    C -->|Cross| D["Expose yourself"]
-    C -->|Wait| E["Observe from shelter"]
-    E --> B
-    D --> F["Reach shelter or escape"]
+    C -->|Cross| D["Risk exposure"]
+    C -->|Wait| B
+    D --> F["Reach safety"]
     F --> A
 ```
+
+Waiting means observing from shelter rather than risking exposure. Crossing puts the player in danger until they reach safety.
 
 Use a short corridor with a single threat and no combat. Give the creature a patrol rule that changes when the player makes noise. Provide at least one cue before it enters the crossing. Build a second crossing where the same rule applies but the geometry changes.
 

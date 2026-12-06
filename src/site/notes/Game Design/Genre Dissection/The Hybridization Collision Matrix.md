@@ -163,16 +163,18 @@ Imagine a rescue game combining exploration and weapon-based action. During an e
 If upgrades permanently increase combat power and ammunition is easy to replace, defeating every threat may become the obvious long-term plan. The exploration route may be mechanically valid but economically unattractive. This is a possible collision between local resource costs and longer-term progression, not proof that all players will prefer fighting.
 
 ```mermaid
-flowchart LR
-    A["Choose route"] --> B["Fight"]
-    A --> C["Bypass"]
-    B --> D["Combat reward"]
+flowchart TD
+    B["Fight"] --> D["Combat reward"]
     D --> E["Stronger weapons"]
     E --> B
-    C --> F["Preserve resources"]
-    B --> G["Complete rescue"]
-    C --> G
 ```
+
+The diagram isolates the reinforcing combat reward. Both routes can complete the rescue, but their other effects differ.
+
+| Route | Other effect |
+|---|---|
+| Fight | Earn upgrades that make future fights more attractive |
+| Bypass | Preserve resources without earning combat upgrades |
 
 Compare two versions: one with the original rewards and another where the rescue awards eight points and defeating the threat grants none. Keep ammunition and routes unchanged. Observe whether players consider both paths, when they fight and what they think progression rewards. If bypassing is now always faster and safer, the revised reward may have exposed a separate encounter design problem.
 

@@ -54,6 +54,34 @@ A one-room stealth prototype may test whether moving between cover creates an in
 
 Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]].
 
+## Copy-ready prototype test card
+
+Use a card per decision, even if several cards share the same test map. A prototype can pass its functional checks and still leave the design question unanswered.
+
+```markdown
+### Prototype test
+- Decision this test informs:
+- Prototype version and fixture:
+- Intended player experience:
+- Rules that must work before testing:
+- Variables held constant:
+- Variable or situation under test:
+- Task and instructions:
+- Evidence and decision criteria:
+- Limits:
+- Result: Supported / Challenged / Unresolved
+- Next action:
+```
+
+| Example | What to verify |
+|---|---|
+| Paper resource choices | Costs and rewards match the specified rules |
+| Movement gym | Input, camera and collision represent the intended action |
+| Creature crossing | Same movement and lure rules across variants |
+| Quest mockup | Players receive the information needed to make the choice |
+
+If the test breaks because the prototype's rules are wrong, repair the fixture and rerun rather than scoring that session as a failed concept. Record discarded sessions and why. For a full concept decision, use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept worksheet]]. For a working example of collecting evidence, see [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Define the record\|the playtesting exercise record]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997).

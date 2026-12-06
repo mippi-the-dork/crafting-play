@@ -52,6 +52,29 @@ Record which findings were resolved, which were deferred and why. If you intenti
 
 Take five findings from a playtest or use the table above. Assume the team has time for three small changes or investigations. Choose what to address now, what to defer and what to escalate. Explain the cost of being wrong about each decision. Then write one acceptance criterion and one design-validation question for the most important change.
 
+## Copy-ready decision record
+
+One record should explain what changes, why, how the team will know it worked and who owns the decision. Keep linked evidence and dependencies with it.
+
+```markdown
+### Design decision
+- Finding ID and build:
+- Intended experience:
+- Evidence and confidence:
+- Severity, reach and access impact:
+- Candidate actions:
+- Decision and rationale:
+- Work or dependencies affected:
+- Owner and implementation partners:
+- Functional acceptance check:
+- Experience validation question:
+- Follow-up or reason for deferral:
+```
+
+Example: a missing creature response cue blocks informed decisions. A reproducible implementation defect gets fixed and regression tested. A cue that works but is easy to miss becomes a targeted experience test. An optional cosmetic effect with no demonstrated contribution can wait, unless it is needed for accessibility or another supported outcome.
+
+Don't prioritize by adding unrelated numbers into a single score. Explain what the priority would change and what other work must move. Use [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control#Copy-ready feature trade-off card\|the feature trade-off card]] if the change affects committed scope.
+
 ## Further reading
 
 - Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in *Games User Research*.

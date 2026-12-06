@@ -59,6 +59,33 @@ The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] provid
 
 Pick one observed difficulty. List five possible contributing conditions without proposing solutions yet. For each, predict something you would see if it were true. Choose the cheapest test that would help distinguish at least two of them. Record a remaining alternative explanation even if the first change helps.
 
+## Copy-ready diagnosis worksheet
+
+Start with one event, not one preferred explanation. Add a row for any plausible competing explanation. This helps a team avoid changing a working mechanic because its result was hard to read.
+
+```markdown
+### Diagnosis card
+- Build, fixture and starting state:
+- Expected outcome:
+- Actual event:
+- Evidence (recording, log or reproducible steps):
+- Player explanation, if known:
+- Candidate cause A / predicted event / test:
+- Candidate cause B / predicted event / test:
+- Candidate cause C / predicted event / test:
+- Result and remaining uncertainty:
+- Owner and next action:
+```
+
+| First question | Next check |
+|---|---|
+| Did the game follow its own rules? | Reproduce the event with a known input and state |
+| Did the player perceive the outcome? | Compare the same rule with a readable cue |
+| Did they understand the choice? | Ask for a prediction before action |
+| Did they dislike an understood result? | Test the trade-off against the intended experience |
+
+A problem can have more than one cause. A clear cue might improve comprehension without improving a poor risk/reward choice. When you change either, record a functional check and an experience check. Carry the finding into [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check]] or use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] to clarify the intended rule.
+
 ## Further reading
 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).

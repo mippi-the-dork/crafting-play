@@ -44,6 +44,20 @@ The four workbooks support different points in development. Use [[Game Design/Wo
 
 The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] and [[Game Design/Level and Encounter Design/Level and Encounter Design\|level and encounter design]] sections provide concrete material to test. Their practica are intentionally small enough to run a session without an engine. As you study, keep a question, an observation and a proposed next step for each design experiment. Don't turn every observation into a feature request.
 
+## Tools for your next test
+
+Pick the record that answers the question in front of you. A small test doesn't need a full workbook.
+
+| Question | Tool |
+|---|---|
+| What would change our mind? | [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|Prediction card]] |
+| What does the test need to represent? | [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|Prototype test card]] |
+| What happened during play? | [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|Observation record]] |
+| Why might it have happened? | [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|Diagnosis card]] |
+| What should we do with the finding? | [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|Decision record]] |
+
+Use the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Deliver your study\|practice exercise deliverable]] to run a complete small study. For a larger production review, go to [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check]].
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), *Games User Research* (2018).

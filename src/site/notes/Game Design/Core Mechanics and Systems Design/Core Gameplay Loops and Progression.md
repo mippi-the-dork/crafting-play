@@ -101,14 +101,14 @@ The Marsh Warden job might begin with observing a creature, choosing a tool and 
 | Return and prepare for a new job | Build on learned knowledge | Repeated menu work replaces the field activity |
 
 ```mermaid
-flowchart LR
-    A["Observe and prepare"] --> B["Resolve a job"]
-    B --> C["See the settlement change"]
-    C --> D["Choose the next job"]
+flowchart TD
+    A["Observe and prepare"] --> B["Resolve job"]
+    B --> C["See changes"]
+    C --> D["Choose next job"]
     D --> A
-    B --> E["New tools or lessons"]
-    E --> A
 ```
+
+After a job, settlement changes, new tools or lessons can all affect the player's next preparation. The loop shows the repeating activity rather than every possible reward.
 
 Record a complete session rather than a single successful encounter. In a fictional ten-minute trace, a player may spend six minutes comparing items and two minutes in the field. That isn't automatically wrong. It is a reason to ask whether managing equipment is an intended activity or a cost created by the interface.
 

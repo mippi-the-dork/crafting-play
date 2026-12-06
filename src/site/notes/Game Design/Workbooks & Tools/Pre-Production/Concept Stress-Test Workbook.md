@@ -74,6 +74,40 @@ These three options are useful starting points. Choose a combination or record w
 
 4. **Check the brief.** Before writing prototype tasks, confirm that the scope includes everything needed to answer the current questions.
 
+## Quick worksheet: make a concept testable
+
+Choose one promise that would make you reconsider the pitch if it failed. Keep this record beside the prototype, not buried in a large design brief. The following is a smaller starting point for the full phases below.
+
+```markdown
+### Concept test card
+- Player promise:
+- Required player decision:
+- Information and actions required:
+- Risky assumption:
+- Prototype and representative situation:
+- Functional checks:
+- Evidence to collect:
+- What would support or challenge the assumption:
+- What the test cannot establish:
+- Decision after the test:
+- Owner and next test:
+```
+
+**Worked example: Marsh Warden.** Following the [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump#Quick worksheet: turn an idea into a question\|idea card]], compare two versions of the same crossing. In A, clues show how the creature reacts to sound. In B, the same clues include a recommended lure placement. Keep tool range, creature movement, layout and controls unchanged.
+
+| Before testing | Example |
+|---|---|
+| Decision | Should the tracker recommend a placement or communicate behavior? |
+| Functional check | The same lure draws the grazer in both versions |
+| Success evidence | Player predicts what the creature will do, chooses a placement and explains the result |
+| Challenge | A revealed placement leads to completion without understanding |
+| Transfer check | Try a different crossing without a suggested placement |
+| Limit | This test cannot tell us whether a full campaign retains players |
+
+Choose the version and the interpretation in advance. If neither provides readable information, test the feedback before deciding whether the fantasy works. If both work, consider the different player experiences rather than declaring the fastest completion the winner. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype test card]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]] to prepare the actual session.
+
+When a playable build exists, unresolved questions and observed problems go to [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check worksheet]].
+
 # Phase 1: Unpacking the Raw Pitch (Deconstruction)
 
 ### Step 1: Concept Guardrail
@@ -561,7 +595,6 @@ This **Preproduction Brief** records the current design hypothesis, key interact
 
 > **Status:** Preproduction / Concept Validation  
 > **Author:** [Developer / Team Name]  
-> **Date:** [YYYY-MM-DD]  
 > **Primary Reference Triad:** [Game A] + [Game B] + [Game C]
 
 ---
