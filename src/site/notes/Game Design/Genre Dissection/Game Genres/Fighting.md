@@ -211,3 +211,21 @@ Readable effects are especially important with several attacks on screen. Traini
 **Dragon Ball FighterZ (2018)**: Autocombos, Super Dash, assists and Sparking offer entry points and advanced team routes. Study how a simple input can still require situational judgement.
 
 **Tekken Tag Tournament 2 (2012)**: Tag Assaults and solo-versus-team options change combo, recovery and team management decisions while preserving three-dimensional fighting.
+
+## Measure a response window in frames
+
+For a hypothetical attack blocked by an opponent, suppose the attacker can act again after 18 frames and the defender after 12 frames. The defender has a six-frame advantage.
+
+$$
+18-12=6\ \text{frames}
+$$
+
+| Defender action | Startup (frames) | Fits before attacker recovers? |
+|---|---:|---|
+| Quick strike | 4 | Yes |
+| Heavy strike | 9 | No |
+
+For this simplified example, the first active frame occurs at the stated startup time and the attacker can defend as soon as recovery ends. Distance, invulnerability, hitboxes, input buffering and same-frame resolution can change the result. At 60 simulation frames per second, six frames last 0.1 seconds. Do not assume the simulation frame rate matches the display refresh rate.
+
+> [!EXAMPLE]- Why doesn't the quick strike punish?
+> If the blocked attack pushes the defender outside the quick strike's reach, the timing can be favorable without a successful punish. Test the available response at the actual spacing.

@@ -175,3 +175,24 @@ Shop probabilities, upgrades, rerolls and economy create a second system of risk
 **Super Auto Pets (2021)**: Team lineup, ordering, purchases and triggered abilities illustrate a compact approach to automated combat, including asynchronous play.
 
 [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|Game AI decision architecture]] offers approaches for designing agent behavior in strategy games.
+
+## Test the opportunity cost of a commitment
+
+In a fictional strategy prototype, a player has 6 supply and earns another 2 at the beginning of the next round. They can spend 4 on a unit now, or save for an upgrade that costs 7.
+
+| Decision | Supply next round before spending | Upgrade available? |
+|---|---:|---|
+| Recruit now | 4 | No |
+| Save | 8 | Yes |
+
+The unit may prevent losses immediately, but buying it delays the upgrade. The spreadsheet arithmetic only establishes when each option becomes available. It doesn't determine which choice is strategically better.
+
+```mermaid
+flowchart TD
+    A[Current supply] --> B[Choose purchase]
+    B --> C[Resolve pressure]
+    C --> D[Receive income]
+    D --> E[Review options]
+```
+
+Test one scenario where immediate defense is important and another where the player has time to invest. If saving wins both scenarios, the unit may not justify its opportunity cost. If recruitment is compulsory in both, the upgrade may exist only on paper.

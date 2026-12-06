@@ -257,6 +257,21 @@ Compare the base encounter with an optional mastery goal, such as demonstrating 
 
 Octalysis can help you name proposed incentives. It doesn't establish the psychological effect of a particular implementation. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] offers a separate research-based perspective on need satisfaction, and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]] examines how the payout changes decisions. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|healthy engagement]].
 
+## Check whether an incentive displaces the original reason to play
+
+In a fictional rescue encounter, players receive a commendation for getting a survivor to safety. A second version grants a commendation for finishing quickly, whether the survivor makes it out or not.
+
+| Question | Rescue commendation | Speed commendation |
+|---|---|---|
+| What is rewarded? | Survivor's safe arrival | Short completion time |
+| What might players stop doing? | Taking unnecessary risks | Helping the survivor |
+| What should we observe? | Rescue attempts and tradeoffs | Abandoned rescues and route choice |
+
+> [!WARNING] More engagement is not proof of a better incentive
+> A reward can make a player repeat an action while undermining the experience the action was meant to support. Check what behavior the reward actually encourages before increasing its value.
+
+Include the behavior that would make you remove the incentive in your test plan. That gives the design team a decision rule instead of a list of desirable motivations.
+
 ## Further reading
 
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.

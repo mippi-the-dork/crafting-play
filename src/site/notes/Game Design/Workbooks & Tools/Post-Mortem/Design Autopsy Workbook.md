@@ -660,3 +660,20 @@ The **Design Autopsy Brief** is a place to record findings, proposed redesigns a
 Keep a dated evidence record with each phase output (build, observation, source, competing explanations, confidence, proposed test and owner). Use [[Game Design/Theory/Analysis of Successful Game Designs\|Analysis of Successful Game Designs]] for examples of analytical scope and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] when the subject is still in production. For game feel, see Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008). For connecting rules to player experience, see Robin Hunicke, Marc LeBlanc and Robert Zubek, [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/) (2004).
 
 The [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff and release readiness]] chapter connects the autopsy to what the team needs to maintain and support the feature afterward.
+
+## Separate observation, explanation and recommendation
+
+A teardown can be useful without privileged information about production. Record the difference between the behavior you reproduced and your explanation for it.
+
+| Record | Example |
+|---|---|
+| Observation | In a replay, players repeatedly abandon a side route after seeing its reward. |
+| Interpretation | The route's travel time may exceed its perceived value. |
+| Alternative | The entrance cue may be unclear, or players may already have enough of the reward. |
+| Proposed test | Keep the route and cue unchanged. Compare two reward values. |
+| Transferable question | What makes an optional detour worth its opportunity cost? |
+
+> [!WARNING] Don't attribute an intention you cannot establish
+> A mechanic that appears awkward may be the result of a constraint, a deliberate tradeoff or an unrecognized problem. Without contemporary evidence from its creators, treat your account as a design interpretation.
+
+In the brief, record the version, mode and reproduction steps alongside the observation. A recommendation for a different game should state which conditions need to be similar before applying it.

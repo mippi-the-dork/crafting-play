@@ -49,6 +49,29 @@ Try changing one variable, such as lateral grip, with everything else fixed. Che
 
 Read [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|vehicle handling and game feel]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for fidelity decisions.
 
+## Read split times instead of only lap times
+
+For the short test track above, imagine two runs with the same total lap time. The following timings are hypothetical.
+
+| Segment | Run A (s) | Run B (s) |
+|---|---:|---:|
+| Approach | 5 | 5 |
+| Hairpin and exit | 6 | 8 |
+| Sweeping corner and exit | 9 | 7 |
+| Total | 20 | 20 |
+
+```mermaid
+xychart-beta
+    x-axis ["A hairpin", "B hairpin", "A sweep", "B sweep"]
+    y-axis "Seconds" 0 --> 10
+    bar [6, 8, 9, 7]
+```
+
+The chart shows the two corners in isolation. A total time of 20 seconds conceals two different driving performances. The next question is why Run A handles the hairpin better but loses time through the sweeping corner. Inspect speed at entry and exit, braking input and corrections before deciding which handling parameter to tune.
+
+> [!TIP] Compare the exit, not just the corner
+> A faster entry can leave the vehicle poorly positioned for the next straight. End each measured segment far enough after the corner to capture the consequence of the exit.
+
 # Simulative Racing
 
 Simulative racing attempts to represent selected aspects of real vehicle performance and race operation. No simulation reproduces every variable. The desired fidelity depends on whether the audience is learning driving technique, motorsport strategy or simply enjoying a believable vehicle.

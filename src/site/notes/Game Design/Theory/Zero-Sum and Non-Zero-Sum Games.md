@@ -180,6 +180,21 @@ That doesn't make the competitive match less competitive. You're measuring diffe
 
 When you investigate quitting or win trading, specify which rewards players can earn together and which rewards require someone else to lose. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy exploits]] and [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]].
 
+## Check a payoff model before classifying it
+
+For an outcome $o$, let $u_i(o)$ denote player $i$'s payoff. For $n$ players, the total is
+
+$$
+S(o)=\sum_{i=1}^{n}u_i(o)
+$$
+
+If $S(o)=0$ for every outcome in the model, it is zero-sum. If $S(o)=c$ for a fixed constant $c$, subtract $c/n$ from each player's payoff to create a zero-sum representation. If the total differs across outcomes, that transformation cannot make every total zero.
+
+> [!EXAMPLE]- Can both players benefit?
+> Two rival prospectors each earn 3 credits if they work separately. Sharing a tool gives both 4 credits. Stealing the tool gives the thief 6 and the other player 1. The totals are 6, 8 and 7. This is a non-constant-sum model even though theft creates a competitive advantage. The credits are fictional payoffs, not measured player satisfaction.
+
+When modeling a game with several reward currencies, write the payoff unit beside each table. If you don't have a defensible conversion between currency, reputation and time, show separate payoff tables rather than inventing a combined score.
+
 ## Further Reading
 
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.

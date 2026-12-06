@@ -697,6 +697,26 @@ If you test the relationship intervention, keep essential route information equi
 
 This is a Crafting Play application inspired by Freeman's character and emotional design work, not a named technique from his book. [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11]] can help identify candidate motivations, and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|emotional bonds]] examines the relationship itself. Try applying the approach in [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]].
 
+## Map the opportunity for an emotional response
+
+```mermaid
+flowchart TD
+    A[Build relationship] --> B[Present choice]
+    B --> C[Allow judgment]
+    C --> D[Show consequence]
+    D --> E[Allow reflection]
+```
+
+The diagram describes authored opportunities, not a sequence of emotions every player will experience. For the Floodline Rescue example, the survivor's earlier behavior establishes context for the decision to spend the battery.
+
+| Moment | Designer's question |
+|---|---|
+| Before the choice | Does the player have a reason to care? |
+| During the choice | Is there enough time and information to weigh the options? |
+| After the choice | Can the player recognize what their decision changed? |
+
+If the player never understood the survivor was in danger, increasing the intensity of the music won't repair the missing information. First test the player's understanding, then investigate how presentation and consequences affect their response.
+
 ## Further Reading
 
 - Freeman, David E. (2003, copyright 2004). [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.

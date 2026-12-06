@@ -495,6 +495,23 @@ Try asking the player what they were considering at the junction, before introdu
 
 These are hypotheses informed by 6-11, not categories you can reliably assign to a person from one action. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] helps examine how the relationship gives the rescue meaning, and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] provides a separate account of need satisfaction. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]].
 
+## Separate a motivation from its consequence
+
+```mermaid
+flowchart TD
+    A[Situation] --> B[Player motive]
+    B --> C[Chosen action]
+    C --> D[Consequence]
+    D --> E[Reported emotion]
+```
+
+Two players spend the battery in Floodline Rescue. One wants to protect the survivor and the other wants to see the next area. Both take the same action, but a change to the survivor's relationship may affect the first player more than the second.
+
+Write an alternative explanation beside every proposed motivation. Then choose a test that separates the explanations without changing the basic mechanical task.
+
+> [!EXAMPLE]- Change the reason, not the route
+> Keep the rescue paths, battery cost and timing identical. In one version, establish a relationship with the survivor before the choice. In another, provide only functional instructions. Ask what players were trying to accomplish and compare their reasoning. A difference in choice frequency alone is not sufficient to identify an emotion or instinct.
+
 ## Further Reading
 
 - Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters.

@@ -57,6 +57,26 @@ GameFlow gives you design review questions. It doesn't tell you whether a partic
 
 A player can appreciate a game that makes them feel uncomfortable. An intended uncomfortable experience shouldn't be mistaken for an error just because it isn't pleasant. Nor should the designer use that intention to excuse an unreadable interface.
 
+## Follow a problem to a testable cause
+
+```mermaid
+flowchart TD
+    A[Observe play] --> B[Find obstacle]
+    B --> C[Compare causes]
+    C --> D[Test one change]
+    D --> E[Observe again]
+```
+
+During the rescue encounter, suppose three testers stop at the bridge. Stopping alone doesn't tell us whether their concentration, sense of control or understanding of the goal is the issue.
+
+| Possible cause | Keep constant | Change |
+|---|---|---|
+| Exit purpose unclear | Controls and route cost | Establish what each exit leads to |
+| Battery cost unclear | Goal and route geometry | Show charge before commitment |
+| Choice is deliberate | Both routes and their cues | Nothing initially. Ask what they weighed. |
+
+Test the changes separately. If both are introduced at once, successful navigation won't tell us which information was missing. Record whether the player hesitates, what they inspect and what they say they expect to happen. Neither a faster choice nor a shorter session is by itself evidence of greater enjoyment.
+
 ## Further reading
 
 - Sweetser, Penelope and Peta Wyeth. *GameFlow: A Model for Evaluating Player Enjoyment in Games*. ACM Computers in Entertainment, Vol. 3, No. 3, 2005, Article 3A, sections 3-5.

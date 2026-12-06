@@ -338,3 +338,24 @@ Using the 5 Context Buckets, the developer parses the raw dump:
 Before sharing the brief, record the version, owner, evidence behind confirmed decisions and next review. If the audience or player fantasy is still unclear, use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|The Player Fantasy Motivation Framework]]. For reading game states without relying on a single sensory cue, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
 Keep the brief separate from approved work. [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept development and pre-production]] explains how an idea moves into a test and then a production commitment.
+
+## Trace an idea from the context dump to a decision
+
+An idea from Rust & Shadow's raw notes might say: "It'd be cool if every scavenged item had a story." That can imply a handcrafted narrative system, environmental traces or simply meaningful item placement. Preserve the original thought, but don't treat it as a feature requirement.
+
+```mermaid
+flowchart TD
+    A[Raw idea] --> B[Find intent]
+    B --> C[Form hypothesis]
+    C --> D[Small test]
+    D --> E[Record decision]
+```
+
+| Stage | Example |
+|---|---|
+| Intent | Finding supplies should tell players something about previous occupants. |
+| Hypothesis | Item placement alone may communicate the history. |
+| Test | Dress two rooms with the same supplies but different contextual arrangements. |
+| Decision | Keep, revise or defer based on what players infer. |
+
+Retain rejected alternatives in the context brief with the reason for rejection. That prevents the next discussion from reopening the same idea without new evidence.

@@ -299,6 +299,30 @@ You don't have to solve retention solely with a larger reward. Smaller groups ma
 
 See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives and resources]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
 
+## Compare the reward for leaving a coalition
+
+Using the three-person example above, the following chart shows the total reward available to a coalition of each size, not each member's share.
+
+```mermaid
+xychart-beta
+    x-axis "Members" [1, 2, 3]
+    y-axis "Total reward" 0 --> 12
+    bar [2, 7, 12]
+```
+
+For an allocation $(x_A,x_B,x_C)$, the grand coalition distributes 12 units. A two-member coalition can earn 7 by leaving, so each pair must receive at least 7 in the proposed allocation if we want to rule out a profitable departure in this model.
+
+| Allocation | Smallest pair share | Can a pair improve by leaving? |
+|---|---:|---|
+| (4, 4, 4) | 8 | No |
+| (5, 4, 3) | 7 | No |
+| (6, 3, 3) | 6 | Yes |
+
+> [!TIP] Test the least rewarded pair
+> Examine which players have the weakest reason to remain in the group. A high total reward for the whole team doesn't establish that every member has a reason to stay.
+
+This check assumes members can redistribute their reward freely. If the game gives each role a nontransferable reward, or leaves players unable to communicate and commit, the coalition model needs different assumptions.
+
 ## Further Reading
 
 - Nash, John F. (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.

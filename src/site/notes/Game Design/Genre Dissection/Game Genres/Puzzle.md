@@ -193,3 +193,17 @@ List plausible alternative answers and the reason the intended answer fits bette
 **Myst (1993)**: Journals, symbols, machines and spatial clues create interdependent puzzles rather than relying only on verbal riddles.
 
 **The Legend of Zelda: Link's Awakening (1993)**: Character requests, item clues and dungeons combine inference with adventure progression, including Face Shrine and ghost-related events.
+
+## Distinguish two possible puzzle rules
+
+A fictional panel displays a lit sequence: 2, 4, 8. The intended rule is to double the previous value. A player might instead infer that the differences increase by two (2, then 4, then 6). Both hypotheses fit the evidence so far.
+
+| Next shown value | Doubling | Increasing differences |
+|---|---|---|
+| 16 | Fits | Doesn't fit |
+| 14 | Doesn't fit | Fits |
+
+Presenting more instances of 2, 4, 8 won't resolve that ambiguity. A fourth value can distinguish these two candidate rules, although many other rules might still fit a finite sequence.
+
+> [!TIP] Write the competing interpretation
+> Before testing, record one plausible incorrect rule that the existing clues support. Choose a clue that separates it from the intended rule. Observe whether players revise their reasoning, rather than simply whether they finish.

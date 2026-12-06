@@ -677,3 +677,25 @@ After each recovery pass, run the same task again with comparable players and co
 If the diagnosis calls for changing a shared rule, use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] to identify the affected content and teams before committing a fix.
 
 When the problem concerns an entire region or unexpected NPC behavior, use [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|world validation]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] to isolate the failure.
+
+## Confirm a cut before removing its dependencies
+
+```mermaid
+flowchart TD
+    A[Proposed cut] --> B[Trace dependencies]
+    B --> C[Define replacement]
+    C --> D[Test affected loop]
+    D --> E{Loop works?}
+    E -->|Yes| F[Accept cut]
+    E -->|No| C
+```
+
+Imagine a scavenging game whose separate repair minigame is consuming production time. Before removing it, list every system that depends on its resource sink, success event or failure state. A simpler repair interaction might preserve those functions, but that needs testing.
+
+| Dependency | What must still work? | Verification |
+|---|---|---|
+| Salvage | Material has a use | Check spending over a full route |
+| Gate | Repaired gate changes access | Test success, interruption and reload |
+| Tutorial | Players learn repair | Observe a first-time player |
+
+Removing the feature from the level is not the same as removing every reference to it. Design should specify the expected behavior after the cut. The relevant discipline owners can then assess their changes and test coverage.

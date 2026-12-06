@@ -67,6 +67,10 @@ Try moving the decision before the next wave, or give the player enough room to 
 
 ## Compare wave triggers in a spreadsheet
 
+[Download the encounter wave scheduling workbook (.xlsx)](/downloads/encounter-wave-timing.xlsx). Open it in Excel or import it into Google Sheets through File > Import > Upload. Edit the green cells to compare fixed, clear-based and hybrid triggers without replacing the formulas.
+
+### Build the sheet yourself
+
 Use columns A through E for clear time, fixed spawn time, clear-based spawn time, signed gap for the fixed trigger and signed gap for the clear trigger. Put 6, 10 and 14 in A2:A4, and 10 in B2:B4. Enter these formulas in row 2 and fill down.
 
 | Cell | Formula |
@@ -77,7 +81,17 @@ Use columns A through E for clear time, fixed spawn time, clear-based spawn time
 
 Positive gaps mean waiting after clearing a wave. Negative gaps mean the new wave starts while the old wave is still active. The fixed trigger yields 4, 0 and -4 seconds. The clear trigger yields zero for all three. This assumes no other requirements or spawn delay.
 
-For a hybrid policy that waits at least two seconds after clearing and never starts the wave before 10 seconds, try `=MAX(10,A2+2)` in C2. Check the gap for each clear time. A minimum recovery requirement changes both early and late spawn behavior, so compare it against the intended pressure rather than judging only the total encounter duration.
+To compare all three policies without replacing a formula, add hybrid spawn (s) in F1 and hybrid gap (s) in G1. Put recovery time (s) in A7 and 2 in B7.
+
+| Cell | Formula |
+|---|---|
+| F2 | `=MAX(B2,A2+$B$7)` |
+| G2 | `=F2-A2` |
+
+Fill F2:G2 down through row 4. With a fixed spawn of 10 seconds, the hybrid gaps are 4, 2 and 2 seconds. The supplied workbook also checks for missing or negative inputs.
+
+> [!TIP] Test the slow clear
+> Change the third clear time to 18 seconds. Compare the overlap from the fixed trigger with the recovery time from the hybrid trigger. Decide which risk fits the encounter's intended pressure. Compare recovery time rather than judging only the total encounter duration.
 
 ## Further reading
 

@@ -53,6 +53,33 @@ body.markdown-preview-view main.content {
         display: none;
     }
 
+    /* Practical advice uses the same charcoal surface and blue accent as
+       the article tools, rather than the theme's teal tip palette. */
+    .callout:is([data-callout="tip"], [data-callout="hint"], [data-callout="important"]) {
+        background-color: var(--background-secondary, #292929);
+        border: 1px solid var(--background-modifier-border, #383838);
+
+        > .callout-title {
+            background-color: transparent;
+            color: var(--text-accent, #669edb);
+
+            .callout-title-inner,
+            .callout-icon,
+            .callout-fold,
+            svg {
+                color: inherit;
+            }
+        }
+
+        > .callout-content {
+            background-color: transparent;
+        }
+
+        &.is-collapsible > .callout-title:hover {
+            background-color: color-mix(in srgb, var(--text-accent, #669edb) 10%, var(--background-secondary, #292929));
+        }
+    }
+
     .callout[data-callout="example"] {
         background-color: color-mix(in srgb, var(--text-accent, #669edb) 9%, var(--background-primary, #1e1e1e));
         border: 1px solid color-mix(in srgb, var(--text-accent, #669edb) 32%, var(--background-primary, #1e1e1e));

@@ -708,6 +708,23 @@ This is a filled-in example for the fictional FPS, RTS and automation pitch. The
 | Pass criteria | For this test, players can issue the intended order and return to direct control in the supported scenarios without unexplained failures. Compare whether autopilot changes the tactical cost of switching and introduces unintended exploits. Set a more specific target after the baseline. |
 | Decision and review | Pending. Revisit after the comparison, and before committing to networked implementation. |
 
+## Decide what can enter pre-production
+
+A promising concept and a production-ready concept are not the same decision. Use the following record after the five phases to make unresolved assumptions visible.
+
+| Assumption | Evidence needed | Result | Decision |
+|---|---|---|---|
+| Scavenging creates a reason to risk a rescue | Players voluntarily weigh supplies against rescue opportunities | Not tested | Prototype |
+| Rescue requires a large persistent world | Test a single location with the same tradeoff | Tradeoff worked in one location | Defer world expansion |
+
+- [ ] Each major promise has a playable test or a documented reason it cannot yet be tested.
+- [ ] Dependencies that could invalidate the concept have an owner.
+- [ ] Expensive commitments are separated from reversible prototype decisions.
+- [ ] A failed test has a defined consequence: revise, remove or investigate.
+
+> [!TIP] Keep unresolved assumptions visible
+> A polished concept brief can hide uncertainty. Keep the open decisions near the proposal rather than moving them into meeting notes the next reviewer may never read.
+
 ## Further Reading
 
 Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press.

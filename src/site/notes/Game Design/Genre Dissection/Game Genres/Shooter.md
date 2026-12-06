@@ -52,6 +52,24 @@ Next, shift the cover positions without changing weapon values. If the preferred
 
 Use [[Game Design/Combat Design/Ranged Combat Design\|ranged combat design]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]]. See [[Game Design/Genre Dissection/Game Genres/Action\|Action]] for execution-focused problems that are independent of aiming.
 
+## Compare the same weapon across different encounters
+
+A fictional carbine does 20 damage per shot at its effective range. A single shotgun blast deals 60 at close range. Both can defeat a 60-health target, but the comparison changes when cover interrupts exposure or when the target retreats.
+
+| Encounter condition | What the player must manage |
+|---|---|
+| Short uninterrupted exposure | Damage delivered before the target hides |
+| Moving target across a corridor | Tracking and effective range |
+| Two targets arriving successively | Ammunition and time before the next shot |
+| Limited cover | Position and time spent exposed |
+
+Test the same weapons against the same enemy in several spatial arrangements before changing damage values. If the shotgun is never useful because all encounters begin beyond its range, changing damage alone may never address the intended weapon identity.
+
+> [!TIP] Change one part of the encounter
+> Keep health, enemy behavior and weapon stats constant while changing the engagement distance. Record weapon choice and the player's reason for choosing it.
+
+See [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for the time between threats and opportunities.
+
 # First-Person Shooter
 
 First-person shooters place the viewpoint close to the character's eyes. The player usually aims through the camera, so viewing, movement and weapon control are tightly connected. This perspective can hide the player's own body, nearby obstacles and threats outside the field of view.

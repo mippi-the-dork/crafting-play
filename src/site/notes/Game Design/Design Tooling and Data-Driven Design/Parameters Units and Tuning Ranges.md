@@ -107,6 +107,10 @@ For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Desi
 
 ## Check tuning constraints in a spreadsheet
 
+[Download the tuning range validation workbook (.xlsx)](/downloads/tuning-range-validation.xlsx). Open in Excel or import into Google Sheets through File > Import > Upload. The green cells are inputs. Invalid and missing values are flagged in the validity column, including three blank practice rows.
+
+### Build the sheet yourself
+
 Create a sheet with columns A through D for minimum range (m), maximum range (m), cooldown (s) and validity. Enter the repair tool baseline in row 2: 0.5, 2, 0.8.
 
 In D2 enter:
@@ -125,3 +129,9 @@ Copy the formula down. Try the following rows.
 | 0.5 | 2 | 0 | Pass |
 
 Zero cooldown passes the numeric constraint, but the action still needs a defined zero-cooldown behavior. A pass doesn't imply that the tuning feels good or that the data importer will accept it. Treat the sheet as a design review aid, then test the actual data path.
+
+
+> [!TIP] Test a missing value
+> Remove the cooldown from the first row. The result should change to Check. Enter zero instead and it should change to Pass. A missing value and an explicitly authored zero are different data states.
+
+If your project needs stricter constraints, write them next to the parameter definition before changing the formula. For example, if a particular action must have a strictly positive cooldown, replace `C2>=0` with `C2>0` for that action's validation rule.
