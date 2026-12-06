@@ -51,10 +51,10 @@ The goal of a workshop is to agree on the experience and the dependencies betwee
 
 | Game | What to examine |
 | --- | --- |
-| #The_Last_of_Us | How survival activities and relationships support or complicate the story's treatment of loss and responsibility. |
-| #Red_Dead_Redemption_2 | How Arthur Morgan's relationships, actions and circumstances develop ideas about loyalty and a changing way of life. |
-| #Journey | How movement, the environment, music and optional encounters with another traveler support shared travel. |
-| #Life_is_Strange | How choices, later events and character reactions give the player information about consequences. |
+| The Last of Us | How survival activities and relationships support or complicate the story's treatment of loss and responsibility. |
+| Red Dead Redemption 2 | How Arthur Morgan's relationships, actions and circumstances develop ideas about loyalty and a changing way of life. |
+| Journey | How movement, the environment, music and optional encounters with another traveler support shared travel. |
+| Life is Strange | How choices, later events and character reactions give the player information about consequences. |
 
 These are interpretations of the games, not claims that every mechanic aligns perfectly with a theme or that every player experiences the same emotional response.
 

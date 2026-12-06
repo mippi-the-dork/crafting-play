@@ -330,6 +330,18 @@ Timing matters. Suppose the survivor thanks the player before reaching refuge be
 
 Capture a recording of the whole sequence, not just a screenshot of the junction. Annotate when information arrives, when decisions occur and when the player reports a change in feeling. [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|The Elemental Tetrad]] helps review dependencies across disciplines, while DDE gives you a way to inspect how the authored elements turn into the experience over time. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|the cross-discipline exercise]].
 
+## Compare the experience at different points in play
+
+The first use of a mechanic and its twentieth use are different parts of the design problem. In Floodline Rescue, an unfamiliar battery reader can make the first choice difficult even if the route tradeoff is trivial after players learn the rule.
+
+| Stage | Evidence to gather |
+|---|---|
+| First encounter | Can the player explain what consumes power? |
+| Repeated encounter | Do players adapt when the power budget changes? |
+| Unfamiliar situation | Can they use the same rule to plan a new route? |
+
+Keep the underlying interaction consistent across these tests. A tutorial that solves the choice may make the first result look better without improving the later experience. Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|the observation record]] to compare outcomes at each stage.
+
 ## Further Reading
 
 - Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). [*Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*](https://link.springer.com/chapter/10.1007/978-3-319-53088-8_3). In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.

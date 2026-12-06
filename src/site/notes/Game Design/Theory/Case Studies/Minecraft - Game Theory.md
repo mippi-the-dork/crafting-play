@@ -30,7 +30,7 @@ The generated world distributes materials, structures and environments across sp
 
 This analysis uses a hypothetical persistent multiplayer Survival server. References to faction territory, currency, protection, markets and diplomacy describe possible server configurations, not features every Minecraft player encounters. See [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Sandbox - Open World]] and [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]].
 
-### Nash Equilibrium in #Minecraft
+### Nash Equilibrium in Minecraft
 
 A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses. An established economy or common automation technique isn't enough to demonstrate one. Specify who can change their strategy and what they value.
 
@@ -187,7 +187,7 @@ In ordinary Survival, dropped inventory may be recoverable, with exceptions and 
 
 A lost build may be upsetting because the player spent time creating it, while another player may enjoy rebuilding. Treat these as possible experiences. Use the [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]] to plan emotional objectives without interpreting retaliation as an inevitable response.
 
-## Risk and Reward in #Minecraft
+## Risk and Reward in Minecraft
 
 ### 1. Risks and Rewards for Deep Exploration and Resource Hunting
 
@@ -257,6 +257,20 @@ flowchart TD
 In this setup, harvesting more benefits you immediately but reduces future availability. Whether restraint is worthwhile depends on how much future access matters, what other players do and whether players can coordinate.
 
 Test a visible stock meter, an enforced quota and a voluntary agreement separately. Record how soon scarcity occurs and who loses access when it does. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource sources and sinks]], [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
+## Test a shared resource rule in a small model
+
+Imagine a fictional shared garden that produces 6 harvest units between collection periods. Two players can each gather up to 4 units if stock permits. If both consistently take 3, the reserve stays constant. If both attempt 4, their combined request exceeds new production by 2.
+
+```mermaid
+flowchart TD
+    A[Produce resources] --> B[Players collect]
+    B --> C[Update reserve]
+    C --> D[Observe shortage]
+    D --> A
+```
+
+The model is independent of Minecraft's actual crop growth. Compare a version with visible shared stock against one where players cannot see the reserve. Then compare a collection limit with a voluntary agreement. Decide whether the desired activity is negotiation, individual planning or simply harvesting. The [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Reproduce the balance model in a spreadsheet\|resource balance model]] helps examine the rate mismatch before adding player decisions.
 
 ### References
 

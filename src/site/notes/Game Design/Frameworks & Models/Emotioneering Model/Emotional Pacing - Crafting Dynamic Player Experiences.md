@@ -76,12 +76,12 @@ Use these examples to study how design elements can create pacing, not as proof 
 
 | Game | Design behavior to examine |
 | --- | --- |
-| #The_Last_of_Us (2013) | Threat, scavenging, traversal and conversations create different demands on attention. |
-| #Journey (2012) | Environment, movement, music and encounters with others provide shifts in experience without conventional dialogue. |
-| #Life_is_Strange (2015) | Player decisions, dialogue and discoveries can change the meaning of later scenes. |
-| #God_of_War (2018) | Combat, traversal and conversations provide opportunities for Kratos and Atreus' relationship to become established over time. |
-| #Undertale (2015) | Encounters and the player's approach to them change the tone and consequences of play. |
-| #Red_Dead_Redemption_2 (2018) | Travel, camp life, missions and character interactions let players move between different kinds of demand. |
+| The Last of Us (2013) | Threat, scavenging, traversal and conversations create different demands on attention. |
+| Journey (2012) | Environment, movement, music and encounters with others provide shifts in experience without conventional dialogue. |
+| Life is Strange (2015) | Player decisions, dialogue and discoveries can change the meaning of later scenes. |
+| God of War (2018) | Combat, traversal and conversations provide opportunities for Kratos and Atreus' relationship to become established over time. |
+| Undertale (2015) | Encounters and the player's approach to them change the tone and consequences of play. |
+| Red Dead Redemption 2 (2018) | Travel, camp life, missions and character interactions let players move between different kinds of demand. |
 
 ## Reviewing the pacing
 

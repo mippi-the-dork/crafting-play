@@ -80,9 +80,9 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 ## Examples from games
 
-- #Ori_and_the_Blind_Forest (Moon Studios) uses layered environments, lighting, movement, character animation and music to support exploration, loss and discovery. Look at how the presentation changes with the events of play.
-- #Hellblade: Senua's Sacrifice (Ninja Theory) uses binaural audio for voices as part of Senua's subjective experience. The studio's development diaries discuss these audio techniques. This is a specific artistic depiction, not a universal simulation of psychosis or a guarantee of empathy.
-- #Little_Nightmares (Tarsier Studios) combines character scale, shadow, environmental sounds and Tobias Lilja's composed soundtrack. Listen to the contrast between relatively sparse sections and moments with distinctive music or sound. The score is present, even when ambient details carry much of a scene.
+- Ori and the Blind Forest (Moon Studios) uses layered environments, lighting, movement, character animation and music to support exploration, loss and discovery. Look at how the presentation changes with the events of play.
+- Hellblade: Senua's Sacrifice (Ninja Theory) uses binaural audio for voices as part of Senua's subjective experience. The studio's development diaries discuss these audio techniques. This is a specific artistic depiction, not a universal simulation of psychosis or a guarantee of empathy.
+- Little Nightmares (Tarsier Studios) combines character scale, shadow, environmental sounds and Tobias Lilja's composed soundtrack. Listen to the contrast between relatively sparse sections and moments with distinctive music or sound. The score is present, even when ambient details carry much of a scene.
 
 ## Playtesting presentation
 

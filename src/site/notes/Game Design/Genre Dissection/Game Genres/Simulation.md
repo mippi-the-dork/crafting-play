@@ -50,6 +50,21 @@ Test whether the player can explain why the tank falls, then let them adjust one
 
 Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|economy modeling]] and [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|the systems design practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] when opposition creates the main planning problem.
 
+## Decide how much detail the model needs
+
+Return to the greenhouse prototype. If the tank starts at 8 units and receives 3 per turn while both beds consume 4, it falls by 1 per turn. The following graph shows the reserve assuming no other changes.
+
+```mermaid
+xychart-beta
+    x-axis "Turn" [0, 1, 2, 3, 4, 5]
+    y-axis "Reserve" 0 --> 8
+    line [8, 7, 6, 5, 4, 3]
+```
+
+Suppose you introduce a simulated valve that leaks one unit whenever it is left open. It deserves a place in the model if the player can observe the leak, decide when to close it and understand the resulting change. If the valve simply removes water with no observable cue or countermeasure, it may add complexity without adding a useful decision.
+
+Test one additional variable at a time. The [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Reproduce the balance model in a spreadsheet\|resource balance worksheet]] lets you vary the income and spending assumptions before writing the simulation.
+
 # Life Simulation
 
 Life simulation models aspects of daily life, relationships, schedules, development and personal needs. Some games let the player directly control characters, while others ask the player to influence routines or allocate time.

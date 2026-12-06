@@ -36,9 +36,9 @@ A player rarely knows every opponent's position. Sound, sightlines, minimap rule
 
 # Game Theory Analysis (Nash Equilibrium and Dynamic Equilibria)
 
-## Game Theory Analysis of #Call_of_Duty
+## Game Theory Analysis of Call of Duty
 
-### Nash Equilibrium in #Call_of_Duty
+### Nash Equilibrium in Call of Duty
 
 A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses under a particular payoff model. Common tactics, frequent weapon choices or rapidly changing strategies aren't proof of equilibrium.
 
@@ -91,7 +91,7 @@ Repeated engagements reveal opponent tendencies and allow players to learn route
 
 Players who repeatedly encounter the same group can form expectations about coordination and reliability. Matchmaking, party formation and changing opponents limit what reputation information carries between matches. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]].
 
-### Risk and Reward in #Call_of_Duty
+### Risk and Reward in Call of Duty
 
 #### 1. Risks and Rewards for Aggressive Play
 
@@ -165,6 +165,18 @@ Those rewards are equal when W = 100. Below that value, chasing is the better pe
 This isn't a recommendation to pay everyone for standing in a capture zone. Someone may need to leave the objective to intercept an opponent, and a player collecting points in safety may contribute very little. The win probabilities here are assumptions about a specific situation, not measured Call of Duty behavior.
 
 Try separating the events you reward from the events you measure. Record objective time, successful rotations, support actions and match outcomes. Examine the footage to see whether the player was doing useful work or simply following the scoring rules. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]], [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]].
+
+## Measure local advantage against the objective
+
+In a fictional team objective prototype, one player can defend the capture area or pursue an enemy. Eliminating an enemy might be valuable, but a successful pursuit can still leave the objective exposed.
+
+| Action | Local outcome | Team outcome to check |
+|---|---|---|
+| Stay near the point | Fewer opportunities to pursue | Objective remains protected |
+| Pursue opponent | Possible elimination | Another player may need to defend |
+| Rotate to cover | Less immediate combat | Teammate gains a safer route |
+
+Record the objective state before the decision and after the engagement. Counting eliminations without recording what the team needed at that moment may reward the wrong behavior in the design review. See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives and resources]].
 
 ### References
 

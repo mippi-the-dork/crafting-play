@@ -73,13 +73,13 @@ Players can learn mechanics, infer other people's strategies or change relations
 
 #### Learning and Adaptation
 
-In #Dark_Souls, a player can learn an enemy's attack timing from failed attempts. In #StarCraft, repeated matches can help a player compare build orders. #Portal introduces mechanics through puzzles that require increasingly involved use of them. In #League_of_Legends, players can review the consequences of a failed engagement.
+In Dark Souls, a player can learn an enemy's attack timing from failed attempts. In StarCraft, repeated matches can help a player compare build orders. Portal introduces mechanics through puzzles that require increasingly involved use of them. In League of Legends, players can review the consequences of a failed engagement.
 
 Those are examples of learning through repeated play. Formal repeated-game effects require attention to how the strategic interaction and history affect choices. A tutorial that teaches the next puzzle is not itself a repeated-game model.
 
 #### Reputation and Trust Building
 
-In #Among_Us, a group that plays several rounds together may remember how someone behaved, although roles can change each round. In #Civilization, players may remember whether an ally kept an agreement. In #Dota_2, teammates may learn each other's preferred roles if they play together again.
+In Among Us, a group that plays several rounds together may remember how someone behaved, although roles can change each round. In Civilization, players may remember whether an ally kept an agreement. In Dota 2, teammates may learn each other's preferred roles if they play together again.
 
 Persistent identities and reliable history make reputation possible. Anonymous matchmaking and changing opponents can weaken direct reputation effects. Community reputation can extend beyond a single opponent, but also creates risks of harassment, mistaken identification and exclusion. Design reporting and appeal systems with moderation rather than turning player suspicion into punishment.
 
@@ -93,13 +93,13 @@ A previous outcome can reveal an opponent's habits, provide evidence about a tac
 
 #### Strategy Adjustment Based on Outcomes
 
-A #Civilization player may revisit the cost of war after losing units and trading opportunities. A #StarCraft player may alter a production sequence after discovering it leaves them vulnerable. In #The_Sims, repeated play may teach someone how to manage time, needs and resources more efficiently.
+A Civilization player may revisit the cost of war after losing units and trading opportunities. A StarCraft player may alter a production sequence after discovering it leaves them vulnerable. In The Sims, repeated play may teach someone how to manage time, needs and resources more efficiently.
 
 The last example is mostly learning and state management. Within a strategy campaign, prior actions can alter capabilities, so the game may not be a sequence of identical stage games.
 
 #### Predicting Opponent Behavior
 
-A chess player may study another player's preferred openings. A #Poker player may remember betting patterns from earlier hands, though cards are random and stack sizes can change. A #League_of_Legends team may examine opponents' preferred champions and approaches.
+A chess player may study another player's preferred openings. A Poker player may remember betting patterns from earlier hands, though cards are random and stack sizes can change. A League of Legends team may examine opponents' preferred champions and approaches.
 
 Avoid treating one previous choice as a reliable prediction. In a competitive game, someone may deliberately vary their behavior. Mixed strategies use probabilities over choices, while empirical opponent modeling estimates patterns from evidence. A designer should distinguish the two.
 
@@ -113,10 +113,10 @@ Use variety where it creates different decisions, rather than simply creating mo
 
 | Example | Repeated-play feature | Design question |
 |---|---|---|
-| #No_Mans_Sky | Procedurally generated places to explore | Do variations create new opportunities, or repeat the same decision? |
-| #Tetris and #Candy_Crush_Saga | Increasing demands or varied puzzle layouts, depending on mode and level | Can players apply prior knowledge to the next challenge? |
-| #Left_4_Dead | AI Director changes encounter pacing and population | Are players given time to recover, and can they still understand the threats? |
-| #Civilization | Different civilizations, maps and strategies | Are several approaches worth exploring under different conditions? |
+| No Man's Sky | Procedurally generated places to explore | Do variations create new opportunities, or repeat the same decision? |
+| Tetris and Candy Crush Saga | Increasing demands or varied puzzle layouts, depending on mode and level | Can players apply prior knowledge to the next challenge? |
+| Left 4 Dead | AI Director changes encounter pacing and population | Are players given time to recover, and can they still understand the threats? |
+| Civilization | Different civilizations, maps and strategies | Are several approaches worth exploring under different conditions? |
 
 A director system is not automatically a game-theoretic opponent. The Left 4 Dead example concerns dynamic pacing, not a claim that the system calculates optimal strategies or scales difficulty directly based on player skill.
 
@@ -124,10 +124,10 @@ A director system is not automatically a game-theoretic opponent. The Left 4 Dea
 
 Feedback turns a repeated attempt into an opportunity to learn. Give a player enough information to understand why the action worked.
 
-- Immediate feedback in #Call_of_Duty and many RPGs includes damage information, hit cues, health indicators and objective status. Which of those are exposed depends on the title and mode.
-- Post-match information in #League_of_Legends and #Dota_2 can help players examine builds, objectives and performance. Numbers need context.
-- Tutorial progression in #The_Legend_of_Zelda games and #Portal can prepare players to recognize more complex variations of familiar rules.
-- #Minecraft communities share creations, approaches and lessons. Community tools support learning without needing to be part of the formal stage game.
+- Immediate feedback in Call of Duty and many RPGs includes damage information, hit cues, health indicators and objective status. Which of those are exposed depends on the title and mode.
+- Post-match information in League of Legends and Dota 2 can help players examine builds, objectives and performance. Numbers need context.
+- Tutorial progression in The Legend of Zelda games and Portal can prepare players to recognize more complex variations of familiar rules.
+- Minecraft communities share creations, approaches and lessons. Community tools support learning without needing to be part of the formal stage game.
 
 See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]] and [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|Progression Transparency]] for feedback design.
 
@@ -139,32 +139,32 @@ The games below illustrate different kinds of repeated play. Some allow direct r
 
 | Game | What players may learn or change | Modeling caution |
 |---|---|---|
-| #Counter_Strike series | Opponent tendencies, routes and economy decisions | Rounds can carry equipment and cash across them. |
-| #Mario_Kart series | Courses, timing and item decisions | Item uncertainty and race modes change the model. |
-| #Dota_2 and #League_of_Legends | Team strategies and character interactions | Matchmaking and drafts often change players or rules. |
-| #Dark_Souls series | Attack timing and navigation | Practice against a scripted system is not necessarily a multi-player repeated game. |
-| #Rainbow_Six_Siege | Operator choices, destructible spaces and routes | Different maps, objectives and operators change the stage. |
-| #Hearthstone | Deck construction and opponent patterns | Hidden information and changing decks matter. |
-| #Fortnite | Positioning, map knowledge and loot decisions | Seasons, modes and participants can change. |
-| #Chess | Openings and opponent preferences | A sequence of matches can support history-dependent choices. |
-| #Call_of_Duty: Warzone | Positioning, equipment and squad coordination | Rules, modes and maps vary. |
-| #Among_Us | Communication, deception and recurring group behavior | Roles are typically reassigned between games. |
-| #StarCraft II | Build orders, scouting and responses | Economy changes within a match. |
-| #Rocket_League | Team rotations, timing and reads | Different team compositions alter interactions. |
-| #Street_Fighter series | Opponent reads and tactical adaptations | Match formats and carryover effects vary. |
-| #Civilization series | Diplomacy, resource management and war | Evolving state makes a dynamic model useful. |
+| Counter-Strike series | Opponent tendencies, routes and economy decisions | Rounds can carry equipment and cash across them. |
+| Mario Kart series | Courses, timing and item decisions | Item uncertainty and race modes change the model. |
+| Dota 2 and League of Legends | Team strategies and character interactions | Matchmaking and drafts often change players or rules. |
+| Dark Souls series | Attack timing and navigation | Practice against a scripted system is not necessarily a multi-player repeated game. |
+| Rainbow Six Siege | Operator choices, destructible spaces and routes | Different maps, objectives and operators change the stage. |
+| Hearthstone | Deck construction and opponent patterns | Hidden information and changing decks matter. |
+| Fortnite | Positioning, map knowledge and loot decisions | Seasons, modes and participants can change. |
+| Chess | Openings and opponent preferences | A sequence of matches can support history-dependent choices. |
+| Call of Duty: Warzone | Positioning, equipment and squad coordination | Rules, modes and maps vary. |
+| Among Us | Communication, deception and recurring group behavior | Roles are typically reassigned between games. |
+| StarCraft II | Build orders, scouting and responses | Economy changes within a match. |
+| Rocket League | Team rotations, timing and reads | Different team compositions alter interactions. |
+| Street Fighter series | Opponent reads and tactical adaptations | Match formats and carryover effects vary. |
+| Civilization series | Diplomacy, resource management and war | Evolving state makes a dynamic model useful. |
 
 ### Analysis of Repeated Game Strategies
 
 Compare the information that persists with the information that resets. A repeated match with a fresh state is different from a campaign where every choice changes the next encounter.
 
-#### Risk Management in #Poker
+#### Risk Management in Poker
 
 Poker illustrates strategic interaction under hidden information. Opponents may vary their actions to avoid becoming predictable, and observed patterns can affect later decisions. Memory is useful only if the evidence is relevant. Cards, players, rules and chip stacks can change from hand to hand.
 
 A model of repeated hands with fixed stakes and identical players is a simplification. A tournament with changing stacks, blinds and elimination is a changing-state problem. The example is about how designers represent information and incentives, not gambling advice.
 
-#### Economic Strategies in #StarCraft
+#### Economic Strategies in StarCraft
 
 In StarCraft, allocating minerals and gas to economy, units and technology affects later choices. Investing in expansion can improve future income while leaving fewer resources for immediate defense.
 
@@ -182,19 +182,19 @@ Identify why someone would want another attempt: mastery, discovery, social play
 
 #### Variability and Freshness
 
-Procedural environments in #No_Mans_Sky, alternative story outcomes in #Until_Dawn, run variation in #Hades and #The_Binding_of_Isaac, and day-night cycles in #Minecraft all vary how a player might approach the next task. None guarantees a unique or enjoyable session.
+Procedural environments in No Man's Sky, alternative story outcomes in Until Dawn, run variation in Hades and The Binding of Isaac, and day-night cycles in Minecraft all vary how a player might approach the next task. None guarantees a unique or enjoyable session.
 
 Randomize variables that affect decisions. Preserve enough consistency for players to build expertise. If changing weather removes a viable route, give players a way to recognize the change and respond.
 
 #### Reward Systems for Long-Term Play
 
-Unlocks can introduce new strategies, ranks can show relative performance, and cosmetic rewards can support expression. Examples include rankings and achievements in some #Call_of_Duty modes and cosmetic systems in #Fortnite.
+Unlocks can introduce new strategies, ranks can show relative performance, and cosmetic rewards can support expression. Examples include rankings and achievements in some Call of Duty modes and cosmetic systems in Fortnite.
 
 Check whether rewards encourage learning or merely encourage more hours. Don't punish players for taking a break. If power unlocks affect competition, evaluate advantages for new and returning players separately.
 
 #### Balancing for Skill Disparity
 
-Matchmaking can group players by estimated skill where appropriate. It also has to consider latency, queue time, population and party restrictions. Games like #League_of_Legends and #Dota_2 involve additional team-level considerations.
+Matchmaking can group players by estimated skill where appropriate. It also has to consider latency, queue time, population and party restrictions. Games like League of Legends and Dota 2 involve additional team-level considerations.
 
 Adjustable AI difficulty and practice modes can help learners. Handicaps can support mixed-ability private play if their rules are clear. Separately test formal competitive settings where consistent rules matter.
 
@@ -204,13 +204,13 @@ Give players a reason to reconsider a choice when the situation changes. A large
 
 #### Complex Decision Trees
 
-Branching choices in #Life_is_Strange, strategic planning in #Civilization and #XCOM, consequential narrative decisions in #The_Witcher 3, and risks in #Dark_Souls all involve decisions with later effects. These do not automatically qualify as repeated games.
+Branching choices in Life is Strange, strategic planning in Civilization and XCOM, consequential narrative decisions in The Witcher 3, and risks in Dark Souls all involve decisions with later effects. These do not automatically qualify as repeated games.
 
 For a formal model of a changing-state decision, identify which state variables carry forward, what information is observed and how each action alters future options. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] discusses the production cost of alternate story paths.
 
 #### Player Feedback and Analytics
 
-Use replays, post-match statistics and immediate feedback to support learning. Examples include #Dota_2 and #League_of_Legends stats, #Call_of_Duty HUD cues, and replay review in #Counter_Strike: Global Offensive. #Minecraft community discussion can help players discover different approaches.
+Use replays, post-match statistics and immediate feedback to support learning. Examples include Dota 2 and League of Legends stats, Call of Duty HUD cues, and replay review in Counter-Strike: Global Offensive. Minecraft community discussion can help players discover different approaches.
 
 For a prototype, run the same two-player supply-sharing problem under two conditions:
 
@@ -248,6 +248,40 @@ xychart-beta
 This is a model of an unreliable observation process, not a prediction of player misconduct. In a multiplayer prototype, a missed contribution could come from lag, a misunderstanding or an intentional choice. If the game treats all three the same way, the rule may punish players who are trying to help.
 
 Compare a permanent penalty, a temporary penalty and an opportunity to repair the relationship. Record how often cooperation resumes after an error and whether people can exploit the repair rule. See [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]] and [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]].
+
+## Compare an immediate gain with continued cooperation
+
+Suppose two fictional traders can both earn 3 credits per round by honoring an agreement. Breaking the agreement earns 5 credits once, after which the other trader refuses to deal and both earn 1 credit per round.
+
+If both players value each future round equally and there are $n$ rounds remaining, including the current round, the two possible returns to the first trader are
+
+$$
+V_{honor}=3n
+$$
+
+$$
+V_{break}=5+(n-1)
+$$
+
+| Rounds remaining | Honor | Break |
+|---:|---:|---:|
+| 1 | 3 | 5 |
+| 2 | 6 | 6 |
+| 3 | 9 | 7 |
+| 5 | 15 | 9 |
+
+```mermaid
+xychart-beta
+    x-axis "Rounds" [1, 2, 3, 4, 5]
+    y-axis "Credits" 0 --> 15
+    line [3, 6, 9, 12, 15]
+    line [5, 6, 7, 8, 9]
+```
+
+The faster-growing line is honoring the agreement. The lines meet at two rounds. This is a comparison under a declared response policy, not a proof of an equilibrium. If traders can easily find new partners or don't know who broke the agreement, retaliation may not be a feasible response.
+
+> [!TIP] Test the final exchange
+> If a player has nothing to gain from future cooperation, breaking the agreement may become attractive. Check whether your reputation, matchmaking or persistence rules create the future consequence you're assuming.
 
 ## Further Reading
 

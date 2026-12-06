@@ -84,10 +84,10 @@ These are useful interpretations of observable design, not claims about the stud
 
 | Game | What to study |
 | --- | --- |
-| #The_Last_of_Us | How dangerous encounters and quieter character moments change what the player has to attend to. |
-| #Red_Dead_Redemption_2 | How the excitement of action can contrast with quieter activities, changing relationships and loss. |
-| #Life_is_Strange | How the player's choices, knowledge and relationships can affect the meaning of later events. |
-| #Journey | How isolation, travel, changes in environment and encounters with other players create different opportunities for connection. |
+| The Last of Us | How dangerous encounters and quieter character moments change what the player has to attend to. |
+| Red Dead Redemption 2 | How the excitement of action can contrast with quieter activities, changing relationships and loss. |
+| Life is Strange | How the player's choices, knowledge and relationships can affect the meaning of later events. |
+| Journey | How isolation, travel, changes in environment and encounters with other players create different opportunities for connection. |
 
 Transitions don't always need to be gradual. A sudden surprise or uncomfortable contrast can serve the experience. The question is whether the change makes sense in the context of play.
 

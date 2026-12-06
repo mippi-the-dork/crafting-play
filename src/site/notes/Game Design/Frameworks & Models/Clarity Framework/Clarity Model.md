@@ -189,6 +189,9 @@ The world itself is an interface. Lighting can lead the eye, a silhouette can su
 
 Intentional uncertainty can serve exploration, tension and deduction. Accidental ambiguity can waste the player's effort on something the game didn't intend to challenge. Neither description tells us how much information to reveal without considering the design goal.
 
+> [!TIP] Choose the relevant part of the model
+> If the player cannot read a particular interaction, start with the information channels below. If you need a reusable rule for several interactions, go to [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Designing a Clarity Pattern\|Designing a Clarity Pattern]]. To inspect a playable build, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Systemic Audit Workflows and Grey-Box Diagnostics\|Systemic Audit Workflows and Grey-Box Diagnostics]]. Record the observed issue using the [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|diagnosis worksheet]].
+
 ## The Four Primary Information Channels
 
 The channels below describe where signals tend to originate. The four pillars that follow describe what the player needs to understand. The two groupings overlap. A single interaction may involve several channels and pillars. Treat the pillars as design review perspectives, not independent departments or isolated features.
@@ -724,4 +727,3 @@ Shared components need clear ownership and a way to handle exceptions. [[Game De
 ## Apply the information contract to feel
 
 A readable action can still feel wrong if confirmation follows much later than the state change, or the animation implies a permission the rules haven't granted. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] separates the input path, gameplay result and sensory feedback. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] addresses the corresponding production contract. The same information must remain meaningful with secondary cues reduced or disabled, rather than making a particular visual effect responsible for the entire signal.
-

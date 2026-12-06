@@ -16,9 +16,9 @@ The two teams have different information and actions. An Impostor knows who the 
 
 Read [[Game Design/Genre Dissection/Game Genres/Party - Board Games#Social Deduction Games\|social deduction games]] for the genre context. Innersloth's official Among Us game overview describes the basic objectives and voting structure.
 
-## Game Theory Analysis of #Among_Us
+## Game Theory Analysis of Among Us
 
-### Nash Equilibrium in #Among_Us
+### Nash Equilibrium in Among Us
 
 A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a profile of strategies in which no player can improve their expected payoff by changing their strategy alone. It isn't a balance between aggression and caution, and there isn't one universal equilibrium for an entire match. The available actions, beliefs, settings and other players' strategies all matter.
 
@@ -75,7 +75,7 @@ Players learn common routes, meeting conventions and each other's habits across 
 
 A player with a reputation for accurately reporting events may be believed more readily. But their previous behavior doesn't establish their current role. Innersloth's FAQ explains why giving players an increased chance of an Impostor role merely because they've repeatedly been Crewmates would introduce role information.
 
-## Risk and Reward in #Among_Us
+## Risk and Reward in Among Us
 
 ### Risks and Rewards for Impostors
 
@@ -176,6 +176,18 @@ The clue is informative but isn't proof. It matters how often innocent players h
 Test what changes when a clue is shared privately, announced to the group or revealed after a vote. Record false accusations separately from correct identifications. A clue that everyone interprets the same way may still introduce a poor social dynamic if the group has no useful way to investigate further.
 
 See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
+
+## Distinguish evidence from confidence
+
+In a fictional hidden-role exercise, a player reports seeing someone leave a room. A second player reports where the group was gathered. Neither statement directly establishes the hidden role.
+
+| Information | What it can establish |
+|---|---|
+| Observed movement | A player changed location. |
+| A reported movement | Another player claims a movement occurred. |
+| A confident accusation | The speaker is willing to endorse a conclusion. |
+
+Test a meeting with the same roles and task results but different access to observations. Record what each participant actually knew before the discussion. A high-confidence accusation is not necessarily better evidence than an uncertain observation. See [[Game Design/Theory/Brief History of Game Theory in Game Design#Which historical ideas belong in your design toolkit?\|the incomplete-information discussion]].
 
 ### References
 

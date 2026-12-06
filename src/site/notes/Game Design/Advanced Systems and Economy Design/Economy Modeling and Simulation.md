@@ -82,6 +82,10 @@ economy-balance
 
 ## Reproduce the balance model in a spreadsheet
 
+[Download the resource balance workbook (.xlsx)](/downloads/resource-balance.xlsx). Open it in Excel or import it into Google Sheets through File > Import > Upload. Change B2:D2 to compare starting credits, income and planned spending. Unmet spending is highlighted, and invalid or missing inputs suspend the calculations.
+
+### Build the spreadsheet yourself
+
 Use a new sheet with these columns. All amounts are nonnegative credits.
 
 | Column | Meaning |

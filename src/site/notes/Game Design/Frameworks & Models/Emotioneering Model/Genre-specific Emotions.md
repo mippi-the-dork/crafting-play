@@ -24,25 +24,25 @@ These examples are starting points for design. Some labels describe genres, othe
 
 | Genre or form of play | Activities or qualities | Possible emotional targets | Game examples |
 | --- | --- | --- | --- |
-| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | #Devil_May_Cry, #Bayonetta |
-| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | #The_Legend_of_Zelda |
-| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | #Mass_Effect |
-| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | #Civilization VI |
-| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | #The_Sims, #Cities_Skylines |
-| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | #Resident_Evil |
-| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | #FIFA series |
-| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | #Street_Fighter, #Mortal_Kombat |
-| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | #Portal |
-| Survival | Managing resources and coping with environmental or other threats. | Tension, anxiety, relief, accomplishment. | #The_Forest |
-| Stealth | Reading threats, concealment, timing and planning. | Suspense, anticipation, relief, pride. | #Metal_Gear_Solid |
-| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | #The_Witcher 3: Wild Hunt |
-| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | #Forza_Horizon |
-| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | #Kerbal_Space_Program |
-| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | #Beat_Saber |
-| Mystery/Investigation | Interpreting clues, making deductions and testing explanations. | Intrigue, doubt, surprise, satisfaction. | #L_A_Noire |
-| Comedy/Parody | Humor, absurdity, contrast, satire and subversion. | Amusement, surprise, embarrassment. | #South_Park: The Stick of Truth |
-| Interactive Drama | Interpersonal situations, decisions and narrative consequences. | Empathy or concern, regret, affection, unease. | #Heavy_Rain |
-| Virtual Reality (VR) | Embodied interaction, spatial presence and perception. | Awe, curiosity, anxiety, surprise. | #Half-Life_Alyx |
+| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | Devil May Cry, Bayonetta |
+| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | The Legend of Zelda |
+| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | Mass Effect |
+| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | Civilization VI |
+| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | The Sims, Cities: Skylines |
+| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | Resident Evil |
+| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | FIFA series |
+| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | Street Fighter, Mortal Kombat |
+| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | Portal |
+| Survival | Managing resources and coping with environmental or other threats. | Tension, anxiety, relief, accomplishment. | The Forest |
+| Stealth | Reading threats, concealment, timing and planning. | Suspense, anticipation, relief, pride. | Metal Gear Solid |
+| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | The Witcher 3: Wild Hunt |
+| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | Forza Horizon |
+| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | Kerbal Space Program |
+| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | Beat Saber |
+| Mystery/Investigation | Interpreting clues, making deductions and testing explanations. | Intrigue, doubt, surprise, satisfaction. | L.A. Noire |
+| Comedy/Parody | Humor, absurdity, contrast, satire and subversion. | Amusement, surprise, embarrassment. | South Park: The Stick of Truth |
+| Interactive Drama | Interpersonal situations, decisions and narrative consequences. | Empathy or concern, regret, affection, unease. | Heavy Rain |
+| Virtual Reality (VR) | Embodied interaction, spatial presence and perception. | Awe, curiosity, anxiety, surprise. | Half-Life: Alyx |
 
 VR is a medium and interaction context, not a genre. Open world is primarily a structure, while education describes a purpose that can span genres. They're included because they suggest useful design conditions. None of these categories guarantees the listed feelings.
 
@@ -79,11 +79,11 @@ Sometimes the emotion you're looking for comes from an expectation that doesn't 
 
 | Game | Familiar expectation | What to examine |
 | --- | --- | --- |
-| #Spec_Ops: The Line | A military shooter offers victories through familiar combat. | The game asks players to question familiar acts of combat through their context and consequences, including authored events the player can't avoid while progressing. |
-| #Bloodborne | An action RPG offers recognizable progression, exploration and combat. | Gothic horror develops into increasingly cosmic imagery and threats, changing how familiar situations are understood. The genres coexist rather than excluding each other. |
-| #Portal | A puzzle asks players to learn a rule and solve a spatial problem. | GLaDOS's dark humor and the changing meaning of the test environment create an emotional context alongside puzzle-solving. |
-| #Undertale | An RPG encounter often encourages defeating opponents. | Alternatives to violence and the game's treatment of choices give players reasons to question familiar combat expectations. |
-| #Her_Story | A mystery presents evidence that needs to be assembled into an explanation. | The player's search through video clips determines the order of discoveries rather than following one authored sequence. |
+| Spec Ops: The Line | A military shooter offers victories through familiar combat. | The game asks players to question familiar acts of combat through their context and consequences, including authored events the player can't avoid while progressing. |
+| Bloodborne | An action RPG offers recognizable progression, exploration and combat. | Gothic horror develops into increasingly cosmic imagery and threats, changing how familiar situations are understood. The genres coexist rather than excluding each other. |
+| Portal | A puzzle asks players to learn a rule and solve a spatial problem. | GLaDOS's dark humor and the changing meaning of the test environment create an emotional context alongside puzzle-solving. |
+| Undertale | An RPG encounter often encourages defeating opponents. | Alternatives to violence and the game's treatment of choices give players reasons to question familiar combat expectations. |
+| Her Story | A mystery presents evidence that needs to be assembled into an explanation. | The player's search through video clips determines the order of discoveries rather than following one authored sequence. |
 
 Subversion isn't automatically innovative, and mixing genres isn't automatically subversion. A familiar mechanic used in an unfamiliar setting may remain familiar in play.
 

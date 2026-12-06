@@ -58,6 +58,21 @@ If the creature always arrives after the player passes a hidden trigger, waiting
 
 See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|the AI behavior practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Shooter\|Shooter]] when reliable combat changes the balance of power.
 
+## Separate waiting from being unable to act
+
+In the service corridor exercise, compare two versions with the same enemy speed and route length. In one, the player hears an approaching creature before it reaches the crossing. In the other, the cue does not distinguish approaching from departing.
+
+| What you observe | What to investigate |
+|---|---|
+| Player waits for the cue to recede | Does the player understand that threat movement creates an opening? |
+| Player waits even when the route is clear | Can they identify a safe opportunity from the available evidence? |
+| Player rushes through every attempt | Is waiting useful, or is failure cheap enough that timing does not matter? |
+
+> [!EXAMPLE]- A player waits for a full minute. Is the horror working?
+> Not enough evidence. Ask what they believe will happen if they leave the alcove. Compare their prediction with the current threat state. They may be anticipating danger, or they may think the exit is mechanically blocked.
+
+Keep the amount of threat information intentional. See [[Game Design/Frameworks & Models/SSM Framework/SSM Framework#Keep the actual world state and the player's belief separate\|the mental model comparison]] for the record format.
+
 # Survival Horror
 
 Survival horror connects fear to resource scarcity and vulnerable decisions. Limited ammunition, healing, inventory space or safe locations can make avoidance as valuable as combat. The player doesn't have to be powerless. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] considers how limited protection and recovery can support vulnerability without making every fight mandatory.

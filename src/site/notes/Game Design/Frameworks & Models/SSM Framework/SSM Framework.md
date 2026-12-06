@@ -300,6 +300,19 @@ When a player thinks a door opens on a timer rather than as a response to a swit
 
 The [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop exercise]] demonstrates the method with a shared generator. The underlying rules remain stable while the player gets evidence that distinguishes two competing explanations. Howell, Stevens and Eyles' 2014 work on knowledge of game components is a related research approach, not a source of Thomas Grip's SSM framework.
 
+## Keep the actual world state and the player's belief separate
+
+During Floodline Rescue, a player might think that restoring the lift also powers the second door. The underlying system may treat the two devices as separate.
+
+| Record | Example |
+|---|---|
+| Actual state | Lift powered, second door unpowered |
+| Available cue | Indicator beside the lift turns on |
+| Inferred belief | The whole station has power |
+| Test | Ask the player to predict the door's state before reaching it |
+
+If the player's prediction contradicts the rule, test a more local power indicator without altering the resource cost. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|feedback states]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record a prediction without leading the player\|record a prediction]].
+
 ## Further Reading
 
 - Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.

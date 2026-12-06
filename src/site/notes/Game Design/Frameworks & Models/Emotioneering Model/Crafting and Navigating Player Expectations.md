@@ -24,7 +24,7 @@ An expectation is a prediction the player makes about what the game offers, how 
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] explains how the game communicates possibilities and rules. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] is useful for considering the relationship between simulation, presentation and the mental model players build from them.
 
-A player familiar with #The_Witcher 3 may expect character progression, exploration and consequential decisions in another RPG. A player of #Call_of_Duty may expect familiar movement and shooting controls, depending on the modes and entries they played. Neither tells us what every RPG or FPS player wants.
+A player familiar with The Witcher 3 may expect character progression, exploration and consequential decisions in another RPG. A player of Call of Duty may expect familiar movement and shooting controls, depending on the modes and entries they played. Neither tells us what every RPG or FPS player wants.
 
 ## Meeting expectations
 
@@ -33,8 +33,8 @@ Decide which expectations are part of the experience your game promises, which a
 | Expectation | Design example |
 | --- | --- |
 | Familiar controls | Keep frequently used movement and interaction inputs readable, unless a different control scheme serves the design. |
-| Opportunities to explore | In #The_Legend_of_Zelda: Breath of the Wild, exploration involves choosing destinations and using a broad range of traversal and interaction tools. |
-| Vulnerability in horror | #Resident_Evil 7 combines confined spaces, threats and limited resources in a survival horror experience. |
+| Opportunities to explore | In The Legend of Zelda: Breath of the Wild, exploration involves choosing destinations and using a broad range of traversal and interaction tools. |
+| Vulnerability in horror | Resident Evil 7 combines confined spaces, threats and limited resources in a survival horror experience. |
 | Fair and reliable rules | Make sure established action requirements and consequences hold across comparable situations. |
 
 Fulfillment depends on implementation. A game may advertise exploration, but a level full of invisible boundaries and inaccessible destinations can undermine that promise. Use QA to verify behavior and player research to understand whether the experience communicates what it offers.
@@ -45,7 +45,7 @@ You don't need to add a feature because people expect it. If a game has no jump,
 
 Surprise works when the player had a reason to predict something different. Peter Howell's [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011) examines the possibility of challenging learned gameplay expectations instead of relying entirely on familiar patterns.
 
-In #Spec_Ops: The Line, familiar military shooter actions take on a different meaning as the story develops. Its authored events and choices are useful examples of how a game can challenge the expectations surrounding a genre. #Portal introduces a distinctive spatial puzzle mechanic and gradually teaches players a new way to reason about rooms.
+In Spec Ops: The Line, familiar military shooter actions take on a different meaning as the story develops. Its authored events and choices are useful examples of how a game can challenge the expectations surrounding a genre. Portal introduces a distinctive spatial puzzle mechanic and gradually teaches players a new way to reason about rooms.
 
 Neither case means unfamiliarity alone is enough. A rule change needs a purpose and a way for the player to understand what happened, even when that understanding comes later.
 
@@ -55,7 +55,7 @@ See [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Conv
 
 Players don't all interpret the same visual, narrative or social signal in the same way. Cultural experience, language, local conventions and familiarity with a genre can change what someone expects.
 
-#Ghost_of_Tsushima (Sucker Punch Productions) is a useful production example. Lead concept artist Ian Jun Wei Chiew describes research into the Kamakura period, museum references and assistance from cultural experts and Japan Studio. Environment art lead Joanna Wang describes visits to Tsushima and explains that the game combines selected characteristics of the real island with other influences. The work is historical fiction, not a documentary recreation.
+Ghost of Tsushima (Sucker Punch Productions) is a useful production example. Lead concept artist Ian Jun Wei Chiew describes research into the Kamakura period, museum references and assistance from cultural experts and Japan Studio. Environment art lead Joanna Wang describes visits to Tsushima and explains that the game combines selected characteristics of the real island with other influences. The work is historical fiction, not a documentary recreation.
 
 The game offers Japanese voice acting and subtitle options. These give players ways to experience the presentation in different languages, but they don't independently establish historical accuracy, cultural authenticity or universal accessibility.
 

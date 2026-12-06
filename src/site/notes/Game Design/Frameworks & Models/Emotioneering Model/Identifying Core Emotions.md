@@ -27,7 +27,7 @@ For more on player perspective, story context, culture, genre and changing objec
 
 ### [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]]
 
-If the game is about vulnerability, check whether the mechanics actually leave the player vulnerable. Someone who can fight indefinitely without meaningful danger may stop being afraid regardless of the setting. #Amnesia: The Dark Descent uses limited ways of dealing with threats, exploration and hiding to create opportunities for tension.
+If the game is about vulnerability, check whether the mechanics actually leave the player vulnerable. Someone who can fight indefinitely without meaningful danger may stop being afraid regardless of the setting. Amnesia: The Dark Descent uses limited ways of dealing with threats, exploration and hiding to create opportunities for tension.
 
 Pick an encounter and identify where the player can change the situation. How does the emotional experience change when the player makes a different decision? What happens if they find a reliable tactic you didn't expect? Emotional design needs to account for the interactive nature of games.
 
@@ -35,7 +35,7 @@ Pick an encounter and identify where the player can change the situation. How do
 
 Art and audio can help players understand a situation and shape its tone. A warning sound may tell a player a threat exists before they've seen it. Lighting, silhouette, spatial composition and animation can help direct attention toward what's important.
 
-#Hellblade: Senua's Sacrifice uses presentation and audio as part of Senua's subjective experience. Analyze how presentation interacts with play, without assuming that the experience represents everyone's response to the same cues.
+Hellblade: Senua's Sacrifice uses presentation and audio as part of Senua's subjective experience. Analyze how presentation interacts with play, without assuming that the experience represents everyone's response to the same cues.
 
 Talk with art and audio early. Define what needs to communicate the threat, what should remain uncertain and what the player needs to perceive in order to act. The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] is helpful when differentiating readable information from intentionally hidden information.
 
@@ -43,7 +43,7 @@ Talk with art and audio early. Define what needs to communicate the threat, what
 
 Character behavior, narrative, level design, systems and presentation should support the emotional purpose of the moment. They don't have to agree at all times. Contrast can be deliberate.
 
-#Red_Dead_Redemption_2 provides an example of character relationships, activities in the world and narrative consequences that can contribute to attachment or loss. Consider whether a companion's gameplay behavior gives players a reason to care about the character before the story asks them to feel something.
+Red Dead Redemption 2 provides an example of character relationships, activities in the world and narrative consequences that can contribute to attachment or loss. Consider whether a companion's gameplay behavior gives players a reason to care about the character before the story asks them to feel something.
 
 Meaningful feedback lets players understand the effects of their choices. That's different from having the game tell them exactly how they're supposed to feel.
 

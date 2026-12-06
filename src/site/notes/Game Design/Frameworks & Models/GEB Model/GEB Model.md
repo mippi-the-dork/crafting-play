@@ -28,7 +28,7 @@ The authors divide the 100 available points between three areas. The following i
 | Overall balance | Can learn vs. must learn | 10 |
 | Total | | 100 |
 
-Game overview and educational content each account for 40 points. Balance accounts for 20. The rubric distinguishes learning that players need to progress from optional learning they encounter along the way. A history game might require the player to understand supply routes to win, while letting them read optional documents about the period.
+Game overview and educational content each account for 40 points. Balance accounts for 20.[^geb] The rubric distinguishes learning that players need to progress from optional learning they encounter along the way. A history game might require the player to understand supply routes to win, while letting them read optional documents about the period.
 
 Use the paper's scoring instructions if you need comparable GEB results. The published metric was tested with three serious games and a limited group of evaluators. A high rating is not proof of learning, transfer to real-world tasks or suitability for every audience. Follow up with independent assessment.
 
@@ -636,9 +636,34 @@ GEB's distinction between optional learning and learning needed to succeed is us
 
 Don't call a successful transfer test a GEB score. The rubric evaluates the game's design characteristics, while the transfer task provides evidence about what the learner understands. See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful trade-offs]] and [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|the game mathematics practice exercise]].
 
+## Distinguish the rubric from the learning test
+
+Two fictional training games achieve the same 58-point aggregate score. Their strengths differ.
+
+| Area | Game A | Game B | Maximum |
+|---|---:|---:|---:|
+| Game overview | 28 | 22 | 40 |
+| Educational content | 18 | 28 | 40 |
+| Overall balance | 12 | 8 | 20 |
+| Total | 58 | 58 | 100 |
+
+The aggregate score alone cannot identify which intervention is needed. Review the item-level evidence. Game A might need better practice of the target skill, while Game B might offer lessons that don't affect successful play. These are plausible questions, not conclusions inferred from the subtotals.
+
+```mermaid
+flowchart TD
+    A[Define learning goal] --> B[Review game rules]
+    B --> C[Apply rubric]
+    C --> D[Test new task]
+    D --> E[Compare evidence]
+```
+
+A learner who can solve a new version of a problem without the game's usual prompts gives better evidence of transfer than a high completion rate on the practiced version alone. Record the actual task, the assistance provided and the success criterion. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]].
+
 ## Further Reading
 
 - Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). [*A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*](https://doi.org/10.3390/app122211757). Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.
 - Rooney, Pauline (2012). *A Theoretical Framework for Serious Game Design: Exploring Pedagogy, Play and Fidelity and their Implications for the Design Process*. International Journal of Game-Based Learning, 2(4), 41-60. A separate framework covering teaching, play and how closely a simulation represents its intended subject.
 - Pashler, Harold, Mark McDaniel, Doug Rohrer, and Robert Bjork (2008). *Learning Styles: Concepts and Evidence*. Psychological Science in the Public Interest, 9(3), 105-119. A review of the evidence required to justify matching instruction to learning-style categories.
 - Dillon, Roberto (2013). *Serious Games and Fun: An Analysis*. International Journal of Innovative Research and Development, 2(5), 1046-1063. An application of the [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to serious game examples.
+
+[^geb]: Martinez, Menéndez-Menéndez and Bustillo (2022), [*A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*](https://www.mdpi.com/2076-3417/12/22/11757), Section 2.2 and Table 1. Supplementary File S1 contains the detailed scoring rubric.

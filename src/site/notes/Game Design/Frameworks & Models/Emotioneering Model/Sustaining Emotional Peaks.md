@@ -46,10 +46,10 @@ Player agency can also shape the peak. A successful strategy, a difficult decisi
 
 | Game | What to study |
 | --- | --- |
-| #The_Witcher 3: Wild Hunt | Geralt's search for Ciri, how discoveries change the context of the quest and how relationships give later events meaning. |
-| #Mass_Effect 2 | The contrast between combat, conversations, companion missions and preparation for a high-stakes mission. |
-| #Detroit_Become_Human | How choices and outcomes create different sequences of emotional events across playthroughs. |
-| #Shadow_of_the_Colossus | The contrast between solitary travel, figuring out how to engage a colossus, executing a solution and the aftermath of a battle. |
+| The Witcher 3: Wild Hunt | Geralt's search for Ciri, how discoveries change the context of the quest and how relationships give later events meaning. |
+| Mass Effect 2 | The contrast between combat, conversations, companion missions and preparation for a high-stakes mission. |
+| Detroit Become Human | How choices and outcomes create different sequences of emotional events across playthroughs. |
+| Shadow of the Colossus | The contrast between solitary travel, figuring out how to engage a colossus, executing a solution and the aftermath of a battle. |
 
 These examples illustrate design opportunities. They don't establish a universal sequence of emotional responses.
 

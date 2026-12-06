@@ -268,6 +268,18 @@ Suppose the team shortens the bridge. A level designer changes distance, a progr
 
 Use the classification in a feature definition or tuning record, not as a requirement to fill every category. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] provides the broader rules-to-experience view, while [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|parameters and tuning ranges]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]] help turn the vocabulary into decisions that the team can implement.
 
+## Use the vocabulary in a feature review
+
+Two people may use the word "feedback" to refer to completely different problems. An interaction designer may mean a sound that confirms a button press. A systems designer may mean a reinforcing relationship between two resources. Decide which relationship the team needs to discuss before changing either.
+
+| Statement in a review | Clarification |
+|---|---|
+| The player misses the lift. | Did they fail to notice it, fail to activate it or choose another route? |
+| The lift is too powerful. | Which rule gives it an advantage over the bridge? |
+| The rescue feels flat. | Which part of the intended experience is missing, and what evidence supports that interpretation? |
+
+For actual changes, use the [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|shared rule change example]]. This exercise applies the framework to review communication. It isn't a new category in the published ontology.
+
 ## Further Reading
 
 - Junior, Rogério, and Frutuoso Silva (2021). [*Redefining the MDA Framework: The Pursuit of a Game Design Ontology*](https://doi.org/10.3390/info12100395). Information, 12(10), 395. Sections 3 and 4 cover the taxonomy and its application.

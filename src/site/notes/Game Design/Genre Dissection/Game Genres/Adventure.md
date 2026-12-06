@@ -51,6 +51,24 @@ Test the scenario with the log discovered first, last and not at all. Ask the pl
 
 See [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]] for alternate quest states and [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|clue design]] for incomplete information. Compare [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] when the investigation itself becomes the main activity.
 
+## Test clue order without scripting a single path
+
+In the missing signal investigation, the switch setting is the actual solution. The log and mechanic are ways to learn it. Treating the clues as prerequisites adds a different rule.
+
+| Clue order | Expected result |
+|---|---|
+| Log then mechanic | Either clue can lead to the generator. |
+| Mechanic then log | Both discoveries remain useful. |
+| Neither clue | A player who discovers the correct physical setting can still repair it. |
+| Clue found after repair | Journal and dialogue recognize the completed repair. |
+
+- [ ] The player can inspect an obstacle before finding its clue.
+- [ ] The world acknowledges an early solution.
+- [ ] Failed attempts give enough feedback to revise an inference.
+- [ ] Revisiting a clue cannot undo the completed repair.
+
+The last case matters when content is replayed or loaded in a different order. For the state contract, see [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]].
+
 # Point-and-Click
 
 Point-and-click describes an interaction format as much as a genre. Players select locations, characters and objects, often using context-sensitive verbs or an inventory. The design work sits in the relationship between what looks interactive, what actions are possible and what state the puzzle is in.

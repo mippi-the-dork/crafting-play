@@ -34,7 +34,7 @@ The Babylonian Talmud preserves discussions of Jewish law, including a problem i
 
 #### The Talmudic Marriage Contract Problem
 
-Three marriage contracts give three wives claims of 100, 200 and 300 units against a deceased husband's estate. The total claim is 600, but the available estate is smaller.
+Three marriage contracts give three wives claims of 100, 200 and 300 units against a deceased husband's estate. The total claim is 600, but the available estate is smaller.[^bankruptcy]
 
 | Estate | First claim (100) | Second claim (200) | Third claim (300) |
 |---:|---:|---:|---:|
@@ -84,7 +84,7 @@ A Cournot equilibrium occurs when each firm's output is a best response to the o
 
 Charles Darwin discussed sex ratios and selection in *The Descent of Man* (1871). The idea that the success of a reproductive strategy can depend on how common alternatives are is relevant to later evolutionary reasoning. The modern sex-ratio argument and formal evolutionary stable strategies were developed later.
 
-John Maynard Smith and George R. Price formalized the evolutionary stable strategy (ESS) idea in *The Logic of Animal Conflict* (1973). An ESS resists invasion by sufficiently rare alternative strategies under the model's conditions. This is different from saying that a strategy is permanently unbeatable in every situation.
+John Maynard Smith and George R. Price formalized the evolutionary stable strategy (ESS) idea in *The Logic of Animal Conflict* (1973). An ESS resists invasion by sufficiently rare alternative strategies under the model's conditions.[^ess] This is different from saying that a strategy is permanently unbeatable in every situation.
 
 Consider a competitive game's population of builds. If a build is everywhere, a good counter to it may become more valuable. That's an analogy to frequency-dependent payoffs, not evidence that a game's build distribution will necessarily reach an ESS.
 
@@ -148,7 +148,7 @@ A Nash equilibrium needn't be fair, efficient or unique. It's a stability concep
 
 #### 1952: Merrill M. Flood's "[Some Experimental Games](https://drive.google.com/file/d/1aYZtMLdNfgbyvzizxRSTAW54OwF8YJ4i/view?usp=drive_link)"
 
-Merrill Flood and Melvin Dresher conducted an experiment in 1950 involving the payoff structure now associated with the Prisoner's Dilemma. Flood reported experimental games in a 1952 RAND memorandum, *Some Experimental Games*, followed by a 1958 journal publication of the same title.
+Merrill Flood and Melvin Dresher conducted an experiment in 1950 involving the payoff structure now associated with the Prisoner's Dilemma. Flood reported experimental games in a 1952 RAND memorandum, *Some Experimental Games*, followed by a 1958 journal publication of the same title.[^flood]
 
 The dilemma highlights a conflict between individual incentives and collective outcomes. Both players can be better off if both cooperate, even though defection is individually advantageous regardless of the other's action in the standard one-shot game. [[Game Design/Theory/Repeated Games and Strategies\|Repeated games]] explain why future interactions can change the incentives.
 
@@ -186,13 +186,13 @@ As video games became more widespread, their mechanics offered more settings for
 
 The following games are illustrations of strategic concepts. Their inclusion isn't a claim that their developers used formal game-theoretic models during production.
 
-#### #Pong and the Emergence of Competitive Strategy
+#### Pong and the Emergence of Competitive Strategy
 
-#Pong (1972) pits two players against each other in a simple paddle-and-ball contest. Paddle positioning, angles and anticipating the opponent create decisions even with a very small action set. A designer can model the opposing interests of the players without claiming that the full physics system reduces to a simple payoff matrix.
+Pong (1972) pits two players against each other in a simple paddle-and-ball contest. Paddle positioning, angles and anticipating the opponent create decisions even with a very small action set. A designer can model the opposing interests of the players without claiming that the full physics system reduces to a simple payoff matrix.
 
-#### #Space_Invaders and the Evolution of Strategy in Gaming
+#### Space Invaders and the Evolution of Strategy in Gaming
 
-#Space_Invaders (1978) asks a solo player to manage movement, timing, cover and targeting as the enemy formation advances. The player makes meaningful tactical decisions, but the scripted alien behavior isn't evidence of a strategic opponent using game-theoretic reasoning. Planning against fixed rules is different from planning against an agent choosing a best response.
+Space Invaders (1978) asks a solo player to manage movement, timing, cover and targeting as the enemy formation advances. The player makes meaningful tactical decisions, but the scripted alien behavior isn't evidence of a strategic opponent using game-theoretic reasoning. Planning against fixed rules is different from planning against an agent choosing a best response.
 
 #### Broader Implications for Video Game Design
 
@@ -202,15 +202,15 @@ The difference matters when analyzing a game. If an opponent cannot change its a
 
 Strategy games provided more room for long-term plans, diplomacy and asymmetric competition.
 
-#### #Civilization: A Strategic Evolution in Gaming
+#### Civilization: A Strategic Evolution in Gaming
 
-#Civilization (1991) lets players invest in military, economic and technological development while dealing with competing civilizations. Resource allocation alone is an optimization problem. Diplomacy becomes a strategic interaction when another player evaluates whether to cooperate, trade or attack based on your choices.
+Civilization (1991) lets players invest in military, economic and technological development while dealing with competing civilizations. Resource allocation alone is an optimization problem. Diplomacy becomes a strategic interaction when another player evaluates whether to cooperate, trade or attack based on your choices.
 
 A useful model isolates one decision, such as whether two neighbors should honor a peace agreement, instead of trying to put the entire game into a payoff table.
 
-#### #StarCraft: Strategic Complexity in Real-Time
+#### StarCraft: Strategic Complexity in Real-Time
 
-#StarCraft (1998) gives Terran, Zerg and Protoss different tools and timings. Balance doesn't mean that every unit has an equivalent in every faction. Scouting, production choices and counterplay change the expected value of an opening.
+StarCraft (1998) gives Terran, Zerg and Protoss different tools and timings. Balance doesn't mean that every unit has an equivalent in every faction. Scouting, production choices and counterplay change the expected value of an opening.
 
 An equilibrium analysis would require defining available strategies, information, payoffs and assumptions about opponents. A popular build order, balanced win rates, or repeated strategic adaptation isn't sufficient evidence of a Nash equilibrium.
 
@@ -218,11 +218,11 @@ An equilibrium analysis would require defining available strategies, information
 
 Online worlds make the same players interact across many sessions. Decisions can affect reputation, trade and access to future groups.
 
-#### #World_of_Warcraft and the Expansion of MMOs
+#### World of Warcraft and the Expansion of MMOs
 
-#World_of_Warcraft (2004) brings PvE (player versus environment), PvP (player versus player), player-run guilds and trading into a persistent world. A raid group shares an objective, but members may still disagree about loot, schedules and who takes responsibility for a difficult role.
+World of Warcraft (2004) brings PvE (player versus environment), PvP (player versus player), player-run guilds and trading into a persistent world. A raid group shares an objective, but members may still disagree about loot, schedules and who takes responsibility for a difficult role.
 
-#### Game Theory Applications in #World_of_Warcraft
+#### Game Theory Applications in World of Warcraft
 
 Consider an auction house seller setting a price. The profitable choice depends partly on the prices other sellers choose and what buyers value. In a guild, members may agree to share scarce resources to support the next raid. A player's willingness to uphold that plan may depend on the prospect of future raids.
 
@@ -236,15 +236,15 @@ Persistent worlds can provide valuable data about social and economic behavior, 
 
 Competitive multiplayer games give designers a setting where balance, coordination, learning and changing strategies interact.
 
-#### #League_of_Legends: Strategic Complexity and Balance
+#### League of Legends: Strategic Complexity and Balance
 
-#League_of_Legends launched in 2009. Champion choices, team composition, lane matchups and item choices affect the value of each player's strategy.
+League of Legends launched in 2009. Champion choices, team composition, lane matchups and item choices affect the value of each player's strategy.
 
 Players don't simply pick the strongest champion in isolation. A team may need a way to start a fight, protect an ally or respond to an opponent's composition. Competitive teams study the evolving meta, meaning the patterns of play and counterplay that players currently favor. A meta can change after a patch, or because players discover a new tactic.
 
-#### #Dota_2: Advanced Strategy and Game Theory Application
+#### Dota 2: Advanced Strategy and Game Theory Application
 
-#Dota_2 (2013) offers similar modeling opportunities through hero drafts, item builds and decisions during a match. An item that looks weak in aggregate might be extremely useful in a specific matchup.
+Dota 2 (2013) offers similar modeling opportunities through hero drafts, item builds and decisions during a match. An item that looks weak in aggregate might be extremely useful in a specific matchup.
 
 Test balance across contexts, not just across global averages. A high-level competitive scene may reveal a dominant tactic that is rarely executed successfully in ordinary matches. This is a question about incentives, execution difficulty and available counters, not necessarily an equilibrium calculation.
 
@@ -321,6 +321,27 @@ For the historical and formal context, see Reinhard Selten, *Spieltheoretische B
 
 Try reading [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] and [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] with the question of timing in mind, then compare [[Game Design/Theory/Case Studies/Among Us - Game Theory\|hidden roles in Among Us]].
 
+## Choose a model based on the interaction
+
+A player in a fictional salvage game decides whether to open a container. If the chance of a reward depends only on the previously defined loot table, this is a decision under uncertainty. If a rival chooses whether to intercept the player, the payoff now depends on the rival's strategy.
+
+```mermaid
+flowchart TD
+    A[Define decision] --> B[Identify participants]
+    B --> C[Describe information]
+    C --> D[Assign outcomes]
+    D --> E[Choose model]
+```
+
+| What changes the outcome? | Useful starting point |
+|---|---|
+| A random draw | Expected value |
+| A rival's response | Strategic game |
+| Moves in sequence | Game tree |
+| Achievable group agreements | Coalition model |
+
+Read [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value]] before modeling random outcomes, or [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#Compare the reward for leaving a coalition\|the coalition reward example]] for agreements. The historical sequence is useful for learning why these tools differ. It is not a list of steps every game must implement.
+
 ## Further Reading
 
 - Paul Walker, *A Chronology of Game Theory* (September 2012).
@@ -340,3 +361,9 @@ Try reading [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] and [[Game
 - Thomas C. Schelling, *The Strategy of Conflict* (1960).
 - Oriol Vinyals et al., *Grandmaster Level in StarCraft II Using Multi-Agent Reinforcement Learning* (2019).
 - The Royal Swedish Academy of Sciences, Economic Sciences prize information (1994 and 2005).
+
+[^bankruptcy]: Aumann and Maschler (1985), [*Game Theoretic Analysis of a Bankruptcy Problem from the Talmud*](https://www.sciencedirect.com/science/article/pii/0022053185901024), Journal of Economic Theory 36(2), pp. 195-197, Table I. The three allocations are reported there. Sections 3-6 explain the general rule and its connection to the nucleolus.
+
+[^ess]: Maynard Smith and Price (1973), [*The Logic of Animal Conflict*](https://doi.org/10.1038/246015a0), Nature 246, pp. 15-18, particularly p. 17. The population model and payoff comparisons are the basis of this distinction.
+
+[^flood]: Merrill M. Flood (1958), [*Some Experimental Games*](https://doi.org/10.1287/mnsc.5.1.5), Management Science 5(1), pp. 5-26. The journal article reports the experimental games and discusses behavior under repeated trials.

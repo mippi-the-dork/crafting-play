@@ -83,12 +83,12 @@ Dynamic dialogue can acknowledge important choices without remembering every act
 
 | Game | Agency to examine |
 | --- | --- |
-| #Mass_Effect | Dialogue and decisions can change relationships, character outcomes and parts of the story. Look at which effects are immediate or delayed. |
-| #The_Witcher 3: Wild Hunt | Players make decisions within Geralt's established role. Consider how authored characterization and alternative approaches can coexist. |
-| #Life_is_Strange | Rewinding time in many situations lets the player explore alternatives, while some decisions and events have constraints that limit what can be changed. |
-| #Telltales_The_Walking_Dead | Timed decisions, dialogue and later character reactions provide different kinds of feedback. Not all decisions create large narrative branches. |
-| #Detroit_Become_Human | Decision-heavy scenes can lead to different paths and outcomes. Consider the cost of accounting for those paths and acknowledging consequences. |
-| #The_Outer_Worlds | Dialogue and character build can interact with quest outcomes, faction relationships and ways of resolving situations. |
+| Mass Effect | Dialogue and decisions can change relationships, character outcomes and parts of the story. Look at which effects are immediate or delayed. |
+| The Witcher 3: Wild Hunt | Players make decisions within Geralt's established role. Consider how authored characterization and alternative approaches can coexist. |
+| Life is Strange | Rewinding time in many situations lets the player explore alternatives, while some decisions and events have constraints that limit what can be changed. |
+| Telltale's The Walking Dead | Timed decisions, dialogue and later character reactions provide different kinds of feedback. Not all decisions create large narrative branches. |
+| Detroit Become Human | Decision-heavy scenes can lead to different paths and outcomes. Consider the cost of accounting for those paths and acknowledging consequences. |
+| The Outer Worlds | Dialogue and character build can interact with quest outcomes, faction relationships and ways of resolving situations. |
 
 These examples illustrate different structures, not a ranking of which game has the most agency. More branches can support replayability, but a game with a single authored story can offer meaningful systemic and expressive agency.
 

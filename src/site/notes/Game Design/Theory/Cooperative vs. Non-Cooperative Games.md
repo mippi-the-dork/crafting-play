@@ -66,12 +66,12 @@ These games are examples of shared-goal gameplay. Their rules can also be analyz
 
 | Game | Shared task | Design lesson |
 |---|---|---|
-| #Pandemic | Players use distinct roles to contain disease outbreaks and discover cures. | Limited actions and a shared state make prioritization a group problem. |
-| #Overcooked | Prepare and serve meals under time pressure. | Chopping, cooking and delivering can become bottlenecks for one another. |
-| #Forbidden_Island | Retrieve four treasures and escape before the island floods. | A changing shared environment makes timing and resource use meaningful. |
-| #Gloomhaven | Tactical scenarios within a campaign, with distinct character abilities and individual goals. | Shared success can coexist with personal incentives and incomplete information. |
-| #Keep_Talking_and_Nobody_Explodes | The defuser sees a bomb while experts use a separate manual. | The separation of information makes communication part of the challenge. |
-| #Spirit_Island | Spirits with different powers oppose invaders and protect the island. | Complementary abilities create decisions about where and when to combine effects. |
+| Pandemic | Players use distinct roles to contain disease outbreaks and discover cures. | Limited actions and a shared state make prioritization a group problem. |
+| Overcooked | Prepare and serve meals under time pressure. | Chopping, cooking and delivering can become bottlenecks for one another. |
+| Forbidden Island | Retrieve four treasures and escape before the island floods. | A changing shared environment makes timing and resource use meaningful. |
+| Gloomhaven | Tactical scenarios within a campaign, with distinct character abilities and individual goals. | Shared success can coexist with personal incentives and incomplete information. |
+| Keep Talking and Nobody Explodes | The defuser sees a bomb while experts use a separate manual. | The separation of information makes communication part of the challenge. |
+| Spirit Island | Spirits with different powers oppose invaders and protect the island. | Complementary abilities create decisions about where and when to combine effects. |
 
 Watch out for a common co-op pitfall: a skilled player can turn every other participant into a pair of hands. Give people decisions, not just tasks.
 
@@ -111,12 +111,12 @@ Competitive gameplay commonly asks players to pursue their own success. A non-co
 
 | Game | What the model might capture | Caveat |
 |---|---|---|
-| #Chess | Two opposing players choose moves with a win/draw/loss payoff. | It is zero-sum under the usual normalized outcome payoffs, not necessarily under every measure of enjoyment or skill. |
-| #Fortnite | Battle royale positioning, looting and combat against other parties. | Squad modes contain cooperation within teams. Win rewards and individual progression need not have the same payoff structure. |
-| #Monopoly | Players compete for property and trade. | Negotiation can be modeled through individual choices, and the bank changes the quantity of money held by players. |
-| #StarCraft | Resource allocation, scouting and unit choices against an opponent. | Asymmetric factions can still be balanced. |
-| #The_Elder_Scrolls V: Skyrim | A single player explores, fights and chooses quests. | Playing alone is not the formal definition of a non-cooperative game. An AI opponent can be modeled as a strategic player only if it has meaningful modeled choices and objectives. |
-| #Street_Fighter | Two players choose attacks, defenses and responses to openings. | The win/loss payoff does not describe the value of every interaction. |
+| Chess | Two opposing players choose moves with a win/draw/loss payoff. | It is zero-sum under the usual normalized outcome payoffs, not necessarily under every measure of enjoyment or skill. |
+| Fortnite | Battle royale positioning, looting and combat against other parties. | Squad modes contain cooperation within teams. Win rewards and individual progression need not have the same payoff structure. |
+| Monopoly | Players compete for property and trade. | Negotiation can be modeled through individual choices, and the bank changes the quantity of money held by players. |
+| StarCraft | Resource allocation, scouting and unit choices against an opponent. | Asymmetric factions can still be balanced. |
+| The Elder Scrolls V: Skyrim | A single player explores, fights and chooses quests. | Playing alone is not the formal definition of a non-cooperative game. An AI opponent can be modeled as a strategic player only if it has meaningful modeled choices and objectives. |
+| Street Fighter | Two players choose attacks, defenses and responses to openings. | The win/loss payoff does not describe the value of every interaction. |
 
 ## Design Principles
 

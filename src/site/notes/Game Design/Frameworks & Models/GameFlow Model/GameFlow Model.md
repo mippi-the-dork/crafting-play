@@ -6,7 +6,7 @@
 
 A player understands how to operate your game, finishes the first encounter and never makes a mistake. But they're bored. Another player struggles to learn the controls and leaves before reaching the part that makes the game interesting. Neither problem is solved by adding more enemies.
 
-Penelope Sweetser and Peta Wyeth proposed GameFlow in 2005 as a way to evaluate enjoyment in games, drawing on flow theory and game usability and experience research. It describes eight areas to examine. The original paper applied the criteria in expert reviews of two real-time strategy games with different review ratings. That's useful evidence for the model as an evaluation tool in that setting, not a validated universal formula for how much fun every player has.
+Penelope Sweetser and Peta Wyeth proposed GameFlow in 2005 as a way to evaluate enjoyment in games, drawing on flow theory and game usability and experience research. It describes eight areas to examine. The original paper applied the criteria in expert reviews of two real-time strategy games with different review ratings.[^gameflow] That's useful evidence for the model as an evaluation tool in that setting, not a validated universal formula for how much fun every player has.
 
 ## The eight elements
 
@@ -80,3 +80,5 @@ Test the changes separately. If both are introduced at once, successful navigati
 ## Further reading
 
 - Sweetser, Penelope and Peta Wyeth. *GameFlow: A Model for Evaluating Player Enjoyment in Games*. ACM Computers in Entertainment, Vol. 3, No. 3, 2005, Article 3A, sections 3-5.
+
+[^gameflow]: Sweetser and Wyeth (2005), [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253), Computers in Entertainment 3(3), Section 4. The original evaluation was a review of two games, not a controlled test of a universal enjoyment score.

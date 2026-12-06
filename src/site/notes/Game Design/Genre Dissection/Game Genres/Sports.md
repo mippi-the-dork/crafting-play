@@ -49,6 +49,22 @@ Compare a version with stationary support positions against one with context-sen
 
 See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|the AI behavior practice exercise]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition and player roles]]. Compare [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] for individual exchanges.
 
+## Measure decisions before measuring scores
+
+For the fictional court game, suppose one player scores 4 times in 10 possessions and another scores 2 times in 5. Both convert 40% of their possessions. Their decision quality may still differ.
+
+| Player | Possessions | Scores | Conversion |
+|---|---:|---:|---:|
+| A | 10 | 4 | 40% |
+| B | 5 | 2 | 40% |
+
+Record attempted passes, receivers that were available and the defender's position before each attempt. A low conversion rate might be caused by inaccurate shots, poor support positioning or an inappropriate decision to shoot. A small sample should not be treated as a stable skill ranking.
+
+> [!TIP] Preserve the context of each possession
+> Measure whether the player had a viable alternative at the moment they attempted the shot. More assists are not a substitute for evidence that passing created a better opportunity.
+
+See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record the sequence\|record the sequence]] for an observation method.
+
 # Soccer - Football
 
 Soccer games model or reinterpret passing, movement off the ball, shooting, defending and possession. A single controlled player operates within a larger team that may be controlled by AI or other players.

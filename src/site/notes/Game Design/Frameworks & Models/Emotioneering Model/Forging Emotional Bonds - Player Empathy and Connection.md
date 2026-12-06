@@ -22,7 +22,7 @@ An emotional anchor is a character, relationship, place, object or situation the
 
 A home base might become important because the player has repaired it, returned to it after dangerous expeditions and shared it with someone. If it is threatened later, the player already has a reason to care. You don't need to explain all of that in a cinematic.
 
-In #The_Witcher 3: Wild Hunt, Geralt's established relationships and decisions provide opportunities to understand his priorities, even when players don't agree with him. The anchor might be a relationship rather than the protagonist.
+In The Witcher 3: Wild Hunt, Geralt's established relationships and decisions provide opportunities to understand his priorities, even when players don't agree with him. The anchor might be a relationship rather than the protagonist.
 
 Look for opportunities to establish these connections through ordinary play. A teammate who consistently helps at the right time can be more meaningful than a character who delivers several monologues about loyalty.
 
@@ -30,7 +30,7 @@ Look for opportunities to establish these connections through ordinary play. A t
 
 A backstory explains why a character behaves as they do. It doesn't need to be delivered all at once. Give players chances to recognize the connection between the character's history, current goals and actions.
 
-In #Mass_Effect (BioWare), players select aspects of Commander Shepard's background, including their pre-service history and psychological profile. These choices give context to the role and can affect particular conversations or encounters. A player's ability to define parts of a role can support identification, but customization alone doesn't ensure attachment.
+In Mass Effect (BioWare), players select aspects of Commander Shepard's background, including their pre-service history and psychological profile. These choices give context to the role and can affect particular conversations or encounters. A player's ability to define parts of a role can support identification, but customization alone doesn't ensure attachment.
 
 You can let a backstory's meaning develop through discoveries, dialogue and consequences. Distinguish established history from the player's influence over the character's future. Not every character requires a dynamic biography or elaborate branching dialogue system.
 
@@ -38,7 +38,7 @@ You can let a backstory's meaning develop through discoveries, dialogue and cons
 
 An emotional decision works when the player has a reason to care about competing outcomes. A choice between saving two strangers the player has never met may be difficult in theory, but its impact depends on what the game has established about them and what the player understands.
 
-#Telltales_The_Walking_Dead presents interpersonal conflicts and choices under pressure. It's useful to study the context available at the moment of decision, the later acknowledgment of the choice, and the difference between apparent agency and actual consequences.
+Telltale's The Walking Dead presents interpersonal conflicts and choices under pressure. It's useful to study the context available at the moment of decision, the later acknowledgment of the choice, and the difference between apparent agency and actual consequences.
 
 Meaningful choice doesn't require complete control over the story. A game can present an unavoidable loss and still let players decide how to respond. Be honest about what the game allows the player to affect. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
@@ -60,9 +60,9 @@ Don't add a relationship meter just because you need to track a state internally
 
 These examples describe design opportunities, not verified player reactions.
 
-- #Life_is_Strange (Dontnod Entertainment) uses Max Caulfield's relationships, time manipulation and choices to change the context in which players understand events.
-- #Red_Dead_Redemption_2 (Rockstar Games) gives players opportunities to spend time with Arthur Morgan's companions through camp activities, conversations and missions.
-- #Journey (thatgamecompany) allows two travelers to share movement and communicate through simple non-verbal signals. Cooperation and shared travel can create a connection without conventional dialogue.
+- Life is Strange (Dontnod Entertainment) uses Max Caulfield's relationships, time manipulation and choices to change the context in which players understand events.
+- Red Dead Redemption 2 (Rockstar Games) gives players opportunities to spend time with Arthur Morgan's companions through camp activities, conversations and missions.
+- Journey (thatgamecompany) allows two travelers to share movement and communicate through simple non-verbal signals. Cooperation and shared travel can create a connection without conventional dialogue.
 
 Relatedness in the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] is another useful lens for felt connection. It isn't the same as attachment to a fictional character, and a particular companion system doesn't guarantee that a player will experience relatedness.
 

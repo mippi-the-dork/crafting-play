@@ -32,7 +32,7 @@ Explain how rank changes and provide practice routes. Use adjustable difficulty 
 
 ### Examples and Hypothetical Solutions
 
-#Overwatch endorsements and #League_of_Legends Honor are examples of social recognition, not evidence that commendations prevent cheating. A hypothetical fair play matchmaking pool needs validated signals, an appeal process and enough players to support it.
+Overwatch endorsements and League of Legends Honor are examples of social recognition, not evidence that commendations prevent cheating. A hypothetical fair play matchmaking pool needs validated signals, an appeal process and enough players to support it.
 
 ## Social Acceptance / Peer Influence
 
@@ -48,7 +48,7 @@ Group achievements can support shared goals, but don't punish innocent teammates
 
 ### Examples and Hypothetical Solutions
 
-#Dota_2's behavior score and the historical #Counter_Strike: Global Offensive Overwatch replay review illustrate behavior and peer-review tools. A hypothetical Community Champions program could recognize mentoring without giving volunteers sanctioning powers. Guard against popularity contests and coordinated false reports.
+Dota 2's behavior score and the historical Counter-Strike: Global Offensive Overwatch replay review illustrate behavior and peer-review tools. A hypothetical Community Champions program could recognize mentoring without giving volunteers sanctioning powers. Guard against popularity contests and coordinated false reports.
 
 ## Lack of Consequences / Anonymity
 
@@ -64,7 +64,7 @@ Offer accessible reporting and an appeal route. Keep sensitive enforcement detai
 
 ### Examples and Hypothetical Solutions
 
-Riot has used phone or multi-factor verification in particular competitive contexts. Don't assume all #Valorant ranked players need a phone number. Valve's historical CS:GO Trust Factor is an example of account-based matchmaking. A hypothetical separate sanctioned pool ('Cheater Island') might limit contact with fair players, but needs safeguards against false positives and doesn't establish rehabilitation.
+Riot has used phone or multi-factor verification in particular competitive contexts. Don't assume all Valorant ranked players need a phone number. Valve's historical CS:GO Trust Factor is an example of account-based matchmaking. A hypothetical separate sanctioned pool ('Cheater Island') might limit contact with fair players, but needs safeguards against false positives and doesn't establish rehabilitation.
 
 ## Revenge / Frustration
 
@@ -80,7 +80,7 @@ Use training, adjustable PvE difficulty and moderated support where justified. D
 
 ### Examples and Hypothetical Solutions
 
-#Destiny_2's historical Guided Games offered a route for experienced and newer players to group up. League of Legends has used feedback on reports. A hypothetical Fair Play Ambassador could help explain rules or guide newcomers, but enforcement belongs to trained staff.
+Destiny 2's historical Guided Games offered a route for experienced and newer players to group up. League of Legends has used feedback on reports. A hypothetical Fair Play Ambassador could help explain rules or guide newcomers, but enforcement belongs to trained staff.
 
 ## Experimentation / Curiosity
 
@@ -96,7 +96,7 @@ Give immediate feedback on experiments, reward creative solutions and isolate te
 
 ### Examples and Hypothetical Solutions
 
-#Minecraft Creative Mode and #Kerbal_Space_Program's modding ecosystem offer authorized ways to experiment. A hypothetical Discovery Lab could let players manipulate items and scenarios in a separate environment with no competitive or economy rewards.
+Minecraft Creative Mode and Kerbal Space Program's modding ecosystem offer authorized ways to experiment. A hypothetical Discovery Lab could let players manipulate items and scenarios in a separate environment with no competitive or economy rewards.
 
 ## Perceptual Misalignment of Rewards Versus Effort Investment
 
@@ -112,7 +112,7 @@ Review time-to-reward across players with different schedules. Use meaningful mi
 
 ### Examples and Hypothetical Solutions
 
-Destiny 2's historical milestones and #Warframe's Mastery Rank progression illustrate visible goals and different sources of progress. A hypothetical Effort Points system would need to reward meaningful activity, rather than raw hours or easily repeated inputs. Test whether it makes the original problem worse.
+Destiny 2's historical milestones and Warframe's Mastery Rank progression illustrate visible goals and different sources of progress. A hypothetical Effort Points system would need to reward meaningful activity, rather than raw hours or easily repeated inputs. Test whether it makes the original problem worse.
 
 ## Compensation for Confidence or Skills
 
@@ -128,7 +128,7 @@ Give feedback that explains errors, role-specific practice and personal progress
 
 ### Examples and Hypothetical Solutions
 
-#Rocket_League training packs let players practice specific shots. Overwatch's Role Queue illustrates role-based matchmaking, not proof of less cheating. A hypothetical Skill Mastery system could reward demonstrated skills through optional exercises and cosmetics.
+Rocket League training packs let players practice specific shots. Overwatch's Role Queue illustrates role-based matchmaking, not proof of less cheating. A hypothetical Skill Mastery system could reward demonstrated skills through optional exercises and cosmetics.
 
 ## Thrill Seeking
 
@@ -144,7 +144,7 @@ Use discoverable secrets, variable outcomes and recognition for legitimate feats
 
 ### Examples and Hypothetical Solutions
 
-#Fortnite live events and #Dark_Souls invasions illustrate different kinds of uncertainty and tension. A hypothetical Arena of Fate with items at risk would need opt-in participation, predictable rules, safeguards and careful economy testing. Don't assume permanent loss makes cheating less attractive.
+Fortnite live events and Dark Souls invasions illustrate different kinds of uncertainty and tension. A hypothetical Arena of Fate with items at risk would need opt-in participation, predictable rules, safeguards and careful economy testing. Don't assume permanent loss makes cheating less attractive.
 
 ## Power Fantasy / Escapism
 
@@ -160,7 +160,7 @@ Make the world respond to progression and actions. Provide optional creative spa
 
 ### Examples and Hypothetical Solutions
 
-#Skyrim's open world and modding community and Minecraft Creative Mode offer different forms of player control. A hypothetical Hero's Journey could accelerate progression in a separate mode with different achievement or economy rules.
+Skyrim's open world and modding community and Minecraft Creative Mode offer different forms of player control. A hypothetical Hero's Journey could accelerate progression in a separate mode with different achievement or economy rules.
 
 ## Entertainment / Challenge Disenchantment
 
@@ -176,7 +176,7 @@ Offer meaningful short-term challenges, customization and changes in the world w
 
 ### Examples and Hypothetical Solutions
 
-#No_Mans_Sky updates and #The_Witcher 3's branching quests illustrate different ways of providing variety. A hypothetical world-impact event could let groups influence an outcome. Test whether coordination is enjoyable or creates new unfair incentives.
+No Man's Sky updates and The Witcher 3's branching quests illustrate different ways of providing variety. A hypothetical world-impact event could let groups influence an outcome. Test whether coordination is enjoyable or creates new unfair incentives.
 
 ## In Conclusion
 

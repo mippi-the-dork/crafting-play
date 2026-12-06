@@ -75,7 +75,7 @@ Adaptation can be systemic or authored. An AI search state, a change in a relati
 
 ## Examples from games
 
-### #Alien: Isolation (Creative Assembly)
+### Alien: Isolation (Creative Assembly)
 
 The player has limited ways to deal with the alien and must often evade or distract it. Its behavior, environmental layout, sound and limited defensive capabilities work together to give the player a reason to be uncertain about taking a route.
 
@@ -83,13 +83,13 @@ Alistair Hope's GDC talk *Building Fear in Alien: Isolation* describes the team'
 
 Study how the creature's presence changes the value of ordinary actions such as moving through a corridor. This doesn't mean the AI learns every individual player's strategies or that fear stays constant. Familiarity, available resources and the player's understanding of the rules all change the experience.
 
-### #Journey (thatgamecompany)
+### Journey (thatgamecompany)
 
 Movement, the scale of the environment, visual and musical cues, and encounters with another traveler create opportunities for wonder and companionship. The player can participate in a shared journey without relying on a conventional conversation system.
 
 Study how the other traveler can become meaningful through shared movement and communication. A relationship doesn't need an elaborate relationship meter to matter.
 
-### #Spec_Ops: The Line (Yager Development)
+### Spec Ops: The Line (Yager Development)
 
 The game puts familiar third-person shooter actions into a story that questions the meaning and consequences of those actions. Some decisions are offered to the player, while other events are required to progress.
 

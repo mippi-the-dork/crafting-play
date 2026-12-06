@@ -16,9 +16,9 @@ Choosing an emotional target is part of designing a player experience. Before co
 | Gameplay and genre | Does the activity support the intended feeling, or work against it? |
 | External context | How might fatigue, interruptions, prior experience, platform, accessibility or social circumstances affect play? |
 
-In #The_Last_of_Us, survival, loss and character relationships provide contexts where grief and fear can arise. Look at the relationship between the activities players perform and the situations the story presents. In #Okami, Japanese folklore provides part of the basis for the world and its presentation. Recognizing those references may change the experience, but don't assume every player from a particular culture interprets them the same way.
+In The Last of Us, survival, loss and character relationships provide contexts where grief and fear can arise. Look at the relationship between the activities players perform and the situations the story presents. In Okami, Japanese folklore provides part of the basis for the world and its presentation. Recognizing those references may change the experience, but don't assume every player from a particular culture interprets them the same way.
 
-In #Life_is_Strange, character relationships and difficult choices provide opportunities for empathy. Test whether players understand what matters to the characters before asking them to make a consequential choice.
+In Life is Strange, character relationships and difficult choices provide opportunities for empathy. Test whether players understand what matters to the characters before asking them to make a consequential choice.
 
 ## Examples of emotional objectives
 
@@ -26,11 +26,11 @@ These examples are interpretations of the games, not developer statements or mea
 
 | Game | Possible emotional objective | Design elements to study |
 | --- | --- | --- |
-| #Journey (Thatgamecompany) | Wonder, vulnerability and companionship. | Scale, music, movement, anonymous encounters with another traveler and periods of separation. |
-| #Uncharted 4: A Thief's End (Naughty Dog) | Excitement, attachment and uncertainty about relationships. | Traversal, spectacle, shared action and conversations between characters. |
-| #Firewatch (Campo Santo) | Isolation, curiosity and concern. | Remote surroundings, radio communication and information revealed through exploration. |
-| #To_The_Moon (Freebird Games) | Sadness, tenderness and reflection. | Revisiting memories and changing the meaning of events through narrative context. |
-| #Life_is_Strange: Before the Storm (Deck Nine) | Attachment, uncertainty and conflict. | Character interaction, dialogue choices and developing relationships. |
+| Journey (Thatgamecompany) | Wonder, vulnerability and companionship. | Scale, music, movement, anonymous encounters with another traveler and periods of separation. |
+| Uncharted 4: A Thief's End (Naughty Dog) | Excitement, attachment and uncertainty about relationships. | Traversal, spectacle, shared action and conversations between characters. |
+| Firewatch (Campo Santo) | Isolation, curiosity and concern. | Remote surroundings, radio communication and information revealed through exploration. |
+| To the Moon (Freebird Games) | Sadness, tenderness and reflection. | Revisiting memories and changing the meaning of events through narrative context. |
+| Life is Strange: Before the Storm (Deck Nine) | Attachment, uncertainty and conflict. | Character interaction, dialogue choices and developing relationships. |
 
 Notice how many of these experiences depend on something that happened earlier. A companion's absence only matters if the player had reason to notice and value their presence. An emotional objective for a later scene often creates a requirement for much earlier content.
 
@@ -38,9 +38,9 @@ Notice how many of these experiences depend on something that happened earlier. 
 
 Define what gives the player a reason to care. Don't rely on the assumption that an emotional speech automatically establishes attachment. A small sequence in which a companion helps someone, reacts to a player's decision or shares an ordinary moment can give later events meaning.
 
-The fantasy exploration in #The_Elder_Scrolls V: Skyrim provides a context where discovery and curiosity fit the activities players perform. Use [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] to think through the ways genre expectations support or conflict with an emotional target.
+The fantasy exploration in The Elder Scrolls V: Skyrim provides a context where discovery and curiosity fit the activities players perform. Use [[Game Design/Frameworks & Models/Emotioneering Model/Genre-specific Emotions\|Genre-specific Emotions]] and [[Game Design/Frameworks & Models/Emotioneering Model/Thematic Consistency\|Thematic Consistency]] to think through the ways genre expectations support or conflict with an emotional target.
 
-Metrics can help, but be specific about what they represent. In #Undertale, the player's choices can change encounters and story outcomes. Those choices would be useful contextual data in a study of the player's experience, but observing a choice alone doesn't establish how the player felt. A player may spare a character out of empathy, curiosity, a mechanical goal or prior knowledge.
+Metrics can help, but be specific about what they represent. In Undertale, the player's choices can change encounters and story outcomes. Those choices would be useful contextual data in a study of the player's experience, but observing a choice alone doesn't establish how the player felt. A player may spare a character out of empathy, curiosity, a mechanical goal or prior knowledge.
 
 Record behavior, self-reported emotion and the relevant game state separately. Ask about emotional intensity or duration when appropriate, but don't infer either from playtime or a facial expression alone. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 

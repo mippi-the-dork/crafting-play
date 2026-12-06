@@ -640,6 +640,21 @@ If players didn't know the bridge was available, changing travel times is premat
 
 The MDA question isn't whether both routes receive equal use. It's whether the rules generate meaningful behavior and support the intended experience. A 90/10 split may be entirely reasonable if different player priorities or encounter states explain it. Try the [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|systems design practice exercise]] and use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] before treating a route distribution as evidence of enjoyment.
 
+## Record a rule change without losing the intended experience
+
+Use this record when handing a mechanic change to another discipline. In the stamina dodge example, the designer may intend to make commitment matter. Reducing available stamina is one possible change, but other rules may be responsible for the behavior.
+
+```
+Intended experience:
+Rule under test:
+Expected player behavior:
+Alternative explanation:
+Observation that would change the decision:
+Affected systems:
+```
+
+One change could be to increase dodge recovery while preserving stamina. Another could be to reduce stamina while preserving recovery. Compare them separately. Record whether players change *when* they dodge, not merely how often they dodge. Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|concept test card]] for a larger feature and the [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|mechanic contract]] when specifying the agreed rule.
+
 ## References
 
 - Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI.

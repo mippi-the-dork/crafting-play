@@ -48,11 +48,11 @@ Some games explore conflicting ideas rather than one clear message. If you want 
 
 | Game | Possible thematic reading |
 | --- | --- |
-| #The_Last_of_Us (Naughty Dog) | Loss, survival, attachment and responsibility. Study the tension between protecting oneself and protecting someone else. |
-| #Red_Dead_Redemption_2 (Rockstar Games) | Loyalty, moral responsibility and a changing way of life. Study how relationships and the player's actions complicate those ideas. |
-| #Silent_Hill | The horror setting and interpretation of events can support uncertainty, guilt or dread in particular entries. |
-| #Resident_Evil | Threats, vulnerability and survival can provide a framework for tension, though the series' tone and mechanics vary across entries. |
-| #The_Legend_of_Zelda | Exploration, responsibility and heroism recur across many entries, often through different activities and worlds. |
+| The Last of Us (Naughty Dog) | Loss, survival, attachment and responsibility. Study the tension between protecting oneself and protecting someone else. |
+| Red Dead Redemption 2 (Rockstar Games) | Loyalty, moral responsibility and a changing way of life. Study how relationships and the player's actions complicate those ideas. |
+| Silent Hill | The horror setting and interpretation of events can support uncertainty, guilt or dread in particular entries. |
+| Resident Evil | Threats, vulnerability and survival can provide a framework for tension, though the series' tone and mechanics vary across entries. |
+| The Legend of Zelda | Exploration, responsibility and heroism recur across many entries, often through different activities and worlds. |
 
 These are possible interpretations, not statements about every entry in a franchise or proof of a developer's intention.
 

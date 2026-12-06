@@ -25,7 +25,7 @@ A familiar basic emotion classification includes happiness, sadness, fear, anger
 
 These examples are possible responses, not guaranteed triggers. Players bring different experiences, cultural backgrounds and preferences to a game. A threat that frightens one player can make another laugh. Give people room to react differently.
 
-Games such as #Resident_Evil and #Amnesia: The Dark Descent use threats, vulnerability and uncertainty to create conditions for fear. Exploration and discovery in #The_Legend_of_Zelda: Breath of the Wild can bring joy and excitement. #Life_is_Strange presents loss and interpersonal conflict that can evoke sadness. These are interpretations of the designs, not reports of universal reactions.
+Games such as Resident Evil and Amnesia: The Dark Descent use threats, vulnerability and uncertainty to create conditions for fear. Exploration and discovery in The Legend of Zelda: Breath of the Wild can bring joy and excitement. Life is Strange presents loss and interpersonal conflict that can evoke sadness. These are interpretations of the designs, not reports of universal reactions.
 
 ## Secondary and more complex emotions
 
@@ -42,7 +42,7 @@ A team's emotional objectives often become more actionable when they describe th
 
 These aren't recipes for mixing basic emotions. Relief doesn't always follow fear, and regret isn't simply sadness with another emotion added. Context is doing much of the work.
 
-A close match in competitive multiplayer can create excitement, pride and relief through play alone. Branching choices in #The_Witcher series can create opportunities for regret. Undertale uses character interactions, subverted expectations and humor to create amusement. None of these experiences requires a cutscene.
+A close match in competitive multiplayer can create excitement, pride and relief through play alone. Branching choices in The Witcher series can create opportunities for regret. Undertale uses character interactions, subverted expectations and humor to create amusement. None of these experiences requires a cutscene.
 
 ## Why the distinction helps designers
 

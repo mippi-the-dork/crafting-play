@@ -54,6 +54,20 @@ Do not require both builds to finish in exactly the same time. A difference in c
 
 See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|character builds and specialization]] and [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] where move timing may dominate character statistics.
 
+## Measure whether a build changes a decision
+
+A fictional encounter offers a locked service gate, a guard and an exposed route. A technician can bypass the gate with a tool. A negotiator can talk to the guard. Either build can take the exposed route.
+
+| Build | Distinct action | Possible cost |
+|---|---|---|
+| Technician | Bypass gate | Uses a charge |
+| Negotiator | Ask for access | Requires a prior favor |
+| Either | Take exposed route | Time and risk |
+
+Test two encounters with different costs and resources. If the technician always bypasses and the negotiator always talks, the build determines the answer rather than creating a decision. Vary the context so each action sometimes competes with the shared route. Do not make every obstacle artificially require the player's strongest skill.
+
+Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Copy-ready fantasy alignment worksheet\|the fantasy alignment worksheet]] to describe what the player gets to do, and the [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity guide]] to investigate resource costs.
+
 # Western RPG
 
 Western RPG is a historical and stylistic label, not a rule about where a game must be made. Games associated with the tradition often emphasize character creation, systemic choice, quest resolution or player-directed exploration. There are many exceptions.
