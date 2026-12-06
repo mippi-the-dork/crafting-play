@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/game-mathematics-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/game-mathematics-practicum/","dg-note-properties":{},"title":"Game Mathematics Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original worked exercise connecting math, tuning and verification.
@@ -87,7 +87,7 @@ If the firing timer should instead reset whenever a target is lost, specify when
 | Damage | A random ticket is drawn only for an accepted shot. |
 | Feedback | The warning effect and actual attack use the same eligibility contract. |
 
-Apply this exercise to [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+Apply this exercise to [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]], [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
 

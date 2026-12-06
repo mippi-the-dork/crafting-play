@@ -37,7 +37,7 @@ For a target with 41 health, A needs four hits and B needs three. Assuming the f
 
 Put the inputs in separate cells, calculate damage per second and hits required separately, then derive the time from the declared firing schedule. Reject zero or negative intervals rather than hiding a division error.
 
-Use a manually calculated row as a test fixture. The premade model in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]] is a more detailed example of separating editable assumptions from an inspectable sequence of state changes. See [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]].
+Use a manually calculated row as a test fixture. The premade model in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practice Exercise]] is a more detailed example of separating editable assumptions from an inspectable sequence of state changes. See [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]].
 
 ## Calculate breakpoints rather than relying on averages
 

@@ -35,7 +35,7 @@ A time-to-solve average can hide players who quit. Record completion, assisted c
 
 Run valid routes, boundary actions, alternate solutions, missing objects, resets and saving/loading. For a finite model, use automated exploration where practical. It finds some failures that playtesting may never reach, while players reveal comprehension failures a solver can't detect.
 
-Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|Research Questions and Design Hypotheses]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]].
 
 ## Compare two layouts without accidentally teaching the answer
 

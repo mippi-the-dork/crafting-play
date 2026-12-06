@@ -40,7 +40,7 @@ The grammar describes the available sequences. The dependency rule says Locked G
 
 You can generate the preparation first and restrict the challenge choices, or generate the challenge first and restrict preparation. Both can produce valid combinations. They may produce different distributions when the options have unequal weights or different numbers of compatible choices.
 
-Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
 ## Further reading
 

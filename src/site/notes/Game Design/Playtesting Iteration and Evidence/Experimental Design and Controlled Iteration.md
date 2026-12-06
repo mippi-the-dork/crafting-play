@@ -46,7 +46,7 @@ Predefine the main outcome and what will inform the decision. Avoid repeatedly c
 
 ## Exercise: compare a cue
 
-Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]] to compare the route cost presentation. Keep everything except the cue unchanged. If you can recruit fresh participants, assign them without selecting which version you think each person will prefer. Compare the observations, including disconfirming cases. If the sample is small, describe the finding as exploratory.
 
 ## Example: compare a layout change without confusing it with practice
 

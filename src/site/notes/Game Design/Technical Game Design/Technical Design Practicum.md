@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-design-practicum/","dg-note-properties":{},"title":"Technical Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original timed interaction contract exercise.

@@ -50,7 +50,7 @@ An invalid row displays an error in the ending state rather than carrying a made
 
 ## Use the premade Foundry Dispatch sheet
 
-[Create your own copy of the Foundry Dispatch spreadsheet](https://docs.google.com/spreadsheets/d/1gZoTEZR7sR4hnu8Whbpgrw9EvAra0735b7kdY5SWVOY/copy). The green cells are intended for inputs. The starting action sequence is D W I D D C D D, the early investment example in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]].
+[Create your own copy of the Foundry Dispatch spreadsheet](https://docs.google.com/spreadsheets/d/1gZoTEZR7sR4hnu8Whbpgrw9EvAra0735b7kdY5SWVOY/copy). The green cells are intended for inputs. The starting action sequence is D W I D D C D D, the early investment example in [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practice Exercise]].
 
 The walkthrough above explains how to reproduce the formulas. Keep it as a reference when experimenting with new rules rather than simply replacing numbers in the final balance columns.
 

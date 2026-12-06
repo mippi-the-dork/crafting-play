@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practicum/","dg-note-properties":{},"title":"Game UX Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper interaction-flow exercise. The finite state model and test cases have been checked. Human usability testing and actual device integration have not been performed.
@@ -88,7 +88,7 @@ Use [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation
 
 ## Add a recovery trace to the exercise
 
-Take an interaction from the existing practicum and assume the user accidentally chooses the wrong target. Record whether the action is reversible, what changed, what the player can still do and what feedback identifies the affected target.
+Take an interaction from the existing exercise and assume the user accidentally chooses the wrong target. Record whether the action is reversible, what changed, what the player can still do and what feedback identifies the affected target.
 
 | Result | UX response |
 |---|---|

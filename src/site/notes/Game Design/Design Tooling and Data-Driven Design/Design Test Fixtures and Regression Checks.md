@@ -40,7 +40,7 @@ Repeat the case with an empty inventory, an invalid item ID, and two requests co
 
 An assertion should compare the relevant resulting state and reported outcome, not merely whether a function returned success. Verify unrelated state remains unchanged where the contract requires it. If a failure leaves state behind, the next test may give an incorrect result.
 
-Automated rule checks cover the modeled behavior. A designer still needs to inspect pickup cues and feel in the actual game. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+Automated rule checks cover the modeled behavior. A designer still needs to inspect pickup cues and feel in the actual game. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
 
 ## Test the same behavior at different layers
 

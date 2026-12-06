@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practicum/","dg-note-properties":{},"title":"Playtesting Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-game-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-game-design-practicum/","dg-note-properties":{},"title":"Live Game Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with practical examples and study activities.

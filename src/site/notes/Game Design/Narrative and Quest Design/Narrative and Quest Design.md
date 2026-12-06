@@ -26,7 +26,7 @@ Narrative design is where those two parts meet. It isn't just deciding what happ
 | [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|Narrative Design Documentation]] | Communicate intent, state, content and dependencies. |
 | [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|Narrative Implementation and Production]] | Coordinate story, scripting, localization, art, audio and QA. |
 | [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative Playtesting]] | Investigate comprehension, agency, character and emotional response. |
-| [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Quest Design Practicum]] | Build and test an original state-driven quest. |
+| [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Quest Design Practice Exercise]] | Build and test an original state-driven quest. |
 
 ## How to use this section
 

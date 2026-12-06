@@ -42,7 +42,7 @@ Avoid requiring the same execution skill from every role unless that's central t
 
 See [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team roles]], [[Game Design/Multiplayer Design/Player Communication\|communication]] and [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|skill differences]].
 
-When designing dependencies, give each participant agency and a way to recover. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
+When designing dependencies, give each participant agency and a way to recover. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
 
 ## Design cooperation at more than one scale
 

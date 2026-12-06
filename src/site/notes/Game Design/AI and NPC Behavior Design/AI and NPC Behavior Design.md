@@ -35,7 +35,7 @@ Start with [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game A
 | [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] | Defining acceptable agent detail and behavior at scale. |
 | [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] | Helping designers inspect, tune and maintain agent behavior. |
 | [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] | Testing agent decisions, execution and player interpretation. |
-| [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|AI and NPC Behavior Practicum]] | Perception, limited knowledge, priority and decision timing. |
+| [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practicum\|AI and NPC Behavior Practice Exercise]] | Perception, limited knowledge, priority and decision timing. |
 
 ## Connect the study paths
 

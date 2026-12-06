@@ -34,7 +34,7 @@ These can be sections of one small document. A larger project may need separate 
 | Feedback | Confirm the selected message was received, not the distant outcome. |
 | Dependencies | Radio interaction, optional manifest and engineer interactions, state persistence, objective presentation. |
 
-The corresponding [[Game Design/Narrative and Quest Design/Quest Design Practicum\|practicum]] specifies the permitted actions and expected outcomes. If the narrative brief changes, update the state model and tests as part of the same change.
+The corresponding [[Game Design/Narrative and Quest Design/Quest Design Practicum\|exercise]] specifies the permitted actions and expected outcomes. If the narrative brief changes, update the state model and tests as part of the same change.
 
 ## Write conditions explicitly
 

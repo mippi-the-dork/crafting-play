@@ -34,3 +34,33 @@ flowchart TD
 Use [[Game Design/Frameworks & Models/Frameworks and Models\|the frameworks and models]] as lenses for questions you encounter. They're useful when a design problem gives them a job. You don't need to memorize all of them before making your first game.
 
 For a first engine-based movement feature, read [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] together. If you want a paper exercise, try [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] or [[Game Design/Puzzle Design/Puzzle Design Practicum\|Switchyard Nine]]. When you feel stuck, [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnose the problem]] before adding more features.
+
+## Choose a project that teaches the skill you want
+
+You don't have to make a full game to study game design. You might want to learn how to make a jump feel responsive, design an interesting encounter or balance a small economy. Those are three different problems, and each deserves a project small enough to test on its own.
+
+| Skill you want to practice | Small project | Exercise to try |
+|---|---|---|
+| Rules and trade-offs | A paper game with limited actions and resources | [[Game Design/Core Mechanics and Systems Design/Systems Design Practicum\|Signal Station]] |
+| Movement and camera | A playable character and a short obstacle route | [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]] |
+| Level layout | Two routes to the same objective | [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] |
+| Combat | An encounter with readable attack choices | [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] |
+| Quest design | A situation with two meaningful outcomes | [[Game Design/Narrative and Quest Design/Quest Design Practicum\|Last Transmission]] |
+| Tools and implementation | A feature with repeatable rules or a small importer | [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Workshop Ledger]] |
+| Economy | A short resource and investment model | [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Foundry Dispatch]] |
+| Player feedback | Compare two ways of communicating the same rules | [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|Playtesting Practice Exercise]] |
+
+Start with the rules of the exercise, then change one thing. What happens if a resource becomes scarce? What if a player can cancel an interaction? What if the camera shows less of the upcoming route? Predict the result before testing it.
+
+If you need background material, use the links on the exercise page. You don't need permission to skip ahead or go back.
+
+## Read with a question, not a page count
+
+Before opening a chapter, write down what you want to be able to do differently. After reading it, put the material aside and explain the idea with an example of your own. If you can't, return to the part you're unsure about and try again.
+
+Henry L. Roediger III and Jeffrey D. Karpicke's study *Test-Enhanced Learning: Taking Memory Tests Improves Long-Term Retention* (2006) found that recalling studied material could improve later retention compared with additional study. That's useful background for learning definitions and rules, but remembering a definition isn't the same as knowing how to design with it. Apply what you remember to a playable example.
+
+> [!TIP] A finished chapter isn't a finished skill
+> Try explaining a mechanic to another person, predicting its behavior at a boundary and testing a change. Those are different abilities, and all are worth practicing.
+
+If you already have some experience, use [[Game Design/Learning Game Design/Game Design in Practice\|Game Design in Practice]] to assess the work you want to demonstrate. The [[Game Design/Learning Game Design/Beginner Study Path\|study path]] is there when you need a more structured route.

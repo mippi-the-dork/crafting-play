@@ -41,7 +41,7 @@ Use distinct shapes and text labels, supported by other appropriate cues. If the
 
 Test the puzzle without color, without audio and with the available accessible controls. Don't assume that adding a second cue automatically makes the entire puzzle accessible. The navigation, symbol size, input and feedback all matter.
 
-Keep any optional route preview or assisted planning separate from the basic mode representation. A player should be able to perceive the same rules without being given an optimal solution. See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+Keep any optional route preview or assisted planning separate from the basic mode representation. A player should be able to perceive the same rules without being given an optimal solution. See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
 
 ## Further reading
 

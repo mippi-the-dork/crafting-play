@@ -40,7 +40,7 @@ That means changing the visual details of a Ravine module is irrelevant to the b
 
 Measure output families and the decisions each creates. An approach that grants the same item can still ask the player to scout, navigate or fight in different ways. Conversely, two visibly different approaches might demand exactly the same decision.
 
-For a sample of generated missions, record approach, available equipment, challenge, extraction and the actual strategies observed. A useful output distribution isn't necessarily uniform. A rare pattern might be a special event. But a declared design goal of varied approaches needs evidence that each intended family can appear. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].
+For a sample of generated missions, record approach, available equipment, challenge, extraction and the actual strategies observed. A useful output distribution isn't necessarily uniform. A rare pattern might be a special event. But a declared design goal of varied approaches needs evidence that each intended family can appear. See [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].
 
 ## Further reading
 

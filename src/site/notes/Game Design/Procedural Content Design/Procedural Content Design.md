@@ -27,7 +27,7 @@ The designer's work hasn't gone away. It has moved into the rules that govern ho
 | [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]] | Check, repair or replace invalid candidates. |
 | [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] | Build a workflow for inspecting and editing outputs. |
 | [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] | Test content families, outliers and actual player behavior. |
-| [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]] | Design and inspect an original finite mission generator. |
+| [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]] | Design and inspect an original finite mission generator. |
 
 ## Begin with an experience
 
@@ -49,7 +49,7 @@ Try the following workflow:
 
 The generator is a tool for design, not a replacement for it. Even a small content selector can be useful if its choices change what the player does.
 
-Start with [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]], then work through the [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]]. To see the same approach applied to a finite puzzle family, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+Start with [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]], then work through the [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]]. To see the same approach applied to a finite puzzle family, try [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]].
 
 ## Further reading
 

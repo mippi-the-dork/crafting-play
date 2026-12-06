@@ -27,7 +27,7 @@ Multiplayer design starts with what people can do to and with one another. Their
 | [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] | Define joining, readiness, disconnects, recovery and results. |
 | [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] | Specify shared state, timing and behavior under network constraints. |
 | [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] | Test interactions, player groups and network conditions. |
-| [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Multiplayer Design Practicum]] | Build an original two-player coordination exercise. |
+| [[Game Design/Multiplayer Design/Multiplayer Design Practicum\|Multiplayer Design Practice Exercise]] | Build an original two-player coordination exercise. |
 
 ## Start small
 
@@ -37,7 +37,7 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 
 Multiplayer isn't an engineering feature you add when the single-player game is finished. It changes what the rules mean. Work with engineering, online services, QA and player safety specialists early.
 
-For designing relationships, voluntary cooperation and community safety, study [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] or try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
+For designing relationships, voluntary cooperation and community safety, study [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] or try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
 
 ## Follow a mechanic through three perspectives
 

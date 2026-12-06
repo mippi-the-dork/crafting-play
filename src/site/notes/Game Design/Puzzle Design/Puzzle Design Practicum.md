@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-practicum/","dg-note-properties":{},"title":"Puzzle Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise. The complete finite-state model and worked solutions have been checked. The exercise has not yet been tested with human participants.

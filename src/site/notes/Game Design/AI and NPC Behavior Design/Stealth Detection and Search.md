@@ -44,7 +44,7 @@ This is a basic search sequence, not the complete guard state machine. A confirm
 
 Watch the player during the search. They should be able to work out which space is dangerous without knowing the exact algorithm. Test from behind a wall and from a place where the player can see the guard but the guard can't see them. Record which cues tell the player the search is still active.
 
-A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practicum]].
+A guard looking everywhere except an obvious hiding place can feel foolish. One that always checks the occupied hiding place can feel like it cheats. Choose candidates from actual evidence and level affordances, not hidden coordinates. See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]] and [[Game Design/Level and Encounter Design/Level Design Practicum\|Level Design Practice Exercise]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 

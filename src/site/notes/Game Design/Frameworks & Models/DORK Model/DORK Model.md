@@ -644,5 +644,5 @@ When a design change affects established player expectations, [[Game Design/Game
 
 A player says an action feels heavy. Deliberate Design asks whether the commitment serves the intended decision. Organic Integration asks how the motion, view, rules and feedback fit. Reliable Consistency asks whether the same input has predictable results in comparable states. Kairos Moments asks whether the timing of contact, confirmation and returning control supports that moment. These are related lenses, not mandatory tuning phases.
 
-[[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] gives you the diagnostic stages and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] provides a controlled example that separates eligibility from confirmation delay.
+[[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] gives you the diagnostic stages and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] provides a controlled example that separates eligibility from confirmation delay.
 

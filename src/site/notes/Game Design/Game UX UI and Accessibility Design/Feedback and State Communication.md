@@ -58,7 +58,7 @@ A success cue needs to be recognizable in the middle of real play. Start with it
 
 These are examples, not a requirement that every state makes a sound. Repetition can bury the most important signals. If a dozen projectiles hit at once, protect the cues that communicate a change of state or an immediate threat. Confirmed success should stay distinguishable from a local prediction.
 
-Microsoft's *Xbox Accessibility Guidelines* 103 and 110 discuss alternatives across sensory channels and haptic settings. Not every controller supports vibration and not every player can feel it. Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to test signal timing and intensity separately.
+Microsoft's *Xbox Accessibility Guidelines* 103 and 110 discuss alternatives across sensory channels and haptic settings. Not every controller supports vibration and not every player can feel it. Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] to test signal timing and intensity separately.
 
 ## Design a hierarchy for competing feedback
 

@@ -23,7 +23,7 @@ Start with [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fu
 | [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] | Show the gameplay rule, not just its visual effect. |
 | [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] | Make design checks repeatable without confusing them with playtests. |
 | [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] | Test whether an authoring improvement actually helps a team. |
-| [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] | Original atomic data import and validation exercise. |
+| [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] | Original atomic data import and validation exercise. |
 
 ## Related study paths
 
@@ -45,7 +45,7 @@ Pick a feature that needs several variations, such as weapons, abilities or enco
 | Preview and inspect results | [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] |
 | Retain a known test setup | [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] |
 
-Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to practice importing and validating a small table before making an editor. The expanded exercise also handles a stale revision, which matters when more than one person edits a shared source.
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] to practice importing and validating a small table before making an editor. The expanded exercise also handles a stale revision, which matters when more than one person edits a shared source.
 
 The goal is not to build the largest possible tool. It is to give designers a dependable way to create, adjust and evaluate the content they need.
 

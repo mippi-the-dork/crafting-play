@@ -101,7 +101,7 @@ Measure the exact event you intend to tune. A high-speed camera recording the ph
 | Presentation | Can I sense the result and relative force? | Pose, sound, haptics, effects |
 | Next decision | Am I able to continue when expected? | Recovery or cancel permission |
 
-Give the team a testable target and a small repeatable scene rather than a request to add more juice. Juice is informal shorthand for exaggerated or satisfying presentation. It can help communicate a mechanic, but can't repair broken eligibility. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for synchronization and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] for isolating timing from presentation.
+Give the team a testable target and a small repeatable scene rather than a request to add more juice. Juice is informal shorthand for exaggerated or satisfying presentation. It can help communicate a mechanic, but can't repair broken eligibility. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for synchronization and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] for isolating timing from presentation.
 
 For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Minds for Responsive Gameplay* looks at input allowances that support intended actions.
 
@@ -113,7 +113,7 @@ For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Min
 | It feels slow | Motion accelerates too gradually | Confirmation animation prevents the next choice |
 | It feels inconsistent | Landing cue disagrees with support | Legal action preview differs from the resolved rule |
 
-The problem doesn't have to involve real-time movement. In a tactics game, the player may need time to consider a choice but shouldn't have to wait through the same cosmetic animation every time they confirm a familiar action. Separate time spent deciding from time spent waiting for the system. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to isolate eligibility and presentation delay, then adapt the test to the genre.
+The problem doesn't have to involve real-time movement. In a tactics game, the player may need time to consider a choice but shouldn't have to wait through the same cosmetic animation every time they confirm a familiar action. Separate time spent deciding from time spent waiting for the system. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]] to isolate eligibility and presentation delay, then adapt the test to the genre.
 
 ## Further reading
 

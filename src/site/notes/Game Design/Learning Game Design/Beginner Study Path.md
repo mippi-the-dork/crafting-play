@@ -55,10 +55,55 @@ If you want to specialize, choose one path from here.
 
 If your first project is getting too large, return to one smaller interaction. You can learn more from a tiny feature you can actually test than from a large design document that never becomes playable.
 
+## Turn each stage into a practice session
+
+You don't need a timetable that promises you'll be a designer after six weeks. Set aside a manageable session for one problem, and give yourself a way to know whether you've made progress.
+
+| Session | Work to do | Evidence to keep |
+|---|---|---|
+| Understand | Describe the rule and predict an outcome | Rule table or sketch |
+| Build | Make the smallest playable version | Build, paper rules or spreadsheet |
+| Check | Try the stated boundaries and failure conditions | Test cases and observations |
+| Change | Improve one thing based on evidence | Before and after comparison |
+| Transfer | Use the same concept in a different problem | Second example and your reasoning |
+
+This approach is inspired by focused practice rather than just accumulating hours. K. Anders Ericsson, Ralf Th. Krampe and Clemens Tesch-Römer's *The Role of Deliberate Practice in the Acquisition of Expert Performance* (1993) examines structured practice aimed at improving performance. It doesn't establish a universal number of hours needed to become a game designer. If you can, have a more experienced designer review the actual work and suggest a specific next challenge.
+
+```mermaid
+flowchart TD
+    A["Pick a skill"] --> B["Attempt a small problem"]
+    B --> C["Compare with expected result"]
+    C --> D["Get useful feedback"]
+    D --> E["Revise and try again"]
+    E --> F["Apply it to another problem"]
+```
+
+## Check whether you're ready to move on
+
+For Stage 2, imagine you're building a locked door. You might get the door working on the first attempt, but can you describe what happens when the key is absent, another request arrives while it's opening or the player cancels? Those are opportunities to learn, not reasons to keep adding features forever.
+
+- [ ] I can explain what the feature is meant to do for the player.
+- [ ] I can describe the success and failure conditions without opening the editor.
+- [ ] I have a small example that another person can try.
+- [ ] I've tested an edge case, a situation at the boundary of my rule.
+- [ ] I can identify what I would improve and why.
+
+Adapt this list to the work you're doing. For a paper model, a valid action sequence can be enough to verify the rules. For a movement mechanic, you'll want a playable build and evidence of how it feels.
+
+Try explaining the feature aloud without relying on your notes. If you can explain it but can't build it, work on the implementation gap. If it works but you can't explain why players behave a certain way, use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|a focused research question]]. If you can support both, try [[Game Design/Learning Game Design/Cross-Discipline Design Practicum\|Signal Crossing]].
+
+## Learn to ask for feedback
+
+Instead of sending someone a build with "What do you think?", give them a specific context.
+
+For example, tell another designer that you're testing whether a player recognizes a locked route before reaching the gate. Ask them to watch someone play, or ask them to review when the cue becomes available. Don't explain the answer to the player beforehand.
+
+Record the feedback as an observation or question, not a command to implement somebody else's suggestion. A player might request a map marker because the route is hard to recognize. A designer's job is to investigate that problem, not blindly add the marker. See [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnosing root causes]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|design reviews]].
+
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
 
-If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practicum]].
+If you want to study what happens after launch, start with [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] and practice with [[Game Design/Live Game Design and Operations/Live Game Design Practicum\|Live Game Design Practice Exercise]].
 
 
-To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practicum]].
+To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practicum\|Social Design Practice Exercise]].
 

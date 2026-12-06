@@ -32,7 +32,7 @@ Start with [[Game Design/World Design and Environmental Systems/World Design Fun
 | [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|Environmental Storytelling at World Scale]] | Communicating history and change across connected places. |
 | [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]] | Coordinating world structure, content and environmental rules across teams. |
 | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] | Testing connectivity, progression, pacing and player interpretation. |
-| [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] | Route graphs, gates, shortcuts and persistent world state. |
+| [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] | Route graphs, gates, shortcuts and persistent world state. |
 
 ## Connect the study paths
 
@@ -53,7 +53,7 @@ Use [[Game Design/World Design and Environmental Systems/World Design Practicum\
 | Share environmental changes between systems | [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] |
 | Test the rules, geometry and player understanding | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] |
 
-Complete the baseline [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] before trying the repeating flood variant. Once the paper model works, build the routes at actual character scale. Use a rough camera, movement and collision setup so you can test views, crossings and return trips. Save detail work for after you understand how the locations relate.
+Complete the baseline [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] before trying the repeating flood variant. Once the paper model works, build the routes at actual character scale. Use a rough camera, movement and collision setup so you can test views, crossings and return trips. Save detail work for after you understand how the locations relate.
 
 Expand the world only when the small region demonstrates the experience and production workflow you're after. This doesn't mean every region needs identical activities. You're learning which pieces are reusable and which require their own authored work.
 

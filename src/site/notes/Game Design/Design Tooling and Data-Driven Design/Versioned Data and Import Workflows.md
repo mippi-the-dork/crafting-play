@@ -46,7 +46,7 @@ Carry the exported base revision with the candidate. If the base no longer match
 
 For an approved change, display added IDs, removed IDs, modified fields and affected references. Distinguish a preview of what would change from a successful committed import.
 
-Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
+Try importing the same file twice. Depending on the documented policy, an unchanged current candidate may produce a no-op or a new revision. A stale candidate should not silently overwrite current work. The [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] has an explicit example of this policy. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]].
 
 ## Compare three versions when authors edit the same record
 

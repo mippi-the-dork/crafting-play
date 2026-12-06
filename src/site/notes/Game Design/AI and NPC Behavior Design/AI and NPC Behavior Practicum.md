@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practicum/","dg-note-properties":{},"title":"AI and NPC Behavior Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise on perception, limited knowledge, priority and decision timing.

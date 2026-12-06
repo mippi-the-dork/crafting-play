@@ -30,7 +30,7 @@ For human tests, decide whether you're studying first-run comprehension, replaya
 
 A long play session might show someone becoming familiar with the generator's patterns. A short session might instead reveal whether they understand the first encounter. Both can help, but they answer different questions.
 
-Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practicum]].
+Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Procedural Content Design Practicum\|Procedural Content Design Practice Exercise]].
 
 ## Test content families rather than a convenient collection of seeds
 

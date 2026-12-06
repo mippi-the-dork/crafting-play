@@ -49,7 +49,7 @@ These hints assume the baseline puzzle and unlimited actions. They don't claim t
 
 A solver can find a legal next step, but a useful hint may instead identify the relationship that player hasn't noticed. Offer a direct next action only when the requested assistance calls for it.
 
-See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]].
+See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]].
 
 ## Further reading
 

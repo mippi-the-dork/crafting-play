@@ -52,7 +52,7 @@ If a prototype tests whether an action is useful, keep the controls and feedback
 
 A one-room stealth prototype may test whether moving between cover creates an interesting decision. It doesn't prove the campaign can support that activity for ten hours. A polished camera demo may prove a transition is feasible without proving players enjoy the encounter that contains it.
 
-Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+Write one question, an observable success condition, a representative fixture and a failure that would change the design. Save the prototype version and the evidence. If the result contradicts the idea, decide whether the rule is weak or the test was missing a required condition. Do not promote a temporary shortcut into a permanent production contract without review. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
 
 ## Further reading
 
@@ -61,4 +61,4 @@ Write one question, an observable success condition, a representative fixture an
 
 Match the prototype to the decision being made. [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and vertical slices]] distinguishes experience questions from production readiness questions.
 
-The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard practicum]] illustrates separating known mathematical motion from what a player can actually see and do.
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard exercise]] illustrates separating known mathematical motion from what a player can actually see and do.

@@ -23,7 +23,7 @@ Start with [[Game Design/Technical Game Design/Technical Game Design Fundamental
 | [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|Debugging Gameplay Behavior]] | Trace the first divergence instead of patching the symptom. |
 | [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|Technical Prototyping and Feature Hardening]] | Deliberately move an experiment toward maintainable production behavior. |
 | [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-Aware Gameplay Design]] | Define scale and degradation without guessing at runtime costs. |
-| [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] | Original timed interaction contract exercise. |
+| [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practice Exercise]] | Original timed interaction contract exercise. |
 
 ## Related study paths
 
@@ -44,7 +44,7 @@ Choose a small interaction that you can build without final animation or art. A 
 5. Test accepted requests, failure cases and interruption.
 6. Give another designer a reproducible example.
 
-Use [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practicum]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practicum]] to see how related authored data can be validated before the runtime consumes it.
+Use [[Game Design/Technical Game Design/Technical Design Practicum\|Technical Design Practice Exercise]] first. Then explore [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practicum\|Design Tooling Practice Exercise]] to see how related authored data can be validated before the runtime consumes it.
 
 Technical design is not measured by how complicated a graph looks. The useful result is a predictable feature that a team can understand, tune and maintain.
 

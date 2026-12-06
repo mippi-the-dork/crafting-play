@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/learning-game-design/cross-discipline-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/learning-game-design/cross-discipline-design-practicum/","dg-note-properties":{},"title":"Cross-Discipline Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with a practical exercise or study activity.
@@ -57,5 +57,54 @@ Verify that every reachable nonterminal state has some route to completion in bo
 Then watch a player enter the fork without telling them which route to take. Can they explain what the exit needs? Can they find where to recharge when the starting charge is 1? If they don't understand the gate, change its communication before changing the resource rule. Record one observation and one follow-up test.
 
 These are two separate kinds of evidence. A valid graph doesn't prove that someone understands the map. Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|rule checks]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|player testing]] for each.
+
+## Variant: give the shortcut a resource cost
+
+Start with the second variant, at Camp with 1 charge. Keep the original rules and graph except for the connection between Workshop and Relay. That connection now costs one charge whenever the player traverses it in either direction. It can only be used if the player has at least one charge. All other connections retain their original conditions.
+
+The ordinary Restore action still needs two charge. The workshop still restores charge to two and costs one action when used. No other rule changes.
+
+Before running the model, predict whether the shortest route changes and whether the player can still recover from a poor choice.
+
+```mermaid
+flowchart TD
+    C["Camp"] --- F["Fork"]
+    F --- W["Workshop"]
+    F --- R["Relay"]
+    W ---|"Costs 1 charge"| R
+    R ---|"Restored only"| E["Exit"]
+```
+
+The fork route doesn't consume charge. The direct workshop-to-relay connection is shorter in movement actions, but it now has a cost that might prevent the player from restoring the relay.
+
+> [!EXAMPLE]- Worked route
+> C, F, W, Recharge, F, R, Restore, E takes seven actions. The player enters Relay with two charge, spends both to restore it, and exits.
+>
+> The shorter path from Workshop straight to Relay leaves only one charge, so Restore is rejected. The player can return through Fork to Workshop, recharge, then take the free-charge route.
+
+### Check the new rules before making the level
+
+- [ ] Starting with one charge, the exit can be reached.
+- [ ] The Workshop to Relay shortcut consumes exactly one charge in either direction.
+- [ ] An attempted crossing without charge doesn't move the player.
+- [ ] Restore still requires two charge, and can't happen twice.
+- [ ] Every reachable nonterminal state has a path to completion.
+- [ ] The exit can't be entered before restoration.
+
+Now separate the problems by discipline.
+
+| Discipline | Design question |
+|---|---|
+| Systems | Is saving a movement action worth spending charge? |
+| Level | Can a player recognize the cost before taking the shortcut? |
+| UX | Is there a readable explanation when Restore fails? |
+| Technical | Is movement committed only when the charge cost can be paid? |
+| Narrative | Can the world explain why that particular connection drains charge? |
+
+In this version, the shortcut is a trap for the mandatory goal before restoration rather than a useful pre-restoration trade-off. It may become useful under a different rule or optional goal, but don't pretend that it is already a balanced choice. That's a design finding.
+
+Test a communication change without changing the charge rule first. Then try a second model with a different resource cost or an optional benefit and check the routes again. See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful trade-offs]], [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|reachability]] for the relevant concepts.
+
+Keep your two variants separate. Save the rules, route table and test observations so another designer can reproduce the result.
 
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.

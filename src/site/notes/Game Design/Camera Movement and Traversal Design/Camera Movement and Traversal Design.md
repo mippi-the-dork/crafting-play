@@ -46,12 +46,12 @@ Develop each alongside the others. A character's reach and braking distance affe
 | [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]] | Reducing avoidable barriers in movement, camera behavior and controls. |
 | [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] | Measuring response and diagnosing combined 3Cs problems. |
 | [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] | Documenting, owning and maintaining the 3Cs as a shared design contract. |
-| [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Camera Movement and Traversal Practicum]] | How character motion, camera framing and controls affect the same traversal task. |
+| [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Camera Movement and Traversal Practice Exercise]] | How character motion, camera framing and controls affect the same traversal task. |
 | [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] | Coordinate the handoff between character behavior, camera authority and controls. |
 
 ## Apply what you've learned
 
-The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard practicum]] uses ideal motion, an explicit camera interval, reference-frame changes and a tick-based input fixture to isolate the three parts of the design. Follow it with a prototype using your actual character and target platform.
+The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard exercise]] uses ideal motion, an explicit camera interval, reference-frame changes and a tick-based input fixture to isolate the three parts of the design. Follow it with a prototype using your actual character and target platform.
 
 Use the existing [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|core mechanics]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]], [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|game UX and accessibility]], [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting]] and [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration]] study paths for their wider contexts. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] helps examine expectations and the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] helps establish reusable, dependable design rules.
 

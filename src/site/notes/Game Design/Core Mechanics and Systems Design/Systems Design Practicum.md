@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practicum/","dg-note-properties":{},"title":"Systems Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper prototype and exercises created for Crafting Play. The initial rules have been checked by enumerating their possible action sequences, not validated with players.

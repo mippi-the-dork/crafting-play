@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practicum/","dg-note-properties":{},"title":"Game Feel Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with practical examples and test cases.

@@ -44,6 +44,6 @@ Before building detailed terrain, establish what a small industrial basin is mea
 
 Use a quick graph and a plain greybox to test the brief. Does the player have a reason to visit the mill, and can they understand the alternate approach to the gatehouse? A beautiful overview map doesn't answer those questions.
 
-The brief isn't a replacement for narrative worldbuilding or environment art direction. It's the design contract those disciplines can build on. Revise it if the playable result changes the intended experience. See [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practicum]] and [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]].
+The brief isn't a replacement for narrative worldbuilding or environment art direction. It's the design contract those disciplines can build on. Revise it if the playable result changes the intended experience. See [[Game Design/World Design and Environmental Systems/World Design Practicum\|World Design Practice Exercise]] and [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

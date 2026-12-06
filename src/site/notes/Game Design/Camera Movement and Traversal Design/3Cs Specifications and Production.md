@@ -71,7 +71,7 @@ The character team proposes a new launch tuning that increases the measured jump
 | Camera and controls | Target visibility, input basis and handoff |
 | QA | Boundary cases and regression fixtures |
 
-Do not assume that a longer jump is an improvement. It may remove a meaningful route choice. Agree which level metrics are contractual and which are content-specific. See [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Camera Movement and Traversal Practicum]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
+Do not assume that a longer jump is an improvement. It may remove a meaningful route choice. Agree which level metrics are contractual and which are content-specific. See [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Camera Movement and Traversal Practice Exercise]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

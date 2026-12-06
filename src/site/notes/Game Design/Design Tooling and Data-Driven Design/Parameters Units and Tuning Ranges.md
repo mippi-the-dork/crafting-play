@@ -51,7 +51,7 @@ A designer should be able to tell whether a value is seconds, milliseconds, mete
 | Brake acceleration | Faster travel and short stopping lane |
 | Secondary feedback intensity | Zero and maximum, information still readable |
 
-Save named baseline presets for controlled comparisons. Store the changed fields and build alongside the test results. A prototype's useful range is not necessarily the safe range for a shipped game. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+Save named baseline presets for controlled comparisons. Store the changed fields and build alongside the test results. A prototype's useful range is not necessarily the safe range for a shipped game. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practice Exercise]].
 
 ## A tuning sheet needs constraints, not just sliders
 

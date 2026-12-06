@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-design-practicum/","dg-note-properties":{},"title":"Social Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Working chapter with practical examples and study activities.

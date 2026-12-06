@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-practicum/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-practicum/","dg-note-properties":{},"title":"World Design Practice Exercise"}
 ---
 
 > **Status: Under Review.** Original paper exercise on route graphs, gates, shortcuts and persistent world state.

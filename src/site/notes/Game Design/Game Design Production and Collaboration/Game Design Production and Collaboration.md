@@ -28,7 +28,7 @@ This study path covers those decisions from a designer's perspective. It isn't a
 | [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] | Controlling the impact of changes without preventing experimentation. |
 | [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] | Specifying observable behavior and collaborating on verification. |
 | [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]] | Moving from accepted design to maintainable shipped behavior. |
-| [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Design Production Practicum]] | Planning a playable feature, handling dependencies and reviewing a scope change. |
+| [[Game Design/Game Design Production and Collaboration/Design Production Practicum\|Design Production Practice Exercise]] | Planning a playable feature, handling dependencies and reviewing a scope change. |
 
 ## Use the existing workbooks
 

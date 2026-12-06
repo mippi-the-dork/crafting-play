@@ -31,7 +31,7 @@ Use a piece of paper, a spreadsheet, a graphing calculator or your game engine t
 | [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected Value and Outcome Distributions]] | Look beyond the average when evaluating rewards and damage. |
 | [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Growth Curves and Diminishing Returns]] | Tune how costs and benefits change across progression. |
 | [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] | Use nodes and connections to reason about routes and dependencies. |
-| [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practicum]] | Original worked exercise connecting math, tuning and verification. |
+| [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practice Exercise]] | Original worked exercise connecting math, tuning and verification. |
 
 ## Related study paths
 
@@ -67,7 +67,7 @@ Don't start by trying to memorize all of linear algebra. Pick a feature, define 
 
 Write down what each number means, including units, and which parts of the example are assumptions. Change one input and predict the new output before running the test. If the prediction is wrong, find out which part of the calculation or implementation doesn't match the rule.
 
-The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practicum]] also combines range, angle, obstruction, timing and random damage.
+The exercises in the individual chapters are small enough to reproduce without a game engine. The expanded [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Game Mathematics Practice Exercise]] also combines range, angle, obstruction, timing and random damage.
 
 ## Read a formula as a design rule
 

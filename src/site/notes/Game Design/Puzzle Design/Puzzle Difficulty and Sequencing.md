@@ -48,7 +48,7 @@ Instead of using the shortest path length as a difficulty rating, record the kno
 
 Try ordering the variants by the evidence available from the starting position. If a player can see the relevant switch and gate relationship in one layout but not another, that can affect the learning curve without changing the underlying graph.
 
-See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practicum]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
+See [[Game Design/Puzzle Design/Puzzle Design Practicum\|Puzzle Design Practice Exercise]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
 
 ## Further reading
 

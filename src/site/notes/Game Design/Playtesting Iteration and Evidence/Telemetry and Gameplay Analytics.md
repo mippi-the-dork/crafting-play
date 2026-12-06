@@ -56,7 +56,7 @@ Analytics can identify patterns to investigate. It should be paired with [[Game 
 
 ## Exercise: instrument a paper game
 
-Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting practicum]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
+Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the playtesting exercise]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
 
 ## Further reading
 

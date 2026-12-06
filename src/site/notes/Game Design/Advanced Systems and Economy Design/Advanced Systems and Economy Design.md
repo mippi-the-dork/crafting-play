@@ -28,7 +28,7 @@ Start with [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Sy
 | [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] | Test invariants, repeated requests and unintended loops. |
 | [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|Responsible Monetization Design]] | Separate game economy decisions from spending real money. |
 | [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]] | Build a ledger, spreadsheet and repeatable model. |
-| [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practicum]] | Work through an original production and trade example. |
+| [[Game Design/Advanced Systems and Economy Design/Economy Design Practicum\|Economy Design Practice Exercise]] | Work through an original production and trade example. |
 
 ## Pick the right scale
 

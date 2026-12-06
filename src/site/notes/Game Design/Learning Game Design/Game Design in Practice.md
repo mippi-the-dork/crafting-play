@@ -28,4 +28,46 @@ Try writing a one-page interaction specification using [[Game Design/Core Mechan
 
 The [[Game Design/Learning Game Design/Beginner Study Path\|Beginner Study Path]] gives you a set of manageable projects. See [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] for the implementation-facing role and [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|production and collaboration]] for shared responsibility.
 
+## Make design decisions visible
+
+A useful design document isn't a collection of all the ideas you have for a game. It's a way of communicating decisions and helping people build and test the intended behavior. A useful portfolio piece does much the same thing, but it explains the decisions to someone who wasn't there during development.
+
+Imagine two candidates applying for a level design role. Both show a room with three routes. One presents a polished flythrough. The other also shows why the routes exist, where the objectives are, what first-time players missed, and how the layout changed. The second piece gives a reviewer something specific to discuss about the design work.
+
+| Design contribution | Evidence you can show |
+|---|---|
+| Level design | Map or blockout, route choices, sightlines, useful before and after layouts |
+| Combat design | Playable encounter, attack timing, counterplay and tuning notes |
+| Systems design | Rule model, balance sheet, predicted and observed outcomes |
+| Narrative design | Playable quest or interaction, decision structure and consequence handling |
+| Technical design | Working feature, supported parameters, failure cases and test evidence |
+
+Polish matters when it affects the experience you're trying to demonstrate. But beautiful lighting doesn't establish whether a route is readable. A large spreadsheet doesn't establish whether an economy is enjoyable.
+
+Be honest about what you built, what someone else contributed and what you didn't test. If you did the work with a team, identify your contribution rather than presenting the entire game as your own. You can also use original small prototypes where you have permission to share the material.
+
+## Practice building a short design case study
+
+Start with an original problem such as a lift that players consistently walk past. Make a small prototype where the lift connects two levels. The first version can be rough, but its rules need to work.
+
+1. State the problem and the intended player behavior.
+2. Show the original layout and the lift's rules.
+3. Record what a player actually did and what information they had.
+4. Change one aspect of the layout or feedback.
+5. Observe the revised version and report what changed.
+6. Explain what you'd investigate next.
+
+> [!EXAMPLE]- Example evidence
+> In a fictional test, a player followed the ground-floor hallway and never looked toward the lift. You add a visible landing above the lift and reposition a light. In the next session, a different player notices it before using the hallway. That's a reason to investigate the change further, not proof that the change will work for everyone. Record both observations and the differences between the participants.
+
+A case study can include a short gameplay clip, an annotated image, a concise explanation and a link to the playable build when sharing is permitted. Keep every part focused on the design question. For additional practice, try [[Game Design/Level and Encounter Design/Level Design Practicum\|Relay Annex]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practicum\|the related playtesting exercise]].
+
+## Know when to involve another discipline
+
+The designer needs to find the reason a feature isn't working for players. The solution may belong to another department. If a jump works logically but looks late, animation may need to review the contact and anticipation. If the jump never receives an input request, engineering or technical design needs to inspect the path.
+
+Start with the intended behavior, a reproducible case and the relevant constraints. Offer a candidate solution if it helps the discussion, but don't assume you know the best implementation for every discipline.
+
+See [[Game Design/Technical Game Design/Technical Game Design Fundamentals\|technical design responsibilities]], [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debugging gameplay]].
+
 See [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for suggested starting points.
