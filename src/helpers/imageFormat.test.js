@@ -1,11 +1,19 @@
-import { describe, it, expect } from "vitest";
+import { describe, it, expect, afterEach } from "vitest";
 import fs from "fs";
 import os from "os";
 import path from "path";
 import { isTransformableImage, isDecodableImage } from "./imageFormat.js";
 
+const tempDirs = [];
+afterEach(() => {
+	for (const dir of tempDirs.splice(0)) {
+		fs.rmSync(dir, { recursive: true, force: true });
+	}
+});
+
 const writeTemp = (name, bytes) => {
 	const dir = fs.mkdtempSync(path.join(os.tmpdir(), "img-format-"));
+	tempDirs.push(dir);
 	const file = path.join(dir, name);
 	fs.writeFileSync(file, Buffer.from(bytes));
 	return file;
@@ -62,11 +70,9 @@ describe("isDecodableImage", () => {
 	it("rejects a truncated AVIF that passes header sniffing", async () => {
 		// Real-world case: a truncated AVIF renamed to .jpg has a valid
 		// ftypavif header but cannot be decoded ("bad seek to ...").
-		await expect(
-			isDecodableImage(
-				path.join(__dirname, "__fixtures__", "truncated.avif.jpg"),
-			),
-		).resolves.toBe(false);
+		const fixture = path.join(__dirname, "__fixtures__", "truncated.avif.jpg");
+		expect(isTransformableImage(fixture)).toBe(true);
+		await expect(isDecodableImage(fixture)).resolves.toBe(false);
 	});
 
 	it("accepts a real decodable image", async () => {
@@ -74,9 +80,14 @@ describe("isDecodableImage", () => {
 			isDecodableImage("src/site/img/tree-1.svg").then(Boolean),
 		).resolves.toBe(false); // svg is not in scope for the optimizer
 
-		await expect(
-			isDecodableImage("src/site/img/user/A Assets/travolta.png"),
-		).resolves.toBe(true);
+		// Complete, independently encoded 2x2 RGB PNG. No vault assets needed.
+		const png = Buffer.from(
+			"iVBORw0KGgoAAAANSUhEUgAAAAIAAAACCAIAAAD91JpzAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAEklEQVR4nGOw7Dxp2XmSAUIBACkCBi036ymfAAAAAElFTkSuQmCC",
+			"base64",
+		);
+		const fixture = writeTemp("valid.png", png);
+		expect(isTransformableImage(fixture)).toBe(true);
+		await expect(isDecodableImage(fixture)).resolves.toBe(true);
 	});
 
 	it("rejects HEIC content without invoking a decode", async () => {

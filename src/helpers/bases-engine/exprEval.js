@@ -717,7 +717,9 @@ function callGlobalFunction(name, args) {
 			return d;
 		}
 		case "date": {
-			const d = new Date(args[0]);
+			// Preserve calendar dates in local time, while retaining Date's
+			// existing behavior for numeric timestamps and other accepted inputs.
+			const d = coerceDate(args[0]) || new Date(args[0]);
 			return isNaN(d.getTime()) ? undefined : d;
 		}
 		case "if":

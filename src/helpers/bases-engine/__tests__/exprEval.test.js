@@ -1,4 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
+import { execFileSync } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import { evalExpr, evalFilter } from "../exprEval.js";
 import { parseExpression } from "../exprParser.js";
 
@@ -91,8 +93,10 @@ describe("exprEval", () => {
 					mtime: "2024-06-01",
 				},
 			};
-			expect(evaluate("file.ctime", note)).toBe("2024-01-01");
-			expect(evaluate("file.mtime", note)).toBe("2024-06-01");
+			expect(evaluate("file.ctime", note)).toEqual(new Date(2024, 0, 1));
+			expect(evaluate("file.mtime", note)).toEqual(new Date(2024, 5, 1));
+			expect(evaluate('file.ctime.format("YYYY-MM-DD")', note)).toBe("2024-01-01");
+			expect(evaluate('file.mtime.format("YYYY-MM-DD")', note)).toBe("2024-06-01");
 		});
 	});
 
@@ -338,6 +342,12 @@ describe("exprEval", () => {
 			expect(result.getFullYear()).toBe(2024);
 		});
 
+		it("date() preserves an explicit UTC instant and numeric timestamp", () => {
+			const expected = new Date("2024-06-15T02:30:00Z");
+			expect(evaluate('date("2024-06-15T02:30:00Z")', sampleNote)).toEqual(expected);
+			expect(evaluate("date(" + expected.getTime() + ")", sampleNote)).toEqual(expected);
+		});
+
 		it("date(undefined) returns undefined", () => {
 			expect(evaluate("date(undefined)", sampleNote)).toBeUndefined();
 		});
@@ -581,6 +591,47 @@ describe("exprEval", () => {
 			);
 			expect(result).toBe("2024-06-15");
 		});
+
+		// Run in fresh Node processes so each timezone is effective regardless
+		// of Vitest's worker pool or the host's configured TZ.
+		it.each(["UTC", "America/Chicago", "Asia/Tokyo"])(
+			"preserves calendar dates and explicit instants in %s",
+			(timezone) => {
+				const evaluatorPath = fileURLToPath(new URL("../exprEval.js", import.meta.url));
+				const parserPath = fileURLToPath(new URL("../exprParser.js", import.meta.url));
+				const script = `
+					const { evalExpr } = require(process.argv[1]);
+					const { parseExpression } = require(process.argv[2]);
+					const note = { path: "test.md", metadata: { ctime: "2024-01-01", mtime: "2024-06-15" } };
+					const evaluate = (expr) => evalExpr(parseExpression(expr), note, {}, {});
+					const dates = ["2024-01-01", "2024-02-29", "2024-06-15", "2024-12-31"];
+					const calendar = dates.map(day => {
+						const expr = "date(" + JSON.stringify(day) + ")";
+						return [evaluate(expr + ".day"), evaluate(expr + '.format("YYYY-MM-DD")'), evaluate(expr + ".hour")];
+					});
+					console.log(JSON.stringify({
+						calendar,
+						created: evaluate('file.ctime.format("YYYY-MM-DD")'),
+						modified: evaluate('file.mtime.format("YYYY-MM-DD")'),
+						instant: evaluate('date("2024-06-15T02:30:00Z")').toISOString(),
+					}));
+				`;
+				const result = JSON.parse(execFileSync(process.execPath, [
+					"-e", script, evaluatorPath, parserPath,
+				], { encoding: "utf8", env: { ...process.env, TZ: timezone } }));
+				expect(result).toEqual({
+					calendar: [
+						[1, "2024-01-01", 0],
+						[29, "2024-02-29", 0],
+						[15, "2024-06-15", 0],
+						[31, "2024-12-31", 0],
+					],
+					created: "2024-01-01",
+					modified: "2024-06-15",
+					instant: "2024-06-15T02:30:00.000Z",
+				});
+			},
+		);
 
 		it(".isEmpty() returns false for dates", () => {
 			const result = evaluate('date("2024-06-15").isEmpty()', sampleNote);

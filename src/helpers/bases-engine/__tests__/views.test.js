@@ -189,7 +189,7 @@ describe("renderViews", () => {
 		it("renders arrays joined with comma-space", () => {
 			const rows = [
 				makeRow("Test", "/notes/test/", {
-					tags: ["fiction", "classic"],
+					genres: ["fiction", "classic"],
 				}),
 			];
 			const result = renderViews(
@@ -198,14 +198,28 @@ describe("renderViews", () => {
 						{
 							type: "table",
 							name: "Arrays",
-							order: ["file.name", "tags"],
+							order: ["file.name", "genres"],
 						},
 						rows,
 					),
 				]),
 			);
-			expect(result).toContain("fiction, classic");
+			expect(result).toContain("<td>fiction, classic</td>");
 		});
+		it.each(["tags", "note.tags", "file.tags"])(
+			"renders %s as individually clickable tags",
+			(column) => {
+				const rows = [makeRow("Test", "/notes/test/", {
+					tags: ["fiction", "classic"],
+				})];
+				const result = renderViews(makeQueryResult([
+					singleView({ type: "table", name: "Tags", order: ["file.name", column] }, rows),
+				]));
+				expect(result).toContain('<a class="tag" data-content="#fiction">&#35;fiction</a>');
+				expect(result).toContain('<a class="tag" data-content="#classic">&#35;classic</a>');
+				expect(result).not.toContain("fiction, classic");
+			},
+		);
 	});
 
 	describe("null/undefined values", () => {
