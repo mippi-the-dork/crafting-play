@@ -53,6 +53,25 @@ Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|play
 
 Place a target and a movable obstacle in a small playable room. Keep the target, player's speed and available actions unchanged. Test three placements of the obstacle. Which placement makes the player move, which gives them a choice, and which makes the target difficult to see? Describe the effect without attributing an emotion you haven't observed.
 
+## Make room for the intended decision
+
+In Marsh Warden, the player is expected to observe a creature before deciding how to reopen a bridge. A layout that places the creature directly in front of the entrance and forces a reaction on arrival may never allow that kind of play.
+
+| Space | Gameplay job |
+|---|---|
+| Arrival area | Show signs of a creature without immediately demanding a response |
+| Observation ledge | Let the player compare the creature's position with the crossing |
+| Bridge approach | Provide valid tool placement positions with different consequences |
+| Alternate route | Let the player change the plan if the first approach fails |
+
+Build the four spaces with simple shapes. Check sightlines from player height rather than from the editor camera. The observation position should expose enough of the situation to support a decision without revealing everything about the creature.
+
+Test two layouts. In the first, the ledge exposes the creature and two placement positions. In the second, the approach is a narrow passage with nowhere to observe. Keep character capabilities, AI and tool rules unchanged.
+
+If players act on information in the first layout but rush in the second, that may tell you more about the space than the creature. You could intentionally use the narrow layout later to challenge the player's preparation, provided the game has established a way to deal with it.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|environmental communication]]. Use [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]] to test changes in geometry without changing the underlying rules.
+
 ## Further reading
 
 - Christopher W. Totten, *An Architectural Approach to Level Design*, second edition (2019).

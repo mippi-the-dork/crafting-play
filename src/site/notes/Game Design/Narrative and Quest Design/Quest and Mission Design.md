@@ -82,6 +82,24 @@ Test arriving with the part, repairing early and leaving before the quest giver'
 
 Paweł Sasko's *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'* (GDC 2023) is a useful production reference when considering quest design beyond an isolated sequence. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest dependency rules]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] to test how alternatives interact with progression.
 
+## Make the objective express the role
+
+Marsh Warden gives the player a job to reopen a footbridge. The narrative could tell them a creature is blocking the bridge and that they need to find a way to make travel safe. The quest should then recognize the result rather than demand one scripted sequence of actions.
+
+| Objective requirement | Why it matters |
+|---|---|
+| Learn what is near the crossing | Useful information for choosing an approach |
+| Move the danger away from the route | A change in world state |
+| Reopen the bridge | The outcome the settlement needs |
+
+The first item is an opportunity, not necessarily a completion flag. An experienced player who recognizes a creature immediately should not have to collect a mandatory clue before using the correct tool. The other two items describe world states that the quest can verify.
+
+A quest designer should specify which state makes the crossing safe and who can reopen it. What if another event moves the creature away while the player is exploring? If the player can reasonably complete the job in that state, the mission needs to recognize it.
+
+Test one successful route without triggering every authored prompt. Then test an unsuccessful attempt and recovery. If the objective marker sends the player back to collect evidence after the danger has already been resolved, the quest is asking them to perform a procedure rather than fulfilling their role.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states and dependencies]]. Use [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]] for alternate quest states.
+
 ## Further reading
 
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.

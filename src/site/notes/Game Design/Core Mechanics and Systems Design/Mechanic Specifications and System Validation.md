@@ -75,6 +75,26 @@ A specification needs an owner who can answer design questions. Make approved ch
 
 Choose an interaction from your prototype. Write its intent in one sentence, its valid inputs and outcomes in a table and its states in a simple diagram. Add five tests, including a failed request, an exact boundary and an interruption. Give it to another person without explaining it. Mark every question they need to ask before they could build it.
 
+## Specify the experience separately from correctness
+
+In Marsh Warden, a lure is meant to give players a way to act on what they know about a creature. The intended experience and the actual rule need separate acceptance criteria.
+
+| Requirement | How to verify |
+|---|---|
+| Valid placement consumes one lure | Functional test with inventory and placement state |
+| Invalid placement consumes nothing | Functional test at blocked and out-of-range positions |
+| A reed grazer reacts to the lure when eligible | Repeatable AI test with known conditions |
+| Player can see the resulting change in behavior | Observe a representative encounter |
+| Player can use knowledge to plan a different placement | Give a new encounter without revealing its answer |
+
+The first three cases are about reliable rules. The final two concern the experience those rules support. An automated test can establish that a creature moved toward a stimulus. It cannot establish that the player felt capable or made an informed decision.
+
+Record the behavior when the creature is already responding to another sound. Does a second stimulus replace the first, compete with it, or do nothing? Agree on the rule before content authors rely on it. The creature may make a valid decision that surprises the player. Make the outcome readable enough that the surprise becomes something they can learn from.
+
+If the rule changes during iteration, update the specification, the related tests and the affected encounters. Don't quietly change a tool's job to fix one encounter.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, *What Do Prototypes Prototype?* (1997), in *Handbook of Human-Computer Interaction*, second edition.

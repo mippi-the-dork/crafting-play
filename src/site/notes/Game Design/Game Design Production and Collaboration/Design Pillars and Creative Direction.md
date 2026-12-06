@@ -55,3 +55,21 @@ Write one sentence describing what the player should actually do. For risk-aware
 Avoid repeating the pillars as decorations at the top of every document. Link to the current approved direction and explain which pillar matters to the particular decision. If the direction changes, work with the relevant leads to identify which contracts and content must change.
 
 Use [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to examine intent and consistency, and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] to check whether the proposed rule supports a real choice.
+
+## Make the fantasy a decision rule
+
+The Marsh Warden team has an agreed player fantasy: becoming a capable field specialist whose judgment protects the settlement. That is a useful direction, but a production team also needs rules that help it choose between features.
+
+| Pillar | Production question | Example decision |
+|---|---|---|
+| Knowledge changes the approach | Does learning a creature rule open or improve a choice? | Use repeatable environmental signs rather than random tool answers |
+| Preparation has a purpose | Can players connect a preparation choice to a useful outcome? | Two tools with different jobs before a large equipment list |
+| The settlement benefits | Does success change a situation the player can recognize? | Residents can cross the repaired route |
+
+A proposal for automatic creature scanning might conflict with the first pillar if it gives the complete answer. It might also help satisfy the pillar if it provides a piece of evidence players can interpret. Review the exact behavior, not the feature's name.
+
+A level designer can use the first pillar to reserve a safe observation area. Animation and audio can support it with recognizable behavior cues. Engineering can provide a way to inspect the creature state in a test build.
+
+The pillars aren't acceptance tests by themselves. Agree on one test situation where the desired decision can occur, then gather evidence. If the prototype shows that reading the creatures isn't interesting, revisit the pillar rather than treating it as something the team must defend forever.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control#Protect decisions when cutting scope\|feature prioritization]].

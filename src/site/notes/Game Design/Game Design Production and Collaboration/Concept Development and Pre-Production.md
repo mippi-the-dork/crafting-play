@@ -57,3 +57,24 @@ Test a short version of the loop with oxygen enabled, then a comparable version 
 Don't promise that every mechanic in the pitch will survive pre-production. A good investigation can identify which parts should be simpler or left out.
 
 Before approving a larger prototype, write the result you need to observe and the costliest unanswered production question. For example, the water system might be fun but difficult to author across dozens of levels. Test the room-building workflow before committing to the full world. Use [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].
+
+## Prototype the fantasy before expanding the feature list
+
+A pitch describes a game in which the player becomes the best field specialist in a remote settlement. The first production plan includes a large map, a dozen creatures, equipment crafting and branching quests.
+
+Strip that plan down to the relationship it needs to prove. In Marsh Warden, that relationship is between observations, equipment choices, creature behavior and a result that matters to the settlement.
+
+| Build now | Defer until the relationship works |
+|---|---|
+| One approach and one crossing | A large connected world |
+| Two recognizable creature behaviors | A full creature roster |
+| Two tools with conditional uses | An equipment economy |
+| A readable result for the settlement | Branching quest campaigns |
+
+This isn't a rule for shipping a small version of every feature. It is a way to reduce the cost of answering a difficult question. If reading the creature behavior is not interesting, making more creatures is unlikely to address that problem alone.
+
+Ask the team to decide what this prototype cannot prove. The bridge test will not establish the long-term enjoyment of crafting or whether players want to explore a larger world. Those deserve their own tests if they become important to the design.
+
+Once the single encounter works, build a second layout with the same behavior rules. The team can then investigate whether learned knowledge transfers, rather than treating a successful scripted demonstration as proof of the wider concept.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|the genre scoping blueprint]].

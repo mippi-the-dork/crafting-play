@@ -41,3 +41,22 @@ In cooperative games, account for team composition and interactions. Don't assum
 ## Exercise
 
 Give three loadouts the same three-point budget. Build two encounters with different demands. Predict which options each encourages. Check whether one loadout is strictly preferable across both and whether the player understands why. Use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balance and tuning]] to define the test before changing numbers.
+
+## Specialize around different contributions
+
+A field specialist can become skilled at observing creatures or skilled at constructing temporary protections. Both builds can support the same broad purpose of keeping a settlement safe.
+
+| Build | Distinct contribution | Limit |
+|---|---|---|
+| Naturalist | Interpret subtle creature behavior from safe observation positions | Has fewer ways to control the environment |
+| Engineer | Place temporary screens and redirect light from new positions | Needs more obvious evidence before committing a limited device |
+
+Don't give the naturalist permission to see answers that the engineer can never learn through play. Don't give the engineer a universal screen that makes observation unnecessary. Both need enough information to act, while their strengths influence how they choose an approach.
+
+Use two jobs with different terrain and creature behaviors. Ask players to complete one with each build, then offer a third job and let them choose. Watch whether they describe different reasons for approaching it.
+
+A choice of build should communicate what changes about play, not only statistics. If the naturalist and engineer both perform the same action from the same position, the specialization may exist mostly in the menu.
+
+In a cooperative version, give both specialists a way to contribute when their partner is absent. Don't create a mandatory pairing unless coordinating those two roles is a deliberate requirement.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles#Let each specialist make a meaningful contribution\|team roles]].

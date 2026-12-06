@@ -42,6 +42,26 @@ Some games want the player to commit. Others want them to try builds freely. Be 
 
 Design three upgrades for a prototype. For each, write the intended behavioral effect, numerical change, cost and breakpoints. Compare an early purchase with a late one and test a player who never buys it. If an upgrade makes all other options irrelevant, investigate its effects rather than simply raising its price.
 
+## Preserve the work that makes mastery meaningful
+
+An upgrade can change the player's capability while keeping the original activity relevant. In Marsh Warden, a basic lure attracts a grazer from a limited distance. A new lure might last longer, emit a different sound or allow placement from further away.
+
+| Upgrade | Decision that remains |
+|---|---|
+| Longer-lasting lure | Decide where its sustained effect is useful |
+| Remote placement | Decide where to place it and when to activate it |
+| Automatic creature solution | May remove identifying and planning the approach |
+
+The third option could be appropriate for a late campaign where the player is meant to supervise numerous routine jobs instead of personally solving them. It is a poor fit if the same jobs are still supposed to deliver the experience of reading creatures.
+
+Prototype an early snapshot with basic equipment and a later snapshot with upgrades. Use a representative late encounter, not simply the early encounter with stronger enemies. Does the additional capability open a different choice, or merely remove work?
+
+It is reasonable for a veteran player to solve familiar problems quickly. Preserving mastery doesn't mean making every repeated task slow. Find the point where familiar work can be condensed and new work becomes interesting.
+
+Test the late snapshot before producing dozens of upgrades. If all players gravitate to the automatic solution and miss the earlier field activity, the design may need a new progression direction rather than another tier of stronger devices.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Support more than one fantasy without losing the game\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates#Check the experience at progression milestones\|progression curves]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

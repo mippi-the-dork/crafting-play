@@ -54,3 +54,22 @@ A smaller equipment comparison could be a separate proposal if it retains the in
 If a new enemy is postponed, identify any rewards, tutorial text and encounters that already depend on it. If the enemy is essential to teaching another mechanic, deferral may require redesign rather than merely deleting an asset.
 
 Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] to trace those consequences and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]] to distinguish optional work from agreed release criteria.
+
+## Protect decisions when cutting scope
+
+The Marsh Warden team has time to build either a third creature variant or a second location for the existing creatures. Both sound like more content. They test different questions.
+
+| Proposed work | Question it helps answer |
+|---|---|
+| Third creature variant | Can the rules support another distinct behavior? |
+| Second location | Can the same learned rule produce a useful decision in a new situation? |
+| Larger selection of tools | Does choosing equipment add worthwhile preparation? |
+| Better observation cues | Can players already understand the two existing behaviors? |
+
+If existing testers have not learned the creature rules, the most useful work may be improving observation and feedback. A third creature would add to the uncertainty. If the rules are understood but the decision becomes identical in every encounter, a second location might reveal more about the design.
+
+Agree on the decision that cannot be removed without changing the intended experience. If a cut removes the observation phase, the project may become a game about acting on instructions. That might be a valid smaller game, but it is a different promise.
+
+The level designer should not have to personally solve every tool interaction or AI issue to preserve the experience. Agree on the shared gameplay requirements and let the relevant disciplines resolve the implementation. Use the smallest playable test that answers the remaining question before investing in content production.
+
+See [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction#Make the fantasy a decision rule\|the pillar example]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]].

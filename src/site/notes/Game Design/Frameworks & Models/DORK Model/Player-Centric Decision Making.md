@@ -116,6 +116,25 @@ Communicate what's planned, what changed and what you're still evaluating. Don't
 
 Player research is a tool for making better decisions, not a replacement for creative direction. When players disagree, come back to the intended experience, the available evidence and the cost of the proposed change. A design team has to make the call and own its consequences.
 
+## Decide when a preference changes the design direction
+
+Suppose players testing Marsh Warden ask for a stronger weapon. That request could mean they want a more direct combat experience. It could also mean they don't understand how to resolve a dangerous situation with their tools.
+
+Before choosing a response, ask which problem you would be solving.
+
+| Evidence | Possible response |
+|---|---|
+| Players understand tools but prefer direct confrontation | Decide whether combat deserves a larger role in the design |
+| Players want to fight because observation provides no useful information | Improve the creature cues or the observation position |
+| Players understand the danger but can't operate a tool | Improve the interaction before changing the game's direction |
+| Players enjoy direct combat in one situation and observation in another | Investigate whether both activities contribute to the same purpose |
+
+Player preference is evidence about the audience, not a feature request automatically added to the backlog. A combat-focused audience might not be the intended audience for a quiet field investigation game. The team can choose to serve a different audience, but should recognize the changes that entails.
+
+Show players the actual rule variants rather than asking them to choose between feature names. A request for a weapon may be resolved by a reliable way to protect themselves while observing. If a weapon really improves the prototype, investigate how it affects the other decisions before adding a full combat progression system.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the hybridization collision matrix]].
+
 ## Further reading
 
 - Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.

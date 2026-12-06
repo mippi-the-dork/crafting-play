@@ -63,6 +63,27 @@ A character may know something the player hasn't learned, or the player may see 
 
 Decide what information a later conversation can assume. Did the character witness the event, hear about it or merely benefit from a player's knowledge? See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|knowledge and beliefs]] and [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|character motivations]] for specifying those differences.
 
+## Make the role recognizable in play
+
+A player can be told that they are a respected mechanic, yet spend an entire job waiting for another character to inspect a machine and dictate each repair. The character has a professional title, but the player has not been given professional judgment.
+
+For the Marsh Warden example, separate what the protagonist already knows from what the player needs to notice. An experienced warden might identify a set of tracks by name. The player can still decide whether the tracks suggest a safe approach, what tool to use and when to move.
+
+| Who owns the decision? | Example |
+|---|---|
+| Authored character | Knows the basic purpose of a lure |
+| Player | Chooses the placement and timing based on observations |
+| Game rules | Determine how the creature reacts |
+| World and characters | Recognize whether the route is safe |
+
+A tutorial can teach a novice without making the authored character incompetent. Let the character explain the equipment in a natural context, then put the consequential decision in the player's hands.
+
+Also describe the boundaries of the role. A warden is not necessarily authorized to enter every settlement building or command its residents. The game can express professional responsibility through limits, provided those limits are readable.
+
+Ask a tester to describe what the game trusted them to handle. If their account is entirely about what another character did, look at who actually owned the decisions before adding more dialogue about their importance.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]]. Use [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest design practice exercise]] to test player-owned decisions and authored consequences.
+
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).

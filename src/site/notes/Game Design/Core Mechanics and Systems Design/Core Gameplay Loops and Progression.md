@@ -90,6 +90,32 @@ Map one recurring activity in a prototype. Temporarily remove one step. If remov
 
 Keep the part that serves the player's experience, not the part that makes the loop diagram look tidy.
 
+## Check what the player repeats
+
+The Marsh Warden job might begin with observing a creature, choosing a tool and opening a safe route. A later campaign could introduce equipment upgrades, settlement work and travel. These additional activities are only useful if their relationship to the core experience is worth the time they require.
+
+| Loop | Experience it supports | What to watch for |
+|---|---|---|
+| Observe, interpret, act | Learn a creature's behavior | Clues always reveal a single obvious answer |
+| Complete a crossing job | Resolve danger through preparation | Success depends mostly on resource grinding |
+| Return and prepare for a new job | Build on learned knowledge | Repeated menu work replaces the field activity |
+
+```mermaid
+flowchart LR
+    A["Observe and prepare"] --> B["Resolve a job"]
+    B --> C["See the settlement change"]
+    C --> D["Choose the next job"]
+    D --> A
+    B --> E["New tools or lessons"]
+    E --> A
+```
+
+Record a complete session rather than a single successful encounter. In a fictional ten-minute trace, a player may spend six minutes comparing items and two minutes in the field. That isn't automatically wrong. It is a reason to ask whether managing equipment is an intended activity or a cost created by the interface.
+
+Test a version with fewer preparation steps but the same encounter choices. If players lose a useful sense of planning, restore the decision that mattered. If they can spend more time doing what they wanted without losing any meaningful choice, keep the simpler loop.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Reward the job rather than the incidental action\|the reward design example]].
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016), ACE conference proceedings.

@@ -60,6 +60,24 @@ Pick a choice in a prototype. Record ten decisions, including the situation and 
 
 Try changing the situation before buffing the option. A short-range tool could be perfectly tuned for spaces that your level never provides.
 
+## Make judgment matter without forcing a correct answer
+
+A courier game promises the experience of handling a difficult delivery with care. Give the player a short route across exposed terrain and a longer route with stable footing. The package can be damaged but not destroyed by a single small mistake.
+
+| Situation | Fast route | Stable route |
+|---|---|---|
+| The weather is calm | Shorter travel, manageable exposure | Longer travel, predictable handling |
+| Strong wind affects the exposed section | More difficult to keep cargo stable | Less exposure |
+| The player has learned the short route | Can use their knowledge to reduce risk | Remains a predictable alternative |
+
+There doesn't have to be one best route in every situation. If the short route never risks damage, the apparent choice might disappear once players learn that fact. If the stable route consumes no meaningful resource and carries no downside, that might be equally dominant.
+
+The test isn't whether players divide evenly between the two routes. It is whether their reasons change as conditions change. A careful player may prefer the stable route in both situations and still be fulfilling the intended fantasy.
+
+A feature can add difficulty without adding a relevant decision. A random obstacle that cannot be anticipated may make deliveries less reliable but tell us nothing about the player's ability to judge risk.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#The same action can serve two different fantasies\|player fantasy and motivation]] and [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|randomness and fairness]].
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, *Rules of Play: Game Design Fundamentals* (2003).

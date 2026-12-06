@@ -61,6 +61,24 @@ Test the same exchange in open space and near a wall. The [[Game Design/Camera M
 
 Use [[Game Design/Combat Design/Combat Game Feel\|combat game feel]] to refine the experience once the mechanical exchange works.
 
+## Design the conflict around the role
+
+A monster encounter in Marsh Warden doesn't need to end in a defeated enemy. It needs to resolve a danger that prevents safe travel. In a game about combat mastery, a fight might be the primary activity. In this prototype, fighting at the wrong time could be an unnecessary risk.
+
+| Situation | Relevant skill |
+|---|---|
+| Grazer feeding beside the bridge | Read its behavior and divert it |
+| Stalker investigating a light | Conceal the light and choose an approach |
+| Creature moves unexpectedly | Recognize the change and recover |
+
+The first creature should behave consistently enough for players to learn when a lure will matter. A recovery state gives the player a chance to make another decision instead of resetting immediately after every mistake.
+
+A direct confrontation could be an option, but it needs an intentional job. If it is always faster, safer and more rewarding than observation, players may reasonably stop using the other tools. Don't blame the audience for choosing the path the game rewards.
+
+Test a version where direct confrontation is not available and a version where it is. Compare the decisions players make, their understanding of the danger and whether they feel responsible for the outcome. If confrontation strengthens the intended experience, keep it. If it removes the distinctive work of being a field specialist, revise its relationship to the other options.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]].
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

@@ -54,3 +54,23 @@ Draw these shapes temporarily over the character in a development build. Walk ne
 A large playable character may need a wider turn radius, longer anticipation or different step behavior. Don't equate size with slowness automatically. Start from the fantasy and the decisions the character is intended to make.
 
 If two playable characters have different heights, record the camera target height separately from eye height and collision height. A shared camera offset may frame one character well and hide the other behind scenery. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]]. Verify these dependencies before building enough character-specific assets that changing the metric becomes expensive.
+
+## Express expertise through capability and limitation
+
+A playable specialist doesn't need to move like an action hero to feel capable. A character who can safely approach a restless creature, climb to a useful observation point and place a tool precisely may communicate expertise through those capabilities alone.
+
+In Marsh Warden, the first playable character can walk, crouch, climb a short ledge and place a device. Decide which actions should be reliable when performed correctly and which should involve a deliberate commitment.
+
+| Character behavior | Reason to include it |
+|---|---|
+| Controlled crouch movement | Let the player choose a quiet approach |
+| Stable climb to an observation ledge | Provide a predictable way to gather information |
+| Tool deployment that can be interrupted before confirmation | Let players reconsider when a creature changes behavior |
+
+Test these actions with the same terrain and creature behavior. If the player is supposed to be deliberate, sluggish control that forces them to fight the interface is not a substitute for decisions about commitment.
+
+Animation and audio can make the character's actions feel practiced, but the gameplay still needs to respond consistently. A placement animation that shows the device leaving the hand before the action resolves might communicate a result that hasn't occurred.
+
+Give the animation team a clear action state and determine what the player can do during each part. Test an interrupted deployment before authoring variations.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation and gameplay integration]]. Use [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]].

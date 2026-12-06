@@ -89,6 +89,29 @@ Build a rough playable sequence before polishing individual high points. Agree o
 
 Ask players about specific moments in a follow-up interview. Look at their actions, their reported experience and the actual game state separately. Try changes to duration, order or transitions before assuming a moment needs more effects. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions\|Considerations in Identifying Core Emotions]].
 
+## Keep the emotional arc connected to decisions
+
+Marsh Warden can begin with quiet observation, move to a moment of risk while a tool is deployed, and end with relief when the crossing becomes safe. These moments aren't simply a schedule of music and lighting changes. They follow what the player is doing.
+
+```mermaid
+flowchart LR
+    A["Observe from safety"] --> B["Recognize danger"]
+    B --> C["Commit to an approach"]
+    C --> D{"Result understood?"}
+    D -->|No| E["Clarify the state or recover"]
+    E --> B
+    D -->|Yes| F["Resolve the danger"]
+    F --> G["See the consequence"]
+```
+
+A creature might move closer before the lure takes effect. This can create tension if the player knows what to watch for and understands their escape options. If the feedback is delayed or contradictory, the same moment may be frustrating because they cannot tell whether the tool worked.
+
+Test the sequence without an elaborate soundtrack first. If the decisions and consequences are understandable, audio and presentation can support the intended change in pressure. They shouldn't be responsible for convincing players that their decision mattered when the game state says otherwise.
+
+Vary the timing of later encounters. A familiar grazer might be a quick job, while a new combination of terrain and creature behavior requires more observation. The game doesn't need to reproduce the same emotional pattern at every crossing.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Choose an emotional moment without prescribing a reaction\|the emotional objective example]].
+
 ## Further reading
 
 - Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015.

@@ -10,6 +10,8 @@ The player fantasy is the experience or role the player imagines inhabiting thro
 
 This framework helps you identify that promise and examine whether the rules deliver it. Use [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] to identify the genre patterns and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate conflicts between systems.
 
+If you're using this page to design a new game, start by [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Turn a promise into playable work\|turning the promise into playable work]]. The [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] follows that work across several design disciplines.
+
 ## Genre as an emotional contract
 
 A genre creates some expectations, but the particular game establishes the actual promise. Think of an emotional contract as the expectations around what kind of experience players will have, not a guarantee that every player will feel the same emotion.
@@ -234,6 +236,112 @@ Compare a timed version with one that removes the speed bonus while retaining th
 If the intended fantasy is careful stewardship, consider whether escalating time pressure supports the experience or fights it. If the intended fantasy is mastery, the comparison between previous and current execution might matter more. Neither choice is automatically better.
 
 Use [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] for questions about need satisfaction and [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] to examine the emotional purpose of the cargo. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] and [[Game Design/Genre Dissection/Game Genres/Racing#Make two corners reward different driving decisions\|the racing prototype]].
+
+## Turn a promise into playable work
+
+A player fantasy is not a feature list. A player might want to feel like a detective who notices what everyone else misses, a captain who keeps a crew alive, or a builder who turns an empty space into something useful. What matters is the experience they want from doing it.
+
+| Part of the pitch | Example | What it tells us |
+|---|---|---|
+| Theme | A flooded wilderness | Subject and setting |
+| Fictional role | A warden responsible for safe travel | Who the player represents |
+| Genre | An action-adventure game | A family of play patterns |
+| Player fantasy | Become capable of reading unfamiliar creatures and resolving dangerous situations | The experience the gameplay should support |
+| Mechanic | Observe a creature and deploy a lure | One means of delivering that experience |
+| Motivation | Interest in learning, discovery or protecting others | A possible reason the experience appeals to someone |
+
+A role is not a guarantee of its fantasy. If the script calls the player a brilliant detective but every deduction is made by another character, the player may feel more like a witness. On the other hand, a game about being an apprentice may deliberately start with limited responsibility. Its promise is learning to become capable.
+
+Express the desired experience in a sentence a team can test: "I want to feel like I can read a dangerous situation, prepare for it and make a difference through my own judgment." Then ask what needs to happen on the player's side of the screen.
+
+```mermaid
+flowchart TD
+    A["Intended experience"] --> B["Situation the player faces"]
+    B --> C["Information and options"]
+    C --> D["Player decision"]
+    D --> E["Rules and outcome"]
+    E --> F["Player interprets the result"]
+    F --> G["Observe and ask what mattered"]
+    G --> H["Revise the design or the promise"]
+    H --> B
+```
+
+The chain is a working design tool, not a theory about how every player develops a particular emotion. A designer can author the situation, rules and feedback. They cannot prescribe what someone must feel.
+
+When a feature supposedly supports the fantasy, find the decision or experience it makes possible. A map might let a navigator plan an expedition. A map that automatically completes every navigational decision might work against the intended role. Both could be well-made interfaces.
+
+See [[Game Design/Narrative and Quest Design/Player Identity and Role#Make the role recognizable in play\|player identity and role]] and [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction#Make the fantasy a decision rule\|the design pillar example]].
+
+## Worked example: Marsh Warden
+
+Marsh Warden is a fictional prototype about protecting a settlement from dangerous creatures without making every encounter a fight. The player fantasy is being a capable field specialist: observing, preparing and responding to changing conditions. The following rules are original test settings rather than recommendations for all adventure games.
+
+The first job is to reopen a footbridge. Two creature types can enter the approach. A reed grazer follows feeding sounds and can be diverted with a lure. A lantern stalker investigates bright moving lights. A light screen blocks its view when placed between it and the crossing. Neither tool guarantees safety if used in the wrong place. The crossing becomes safe only when the creature is clear of the route and, if a screen is needed, the screen protects passage. If those conditions change, show that the route is unsafe again.
+
+Give the player both tools and enough resources to use either. Show different tracks and behavior in the environment, and let the player observe the creature from a safe ledge. The first test needs a single approach, a bridge, two creature variants and a clear secured-crossing state.
+
+| Stage | What the player does | What the result should communicate |
+|---|---|---|
+| Read | Observe signs and creature behavior | There is useful information to find |
+| Plan | Choose a tool and safe approach | Their interpretation changes the plan |
+| Act | Place the tool, move and watch the creature | The creature follows a rule the player can learn |
+| Resolve | Open the route and confirm it is safe | Their decision produced a consequence for the settlement |
+| Revisit | Apply the learned behavior in changed terrain | Knowledge remains useful beyond the first job |
+
+```mermaid
+flowchart LR
+    A["Observe behavior"] --> B["Choose an approach"]
+    B --> C["Use a tool"]
+    C --> D{"Route safe?"}
+    D -->|No| E["Read the new situation"]
+    E --> B
+    D -->|Yes| F["Reopen the crossing"]
+    F --> G["Changed conditions"]
+    G --> A
+```
+
+A designer could make the screen highlight the correct tool as soon as the tracks appear. That would remove the preparation decision but might help players learn the rule during an introductory job. A later job can remove the answer while preserving understandable clues. Decide when assistance teaches the player and when it makes the player unnecessary.
+
+Build a second encounter using the same rules in a different layout. If players cannot carry their knowledge forward, check whether the first encounter taught the creature's behavior or just a sequence of instructions.
+
+The team should also test failure. A lure placed too near the bridge might attract a grazer to the route rather than away from it. The player should have an opportunity to observe the mistake and recover. If a tool fails because of an ambiguous placement rule, that is a different problem from an incorrect plan.
+
+This is a test of the core fantasy, not a scope proposal for a finished game. Don't add five biomes, a crafting tree and dozens of creatures until you know whether interpreting the situation and acting on it is interesting.
+
+Work through [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions#Give the player the action that matters\|the tool interaction contract]], [[Game Design/Level and Encounter Design/Level Design Fundamentals#Make room for the intended decision\|the playable space]] and [[Game Design/Combat Design/Combat Design Fundamentals#Design the conflict around the role\|the creature encounter]]. Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Test the promise instead of the pitch\|the playtest plan]] to investigate the result.
+
+## Support more than one fantasy without losing the game
+
+The Marsh Warden prototype could support players who enjoy mastery, exploration or stewardship. Those interests can coexist because they meet in the same activity: learning how creatures behave and using that knowledge to keep places safe.
+
+| Potential player goal | Compatible opportunity | Possible conflict |
+|---|---|---|
+| Learn creature behavior | Discover repeatable reactions to environment and tools | Random outcomes make knowledge unreliable |
+| Explore unfamiliar places | Optional observation routes and discoveries | A timer makes leaving the critical path costly |
+| Protect the settlement | Reopen routes used by its residents | Progress requires creating new hazards to earn rewards |
+| Improve as a specialist | Gain useful tools and learn their constraints | An upgrade solves every encounter automatically |
+
+Don't decide that all four goals are mandatory because they sound desirable. Pick the core experience, identify which other experiences help it, and decide which are optional. If a second fantasy needs an entirely different reward system and interface, run a small combined test before committing production effort.
+
+Progression can also change the experience. Early jobs might ask the player to identify a single known creature, while later ones combine behavior and terrain. A veteran can feel more capable because their understanding has grown, even when a particular encounter remains difficult.
+
+If the design deliberately moves from vulnerable observer to powerful protector, identify that change and what will still be recognizable about the role. Test early, middle and late snapshots. A short early-game demo can't establish that a fantasy survives the full progression curve.
+
+Use this review table on a real project. Write a short promise, identify the opportunity that lets the player fulfill it, name one conflicting rule, and decide what evidence would change your design. Leave the cells about player response unanswered until you have observed play.
+
+See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization#Specialize around different contributions\|complementary ways to specialize]], [[Game Design/Advanced Systems and Economy Design/Upgrade Systems#Preserve the work that makes mastery meaningful\|the progression example]], [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|reward conflicts]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting practice exercise]].
+
+### Follow the question you need to answer
+
+| If you need to... | Use... |
+|---|---|
+| Decide what the player should be responsible for | [[Game Design/Narrative and Quest Design/Player Identity and Role#Make the role recognizable in play\|The role example]] |
+| Decide what players should repeat | [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression#Check what the player repeats\|The loop example]] |
+| Separate rule correctness from experience | [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Specify the experience separately from correctness\|The mechanic specification]] |
+| Check whether incentives conflict with the role | [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Reward the job rather than the incidental action\|The reward example]] |
+| Check whether the fantasy survives progression | [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates#Check the experience at progression milestones\|The progression snapshots]] |
+| Give the team a shared decision rule | [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction#Make the fantasy a decision rule\|The pillar example]] |
+| Gather evidence without telling players what to feel | [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback#Find out what success meant to the player\|The interview example]] |
 
 ## Further reading
 

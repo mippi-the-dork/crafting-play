@@ -62,6 +62,25 @@ In a second test, change only the option labels or confirmation wording. Keep th
 
 See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]], [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] for practical test setup.
 
+## Test whether the story recognizes the work
+
+In a Marsh Warden playtest, a player uses a lure to divert a creature and reopens the bridge. A resident then thanks them for defeating the monster. The quest completed, but the story described a different action from the one the player took.
+
+The narrative test needs to inspect how the story responds to the different ways the player can resolve the danger.
+
+| Test case | Expected recognition |
+|---|---|
+| Creature diverted safely | The crossing is safe because the creature moved |
+| Player uses a screen to get past a stalker | The crossing can be used only if the danger has genuinely been resolved |
+| Creature returns before the bridge opens | The game recognizes that the route is no longer safe |
+| Crossing already safe when player arrives | Acknowledgement of the existing situation rather than a false account of a fight |
+
+Write down what the player believes they achieved, then compare it with what the quest and dialogue actually report. A line of dialogue can be technically correct in isolation but wrong for that sequence of events.
+
+If residents thank the warden regardless of outcome, test whether the discrepancy matters to the player. It may weaken a fantasy of professional responsibility. Some games deliberately feature unreliable characters. In that case, make the reason for the inaccurate account understandable within the story.
+
+See [[Game Design/Narrative and Quest Design/Player Identity and Role#Make the role recognizable in play\|the role contract]] and [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]]. Use [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|the quest practice exercise]] to test consequence and recognition.
+
 ## Further reading
 
 - Steve Ince, *Writing for Video Games* (2006).

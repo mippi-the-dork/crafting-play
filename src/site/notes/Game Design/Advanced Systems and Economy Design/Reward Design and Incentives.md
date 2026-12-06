@@ -41,6 +41,24 @@ Consider guaranteed alternatives, a known maximum number of attempts or a determ
 
 List five rewards in a prototype and the behaviors that earn them. Observe a player who already owns the rewards. Which activities remain interesting? Identify a payout that encourages an activity you didn't intend, and compare changing the reward against improving the activity.
 
+## Reward the job rather than the incidental action
+
+Marsh Warden is about using field judgment to make a crossing safe. Suppose a designer adds experience points for every tool deployed. The player may earn more by repeatedly deploying devices than by resolving the danger efficiently.
+
+| Reward rule | Behavior it might encourage |
+|---|---|
+| Five points for each deployment | Using tools regardless of usefulness |
+| Ten points for a safe crossing | Completing the actual job |
+| Additional optional evidence from a new observation | Investigating unfamiliar behavior where it is useful |
+
+The points are fictional values for a comparison test. A player who enjoys experimenting should be free to learn from using a tool. The design problem is when repetitive deployment becomes the most reliable way to progress and pushes players away from the activity they chose the game for.
+
+Compare rewards that depend on tool usage with rewards that depend on the job outcome. Keep the encounter rules and available equipment identical. Record deployment count, job completion and whether players can explain their approach. Look for the intentions behind repeated use. It could be experimentation, misunderstanding or pursuit of a reward.
+
+The settlement's visible change can also be a consequence without being currency. Seeing residents cross a safe bridge is evidence that the player's work mattered. Avoid assuming that adding a second payout necessarily makes that result more meaningful.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|the economy design practice exercise]].
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, *The Motivational Pull of Video Games: A Self-Determination Theory Approach* (2006).

@@ -46,6 +46,27 @@ Record both successes and failures. Unexpected valid solutions may reveal useful
 
 Watch a consenting player use a small prototype. Write observations on one side of a page and explanations on the other. After the session, compare your explanations with the player's account. Mark any claim that you cannot support. Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|diagnosing symptoms]] to turn the remaining questions into a test.
 
+## Separate intent from successful execution
+
+Build the first Marsh Warden encounter so you can record a sequence of meaningful events rather than only the final success flag. Below is a fictional example of two successful attempts.
+
+| Event | Player A | Player B |
+|---|---|---|
+| Arrival | Stops at the observation ledge | Moves directly toward the crossing |
+| Information | Watches the reed grazer respond to a sound | Sees the marked tool prompt |
+| Action | Places lure away from the bridge | Places lure at the suggested point |
+| Outcome | Opens the bridge | Opens the bridge |
+
+Both players completed the encounter. Only the first sequence provides observed evidence of independently seeking information, and even that doesn't prove what the player understood. Ask why they placed the lure at that position.
+
+A recording should distinguish the time an event occurred from what the player had a chance to perceive. The creature may have been visible from one camera angle and hidden from another. A log of the AI state isn't a log of the player's knowledge.
+
+Treat a retry as another decision, not just a failure count. What changed? Did the player change the placement after learning something, or repeat the same action until the result happened to work? That distinction can help diagnose the relationship between the intended fantasy and the real rules.
+
+Use test footage and event records only for the purpose agreed with participants. The team can often reason from a short anonymized sequence rather than collecting unnecessary personal information.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback#Find out what success meant to the player\|player interviews]].
+
 ## Further reading
 
 - Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in *Games User Research*.

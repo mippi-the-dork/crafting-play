@@ -54,6 +54,26 @@ Take a statement like "the combat feels slow." Ask what decision is at stake. Is
 
 Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to select a test that actually represents the question.
 
+## Test the promise instead of the pitch
+
+The Marsh Warden pitch promises that a player can feel like a capable field specialist. Asking testers whether they like that description won't establish whether the prototype delivers it.
+
+Start with a specific prediction: players can learn how a creature behaves in one encounter and apply that knowledge in a different layout. This tests a part of the promise that depends on the player's own judgment.
+
+| Version | Change | Question |
+|---|---|---|
+| A | Clues and tool suggestions reveal the answer | Can players learn why the approach works? |
+| B | Clues communicate behavior without revealing the answer | Can players choose an approach from the information provided? |
+| Follow-up | New layout, same creature and tool rules | Can players apply the learned behavior? |
+
+Use comparable starting knowledge, device resources and controls. Decide how to handle hints before running the sessions. If one group receives more help from a moderator, the results may tell you about that help rather than the design difference.
+
+Record whether players observe the creature before using a tool, whether they predict the effect and how they respond if the plan fails. Ask them to explain one specific choice after the encounter. If they complete the job but cannot describe why their approach worked, distinguish successful instruction from learning.
+
+The prediction is supported only by the evidence you gather. A small early test might justify improving the prototype, not a claim that all players will enjoy the entire fantasy.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]]. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting practice exercise]] to record the observations and next question.
+
 ## Further reading
 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).

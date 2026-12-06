@@ -103,6 +103,27 @@ A gate opens a shortcut after the player restores power. The design problem isn'
 
 Specify responsibility for the gameplay state separately from the moving collision and animation. If the animation ends while the passage is blocked, the journal and map must not claim it's open. Test repeated inputs, interrupted motion, load during Opening and a player standing in the passage. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
 
+## Give the player the action that matters
+
+Marsh Warden includes a lure that diverts a reed grazer. The fantasy isn't fulfilled merely because the player has an impressive tool. The player needs a way to decide where and when to use it.
+
+| Contract item | Prototype rule |
+|---|---|
+| Target | A valid spot on traversable ground |
+| Eligibility | Player has a lure and the placement is within reach |
+| Action | Confirm placement after seeing a preview |
+| Outcome | The lure emits a feeding sound and a nearby grazer may approach it |
+| Failure | Invalid ground rejects placement without consuming the lure |
+| Feedback | Show the deployed lure and communicate the creature's reaction separately |
+
+Don't animate the grazer toward the desired position directly from the button press. The lure produces a stimulus, and the creature's behavior determines its response. That separation makes the same interaction useful in another encounter.
+
+The first version can be a simple placement marker and a moving capsule. The question is whether a player notices a useful relationship between a tool, a position and the creature. A more elaborate throwing animation won't answer that question.
+
+If a player understands the correct placement but can't execute it with the controls, check the input and targeting contract first. If placement works but the player has no reason to consider different locations, return to the encounter.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]]. Use [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|the systems design practice exercise]] for shared state rules and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for action feedback.
+
 ## Further reading
 
 - Miguel Sicart, *Defining Game Mechanics* (2008).

@@ -60,6 +60,33 @@ The player doesn't need a chart of every future reward. They do need enough info
 
 Create a five-step progression route. Estimate the time for three player profiles, including a player who struggles with the earliest activity. Identify the first gate that becomes a disproportionately large delay. Try changing earnings, requirements or the activity itself and compare results.
 
+## Check the experience at progression milestones
+
+A game's first hour might support its player fantasy while the last hour quietly changes it. That change is not necessarily undesirable, but it should be a deliberate choice.
+
+For Marsh Warden, define three test snapshots before building the entire campaign.
+
+| Snapshot | What the player knows or can do | Representative problem |
+|---|---|---|
+| Early | Identify one behavior and use a basic tool | Reopen a short footbridge |
+| Middle | Compare behaviors and choose from several tools | Plan a crossing with more than one creature nearby |
+| Late | Combine knowledge and equipment across several jobs | Restore a larger route with changing conditions |
+
+```mermaid
+flowchart LR
+    A["Learn a rule"] --> B["Apply the rule"]
+    B --> C["Combine rules"]
+    C --> D["Choose a wider plan"]
+```
+
+Give all three snapshots to testers with the knowledge required to participate. A new player dropped into the late version without learning the rules may be testing onboarding rather than progression. Use experienced testers or provide a short practice period.
+
+If the middle snapshot works but the late snapshot is only a series of longer resource requirements, ask whether the player's judgment has actually grown in importance. An improved tool or numerical bonus isn't a problem on its own. The question is what the player has become capable of doing.
+
+If the design changes toward managing other wardens, establish a new testable promise for that activity. Don't assume the audience will feel the same kind of fulfillment from directing a team as from acting in the field.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Upgrade Systems#Preserve the work that makes mastery meaningful\|upgrade design]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).
@@ -68,4 +95,3 @@ Create a five-step progression route. Estimate the time for three player profile
 Use [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and graphs]] to compare progression values over the entire supported range.
 
 Time-bounded progression adds missed weeks and returning players to the design problem. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
-

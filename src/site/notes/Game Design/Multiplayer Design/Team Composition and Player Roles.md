@@ -56,6 +56,26 @@ Design role swaps around a specific constraint. Can players change responsibilit
 
 Test compositions that have overlapping strengths and those without the obvious specialist. Have someone leave during a phase that depends on them. See [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchmaking and Skill Differences]] for team formation and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] for shared budgets.
 
+## Let each specialist make a meaningful contribution
+
+A cooperative version of Marsh Warden might have a naturalist and an engineer. The naturalist notices creature behavior, while the engineer can alter a crossing with temporary screens. These responsibilities should create useful decisions for both players, not turn one person into an assistant who waits for instructions.
+
+Give the naturalist a reason to decide which information matters. Give the engineer more than one valid placement choice. Keep the game readable to both players so one doesn't have to act entirely on faith.
+
+| Situation | Naturalist opportunity | Engineer opportunity |
+|---|---|---|
+| Creature changes direction | Identify a likely cause | Decide whether to move a screen |
+| New terrain limits visibility | Choose another observation position | Create a safer approach |
+| Tool placement fails | Reassess creature behavior | Recover or change the placement |
+
+Test a job with players who communicate often and a job with minimal communication using accessible pings. Observe whether both players can describe their part in the decision.
+
+If the naturalist knows the answer immediately and the engineer just presses a button, the roles may be uneven in their opportunities to contribute. That is different from a numerical balance problem. The engineer may need a decision about when or where to construct the screen, not a larger reward.
+
+If the game supports solo play, verify that the encounter can still be understood and resolved without requiring another player to provide essential information.
+
+See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization#Specialize around different contributions\|the specialization example]] and [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|the multiplayer practice exercise]].
+
 ## Further reading
 
 - Tom Cadwell, *Counterplay and Teamplay in Multiplayer Game Design*, GDC (2013).

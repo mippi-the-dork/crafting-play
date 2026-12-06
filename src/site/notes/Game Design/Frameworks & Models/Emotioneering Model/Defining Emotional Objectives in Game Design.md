@@ -67,3 +67,23 @@ The level designer can arrange the junction, the AI designer can define survivor
 If the prototype shows players worrying only about losing a currency reward, revise the relationship or consequence before commissioning more dramatic presentation. If they don't recognize the rescue as complete, fix the state communication first.
 
 Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] for the surrounding experience and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|the cross-discipline practice exercise]] to rehearse a handoff. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|defining success metrics]] before assigning a numerical target to an emotional response.
+
+## Choose an emotional moment without prescribing a reaction
+
+A field specialist in Marsh Warden should have an opportunity to feel useful when a settlement opens a route because of their decision. The desired reaction might be pride, relief or quiet satisfaction. The designer cannot require a specific emotion in the way they require a bridge state.
+
+Define the circumstances instead.
+
+| Moment | Design requirement |
+|---|---|
+| Before the crossing | Show who needs it and why it is unsafe |
+| During the job | Let the player's decision change the situation |
+| After the job | Communicate the result without interrupting their control unnecessarily |
+
+A short scene of residents crossing might support the emotional objective. A celebratory cutscene that plays before the danger is actually resolved could undermine it by making the reaction feel disconnected from the player's work.
+
+Test a version where the bridge simply unlocks and a version where its use is visible afterward. Keep the mechanical outcome the same. Ask what the player felt had changed and whether that mattered to them. If they don't care about the residents, investigate whether the earlier setup gave them a reason to care.
+
+This approach separates the intended emotion from its possible causes. It also helps narrative, audio and animation work on the same moment without needing each department to manufacture an identical emotional response.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]].

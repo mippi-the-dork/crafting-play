@@ -46,6 +46,25 @@ Record what version and mode the feedback refers to. Look for reproducible patte
 
 After someone plays a prototype, ask them to describe one specific moment of confusion, satisfaction or surprise. Ask what they expected before it occurred and what they learned afterward. Write down their proposed fix separately. Form two competing explanations of the experience and choose one follow-up test instead of immediately implementing their suggestion.
 
+## Find out what success meant to the player
+
+Two players reopen the same bridge in Marsh Warden. One describes the satisfaction of figuring out which creature behavior to exploit. The other describes the relief of seeing people use the crossing again. Their actions may have been similar, but they valued different parts of the result.
+
+Ask about the experience before presenting your intended fantasy. Otherwise you may teach the tester the vocabulary you want to hear.
+
+| Avoid asking | Try instead |
+|---|---|
+| Did you feel like an expert? | What did you notice before choosing your tool? |
+| Was protecting the village satisfying? | What mattered to you about finishing the job? |
+| Was the creature too confusing? | What did you expect it to do when you placed the lure? |
+| Did you enjoy the learning curve? | What would you do differently if you played that again? |
+
+Compare these answers with the sequence of events. If a player says they chose a lure based on evidence, you might see them checking the tracks first. If they actually followed a glowing marker, ask which information they used rather than assuming they are mistaken or dishonest.
+
+Sometimes a tester values something the team didn't intend. That is useful evidence, not an automatic instruction to change the project. Discuss whether that experience reinforces the design direction, reveals a better one or would require an incompatible game.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Support more than one fantasy without losing the game\|supporting more than one fantasy]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Separate intent from successful execution\|the observation example]].
+
 ## Further reading
 
 - Steve Bromley, *How To Be A Games User Researcher* (2021).

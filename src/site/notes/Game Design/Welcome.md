@@ -29,7 +29,7 @@ You don't need to learn every framework at once. Start with a game you know well
 | Step | Read | Try it |
 |---|---|---|
 | 1. Describe play | [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] | Pick one rule, describe the behavior it produces and explain the experience it might support. |
-| 2. Identify intent | [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] | Write down the experience the player is seeking. What do they get to do that supports it? |
+| 2. Identify intent | [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] | Write down the experience the player is seeking. What do they get to do that supports it? Try [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|the Marsh Warden example]]. |
 | 3. Understand the rules | [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE]] | Trace an action through the rules and goals that turn it into gameplay. |
 | 4. Make it readable | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] | Find one moment when a player has to guess what the game is doing. Change the cue or rule and test it. |
 | 5. Test an idea | [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] | Choose one assumption that could sink your design. Make the smallest playable test you can. |

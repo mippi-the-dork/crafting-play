@@ -67,10 +67,30 @@ A person might skip the tutorial because they played an earlier version. If cont
 
 Test both a fresh account and a returning account with old equipment and progress. Use [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]].
 
+## Teach the role by giving the player a useful responsibility
+
+An introductory mission for Marsh Warden could teach every button through a list of instructions. It could also give the player one small job that requires those buttons for a useful reason.
+
+Place a reed grazer beside a practice crossing and another resident on the safe side. Explain what a lure does, show an observable reaction and let the player choose where to place it. Make a mistake recoverable. For a later crossing, remove the placement suggestion while keeping the creature behavior consistent.
+
+| Stage | Assistance |
+|---|---|
+| Demonstration | Show the relationship between a sound and a creature's movement |
+| Guided attempt | Explain the tool controls and show valid placement positions |
+| Independent attempt | Preserve the signs, remove the answer |
+| Recovery | Let the player observe an unsuccessful approach and try another |
+
+The teaching sequence should distinguish the ability to operate the tool from the ability to use it well. A player who cannot understand a placement preview needs interface help. A player who can place tools but hasn't learned the creature rule needs a different kind of practice.
+
+If the player never makes a decision until the third hour of the game, the first experience may teach them that the warden simply follows instructions. They may not realize the later game expects independent judgment.
+
+Test with newcomers and people familiar with the genre. Offer useful assistance without assuming that everyone needs exactly the same explanation.
+
+See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]].
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).
 - Celia Hodent, *The Gamer's Brain* (2017).
 
 An experienced player returning to an unfamiliar version needs different onboarding from a new player. See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|Live Game Design Fundamentals]].
-
