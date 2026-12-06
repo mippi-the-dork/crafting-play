@@ -97,6 +97,15 @@ If you're investigating a mistaken explanation, ask what the player thinks will 
 
 For a task where stopping to ask would change its pacing, let the player act and ask them to reconstruct the decision afterward. Record the limitation of that method. Compare the account with what you saw and what happened in the game. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|the learning record]] for a short prediction-based exercise.
 
+## Compare notes before agreeing on an interpretation
+
+Two observers watch the same lure attempt. One writes that the creature moved after activation. The other writes that the player missed the effect. Ask which part of the second note was observed directly.
+
+> [!EXAMPLE]- Separate the records
+> The creature changed position and the player reported no effect. Those are observations. Whether the player failed to see the movement, saw it but expected a larger response, or interpreted it as unrelated is still unresolved.
+
+When observers disagree, check the recording or event trace if available. Don't resolve uncertainty by choosing the most confident explanation. Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction card]] to distinguish alternatives.
+
 ## Further reading
 
 - Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).

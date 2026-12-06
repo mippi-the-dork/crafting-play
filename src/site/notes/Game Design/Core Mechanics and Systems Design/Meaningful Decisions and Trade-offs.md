@@ -82,6 +82,28 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#The s
 
 An option can be inferior for speed but valuable for protecting another resource. In [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], repairing a pump and opening a shelter serve different purposes. Neither is a universal best answer. If the mission later rewards only speed, the reward structure may contradict the reasons the optional work was introduced. Review the intended player goals before making every alternative compete on one number.
 
+## Inspect a choice using more than one measure
+
+Compare three fictional routes that differ only in travel time and resources spent.
+
+| Route | Time (s) | Cells spent |
+|---|---:|---:|
+| A | 30 | 2 |
+| B | 45 | 1 |
+| C | 50 | 2 |
+
+If less time and fewer cells are both desirable, A dominates C under these two measures. A and B don't dominate each other. The player who values the spare cell may prefer B. Add a new objective, such as rescuing an NPC along C, and the comparison may change.
+
+```mermaid
+xychart-beta
+    title "Travel time by route"
+    x-axis ["A","B","C"]
+    y-axis "Seconds" 0 --> 60
+    bar [30,45,50]
+```
+
+Use the table to retain the second measure. The time chart alone cannot determine the preferred route.
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).

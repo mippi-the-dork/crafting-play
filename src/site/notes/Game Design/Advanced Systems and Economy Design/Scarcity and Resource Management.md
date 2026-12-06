@@ -54,6 +54,16 @@ Consider a small expedition. The player starts with four energy cells. Opening t
 
 Buying the lantern before opening the barrier produces a trapped state if there is no other way to gain cells.
 
+```mermaid
+flowchart TD
+A["Start: 4 cells"] -->|Barrier| B["2 cells"]
+    A -->|Lantern| C["1 cell"]
+    B -->|Exit| D["Finish"]
+    C --> E["Trapped"]
+```
+
+The baseline routes omit the optional cache to isolate the trap. The crank described below changes the trapped route, not the exit cost.
+
 > [!WARNING] A resource source must be reachable
 > The fact that a cache exists doesn't help because it is behind the barrier.
 

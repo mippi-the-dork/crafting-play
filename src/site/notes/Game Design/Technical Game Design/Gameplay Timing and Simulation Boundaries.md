@@ -51,9 +51,27 @@ A generator produces one unit every 0.25 simulation seconds. Updates reach it at
 | 0.8 | 1 | 3 |
 | 1.15 | 1 | 4 |
 
+```mermaid
+xychart-beta
+title "Units at sampled updates"
+    x-axis ["0.2","0.65","0.8","1.15"]
+    y-axis "Total units" 0 --> 4
+    bar [0,2,3,4]
+```
+
+These are samples at irregular update times, not equally spaced time intervals. The second update crosses two production boundaries.
+
 A timer that simply adds one unit whenever enough time has passed loses a unit on the second update. It also loses the fractional time already accumulated if it resets elapsed time to zero.
 
 Under this example, the residual time at 1.15 seconds is 0.15 seconds. Preserve that residual until the next production boundary.
+
+For nonnegative elapsed simulation time $t$ and a positive production interval $p$, with no initial unit or capacity cap:
+
+$$
+N=\left\lfloor\frac{t}{p}\right\rfloor,\qquad r=t-Np
+$$
+
+$N$ counts completed intervals, and $r$ is the unconsumed time in seconds. In an incremental simulation, add the new elapsed time to the previous residual before calculating the number of newly crossed boundaries. Test exact interval boundaries using the actual clock representation.
 
 > [!WARNING] Catch-up work needs a policy
 > A long stall may cross many boundaries. Decide whether every effect must be resolved, whether equivalent operations can be batched, or whether elapsed time is intentionally discarded. Those choices can affect gameplay.

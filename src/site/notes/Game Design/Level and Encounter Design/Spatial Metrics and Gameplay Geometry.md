@@ -67,8 +67,23 @@ A modular construction kit should use dimensions that work with the metrics. Joe
 
 Build three door frames around the dimensions of your actual character, not a default engine mannequin. Test camera behavior, movement and AI. If the widest door solves a problem but ruins the sense of confinement, test a new camera position or room layout before deciding which constraint to change.
 
+## Record a measured doorway
+
+```
+Character and movement mode:
+Door opening width and height:
+Collision shape and clearance rule:
+Camera approach and framing:
+Two-way passage requirement:
+AI or other body sizes:
+Successful and failed approaches:
+Fixture and tuning version:
+```
+
+The relevant opening is the space available to the collision shape, not necessarily the dimensions of the rendered door mesh. Record the angle of approach if a narrow clear path is possible only under ideal alignment.
+
 ## Further reading
 
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), metrics and modular kit design chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and modular kit design chapters.
 - Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

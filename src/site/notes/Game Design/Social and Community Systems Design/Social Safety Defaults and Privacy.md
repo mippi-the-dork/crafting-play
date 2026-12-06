@@ -72,3 +72,16 @@ If both are already in a committed animation, apply the declared safe interrupti
 - [ ] Protection remains available without group approval or reporting.
 
 The designer's job is to make the policy understandable, reachable and compatible with play. Engineering enforces it, specialists approve the policy and QA tests the complete set of supported surfaces. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent#Trace competing offers\|the permission trace]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals#Trace a report without exposing a player\|the report flow]].
+
+## Trace a stale request
+
+```mermaid
+flowchart TD
+    A["A sends offer"] --> B["B blocks A"]
+    B --> C["Old offer still visible"]
+    C --> D["Delayed accept"]
+    D --> E["Recheck current policy"]
+    E --> F["Reject, no movement"]
+```
+
+This trace applies only to the pending offer example above, not an animation that has already committed. Leave private settings out of the rejection message. The blocked player needs to know what can happen next, not which private action another player took.

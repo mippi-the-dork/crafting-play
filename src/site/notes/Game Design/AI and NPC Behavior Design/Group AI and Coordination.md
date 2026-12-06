@@ -71,6 +71,15 @@ Use oldest eligible request first, with actor identifier as a tie-break for requ
 
 The coordinator must process release and grant in an order that never produces three simultaneous holders. Tie-breaking is useful for reproducing a test, but consistent selection of the same actor in a tie may look predictable in play.
 
+```mermaid
+flowchart TD
+A["A, B hold permissions"] --> B["C waits, D ineligible"]
+    B -->|B interrupted| C["A holds, C waits"]
+    C -->|Grant C| D["A, C hold permissions"]
+```
+
+This is the middle of the trace above. The release makes a permission available before the next grant. It does not create a third permission.
+
 A role replacement follows a separate rule. If the designated flanker becomes unavailable, assign another eligible actor or operate without a flanker. Do not assume that an attack permission also grants ownership of a flank position.
 
 > [!TIP] Observe the actors who aren't attacking

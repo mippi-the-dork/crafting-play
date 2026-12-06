@@ -104,3 +104,24 @@ Display the base speed, active modifiers, final speed and any cap in the debug v
 See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|percentages]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]].
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Check tuning constraints in a spreadsheet
+
+Create a sheet with columns A through D for minimum range (m), maximum range (m), cooldown (s) and validity. Enter the repair tool baseline in row 2: 0.5, 2, 0.8.
+
+In D2 enter:
+
+```
+=IF(AND(COUNT(A2:C2)=3,A2>=0,B2>=A2,C2>=0),"Pass","Check")
+```
+
+Copy the formula down. Try the following rows.
+
+| Minimum | Maximum | Cooldown | Expected |
+|---:|---:|---:|---|
+| 0.5 | 2 | 0.8 | Pass |
+| 2 | 0.5 | 0.8 | Check |
+| 0.5 | 2 | -1 | Check |
+| 0.5 | 2 | 0 | Pass |
+
+Zero cooldown passes the numeric constraint, but the action still needs a defined zero-cooldown behavior. A pass doesn't imply that the tuning feels good or that the data importer will accept it. Treat the sheet as a design review aid, then test the actual data path.

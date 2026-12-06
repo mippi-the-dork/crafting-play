@@ -65,6 +65,20 @@ A designer may want the player to regret pulling a trigger, but the combat encou
 
 Try moving the decision before the next wave, or give the player enough room to act without also defending against a new threat. Test both versions. Cole, Cairns and Gillies' 2015 study identifies emotional and functional challenge in critics' accounts of games. The finding gives us a question to investigate, not a rule that mechanics and emotion can't coexist. The [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Last Ferry exercise]] shows how to compare the demands separately.
 
+## Compare wave triggers in a spreadsheet
+
+Use columns A through E for clear time, fixed spawn time, clear-based spawn time, signed gap for the fixed trigger and signed gap for the clear trigger. Put 6, 10 and 14 in A2:A4, and 10 in B2:B4. Enter these formulas in row 2 and fill down.
+
+| Cell | Formula |
+|---|---|
+| C2 | `=A2` |
+| D2 | `=B2-A2` |
+| E2 | `=C2-A2` |
+
+Positive gaps mean waiting after clearing a wave. Negative gaps mean the new wave starts while the old wave is still active. The fixed trigger yields 4, 0 and -4 seconds. The clear trigger yields zero for all three. This assumes no other requirements or spawn delay.
+
+For a hybrid policy that waits at least two seconds after clearing and never starts the wave before 10 seconds, try `=MAX(10,A2+2)` in C2. Check the gap for each clear time. A minimum recovery requirement changes both early and late spawn behavior, so compare it against the intended pressure rather than judging only the total encounter duration.
+
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).

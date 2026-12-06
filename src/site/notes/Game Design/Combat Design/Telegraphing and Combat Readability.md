@@ -47,11 +47,21 @@ A warning might begin 600 ms before contact, but the part that identifies the ty
 | Latest start of a 150 ms response | 450 ms |
 | Contact | 600 ms |
 
+```mermaid
+xychart-beta
+title "Time available before contact"
+    x-axis ["Motion","Identify","Start","Contact"]
+    y-axis "Milliseconds left" 0 --> 600
+    bar [600,250,150,0]
+```
+
+Identify marks the distinct cue. Start marks the latest response initiation. The difference is 100 ms. The bars describe the hypothetical fixture, not measured reaction time.
+
 The fixture assumes protection resolves at contact if initiated in time. It excludes display delay, player recognition time and any existing commitment. It doesn't establish a suitable human reaction-time target.
 
 Use two different tests. First show a few attack clips and ask people what each cue predicts. Then put the cues in an actual fight with movement and other threats. A cue that works in the first test might disappear under camera occlusion or overlapping effects.
 
-Identify the minimum information a player needs to act. If a sound and a pose both communicate the threat, reducing one shouldn't remove the other's meaning. Be careful with a warning indicator that communicates the attack category but not where it will land.
+Identify the minimum information a player needs to act. If a sound and a pose both communicate the threat, reducing one shouldn't remove the other's meaning. Be careful with a warning indicator that communicates the attack category but not where it will land. Microsoft's [Xbox Accessibility Guideline 103](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) covers representing important cues through multiple sensory channels. Check that each supported cue communicates the information needed to respond, not merely that another effect plays.
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] provides a way to think about consistency and information density. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] to verify whether the cue is actually available when the player needs it.
 

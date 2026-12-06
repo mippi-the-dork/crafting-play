@@ -76,6 +76,21 @@ If the game supports solo play, verify that the encounter can still be understoo
 
 See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization#Specialize around different contributions\|the specialization example]] and [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|the multiplayer practice exercise]].
 
+## Review a cooperative role in a single encounter
+
+```
+Role:
+Information available to this player:
+Decision only this role can make (if any):
+Other valid options:
+Consequence of each option:
+How the partner learns the decision:
+Contribution when the first plan fails:
+What happens if the partner is absent:
+```
+
+Fill out one card for each role in the same encounter. Compare the decisions, not just the number of actions. A role can perform many button presses without contributing a meaningful judgment.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

@@ -95,6 +95,19 @@ Example: a better creature reaction cue should help players explain the grazer's
 
 A prediction isn't a target to chase by excluding inconvenient observations. If the sample is small, the outcome can inform another test without establishing a population-wide effect. Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|the observation record]] to capture events and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]] if the result is ambiguous.
 
+## Decide before changing the prototype
+
+| Observation | Next decision |
+|---|---|
+| Correct prediction, missed feedback | Improve the response cue, then repeat the test. |
+| Incorrect prediction, noticed feedback | Test how the rule is taught or communicated before commitment. |
+| Correct prediction and response understood | Check transfer to a new situation before assuming the rule is learned. |
+| Unclear prediction or inconsistent observation | Gather more evidence or improve the task. |
+
+These are possible decisions for the fictional lure example, not automatic diagnoses. Record alternative explanations such as distraction or moderator assistance.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record a prediction without leading the player\|prediction recording]] to avoid giving away the rule when asking what the creature will do.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

@@ -60,6 +60,16 @@ Test two versions with the same topology and resource rules. One may make the Wo
 
 Level design owns spatial communication. Art helps establish a consistent visual language, UX defines the information the player needs at each moment, and systems design preserves the cost and rule. Don't lower the restore cost just because the first blockout hid the solution. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|the feedback states]] and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Variant: give the shortcut a resource cost\|the separate shortcut variant]].
 
+## Inspect the junction before changing the rules
+
+- [ ] From each supported approach, identify what the player can see before choosing.
+- [ ] Check that required routes and optional destinations have distinguishable cues.
+- [ ] Observe a wrong turn and the information available for recovery.
+- [ ] Repeat after changing lighting, camera height or other supported presentation settings.
+- [ ] Separate a missed cue from a misunderstood cost or inaccessible route.
+
+The [wayfinding chapter of The Level Design Book](https://book.leveldesignbook.com/process/blockout/wayfinding) discusses navigation cues and landmarks. Apply those techniques to the player's actual approach rather than judging a junction only from an overhead layout.
+
 ## Further reading
 
 - Kevin Lynch, *The Image of the City* (1960).

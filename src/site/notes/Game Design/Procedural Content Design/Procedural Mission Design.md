@@ -54,6 +54,16 @@ A generated delivery mission binds a medicine package to a specific recipient at
 
 The mission has three stages: offered, accepted and delivered. ==Acceptance commits the recipient's identity and delivery requirement.== A route can change without changing the recipient.
 
+```mermaid
+flowchart TD
+A["Accepted"] -->|Bridge closes| B{"Path exists?"}
+    B -->|Yes| C["Reroute"]
+    B -->|No| D["Blocked policy"]
+    C -->|Deliver| E["Delivered"]
+```
+
+This shows a route closure after acceptance. A missing recipient is a different failure and needs the replacement or failure policy below.
+
 | World change | Before acceptance | After acceptance |
 | --- | --- | --- |
 | Bridge closes, alternate path exists | Validate route again | Update directions to same clinic |

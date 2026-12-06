@@ -47,6 +47,16 @@ The player can see which machines are on, the load of each and the generator's c
 
 Those outcomes alone fit at least two explanations: the generator can power up to two machines, or the sum of their loads cannot exceed four. Seeing the numbers gives the player a clue, but we still need to find out which explanation they're using.
 
+```mermaid
+flowchart TD
+A["Loads 2 and 1 on"] --> B["Two machines?"]
+    A --> C["Load limit 4?"]
+    B --> D["New prediction"]
+    C --> D
+```
+
+The observation fits both explanations. The next attempt must distinguish them, so ask for a prediction before revealing the result.
+
 Ask the player to predict what happens if they turn off the one-unit machine and then try the three-unit machine.
 
 > [!EXAMPLE]- Expected result

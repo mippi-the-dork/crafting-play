@@ -54,9 +54,35 @@ Use a mechanic from your prototype. Build a first room where the mechanic can be
 
 A lesson is only useful to a player who encounters the relevant evidence. If a scanner tutorial can be bypassed by using a side passage, a later mandatory scanner shouldn't depend on having observed that first room.
 
+```mermaid
+flowchart TD
+A["Entrance"] --> B["Lesson"]
+    A --> C["Side route"]
+    B --> D["Required scan"]
+    C --> E["Safe practice"]
+    E --> D
+```
+
+The added opportunity on the side passage fixes a missing prerequisite without making the alternate route invalid. It is a possible lesson layout, not a complete level.
+
 Draw the possible entrances to the later encounter. For each entrance, ask which rule the player has been able to observe, whether there's an opportunity to try it safely and whether a mistake gives them information. Add a short self-contained opportunity to learn the missing rule rather than requiring a return to a skipped room.
 
 See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] for distinguishing a learned prediction from a remembered route.
+
+## Copy-ready route lesson card
+
+```
+Required rule:
+First evidence the player can observe:
+Safe attempt and response:
+Second situation requiring the same rule:
+Combined challenge:
+Alternate entrance or skipped lesson:
+Opportunity to recover missing knowledge:
+Observed actions indicating understanding:
+```
+
+Reuse the card for each mandatory mechanic. A correct route through the first room is weaker evidence than a successful prediction in a different arrangement.
 
 ## Further reading
 

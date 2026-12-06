@@ -54,6 +54,16 @@ See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design P
 
 If two branches teach different mechanics, a later puzzle that combines them must account for players who only visited one branch. Mark each idea as required, optional or available in the later puzzle itself. Don't assume the player learned it just because a room exists.
 
+```mermaid
+flowchart TD
+A["Start"] --> B["Power limit"]
+    A --> C["Read machine"]
+    B --> D["Combine both"]
+    C --> D
+```
+
+Neither branch alone supplies both prerequisites in this example. Place the missing teaching opportunity before the combined challenge or make the final room teach it.
+
 For example, a mandatory door needs knowledge of a shared power limit and a way to read an inactive machine. A branch that only teaches the second idea isn't enough on its own. Provide the first idea on the required route or make the final room itself teach it. Test arrival from each branch with first-time players. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]].
 
 ## Further reading

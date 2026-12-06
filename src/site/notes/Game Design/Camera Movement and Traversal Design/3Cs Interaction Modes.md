@@ -34,6 +34,17 @@ For this example:
 
 These are deliberately limited rules. An actual game needs decisions about requests such as entering a sequence during a mantle, target loss, simultaneous inputs and other exceptional conditions. If a transition isn't specified, don't assume it's allowed.
 
+```mermaid
+flowchart TD
+A["Explore"] -->|Aim requested| B["Aim"]
+    B -->|Release| A
+    A -->|Valid mantle| C["Mantle"]
+    B -->|Valid mantle| C
+    C -->|Forced interruption| D["Recover"]
+```
+
+This is a subset of the transitions, focused on leaving Aim for Mantle and interruption. Sequence entry, normal mantle completion and recovery resolution still need their own tests.
+
 ## Test the handoff between the Cs
 
 | Test | Expected behavior under this example |
@@ -71,3 +82,13 @@ Consider a remote observer sequence in which the player continues controlling th
 If the game allows held directional input to transfer but requires fresh button presses, say so instead of clearing everything by default. Test a held direction during entry and exit and a button pressed on the exact transition update.
 
 For any mode that can end unexpectedly, build one debug shortcut that forces the exit. Use it to test interruption before every authored waypoint, including when the original avatar is near geometry. The [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|movement recovery]] and camera restoration must agree on the first playable update.
+
+## Review the first playable update
+
+- [ ] The character has a valid position and support state.
+- [ ] The active camera is valid for that position.
+- [ ] The input context matches the permitted actions.
+- [ ] Held directions and old presses follow the declared handoff policy.
+- [ ] A canceled mode cannot restore its old camera or input rules later.
+
+Test the same checks when the mode ends normally, when it is interrupted and when a supported skip ends it.

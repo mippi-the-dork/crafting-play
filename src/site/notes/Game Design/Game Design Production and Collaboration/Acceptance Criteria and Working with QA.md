@@ -101,3 +101,22 @@ Also test a repeated request during Restoring. It must not restart the attempt o
 Record the build, starting state, action sequence and actual result for each failed case. QA chooses appropriate automation or manual coverage in collaboration with implementation owners. Design supplies the expected behavior. Use known controlled input and state for functional checks before involving participants in a study.
 
 Now run a separate experience review. Can a new player identify the missing charge, predict whether cancellation costs anything and recognize that the exit is available? A build passing the matrix might still fail that review. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype card]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing#Test the same interaction with different access needs\|the access checks]].
+
+## Copy-ready acceptance case
+
+Record one rule per case. The expected result should specify externally observable facts and durable changes, not a preferred implementation.
+
+```
+Requirement:
+Initial build and fixture:
+Starting state:
+Action or event:
+Expected response:
+Expected state changes:
+Facts that must not change:
+Boundary or interruption case:
+Observed result:
+Evidence and follow-up:
+```
+
+For the relay, a failed attempt should leave the charge and exit state unchanged. A completed attempt should spend the charge once and unlock the exit. Those are separate cases even if both use the same interaction button.

@@ -28,7 +28,15 @@ Test initial overlap, exact contact, very fast movement across a thin obstacle a
 
 A projectile travels along the x-axis from (0, 0) to (10, 0) in one simulation step. A circular target is centered at (5, 0) with radius 1 meter. Neither endpoint is inside the circle, but the segment clearly crosses it.
 
-For a nonzero segment from A to B, calculate t = clamp(((C - A) · (B - A)) / |B - A|², 0, 1), where C is the circle center. The closest point on the segment is A + t(B - A). Here t = 0.5, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the circle.
+Let $\mathbf{a}$ and $\mathbf{b}$ be the distinct endpoints and $\mathbf{c}$ the circle center. Define the dimensionless segment fraction $t$:
+
+$$
+t=\operatorname{clamp}\left(
+\frac{(\mathbf{c}-\mathbf{a})\cdot(\mathbf{b}-\mathbf{a})}
+{\|\mathbf{b}-\mathbf{a}\|^2},\,0,\,1\right)
+$$
+
+The closest point is $\mathbf{q}=\mathbf{a}+t(\mathbf{b}-\mathbf{a})$. Here $t=0.5$, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the circle. If both endpoints coincide, use the point-distance test instead of dividing by zero.
 
 For a target at (5, 2), the closest point is still (5, 0), but the distance is 2 meters and the test fails.
 

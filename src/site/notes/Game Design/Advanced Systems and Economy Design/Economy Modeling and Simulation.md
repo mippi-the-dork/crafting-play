@@ -80,6 +80,41 @@ Compare the resulting balance and actual spending rather than only income minus 
 economy-balance
 ```
 
+## Reproduce the balance model in a spreadsheet
+
+Use a new sheet with these columns. All amounts are nonnegative credits.
+
+| Column | Meaning |
+|---|---|
+| A | Round number |
+| B | Opening balance |
+| C | Income |
+| D | Requested spending |
+| E | Actual spending |
+| F | Closing balance |
+| G | Unmet spending |
+
+Set A2 to 1, B2 to 20, C2 to 12 and D2 to 15. Enter the following formulas in the remaining cells.
+
+| Cell | Formula |
+|---|---|
+| E2 | `=MIN(B2+C2,D2)` |
+| F2 | `=B2+C2-E2` |
+| G2 | `=D2-E2` |
+| A3 | `=A2+1` |
+| B3 | `=F2` |
+| C3 | `=C2` |
+| D3 | `=D2` |
+
+Copy E2:G2 to row 3, then fill A3:G3 down through row 11. Sum actual and unmet spending using `=SUM(E2:E11)` and `=SUM(G2:G11)`.
+
+> [!EXAMPLE]- Check your totals
+> With spending requested at 15 per round, the ten-round result is 0 closing credits, 140 actual spending and 10 unmet spending. Change D2 to 10. The closing balance becomes 40, actual spending is 100 and unmet spending is zero.
+>
+> These results assume partial spending is permitted. A purchase that requires full payment needs a different rule.
+
+A chart of A against F makes the balance trajectory visible. Do not use the chart alone to identify unmet demand, which is recorded separately.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

@@ -63,6 +63,17 @@ For this test, assume a fictional travel mechanism requests arrival at the mill 
 
 If collision preparation fails, cancel the arrival and leave the player at the valid departure point. If the request is canceled, a later readiness callback must not commit that old arrival. Re-requesting travel creates a distinct request identity.
 
+```mermaid
+flowchart TD
+A["Request arrival"] --> B["Wait at Ridge"]
+    B --> C{"Valid and ready?"}
+    C -->|Yes| D["Enter Mill"]
+    C -->|Cancel or fail| E["Stay at Ridge"]
+    E --> F["Ignore old callback"]
+```
+
+Waiting is represented by the player still being at the Ridge. The repaired bridge fact stays true on both paths.
+
 This is a test of a possible transition contract, not an instruction to add a new travel action to the original exercise. In the exercise, travel still follows its declared connections and costs.
 
 ### Boundary review contract

@@ -67,6 +67,16 @@ A fictional workshop uses the following recipes. All quantities are whole items,
 
 The player starts with 10 ore and 1 fiber, with no plates or slag. Slag storage holds at most 2 items. Other output storage is sufficient.
 
+```mermaid
+flowchart TD
+A["6 ore"] --> B["Smelt twice"]
+    B --> C["4 plates, 2 slag"]
+    C -->|3 plates + 1 fiber| D["Assemble"]
+    D --> E["1 housing"]
+```
+
+This follows the two successful smelting batches and one assembly. Four ore and one plate remain unused. Slag reaches its storage limit.
+
 | Inventory | Start | Smelt twice | Assemble once |
 | --- | ---: | ---: | ---: |
 | Ore | 10 | 4 | 4 |

@@ -58,7 +58,7 @@ These tests answer different questions. A direct rule test is fast and precise, 
 > [!TIP] Make a failure useful
 > Record the starting fixture, build, action, observed value and expected value. If randomness matters, record the seed and relevant inputs. A seed alone may not reproduce a run when event ordering changes.
 
-Start by testing the smallest layer that owns the rule, then add scene coverage for the supported gameplay routes. Epic Games' *Automation Test Framework* documentation distinguishes several kinds of automated tests in Unreal Engine. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debug traces]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to connect the tests to a feature contract.
+Start by testing the smallest layer that owns the rule, then add scene coverage for the supported gameplay routes. Epic Games' [*Automation Test Framework* documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/automation-test-framework-in-unreal-engine) distinguishes several kinds of automated tests in Unreal Engine. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|debug traces]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] to connect the tests to a feature contract.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
 
@@ -77,3 +77,21 @@ The relay from [[Game Design/Learning Game Design/Cross-Discipline Design Practi
 Store expected behavior and the relevant configuration version with the fixture. Prefer maintained test tools and let the implementation owner and QA agree on how to execute checks. A functional regression can establish whether state changed correctly, but it cannot measure whether players enjoy the feature.
 
 Content designers should be able to place a supported fixture or example without reconstructing the whole setup. Test this workflow along with the gameplay. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the content authoring check]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the acceptance matrix]].
+
+## Copy-ready fixture manifest
+
+```
+Fixture identifier and version:
+Rule or contract under test:
+Starting data and world state:
+Required objects and ownership:
+Action sequence:
+Expected state and observable feedback:
+Forbidden side effects:
+Reset procedure:
+Random seed and relevant event order (if used):
+Integration coverage still needed:
+```
+
+> [!NOTE] A fixture is not the whole game
+> A room that proves a relay's spending rule does not prove that players can find the relay in the finished level. Keep the rule test and a representative route test.
