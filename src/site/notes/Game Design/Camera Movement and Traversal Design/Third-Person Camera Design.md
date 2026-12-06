@@ -37,3 +37,25 @@ Use [[Game Design/Combat Design/Defense and Counterplay\|defense and counterplay
 Walk through narrow passages, close walls, large enemies, moving platforms and rapid reversals. A third-person camera that feels great in a test arena may fail the moment the player enters a small room.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Keep aim, facing and travel separate
+
+The avatar may face the reticle, travel sideways and be viewed from an offset behind a shoulder. Those are three different directions. If an animation or camera recentering rule changes one of them, don't assume the other two should follow.
+
+A shoulder camera aims at a point just to the left of a door frame. The camera has an unobstructed line to that point, but the weapon muzzle is behind the frame. Test the actual shot path from the character and give the player a readable obstruction cue. This is a consequence of parallax, the difference between sightlines from two positions.
+
+| View change | Preserve or redefine deliberately |
+|---|---|
+| Swap shoulders | Aim target, collision solution and new offset |
+| Enter lock-on | Target identity, facing rules and move basis |
+| Lose lock-on | Manual look orientation and pending requests |
+| Camera retracts | Aim mapping and visibility priorities |
+| Cut to observer view | Controlled body and direction basis |
+
+That last case can become a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]] when another subject now supplies the view rather than an external rig.
+
+## Tune offset and lag in a real room
+
+Build a corner with a narrow entry, a target just beyond the corner and a wall behind the player. Compare two shoulder offsets with the same FOV and input sensitivity. Enter from both sides, strafe against the near wall and switch shoulders while tracking the target.
+
+Use the same path at walking and sprinting speed. A 0.2 s pure follow delay at 6 m/s would leave a 1.2 m gap along a straight path. A smoothed follow rig isn't generally a pure delay, so measure the actual lag during turns and starts instead of assuming this equation describes it. Epic Games' *Camera Components* documentation describes spring arm retraction and lag as separate tools. They need separate tuning and a policy for [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|obstruction]].

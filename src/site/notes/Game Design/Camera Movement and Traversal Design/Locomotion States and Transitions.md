@@ -46,3 +46,20 @@ A transition is not necessarily an atomic switch from walking to sprinting. The 
 An animation transition can be interrupted without reverting the gameplay state. Conversely, a gameplay interruption can require a new pose immediately. Document the fallback when the authored transition cannot finish. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for root motion, warping and event ownership.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Separate support, activity and restrictions
+
+You can be airborne, aiming and affected by a slow status at the same time. Those don't necessarily need a unique locomotion state called AirborneAimSlowed. Track independent facts separately where they don't require exclusive authority over the same behavior.
+
+| Layer | Example values |
+|---|---|
+| Physical support | Grounded, airborne, attached |
+| Active movement authority | Normal, mantle, knockback |
+| Modifiers | Slowed, encumbered, acceleration bonus |
+| Input context | Exploration, aim, interaction |
+
+This is a design decomposition, not an instruction to implement four state machines. Engineering can decide how to represent it. Design needs to specify which combinations are legal and which source wins a conflict.
+
+Suppose a mantle completes on the same update a knockback is received. If the knockback wins, invalidate the mantle completion request, resolve the character's physical support and evaluate the next legal movement state. Don't restore grounded control simply because the old mantle expected a grounded destination.
+
+Use a state trace with the reason for each transition. If the character is stuck, identify which exit condition never became true. Include targets disappearing, blocked destinations and pause or reset. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] for the corresponding camera and control restoration rules.

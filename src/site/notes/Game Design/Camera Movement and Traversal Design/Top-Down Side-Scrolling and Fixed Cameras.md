@@ -35,3 +35,19 @@ In a game with fixed camera rooms, walking across a boundary might trigger a cut
 In a shared-screen multiplayer game, determine how far apart characters can move, whether the camera expands, and what happens if one player reaches the edge. See [[Game Design/Multiplayer Design/Multiplayer Session Design\|multiplayer session design]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control reference frames]].
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Prototype the view boundary
+
+A side-scroller camera has a horizontal window from 35% to 65% of the displayed image. The character can move inside it without moving the camera. When the character moves beyond 65%, the view follows enough to bring them back to the boundary. This is an example policy, not a required percentage.
+
+Now test a falling character. If the camera always keeps them centered vertically, they may never see a landing far below. A vertical window could stay anchored while they jump and move sooner when descending toward a new surface. Decide how to distinguish a short hop from a committed fall.
+
+| Fixture | What to verify |
+|---|---|
+| Short repeated hops | The view doesn't bounce unnecessarily. |
+| Long drop | Destination and danger appear before required action. |
+| Rapid left-right input | Look-ahead doesn't thrash. |
+| Two overlapping camera zones | One view policy wins predictably. |
+| Fixed room cut | Held directional input follows the documented rule. |
+
+For top-down views, a tall foreground wall can hide a player standing behind it even when both remain inside the camera's bounds. Test selective fading or an outline against the information the rules permit. A fixed camera is still an external camera, unless it specifically represents another subject's viewpoint as in [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person perspective]].

@@ -31,3 +31,13 @@ A movement ability can also alter pacing. A faster way to cross familiar spaces 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|World gating]] uses traversal capabilities as access conditions. Check unintended bypasses in the route graph as well as actual geometry.
+
+## Track the routes an ability creates
+
+A new movement verb changes more than the controller. It creates connections between parts of the level. A single dash might open an optional shortcut, bypass a locked gate and allow players to retreat from a fight in ways the encounter wasn't designed for.
+
+Use a small route graph before building the new ability everywhere. Imagine a courtyard, balcony and roof. The courtyard connects to the balcony by stairs, the balcony to the roof by a locked door. Adding a grapple from courtyard to roof makes the roof reachable before the door opens. If that's intentional, support the consequences. If the door controls story progression, the ability needs a different route or the progression needs a different rule.
+
+Test traversal combinations with an explicit ability budget. Suppose a dash adds 3 m of direct horizontal displacement to a 4 m ideal jump without changing airtime or horizontal speed. Under those simplified assumptions the range becomes 7 m. If the dash instead replaces existing velocity for part of the flight, that addition isn't valid. Measure each combination.
+
+Check ability cooldown, charge consumption and reset triggers when landing on moving or temporary surfaces. A reset on any contact could allow infinite chaining off a wall if you only meant grounded landings. Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state contracts]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|route networks]] to examine the content impact.

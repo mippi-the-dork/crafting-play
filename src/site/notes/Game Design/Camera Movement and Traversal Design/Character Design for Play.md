@@ -38,3 +38,19 @@ Distinguish character facing, movement direction and look direction. They may be
 Test the base character with actual inputs and representative geometry before finalizing animation coverage. Let the animator and technical owner help decide where authored transitions are needed. The designer needs dependable gameplay behavior, not a demand that every transition take a particular implementation approach.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Build a body players can judge
+
+Treat collision, visible silhouette and action reach as three related shapes. A character with a long coat doesn't need collision for every fold. But a player should be able to judge whether their body fits through a doorway and whether their attack reaches a target.
+
+| Shape | Used for |
+|---|---|
+| Movement collision | Legal body positions and contact with world geometry. |
+| Interaction volume | Candidate objects the action can reach or select. |
+| Rendered body | Pose, silhouette, cues and perceived size. |
+
+Draw these shapes temporarily over the character in a development build. Walk near a wall, reach toward an object and rotate in place. Find where the visible body implies an action the gameplay shape won't allow.
+
+A large playable character may need a wider turn radius, longer anticipation or different step behavior. Don't equate size with slowness automatically. Start from the fantasy and the decisions the character is intended to make.
+
+If two playable characters have different heights, record the camera target height separately from eye height and collision height. A shared camera offset may frame one character well and hide the other behind scenery. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]]. Verify these dependencies before building enough character-specific assets that changing the metric becomes expensive.

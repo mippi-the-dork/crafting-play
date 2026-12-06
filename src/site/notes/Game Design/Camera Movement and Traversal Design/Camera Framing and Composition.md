@@ -37,3 +37,20 @@ Place a marker at the intended decision point. Then test an approach at walking 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] gives an ideal reference for camera coverage, while [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]] help reason about world, camera and screen relationships.
+
+## Set a screen-space expectation
+
+Screen space means positions expressed relative to the displayed image rather than world coordinates. A target at 75% of the screen width is three quarters of the way across the image, regardless of the display resolution. Use this to communicate framing constraints without depending on the designer's monitor.
+
+For a side-scroller prototype, try keeping the character between 25% and 45% of screen width while moving right. Reserve more room ahead than behind. These are trial values. At reversal, the camera shouldn't swing across the whole scene for every tiny movement input. Check the last meaningful direction, speed and time since a deliberate turn.
+
+| Activity | Framing check |
+|---|---|
+| Approach a jump | Landing boundary and takeoff surface visible before commitment. |
+| Aim during combat | Reticle and threat cues aren't hidden by the avatar. |
+| Move toward an intersection | Both meaningful route choices shown before braking is required. |
+| Retreat | View offers enough rearward information to escape. |
+
+Keep the character's visible size as another variable. Zooming out to show every enemy may reduce each attack tell to a handful of pixels. Record the actual image at the smallest supported output size and compare recognition with the intended audience.
+
+In a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], the observer's behavior becomes part of composition. If the observed character moves out of frame, the answer may be a change to observer behavior rather than a new camera offset.

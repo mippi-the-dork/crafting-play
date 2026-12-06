@@ -33,6 +33,7 @@ Develop each alongside the others. A character's reach and braking distance affe
 | [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]] | Protecting player intent around narrow timing and spatial boundaries. |
 | [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera Design Fundamentals]] | The camera as the player's source of spatial information. |
 | [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-Person Camera Design]] | First-person viewing, aiming and perception. |
+| [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|Second-Person Camera Design]] | Control one subject while seeing from another subject's viewpoint. |
 | [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-Person Camera Design]] | Follow, orbit, shoulder and target-aware cameras. |
 | [[Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras\|Top-Down Side-Scrolling and Fixed Cameras]] | Constrained views, screen-relative movement and authored framing. |
 | [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]] | Helping players see the information relevant to their next decision. |
@@ -57,6 +58,21 @@ Use the existing [[Game Design/Core Mechanics and Systems Design/Core Mechanics 
 ## Specialized movement and feel
 
 [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] covers the contract between pose, authored motion, collision and action timing. [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] applies the 3Cs to steering, braking, slip and readable speed. Both build on [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] rather than introducing a separate study hierarchy.
+
+## Choose a perspective before choosing a rig
+
+A perspective is the relationship between what the player controls and where they see the world from. A camera rig is how we produce and maintain that view. Decide on the perspective first, then work out the physical camera behavior.
+
+| Perspective | What the player reads | Design cost |
+|---|---|---|
+| [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person]] | The world from the controlled subject's viewpoint. | Body position, contact and peripheral threats need other cues. |
+| [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|Second-person]] | The controlled subject through another subject's viewpoint. | The view and action belong to different bodies. |
+| [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-person]] | The subject from an external viewpoint. | Camera clearance, framing and independent facing. |
+| [[Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras\|Constrained external view]] | A selected plane, region or composition. | Depth interpretation, screen edges and changes of basis. |
+
+The last row describes camera arrangements rather than another grammatical person. Second-person is an unusual design relationship, not a camera facing the front of a character. It deserves a prototype where the observer moves independently and the player still controls the observed subject.
+
+For your first 3Cs prototype, pick one action and one obstacle that exposes its weakness. Build the obstacle at several dimensions, change the camera view and test a held input through the transition. Don't start by making a full traversal map. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared contract]] gives you the information to carry the working version into level production.
 
 ## Further reading
 

@@ -76,3 +76,24 @@ Do not assume that a longer jump is an improvement. It may remove a meaningful r
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|tuning parameters]] to keep the character, camera and control interfaces understandable across disciplines.
+
+## Give every mode a small contract of its own
+
+The global movement settings aren't enough to describe a mode that changes the relationship between view and control. Use a short record for any mode that changes action permissions, movement authority or camera target.
+
+| Field | Example: observer sequence |
+|---|---|
+| Purpose | Guide the avatar through a space using a guard's limited viewpoint. |
+| Controlled subject | Original avatar, never the guard. |
+| View provider | Guard's eye position and defined look rotation. |
+| Input basis | Avatar-relative, retained during observer turns. |
+| Entry | Explicit accepted interaction, valid observer available. |
+| Exit | Cancel, observer unavailable or sequence completion. |
+| Fallback | Restore a legal normal camera and matching input context. |
+| Tests | Held movement on entry, sight loss, observer destruction, interrupted exit. |
+
+This is a reference for [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person design]], not a universal specification. A project might use observer-relative input instead, but the decision needs to be visible.
+
+Store the accepted parameters in the data that actually drives the controller, with this page documenting meaning, units and dependencies. Don't ask the level designer to copy values manually into three unrelated spreadsheets.
+
+Review changes with the people whose work depends on the old behavior. If an artist needs a different camera pivot to improve a shot, test what that does to aim, occlusion and authored visibility before approval. Keep the old build or data version available so QA can reproduce a regression. A decision is only ready for content production once its affected cases have an owner and the open risks are recorded.

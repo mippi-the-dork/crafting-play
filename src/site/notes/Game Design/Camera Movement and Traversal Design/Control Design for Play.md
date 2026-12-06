@@ -73,3 +73,21 @@ Test small aiming corrections, full-speed turns and rapid reversals separately. 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vector normalization]] and [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] help distinguish input magnitude from requested world movement.
+
+## Specify what happens when the input stays held
+
+A player holds right while a door closes and the camera cuts to the opposite side of the room. The old input may still be physically held, but the reference frame has changed. Decide which parts of the input are continuous and which require a new press.
+
+| Input | Typical interpretation to investigate |
+|---|---|
+| Stick deflection | Continuous direction or rate request. |
+| Button press | One action request at a defined edge. |
+| Held button | Sustained action, charge or mode. |
+| Release | End of hold or explicit action, depending on mechanic. |
+| Toggle | Preserve a state until another request or cancel. |
+
+Don't let a button held for one activity acquire a new meaning by accident when that activity ends. A player holding interact during a door animation shouldn't fire a weapon on return if the physical button now means fire.
+
+For an analog stick, check diagonal magnitude. If horizontal and vertical components are both 1, their vector length is about 1.414. For a controller that caps intended movement magnitude at 1, normalize only when length exceeds 1. Don't normalize every nonzero vector or you'll discard slow analog walking. See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]].
+
+Camera-relative control needs a special rule for a nearly vertical camera, where projecting forward onto a horizontal movement plane may produce a near-zero vector. Use a stable yaw or other defined basis. An independently moving [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer]] makes this separation especially important.

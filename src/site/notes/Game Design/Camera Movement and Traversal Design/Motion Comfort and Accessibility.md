@@ -46,3 +46,21 @@ Microsoft's *Xbox Accessibility Guidelines* 117 (Visual distractions and motion 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 When testing a wider world, include long travel, [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|navigation]] and region transitions rather than just a movement gym.
+
+## Check the whole presentation with settings enabled
+
+A camera shake slider doesn't help much if a sprint animation still moves the horizon constantly. Split optional visual motions into named effects and decide which can be reduced independently. Microsoft's *Xbox Accessibility Guidelines*, guideline 117 (Visual distractions and motion settings), is useful for planning the range of options.
+
+| Effect | Check after reducing it |
+|---|---|
+| Bob and sway | Aim and contact stay readable. |
+| Shake | Impacts still have clear visual, audio or other feedback. |
+| Automatic camera rotation | Players can still navigate without constant manual correction. |
+| Motion blur | Important movement cues stay visible. |
+| FOV adjustment | Reticle, viewmodel and information layout remain usable. |
+
+Check how the options interact. A wide FOV may improve peripheral awareness while making distant targets smaller. Reduced camera lag might make a follow camera respond faster but increase abrupt motion. Give players an understandable preview where possible, and preserve their choices through mode transitions.
+
+For [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer-driven views]], separate the observer's essential orientation from decorative head motion. Consider a stable alternate camera or reduced observer motion mode if the mechanic can support it. In a test session let participants choose settings before movement begins and stop without penalty. Don't use discomfort as a difficulty measurement.
+
+Work with [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] to plan sessions and preserve participant choice.

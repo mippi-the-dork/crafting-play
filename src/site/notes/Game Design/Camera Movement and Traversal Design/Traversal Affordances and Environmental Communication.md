@@ -31,3 +31,20 @@ Camera placement matters. A ledge that is readable from a fixed angle may be har
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|consistent world logic]] explain why recurring interactions need dependable rules. Deliberate exceptions can work, but they need to be discoverable.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Test what players predict before they try
+
+Build six surfaces with different combinations of visual cues and actual eligibility. Include two easy examples, a borderline ledge, a blocked landing, a decorative surface and a newly unlocked route. Ask a player to point to where they think they can go before they move.
+
+| Prediction | Actual rule | What to investigate |
+|---|---|---|
+| Usable | Usable | Did they understand the cue or guess? |
+| Usable | Blocked | False promise, unclear restriction or wrong feedback. |
+| Blocked | Usable | Missed opportunity or unreadable cue. |
+| Blocked | Blocked | Intended restriction, unless the cue was accidental. |
+
+Use actual attempts afterward. A player may correctly identify a climbable ledge but still fail because the camera hides the approach angle. That isn't necessarily a signifier problem.
+
+Make a shared rule sheet for art and level design. A rough stone material might indicate climbable rock only when paired with suitable geometry. If the intended rule is that all rocks of that material are climbable, dressing a blocked route with it creates an exception players must memorize. Change the art or communicate the restriction.
+
+The distinction between possible actions and their perceptible cues is explored in Don Norman's *The Design of Everyday Things*. Apply it alongside the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement envelope]] rather than treating a painted mark as eligibility itself.

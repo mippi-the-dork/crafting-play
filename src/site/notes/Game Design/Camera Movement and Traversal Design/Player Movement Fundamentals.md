@@ -32,3 +32,20 @@ On a sloped surface, decide whether speed means horizontal speed or distance tra
 Test at the extremes of the behavior as well as in normal play. Can the character stop at the edge of a cliff? Are narrow corners usable at top speed? Does motion feel consistent when the camera rotates? Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]], [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]] and [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] to connect these choices.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Choose how the player commands motion
+
+Not every movement controller needs physics-like acceleration. A grid-based tactics game may accept a destination and resolve one tile at a time. A platformer may set horizontal velocity directly. A vehicle may accept steering and throttle and let its velocity respond over time.
+
+| Model | Player commands | Design question |
+|---|---|---|
+| Direct velocity | Desired direction and speed | How immediate should a reversal be? |
+| Acceleration | Change in speed or direction | How much motion should persist after release? |
+| Facing and steering | Heading changes | Can motion and facing differ? |
+| Destination | Target point or tile | Can the player cancel or replan en route? |
+
+A movement request can be rejected without being lost. For instance, movement into a wall may resolve to motion along its surface. Test sliding along both shallow and steep approach angles. The same input should remain understandable when the contact changes.
+
+For a moving platform, suppose it travels east at 2 m/s and the character runs east relative to it at 3 m/s. Their world speed is 5 m/s while those velocities stay constant. If the jump inherits all platform velocity, the initial horizontal world speed is also 5 m/s. If it inherits none, the initial value is 3 m/s. Those are two example rules, not automatic engine behavior. The same platform can become a moving launch pad under one rule and a simple transport under another.
+
+Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] and [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump trajectories]] to explore the consequences.

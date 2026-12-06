@@ -167,3 +167,36 @@ Build the course with visible markers, adjust one C at a time and measure the ac
 Check the complete baseline after any change. Document the approved metrics and unresolved tests using [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the 3Cs contract]]. The model verifies its calculations and timing rules, not the fun, feel, comfort or accessibility of a real game.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## 6. Change the observer, not the controlled subject
+
+Extend the separate top-down control fixture from section 3. This is an idealized model of a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]]. The player controls A, while a separate observer B supplies the view. A faces positive X and its heading stays fixed for this exercise. B can rotate independently. Use the same yaw convention from section 3.
+
+The player holds forward for one tick. Assume the controller accepts a requested direction immediately and travels 0.2 m in that direction per tick, without acceleration or collision.
+
+| Observer yaw | Character-relative request | Observer-relative request |
+|---:|---|---|
+| 0 degrees | +X | +X |
+| 90 degrees | +X | +Y |
+| 180 degrees | +X | -X |
+
+Start at (0, 0). Hold forward for three ticks. At the beginning of ticks 1, 2 and 3, the observer yaw is 0, 90 and 180 degrees respectively.
+
+| Mapping | After tick 1 | After tick 2 | After tick 3 |
+|---|---|---|---|
+| Character-relative | (0.2, 0) | (0.4, 0) | (0.6, 0) |
+| Observer-relative | (0.2, 0) | (0.2, 0.2) | (0, 0.2) |
+
+With a policy that retains the initial basis until neutral, the held input also ends at (0.6, 0). Release it, then press forward again while B's yaw is still 180 degrees. The next tick moves A to (0.4, 0).
+
+The view changes identically for all variants, but the path doesn't. The arithmetic doesn't tell us which feels better. Use a greybox and clear markers to test whether people can anticipate the direction of their next movement and tell which subject they're controlling.
+
+## 7. Raise the landing platform in the original course
+
+Return to the side-view jump from section 1. Keep the launch point, speed and vertical trajectory unchanged, but raise the entire landing walkway by 0.6 m. The desired horizontal landing zone stays at x = 6.6 to 8.0.
+
+The original trajectory crosses y = 0.6 at t = 0.2 and t = 0.6. On the descending crossing, x = 3.6 + 4 × 0.6 = 6.0. The character hasn't reached the landing walkway, which begins at x = 6.4. Under this fixture's point and descending-crossing assumptions the jump fails.
+
+To reach the start of the desired zone from the launch marker on the descending crossing, the required horizontal speed is (6.6 - 3.6) / 0.6 = 5 m/s. The baseline maximum is 4 m/s. If you don't want to change the controller, reposition the landing walkway or alter its elevation and recalculate.
+
+This fixture still excludes actual side collision and edge contact. In a real prototype check the complete path and collision shape before treating a landing as legal. Compare with [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]].

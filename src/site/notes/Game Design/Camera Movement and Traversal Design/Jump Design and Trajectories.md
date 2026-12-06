@@ -66,3 +66,18 @@ Use a measured launch and landing envelope for the actual collision shape. Inclu
 See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving mechanics]] for input timing and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for translating a jump into playable geometry. Kyle Pittman's *Math for Game Programmers: Building A Better Jump* (GDC, 2016) is further reading on designer-facing jump parameters and variations.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Design landing windows, not just maximum range
+
+If the goal is a jump over a gap, the useful answer is a range of safe takeoff speeds and positions. A jump that lands beyond the far edge of a narrow platform has also failed.
+
+For an ideal jump beginning at height 0 with upward speed 5 m/s and downward acceleration 10 m/s², the apex comes at 0.5 s and height is 1.25 m. At the original elevation, flight time is 1 s. If the landing surface is 0.8 m higher, solve 5t - 5t² = 0.8. The descending crossing occurs at 0.8 s (the ascending crossing occurs at 0.2 s). At constant 4 m/s horizontal speed, the ideal horizontal range to the descending crossing is 3.2 m instead of 4 m.
+
+| Landing elevation | Descending crossing | Range at 4 m/s |
+|---|---:|---:|
+| Launch height | 1.0 s | 4.0 m |
+| 0.8 m above launch | 0.8 s | 3.2 m |
+
+This assumes no earlier collision or landing on other geometry. You can't use the same maximum gap number for both elevations.
+
+Vary jump release time to test short hops separately from full jumps. Kyle Pittman's *Math for Game Programmers: Building A Better Jump* (GDC 2016) discusses designer-defined trajectories and changing ascent or descent behavior. Treat the model as a starting point, then measure actual collision and movement. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|Switchback Yard]].

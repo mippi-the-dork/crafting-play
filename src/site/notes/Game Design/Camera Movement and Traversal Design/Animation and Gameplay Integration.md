@@ -61,3 +61,20 @@ Prototype gameplay landmarks with temporary shapes before asking animation to au
 Further study: Jonathan Cooper, *Game Anim: Video Game Animation Explained* (second edition). Travis McIntosh, *Animation and Player Control in Uncharted: Drake's Fortune and Uncharted II: Among Thieves* (GDC). Paul McComas and Jason Sanmiya, *Animation Warping for Responsiveness in FIFA Soccer* (GDC 2010).
 
 See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion States and Transitions]], [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] and [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]].
+
+## Diagnose feet that slide and actions that drift
+
+Foot sliding happens when the rendered foot appears planted but the body moves across the ground. You may fix it with animation adjustments, better motion matching or a change to speed, but don't start by altering the gameplay speed just to suit a single clip.
+
+Suppose a locomotion animation visually covers 1.8 m per second at its authored playback rate while the gameplay controller travels 3 m per second. Matching the distance alone would imply a playback multiplier of 3 / 1.8, or about 1.67. That may make the gait look unnatural. The arithmetic identifies a mismatch, not the correct animation solution.
+
+| Capture | What it can reveal |
+|---|---|
+| Render pose and root transform | Visible contact and authored displacement |
+| Gameplay collision and velocity | Actual body path |
+| Animation phase and playback rate | Mismatch in gait timing |
+| Contact and cancel events | Whether gameplay timing agrees with the pose |
+
+If an action uses a planted foot as a cue that movement has ended, make sure the controller doesn't continue drifting after that visual landmark unless the effect is intentional. Check curves on slopes, near walls and under speed modifiers. A gameplay hit should resolve from the defined collision and contact rules, not merely because a rendered limb appears to touch something.
+
+Use [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character design]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|tuning]] to separate the movement problem from its presentation.

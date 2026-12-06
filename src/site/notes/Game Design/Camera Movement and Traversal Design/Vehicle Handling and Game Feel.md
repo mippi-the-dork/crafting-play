@@ -66,3 +66,15 @@ For an arcade game, test a beginner assist and an expert setting with the same c
 Read Matthew Harris's GDC session *Vehicle Feel Masterclass: Balancing Arcade Accessibility with Simulation Depth* for further study. It covers handling experience beyond physics, including camera and assistance.
 
 Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] for speed transitions, [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|Camera Assistance and Player Control]] for camera authority, [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for steering response, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|Movement Tuning and Playtesting]] for test design and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]] for comfort settings.
+
+## Look ahead in the direction of the decision
+
+A chase camera that tracks vehicle heading may look toward a wall while the car slides sideways down the road. A camera that tracks velocity alone may rotate wildly near zero speed. Blend or switch between meaningful directions deliberately, keeping a stable fallback at low speed.
+
+Test a constant braking estimate before setting your view. At 12 m/s with an ideal constant braking magnitude of 6 m/s², stopping takes 2 s and covers 12 m. If the driver continues at 12 m/s for another 0.3 s before braking begins, total distance is 15.6 m. These are fictional game-controller values, not real driving advice.
+
+The camera needs to present the turn or obstacle in time for the intended decision, whether braking, drifting or taking another line. A camera showing only the next 10 m of road won't support the stop described in this paper model if the obstacle first becomes detectable at that distance.
+
+Compare the same route with a heading-follow view and a velocity-follow view. Log heading, velocity direction, steering request and camera orientation. In a pursuit sequence using [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|another vehicle's viewpoint]], keep throttle and steering attached to the intended vehicle, and test what happens when the observer falls behind or passes it.
+
+See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]] and [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] for the other parts of the vehicle contract.

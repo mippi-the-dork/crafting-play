@@ -58,3 +58,21 @@ Write the processing order into the rule, not just a numeric buffer duration. [[
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Simulation clocks and timing]] help define what happens when several inputs or expirations share a simulation step.
+
+## Don't confuse forgiveness with repeated execution
+
+Imagine an attack button that can buffer the next attack during recovery. A player presses it once, then holds it until the attack ends. They should get one queued attack if that is the intended rule, not a whole combo unless holding is explicitly supported.
+
+Think of a pending request as a small record with its action, source context, creation time and expiration. Keep the acceptance decision separate from the arrival event. If the action is accepted, consume the request even if the resulting animation later gets interrupted.
+
+| Boundary case | Design decision |
+|---|---|
+| Press arrives exactly at expiration boundary | Define inclusive or exclusive time comparison. |
+| Two valid actions arrive together | Define priority or replacement. |
+| Action denied by lack of resource | Drop it or retain until expiry, with readable feedback. |
+| Controller context changes | Clear or explicitly transfer the request. |
+| Pause or slow motion | Specify simulation time or real time. |
+
+A 100 ms window represents about six 60 Hz intervals or three 30 Hz intervals. That doesn't mean an implementation using a fixed number of rendered frames will behave consistently across both rates. Record time in a defined clock and test on different frame rates and update schedules.
+
+Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state transitions]] to define permissions and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practicum\|the timing fixture]] to check exact boundaries. Forgiveness should hide incidental timing friction, not silently remove the commitment that makes a decision interesting.

@@ -51,3 +51,23 @@ Use temporary geometry with known distances and visible markers. Include a start
 Capture enough repetitions to see variation across players and devices. Watch their hands or record input traces with permission when investigating control problems. Don't interpret a slower completion time by itself as worse game feel. A heavy character may be intentionally slow. Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] to isolate timing effects, and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for a vehicle-specific course.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Measure corrections as well as completion
+
+Two players finish a slalom in the same time. One holds a steady line through the gates. The other repeatedly overshoots, reverses and corrects the camera before each turn. Completion time alone makes these runs look equivalent.
+
+Collect a small set of observations tied to the problem you're testing.
+
+| Measurement | Helps investigate |
+|---|---|
+| Time from accepted request to actual motion | Controller and action timing |
+| Direction changes after intended turn | Overshoot or hard-to-read movement |
+| Time spent adjusting camera rather than moving | Framing and assistance burden |
+| Failed attempts by approach speed and angle | Usable action envelope |
+| Recovery time after interruption | State transition and control handoff |
+
+Don't interpret extra corrections automatically as bad design. A drifting game may ask the player to make them deliberately. Compare the trace with the intended activity and player explanation.
+
+Run a short repeated test with variants A and B, then return to A. Change the order across participants when you can. Practice may make the second variant seem better even when the tuning isn't responsible. Keep geometry and camera settings unchanged when isolating movement. Then retest the chosen combination in the actual level.
+
+See [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|playtesting fundamentals]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the shared specification]] for documenting what changed and what the evidence can support.

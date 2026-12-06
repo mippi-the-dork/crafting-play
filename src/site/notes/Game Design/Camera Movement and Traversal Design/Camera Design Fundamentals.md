@@ -42,3 +42,30 @@ A camera can be player-controlled, authored, automatic or a combination. Decide 
 Build the camera with representative character speed and level geometry. A camera that works on an open plain may be unusable in a hallway. John Nesky's *50 Camera Mistakes* (GDC, 2014) is further reading on camera problems including visibility, spatial judgment and comfort. Itay Keren's *Scroll Back* (2015) explores camera behavior in side-scrolling games.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Perspective and control aren't the same decision
+
+The grammatical shorthand of first, second and third person helps describe who supplies the viewpoint, but it doesn't define the input system or even the camera projection.
+
+| View | Controlled subject | Source of view |
+|---|---|---|
+| [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person]] | A | A's approximate eye or sensor position |
+| [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|Second-person]] | A | Another subject B observing A |
+| [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-person]] | A | External observer camera |
+| Remote possession | B | B's viewpoint |
+    
+A game that switches control into B is no longer demonstrating the split between A's actions and B's viewpoint in that last example. A front-facing shot of A is still an external view. A story written in second person is a different use of the term.
+
+## Budget visibility before tuning camera distance
+
+Say an approaching enemy must remain in view at a perpendicular plane 5 m from the camera. At a horizontal FOV of 60 degrees the ideal visible width on that plane is about 5.77 m. At 90 degrees it's 10 m. That's a useful comparison, but widening the view also makes the enemy smaller on screen for a fixed camera distance.
+
+| Horizontal FOV | Ideal width at 5 m |
+|---:|---:|
+| 60 degrees | 5.77 m |
+| 75 degrees | 7.67 m |
+| 90 degrees | 10.00 m |
+
+A wider image may preserve awareness but lose the detail needed to read an attack. Test both the presence of the enemy and whether its wind-up is recognizable at the target display size. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]].
+
+Capture the intended camera transform, solved transform and any visibility fallback separately in your debug build. If players lose the enemy, you'll know whether the original composition was wrong or collision displaced a good camera.

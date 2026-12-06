@@ -63,3 +63,19 @@ This illustrates a decay, not recommended camera distances. If the player resume
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] covers the difference between timed transitions and target-following behavior.
+
+## Make assistance yield and recover
+
+Think of assistance as a request with an owner and a reason. A follow camera wants to align with travel. Lock-on wants to track a threat. The player wants to inspect a ledge. Collision demands a legal position. These requests don't all deserve the same priority on every axis.
+
+| Request | Example policy in exploration |
+|---|---|
+| Hard collision constraint | Always respected. |
+| Manual look | Owns intended yaw while active. |
+| Recent manual look | Holds assistance off for a short grace window. |
+| Travel alignment | Runs only when moving and after the grace window. |
+| Optional authored reveal | Yields to look input unless the player accepted a sequence. |
+
+Suppose you try a grace window of 0.6 s and a recenter speed of 90 degrees/s. Returning from a 45-degree yaw error takes a further 0.5 s at constant rate, so the earliest alignment under those assumptions is 1.1 s after manual input stops. Test whether that conflicts with the next decision. These are not universal settings.
+
+Log the winner of the authority decision, desired angle and actual angle. A camera that seems to ignore input might actually be following an authored volume with the wrong priority. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] to settle when priorities change. When an observer supplies a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], explicitly decide whether the player can steer the observer's gaze at all.

@@ -36,3 +36,22 @@ Build fixtures just below, at and above each supported obstacle height. Try angl
 Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] to make the rules testable.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Choose a candidate before committing
+
+A player runs toward two nearby ledges at different heights. Both overlap the traversal detection volume. Which one wins? If the selection changes every update, the animation may start toward one ledge but the game may resolve the other.
+
+Separate discovery, eligibility and selection. Discovery finds possible candidates. Eligibility checks whether the character can perform the action. Selection ranks legal candidates using rules such as intended direction, distance, height and facing. Once accepted, the action should retain its target until a defined invalidation or retargeting event.
+
+```mermaid
+flowchart TD
+    A["Find candidate ledges"] --> B["Check reach and approach"]
+    B --> C["Check path and exit"]
+    C --> D["Select legal target"]
+    D --> E["Commit traversal"]
+    E --> F["Recheck or recover"]
+```
+
+Test the destination as well as the path. A mantle can be legal to reach but impossible to finish because an overhang prevents standing or an actor occupies the landing. Decide whether a crouched finish is supported, or require standing clearance before accepting the input.
+
+With a moving ledge, determine whether the target position remains fixed in world space or follows the obstacle. Check animation contact, body clearance and camera framing throughout the motion. Don't promise every height just because the animation can stretch to reach it. Use [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|metrics]] to define the validated envelope.

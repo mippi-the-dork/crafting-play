@@ -60,3 +60,19 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|World density]] and [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|streaming boundaries]] depend on actual movement speed and route conditions.
 
 [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|Units and ratios]], [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|geometric bounds]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] help turn spatial targets into reproducible checks.
+
+## Distinguish minimum fit from comfortable use
+
+A collision capsule with a diameter of 0.8 m may fit through a straight 1 m opening in ideal alignment. It has only 0.1 m of lateral clearance on either side when centered. An opening of 1.4 m leaves 0.3 m per side. These are geometric estimates for a straight, rectangular opening, not actual controller tolerances.
+
+| Opening width | Clearance on each side at center |
+|---:|---:|
+| 0.8 m | 0 m |
+| 1.0 m | 0.1 m |
+| 1.4 m | 0.3 m |
+
+A door you walk through slowly can have a different usable margin from a door you sprint through while escaping enemies. Build both fixtures. Include trim, door animation, corner approaches, camera obstruction and any larger playable characters.
+
+For each metric, record a theoretical limit, a measured working range and the dimensions approved for routine content. Mark intentionally demanding spaces separately. Don't commit to a single universal doorway width for every activity.
+
+When art replaces greybox geometry, recheck actual collision and visibility with the same fixture. Decorative meshes can reduce a previously safe camera space without touching character collision. A metrics change needs an owner and a list of affected levels, as described in [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the production contract]].

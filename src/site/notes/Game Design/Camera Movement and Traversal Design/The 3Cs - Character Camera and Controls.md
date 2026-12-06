@@ -107,6 +107,34 @@ If the character changes direction immediately but the camera takes a long time 
 
 Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] as the diagnostic starting point. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects the character's authored performance to legal motion and action timing. [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] applies the same 3Cs reasoning to vehicles, where travel direction and facing often diverge. Keep a shared test scene across disciplines rather than relying on separate approval clips.
 
+## Follow the player's intent through the whole stack
+
+A player tries to duck behind a crate. The controller registers the button, the rules accept the crouch and the capsule shrinks. The camera moves down a fraction of a second later. If the animation continues to show the character standing, that player may believe the input failed and press it again. Checking only the movement component misses the problem.
+
+Draw a timeline with the actual input event at one end and the first usable feedback at the other. At 60 Hz, a simulation update is about 16.7 ms. A delay of four such updates is about 66.7 ms, before any display or device latency not included in that measurement. Don't confuse the duration of the entire animation with the time before the player can see the action begin.
+
+| What to capture | Why |
+|---|---|
+| Raw input and interpreted action | Distinguish lost input from a rejected action. |
+| State, velocity and collision | Find when the world actually changes. |
+| Camera target and solved pose | Check that visual motion follows the correct subject. |
+| Rendered motion, sound and other cues | Find when the action becomes recognizable. |
+| Next legal action | Check the player's ability to correct an error. |
+
+This is a diagnostic capture, not a universal response-time target. An intentional wind-up can be a great mechanic when the player knows their action was accepted and understands the commitment. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation and gameplay integration]] and [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]].
+
+## A different camera doesn't necessarily mean a different character
+
+First-person, third-person and [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person perspectives]] can all show the same controllable character with the same movement rules. But they don't give the player the same information. A successful character-relative turn in a first-person view might look like a reversal when the perspective switches to another character standing opposite them.
+
+For any view change, identify the body that receives input, the body that supplies the view, and the reference frame in which a directional input is interpreted. They can be three separate things. Don't silently tie input interpretation to the active rendering camera if the game supports a cut, remote view or independent observer.
+
+## Approve the interaction, not three components
+
+Use a short sequence of actual play as an approval gate. For an exploration controller, have the player sprint toward a doorway, turn sharply, stop near an edge, interact with a target and recover after an interrupted action. Run the same sequence with camera assistance off, where supported, and with the primary alternative input method.
+
+Record failures by activity rather than assigning them to a department on first sight. If the turn fails, compare the request vector, actual movement and camera orientation. The responsible owner becomes apparent once the failure is isolated. Keep the reproducible case with the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|specification]].
+
 ## Further reading
 
 - Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.

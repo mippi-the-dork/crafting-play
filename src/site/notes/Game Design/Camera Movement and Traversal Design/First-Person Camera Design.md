@@ -36,3 +36,24 @@ Test look sensitivity across devices and aim states. Aiming may use a separate s
 See [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion comfort]] for settings, [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera collision]] for near-wall behavior, and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] for look input and reference frames.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Make the body legible without seeing all of it
+
+A player can see a doorway directly ahead but not the width of their collision shape or the edge underneath their feet. This affects ledges, crouching, stepping over obstacles and interacting at close range. The viewmodel (the hands, weapon or other body parts drawn for the player's view) isn't proof of what the collision or attack system can reach.
+
+Use a simple test lane with an opening barely wider than the collision shape, a waist-high barrier, a slope and a low ceiling. Make sure the player can tell whether the action failed because the body didn't fit or because the camera indicated the wrong target.
+
+| Test | Problem to check |
+|---|---|
+| Aim while pressed against a wall | Eye or crosshair sees a target while the weapon's path is obstructed. |
+| Crouch under a beam, release | Camera rises before standing clearance is actually available. |
+| Walk to a ledge looking forward | Foot position and distance to the edge are unreadable. |
+| Turn while using a wide weapon | Viewmodel and authoritative contact disagree. |
+
+If aiming uses a ray through the center of the view followed by a shot from the muzzle, make both checks explicit. The first identifies intended aim, the second determines whether the shot has a clear path. Decide how a blocked muzzle is communicated before the player wastes a shot.
+
+## Separate look sampling from movement
+
+Mouse displacement and stick deflection are different signals. A mouse reports movement over an interval, while a held stick commonly requests angular velocity. Don't multiply a mouse delta that's already accumulated for the frame by the frame duration again. A stick commanding 120 degrees per second at full deflection takes 0.75 s for a 90-degree turn, ignoring acceleration and limits.
+
+Check sensitivity across target refresh rates, FOV settings and supported aim modes. Keep the pitch limits and camera offsets clear in the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|contract]]. If considering an alternative view through another character, see [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person camera design]] rather than treating it as a first-person offset.

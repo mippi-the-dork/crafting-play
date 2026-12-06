@@ -49,3 +49,21 @@ Remember that camera-to-target visibility doesn't establish an attack line or an
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry and bounds]] explains the shapes behind spatial checks. [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Debug visualization]] helps show what the actual camera collision query resolved.
+
+## Give collision and recovery different rules
+
+Consider a camera that wants to sit 3 m behind the character. A wall permits a distance of only 1 m after the collision probe and clearance have been resolved. Retract it to a safe pose. If the next update permits 3 m again, a gradual extension is often less disruptive than a full pop outward.
+
+For a hypothetical return speed of 4 m/s with an unobstructed path, recovering the 2 m takes 0.5 s. That's a fixed-speed return model, not a spring. Each intermediate pose still needs clearance checks. A moving door can close again during recovery.
+
+| Condition | Expected priority |
+|---|---|
+| Desired pose intersects wall | Resolve legal position immediately. |
+| Obstruction remains | Maintain a legal pose, seek useful framing. |
+| Clearance returns briefly | Avoid repeated outward pops. |
+| Clear path is sustained | Recover toward the desired composition. |
+| No useful legal pose | Apply a defined close view or other fallback. |
+
+Use hysteresis when a boundary flickers. That means the rule for leaving a state differs from the rule for entering it. For example, safety retraction happens immediately but optional outward recovery waits for stable clearance. Don't delay an inward correction to achieve a smooth transition.
+
+Test the camera against thin posts, foliage, low ceilings and other characters. A collision sweep around the camera origin doesn't guarantee that the near clipping plane avoids every visible surface. Keep collision legality, target visibility and unintended information exposure as separate tests. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|composition]].

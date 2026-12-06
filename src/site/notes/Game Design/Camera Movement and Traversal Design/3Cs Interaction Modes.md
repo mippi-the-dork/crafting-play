@@ -53,3 +53,21 @@ If two systems request the same property, decide how they combine. A camera's ph
 This is where the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] is useful: create reusable patterns for state handoffs instead of solving each authored scene with a special rule. Document intentional exceptions. Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|locomotion states]], [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control reference frames]], [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera authority]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the 3Cs production contract]] to specify each part of the relationship.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
+
+## Make entry and exit a matched pair
+
+Treat a mode transition as a series of decisions that need to succeed together. Before handing control back, the character has to be in a valid state, the camera needs a valid pose and the controls need a context that matches both. A mode should not wait forever for an animation event that may never arrive.
+
+Consider a remote observer sequence in which the player continues controlling their original character while seeing through a guard. This is a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], not a possession mechanic.
+
+| Event | Character | Camera | Controls |
+|---|---|---|---|
+| Enter observer view | Keep current legal movement | Switch to guard viewpoint | Retain character-relative steering |
+| Guard turns | Keep resolving original motion | Follow guard orientation | Keep the same steering basis |
+| Guard loses sight | Continue or restrict per mechanic | Defined loss cue | Preserve permitted actions |
+| Guard becomes unavailable | Keep original subject legal | Restore valid normal rig | Clear observer-specific requests |
+| Forced interruption | Resolve new movement authority | Restore allowed view | Restore matching context |
+
+If the game allows held directional input to transfer but requires fresh button presses, say so instead of clearing everything by default. Test a held direction during entry and exit and a button pressed on the exact transition update.
+
+For any mode that can end unexpectedly, build one debug shortcut that forces the exit. Use it to test interruption before every authored waypoint, including when the original avatar is near geometry. The [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|movement recovery]] and camera restoration must agree on the first playable update.

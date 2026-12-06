@@ -71,3 +71,19 @@ Doubling speed quadruples stopping distance under these assumptions. A change th
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|Kinematics]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|time steps]] establish reference equations for testing acceleration, braking and their numerical implementation.
+
+## A reversal isn't always a stop
+
+Take a controller moving right at 4 m/s. The player requests full left movement. If braking uses 10 m/s² until zero and acceleration uses 20 m/s² afterward, the ideal straight-line reversal takes 0.4 s to stop and another 0.2 s to reach 4 m/s left. During braking it moves another 0.8 m right. During the new acceleration it moves 0.4 m left.
+
+| Event | Time from reversal | Displacement from start |
+|---|---:|---:|
+| Request opposite direction | 0.0 s | 0 m |
+| Velocity reaches zero | 0.4 s | +0.8 m |
+| Full opposite speed | 0.6 s | +0.4 m |
+
+The character is still to the right of where the reversal began at the end of this test. A player watching only the facing animation might think they've turned immediately while the body continues drifting toward the gap.
+
+Try stopping without changing facing, then turning without stopping fully. On a two-dimensional movement plane, changing the velocity direction and reducing its magnitude are distinct operations. A controller can retain forward motion while applying sideways acceleration, which produces a curved path.
+
+Keep a separate test for analog releases, digital reversals and movement on slopes. Work with [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation]] on readable anticipation and foot contact, and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|playtesting]] on whether the overshoot supports the intended challenge.
