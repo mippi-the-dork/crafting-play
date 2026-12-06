@@ -180,3 +180,36 @@ You can build a second version with the same rules and a more readable presentat
 Once the baseline works, add a third distance band, a second enemy or a variable attack commitment. Each extension changes the state model. Document its legal actions and resolution order before adding new content.
 
 A real-time prototype could use the same basic trade-offs, but you'd need to define actual action timing, collision, input, feedback and interruption. See [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]], [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|spatial combat]] and [[Game Design/Combat Design/Combat Documentation and Production\|combat documentation]].
+
+## Variant: reward movement with stamina
+
+Return to the original six-beat model. Change exactly one rule. Move still switches between Near and Far, but now also restores one stamina, capped at three. Recover still restores two. All other actions, costs, threat scheduling and resolution order stay unchanged.
+
+Try this route before looking at the totals.
+
+| Beat | Action | Band | Player integrity | Target integrity | Stamina | Bolts |
+|---:|---|---|---:|---:|---:|---:|
+| 1 | B | Far | 5 | 6 | 3 | 1 |
+| 2 | M | Near | 5 | 6 | 3 | 1 |
+| 3 | H | Near | 5 | 3 | 1 | 1 |
+| 4 | M | Far | 5 | 3 | 2 | 1 |
+| 5 | M | Near | 5 | 3 | 3 | 1 |
+| 6 | H | Near | 5 | 0 | 1 | 1 |
+
+This wins with full integrity. The same sequence under the base rule fails to execute its final Heavy because Move never restores stamina. The player reaches beat six with only one stamina, and Heavy requires two.
+
+Enumerate again using the same procedure as the base model.
+
+| Result | Base | Movement recovery |
+|---|---:|---:|
+| Win histories | 113 | 139 |
+| Defeat histories | 97 | 97 |
+| Timeout histories | 4,055 | 4,348 |
+| Distinct winning terminal states | 20 | 22 |
+| Win histories with full player integrity | 1 | 2 |
+
+These are exact counts of valid action histories under the stated rules, not probabilities for human players. The added recovery makes some previously illegal action sequences legal, so the total number of terminal histories changes too.
+
+Does movement become more interesting or simply more rewarding? The alternative may encourage relocation, which is the intended design question. It may also reduce the role of Recover. Ask a participant to explain when they chose each action, and compare a version where the new recovery is clearly communicated.
+
+For a follow-up, change the recovery back to zero and instead experiment with a different starting stamina. Don't combine two changes until you've examined their separate effects. See [[Game Design/Combat Design/Combat Loops and Decision Making\|combat decision loops]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|balance]] for evaluating the result.

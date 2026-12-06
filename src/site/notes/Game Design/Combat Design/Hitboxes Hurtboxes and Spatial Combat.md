@@ -73,3 +73,24 @@ Capture the collision shape and the rendered pose during startup, contact, recov
 
 Make the intended reach independent of incidental cosmetic animation where appropriate, but keep the visual contact understandable. Test crouched, airborne and interrupted targets, as well as the edge of the collision volumes. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]].
 
+## Track candidate contact separately from accepted contact
+
+An attack's trace may touch the same large enemy during five simulation updates, or overlap two hurt regions on the same actor. If the intended rule is one hit per target per action, neither case should multiply damage.
+
+Record the action instance, the candidate region or actor, the eligibility result and the reason an effect was accepted or rejected. The whole attack can have one contact budget, or an individual budget for each target. Those produce different outcomes in crowds.
+
+| Fixture | Expected under one hit per target |
+|---|---|
+| One target overlaps for five ticks | One accepted hit |
+| Two regions on one target overlap together | One accepted hit |
+| Two different eligible targets overlap | One accepted hit on each |
+| New action begins on same target | Can hit again |
+| Target blocked by geometry | No accepted hit if obstruction rules deny it |
+
+Whether a blocked hit consumes the contact budget is a separate decision. State it explicitly so an overlapping attack doesn't try again on every update until the guard happens to drop.
+
+## Test the gap between samples
+
+In a simple one-dimensional fixture, a narrow attack region moves from x = 0 to x = 1 between two updates. A target occupies x = 0.45 to 0.55. Point samples at the endpoints both miss, but a sweep covering the interval detects a candidate. The actual game may use different shapes, rotation, moving targets and multiple substeps.
+
+Use this test to examine detection behavior with engineering rather than simply inflating reach. See [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|geometry]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]]. In multiplayer, authoritative contact rules and any rewind policy need separate verification by the networking owner.

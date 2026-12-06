@@ -47,6 +47,27 @@ The [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] exerc
 
 Watch one encounter in a game you know. Record each decision opportunity rather than every input. Which information made the choice possible? Which actions had consequences for the next decision? Then reproduce the structure using your own rules, not the game's assets or layout.
 
+## Look for the decision that changes the next decision
+
+Imagine a fictional action game with two attacks. One uses a single charge and briefly stuns the target. The other needs no charge but leaves the player unable to move for a longer period. The player can spend a charge now to create a larger opening, or save it for the next threat.
+
+If the charge replenishes instantly, the choice may disappear. If the game never has a later threat worth saving it for, the decision may also disappear. Interesting choices often depend on how an action changes the state of the next exchange.
+
+```mermaid
+flowchart TD
+    A["Read current threat"] --> B["Choose action"]
+    B --> C["Commit and resolve"]
+    C --> D["State changes"]
+    D --> E["New options and costs"]
+    E --> A
+```
+
+A choice can be meaningful without a large number of available buttons. Five attacks that all solve the same problem might create less decision variety than two actions with different costs and timing.
+
+Watch for a positive feedback loop in which successful aggression makes the next attack easier, perhaps through stagger, resource recovery or initiative. That may be exactly what an expressive action game needs. It becomes a problem when the opponent cannot recover and the player stops needing to read the situation. Conversely, repeated defensive losses can create a spiral where the player has no viable way to regain control.
+
+Prototype a recovery opportunity that changes the next decision without simply resetting the encounter. Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|feedback loops]] and [[Game Design/Combat Design/Defense and Counterplay\|counterplay]] to examine the consequences.
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).

@@ -75,6 +75,24 @@ The values are not prescriptions. An animation pause might make the pose imply t
 
 Masahiro Sakurai's *Eight Hit Stop Techniques* is a useful further-study example of deliberately authored hit stop. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for the rule and clock boundaries.
 
+## Audit feedback without changing the underlying action
+
+A combat action feels weak. Before adding a bigger explosion, try capturing the same accepted hit with three feedback configurations. Keep damage, collision, recovery and reaction rules unchanged.
+
+| Variant | Presentation |
+|---|---|
+| A | Baseline |
+| B | Stronger contact sound and clearer impact pose |
+| C | Same contact cues as B, plus a short optional visual pause |
+
+Compare whether the player can identify the hit, estimate its strength and tell when they have control again. If the visual pause also changes gameplay time, it is no longer a presentation-only variant. Record that separately.
+
+At 60 fixed simulation updates per second, a pause lasting three updates represents 50 ms. If the entire simulation pauses while real time continues, a real-time input buffer may expire during the pause even though the character never progressed through recovery. If it uses simulation time instead, that buffer could remain available. Decide which result you want and test it. Don't let hit stop quietly change an attack's commitment.
+
+Make a short capture with contact, state changes and first visual or audio confirmation marked. The work of a designer is to specify what the impact communicates and how it affects play. Let the animation and audio owners work out the performance and mix with you.
+
+See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel fundamentals]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation timing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]]. Microsoft's Xbox Accessibility Guidelines 117 is a useful reference when reviewing optional shake or other motion effects.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).

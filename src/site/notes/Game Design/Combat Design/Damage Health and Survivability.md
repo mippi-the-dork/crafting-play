@@ -45,6 +45,26 @@ Define whether shields spill excess damage into health, when regeneration starts
 
 Design two hypothetical enemies with the same nominal health and different defensive behavior. Predict time to defeat with two attack patterns. Test accepted hits, interruptions and damage thresholds. Then observe whether the player is choosing different strategies or just repeating the same action for longer.
 
+## Specify the order of modifiers
+
+A game can apply armor as a flat reduction, percentage reduction or separate durability pool. Mixing the terms without writing the arithmetic creates inconsistent outcomes.
+
+Suppose a fictional pulse deals 30 raw damage, flat armor subtracts 5, and resistance cuts the remaining result by 20%. Flat then percentage gives (30 - 5) × 0.8 = 20. Percentage then flat gives 30 × 0.8 - 5 = 19.
+
+If a shield has 10 remaining points and damage overflows to health, the first result removes 10 shield and 10 health. The second removes 10 shield and 9 health. If shields instead absorb the whole incoming hit while they have any points remaining, neither case damages health.
+
+| Test fixture | Result to define |
+|---|---|
+| Flat reduction exceeds damage | Clamp at zero or allow another explicit result. |
+| Fractional outcome | Decide precision and rounding point. |
+| Shield breaks | Apply overflow or discard it. |
+| Damage and healing together | Resolve ordering or a documented simultaneous policy. |
+| Damage reaches zero health | Define defeat, downed state or revival permissions. |
+
+Don't show rounded health values as the definitive internal amount if the game stores fractions. The player needs a readable sense of whether their next action will work. A tooltip that says 20 damage when the target loses 19 can confuse the player even if the underlying formula is correct.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]] for random modifiers and [[Game Design/Combat Design/Combat Documentation and Production\|documentation]] for the accepted order, rounding and protection rules.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

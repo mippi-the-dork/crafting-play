@@ -67,6 +67,26 @@ Two fictional weapons deal 12 damage every 0.4 seconds and 24 damage every 0.8 s
 
 The quick weapon ends this specific encounter sooner because of damage granularity. The heavy weapon may remain useful if the design allows it to deal more damage before an opponent retaliates or break a defense. Test actual opening times, recovery and misses instead of choosing a winner from the rate alone. See [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]].
 
+## A breakpoint can change a whole encounter
+
+Imagine a fictional target with 48 integrity, no protection and an opening long enough for any number of accepted hits. A pulse deals 11, 12 or 13 damage. Assume damage is constant.
+
+| Damage | Accepted hits to defeat | Excess final damage |
+|---:|---:|---:|
+| 11 | 5 | 7 |
+| 12 | 4 | 0 |
+| 13 | 4 | 4 |
+
+Moving from 11 to 12 saves an entire action. Moving from 12 to 13 changes damage per contact but not the hit count. In a real encounter, the saved action could also save a resource charge or prevent another enemy attack.
+
+Don't tune to this single target. Repeat against a sample of actual enemy health values and common protection states. If the main target population sits around the same breakpoint, a small numerical adjustment could produce a much larger change in encounter duration than expected.
+
+## Distinguish tool strength from the situation
+
+A player uses one ability in 80% of fights. That might mean it is too effective, or simply that the campaign uses the enemy role it was designed to counter in 80% of fights. Look at usage by enemy role, available alternatives, loadout and difficulty. Compare controlled situations before assuming that a high usage rate is a balance issue.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to calculate the breakpoints and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] to examine the choices. Ian Schreiber and Brenda Romero's *Game Balance* is a useful study reference for comparing costs and values under specified conditions.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, *Game Balance* (2021).

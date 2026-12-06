@@ -46,6 +46,27 @@ Don't assume the enemy has every fact the game has. Define perception, memory an
 
 Write a one-page archetype specification with a role, two attacks, a standard approach behavior and recovery conditions. Test it in open space, near an obstacle and with an unreachable target. Then put it beside a second enemy and investigate what new situation those two roles create.
 
+## Define the threat's job, then the behavior
+
+Instead of starting with a list of animations, write the decision this enemy is supposed to produce. A pursuer may encourage relocation. A protector may change target priority. A stationary emitter may change which routes remain usable.
+
+For each role, give the enemy a simple recipe that describes how it finds opportunities, commits and recovers.
+
+| Field | Example: fictional emitter |
+|---|---|
+| Knows | Last observed player band, not hidden player input. |
+| Wants | Deny one marked band for a short interval. |
+| Chooses | Starts warning only when a valid band exists. |
+| Commits | Locks the marked band after the warning. |
+| Resolves | Applies pulse to eligible subjects in that band. |
+| Recovers | Waits or changes position before the next request. |
+
+Now test a player who changes bands before and after the lock. If the emitter always updates its target until contact, the warning isn't offering the same decision as a committed threat. It may still be a valid tracking attack if the game teaches that behavior.
+
+Keep the character's knowledge distinct from what the engine can inspect. If the role relies on detection, use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI knowledge]] to decide what information can influence its next action.
+
+Use [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|combat AI]] for choosing movement goals. The designer can specify what the behavior accomplishes without prescribing the internal decision architecture.
+
 ## Further reading
 
 - Travis McIntosh, *The Last of Us: Human Enemy AI*, GDC (2014).

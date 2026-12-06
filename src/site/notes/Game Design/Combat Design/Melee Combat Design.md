@@ -46,6 +46,20 @@ A faster attack isn't always more responsive. A clear, immediate start and predi
 
 Prototype three close-range actions against an enemy with two attack patterns. Give one action a shorter commitment and another greater reward at a cost. Test whether different openings encourage different choices. Add a second enemy only after the one-on-one interaction is readable.
 
+## Make spacing matter if spacing is part of the promise
+
+An attack has a useful range, and an enemy has a threat range. The space between those limits determines when the player can act safely, when they need to approach and when the target can respond. If attack assistance closes every gap automatically, those ranges may stop mattering.
+
+Use a simple one-dimensional fictional fixture. An attack starts at x = 0, reaches 1.5 m forward, and may advance the character at most 0.5 m before contact. For a stationary point target at x = 1.9, the distance after full assistance is 1.4 m, within range. At x = 2.1, it is 1.6 m, outside range. This ignores actual hurt volume, motion during the attack and obstacles.
+
+Test at 1.4, 1.5, 1.9, 2.0 and 2.1 m. Then place a wall or a drop in the approach path. A legal target doesn't guarantee that a legal path exists.
+
+## Give sequences a reason to branch
+
+A basic three-action string can be a good starting point. Try a shorter follow-up that permits earlier defense and a longer one that spends a resource for greater effect. Make the difference observable in a real opening.
+
+Don't ask animation to author dozens of variations before you know why a player would choose them. Start with temporary poses and contact landmarks. Use [[Game Design/Combat Design/Attack Timing and Commitment\|timing]], [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character capabilities]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] to test tracking, movement assistance and the information that remains visible during the sequence.
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

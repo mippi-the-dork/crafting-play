@@ -42,3 +42,24 @@ The difference between a parameter and a new behavior matters to production. Cha
 ## Exercise
 
 Design four fictional tools with a clear role each. Create three situations with different pressures. Predict which tool is useful in each and why. Then test whether any tool is preferable across every situation. Change the relevant relationship, not every number at once.
+
+## Compare roles in a situation matrix
+
+Start with what each tool should be particularly useful for. Give it a drawback that actually matters in the game. A long recovery is irrelevant if all enemies wait until the player is ready again.
+
+Imagine a repair drone arena with a short pulse, a slow arc and a shield burst. Rate their intended fit against four fictional situations before committing to values.
+
+| Situation | Short pulse | Slow arc | Shield burst |
+|---|---|---|---|
+| Brief opening | Strong | Poor | No damage |
+| Clustered targets | Limited | Strong | Protects |
+| Long safe opening | Reliable | Strong | Little value |
+| Incoming pressure | Interrupts eligible threat | Risky commitment | Strong |
+
+These ratings are hypotheses. Build the situations, measure accepted contacts and ask players why they chose the tool. If a slow arc clears every threat before its recovery matters, its declared drawback isn't actually a drawback.
+
+## Define charges, cooldown and cancellation together
+
+An ability with two charges and a four-second recharge can behave very differently depending on how recharge works. Use both charges at t = 0 and t = 1. In a sequential recharge model beginning with the first expenditure, charges return at t = 4 and t = 8. If each charge has its own four-second timer, they return at t = 4 and t = 5. Both assume no other restrictions or changes.
+
+Decide whether cancelling an ability refunds its charge, whether changing equipment preserves cooldown, and whether a disabled target can consume a charge. Test the user-facing indication against the authoritative ready state. Use [[Game Design/Combat Design/Combat Documentation and Production\|ability data contracts]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|balancing]].

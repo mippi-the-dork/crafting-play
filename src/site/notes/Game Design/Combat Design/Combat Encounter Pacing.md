@@ -41,6 +41,24 @@ Map an encounter across six beats. Mark threats, safe actions, resources and sig
 
 See [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|spatial pacing]], [[Game Design/Narrative and Quest Design/Narrative Pacing\|narrative pacing]] and [[Game Design/Combat Design/Enemy Group Composition\|composition]] for other ways the sequence can change.
 
+## Treat intensity as an observation, not a number of enemies
+
+Two players enter the same fight. One quickly clears the first threat, leaving a long wait for the next wave. The other is still defending when the second wave begins. A fixed schedule makes those experiences very different.
+
+Imagine an encounter with reinforcement at 10 s, or when the first group is defeated, depending on the variant. Compare the two versions for first-group clears at 6, 10 and 14 s.
+
+| Clear time | Fixed timer at 10 s | State-triggered immediately on clear |
+|---:|---|---|
+| 6 s | 4 s wait | No wait |
+| 10 s | Same time | Same time |
+| 14 s | 4 s overlap | No overlap |
+
+Neither is universally better. The overlap might be part of the pressure, or it could create threats that remove every response. The wait might offer recovery, or make the player feel that the game has stopped.
+
+A hybrid could allow a short recovery after the clear but enforce a minimum interval between waves. Specify the trigger, fallback and any cap on concurrent threats. If the objective is survival, a timer may be the intended challenge.
+
+Sketch intensity as expected moments of pressure, opportunity and recovery, then mark actual encounter events underneath it. Avoid interpreting your sketch as measured player emotion. Use [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|director rules]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter design]] to adjust scheduling and spatial conditions.
+
 ## Further reading
 
 - Tom Cole and Paul Cairns, *Emotional and Functional Challenge in Core and Avant-garde Games* (2015).

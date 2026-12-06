@@ -67,3 +67,18 @@ If an attack resolves contact 200 ms after acceptance and the animation is retim
 
 Don't assume a marker owns gameplay just because it is easy to author. Make the rule explicit, including interruptions, repeats and changed playback rates. Test with the actual collision and animation pose. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for the motion contract and [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for hit stop and feedback clocks.
 
+## Design commitment around the question being asked
+
+Startup, contact and recovery don't have to share the same movement or targeting permissions. A heavy attack could accept directional corrections during startup, lock its direction when active and allow a defensive cancel late in recovery. A fast attack could have no tracking at all.
+
+Suppose two fictional attacks both start at time zero. Quick contacts at 150 ms and is ready again at 400 ms. Heavy contacts at 350 ms and is ready at 850 ms. An enemy becomes dangerous at 500 ms. If defense needs 100 ms to become active, Quick can just fit under an example rule that accepts defense at readiness and resolves protection before a simultaneous hit. Heavy cannot return to defense unless it has an appropriate cancel. If the hit resolves before defense on that update, even Quick may be too late.
+
+| Question | Quick | Heavy |
+|---|---:|---:|
+| Contact | 150 ms | 350 ms |
+| Ready again | 400 ms | 850 ms |
+| Earliest defense protection | 500 ms | 950 ms |
+
+This is a deliberately small timing fixture. It isn't a recommended reaction window. Write the tie-breaking rule and test one simulation step before and after the boundary. Include the case where the target moves outside reach during startup and the attack misses.
+
+A hit-confirm cancel is permission conditioned on a successful hit. A whiff cancel is permission even if the attack misses. The difference can make spacing matter, because a miss leaves the player committed. Check block, immunity and trade outcomes rather than treating every collision as a confirm. See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|contact resolution]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|input buffering]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]].

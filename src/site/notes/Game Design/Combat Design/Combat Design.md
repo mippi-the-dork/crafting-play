@@ -44,6 +44,22 @@ Combat isn't mandatory for games. These chapters deal with fictional game mechan
 
 Use [[Game Design/Combat Design/Combat Game Feel\|Combat Game Feel]] for impact vocabulary and hit stop. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] connects animation landmarks with collision and committed actions, while [[Game Design/Core Mechanics and Systems Design/Game Feel Practicum\|Game Feel Practicum]] separates the result of an input from its presentation.
 
+## Choose the kind of problem you're designing
+
+If you're learning combat design, don't try to build a full character kit, ten enemies and a boss at the same time. Start with a single meaningful exchange. Then introduce a new rule that changes the best response.
+
+| Prototype | What to find out | Study next |
+|---|---|---|
+| One threat, one attack, one defense | Can the player read and respond? | [[Game Design/Combat Design/Attack Timing and Commitment\|Timing]], [[Game Design/Combat Design/Defense and Counterplay\|defense]] |
+| Two attacks with different openings | Does the player select between them? | [[Game Design/Combat Design/Weapons and Ability Design\|Tool roles]] |
+| Two threats with different spatial demands | Does position create decisions? | [[Game Design/Combat Design/Enemy Group Composition\|Group composition]] |
+| A fight with multiple routes | Does the level change the value of the kit? | [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter design]] |
+| A fight with limited recovery resources | Does each decision affect later options? | [[Game Design/Combat Design/Combat Balancing and Tuning\|Tuning]] |
+
+The order isn't a rigid production schedule. Use it to locate the question you haven't answered yet. Build the [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] alongside the combat prototype. A new camera can change what players see, a new controller can change which openings they can reach, and a new input context can change whether the same button performs the expected action.
+
+For a concrete example, Mihir Sheth's GDC 2019 talk about *God of War* examines the redesign of combat in conjunction with a change in perspective. Kurt Loudy's *Embracing Push Forward Combat in 'DOOM'* (GDC 2018) is useful for studying how systems can support an aggressive combat identity. Compare the design objectives rather than copying either game's numbers.
+
 ## Further reading
 
 - Steve Swink, *Game Feel: A Game Designer's Guide to Virtual Sensation* (2009 copyright edition).

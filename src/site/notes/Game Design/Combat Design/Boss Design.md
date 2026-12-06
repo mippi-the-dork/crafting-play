@@ -44,6 +44,26 @@ Start with temporary geometry, cues and the core interaction. Then coordinate th
 
 Design a boss using two attacks players already know and one change to the situation. Specify the phase transitions and two edge cases for each. Test a checkpoint restart, rapid damage, defensive play and a player who doesn't recognize the new rule.
 
+## Give every phase a different question
+
+A phase change should change the situation the player is reading. It doesn't need to add more damage, faster animations and new effects all at once. A new obstacle in the arena can make a familiar attack require a different route.
+
+Imagine a boss that emits a pulse into one of two marked zones. In phase one, the player can easily relocate. In phase two, a moving barrier changes which crossing route is available. In phase three, the barrier stops moving and the player has a short objective window. Each phase asks something different while the pulse retains its learned meaning.
+
+## Verify large hits and transitions
+
+Consider the earlier boss with 100 health and phase thresholds at 60 and 20. Start a test at 70 health and apply 55 damage. Without clamping, health becomes 15 and both thresholds are crossed.
+
+| Policy | Expected result |
+|---|---|
+| Skip earlier phase | Enter phase 3 at 15 health. |
+| Queue both | Resolve phase 2 and then phase 3 according to a defined transition schedule. |
+| Clamp to next threshold | Stop at 60, enter phase 2, handle excess damage according to an explicit rule. |
+
+All three can serve a purpose. But a player may feel cheated when a high-damage action produces no visible progress because of a hidden clamp. Communicate invulnerability, transition conditions and any special objective state.
+
+Save and restore the encounter during each phase and immediately before a transition where saving is supported. Test defeat during transition, fast repeated damage and a reset with hazards still present. Work with [[Game Design/Combat Design/Combat Documentation and Production\|production]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|objective state]] to define the outcome once, rather than relying on several independent scripts to agree.
+
 ## Further reading
 
 - Itay Keren, *Boss Up: Boss Battle Design Fundamentals and Retrospective*, GDC (2018).

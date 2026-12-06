@@ -42,3 +42,25 @@ Use [[Game Design/Combat Design/Telegraphing and Combat Readability\|telegraphin
 ## Exercise
 
 Choose one attack and two valid responses. Write down the costs, timing, resulting position and next decision opportunity. Test both at low resources, near a boundary and while another threat is present. If one response always wins under every intended condition, decide whether the alternatives still have a purpose.
+
+## Check that the response fits the threat
+
+A defensive option might be easy to execute but leave the player in a poor position. Another may take precise timing and create a better attack opportunity. If the difficult response is never more useful, it's mostly an extra way to lose.
+
+Consider three fictional pulses, designed for a simple training drone game.
+
+| Threat | Guard | Relocate | Interrupt |
+|---|---|---|---|
+| Short pulse | Costs stamina | Avoids marked band | Possible during startup |
+| Wide pulse | Costs more stamina | Needs a clear route | Not interruptible |
+| Sustained pulse | Drains protection over time | Leaves area | Stops emitter if eligible |
+
+The different answers come from the rules, not from arbitrary icons. Teach the behavior and maintain cues that help a player tell which threat they're seeing. If the game uses protection types, distinguish damage immunity from resistance to stagger. They needn't occur together.
+
+## Separate protection from escape
+
+Imagine a dash with 100 ms of startup, 200 ms of protection, and a further 150 ms of recovery. A pulse resolves 90 ms after the dash starts. Under half-open protection from 100 to before 300 ms, the dash provides no immunity at 90 ms. It might still avoid the attack spatially if its movement already cleared the danger.
+
+Test the same pulse at 99, 100, 299 and 300 ms under the defined clock. Log position and protection separately. A player who survives by moving clear doesn't prove the protection interval was correct.
+
+Use [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]] and [[Game Design/Combat Design/Telegraphing and Combat Readability\|readability]] to make the response learnable. Consider adjustable timing, alternative inputs or simpler defensive options with [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|accessibility design]] where appropriate.

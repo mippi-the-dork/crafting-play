@@ -39,6 +39,28 @@ Mihir Sheth's 2019 GDC talk about changing the perspective of *God of War* is a 
 
 Write a combat brief with three intended player behaviors, two unwanted behaviors and one encounter objective. Create a test with no final art. Ask whether a player has enough information to make the intended decision. Don't start adding content until you can identify the decisions the prototype actually supports.
 
+## Describe the fight in terms of player behavior
+
+A combat brief should tell the team what players are supposed to spend their attention on. "Fast and satisfying" won't tell an animator how much commitment an attack needs, or a level designer how much room the player should have to move.
+
+Imagine an arcade game where you control a tiny repair drone fighting malfunctioning machines. You want players to reposition often, take short attack openings and choose when to spend a limited shield charge. That's enough to begin making decisions about the kit.
+
+| Intended behavior | Supporting rule | What could go wrong |
+|---|---|---|
+| Reposition often | Attacks threaten different zones. | One safe position defeats every enemy. |
+| Take short openings | Fast actions fit gaps between threats. | A long attack can always cancel without cost. |
+| Save or spend protection | Shield charges run out. | The shield is required so often that saving it is impossible. |
+
+Try removing one supporting rule at a time. If the behavior remains the same, the rule might not be doing the work you thought it was. It could still have another purpose. Identify that purpose before tuning the numbers.
+
+## Build a first playable exchange
+
+Use the actual input and camera, temporary shapes for attacks, a readable threat and just enough collision to test the interaction. Let the enemy survive long enough to offer another decision. Don't ask for polished art before settling the basic action contract.
+
+Test the same exchange in open space and near a wall. The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] are part of combat even when the attack system itself hasn't changed. Camera position can hide a threat, character braking can remove a safe response, and control mapping can redirect a dodge.
+
+Use [[Game Design/Combat Design/Combat Game Feel\|combat game feel]] to refine the experience once the mechanical exchange works.
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

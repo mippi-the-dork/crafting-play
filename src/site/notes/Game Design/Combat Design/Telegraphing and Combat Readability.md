@@ -36,6 +36,25 @@ Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]
 
 Design three attacks with different appropriate responses. Show the earliest cue for each without final art. Ask a participant to distinguish the threats and describe what the game is asking them to do. Then test those cues while they are performing another action. Separate cue recognition from the ability to execute the response.
 
+## Measure recognition separately from response
+
+A warning might begin 600 ms before contact, but the part that identifies the type of attack becomes distinct only 250 ms before contact. If the player's chosen response needs 150 ms to become effective, the usable interval between identification and the latest start is 100 ms under those assumptions. The 600 ms figure overstates the decision window.
+
+| Landmark | Example time |
+|---|---:|
+| First visible motion | 0 ms |
+| Distinct attack cue | 350 ms |
+| Latest start of a 150 ms response | 450 ms |
+| Contact | 600 ms |
+
+The fixture assumes protection resolves at contact if initiated in time. It excludes display delay, player recognition time and any existing commitment. It doesn't establish a suitable human reaction-time target.
+
+Use two different tests. First show a few attack clips and ask people what each cue predicts. Then put the cues in an actual fight with movement and other threats. A cue that works in the first test might disappear under camera occlusion or overlapping effects.
+
+Identify the minimum information a player needs to act. If a sound and a pose both communicate the threat, reducing one shouldn't remove the other's meaning. Be careful with a warning indicator that communicates the attack category but not where it will land.
+
+The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] provides a way to think about consistency and information density. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] to verify whether the cue is actually available when the player needs it.
+
 ## Further reading
 
 - Microsoft, *Xbox Accessibility Guidelines*, 103 (Additional channels for visual and audio cues), 107 (Input) and 108 (Game difficulty options).

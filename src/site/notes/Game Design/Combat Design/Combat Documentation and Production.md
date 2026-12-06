@@ -51,6 +51,25 @@ Ian Holstead's *Fighting with Data* GDC session discusses production lessons fro
 
 Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] to record examples of a valid attack, insufficient resources, target loss, multiple contacts and interruption. Tie those examples to a stable action ID. Repeat tests when shared rules change.
 
+## Specify dependencies and rejection cases
+
+A new attack may look isolated in a data table, but it depends on input context, body motion, animation, contact shape, enemy reaction and the camera. If a designer changes recovery from 300 to 200 ms, which of those systems needs another test?
+
+| Dependency | What to recheck |
+|---|---|
+| Input and state rules | New earliest follow-up time and any buffered request. |
+| Animation | Blend, contact landmark and readable recovery. |
+| Enemy behavior | Punish windows and interactions with interruptions. |
+| Camera | Framing during repeated attacks or rapid target changes. |
+| Feedback | Whether the ready cue still matches availability. |
+| Encounter and balance | Change to action throughput and resource consumption. |
+
+Keep the action's identifier stable when tuning it. Use a new identifier when the action is meant to be a distinct variant. Don't silently reuse an identifier for a different mechanic if saves, analytics or authored encounters depend on it.
+
+Write a rejection matrix as well as the accepted path. At minimum test invalid target, insufficient resource, blocked action, duplicate contact, interrupted startup, same-update defeat and reset. For each case define whether the cost is spent, feedback is shown and any pending request survives.
+
+A programmer can choose how best to represent these rules. Design should own the expected player-facing behavior. Follow the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] for shared controller and camera changes, and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for tracking which system resolves each effect.
+
 ## Further reading
 
 - Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).

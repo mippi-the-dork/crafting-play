@@ -42,6 +42,26 @@ If players identify the correct threat but frequently respond late, compare cue 
 
 Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]] to plan the comparison. The [[Game Design/Combat Design/Combat Design Practicum\|Clearance Drill]] has deterministic rules so students can separate a failed plan from a real-time execution problem.
 
+## Separate challenge from access barriers
+
+A slow response might be caused by a demanding timing window, an unfamiliar cue, a difficult physical input or a camera that hides the threat. Lowering enemy damage changes the cost of failure but doesn't necessarily make the action possible or understandable.
+
+| Observed barrier | Variant worth testing |
+|---|---|
+| Player identifies danger but can't act in time | Wider response window or adjustable game speed where supported. |
+| Player cannot distinguish warnings | Alternate cue channels and clearer cue differences. |
+| Player struggles with simultaneous buttons | Remapping, toggle alternatives or simplified input. |
+| Player loses sight of threats | Camera or indicator options. |
+| Recovery from defeat is costly | Shorter retry, checkpoint or other recovery option. |
+
+Treat these as hypotheses, not diagnoses. Microsoft's *Xbox Accessibility Guidelines* 108 discusses difficulty options as a way to support a range of players. Work with people who use the options and investigate whether they can experience the intended gameplay.
+
+## Keep comparable evidence
+
+For example, 12 of 20 participants notice a warning in version A and 16 of 20 in version B. Those are 60% and 80% recognition in the observed samples, a difference of 20 percentage points. If the same people tried A first, familiarity may account for part of the difference. Counterbalance order when feasible and record who tried which version.
+
+Don't claim a general improvement from the percentages alone. Ask what the player thought the warning meant and whether their next action matched that interpretation. Run the chosen variant in a mixed encounter before accepting it. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]].
+
 ## Further reading
 
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).

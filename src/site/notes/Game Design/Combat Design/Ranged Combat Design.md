@@ -46,3 +46,25 @@ Prototype two fictional ranged actions with similar nominal damage but different
 [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|First-person camera design]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] discuss aim and view alignment.
 
 [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|Trigonometry]] and [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|idealized projectile motion]] can establish a firing pattern before collision and presentation are added. Try [[Game Design/Mathematics for Game Designers/Game Mathematics Practicum\|Relay Turret]] for an abstract directional test.
+
+## Decide when the player commits to the target
+
+A ranged action may sample the player's aim at the button press, when the action becomes active, or continuously during an effect. These are separate rules. A charged pulse that locks aim at startup asks for prediction. A beam that follows aim during its active phase asks for sustained tracking.
+
+| Stage | Example policy |
+|---|---|
+| Press | Record the request, check action availability. |
+| Startup | Permit aiming until the launch landmark. |
+| Launch | Resolve the selected direction and resource cost. |
+| Travel | Follow the projectile's defined simulation. |
+| Contact | Check eligibility, obstruction and effect. |
+
+These are design choices for fictional games. A continuous beam might update selection each simulation tick, a placed area might resolve a location chosen before the input is accepted.
+
+A targeted camera can change the player's understanding of what's available. If the reticle sits over an eligible target but the actual origin is obstructed, the game should communicate that before resolution where feasible. See [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design\|first-person camera design]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]].
+
+## Check projectile groups as a readable pattern
+
+For an arcade hazard game, consider a series of fictional projectiles that form an opening the player can move through. The space between projectiles must account for the player's collision shape and movement rules, not just rendered effect size. A visually obvious gap can be mechanically unusable.
+
+Build one moving pattern, draw its actual collision regions and check the route at several player speeds. If later waves add overlapping patterns, verify how their available paths interact. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Combat Design/Enemy Group Composition\|combined pressure]].

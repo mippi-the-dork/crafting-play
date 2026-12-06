@@ -37,6 +37,26 @@ Rodrigo Barros Lima and Olivier Tremblay-Ross's GDC session on *Marvel's Guardia
 
 Design a room with two distinct enemy roles. Test each alone, then together. Record which action opportunities match the solo tests and which disappear. Change one of the enemy positions or permissions and repeat. If every failure comes from an offscreen hit, address readability before changing damage.
 
+## A group can create pressure that no enemy creates alone
+
+Suppose two fictional enemies each threaten a different half of a small arena. A player can safely respond to either by moving to the other half. If both attacks become active at the same time, there may be no safe half. The actual game also has defensive actions, movement time and recovery to account for.
+
+A pressure budget should describe what the group is allowed to ask of the player at once. Counting attackers alone misses area denial, projectile travel and long recovery windows.
+
+| Budget dimension | What to inspect |
+|---|---|
+| Simultaneous commitments | Which large threats may start together? |
+| Spatial coverage | Is a reachable safe position left? |
+| Response compatibility | Can one action answer both threats? |
+| Cue competition | Can each relevant warning be recognized? |
+| Recovery | Is there space to act after a successful response? |
+
+If an attack permission is held until recovery ends, a slow attack consumes the budget longer than a fast one. If released when the projectile launches, it may allow another enemy to attack while the first projectile is still dangerous. Choose the release moment according to the intended pressure, not just ease of implementation.
+
+Test the group after removing each enemy in turn. If removing the support enemy changes nothing, investigate whether its role actually affects the decisions. If a group loses all pressure when one actor cannot find a path, the encounter may rely too heavily on a single behavior.
+
+See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] and [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] for larger encounter scheduling.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
