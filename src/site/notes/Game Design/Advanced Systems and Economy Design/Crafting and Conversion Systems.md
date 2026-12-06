@@ -54,6 +54,46 @@ For a reversible chain, account for all costs and outputs. A deliberate producti
 
 Design a two-stage recipe chain with one ingredient also used for repairs. Run through three different starting inventories. Can players recover after spending all of that ingredient? Replace one input with a substitute and trace which choices this opens.
 
+## Calculate a crafting chain in whole batches
+
+A fictional workshop uses the following recipes. All quantities are whole items, and a recipe either commits in full or doesn't commit at all.
+
+| Recipe | Inputs | Outputs |
+| --- | --- | --- |
+| Smelt | 3 ore | 2 plates, 1 slag |
+| Assemble | 3 plates, 1 fiber | 1 housing |
+| Dismantle | 1 housing | 2 plates |
+| Reclaim | 2 plates | 2 ore |
+
+The player starts with 10 ore and 1 fiber, with no plates or slag. Slag storage holds at most 2 items. Other output storage is sufficient.
+
+| Step | Ore | Plates | Fiber | Slag | Housing |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Start | 10 | 0 | 1 | 0 | 0 |
+| Smelt twice | 4 | 4 | 1 | 2 | 0 |
+| Assemble once | 4 | 1 | 0 | 2 | 1 |
+
+The assembly needs three plates, so two smelting batches are required. The unused plate remains in inventory. A third smelting batch would have sufficient ore, but would exceed slag capacity. Reject the entire batch under these rules, rather than consume ore and discard its byproduct without telling the player.
+
+Dismantling doesn't restore the original fiber or all three plates. Reclaiming two plates yields two ore, less than the three ore required to smelt them. These particular reversals lose material, but that alone doesn't prove that the entire economy is free of profitable loops. A valuable slag output or an external sale price could change the result.
+
+### Recipe review worksheet
+
+```
+Recipe:
+Integer input/output quantities:
+Batch size and maximum count:
+Output capacity and byproducts:
+Failure/refund behavior:
+Reverse or salvage recipe:
+Other recipes reachable from outputs:
+Repeatable cycle with net gain:
+```
+
+Test with exactly enough input, one unit short, full output storage and repeated requests. If a recipe consumes a unique ingredient, also test interruption before commitment. Inspect the complete inventory state, not just the expected crafted item.
+
+Use [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange\|currency exchange]] to assess conversions that return value through another resource.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

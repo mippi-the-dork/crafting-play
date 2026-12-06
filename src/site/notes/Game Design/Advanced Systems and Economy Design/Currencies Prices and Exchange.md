@@ -46,6 +46,41 @@ Keep price presentation clear before a player commits. If real money is involved
 
 Choose three resources and draw their possible conversions. Follow every short cycle, including small quantities and rounding. Record whether it creates anything, what the costs are and whether those costs matter. See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy resilience]].
 
+## Check a directed exchange cycle
+
+A fictional economy has currencies A, B and C. All balances are integers. Each conversion rounds its gross output down before subtracting any fee. The player chooses an integer input amount, and a conversion with nonpositive output is rejected without debiting the input.
+
+| Direction | Gross output | Output fee |
+| --- | --- | ---: |
+| A to B | floor(1.5 × input) | 1 B |
+| B to C | floor(2 × input / 3) | 0 |
+| C to A | floor(1.1 × input) | 0 |
+
+The nominal product of rates is 1.5 × 2/3 × 1.1 = 1.1. Ignoring fees and rounding, the cycle returns 110% of its starting amount. Now calculate the actual result using each conversion in order.
+
+| Starting A | Received B | Received C | Final A | Net A |
+| ---: | ---: | ---: | ---: | ---: |
+| 10 | 14 | 9 | 9 | -1 |
+| 100 | 149 | 99 | 108 | +8 |
+
+The smaller conversion loses one A, while the larger conversion gains eight A. Testing only small balances would miss the profitable cycle. If exchanges are repeatable at these rates without meaningful limits, the larger balance can be cycled again.
+
+For a spreadsheet, place the starting A in A2 and use the following cell formulas:
+
+```
+B2 =ROUNDDOWN(A2*3/2,0)-1
+C2 =ROUNDDOWN(B2*2/3,0)
+D2 =ROUNDDOWN(C2*11/10,0)
+E2 =D2-A2
+```
+
+Use only rows with valid positive conversion outputs for cycle comparisons. Copy the formulas down for a range of starting amounts. Test allowed minimum and maximum transactions, partial balances, fees and exchange limits independently.
+
+> [!WARNING] A reversible trade need not be reciprocal
+> An A-to-B rate doesn't tell you what the B-to-A rate is. Record and test the actual directed conversions.
+
+See [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems#Calculate a crafting chain in whole batches\|whole-batch conversion]] for similar rounding and capacity effects outside currency.
+
 ## Further reading
 
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

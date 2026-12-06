@@ -52,3 +52,36 @@ C's original request may be rejected or queued according to policy. If queued, d
 A scout can communicate an observed threat while a protector claims a useful defensive location. Share just enough information for each role to act. A central controller can coordinate assignments, but individual agents still need to handle movement, interrupted actions and invalid destinations.
 
 Test a group losing its coordinator, merging with another group and moving into a narrower room. Check whether the same pressure budget still supports readable combat in that space. Use [[Game Design/Multiplayer Design/Team Composition and Player Roles\|Team Composition and Player Roles]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]] for related resource and responsibility patterns.
+
+## Allocate a limited attack budget
+
+Consider four enemies fighting one player in a small arena. Two attack permissions are available, and each enemy needs one permission to commit to a melee attack. An enemy without permission can reposition or defend. Permission doesn't guarantee that the attack will land.
+
+Use oldest eligible request first, with actor identifier as a tie-break for requests made at the same time. Eligibility requires a valid target and a reachable attack position. Interrupted, defeated or ineligible actors release their permission.
+
+| Event | Holders | Waiting |
+| --- | --- | --- |
+| A and B commit | A, B | None |
+| C requests | A, B | C |
+| D requests later | A, B | C, D |
+| D loses its target | A, B | C |
+| B is interrupted | A | C |
+| Coordinator grants next request | A, C | None |
+| D becomes eligible and requests again | A, C | D |
+
+The coordinator must process release and grant in an order that never produces three simultaneous holders. Tie-breaking is useful for reproducing a test, but consistent selection of the same actor in a tie may look predictable in play.
+
+A role replacement follows a separate rule. If the designated flanker becomes unavailable, assign another eligible actor or operate without a flanker. Do not assume that an attack permission also grants ownership of a flank position.
+
+> [!TIP] Observe the actors who aren't attacking
+> A budget can reduce pressure without producing convincing group behavior. Watch whether waiting enemies contribute to the encounter or visibly stall.
+
+### Coordination checks
+
+- [ ] Every active permission belongs to an eligible actor.
+- [ ] Repeated or delayed release cannot remove someone else's permission.
+- [ ] A long-waiting eligible actor eventually receives a chance when permissions turn over.
+- [ ] A missing role has a declared replacement or fallback.
+- [ ] The player receives readable attack signals even when permissions change rapidly.
+
+Use [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects#Test contested ownership\|contested ownership]] to test the underlying reservation behavior separately.

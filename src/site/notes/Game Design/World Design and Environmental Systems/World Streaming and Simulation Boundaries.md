@@ -46,3 +46,38 @@ Test immediate return, rapid repeated crossings of a loading boundary, and loadi
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 
 [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-aware design]] helps define representative loads and acceptable degradation. [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|State lifecycles]] distinguishes unloaded objects from lost state.
+
+## Specify a failed arrival before specifying the loading effect
+
+Use the [[Game Design/World Design and Environmental Systems/World Design Practice Exercise#2. Define state changes\|Tidebreak Basin state rules]]. The bridge repair at the ridge establishes access between ridge and mill. A loading transition shouldn't undo that repair.
+
+For this test, assume a fictional travel mechanism requests arrival at the mill while the mill is unloaded. The repair and location are separate facts. The player remains at the departure point until the arrival is committed.
+
+| Event | Persistent facts | Player location |
+| --- | --- | --- |
+| Bridge repaired | Repaired | Ridge |
+| Mill arrival requested | Repaired | Ridge |
+| Loading reports geometry ready | Repaired | Ridge |
+| Required access and collision confirmed | Repaired | Ridge |
+| Arrival committed | Repaired | Mill |
+
+If collision preparation fails, cancel the arrival and leave the player at the valid departure point. If the request is canceled, a later readiness callback must not commit that old arrival. Re-requesting travel creates a distinct request identity.
+
+This is a test of a possible transition contract, not an instruction to add a new travel action to the original exercise. In the exercise, travel still follows its declared connections and costs.
+
+### Boundary review contract
+
+```
+World fact and authoritative owner:
+Persistent identity:
+Representation on each side of boundary:
+Conditions for arrival readiness:
+Commit point:
+Cancel, failure and retry behavior:
+Late or duplicate response:
+Test after unload and reload:
+```
+
+Design owns the meaning of repair, access and successful travel. Engineering owns the mechanism for preserving state, collision readiness and asynchronous transitions. Agree together on observable evidence for the contract. Avoid prescribing a streaming radius or memory strategy solely from the gameplay graph.
+
+See [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|world validation]] for tests that distinguish data validity, physical traversal and player interpretation.

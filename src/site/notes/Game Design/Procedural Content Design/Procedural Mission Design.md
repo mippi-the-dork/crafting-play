@@ -48,6 +48,42 @@ Don't silently regenerate an accepted mission whenever a requirement changes. Th
 
 Separate selection-time validation from execution-time checks. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|Environmental State and Persistence]] and [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]].
 
+## Revalidate a mission after the world changes
+
+A generated delivery mission binds a medicine package to a specific recipient at a field clinic. A bridge connects the player's current region to the clinic. At generation time, the route and recipient are valid.
+
+The mission has three stages: offered, accepted and delivered. Acceptance commits the recipient's identity and delivery requirement. A route can change without changing the recipient.
+
+| World change | Before acceptance | After acceptance |
+| --- | --- | --- |
+| Bridge closes, alternate path exists | Validate route again | Update directions to same clinic |
+| Clinic becomes unreachable | Reject candidate | Enter declared blocked or reroute policy |
+| Recipient relocates | Bind valid destination | Reveal new destination for same recipient |
+| Recipient no longer exists | Reject candidate | Apply declared failure or replacement policy |
+| Package already delivered | Don't offer duplicate | Preserve completed state |
+
+A replacement recipient is a new narrative commitment, not simply a new waypoint. If that substitution is permitted, explain it in the mission and define what happens to the original reward and package. Don't silently reroll the objective that the player accepted.
+
+### Mission binding card
+
+```
+Mission identity and stage:
+Committed actors and objects:
+Requirements that must stay true:
+Bindings that may change:
+Revalidation triggers:
+Block, failure or replacement rules:
+Player-facing status:
+Reward commitment identity:
+```
+
+Test closure before generation, during acceptance, while the player is in transit and just before delivery. Repeating the same world event shouldn't create another reward or reset the mission.
+
+> [!NOTE] Valid when generated is not valid forever
+> A mission may remain in a save for hours. Decide which assumptions must be checked again when the player resumes.
+
+See [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|procedural pacing]] for a separate set of checks on the experience produced by valid content.
+
 ## Further reading
 
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).

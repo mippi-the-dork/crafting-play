@@ -44,3 +44,38 @@ Measure actual time between noticing opportunities, not just their coordinates. 
 When estimating workload, separate reusable activity logic from the per-location work of placement, navigation, cues and validation. See [[Game Design/Procedural Content Design/Authored and Generated Content\|Authored and Generated Content]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Compare the spacing of two proposed travel routes
+
+Two fictional paths each have three optional opportunities visible from the main path. The player can stop for twenty seconds to engage with each, without taking a detour. Assume constant travel speed of 4 m/s for comparison.
+
+| Measurement | Route A | Route B |
+| --- | ---: | ---: |
+| Length | 600 m | 900 m |
+| Opportunity positions | 100, 300, 500 m | 50, 100, 150 m |
+| Travel without stops | 150 s | 225 s |
+| Travel with all three stops | 210 s | 285 s |
+| Longest interval without an opportunity | 50 s | 187.5 s |
+
+The interval includes departure to first opportunity, gaps between opportunities and the final stretch to arrival. Route A has gaps of 25, 50, 50 and 25 seconds. Route B has gaps of 12.5, 12.5, 12.5 and 187.5 seconds.
+
+Although both routes contain three opportunities, Route B places most of its optional activity near the start. The last stretch may be a deliberate quiet journey or may be missing a useful navigation decision. The count doesn't tell us which interpretation is correct.
+
+### Calculate intervals from a route sheet
+
+In a spreadsheet, enter departure at distance 0, each opportunity's distance in sorted order, then the destination distance. Put the speed in D1.
+
+| Column | Entry |
+| --- | --- |
+| A | Route position in meters |
+| B | Distance since previous position |
+| C | Travel interval in seconds |
+
+```
+B3 =A3-A2
+C3 =B3/$D$1
+```
+
+Start with departure in A2 and copy the formulas down. Use a positive speed. Record actual movement and stop durations separately when playtesting. A route with branches needs a row sequence for each representative journey, not a single sorted list of every world location.
+
+See [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing and travel]] when choosing which gaps to preserve and which to change.

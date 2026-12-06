@@ -59,3 +59,42 @@ The return to Available assumes the object still exists and meets its availabili
 Give each accepted reservation an identity. If A's movement request is cancelled after B has already obtained a new reservation, A's late cleanup must not free B's slot.
 
 The agent owns the decision to use the bench. The interaction contract owns the requirements and outcome. Work with engineering and animation on entry points, alignment and interruption behavior. Verify the claim record as well as the visual animation. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared Objectives and Resources]].
+
+## Test contested ownership
+
+A bench with one usable slot is a useful test fixture because two characters can see the same opportunity, even though only one can occupy it. Give each successful claim a distinct reservation identity. An actor that previously held the slot must not be able to release a newer reservation through a delayed callback.
+
+For this exercise, only the owner can begin using or release a reservation. A reservation expires if the actor hasn't begun using the object within the permitted approach time. Active use has a separate interruption policy.
+
+| Event | Expected slot state |
+| --- | --- |
+| NPC A claims | Reserved by A, claim 1 |
+| NPC B attempts to claim | Reserved by A, claim 1 |
+| A cancels its approach | Available |
+| B claims | Reserved by B, claim 2 |
+| A's delayed release arrives | Reserved by B, claim 2 |
+| B fails to arrive before expiry | Available |
+| A claims again | Reserved by A, claim 3 |
+| Bench is destroyed | Unavailable, claim 3 invalidated |
+
+Don't treat failure to claim as failure to find any useful activity. B may seek another bench, wait where appropriate or choose a different activity. The fallback should make sense for the character and avoid a tight loop of repeated attempts.
+
+> [!WARNING] Discovery is not ownership
+> Finding an available affordance and committing to it are separate operations. Two actors may receive the same discovery result before either has claimed the slot.
+
+### Reservation test card
+
+```
+Object and slot:
+Eligible actors:
+Claim identity:
+Approach timeout:
+Active use interruption:
+Fallback if denied:
+Expected state after destruction:
+Evidence of leaked ownership:
+```
+
+Run the trace with actors arriving in reversed order. Repeat it after saving and restoring a relevant world state if reservations survive a save. An animation playing on an actor isn't sufficient evidence of a valid claim. Inspect the slot owner and the actor's activity together.
+
+See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] for situations where the resource is a permission to act rather than a physical place.

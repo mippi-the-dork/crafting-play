@@ -43,6 +43,34 @@ Test the puzzle without color, without audio and with the available accessible c
 
 Keep any optional route preview or assisted planning separate from the basic mode representation. A player should be able to perceive the same rules without being given an optimal solution. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
 
+## Build a cue equivalence matrix
+
+Use the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Rules\|Switchyard Nine rules]] as a test fixture. This maze begins in Circle mode, and the switch at E changes the mode. The player collects two seals before exiting at I. The table below describes information the player can already inspect. It doesn't tell them which route to take.
+
+| Information | Visual representation | Alternative representation |
+| --- | --- | --- |
+| Current mode | Circle or triangle icon and label | Narrated mode name |
+| Gate access | Open or closed gate marker | Inspect connection for open/closed state |
+| Collected seals | Two distinct seal indicators | Collected count and seal identities |
+| Current location | Highlighted cell and identifier | Narrated cell identifier |
+| Valid movement | Visible available connections | Inspect adjacent connections and access |
+
+Use the same underlying state for all representations. For example, after switching to Triangle, B-C and C-F are open while D-G and G-H are closed. Other orthogonal connections remain open. The alternate representation should report the same result without revealing the best next move.
+
+An inspection doesn't count as a puzzle action in this model. Pressing a mode switch, by contrast, changes the state and counts as a move in the action model. A remapped input must invoke the same state change as the original control.
+
+### Verify equivalence
+
+- [ ] Start in Circle mode and inspect the conditional gates.
+- [ ] Change mode at E and verify that both forms of feedback update.
+- [ ] Inspect a locked exit before collecting both seals.
+- [ ] Collect a seal, inspect it and confirm that inspection doesn't change progress.
+- [ ] Repeat a known valid sequence using alternate controls and compare states and action count.
+
+The exercise's nine-action minimum should remain unchanged by cue and input substitutions that preserve the rules. That doesn't establish that every player can use the interface. Test with people who use the corresponding access features, including navigation and recovery from an input mistake.
+
+Microsoft's Xbox Accessibility Guidelines 103 and 107 offer useful guidance for cue and input design. Use [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] to decide what evidence is needed beyond mechanical equivalence.
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input), and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).

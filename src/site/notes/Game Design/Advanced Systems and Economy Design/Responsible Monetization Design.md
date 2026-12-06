@@ -48,6 +48,37 @@ A high conversion rate doesn't demonstrate informed consent. Measure whether peo
 
 Work with product, engineering, UI, legal, customer support, accessibility and trust-and-safety teams. Design should specify what the offer means and the intended player experience. Other owners verify payment handling, platform rules, security, privacy and legal obligations. Don't ship a purchase flow on the strength of a design review alone.
 
+## Review an offer from selection to exit
+
+Review the player's entire decision, not just the offer screen. A fictional outfit costs $4.99 as a direct purchase. The selection, confirmation and receipt should agree on that cost, the purchased item and whether any recurring payment exists. This example is a one-time purchase.
+
+| Step | What to verify |
+| --- | --- |
+| Browse | Price and item are understandable before selection |
+| Confirm | Full applicable charge and purchase terms are disclosed |
+| Decline | The player can leave without purchasing |
+| Interrupted payment | Outcome can be checked without paying again |
+| Success | The player receives the agreed entitlement and receipt |
+| Support | A clear route exists to resolve payment or entitlement problems |
+
+If an offer uses virtual currency, show what the player must actually purchase when their current balance is insufficient. Distinguish unused currency from the cost of the item. Don't describe something as free if a payment is required to obtain it.
+
+Paid chance-based rewards deserve a separate review. If such a design is considered, document what can be received, the actual probability rules including any changing probabilities, and how disclosures remain accurate as the system changes. A direct purchase may communicate value more clearly. The FTC's 2020 report *FTC Video Game Loot Box Workshop: Staff Perspective* discusses consumer concerns around disclosures, spending and chance-based purchases. It isn't a universal legal standard.
+
+> [!WARNING] A reassuring presentation isn't a safeguard
+> A purchase confirmation, parental control or spending limit needs to work through the actual payment path, including errors and repeated requests.
+
+### Responsible offer review
+
+- [ ] The actual cost and entitlement are clear.
+- [ ] Declining is straightforward and doesn't require navigating repeated prompts.
+- [ ] Recurring terms, if any, and cancellation are understandable.
+- [ ] Appropriate age, spending and account safeguards are reviewed with responsible specialists.
+- [ ] Purchase failures, duplicate requests and support paths are tested.
+- [ ] Applicable regional, platform and consumer protection requirements are verified by the appropriate owners.
+
+The FTC's 2022 report *Bringing Dark Patterns to Light* documents examples of obscured costs and difficult cancellation. Use it as a review reference, not as a substitute for legal and platform review. Keep the fictional offer tests separate from decisions about commercial effectiveness.
+
 ## Further reading
 
 - Federal Trade Commission, [*Bringing Dark Patterns to Light*](https://www.ftc.gov/reports/bringing-dark-patterns-light), staff report (2022).

@@ -45,3 +45,37 @@ Map a route as a series of opportunities to notice, decide, recover and act. Use
 See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]], [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]] and [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI Directors and Encounter Pacing]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Annotate the journey as a series of experiences
+
+A fictional 480-meter survey route uses four 120-meter segments. The design calls for a brief demanding climb, a view that reveals a choice, a quiet stretch and a final approach. The distances below are model values, not recommendations for all games.
+
+| Distance | Intended experience | 4 m/s | 8 m/s |
+| --- | --- | ---: | ---: |
+| 0-120 m | Exertion | 30 s | 15 s |
+| 120-240 m | Notice landmark and choose path | 30 s | 15 s |
+| 240-360 m | Recovery | 30 s | 15 s |
+| 360-480 m | Anticipate arrival | 30 s | 15 s |
+| Total | | 120 s | 60 s |
+
+The estimate assumes a constant speed with no stops. If uninterrupted recovery needs twenty seconds in this design, the quiet stretch passes at 4 m/s but fails at 8 m/s. At the faster speed, a flat path would need at least 160 meters to provide twenty seconds of travel. Simply extending the path may damage the experience for slower players.
+
+Other options include changing where the next demanding event begins, permitting an optional rest or making the faster route a deliberate tradeoff. Test that decision against the intended player fantasy and the actual activity during the recovery segment.
+
+> [!NOTE] Quiet travel isn't automatically recovery
+> An empty path that requires careful balancing, route interpretation or enemy surveillance may still be demanding.
+
+### Route annotation worksheet
+
+```
+Start and destination:
+Segment length:
+Intended player activity:
+Required decision or discovery:
+Representative travel time:
+Optional dwell time:
+Uninterrupted recovery:
+Observed travel and departure from plan:
+```
+
+Compare first traversal, return traversal and the fastest supported route. Use [[Game Design/World Design and Environmental Systems/World Density and Content Distribution#Compare the spacing of two proposed travel routes\|opportunity spacing]] to connect location placement to these travel intervals.

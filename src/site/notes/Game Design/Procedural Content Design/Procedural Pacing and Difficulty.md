@@ -46,3 +46,37 @@ A higher number of generation attempts won't fix the conflict. The authoring too
 If the planner adds two recovery modules, the rule can be satisfied with a high, low, high, low, high sequence. That doesn't prove players actually have time to recover. A roaming enemy may follow them into the quiet section, or they may sprint through it.
 
 Treat pressure and recovery as authored constraints, then measure actual resource state and travel time. See [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World Pacing and Travel]] and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]].
+
+## Compare sequence rules with recovery time
+
+Suppose a generator places three high-pressure modules (H, pressure 4) and two low-pressure modules (L, pressure 0). Every arrangement has total pressure 12. There are ten unique arrangements of these two module types.
+
+Apply a rolling two-module pressure limit of five.
+
+| Sequence | Highest adjacent sum | Accepted |
+| --- | ---: | --- |
+| HHLLH | 8 | No |
+| HLHHL | 8 | No |
+| HLHLH | 4 | Yes |
+
+Only HLHLH passes for this inventory. The limit prevents consecutive high-pressure modules, but doesn't specify how much time the player has to recover.
+
+Give each L module a duration of twelve seconds. If the design requires at least eight uninterrupted seconds of recovery between high-pressure modules, the sequence passes under the assumption that the L modules contain no additional pressure. Change each L duration to five seconds and the same arrangement fails the recovery rule.
+
+This is a structural test, not a validated model of player stress. A low-pressure encounter may still require attention, navigation or resource management that prevents meaningful recovery.
+
+### Generator test worksheet
+
+```
+Available modules and counts:
+Pressure model and assumptions:
+Rolling window and maximum:
+Minimum uninterrupted recovery:
+Authored moments and placement constraints:
+Number of candidates and accepted candidates:
+Fallback when no sequence passes:
+```
+
+Enumerate all ten arrangements in the exercise, then decrease the number of L modules to one. With three H modules and only one L, no arrangement passes. Decide whether to regenerate the inventory, insert an approved recovery module or use an authored sequence. Don't relax the rule without making that decision visible to the designer.
+
+Use [[Game Design/Procedural Content Design/Procedural Mission Design#Revalidate a mission after the world changes\|mission revalidation]] to separate valid mission bindings from valid pacing. In playtests, record actual gaps between demanding events rather than assuming every module takes its planned duration.

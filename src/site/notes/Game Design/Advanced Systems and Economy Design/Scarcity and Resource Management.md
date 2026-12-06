@@ -42,6 +42,39 @@ An uncertain outcome can be part of the challenge. An unclear resource cost usua
 
 Take the [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] model and reduce income from three scrap per round to two. Before testing, predict which actions become unavailable and which paths can still satisfy the contract. Don't increase the reward just to restore the old result. First decide which decision the lower supply should change.
 
+## Distinguish scarcity from an unwinnable state
+
+Consider a small expedition. The player starts with four energy cells. Opening the barrier costs two, an optional lantern costs three, and opening the exit costs one. Behind the barrier is a cache containing one cell. The cache can be collected once. The lantern can only be purchased once at the start, and the barrier is a one-way transition into the exit area.
+
+| Choice | Cells remaining | What can happen next |
+| --- | ---: | --- |
+| Start | 4 | Barrier or lantern |
+| Open barrier first | 2 | Collect cache or open exit |
+| Buy lantern first | 1 | Can't open barrier |
+
+Buying the lantern before opening the barrier produces a trapped state if there is no other way to gain cells. The fact that a cache exists doesn't help because it is behind the barrier.
+
+One possible recovery rule is a manual crank at the starting area. It adds one cell once, only when the player has fewer than two cells. The lantern-first route can now proceed: spend three cells, crank to two, open the barrier, collect the cache and open the exit. The recovery rule doesn't grant enough cells to make the lantern free. It changes the consequence from failure without recovery to a different route through the resource problem.
+
+A designer might intentionally allow a failed expedition instead. In that case, make the failure and restart rules clear. Don't quietly add recovery to a design whose resource commitment is supposed to be irreversible.
+
+### State review
+
+```
+Required progress:
+Starting resources:
+Optional competing spends:
+Resource sources and access conditions:
+One-time versus repeatable sources:
+Reachable states without a valid exit:
+Recovery or explicit failure rule:
+```
+
+> [!TIP] Test the cheapest bad choice
+> A large expenditure isn't always the dangerous one. Find the smallest legal spend that makes a required purchase impossible.
+
+Use [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange#Check a directed exchange cycle\|exchange cycle checks]] when a recovery route involves resource conversion rather than a fixed cache.
+
 ## Further reading
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).

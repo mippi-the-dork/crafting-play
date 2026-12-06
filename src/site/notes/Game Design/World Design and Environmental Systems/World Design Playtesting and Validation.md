@@ -45,3 +45,36 @@ An automated reachability check is worthwhile because changes to one world condi
 When you run the human playtest, keep the original task wording and record the path, time, missed cues and recovery attempts. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]], [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] and [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Turn a world rule into reproducible tests
+
+Use [[Game Design/World Design and Environmental Systems/World Design Practice Exercise#2. Define state changes\|Tidebreak Basin's state rules]]. Pump activation at the mill opens the mill-gatehouse and gatehouse-beacon connections. The travel costs are abstract units, not seconds.
+
+| Fixture | Action or query | Expected result |
+| --- | --- | --- |
+| Pump inactive, bridge unrepaired | Find route from dock to beacon | Unreachable |
+| Pump inactive, bridge unrepaired | Find route from square to mill | Direct route, cost 2 |
+| At mill, pump active | Find route from mill to beacon | Through gatehouse, cost 4 |
+| At ridge, bridge repaired | Find route from mill to ridge | Direct bridge, cost 1 |
+| At mill after pump activation | Save and restore state | Pump-dependent links remain open |
+
+For graph queries, hold the stated world conditions fixed. This differs from asking whether a player can complete the expedition by performing actions that change those conditions. Include both query types in a regression suite.
+
+Build a graybox test for a valid route. Start at each endpoint and use the supported movement modes. Record blockage, missing collisions, unreadable junctions and camera interference separately. A route that passes the state graph may fail these tests.
+
+Finally, run an observational task without naming the intended route or explaining the pump solution. For example, ask players to reach the beacon and return to the dock. Record whether a closed path is recognized, whether players can infer the pump's role, and how they recover from an incorrect route choice. Don't count a route found through exhaustive wandering as proof that the intended cues are understandable.
+
+### Test report card
+
+```
+Fixture and initial world state:
+Test layer:
+Player task or automated query:
+Expected result:
+Observed result:
+Evidence:
+Owner of next investigation:
+Retest condition:
+```
+
+See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries#Specify a failed arrival before specifying the loading effect\|arrival failure fixtures]] for additional tests involving unloaded regions. Record which layers passed instead of marking the entire region as validated after a graph check alone.
