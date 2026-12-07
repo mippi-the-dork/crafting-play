@@ -48,6 +48,39 @@ Test boundary values, stacked objects, objects falling on the plate and duplicat
 
 See [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|Systemic Environmental Interactions]] and [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits\|Unintended Solutions and Puzzle Exploits]].
 
+## Accept different methods when the required result holds
+
+Build a pressure platform that powers a gate when its supported load reaches at least ten mass units. The load must stay at or above ten for 0.5 uninterrupted seconds. The level contains three movable objects: one crate of mass six and two weights of mass four each. Use authored mass values independent of visual size.
+
+The intended solution combines the crate and one weight. A player may stack them on each other instead of positioning them side by side. If the platform supports their combined load and the objects remain stable, both arrangements satisfy the same rule.
+
+| Supported load | Outcome |
+|---|---|
+| Single crate: 6 | Insufficient |
+| Two weights: 8 | Insufficient |
+| Crate plus weight: 10 | Valid if stable |
+| All three: 14 | Valid if stable |
+| Brief impact exceeds 10 | Not sufficient by itself |
+
+A collision impulse isn't the same quantity as a supported mass. Engineering and design must agree how the game determines which objects are contributing load. A bouncing crate may produce a large contact force, but the gate shouldn't open from that alone if the puzzle is meant to teach accumulated supported mass.
+
+```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":25,"padding":8}}}%%
+flowchart TD
+    A[Read load] --> B{At least 10?}
+    B -->|No| C[Reset timer]
+    B -->|Yes| D[Update timer]
+    D --> E{Held 0.5 s?}
+    E -->|Yes| F[Open gate]
+    E -->|No| G[Wait]
+```
+
+Repeat the evaluation until success. Specify whether the gate remains open after the condition is lost. For this exercise, it latches open after success. Before success, removing a weight resets the timer. After success, moving the weights shouldn't revoke completion or grant another reward.
+
+Test an alternate legal arrangement, a bouncing object, an object partially supported by nearby geometry and removal during the last frame of the hold. Test at supported simulation rates and with small placement differences. Give players a recovery route if an essential object falls outside the puzzle space.
+
+Patrick Traynor's [*System-Centric Puzzle Design in 'Patrick's Parabox'*](https://gdcvault.com/play/1034267/System-Centric-Puzzle-Design-in) (GDC 2024) is a developer talk about deriving puzzle challenges from reusable rules. The pressure platform is an original worked example.
+
 ## Further reading
 
 - Patrick Traynor, *System-Centric Puzzle Design in 'Patrick's Parabox'*, GDC (2024).

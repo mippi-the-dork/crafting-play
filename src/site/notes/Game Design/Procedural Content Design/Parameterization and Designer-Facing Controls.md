@@ -52,6 +52,42 @@ For a large generator, a complete count may be expensive. The tool can expose a 
 
 Work with tools engineering on responsive previews and the designer workflow. See [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|Authoring Defaults and Validation Rules]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]].
 
+## Give an encounter slider a contract
+
+Imagine a designer-facing control named Threat Budget. It accepts values between 0 and 12, inclusive, and defaults to six. A skirmisher costs two budget units and a guard costs four. Budget limits the sum of placed enemies, not their actual combat difficulty. An additional constraint allows at most three enemies in this encounter because of space and readability.
+
+| Setting | Intended rule |
+|---|---|
+| Units | Authored threat units |
+| Range | Integers 0 to 12 |
+| Default | 6 |
+| Enemy cap | 3 |
+| Zero | No enemies required |
+| Unspent budget | Allowed |
+
+A budget of six can produce three skirmishers or one guard and one skirmisher. A budget of one cannot purchase either enemy, so an empty encounter is legal under these rules. If another requirement mandates at least one enemy, the same value is invalid and the author needs an explanation.
+
+For a budget of twelve, three guards fit both constraints. Six skirmishers have the same cost but violate the count cap. A control that reports only budget usage would conceal that failure.
+
+### Parameter contract card
+
+```text
+Parameter name:
+Player-facing consequence:
+Unit and numeric type:
+Legal range and default:
+Meaning of zero:
+Coupled constraints:
+Unspent capacity policy:
+Error and fallback behavior:
+Boundary test values:
+Preview properties:
+```
+
+Test -1, 0, 1, 6, 12 and 13. Verify that out-of-range inputs are rejected with a useful message, and that legal input doesn't imply a candidate exists if other constraints conflict. Link the preview to the actual generator and report accepted enemy count and used budget rather than displaying only the configured target.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters, Units and Tuning Ranges]] for spreadsheet validation of the individual parameters. The generator still needs to test their combined effects.
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

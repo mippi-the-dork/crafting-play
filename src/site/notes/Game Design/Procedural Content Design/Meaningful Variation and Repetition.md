@@ -42,6 +42,35 @@ Measure output families and the decisions each creates. An approach that grants 
 
 For a sample of generated missions, record approach, available equipment, challenge, extraction and the actual strategies observed. A useful output distribution isn't necessarily uniform. A rare pattern might be a special event. But a declared design goal of varied approaches needs evidence that each intended family can appear. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].
 
+## Count decision signatures instead of appearances
+
+Create an encounter generator with three route arrangements, two enemy response patterns and four decorative palettes. That gives 24 combinations if every option can combine with every other. The palettes change recognition and presentation, but assume they don't alter visibility or mechanics in this example.
+
+Define a decision signature as a deliberately chosen set of properties that describe the decisions a player faces. Here it contains route arrangement and enemy response. Under those assumptions the generator has at most six signatures.
+
+| Exposure | Route | Response |
+|---|---|---|
+| 1 | Exposed | Patrol |
+| 2 | Covered | Patrol |
+| 3 | Exposed | Patrol |
+| 4 | Split | Alarm |
+| 5 | Exposed | Patrol |
+| 6 | Covered | Alarm |
+
+There are four distinct signatures in these six runs. Exposed route plus Patrol appears three times. Even if all six runs have different decorative arrangements, the player has encountered that same decision pattern repeatedly.
+
+The unique signature fraction in a sample is:
+
+$$
+f_{\text{unique}} = \frac{4}{6} \approx 0.667
+$$
+
+This describes a sample, not how varied a player feels the game is. If the intended experience rewards mastery through repetition, a high repeat count may be appropriate. If each run is meant to ask the player to adapt, repeated signatures may be worth investigating.
+
+Compare repetition across consecutive runs and across the full session. Record which route the player actually chose, which resources they spent and what they considered before committing. Two distinct signatures might encourage the same dominant tactic. Conversely, the same signature can lead to different choices when the player arrives with a different loadout.
+
+Use [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] to sample generated families deliberately, and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] to investigate repeated optimal behavior.
+
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).

@@ -24,14 +24,16 @@ Some of these can be automated with a rule model. Others require simulation, eng
 Generation, validation and repair are separate operations. Bound retries so an impossible constraint doesn't turn into an endless generation loop.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":25,"padding":8}}}%%
 flowchart TD
-    G["Generate candidate"] --> V{"Valid<br/>under rules?"}
-    V -->|"Yes"| A["Accept"]
-    V -->|"No"| B{"Retry or repair<br/>allowed?"}
-    B -->|"Yes"| R["Repair or<br/>regenerate"]
-    R --> V
-    B -->|"No"| F["Report failure<br/>or use valid fallback"]
+    G[Generate] --> V{Valid?}
+    V -->|Yes| A[Accept]
+    V -->|No| B{Retry allowed?}
+    B -->|Yes| R[Repair or retry]
+    B -->|No| F[Fail or fallback]
 ```
+
+Check the resulting candidate again after each repair or regeneration. Any fallback must also satisfy the applicable rules.
 
 ## Choose a failure policy
 
@@ -68,3 +70,38 @@ No repair is automatically best. Identify which activities are pinned and which 
 Log the original candidate, failing rules, repair choice and revalidated result. Keep the counts before and after repair separate. A validator that only reports final success hides how often the generator fails.
 
 When repair is forbidden or no valid candidate exists, return a meaningful reason instead of just increasing the attempt budget. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]].
+
+## Record why each candidate failed
+
+In Field Station, candidate 10 selects Ravine, Locked Gate and Tunnel. It has pressure five, which is within budget, but the approach grants no key. Both the challenge and extraction fail their requirements. A single Boolean rejection doesn't tell the designer which combination caused the problem.
+
+| Check | Candidate 10 |
+|---|---|
+| Local connection | Pass |
+| Gate requirement | Fail, no key |
+| Tunnel requirement | Fail, no key |
+| Pressure limit | Pass, 5 |
+| Beacon order | Pass |
+
+If the approach isn't pinned, replacing Ravine with Survey creates candidate 1. Survey grants the required key and the new pressure is four. Both dependencies pass. If Ravine is pinned, replacing only the gate with Patrol still leaves the tunnel inaccessible and raises total pressure to six. The repair must be rejected after revalidation.
+
+```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":25,"padding":8}}}%%
+flowchart TD
+    A[Candidate] --> B[Check rules]
+    B --> C{Valid?}
+    C -->|Yes| D[Accept]
+    C -->|No| E[Log failures]
+    E --> F{Repair allowed?}
+    F -->|Yes| G[Repair and retry]
+    F -->|No| H[Conflict]
+```
+
+Track the number of attempts against a declared limit, including repeated candidates. If repair reaches an already visited state, stop or choose an unvisited candidate. A repair that alternates between two invalid layouts is still a failure even if each step fixes one of the previous problems.
+
+Maintain separate totals for original passes, repaired passes, rejected candidates and fallback outputs. Keep the original candidate record so that the author who owns the module can reproduce the failure.
+
+> [!tip] Validate the repaired output from the beginning
+> A change to a room may repair a key dependency while invalidating the route, pressure, narrative order or another module's requirement.
+
+The [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|grammar exercise]] offers another small finite space for testing a failure policy.

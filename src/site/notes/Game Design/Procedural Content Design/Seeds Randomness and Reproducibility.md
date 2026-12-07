@@ -44,3 +44,34 @@ One option is to assign separate deterministic random streams to layout and deco
 Record enough information to reproduce a rejected candidate. For [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]], a candidate ID identifies an exact combination, but the rules version determines whether it is valid. A seed identifies a sequence under a particular generator, not the meaning of every resulting room.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]]. When upgrading a generator, decide whether existing saved worlds retain their actual layouts or must reconstruct them with their original version.
+
+## Compare a stream change with a content change
+
+Use a deliberately small fictional selector to isolate two sources of change. The stored layout stream contains the values 0.25 and 0.75 in that order. A draw selects index floor(value times eligible count), with zero-based indices. These values are prerecorded fixtures, not a production pseudorandom algorithm.
+
+The first choice is an approach from Survey, Ravine and Cache. The second choice is a challenge selected from Gate and Patrol. In this fixture the selector is intentionally independent of the validator, so a selected combination may be rejected.
+
+| Input or change | Selected result |
+|---|---|
+| Baseline: 3 approaches, 2 challenges | Survey, Patrol |
+| Repeat same stream and input order | Survey, Patrol |
+| Approach order changed to Cache, Ravine, Survey | Cache, Patrol |
+| Challenge order reversed | Survey, Gate |
+
+The same draws produce different content when the index-to-module mapping changes. A separate decorative stream does not change either selection if the layout stream and its eligible lists are unchanged. A shared stream that consumes a new decoration draw may change later selections even with identical eligible lists.
+
+```text
+Fixture: layout-01
+Layout stream: [0.25, 0.75]
+Approach order: Survey, Ravine, Cache
+Challenge order: Gate, Patrol
+Expected selected modules: Survey, Patrol
+Rules version:
+Content manifest:
+```
+
+For each production fixture, store the generator and rules versions, stable content identifiers, seed or random state, stream identity and order of draws where needed. If replay across engine versions or platforms is a requirement, verify it rather than assuming it follows from identical seeds.
+
+When comparing revisions, first replay the original fixture on its original build to establish a baseline. Then replay with the new build. Test the output invariants separately. A different route may be an intentional result of new content. A route that cannot reach the objective is a failure regardless of whether the seed changed.
+
+Use [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] for the corresponding regression record.

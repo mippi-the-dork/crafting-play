@@ -44,6 +44,57 @@ Keep exceptional outputs as regression fixtures even if they are rare. A failure
 
 See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] and [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]].
 
+## Build a reproducible seed and candidate register
+
+Use the 27-candidate version of [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]] before testing an infinite or very large space. The rules are small enough to enumerate every candidate. Seven satisfy the baseline contract. Twenty fail at least one requirement.
+
+Keep the candidate ID distinct from a seed. A candidate ID specifies the module combination in this exercise. A seed is an input to a particular random generator and may select a different candidate after the implementation changes.
+
+| Fixture | Candidate | Expected |
+|---|---|---|
+| F-01 | 0: S L B | Accept, pressure 5 |
+| F-02 | 10: R L T | Reject, two requirements |
+| F-03 | 12: R P B | Reject, pressure 7 |
+| F-04 | 23: C P H | Accept, pressure 4 |
+| F-05 | 26: C F H | Accept, pressure 3 |
+
+These are regression fixtures, not a representative random sample. Keep the rule version, module manifest and actual candidate alongside any seed used to produce it. For example, if a new extraction module changes the enumeration, candidate 23 alone is no longer enough information.
+
+### Copy-ready regression record
+
+```text
+Generator version:
+Content manifest/version:
+Parameter values:
+Seed and stream identity:
+Candidate ID or saved output:
+Output module sequence:
+Invariant results:
+Failure class:
+Repair attempts and final result:
+Measured output properties:
+Human test observations (if any):
+Expected result and reason:
+```
+
+### Separate validity from distribution
+
+Under Field Station's uniform accepted-list policy, each of seven valid candidates should have equal selection probability. Under the advance-to-next-valid policy, candidate 21 receives 17 of the 27 starting IDs. Both policies eventually return valid content under baseline rules, but their output frequencies differ.
+
+```mermaid
+xychart-beta
+    title "Starting IDs mapped to output"
+    x-axis [0, 1, 4, 21, 23, 24, 26]
+    y-axis "Count" 0 --> 18
+    bar [1, 1, 3, 17, 2, 1, 2]
+```
+
+If your test suite checks only completion, both policies pass. Add a distribution check appropriate to the intended variety. Record the number of generated outputs, their decision signatures and how often repair was invoked. In the small exercise, enumerate the starting IDs rather than treating a small random sample as proof of the expected probabilities.
+
+For a larger generator, retain fixed regressions, sample fresh seeds over each important parameter range and intentionally select rare combinations for human testing. Keep the units separate: candidate checks, completed generated runs and individual playtest participants answer different questions.
+
+See Chapter 12, *Evaluating content generators*, in the authors' [open chapter collection](https://www.pcgbook.com/) for further study on evaluating generator behavior. The exact Field Station numbers come from its original exercise, not the cited research.
+
 ## Further reading
 
-- Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).
+- Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010), [research group publication record](https://expressiveintelligence.github.io/publications/).

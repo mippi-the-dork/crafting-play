@@ -71,6 +71,27 @@ The exercise's nine-action minimum should remain unchanged by cue and input subs
 
 Microsoft's Xbox Accessibility Guidelines 103 and 107 offer useful guidance for cue and input design. Use [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] to decide what evidence is needed beyond mechanical equivalence.
 
+## Preserve clue equivalence across an interrupted attempt
+
+A pressure-platform puzzle asks the player to judge whether a supported load is sufficient and stable. The relevant information is not just whether a light appears green. The player also needs to know whether the gate has latched or whether the hold timer is still running.
+
+Use three distinct states: insufficient, accumulating and complete. Pair each with a visible label or shape. If audio is used, provide a non-audio presentation for every state that matters.
+
+| State | Equivalent information |
+|---|---|
+| Insufficient | Load below threshold |
+| Accumulating | Threshold met, timer running |
+| Interrupted | Timer reset before completion |
+| Complete | Gate latched |
+
+A vibration that plays only when a load first reaches the threshold doesn't distinguish an interrupted attempt from a completed one. An alternative cue needs to communicate the relevant rule transitions, not simply signal that something happened.
+
+Test someone moving the weight just before the timer finishes. Can they tell why the gate stayed closed? Then test someone who cannot perceive the color change or hear the completion sound. They should have equivalent evidence available without requiring a separate solution.
+
+Avoid assuming every accessibility aid removes the challenge. A numeric load display may reveal information intended to be inferred, while a clear threshold indicator preserves that inference. Which presentation is appropriate depends on whether judging the load, composing the objects or timing an action is the intended puzzle.
+
+Use [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|the pressure platform exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] to identify each transition. Record which cue conveys each state when other channels are unavailable.
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input), and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).

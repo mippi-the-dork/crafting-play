@@ -45,6 +45,34 @@ Prototype each role on its own before comparing combinations in the same arena. 
 
 See [[Game Design/Combat Design/Enemy Group Composition\|Enemy Group Composition]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI Perception and Awareness]].
 
+## Compare equal budgets with different approach choices
+
+Greybox two encounters that each use six authored threat units. Each contains one guard worth four units and one skirmisher worth two. The player starts with the same equipment and health in both versions. The exits and enemy behaviors remain the same.
+
+In Layout A, the route divides before the combat space. One branch offers cover but a longer walk, and the other is exposed but short. Both rejoin at the exit.
+
+```mermaid
+flowchart TD
+    A[Entry] --> B[Covered]
+    A --> C[Exposed]
+    B --> D[Combat space]
+    C --> D
+    D --> E[Exit]
+```
+
+In Layout B, the player enters directly into the fight. A protected alcove becomes available after defeating the skirmisher. Both layouts have the same threat cost, but the player makes different decisions about when to commit and when to recover.
+
+| Variable | Layout A | Layout B |
+|---|---|---|
+| Threat units | 6 | 6 |
+| Initial choice | Approach | Commit or reposition |
+| Recovery | After moving to cover | After first enemy |
+| Pressure onset | Route-dependent | Immediate |
+
+Run the layouts with identical enemy stats and player loadout. Then repeat with a player who starts with less ammunition or reduced mobility. Watch which routes remain viable and whether the protected alcove can be reached without taking an unreasonable amount of damage.
+
+Budget is a constraint on authoring, not a measurement of the player's experience. If the generator can place additional hazards or lock a route, those need explicit rules and tests too. Use [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for the scheduling of encounter waves and [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural Pacing and Difficulty]] for the sequence of decisions across encounters.
+
 ## Further reading
 
 - James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015).

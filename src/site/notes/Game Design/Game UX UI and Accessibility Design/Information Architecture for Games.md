@@ -60,3 +60,44 @@ flowchart TD
 If the item disappears while the detail view is open, choose a valid fallback and explain why. Don't restore focus to an object that no longer exists.
 
 Clarity Design System's *Datagrid* guidance discusses using aligned attributes for comparisons and preserving identifying columns when scrolling. The same idea can support an equipment table or strategy game's resource view. See [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual Hierarchy and Information Density]] and [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]].
+
+## Map the route to a common returning-player task
+
+A returning player wants to change an equipped ability before joining a friend. Compare two fictional menu structures that expose the same ability settings.
+
+### Layout A
+
+```mermaid
+flowchart TD
+    A[Main menu] --> B[Character]
+    B --> C[Inventory]
+    C --> D[Abilities]
+    D --> E[Equip]
+```
+
+### Layout B
+
+```mermaid
+flowchart TD
+    A[Main menu] --> B[Loadout]
+    B --> C[Abilities]
+    C --> D[Equip]
+    B --> E[Equipment]
+```
+
+The second path has one fewer menu transition. That alone doesn't establish that it's better. A player familiar with Character may find it faster if Loadout is an unfamiliar term. An ability that is equipped from inventory may also make sense in games where abilities are represented by owned items.
+
+Test the task from the main menu and from a multiplayer lobby. Give the player the name of the ability and the goal, without naming the menu they need.
+
+| Observation | Reason to investigate |
+|---|---|
+| Opens inventory first | Category expectation |
+| Uses back repeatedly | Location or label unclear |
+| Finds ability but can't equip | Action state or eligibility |
+| Leaves lobby to equip | Context and route availability |
+
+When the player selects a wrong branch, verify that returning leads to the previous meaningful selection rather than resetting the entire menu. Show a clear page title, current tab and expected effect of Back. Use breadcrumbs only where they improve orientation.
+
+If the player equips successfully, check whether the resulting loadout is visible from the lobby. The task doesn't end at the click. It ends when the player can verify the desired ability is active and return to the intended activity.
+
+See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].

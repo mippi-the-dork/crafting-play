@@ -50,3 +50,36 @@ Imagine three off-screen threats from roughly the same direction. Three arrows s
 Test whether important HUD elements remain readable over bright effects, dark spaces and rapid camera movement. Test the maximum expected simultaneous cues, not just a quiet test room. Include larger text and optional HUD settings.
 
 A HUD shouldn't be the sole source of required information if players can disable it. An alternative presentation might be a world cue, a supported audio signal or an accessible reference. See [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|Diegetic and Non-Diegetic Interfaces]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+
+## Compare two layouts during the same decision
+
+Greybox a combat encounter with a shielded enemy preparing a charge. The player is aiming at the enemy with two rounds remaining, has low protection and receives a side objective update. A supply pickup is nearby. All five pieces of information may matter, but they don't all demand attention at the same moment.
+
+### Layout A: competing priorities
+
+![Wireframe A. Reticle and enemy windup are crowded by the objective update, pickup notice and low-ammo warning. Health and ammunition remain in the corners.](/img/crafting-play/hud-competing-priorities.svg)
+
+In this layout, three notices can enter the area around the reticle. The player needs to look through them to read the windup. Making every notice more prominent would worsen that problem. The issue isn't necessarily the amount of information, but the timing and placement of each notice.
+
+### Layout B: priorities based on the current action
+
+![Wireframe B. Enemy windup and reticle have a clear central area. Health and low ammunition are in fixed corners, pickup is near the lower edge and the objective update is queued.](/img/crafting-play/hud-context-priorities.svg)
+
+The revised example retains health and ammunition in stable positions. It queues the optional update until the immediate threat has passed. The pickup prompt is outside the target area and is only relevant while the player can interact with it. The enemy animation remains visible through the reticle.
+
+| Information | Rule during the charge |
+|---|---|
+| Charge windup | Keep world animation unobstructed |
+| Low ammunition | Emphasize fixed ammo display |
+| Low protection | Retain readable state |
+| Optional objective | Queue until safe |
+| Supply pickup | Show only when eligible |
+
+These are illustrative wireframes, not finished art or a recommended universal HUD layout. An objective that expires during combat might need immediate presentation instead of queuing. Test the actual deadline and the action it requires.
+
+Run the same encounter with both layouts. Rotate the order between groups. Record whether players identify the charge before impact, choose a valid response and know how many rounds remain. Ask what happened to the objective update afterward, including whether they can retrieve its details. Keep the gameplay timing and camera motion identical.
+
+> [!tip] Don't test only the ideal frame
+> Check the same collision at larger text scales, supported aspect ratios and against bright effects. Protect the underlying gameplay cue even when a notice wraps or several eligible prompts compete.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] to distinguish a meaningful prioritization decision from an avoidable presentation conflict. The archived [Xbox Accessibility Guidelines for additional cues](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) provide guidance on conveying information through more than one channel.

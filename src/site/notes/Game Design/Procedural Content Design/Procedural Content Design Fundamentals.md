@@ -42,6 +42,26 @@ You can do this without coding a generator. The paper exercise helps separate de
 
 See [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] for an exact finite example.
 
+## Establish an output contract with paper modules
+
+Take three paper cards for each slot in [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Field Station]]. Each card shows its module identifier, pressure, granted item or requirement. Draw one card from each group. The designer specifies the relationships, while the generator or paper process selects combinations.
+
+For example, Survey, Locked Gate and Bridge satisfies the item requirement and uses five pressure units. Ravine, Locked Gate and Tunnel also uses five, but fails both item requirements. These examples separate the selection process from the rules that establish whether a result is acceptable.
+
+| Layer | Required decision |
+|---|---|
+| Input | Which cards and limits exist |
+| Selection | How choices are made |
+| Validation | Which outcomes may be used |
+| Repair | Which choices can change |
+| Experience | What players actually decide |
+
+If the design goal is varied preparation, inspect the accepted outputs. None of the seven baseline valid missions includes Ravine. It is possible to author a card that never reaches the player under the current constraints. Check whether eliminating that approach is intended or whether the budget and requirements accidentally exclude it.
+
+Choose a quality objective only after the minimum validity rules are clear. For example, you might prefer missions with different route planning demands or avoid repeating an extraction three runs in a row. An objective score should not allow a mission with an inaccessible beacon to pass.
+
+The rule set is deliberately small. Expand it only when you know which new decision the added module is meant to create. Use [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]], [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] to divide this work.
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).

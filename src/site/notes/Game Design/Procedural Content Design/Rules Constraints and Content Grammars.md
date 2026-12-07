@@ -42,6 +42,53 @@ You can generate the preparation first and restrict the challenge choices, or ge
 
 Decide which contract matters at each stage. The beacon should remain after the challenge regardless of which expansion was selected. See [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
 
+## Work through a rejected expansion
+
+Create a small grammar with two variable slots and three fixed moments. Entry leads to Preparation, Challenge, then Beacon and Exit. Preparation may contain a key cache or medical cache. Challenge may contain a locked gate or patrol. The two caches both connect to either challenge geometrically.
+
+```mermaid
+flowchart TD
+    A[Entry] --> B[Preparation]
+    B --> C[Challenge]
+    C --> D[Beacon]
+    D --> E[Exit]
+```
+
+The local socket rule says each selected room must have an entrance and exit that match its neighbors. The mission-wide rule says a locked gate needs a key previously acquired along the reachable route. Set a pressure limit of four units. Key cache costs one, medical cache costs zero, gate costs two and patrol costs four.
+
+| Preparation + challenge | Pressure | Result |
+|---|---:|---|
+| Key + gate | 3 | Accept |
+| Key + patrol | 5 | Over budget |
+| Medical + gate | 2 | Missing key |
+| Medical + patrol | 4 | Accept |
+
+All four candidates satisfy the local socket rule. Only two satisfy the global item and pressure constraints. Placing a key after the locked gate would preserve the total contents but fail the reachability rule.
+
+### Propagate constraints before committing
+
+Suppose the generator selects the medical cache first. The locked gate can now be excluded because there is no other key source. The patrol is eligible at pressure four. If the designer pins both a medical cache and a locked gate, the candidate is impossible under these rules.
+
+```mermaid
+flowchart TD
+    A[Medical cache pinned] --> B[Gate candidate]
+    B --> C{Key reachable?}
+    C -->|No| D[Reject gate]
+    D --> E[Try patrol]
+    E --> F{Budget fits?}
+    F -->|Yes| G[Accept]
+    F -->|No| H[No valid branch]
+```
+
+The second flow assumes the gate is replaceable. If it is pinned too, return a conflict rather than trying the patrol. Don't silently change a protected authored choice. Use a fixed attempt limit or enumerate the remaining candidates, then return an explicit failure if no valid branch remains.
+
+> [!warning] Valid pieces can form an invalid whole
+> A connection rule doesn't establish that the player can complete the sequence with their available abilities and resources. Validate the full route with the relevant state.
+
+Try reducing the budget to two and enumerate again. Neither of the baseline valid combinations fits. A retry cannot resolve mutually incompatible requirements.
+
+Chapter 5 of the [authors' PCG textbook](https://www.pcgbook.com/) introduces grammars and L-systems for vegetation and levels. Dormans and Bakkes distinguish mission structures from spatial structures in their [2011 paper and institutional publication record](https://research.hva.nl/p/en/research-outputs/generating-missions-and-spaces-for-adaptable-play-experiences). The small grammar above is an original teaching exercise.
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).

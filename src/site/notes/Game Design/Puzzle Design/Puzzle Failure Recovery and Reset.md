@@ -60,3 +60,29 @@ A generated variant should not rely on hidden recovery to compensate for an inva
 Undo and reset can be generous without revealing the solution. If a player makes an illegal move, keep the preceding valid state where the design permits it. Show which part of the move was rejected. This is different from automatically repairing a bad move and quietly producing a successful result.
 
 The [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Relay Workshop rejection example]] compares a generic error cue with feedback showing the cause, then separately changes the recovery cost. Choose which question is important to the puzzle before changing both at once.
+
+## Test reset across connected systems
+
+Use the pressure platform from [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|Systemic and Physics-Based Puzzles]]. A crate and weights provide the supported load. The gate latches after success. The puzzle grants no inventory reward, but registers completion with the mission.
+
+Suppose a weight rolls down a slope outside the reset volume. Restoring a new weight at its original position without removing the original duplicates it. A later system might then count both.
+
+| State to restore | Reset behavior before success |
+|---|---|
+| Puzzle objects | Remove or restore owned instances |
+| Positions and velocity | Restore stable initial state |
+| Supported load | Recompute from restored objects |
+| Hold timer | Clear elapsed time |
+| Gate | Return to closed state |
+| Mission completion | Unchanged if not completed |
+
+After success, the game may allow physical reset for replay without revoking permanent completion. That is a different operation from an initial reset. Specify its effects separately.
+
+Test a reset while the crate is falling, while the timer is at 0.4 seconds and just after the latch opens. For the last case, establish whether the completion record was already committed. When reset and completion arrive in the same update, the agreed ordering determines whether the puzzle completed.
+
+Use unique puzzle-owned object identifiers rather than counting every matching object in the scene. The precise technical implementation is an engineering decision, but the design contract needs to describe what a player expects to remain, disappear or reset.
+
+> [!warning] Recover the problem without manufacturing resources
+> Reset must not create another copy of an object that still exists elsewhere or allow a committed reward to be claimed again. Check ownership and persistent state at the reset boundary.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] for the distinction between transient objects and persistent records.

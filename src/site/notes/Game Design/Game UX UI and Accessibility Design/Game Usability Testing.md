@@ -53,6 +53,34 @@ Record the attempted path, requests for help, misleading cues and player explana
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]] to interpret the evidence. Run the revised flow with a fresh participant group where possible so familiarity doesn't hide the original problem.
 
+## Record a decision before counting success
+
+Use the two HUD wireframes from [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] as a starting point for a playable test. The task is to avoid the charge, continue fighting and find the optional objective afterward. Don't tell the player which part of the HUD to look at.
+
+For each run, record whether they noticed the windup, when a response began and what response they attempted. If the player survived by taking damage, the encounter may be mechanically completable without the intended cue being understood.
+
+### Copy-ready observation sheet
+
+```text
+Participant experience:
+Variant and presentation settings:
+Prior exposure:
+Task and starting state:
+Cue noticed before response:
+Response attempted:
+Actual result:
+Prompt or assistance required:
+Information retrieved afterward:
+Observed misunderstanding:
+Retest to isolate cause:
+```
+
+Use the same encounter and starting state for the second variant. Counterbalance presentation order where practical. An experienced player may dodge based on memory of the first run, so record that exposure and don't treat repeated runs from one person as independent participants.
+
+Compare completion with independent completion. A player who succeeds after the moderator explains the low-ammunition display gives useful evidence about that display, but should not be counted as succeeding without assistance.
+
+Apply the same record to a menu task. The player may reach the right screen after several incorrect branches. The navigation route helps identify a labeling or information architecture problem that a success percentage alone would miss.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).

@@ -48,6 +48,25 @@ Test larger text and longer localized labels. If a compact layout can't fit them
 
 Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for the wider design-system philosophy and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] for access requirements.
 
+## Test priority when multiple notices arrive
+
+Consider a game that can display a threat warning, a missed interaction, a resource change and a cosmetic unlock in the same second. Giving all four the largest text and strongest animation leaves no clear hierarchy. Classify each notice by the action it requires and the cost of delaying it.
+
+| Notice | Immediate action? |
+|---|---|
+| Incoming hazard | Yes |
+| Rejected interaction | If attempting it |
+| Resource change | Depends on current decision |
+| Cosmetic unlock | Usually no |
+
+For this example, keep the incoming hazard in the gameplay view, show rejection near the interaction target only while relevant, leave the resource display in its usual position and queue the unlock. If a resource change makes the current action unavailable, promote that information through the same real state rather than generating an unrelated notification.
+
+Test longer labels, larger text, narrow aspect ratios and multiple instances of the same warning. Avoid stacking critical information in a fixed-size area that clips when text wraps. The notice should have a known lifetime and dismissal rule. Queued information needs a place where the player can retrieve it afterward.
+
+A display can be visually consistent without treating everything equally. Choose a stable location for an information class, then let its emphasis reflect the current decision.
+
+Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] for the two encounter wireframes and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] for the relationship between the notice and the actual gameplay state.
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [101](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-101-text-display) (Text display), [102](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-102-contrast) (Contrast) and [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues).

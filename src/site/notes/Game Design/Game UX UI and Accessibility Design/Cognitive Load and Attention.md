@@ -51,6 +51,25 @@ Support context restoration and make task status visible. For an onboarding sequ
 
 Use [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information Architecture for Games]] and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]]. A useful cognitive-load investigation identifies the specific demands competing for attention, not just whether the screen feels busy.
 
+## Isolate information competition from difficulty
+
+Use the shield charge encounter from [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]]. Keep the attack timing, combat difficulty and ammunition identical. In one version an optional objective update appears during the attack windup. In the other, it appears after the immediate threat passes and can be retrieved in the journal.
+
+Ask players to respond to the attack and then identify the optional objective. Record which cue they noticed first, what action they chose and whether they could still find the objective afterward.
+
+| Observation | Possible cause |
+|---|---|
+| Sees windup but responds late | Decision or execution demand |
+| Misses windup while reading notice | Competing cue |
+| Avoids charge but forgets objective | Interruption or memory |
+| Misses both | Investigate perception and task demands |
+
+A slower response isn't proof of higher cognitive load. There may be a mechanical delay, an unfamiliar control or an unreadable animation. Use the event log and the player's explanation to investigate competing interpretations before changing attack timing.
+
+Try a separate variation where the objective has a real deadline that overlaps the charge. Now resolving the conflict may be part of the intended game. Players need enough information to decide which demand to prioritize. Delaying the notice until after its deadline would remove that choice.
+
+Record the intended demand and the nuisance demand before changing the interface. If you remove the nuisance while keeping the meaningful decision, the resulting encounter is easier to read without necessarily becoming an easier combat problem.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).
