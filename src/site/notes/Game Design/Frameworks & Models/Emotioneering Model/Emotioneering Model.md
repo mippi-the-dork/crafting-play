@@ -91,9 +91,13 @@ Horror often relies on uncertainty and threat, while adventure may invite discov
 
 A character's response to an event can change how the player interprets it. Let narrative beats make sense in the context of what the player has done, and leave room for conflicting feelings.
 
+A companion who promises to hold a door open can establish trust through action rather than additional dialogue. Later, the player may have an opportunity to reciprocate by diverting power to the companion's route. The emotional context depends on both moments being understandable. Test whether people remember the earlier help and whether they perceive the later choice as their own decision rather than a scripted requirement.
+
 #### **Visual and Audio Consistency:**
 
 Choose an art and audio direction that supports the scene and gives useful gameplay information. Intentional contrast can be powerful: cheerful music in a disturbing location may make the player uneasy.
+
+A quiet medical station can support a sense of safety, but if the same alarm sound is used for decorative equipment and actual danger, the player may not trust that safety. Separate the mood-setting layer from the critical gameplay signal. Then test the scene both during quiet exploration and during the event that changes its state. Art and audio can create a deliberate contrast without obscuring what happened.
 
 #### [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigating Player Expectations\|Player Expectations]]:
 
@@ -102,6 +106,8 @@ Identify the expectation before subverting it. The player must understand enough
 #### **World-building and Atmosphere:**
 
 World-building and environmental storytelling can imply what happened before the player arrived. A neglected room beside a carefully maintained one can communicate grief or duty without an exposition dump.
+
+A workshop with unfinished repairs, labelled tools and a recently emptied workbench can imply that its owner left in a hurry. Place the evidence where the player has time and reason to inspect it. If understanding the owner's absence is required for a later decision, provide more than one opportunity to encounter the relevant information. Optional details can enrich the interpretation without becoming mandatory reading.
 
 #### **[[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing]]:**
 
@@ -116,6 +122,8 @@ In a rescue game about obligations to others, carrying a survivor may prevent th
 #### **Iterative Theme Evaluation:**
 
 Test whether people understand the theme in the playable sequence, not only in the script. Ask them what they think the scene is about before explaining the intended meaning.
+
+For a story about responsibility, compare how the theme appears in optional resource decisions, required objectives and consequences. If the game's most profitable strategy repeatedly rewards abandoning people, that may complicate the theme in an intentional way or contradict it unintentionally. Ask players what they thought the game valued and which interactions led them to that conclusion. The answer can guide a mechanical revision as much as a narrative one.
 
 #### **Cross-functional Collaboration:**
 
@@ -147,6 +155,8 @@ Change an objective when the original experience no longer serves the game or th
 
 Telemetry can tell us which routes people chose, when they paused or where they stopped. It cannot tell us why without other evidence. Pair relevant event logs with interviews or observation, and collect only what is needed.
 
+A player spends several minutes beside an injured NPC before moving on. A telemetry event can establish that the character remained nearby, but it cannot establish concern. The player might have been checking inventory, waiting for an ally or away from the controller. Combine the event with the observed context and a neutral interview question. Avoid tagging a behavior in telemetry as a particular emotion when it only measures an action.
+
 #### [[Game Design/Frameworks & Models/Emotioneering Model/Post-Launch Assessment\|Post-Launch Assessment]]:
 
 Review feedback, support tickets and opt-in surveys alongside behavior. Reviews are self-selected and may emphasize unusually strong reactions. Don't infer retention caused by emotion just because the two appear together.
@@ -154,6 +164,8 @@ Review feedback, support tickets and opt-in surveys alongside behavior. Reviews 
 #### **Benchmarking Against Objectives:**
 
 Compare observations against a documented target and baseline. A stronger concern rating might support a change in the companion sequence, but a lower completion rate might reveal an unintended obstacle.
+
+If a revised encounter increases the proportion of testers who understand a companion's risk but does not change their self-reported concern, the two results should remain distinct. The improved explanation might establish a necessary condition for the emotional experience without guaranteeing it. Decide whether another test needs to address the relationship, the stakes or the presentation. Record the baseline alongside the revised result instead of selecting whichever measure looks more favorable.
 
 #### **Continuous Improvement:**
 
@@ -199,9 +211,13 @@ A persona is a research-informed fictional profile used to communicate common ne
 
 Recruit relevant participants, ask about play context, experience, habits, interests and access needs. Gather demographic information only where relevant and appropriate. Don't infer preferences from demographics alone.
 
+Recruitment for a stealth game could include players familiar with stealth systems and people who are comfortable with action games but new to stealth. Observe both groups using the same readable starting situation without requiring identical skill. Differences may indicate where genre conventions need explanation. Record access needs and experience relevant to the task, without inventing a demographic persona from a handful of anecdotes.
+
 #### **Interviews and Surveys:**
 
 Ask for examples of actual experiences: What did you do? What did you expect? What made you stop? Avoid asking leading questions such as 'Wasn't that scene sad?'
+
+After a scene where a friend leaves the group, begin with an open question about what stood out. Ask what the player expected before the departure and what they think has changed afterward. If you also use an emotion rating, record the exact question and scale. A prompted rating and an unprompted explanation provide different kinds of evidence. Neither needs to be treated as the single correct response.
 
 #### [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Creating Detailed Personas]]:
 
@@ -234,6 +250,8 @@ The map makes a problem visible to people who weren't at the playtest. It links 
 #### **Behavioral Patterns:**
 
 Look for patterns in approaches, session length, choices and quitting points. Consider alternative explanations for the same behavior, such as interruption, accessibility or prior experience.
+
+If players repeatedly avoid a particular room, compare whether they recognized its purpose, expected a threat or found an alternate route more useful. A pattern can be helpful even when the underlying reason is still uncertain. Create a test with an altered cue while preserving room contents and access cost. If avoidance persists, the cause may be less about the information presented than the action the room requires.
 
 #### **Prioritize Emotional Factors:**
 
@@ -282,6 +300,8 @@ Include representative players and ask them to describe what happened in their o
 ##### **Adaptability to Player Feedback:**
 
 Respond to the problem behind a suggestion. A request to remove patrols might be about unpredictability rather than the presence of enemies.
+
+A player who asks for a companion to stop talking may dislike the frequency of repeated instructions rather than the character. Check when the dialogue occurs and whether the player has already learned the relevant information. Compare a version with fewer repeated lines while keeping the character's important interactions intact. This addresses the feedback without prematurely removing the relationship the design is trying to establish.
 
 ##### **Consistent Emotional Tone:**
 
@@ -778,6 +798,25 @@ The diagram describes authored opportunities, not a sequence of emotions every p
 | After the choice | Can the player recognize what their decision changed? |
 
 If the player never understood the survivor was in danger, increasing the intensity of the music won't repair the missing information. First test the player's understanding, then investigate how presentation and consequences affect their response.
+
+## Exercise: compare an emotional opportunity without changing the outcome
+
+Two versions of a fictional rescue have identical routes, time limits, resource costs and rewards. In version A, the player encounters the survivor only when the rescue begins. In version B, the survivor has previously helped the player escape a hazard. The rescue's mechanical outcome doesn't change.
+
+| Observation | Why record it |
+|---|---|
+| Player's explanation of the survivor's role | Checks whether the previous interaction was understood |
+| Time spent considering the rescue options | Identifies a behavior to investigate |
+| Route selected | Records the actual decision |
+| Reason given for the route | Helps distinguish efficiency, care and other explanations |
+| What the player remembers afterward | Identifies which details stood out |
+
+Don't infer an emotional response from the length of the decision alone. A long pause can reflect uncertainty about the controls. Compare the observed behavior with the player's explanations and whether they understood both options.
+
+> [!example]- Interpret an unexpected result
+> If players in both versions choose the quickest route, their behavior is identical at that decision point. They may still describe very different reasons for doing so. If version B produces a clearer sense of obligation but no route difference, that is useful evidence about the relationship, not a failure to alter the route.
+
+A follow-up test might examine whether the relationship changes the player's decision when helping carries a known cost. Preserve the possibility that some players value efficiency and others value the relationship. You are investigating whether the design gives them a meaningful emotional opportunity, not requiring a particular response.
 
 ## Further Reading
 

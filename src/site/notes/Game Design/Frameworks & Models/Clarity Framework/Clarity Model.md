@@ -356,21 +356,31 @@ Think of a play interaction as a loop. The player acts on their current understa
 
 The player decides what they want to accomplish, based on what they currently believe. For example, they want to dodge a swing.
 
+A useful intent record includes both the goal and the player's current prediction. Someone trying to cross a gap may believe the jump is possible from a standing start, while someone else knows a running jump is necessary. Ask for the prediction before the attempt. Afterward, the player may reinterpret what they originally expected based on the result. The distinction matters when deciding whether the level needs a different approach path or the jump needs tuning.
+
 #### Stage 2: Action Execution
 
 The player presses the relevant input. The input system receives a request. They may choose the wrong action, or the request may arrive while the character is unable to perform it.
+
+Separate the input event from the accepted gameplay request. A recorded button press proves the device sent an input, not that the character was allowed to act. If a jump request happens during a landing lock, establish whether the rule rejects it, buffers it for later or starts a second action. The designer should agree on the intended outcome with engineering before asking animation or audio to supply confirmation.
 
 #### Stage 3: Game State Update
 
 The game's rules determine whether the dodge begins, costs stamina, changes movement or enters a recovery state. The game may reject the request. Chance and networked events can also affect state.
 
+A useful debug view can show the state before the request, the eligibility result and the state afterward. For a dodge, record stamina before and after, the active movement state and the reason for rejection if applicable. If stamina is spent without starting the dodge, the state log may reveal a transaction problem that no visual polish can resolve. Compare one successful request and one rejected request under controlled conditions.
+
 #### Stage 4: Signal Transmission
 
 The game presents the result through motion, sound, effects, a resource display or another signal. The presentation should distinguish the relevant outcome. A request that failed shouldn't look like a completed dodge.
 
+Confirmation and consequence are different pieces of information. A door handle moving can confirm that the player attempted an interaction, while a latch sound and opening motion communicate that the door actually unlocked. If the interaction fails, the initial animation might still play, but the outcome needs its own signal. Test the result from the distance and camera angle where the player normally initiates the action.
+
 #### Stage 5: Mental Model Update
 
 The player interprets what they perceived. They may conclude that they dodged too early, ran out of stamina or that the controls didn't work. Their interpretation guides their next attempt.
+
+Use a second encounter to test whether the player learned the rule. If a shield glows when it blocks damage, present a different shielded enemy without an additional instruction. Observe whether the player tries the same counter and ask what they expected it to do. Recognizing the original cue in isolation establishes less than using the information to predict an unfamiliar situation.
 
 ### 4.2 Signal Degradation and Breakdown Analysis
 
@@ -383,6 +393,8 @@ The player interprets what they perceived. They may conclude that they dodged to
 | Interpretation differs | Player sees the event but draws a different conclusion | Prior conventions, cue meaning and expectations |
 
 An apparent clarity problem can be a real mechanical bug. Don't solve a missing state change by adding a more impressive effect.
+
+Investigate the first place where expected and actual information diverge. A failed dodge may originate in the player's input device, an action eligibility rule, animation delay or an incorrect interpretation of a telegraph. Record each stage against the same attempt. Avoid collecting a clean clip of the animation from a different run and treating it as evidence of what the player actually saw during the failure.
 
 ### 4.3 Signal Transmission Priority Matrix
 
@@ -446,13 +458,19 @@ A player may need different support when encountering a new rule than when using
 
 Provide examples, readable cues and a safe chance to try important actions. A new player may not recognize a familiar genre convention. Test the first encounter without telling them what the cue means.
 
+For a first encounter with a charged attack, let the player see its warning without camera obstruction and give them an opportunity to try the counter without losing substantial progress. Follow it with a normal encounter that uses the same warning under slightly greater pressure. Success in the first encounter may be the result of following instructions. Success in the second gives you a better indication that the player understood the rule.
+
 #### 2. Intermediate Phase: Pattern Recognition and Signal Efficiency
 
 Once players recognize basic rules, give them variations to learn when each rule matters. Reduce repetitive prompts where appropriate, but keep essential signals available.
 
+Introduce a second attack that shares the same opening motion but has an identifiable difference before commitment. This tests whether the player learned a meaningful cue or merely reacted to any movement. Keep the old attack available as a comparison. Removing all hints at this stage may make the test harder without teaching anything new. Reduce only the guidance that no longer serves a decision.
+
 #### 3. Expert Phase: Precision and Information Density
 
 Experienced players may prefer less instructional clutter and access to detailed information such as timings or advanced statistics. Others may still benefit from strong cues. Don't equate expertise with a need for less accessible output.
+
+An expert option might expose exact cooldown numbers while the default presentation uses a readable ready or unavailable state. Both should agree with the same underlying timer. If the number reaches zero before the ability can actually execute, the expert display is less useful than the simple one. Test transitions and interruptions, not only a cooldown that runs to completion.
 
 ### 6.2 Dynamic Signal Adaptation Matrix
 
@@ -476,13 +494,19 @@ These are common diagnostic possibilities. Don't apply the proposed fixes blindl
 
 A relevant actor blends into a background where the design expects immediate recognition. Inspect lighting, camera distance, moving objects and the silhouette. A stronger outline or changed background can help, but deliberate stealth camouflage may be central to the mechanic.
 
+Capture a short clip from the normal gameplay camera, then inspect the silhouette against the background at the moment a response is required. Check whether the problem persists when secondary effects are disabled. A useful comparison changes one variable, such as background value, while preserving enemy behavior. If recognition improves, you have a more specific art direction problem than a general request to make the enemy brighter.
+
 #### 2. Particle Saturation (VFX Noise)
 
 Overlapping effects hide an enemy pose or route boundary. Reproduce the busiest moment. Try reducing the scale, opacity or duration of low-priority effects before removing information the player needs.
 
+Imagine three friendly attacks landing as an enemy begins its windup. The player needs to recognize the windup even if the friendly effects are individually attractive. Set up this exact overlap in the greybox or test map. Give the critical warning a predictable priority and let art and engineering determine how to manage competing effects. Verify that removing low-priority particles doesn't erase important hit confirmation.
+
 #### 3. Ambiguous Hazard Boundaries
 
 A damage trigger extends beyond what the player reasonably expects, or a safe-looking surface behaves as a hazard. Inspect the trigger and supporting cues from playable viewpoints. Exact geometric matching isn't always necessary, but the boundary needs to make sense within the task.
+
+Place a marker at the actual edge of the damage volume in the test build. Approach from several angles, including diagonally, and compare the apparent edge with the first damaging position. A flame effect that fades into transparency may not communicate a precise safe boundary. Where the player is expected to judge that boundary reliably, offer a more grounded shape or change the rule to match the readable space.
 
 ### 7.2 Mechanical and Combat Anti-Patterns (State and Frame Data Tier)
 
@@ -490,13 +514,19 @@ A damage trigger extends beyond what the player reasonably expects, or a safe-lo
 
 A weapon seems to miss but still deals damage. Check collision sweeps, animation timing, target motion, latency and any intentionally forgiving volumes. Fix the cause rather than demanding an exact mesh fit in every situation.
 
+In a slow-motion capture, label the attacking pose, start and end of the damage interval, contact position and the defender's movement. Then recheck at the normal speed. A sweep may legitimately connect between rendered poses, especially during fast motion. Determine whether the volume is serving reliable play, then make the visible attack and its timing support that rule. Ask engineering to help establish a reproducible case rather than guessing at collision from a screenshot.
+
 #### 2. Phantom Startup (Untelegraphed Attacks)
 
 A player takes damage before recognizing the relevant threat. Determine whether anticipation, reaction, positioning or prior learning is supposed to be the counter. A cue suitable for one response may not be suitable for another.
 
+A sudden attack can be fair when the decision was meant to happen earlier, such as choosing not to stand beside a known trap. It becomes a different problem if players must react to a warning that only appears after damage is committed. Identify the earliest reliable information the player had. Test whether a player who understands the rule could choose an effective response before the last opportunity closes.
+
 #### 3. Opacity of State (Hidden Status Shift)
 
 A rule changes without enough feedback, such as an enemy becoming invulnerable. If the player needs to adapt, use a distinct reaction, symbol, sound or behavior. Some hidden states can remain hidden when their uncertainty is the intended challenge.
+
+When an enemy's armor breaks, the state transition should persist for as long as the vulnerability matters. A short spark at the moment of transition may be missed while the camera is turning. A changed stance or exposed weak point can communicate the ongoing state. Test whether someone arriving after the transition can still determine which attack is now effective.
 
 ### 7.3 Affordance and World Logic Anti-Patterns (Physics and Collision Tier)
 
@@ -504,9 +534,13 @@ A rule changes without enough feedback, such as an enemy becoming invulnerable. 
 
 A route looks traversable but a hidden barrier blocks it. Inspect the view from which players approach. A visible obstruction, altered layout or consistent boundary convention may be sufficient. Invisible collision can be useful to manage edge cases, but shouldn't regularly contradict the intended world.
 
+Test the route from a player's intended approach rather than looking down at the level from the editor. A narrow decorative opening may read as a shortcut even when collision fills it. If the route is intentionally unavailable, make that boundary clear without turning every blocked surface into a fence. If the opening is supposed to work, check actual character dimensions and traversal rules before changing the environment.
+
 #### 2. Broken Object Grammar (Inconsistent World Rules)
 
 Two visually similar objects behave differently when the player expects the same interaction. Establish a shared convention or a readable reason for the exception. Not every asset needs identical behavior, but repeated uncommunicated exceptions weaken the player's ability to reason.
+
+A warehouse may contain ten identical crates, but only two can be pushed. If players need to infer which are movable, the distinction has to exist before the attempted push or be discoverable through a consistent low-cost interaction. Test an unfamiliar crate using the existing convention. Content authors need a way to identify and validate exceptions so the rule does not quietly deteriorate as the world grows.
 
 ### 7.4 Audiovisual and Tactile Feedback Anti-Patterns (Sensory Tier)
 
@@ -514,9 +548,13 @@ Two visually similar objects behave differently when the player expects the same
 
 A relevant cue is hard to hear beneath music, ambience or repeated effects. Test audio priority, frequency overlap, volume options and alternate cues. Don't require hearing as the only way to access essential information when another cue can communicate it.
 
+Schedule the cue in the busiest expected mix and record whether testers can identify what it announces, not just whether they hear a sound. Audio can help determine whether priority, competing frequencies or spatialization are the issue. Repeat with sound reduced or disabled to check the alternative cue. Raising the volume of every important sound risks making the competition between signals worse.
+
 #### 2. Floaty Impact (Missing Impact Feedback)
 
 The visual and audio response doesn't convey the force or consequence intended for an action. Check state confirmation and attack timing first. Compare different impact reactions, sounds or hit-stop. A small reaction might fit a weak attack better than a large camera impulse.
+
+Compare two recordings of the same hit with damage and movement unchanged. In one, the target reacts when the hit is accepted. In the other, the reaction is delayed until a later animation event. Ask which action players believe registered and observe whether they repeat the input. If the actual rule is wrong, correct it first. If the rule is correct, the comparison can help isolate feedback timing from damage balance.
 
 ### 7.5 Anti-Pattern Diagnostic Summary Table
 
@@ -612,17 +650,25 @@ Greyboxing means prototyping the geometry and functional behavior before investi
 
 Record a player attempting an action. Ask what they expected before giving them the correct answer. For example, "When did you think the attack was going to land?" tells you more than "Was that fair?"
 
+Write the question so it does not reveal the intended answer. Instead of asking whether the red border meant the ability was unavailable, ask what the player believed would happen if they pressed the button. Record their wording and the preceding state. Compare players who succeeded with players who failed. A correct result can come from guessing and a failed attempt can follow an accurate prediction.
+
 #### Step 2: Signal Transmission Audit (Sensory Output Verification)
 
 Inspect whether the relevant cue existed, when it became visible or audible, and what competed with it. Compare the player's viewpoint and settings with the content authoring view.
+
+For a test involving a door request, record the prompt, accepted input, latch motion, sound and actual change of state in one pass. Identify signals that are absent, late, competing or ambiguous. Store a clip or event capture alongside the issue. That gives the discipline responsible for the presentation a concrete case to reproduce rather than a subjective request for more clarity.
 
 #### Step 3: Frame and Geometry Audit (Physical and Temporal Precision)
 
 Record input time, accepted action time, active hit events and relevant collision. Inspect the relationship between the simulation and what was displayed. Frame counts depend on framerate and update behavior. Use elapsed time and frame information appropriate to the implementation.
 
+Use a consistent capture clock when comparing input, gameplay and presentation events. If events are recorded on different clocks, document synchronization uncertainty. For a collision issue, capture the relevant shapes and their transforms, not just the animation pose. Repeat with representative frame rates or latency where applicable. A timing difference measured in one captured run is not automatically the same as the player's available reaction time.
+
 #### Step 4: Rule Engine Verification (Backend Behavior)
 
 Check the expected rule against what actually happened. An inconsistent outcome can come from state logic, chance, latency or a bug. Work with engineering where necessary. Latency and network synchronization are not solved only by tuning the telegraph.
+
+Create a minimal fixture with the initial state, action, expected state and observed state. Include one nearby boundary case: for example, a dodge with exactly enough stamina and one with a point less. The gameplay rule should produce the expected result regardless of the chosen effects or HUD. Once that is established, use the same cases to verify that the player can recognize the two outcomes.
 
 ### 8.2 Grey-Box Readability Diagnostic Matrix
 
@@ -730,6 +776,27 @@ Create a reusable route-state component or shared authoring contract with the te
 Test the pattern in a second location without teaching it again. See whether players can infer its meaning and whether a different designer can author it correctly. A successful local fix is not enough to establish a reusable pattern.
 
 [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] helps identify the mismatch between the actual rule and the player's belief. Clarity goes further by asking how that meaning remains reliable across content and across production. See [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|reusable gameplay patterns]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise\|the design tooling practice exercise]].
+
+## Worked diagnosis: the door that refuses to open
+
+A player reaches an exit in a fictional stealth level. The prompt says Open, the character reaches for the handle, and the door stays shut. Several testers interpret the outcome as a broken input.
+
+| Evidence captured | Expected | Observed |
+|---|---|---|
+| Input | Request received | Received |
+| Eligibility | Power required | Rejected: no power |
+| State | Remains locked | Remains locked |
+| Prompt | Explain unavailable state | Still says Open |
+| Feedback | Distinguish rejection | Generic handle movement |
+
+The mechanic is working according to its current rule. The prompt describes an action the player cannot perform, and the feedback makes rejection look like a failed input. Increasing interaction speed or removing the power requirement would address a different problem.
+
+> [!tip] Test both states
+> Restore power while the player is standing near the door. Check whether the prompt updates without requiring the player to leave and reenter the interaction range. Then remove power again and verify the reverse transition. A correct initial prompt is not enough if it becomes stale.
+
+Use a second door with the same power rule. A shared solution should make the state readable there without individually editing the prompt or duplicating the interaction logic. Have another designer author the test door using the existing shared component. Record whether they needed an exception and why.
+
+Success is not simply that more players open the door. Look for an accurate explanation of why it was unavailable, an appropriate attempt to restore power and recognition of the changed state afterward. If players understand the rule but cannot find the power source, investigate navigation as a separate issue.
 
 ## Further Reading
 

@@ -238,6 +238,8 @@ The relationships below are Crafting Play integrations with other frameworks. So
 
 [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] separates actions, gameplay and experience. For example, pressing dodge is an action, the invulnerability window and enemy timing belong to gameplay, and the player might experience relief or pride. The same rules can produce different responses.
 
+A climbing game may let the player jump, grip and rest. The gameplay arises from the relationship between those actions, available holds and grip depletion. The emotional interpretation might be excitement from a risky shortcut or fear of a fall. A designer who changes the grip rule should test both the resulting route choices and the players' explanations, rather than treating the label attached to a verb as a fixed emotional outcome.
+
 #### Systemic Alignment Rules
 
 Start with an observed action or an emotional target. Trace both directions between player choices and system behavior. Test alternative explanations before changing the rules.
@@ -251,6 +253,8 @@ Start with an observed action or an emotional target. Trace both directions betw
 | Mechanics | Limited health and a dodge window | Possible survival motive |
 | Dynamics | Players bait an attack then dodge | Threat management and timing |
 | Aesthetics | Tension and mastery | Possible fear, excitement, pride |
+
+For a gathering game, a limited bag is a mechanic. Choosing which items to carry home and which to abandon is a dynamic. The experience may involve satisfaction, tension or discovery. The collecting category of the 6-11 Framework helps formulate a question about that behavior. It doesn't establish that the player's motivation is collection. Someone may be gathering materials because they want to help a friend.
 
 #### Narrative Integration via RMDA
 
@@ -270,6 +274,8 @@ Start with an observed action or an emotional target. Trace both directions betw
 #### Systemic Interaction Rules
 
 Separate fear of the fictional threat from frustration with the interface. Players can feel both. Let visual and audio cues reinforce each other, and avoid treating sensory appreciation as proof that information is understood.
+
+In a chase, a missed jump might produce fear of the pursuing threat, anger toward unclear controls or both. Hold the enemy speed constant while comparing two versions of the jump feedback. If failure explanations shift toward understandable movement mistakes, the change may have improved the player's understanding even if failure frequency remains similar. Don't use a faster pursuer to compensate for a problem with the jump.
 
 ### 4.4 Integration with the DDE Model (Design, Dynamics, Experience)
 
@@ -307,6 +313,8 @@ The published [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]]
 
 Competition and collecting can help a task or distract from it. Verify whether the learner can apply the lesson outside the exact game loop.
 
+Suppose an educational repair game gives a trophy for fixing the most machines. The player can compete by swapping parts at random until the machine runs, or by applying the intended diagnostic skill. If both approaches receive the same trophy, competition may favor the wrong behavior. Give the player a reason to evaluate evidence before committing to a repair, and compare their later diagnosis on a different machine.
+
 ### 4.8 Integration with the SSM Framework (System Space & Story Space)
 
 The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] discusses system space and story space. Consider whether the rules and fiction give players compatible reasons to act.
@@ -317,9 +325,13 @@ The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework
 | Story space | A protagonist defending their home | Care | Concern |
 | Relationship | Actions protect a place that matters | Survival and care | Tension, relief or loss |
 
+A player may believe a crumbling bridge will collapse, even if the game doesn't simulate structural failure there. Their fear can be meaningful if the story and experience depend on perceived danger. However, if the game expects them to decide whether the bridge is safe based on visible damage, inconsistent bridge behavior creates a different problem. SSM can help describe the difference between what the rules simulate and what the player believes.
+
 #### Cohesion Verification
 
 A narrative emergency with unlimited time may create a mismatch, but not every game needs a timer. Decide what the player is meant to experience. Test whether players understand the urgency and whether the rules support it, rather than assuming immersion requires literal simulation.
+
+For an optional rescue, compare a version where the danger advances with a version where it waits until the player arrives. Keep the route and task comparable. Watch whether people choose to explore optional rooms and ask whether they understood the situation as urgent. An actual countdown may support time-management decisions, while apparent urgency without a timer can support dramatic pacing without excluding slow players.
 
 ### Cross-Framework Integration Summary Matrix
 
@@ -438,9 +450,13 @@ Work from the smallest playable feature. Record observations and alternatives ra
 
 Choose a target and a few relevant motivational categories. For example, a dungeon may aim for anticipation followed by relief, using exploration and survival. There is no prescribed number of instinct categories required.
 
+Write the target as a moment you can find in a build. For a rescue encounter, the target could be concern when the player realizes a companion cannot leave alone, followed by relief when they reach safety. Also record an unwanted interpretation, such as annoyance with a companion who keeps blocking movement. That gives the next playtest a direction while leaving room for other legitimate reactions.
+
 #### Phase 2: Mechanical Tracing & Rule Alignment
 
 Trace each important verb to its rule and purpose. Collecting without risk can be relaxing and expressive, so add friction only when it supports the desired decision. Compare a low-risk collection loop with a more costly one.
+
+Consider a repair kit that can either restore the player's equipment or help a stranded NPC. The shared resource makes the choice meaningful only if both uses matter. Trace whether its availability, future usefulness and cost are readable before the decision. If the kit is abundant, choosing to help may express care without sacrifice. That can be appropriate, but it is not the same experience as choosing to give up a useful resource.
 
 #### Phase 3: Emotional Pacing & Resolution Audit
 
@@ -449,6 +465,8 @@ Plan changes in intensity, and allow recovery where appropriate. Fear and sadnes
 #### Phase 4: Sensory Polish & Feedback Escalation
 
 Coordinate animation, audio, UI and VFX with the intended response. Hit stop (a brief pause at impact), sound cues and readability can support game feel. Consult audio and accessibility specialists and test settings for players sensitive to movement or flashing effects.
+
+Pick the state changes a player needs to recognize before deciding on their presentation. In a rescue sequence, the companion becoming safe can be communicated by a changed posture, a line of dialogue and the cessation of a danger cue. Test those changes while the player is looking elsewhere and at different audio settings. Increasing effects without preserving the information can introduce a new source of confusion.
 
 ### 6.2 Designer Evaluation Checklist
 
@@ -511,6 +529,38 @@ Write an alternative explanation beside every proposed motivation. Then choose a
 
 > [!EXAMPLE]- Change the reason, not the route
 > Keep the rescue paths, battery cost and timing identical. In one version, establish a relationship with the survivor before the choice. In another, provide only functional instructions. Ask what players were trying to accomplish and compare their reasoning. A difference in choice frequency alone is not sufficient to identify an emotion or instinct.
+
+## Exercise: distinguish motivation from action
+
+A fictional exploration game has an optional cache in a room beyond a narrow passage. Entering the room costs 20 seconds. The player can leave the area without visiting it. The goal is to find out why players make the detour, not just whether they make it.
+
+| Possible explanation | Change to test |
+|---|---|
+| Exploration | Reveal a glimpse of an unfamiliar room before the choice |
+| Collecting | Tell players the room contains the final item in a collection |
+| Greed | Show a useful material reward instead |
+| Competition | Make the detour contribute to an optional personal time challenge |
+
+These are separate prototype variants. Keep the room, traversal cost and exit unchanged where practical. A reward description can also change perceived risk or value, so treat the result as a comparison of conditions rather than a pure measure of one motivation.
+
+Ask players what they hoped to find, what made the detour worthwhile and what they expected would happen if they skipped it. Include people who didn't enter. A player who visits every room may enjoy exploration, may be optimizing resources or may be worried about missing important content.
+
+```
+Motivation hypothesis
+- Observed action:
+- Situation and rule:
+- Proposed motivation:
+- Alternative explanation:
+- Change to compare:
+- Expected behavior:
+- What players said:
+- What remains uncertain:
+```
+
+> [!warning] Don't use the framework as a personality test
+> The behavior belongs to a particular context. A person may pursue a collection in one game and ignore optional collectibles in another. Record the evidence for the situation you're designing instead of assigning a permanent instinct category to the player.
+
+The [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] provides a complementary way to trace the rules and resulting play. Use the 6-11 vocabulary to investigate why that play might be valuable or emotionally meaningful.
 
 ## Further Reading
 

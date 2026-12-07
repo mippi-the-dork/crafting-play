@@ -90,15 +90,21 @@ When a player presses attack, tell them whether the input was accepted. Then com
 
 Inputs should match the action and the context. A jump on a familiar face button can reduce training time, but a game with a grappling hook may need a different arrangement. Test it on each supported device and give players remapping options where possible.
 
+For a character who can interact while standing still but cannot interact during a committed dodge, distinguish the control mapping from availability. Reassigning the interact button doesn't resolve inconsistent action eligibility. Test the same input in both states, then ask players whether they understand why the request was refused. A consistent mapping is easier to learn when the rules governing it are equally readable.
+
 ##### **Consistent Rule Application:**
 
 If a heavy attack breaks a shield on one enemy, don't silently change that relationship for another enemy with the same shield. A different shield design or a visible defensive stance can explain an exception. Consistency is what lets players plan from prior experience.
+
+Suppose a wooden barrier breaks when struck with a heavy weapon. A barricade built from the same material should either follow that rule or communicate a meaningful difference such as metal reinforcement. Test the exception in a new location without a tutorial. If authors need to override the rule for a story beat, record what players should expect and how the exception will be presented before the location is finished.
 
 #### Allowing Flexibility for Subverting Expectations:
 
 ##### **Creative Player Choices:**
 
 Leave room for solutions you didn't write into the walkthrough. If a player lures enemies onto a pressure plate instead of fighting them, ask whether the systems support that solution and whether it damages another part of the design. Useful improvisation is different from a broken rule.
+
+If a player can move a box onto a pressure plate rather than standing on it, the alternative can be valuable because it follows established rules. Determine which outcome the puzzle needs to preserve. It might require the door to stay open, not necessarily require the character to stand on the plate. Prevent an alternate solution only when it breaks a meaningful constraint, rather than because it differs from the designer's original route.
 
 ##### [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]]:
 
@@ -226,6 +232,8 @@ A feature can work perfectly on its own and fight the rest of the game. Look at 
 
 Guide with the world where you can. A lit doorway, the sound of machinery or evidence of recent movement might suggest a route without a waypoint. Test whether players notice the cue and whether alternative sensory cues are needed.
 
+At a junction, a visible landmark can communicate the route toward the objective while a distinct side passage invites exploration. Test whether players can return from the side route without losing their orientation. If the landmark only works from the original junction, it may guide a decision but not support navigation across the larger space. Adjust the layout or sightlines before adding persistent objective arrows.
+
 ##### **Emergent Storytelling:**
 
 Emergent storytelling comes from events players encounter or cause through the rules. A rescue that succeeds because a bridge collapses behind the pursuers can become a story worth telling. Authored dialogue and set pieces can support those events, but aren't the same thing.
@@ -233,6 +241,8 @@ Emergent storytelling comes from events players encounter or cause through the r
 ##### **Nonlinear Discovery Paths:**
 
 Offer optional routes when their differences are useful. One path might expose a threat early while another conceals it but costs more time. Give the player enough information to distinguish the options. Nonlinear routes don't automatically produce a different experience on every run.
+
+Two routes to a courtyard might reveal a dangerous guard from different perspectives. One gives a clear view of its patrol, while the other provides a nearby hiding place. The choice should have consequences beyond which corridor looks different. Record which information arrives before the player commits to each route and whether both paths remain understandable after the guard changes position.
 
 #### Balancing Progression:
 
@@ -243,6 +253,8 @@ Adaptive difficulty changes demands in response to some measure of performance. 
 ##### **Organic Skill Growth:**
 
 Introduce a new demand after players have practiced its component skills. A later platforming sequence might combine wall jumps and moving hazards the player has already learned separately. Watch for the players who don't understand the connection between the exercises.
+
+Teach a moving-platform jump where a failed attempt has a small recovery cost. Later, combine the familiar timing pattern with a hazard that changes when the player should commit. If players fail the combination, observe which skill is missing before adding more introductory prompts. They may understand the platform but not the hazard. Keep opportunities to practice each component accessible during iteration.
 
 ##### **Living Game World:**
 
@@ -287,9 +299,13 @@ Let players influence how demanding an encounter is through choices such as rout
 
 Systems that share state can produce useful combinations. Fire spreads to flammable objects, which can change cover, enemy movement or available routes. Test edge cases as well as intended uses. A single unexpected interaction may become a new tactic or a serious exploit.
 
+In a warehouse, a rolling cart can block a patrol route, cover a pressure plate or obstruct the player's escape. Each result follows from a shared movable object and other systems that recognize its state. Establish what happens if the cart is moved during an AI investigation or saved while occupying the plate. These edge cases determine whether systemic flexibility becomes reliable gameplay or an accumulation of fragile exceptions.
+
 ##### **Adaptable AI and NPCs:**
 
 AI can respond to changed conditions through rules, state and perception. A guard that investigates a missing ally creates another problem for a stealth player. Build responses the player can learn and anticipate where the design requires it. More complex AI isn't automatically better AI.
+
+A guard investigating a sound should have a defined response if the suspicious sound repeats while the guard is already investigating. Decide whether the investigation updates, queues, ignores the sound or escalates. A convincing reaction can still be frustrating if it prevents the player from predicting any useful opportunity. Test the behavior across consecutive events and with two guards that receive the same information.
 
 ##### **Player-Environment Interaction:**
 
@@ -302,6 +318,8 @@ In a combat space, a breakable barricade can give the player a shortcut, expose 
 ##### **Iterative Challenge Design:**
 
 Test what players actually struggle with, not only whether they succeed. If they keep failing a dodge, the warning might be unreadable or the input window might be too tight. Change one candidate cause at a time when practical.
+
+If players fail a jumping sequence at the third platform, don't begin by widening every landing. Record their takeoff position, whether the jump was accepted and where they believed the landing would be. Test the failed jump independently and in the full sequence. Fatigue, camera alignment and carryover momentum can change a challenge that worked perfectly in isolation. Choose the smallest change that addresses the observed cause.
 
 ##### **Dynamic Difficulty Adjustment:**
 
@@ -713,3 +731,23 @@ The first useful change might be communicating the future battery use before the
 Record the decision as a hypothesis: making the battery's future value readable will lead more players to consider the bridge without increasing confusion or undermining the urgency of the rescue. Keep the travel times and costs unchanged for that first test. Watch for hesitation, route choice and whether the player can explain what they intended to save.
 
 DORK isn't a score that tells you which feature wins. These four principles help you identify what needs to be true for a decision to fit the game. [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] can help test the resulting behavior and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] can help establish the information language. See [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|the Concept Stress-Test Workbook]] and [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]].
+
+## Exercise: preserve the player's trust when a rule changes
+
+A fictional maintenance level introduces green control panels that open adjacent doors. Later, one panel is connected to a damaged circuit. Pressing it cannot open the door until power is restored.
+
+| Lens | Questions for this exception |
+|---|---|
+| Deliberate Design | Does the interruption create a useful repair decision? |
+| Organic Integration | Can existing power and door systems support it? |
+| Reliable Consistency | Does the panel communicate its unavailable state? |
+| Kairos Moments | Does the player learn the change before committing to the route? |
+
+If the only difference is that the panel silently stops working, players may treat the exception as a bug. A damaged cable, an unavailable state and a persistent power indicator can give the player a reason to investigate. Those are possible presentations, not separate gameplay rules.
+
+Create three fixtures: normal powered panel, damaged circuit before repair and repaired circuit. Test them in an unfamiliar order after teaching the normal interaction. Include the case where power is lost while the player is standing beside the panel.
+
+> [!tip] Preserve the useful exception
+> If the repair task is worth keeping, don't remove it simply because a tester expected the door to open. Find out whether the exception was readable, whether the task was understood and whether the consequence fit the intended experience. An unexpected result can be useful when the player can learn from it.
+
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to examine the information contract and the four DORK lenses to decide whether the exception belongs in the larger design.

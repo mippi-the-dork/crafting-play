@@ -86,6 +86,8 @@ Create a small matrix of the target skill, the decision that uses it, the feedba
 
 State what learners should be able to do in terms you can observe.
 
+For a game teaching map reading, an objective might ask the learner to select the correct route between two landmarks using a contour map. Finishing a maze by following an arrow does not demonstrate that skill. Decide how much time, which tools and what guidance will be available in the assessment. A subject expert can help distinguish a navigational shortcut from evidence of understanding terrain.
+
 #### Learning Objectives:
 
 For example, given three water sources, select the safest one and explain the relevant evidence. Avoid 'understand water safety' without defining what counts as understanding.
@@ -150,6 +152,8 @@ A mechanic is a rule or interaction the player can use. In a resource-management
 
 A story can give a decision a reason to matter. It can also distract from a technical exercise. Use [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] if choices need to produce different outcomes.
 
+A water-management scenario might ask the player to supply three settlements from a limited reservoir. The story explains who needs the water, while the rule gives the learner practice interpreting demand and capacity. If the story rewards the learner for sending water to a particular character regardless of the calculations, it can teach a different lesson. Check whether narrative success and educational success require compatible decisions.
+
 ### 2.2 Educational Principles:
 
 Define the content, how learners will practice it and what evidence will count.
@@ -163,6 +167,8 @@ Write an objective in the form: given a particular condition, perform a defined 
 #### Instructional Design:
 
 Plan examples and practice around the difficulty of the target skill. Expert learners may need less guidance. Avoid unnecessary repetition when someone can already demonstrate mastery.
+
+Teach a relationship before asking learners to apply several relationships together. For a bridge-building exercise, compare two simple spans under the same load before adding material cost, weather or alternate support locations. The designer can then introduce combinations that require the learner to choose which principle applies. If failures begin only after the interface grows complicated, determine whether the new demand concerns structural reasoning or operating the tool.
 
 #### Assessment Strategies:
 
@@ -202,6 +208,8 @@ Prototype a simpler interaction and a more detailed one. Compare which teaches t
 
 A learner should have a reason to use the content in play. Optional background detail can stay optional, but essential knowledge should influence a meaningful decision.
 
+A chemistry game could pause every few minutes for a question about substances, or make the player choose substances based on the properties that matter to the current task. Both approaches can be useful for different purposes. If the question interrupts planning without giving feedback relevant to the next decision, it is unlikely to help that particular activity. Test whether the information becomes useful during the next choice.
+
 ## 3. GEB Model in Action:
 
 This is an applied production workflow, not the published authors' mandated sequence.
@@ -240,6 +248,8 @@ If a narrative is useful, let the player understand why a bridge needs to stand 
 
 Let learners try different configurations and observe the consequences. Interaction is valuable when it provides relevant information, not simply because it increases the number of clicks.
 
+A simulated circuit that automatically snaps the only correct component into place can help a beginner see a working configuration. It cannot demonstrate that the learner could select the component independently. After guided practice, allow several plausible configurations and show their consequences. Use an independent task where the learner must explain the relationship rather than simply recreate the exact layout.
+
 ### 3.3 Development:
 
 A prototype should answer a question, not just look like a finished feature.
@@ -268,6 +278,8 @@ Give each teaching scenario a record of the rule, target skill and expected outc
 
 Show which inputs are available, which state changed and how to recover. UX, engineering and accessibility specialists help establish the interface and its implementation. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
+A training simulation may use a simplified control panel to teach a process before introducing a representative machine interface. Document which controls are simplified and which behavior must remain accurate. If learners need to operate the actual panel later, include practice recognizing its labels and control states. The final task should not depend on mastering a fictional interface that won't be available during real work.
+
 ### 3.5 Evaluation:
 
 Evaluate playability and learning separately. Both matter.
@@ -281,6 +293,8 @@ A practice challenge might show a guide indicating which support is most useful.
 #### User Feedback:
 
 Observe confusion and ask open questions about choices. A player who says the game is easy may still be missing the point. Record the evidence and uncertainty.
+
+If learners say the instructions are confusing, group the reports by the task and stage where they occurred. A learner unable to locate a control needs different help from one who can operate it but doesn't understand why a result occurred. Ask them to describe their reasoning, then check that explanation against the event record. A solution that improves task completion may still leave the conceptual misunderstanding untouched.
 
 ### 3.6 Deployment:
 
@@ -517,6 +531,8 @@ If learners ask for fewer instructions, determine whether they are already profi
 #### Refinement of Assessment Strategies:
 
 Check whether an assessment measures the desired skill, whether it can be gamed, and whether input or reading demands distort the result.
+
+A learner may memorize the correct answers if the same exact problem appears before and after practice. Use a new problem requiring the same principle and comparable difficulty. Keep the assessment conditions stable and document any help offered. If the goal is retained knowledge, schedule an appropriate follow-up assessment with the educator rather than interpreting immediate success as evidence of long-term retention.
 
 ## 10. Community Engagement and Collaboration:
 
@@ -762,6 +778,27 @@ Learning evidence record
 
 > [!warning] Check what the game is teaching
 > A high GEB score can identify promising features and balance, but it doesn't prove learning occurred. Use an independent task aligned with the actual objective.
+
+## Separate procedural success from understanding
+
+Consider a fictional machine-diagnosis exercise. The machine stops because a cooling valve closes. The learner can inspect a temperature reading, a pressure reading, and the valve position before choosing a corrective action. Three repair buttons are available.
+
+| Evidence | What it may establish | What it cannot establish alone |
+|---|---|---|
+| Restarts machine after four attempts | Learner can eventually complete this task | Correct diagnostic reasoning |
+| Selects correct repair on first attempt | Correct choice in this instance | Whether the choice was a guess |
+| Identifies relevant readings before choosing | Evidence of a reasoning process | Whether the process transfers |
+| Explains a different fault using the same principle | Evidence of transfer to that task | Long-term retention |
+
+In a second scenario, the valve remains open but the pump fails. Instead of repeating the previous repair, the learner needs to recognize why the evidence differs. The task should represent the target concept, not require a hidden trick in the interface.
+
+A useful assessment rubric can describe observable evidence:
+- Identifies the relevant readings before changing the machine.
+- Distinguishes at least two possible faults using those readings.
+- Selects a repair consistent with the evidence.
+- Explains why an alternative repair would not resolve the observed fault.
+
+Have a subject expert review the hypothetical machine and rubric before applying them to any real training context. This exercise is a design example, not a procedure for operating equipment. The rubric is separate from the published GEB scoring system.
 
 ## Further Reading
 
