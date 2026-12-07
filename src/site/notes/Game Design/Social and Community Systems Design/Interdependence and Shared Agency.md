@@ -53,3 +53,29 @@ Watch each participant separately. If only one can explain what happened, the ot
 ## Recognize distinct contributions to a shared result
 
 Two players may both help the ferry depart while pursuing different useful tasks. If the shared result is recorded but neither person's contribution is visible, they may not understand how they helped. A team result doesn't require individual ranking. Show the actions and effects that matter to the role. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] to investigate whether players understand their own and others' influence. The Harbor Relay example is single-player, so a shared version would need explicit rules for simultaneous spending and ownership.
+
+## Check what happens when a partner is unavailable
+
+Extend the bridge repair example. A can lower winch tension from 80 to 40 units. B can replace the brace only when tension is between 30 and 50 units, inclusive. The winch automatically holds its setting until someone adjusts it again. Repair takes four uninterrupted seconds. Both can see the current tension and progress.
+
+At tension 40, B begins repairing. A notices an approaching hazard and leaves the winch. Since the setting is stable, B can continue. If a hazard raises the tension to 60 after two seconds, the repair pauses and preserves its progress under the intended rule. Either player with access to the winch can return tension to the safe interval.
+
+```mermaid
+flowchart TD
+    A[Read tension] --> B[Adjust winch]
+    B --> C{Safe?}
+    C -->|Yes| D[Replace brace]
+    C -->|No| B
+    D --> E[Bridge repaired]
+```
+
+Test the vertical slice with a deliberate interruption, a player who doesn't speak and one who leaves the session. Decide whether role reassignment, a safe reset or a longer solo route best supports the game's cooperative premise. If the bridge cannot be repaired without two players at all, make that requirement clear before someone commits to the route.
+
+| Failure | Design response to evaluate |
+|---|---|
+| Wrong tension | Readable unsafe state |
+| Partner leaves | Reassign or provide a reset |
+| Repair stops | Show retained progress |
+| Both reach for winch | Clear current control and result |
+
+Compare an alternate design where every repair is reset to zero on interruption. Does the additional coordination produce interesting timing decisions, or just repeat work? Measure retries and whether each player adjusts their next action based on their partner's work.

@@ -44,3 +44,31 @@ Decide whether important roles can be delegated, how succession occurs and what 
 A guild bank needs permission checks at the time each transaction commits, not only when its UI opens. A player who was removed while looking at the bank shouldn't retain access because an old screen is still open.
 
 Don't make core game progression depend on finding a friendly guild leader. Offer a reasonable independent access path where that fits the game's intended experience. Test a guild with only two active members and one with frequent leadership changes. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery\|Conflict Resolution and Group Recovery]].
+
+## Exercise leadership succession
+
+Write down the permission structure of a fictional guild before creating the leadership transfer UI. The founder can approve workshop upgrades and name officers. Two officers can organize events and request succession, but neither can appoint a new founder alone. Ordinary members can contribute materials and leave without asking permission.
+
+For this exercise, succession is allowed after 30 days of founder inactivity, requires approval from two distinct eligible officers and includes a seven-day review period. The founder can cancel a pending request by returning during review. These are illustrative policy choices, not universal recommendations.
+
+```mermaid
+flowchart TD
+    A[Founder inactive] --> B[Officer request]
+    B --> C[Second approval]
+    C --> D[Review period]
+    D --> E{Still eligible?}
+    E -->|Yes| F[Transfer]
+    E -->|No| G[Cancel]
+```
+
+| Test | Expected behavior |
+|---|---|
+| Same officer approves twice | Count one approval |
+| Founder returns during review | Cancel pending transfer |
+| Approving officer leaves | Invalidate their approval |
+| Leader changes during upgrade | Keep project and inventory intact |
+| Removed member has bank open | Reject new withdrawal |
+
+Define the fallback for a guild with only one officer or no eligible officers. Requiring two votes without an escape route can permanently disable a group. A support-assisted recovery path is one option, but discuss its cost and verification requirements with support before promising it. A small group may instead be able to create a replacement guild without losing personal progress.
+
+Design owns the permission contract, readable status and consequences for players. Service engineering owns authoritative membership and permission enforcement. Community and support teams own the policies for investigating contested ownership. Give them an audit record of the request, approvals and completed transfer without exposing personal account details to other members.

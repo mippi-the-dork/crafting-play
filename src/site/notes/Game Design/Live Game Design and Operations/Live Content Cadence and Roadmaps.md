@@ -51,3 +51,48 @@ For a fictional six-week schedule, give the team 18 units of design capacity. Re
 This is a planning model, not an estimate of real staffing. Use [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]] to identify pressure on the team and [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]] to find where recurring work could become cheaper.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Spreadsheet-based rolling capacity planning
+
+[Download the rolling live content capacity workbook (.xlsx)](/downloads/live-content-capacity.xlsx). Open it in Excel or import it into Google Sheets through File > Import > Upload. The amber cells are editable inputs. The workbook includes a six-week fictional schedule with separate design and QA capacity, maintenance, review, support, buffer and content demand.
+
+The example is expressed in person-days within each discipline. Eight design days cannot replace eight QA days. Neither number is a promise about how long an individual feature will take.
+
+| Week 3 demand | Design | QA |
+|---|---:|---:|
+| Available | 8 | 6 |
+| Maintenance | 1 | 1 |
+| Review | 1 | 1 |
+| Release support | 1 | 1 |
+| Buffer | 2 | 1 |
+| Content | 3 | 3 |
+| Remaining | 0 | -1 |
+
+The QA plan needs one additional day even before a late dependency is considered. In this example, both content rows also have a dependency hold. The design row fits its capacity, but it isn't ready to proceed.
+
+### Set up your own sheet
+
+In Google Sheets, create a worksheet named Capacity. Use the following columns from B through L, starting on row 9:
+
+```text
+Week | Discipline | Capacity | Maintenance | Review | Support | Buffer | Content | Dependency | Remaining | Planning result
+```
+
+For the first data row, enter the week, discipline and numeric quantities in B10:I10. Use zero for no work, rather than leaving a required quantity blank. Enter Ready or Hold in J10. Put the formulas below in K10 and L10, respectively, then fill them down.
+
+```text
+=IF(OR(COUNT(D10:I10)<>6,MIN(D10:I10)<0),"",D10-SUM(E10:I10))
+=IF(K10="","Check inputs",IF(K10<0,"Over capacity",IF(I10=0,"No content",IF(J10="Hold","Dependency hold",IF(J10="Ready","Fits","Check dependency")))))
+```
+
+Set conditional formatting to highlight negative remaining capacity. Add rows for the same week in each discipline whose work is required. A week fits only if every required row fits or has no content, and every other readiness condition is met.
+
+### Test a late dependency
+
+Move the three design and three QA days in week 3 to week 4 after the dependency is resolved. In the workbook, set I14 and I15 to zero, and I16 and I17 to three. Week 4 now has zero design days and one QA day remaining. The original buffer remains untouched.
+
+Don't move only QA into the next week while leaving a release commitment in week 3. Some work may be completed early, but the content itself cannot ship until the necessary review and verification are complete. Track the actual order of dependencies on the team's production board.
+
+At the end of each week, compare planned and actual work, replace the elapsed week with a new future week and recheck each discipline. If the team continually spends its buffer on normal content, revise its assumptions instead of treating the buffer as a permanent part of the content budget.
+
+See Shawna Williams's [*Live Service Release Planning: Maintaining 'Destiny 2'*](https://gdcvault.com/play/1034336/Live-Service-Release-Planning-Maintaining) (GDC 2024), a public developer presentation on release planning and shipping sustainability. The capacity values here are a teaching example, not Bungie's staffing figures.

@@ -45,3 +45,23 @@ Test each phase from both ends. Can the player see the gauge from the actual dec
 Use [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Time Weather and Environmental Cycles]] for timing rules and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] to match effects, audio and access.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Compare crossing time with the safe interval
+
+Greybox a heated floor between two safe platforms. The floor stays cool for four seconds, then becomes hazardous for six. The exposed crossing is eight meters long. A character moving at four meters per second takes two seconds to cross at full speed, ignoring acceleration and braking.
+
+Start the player at the edge with no initial movement. If acceleration and movement startup add 0.5 seconds to the crossing, the required interval becomes 2.5 seconds. The latest safe departure is 1.5 seconds after the start of the cool interval, assuming the floor becomes hazardous at exactly four seconds.
+
+$$
+t_{	ext{latest}} = t_{	ext{cool}} - t_{	ext{cross}} = 4 - 2.5 = 1.5	ext{ s}
+$$
+
+| Departure after cool starts | Result |
+|---|---|
+| 0.5 s | Arrives before heat |
+| 1.5 s | Arrives at boundary |
+| 2.0 s | Still exposed when heat starts |
+
+For the exact boundary, define the collision and state update ordering. If arrival at four seconds places the character outside the hazard before its effect is evaluated, the crossing succeeds. Otherwise it fails. Give the player a comfortably readable margin rather than making ordinary traversal depend on that exact frame.
+
+Test the same crossing with a slower character, a movement interruption and a player who reaches the platform just as heat starts. Decide whether players can wait safely and whether the floor communicates its next state through animation, sound and a readable alternative cue. See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal Networks and Shortcuts]] for alternate paths and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for timing around other threats.

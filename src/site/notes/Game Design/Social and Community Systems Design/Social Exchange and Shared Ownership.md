@@ -51,3 +51,43 @@ At commit, check both participants still own the exact offered items and can tra
 This example treats confirmation as approval, not reservation. A different implementation could reserve items during negotiation, but it needs an expiry and cancellation contract.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] for revision conflicts and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] for the ownership transitions. Check the final inventory after each failed or repeated request, not only whether the trade UI closed.
+
+## Test the transaction, not just the offer screen
+
+Use two saved accounts in a test environment. A owns one lens and no gears. B owns three gears and no lenses. For revision 2, A offers the lens for one gear. A successful commit leaves A with zero lenses and one gear, and B with one lens and two gears. Total ownership stays at one lens and three gears. There is no change to either inventory while the offer is being reviewed.
+
+| Case | Required result |
+|---|---|
+| Both approve revision 2 | Exchange once |
+| Both change revision 2 | Reject stale edit or create a new revision |
+| A cancels before commit | Neither inventory changes |
+| B spends the offered gear | Reject if no offered gear remains |
+| A disconnects before commit | Cancel under the declared policy |
+| Disconnect after commit | Recover the committed result |
+| Commit request repeats | No second transfer |
+
+For the simultaneous edit case, create both requests against revision 2. Whichever is accepted first produces revision 3. The other request still references revision 2 and must not silently overwrite revision 3. Show the current offer to both people and clear their approvals. Alternatively, allow changes to independent sides of the trade, but make the combined result a new revision that both must inspect.
+
+For the disconnect case, define the point at which cancellation is no longer possible. When cancellation and commit arrive close together, whichever authoritative operation wins determines the result. If commit wins, the player who reconnects should find the items in the expected inventory and a completed trade record. If cancellation wins, the original items remain. A loading spinner is not evidence of either outcome.
+
+> [!warning] Don't compensate for an unknown result
+> A missing confirmation message doesn't prove the exchange failed. Look up the original transaction before repeating it or granting replacement items. Work with engineering and support on a recovery policy.
+
+### Copy-ready exchange specification
+
+```text
+Offer identifier:
+Current revision:
+Items and owners before commit:
+Who may edit each side:
+Conditions for confirmation:
+Reservations and expiry:
+Cancellation boundary:
+Commit preconditions:
+Ownership after success:
+Ownership after failure:
+Reconnect and duplicate request result:
+Player-facing messages:
+```
+
+Use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] to identify cases involving unwanted pressure, misleading offers or a repeatedly interrupted trade. Preventing an item duplication bug does not automatically make an exchange socially safe.

@@ -56,3 +56,40 @@ Consider an event from 12:00 to 18:00 UTC. A delivery accepted at 17:58 complete
 Test these boundaries using the authoritative game clock rather than relying on a player's device clock. Also check that a suspended event doesn't leave players stranded in the altered level.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Distinguish activity completion from reward claims
+
+Extend the harbor delivery example with three separate windows. Eligible players can start a delivery from 12:00 until 18:00 UTC, excluding the end. An accepted delivery can finish before 18:05. A verified reward can be claimed before 19:00. These are fictional rules for one event, not a recommendation that all events end at these times.
+
+```mermaid
+flowchart TD
+    A[Event open] --> B[Accept delivery]
+    B --> C{Finish before cutoff?}
+    C -->|Yes| D[Reward earned]
+    C -->|No| E[Return to base]
+    D --> F[Claim window]
+    F --> G[Resolve claims]
+```
+
+The reward entitlement is created by verified completion. Claiming delivers it to the player. An event may no longer accept new activities while still allowing previously earned rewards to be claimed. Record those states separately, so disabling the activity doesn't accidentally invalidate the entitlement.
+
+| Test time or case | Expected result |
+|---|---|
+| 17:59:59 accept | Allowed if eligible |
+| 18:00:00 accept | Rejected |
+| 18:04:59 finish | Entitlement recorded |
+| 18:05:00 finish | No event reward |
+| 18:59:59 claim | Deliver once |
+| 19:00:00 claim | Claim window closed |
+| Repeat successful claim | No duplicate grant |
+
+For this example, unclaimed earned rewards are automatically delivered by the service after the window. A player who lost connection at 18:04 should have their verified completion checked on reconnect. If the delivery was never completed, don't create a reward entitlement. If completion was verified, preserve the entitlement and resolve it through the claim or automatic delivery process.
+
+> [!warning] Suspension and closure need different rules
+> Suspending new activity for a safety issue doesn't automatically cancel earned rewards. Define whether active runs can finish, what happens to players in altered spaces and which pending operations can still complete.
+
+Create a test account for each state: ineligible, eligible, active run, completed but unclaimed, claimed and interrupted. Advance the authoritative test clock to the boundary values. Test reopening after restart and verify inventory rather than relying on the event screen.
+
+Use the [encounter scheduling workbook](/downloads/encounter-wave-timing.xlsx) when planning the order of encounters *inside* a delivery activity. It doesn't replace the lifecycle or the [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|rolling capacity plan]] for producing that activity.
+
+Further study: Simon Hade's [*Life After Launch: How to Grow Mobile Games with In-Game Events*](https://www.gdcvault.com/play/1023771/Life-After-Launch-How-to) (GDC Europe 2016), an official conference session record.

@@ -43,3 +43,37 @@ See [[Game Design/Live Game Design and Operations/Live Game Design and Operation
 
 Community communication is different from individual reports and investigations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
 
+## Trace a report to a design decision
+
+Imagine twelve reports after a shield-charge update. Nine describe being hit without seeing the warning. Three say the new charge is too easy. During a controlled test, eight of ten participants identify the warning when alone with the boss, but only four do so when two additional enemies are present.
+
+Those fictional results suggest the problem may be visibility during a crowded fight. They do not prove that the animation alone is at fault. The player may be looking in another direction, responding to a different cue or unable to distinguish overlapping sounds.
+
+| Record | Example |
+|---|---|
+| Report | Unexpected shield hit |
+| Condition | Crowded encounter |
+| Evidence | 4 of 10 recognize warning |
+| Alternative explanation | Competing enemy cues |
+| Change to test | Distinct windup and sound |
+| Unchanged values | Damage and timing |
+
+Run the same test after changing only the warning presentation. Include players who already recognize the cue and players who have not seen it before. Record whether the intended cue was perceived before the attack, which action the player chose and whether it was possible to react. Don't infer understanding from surviving the attack alone.
+
+### Copy-ready report-to-decision record
+
+```text
+Build and encounter:
+Reported problem:
+Affected players or conditions:
+Observed behavior:
+Evidence and limitations:
+Competing explanations:
+Proposed change:
+Values held constant:
+Acceptance and regression tests:
+Public patch explanation:
+Remaining unknowns:
+```
+
+Design should supply the mechanical explanation and evidence. Community and support should help decide how and where to communicate it. If an issue is still being investigated, be specific about its known effects without promising a fix that hasn't been verified.

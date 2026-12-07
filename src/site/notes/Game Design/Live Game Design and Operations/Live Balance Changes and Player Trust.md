@@ -41,3 +41,22 @@ Before adjusting damage, check the encounters in which each weapon is used. A we
 Write a patch hypothesis tied to a specific situation. Test the proposed change in intended roles, common builds and unusual combinations. Use [[Game Design/Combat Design/Combat Playtesting\|Combat Playtesting]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] to record changes in a way the whole team can reproduce.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Preserve a build when changing a rule
+
+A fictional player spent 100 upgrade materials improving a weapon with a 0.2-second attack interval. A proposed change makes that interval 0.25 seconds while leaving its 10 damage per hit unchanged. Ideal sustained damage drops from 50 to 40 per second. That's a 20% reduction before considering reloads, misses or attack startup.
+
+The player may have invested in the weapon specifically for rapid interrupts. Lowering the damage instead of slowing the interval might preserve that role, but it would also change different kill thresholds. Test both against the original problem before deciding which parameter to change.
+
+| Treatment | Consequence |
+|---|---|
+| Apply change to all | Clear shared rules, changed investment |
+| Grandfather old items | Persistent version differences |
+| Refund materials | Another investment becomes possible |
+| Free respec | Build changes without new cost |
+
+Grandfathering can be appropriate for a cosmetic entitlement, but a permanently stronger version of a competitive item may create fairness problems. A refund avoids destroying the investment but cannot restore the time someone spent learning the weapon. A respec helps only if another build can fulfill a useful role.
+
+For this example, keep the original item available, apply the same combat rule to everyone and offer an optional refund of exactly the spent materials. Test a player who accepts the refund, one who keeps the weapon and one who disconnects during the refund. The refund should consume the old upgrade investment and grant its replacement once. It shouldn't leave both the upgraded weapon and the full materials unless that additional compensation is intentional.
+
+Communicate the mechanical change, the affected investments and any recovery options. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] for persistent entitlement recovery, and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] for atomic changes to ownership.

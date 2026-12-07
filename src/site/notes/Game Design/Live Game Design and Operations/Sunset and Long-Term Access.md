@@ -46,3 +46,45 @@ Plan the last active event around a clearly communicated claim window. Avoid a r
 Use [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] to reason about the last supported release and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] to review data dependencies.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Dependency worksheet for a final supported build
+
+Before proposing a final playable version, choose one representative player journey. For example, launch the game, select a saved character, enter a solo mission, complete it, receive a reward and leave. Trace each step to the systems it depends on.
+
+```mermaid
+flowchart TD
+    A[Launch] --> B[Account access]
+    B --> C[Load character]
+    C --> D[Mission eligibility]
+    D --> E[Mission simulation]
+    E --> F[Save result]
+```
+
+This is a journey through the dependencies, not a proposed backend architecture. A single dependency can affect several steps. If the account service is unavailable, the whole journey may stop even though missions themselves run locally.
+
+| Dependency | Test with service absent |
+|---|---|
+| Account and entitlement | Launch and select owned content |
+| Server simulation | Start and complete a mission |
+| Persistent storage | Save and reload |
+| Content distribution | Load required local assets |
+| Matchmaking | Enter supported solo activity |
+
+For each dependency, identify which part of the experience is actually possible without the service. Separate a missing feature from a failure that prevents the rest of the game working. Disable unavailable functions with clear explanations rather than leaving them to time out every time the player selects them.
+
+### Copy-ready dependency record
+
+```text
+Player action:
+Required service or asset:
+What fails when unavailable:
+Proposed supported behavior:
+Existing account and progress treatment:
+Design acceptance criteria:
+Engineering feasibility:
+Legal and entitlement review:
+Operations and support requirements:
+Approval status:
+```
+
+Don't announce local play, migration or continuing access until the responsible teams have verified feasibility and the rights to provide it. Design can specify what a coherent final experience would look like. Engineering, legal, production and operations determine what can actually be supported.

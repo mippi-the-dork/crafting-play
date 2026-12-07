@@ -42,3 +42,30 @@ Useful feedback can describe what the player did without turning every action in
 You can't repair every incentive by adding another score. Sometimes a clearer shared goal and better feedback about why the team succeeded are enough.
 
 Playtest the same scenario with different feedback presentations while keeping the actual rules fixed. Observe which roles people choose next and ask what they thought their teammates contributed. See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|Competitive Game Mechanics]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
+
+## Compare contributions during the same escort encounter
+
+Build a 60-second section of an escort map. The payload advances at one meter per second while an uncontested teammate occupies its radius. The opposing team has a short approach route and a longer flank. Four players on the escorting team can take different jobs. Keep scoring, map layout and combat rules unchanged when you compare feedback presentations.
+
+| Role | Useful action to observe |
+|---|---|
+| Escort | Keep payload moving when safe |
+| Defender | Stop an enemy from contesting |
+| Flanker | Delay reinforcements |
+| Disengaging player | Preserve resources for the next fight |
+
+An escort who stands in the radius for 35 seconds might move the payload 30 meters if it's contested for five of those seconds. Giving 35 points for proximity would credit the contested period exactly the same as progress. Giving 30 points for movement would better describe progress, but would still miss the defender who made it possible. Neither number is a complete player evaluation.
+
+For the flank, distinguish an interception that protects the objective from an elimination that occurs far from the fight after the payload has stalled. They may be identical events in the kill feed. Their usefulness depends on context. For the disengaging player, record whether retreat allowed a regroup or simply left the rest of the team without help.
+
+Test two variants:
+
+- Variant A displays eliminations and objective proximity time throughout the match.
+- Variant B displays team progress and a short private summary of relevant actions after the match. It doesn't publish an individual contribution rank.
+
+Assign comparable groups to the variants and rotate their starting roles. Ask them what a teammate did that helped the objective before showing the event log. Record objective abandonment, unnecessary chasing, helpful callouts, recovery after losses and unwanted blame. Don't use the absence of reports as proof that players felt comfortable.
+
+> [!note] Reward usefulness without demanding constant proof
+> Sometimes the best decision is to wait, hold a position or avoid a fight. A metric that rewards only visible actions may encourage players to create problems in order to solve them.
+
+Jeffrey Lin's [*Enhancing Sportsmanship in Online Games*](https://www.gdcvault.com/play/1020389/Enhancing-Sportsmanship-in-Online) (GDC 2014) is a publicly available developer talk on facilitating positive interactions. The escort test here is a separate design exercise, not a reproduction of Riot's study.

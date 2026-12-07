@@ -43,3 +43,21 @@ Make sure a player can understand why an older item no longer behaves as expecte
 Test someone returning after one update and someone returning after several major revisions. Give them the same goal: get back into meaningful play with a friend. Measure time to useful action as well as what they understand. Refer to [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]].
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Build saved-account fixtures for reentry
+
+Continue the strength 40 versus 70 example. Create three accounts with meaningful differences in their saved state. The aim is to isolate the reasons a player can't rejoin friends, rather than treating every absent player as a new player.
+
+| Fixture | Starting condition |
+|---|---|
+| Recent return | Strength 55, current rules understood |
+| Long absence | Strength 40, old equipment and rules |
+| New account | No unlocked content or learned mechanics |
+
+The long-absence account contains a favorite equipment set with a modified ability. Do not delete it when the player enters the normalized mode. When the player joins, show temporary effective strength 70 and make it clear this applies only within that activity. After leaving, restore the original permanent equipment state. If the activity grants a permanent reward, record and grant it separately.
+
+During testing, give everyone the goal of joining the same friend's mission. Record time from login to the first meaningful action inside the mission, time spent reading menus, failed eligibility checks and whether the player can explain the new ability rule. After the mission, ask what equipment they actually own. Confirm their saved loadout still exists.
+
+Compare a mode that immediately normalizes stats with one that requires a five-minute refresher. The refresher might delay the first shared encounter, but reduce confusion during it. Offer a skip where the player demonstrates the required knowledge or where the knowledge isn't necessary for the next activity.
+
+Test an interrupted refresher, a friend joining midway through the reentry sequence and a player who declines catch-up equipment. All three are valuable cases because returning players have their own goals. A successful reentry isn't necessarily the fastest route to maximum equipment strength.

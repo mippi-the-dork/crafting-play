@@ -12,8 +12,8 @@ A hub where every route leads past a workbench creates repeated encounters. A hu
 
 ```mermaid
 flowchart TD
-    A["Arrival"] --> B["Shared courtyard"]
-    B --> C["Optional group activity"]
+    A["Arrival"] --> B["Courtyard"]
+    B --> C["Group activity"]
     B --> D["Solo route"]
     C --> E["Departure"]
     D --> E
@@ -52,3 +52,44 @@ Move it into a visible side space near the route instead. A player can see the a
 Compare a forced central route with an optional side route. Use identical objectives and measure how often players voluntarily join, how long essential travel takes and whether unwanted interruptions occur. A longer visit isn't necessarily a better social experience.
 
 Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] for route readability and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] for joining behavior.
+
+## Compare the same services in two layouts
+
+Set up two greyboxes using the same mission board and workbench. In the first, the group activity occupies the only path between arrival and the services. In the second, a player can reach the board without entering the activity. Both layouts let someone approach the activity from the arrival area.
+
+### Mandatory crossing
+
+```mermaid
+flowchart TD
+    A[Arrival] --> G[Group activity]
+    G --> S[Services]
+    S --> E[Exit]
+```
+
+### Optional gathering
+
+```mermaid
+flowchart TD
+    A[Arrival] --> S[Services]
+    S --> E[Exit]
+    S <-->|Optional| G[Group activity]
+```
+
+These diagrams show reachability, not wall placement. In the optional layout, keep the group activity visible from the services. Provide enough room for a spectator to pause without standing inside the interaction volume. Make the exit legible from the activity, and ensure a player can leave without getting another person's permission.
+
+Give ten testers the same task, such as collect a contract and return to the entrance. Ask half to look for a group activity and half to complete the task alone. Swap assignments and layout order on the next run. Use the results to identify behavior worth investigating, not to estimate a population-wide participation rate from ten people.
+
+| Observation | Interpretation to investigate |
+|---|---|
+| People enter then leave immediately | They may not understand the activity |
+| Solo trips take longer | The social space may obstruct essential travel |
+| People pause outside the group | They may want to watch before joining |
+| Unwanted interaction repeats | Check target selection and consent |
+| People return to the group later | Check what made returning worthwhile |
+
+Record voluntary entrances separately from forced crossings. Count whether the player actually chose to participate, rather than treating everyone who passed through the activity as socially engaged.
+
+> [!tip] Test the busy version
+> A layout with two characters may be comfortable while one with twenty is difficult to navigate. Test overlapping prompts, player collision and repeated invitations with realistic occupancy and with non-voice communication.
+
+If the optional activity is ignored, investigate its visibility and value before moving it into the required route. Use [[Game Design/World Design and Environmental Systems/Settlements and Points of Interest\|Settlements and Points of Interest]] to check the cost of repeated visits.

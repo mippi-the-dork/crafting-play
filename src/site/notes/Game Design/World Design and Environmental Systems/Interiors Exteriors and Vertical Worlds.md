@@ -45,3 +45,29 @@ A vertical shortcut can be obvious to a spectator using a free camera but diffic
 Try reaching the same objective from the upper platform and ground floor. The objective marker should not imply there's a path straight through the ceiling. See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|Coordinate Systems and Reference Frames]], [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|Camera Collision and Occlusion]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI Navigation and Movement]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Test a destination on the same horizontal position
+
+Create a three-floor greybox with a maintenance room directly above an entrance. The target is on floor 3, the player arrives on floor 1 and a broken lift prevents direct travel. The stairs connect floor 1 to floor 2, and an exterior ladder connects floor 2 to floor 3.
+
+```mermaid
+flowchart TD
+    A[Floor 1: entrance] --> B[Stairs]
+    B --> C[Floor 2: landing]
+    C --> D[Ladder]
+    D --> E[Floor 3: target]
+```
+
+A map that shows only horizontal direction can place the target marker on top of the player. The destination is close in horizontal distance but still requires a route through two floor transitions. Make the floor identity and the next reachable route leg understandable.
+
+| Test | Expected information |
+|---|---|
+| Same horizontal position | Target is on floor 3 |
+| Lift broken | Show alternate access |
+| Arrive on floor 2 | Confirm floor change |
+| Reach ladder | Identify where it leads |
+| Return after repair | Show newly available lift |
+
+Ask testers to find the maintenance room without a floating waypoint. If they can describe the destination but cannot find the first transition, the route information may be insufficient. If they reach floor 3 and continue searching on floor 2, inspect floor identity and map behavior.
+
+Then repair the lift and test a player returning from the target, including someone who chooses to descend the ladder first. The new shortcut should be understandable from both sides. Use [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] for orientation and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] for return-route viability.

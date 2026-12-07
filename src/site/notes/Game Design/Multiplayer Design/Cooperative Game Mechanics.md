@@ -72,3 +72,18 @@ Use [[Game Design/Social and Community Systems Design/Interdependence and Shared
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
+
+## Exercise cooperation without voice chat
+
+A two-player exploration encounter contains a cargo lift and a flooded passage. One player can power the lift while the other redirects water. The lift is safe to use only while the flood level is low. Neither action requires a continuous button hold. Each player can change the shared state and see the effect of both actions.
+
+Provide three cues: the lift's power state, the flood level relative to the safe range and a signal that someone is ready to ride. Use text or shape in addition to color. A signal doesn't start the lift automatically. The player operating it chooses when conditions are safe and can cancel before movement starts.
+
+Test three groups: people who know each other, strangers using only pings and players with different levels of experience. Rotate who starts near the controls. Give them the same objective but no instructions for coordinating beyond the in-game cues.
+
+Record which player notices the flood, how they communicate it and whether the other person adapts. Once the group succeeds, change the order in which power and water become available. The next attempt should require a new decision instead of repeating a memorized sequence.
+
+> [!tip] Separate agency from workload
+> A player who operates a switch twenty times may be doing less meaningful work than someone who chooses when it's safe to operate it once.
+
+If one player provides every instruction, try moving some information to the other player's perspective. Don't hide information simply to force communication. They should be able to describe the state, understand what their partner needs and make an informed choice. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] and [[Game Design/Multiplayer Design/Player Communication\|Player Communication]].

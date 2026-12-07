@@ -43,3 +43,35 @@ Create space for the learner to act. The mentor might demonstrate the timing, th
 If rewards recognize mentors, don't award them on the basis of the beginner's failure or time spent in the group. That's an incentive to keep someone dependent. Recognition can instead be optional and separate from power progression.
 
 Test the same learning objective with no mentor, a mentor who offers hints and a mentor who demonstrates. Ask the learner to solve a related encounter alone afterward. Use [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Harbor Crew]] to build a practice scenario.
+
+## Measure what the learner can do afterward
+
+Create two versions of a simple shield encounter. In both, the learner must recognize a windup and choose when to parry. Give a learner and mentor five attempts. In one version the mentor can defeat the enemy on the learner's behalf. In the other, the mentor can demonstrate, ping the windup or reset the practice target, but only the learner can complete the parry objective.
+
+After the assisted session, ask the learner to face a second enemy with the same timing rule but a different animation. Remove all mentor input. Observe both whether they parry and whether they can explain the cue they used. If they memorized the first animation without recognizing the underlying timing rule, the second encounter may expose that gap.
+
+| Measure | Record |
+|---|---|
+| Help requested | Demonstration, hint or intervention |
+| Learner action | Who performed the critical action |
+| Recovery | Whether a mistake permits another attempt |
+| Transfer | Independent success on the new target |
+| Choice | Whether help could be declined |
+
+A mentor reward based only on completed encounters may favor completing objectives for others. A reward per failed attempt may favor keeping a learner in practice. Try the mechanics with the reward enabled and disabled. Watch what happens when the mentor wants the reward more than the learner wants assistance.
+
+### Learner observation record
+
+```text
+Skill being practiced:
+What the learner knew before:
+Type of help requested:
+Action the mentor performed:
+Action the learner performed:
+Recovery after failure:
+Independent follow-up task:
+What the learner understood:
+Change to help permissions:
+```
+
+This record is also useful for ordinary cooperative playtesting. A group's objective completion may hide that only one person understands the mechanic. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]].
