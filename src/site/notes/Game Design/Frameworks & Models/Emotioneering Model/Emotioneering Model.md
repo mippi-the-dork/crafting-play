@@ -111,6 +111,8 @@ Decide when the game asks for attention, action or reflection. A tense encounter
 
 Give players choices that express the theme. A rescue that costs time or resources can create a conflict between safety and responsibility. If the choice has no effect, frame it as expression rather than promising a branching outcome.
 
+In a rescue game about obligations to others, carrying a survivor may prevent the player from using a favored weapon. The situation expresses responsibility through a practical cost. If the design instead automatically removes the weapon in a cutscene, the same theme may be communicated narratively, but the player does not make that decision. Determine which part of the experience the player should own before creating the sequence.
+
 #### **Iterative Theme Evaluation:**
 
 Test whether people understand the theme in the playable sequence, not only in the script. Ask them what they think the scene is about before explaining the intended meaning.
@@ -130,6 +132,8 @@ Define a question and the evidence that could answer it. For example, after a co
 #### **Feedback Mechanisms:**
 
 Feedback about fictional character moods can be a useful mechanic. Don't confuse a character mood meter with a measurement of a real player's emotional state. Invite optional self-report after a relevant moment and review consent if collecting sensitive information.
+
+A companion might stop offering advice after the player repeatedly ignores them. Show enough behavioral context to make their response understandable without informing the player what they should feel about it. If the character simply stops speaking, players could interpret the silence as a dialogue bug. Use a relevant interaction, change in behavior or alternate response that gives the fictional relationship a readable consequence.
 
 #### **Iterative Evaluation:**
 
@@ -170,6 +174,8 @@ Give the player an opportunity to understand why the moment matters before addin
 ### 1.8 Emotional Archetypes:
 
 Familiar story patterns such as rivalry, loss and reconciliation can provide useful starting points. Their meaning varies across people and contexts. Avoid assuming a character's demographic identity tells you how someone will react.
+
+Rivalry can be playful, threatening or a source of admiration depending on the relationship that precedes it. A challenger who respects fair victories sets up a different experience from one who sabotages the player. Decide which actions establish the relationship and which later events can change its meaning. Treat the archetype as a starting point for design, not a prediction of the player's emotions.
 
 ### 1.9 Iterative Refinement:
 
@@ -313,6 +319,8 @@ Check platforms, session lengths, familiarity and genre habits. A game that reli
 
 Understand whether people play alone, with friends or with strangers. A cooperative mechanic can create different experiences in a trusted group and in a public match.
 
+A shared rescue mechanic may invite trust when one friend carries another across a dangerous crossing. In an unfamiliar public group, the same reliance can become a source of anxiety if the other person can intentionally drop them. Give people appropriate control over participation and ways to recover from unwanted behavior. Test both familiar and unfamiliar groups before interpreting cooperation as evidence of attachment.
+
 ### **2.5 Accessibility Considerations:**
 
 Recruit for accessibility needs and varied experience levels. Consider input, reading, hearing, vision and cognitive demands. Don't assume difficulty is the same as inaccessibility.
@@ -324,6 +332,8 @@ Test culturally specific cues and representations with people who know the conte
 ### **2.7 Player Feedback and Reviews:**
 
 Look at recurring feedback in relevant games and compare it with your own tests. Online reviews don't necessarily represent the intended audience or the reasons other players stopped.
+
+Players may describe the same ending as sad, frustrating or satisfying for different reasons. Group reports according to the actual events and choices that preceded them, not just the emotional label. Someone who missed a required clue may have experienced an apparently arbitrary outcome. A person who understood the consequence and chose it knowingly may have a very different account of the same scene.
 
 ### **2.8 Market Trends and Competitor Analysis:**
 
@@ -340,6 +350,8 @@ Ask players which moments they remember and why. An understated interaction may 
 ### **2.11 Community Engagement:**
 
 Study how players communicate, share strategies and find groups. Don't assume a visible community speaks for everyone, and include safety and moderation in social feature planning.
+
+Observe how a game's social structure gives players reasons to return or help each other. A shared build project can produce pride and belonging, but it can also make players feel responsible for work they didn't agree to do. Review participation rules and recovery options with community specialists. Include feedback from people who avoid the group activity rather than relying entirely on its most enthusiastic members.
 
 ### 2.12 [[Game Design/Frameworks & Models/Emotioneering Model/Understanding Player Archetypes for Tailored Gaming Experiences\|Player Archetypes]]:
 
@@ -427,6 +439,8 @@ Imagine a rescue that awards extra currency for finishing quickly. Players may l
 
 Feedback can respond to game state, player choices and accessibility settings. Do not claim to detect a real player's emotional state from behavior alone.
 
+A character can respond to the player taking a dangerous shortcut by commenting on the chosen route. Use the actual gameplay state to select the line rather than claiming the player felt scared. Provide an alternative line when the same route is revisited under different circumstances. Work with narrative and audio to determine which responses can be interrupted, repeated or omitted without losing important context.
+
 ## 7. **User Experience (UX):**
 
 UX encompasses how players understand, control and navigate the experience.
@@ -446,6 +460,8 @@ If a player is supposed to realize that a previously safe room is now occupied, 
 ### **Adaptive Design:**
 
 Adjust challenge or support based on relevant performance if it serves the game. Provide clear options for players to control adaptations. Don't assume the system knows their emotional needs.
+
+In a suspense sequence, a player may spend longer inspecting a room because they're curious, because they missed a clue or because they are concerned about the threat. Automatically increasing enemy pressure whenever they stop might undermine all three. Use observable conditions that relate to the intended challenge, such as repeated failed interactions, and offer support without claiming to know the player's emotional state.
 
 ## 8. **Testing and Iteration:**
 
@@ -481,6 +497,8 @@ Provide opportunities for cooperation, shared discovery or friendly competition 
 
 Give people ways to form groups, communicate and manage unwanted interaction. Community and moderation teams help establish reporting, safety and escalation.
 
+A cooperative camp may give players a place to rest, discuss plans or share supplies. Make contributing and leaving understandable, especially when players can affect someone else's resources. If the social system rewards constant attendance, a player who wants time away may feel obligated rather than connected. Decide what participation should mean and which controls support voluntary interaction.
+
 ### **Emotional Events:**
 
 A shared event can create anticipation or collective accomplishment. Consider time zones, accessibility, opt-out and whether someone who misses the event is disadvantaged.
@@ -504,6 +522,8 @@ Triage reports, distinguish bugs from design disagreements and identify the test
 ### **Community Involvement:**
 
 Invite useful feedback without promising to implement every request. Explain changes and limitations through the appropriate community channels.
+
+When a story update changes the outcome of a popular character's relationship, gather reports about which earlier events players remember and how they interpreted the change. Don't assume that a negative reaction is necessarily a failure, or that a positive one justifies every narrative choice. Separate communication issues, unintended state problems and legitimate differences in interpretation before deciding whether to revise the experience.
 
 ### **Long-Term Emotional Engagement:**
 

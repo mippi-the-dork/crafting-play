@@ -21,6 +21,29 @@ body {
 /* Article annotations follow the active site theme. Keep semantic callout
    colors (warning, error, success) intact. */
 body.markdown-preview-view main.content {
+    /* Capture the article palette before the Obsidian theme gives callouts
+       their own link variables. Restore it for every callout type, including
+       nested and collapsible callouts, without changing their semantic titles. */
+    --cp-article-link: var(--link-color);
+    --cp-article-link-hover: var(--link-color-hover);
+    --cp-article-external-link: var(--link-external-color, var(--link-color));
+    --cp-article-external-link-hover: var(--link-external-color-hover, var(--link-color-hover));
+    --cp-article-link-decoration: var(--link-decoration-color, currentColor);
+    --cp-article-unresolved-link: var(--link-unresolved-color, var(--link-color));
+    --cp-article-unresolved-hover: var(--link-unresolved-color-hover, var(--link-color-hover));
+    --cp-article-unresolved-decoration: var(--link-unresolved-decoration-color, currentColor);
+
+    .callout {
+        --link-color: var(--cp-article-link);
+        --link-color-hover: var(--cp-article-link-hover);
+        --link-external-color: var(--cp-article-external-link);
+        --link-external-color-hover: var(--cp-article-external-link-hover);
+        --link-decoration-color: var(--cp-article-link-decoration);
+        --link-unresolved-color: var(--cp-article-unresolved-link);
+        --link-unresolved-color-hover: var(--cp-article-unresolved-hover);
+        --link-unresolved-decoration-color: var(--cp-article-unresolved-decoration);
+    }
+
     /* Code and copy-ready templates use the active theme's neutral text.
        Mermaid has its own rendering and styling. */
     pre:not(.mermaid) > code {

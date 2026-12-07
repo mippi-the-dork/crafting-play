@@ -44,13 +44,19 @@ In software, mechanics might be represented by a movement routine, a resource ta
 
 A button press is input. The action it triggers is the verb, such as jump or reload. The mechanics determine what the verb can do, when it is allowed and what happens to the game state.
 
+Suppose a reload button accepts input during an attack. The input is the same whether reloading begins immediately, waits until recovery ends or is rejected. Those are three different mechanical rules. They affect how much the player can plan ahead and whether they can intentionally interrupt another action. Write the acceptance, cancellation and feedback conditions together so that the player can distinguish a rejected action from a missed input. See [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]] for the related control problem.
+
 ### 1.4 Core Gameplay:
 
 Look for the actions and rules that players return to repeatedly. In a platformer, jumping, movement and landing may underpin the [[Game Design/Genre Dissection/Game Genres/Action#Platformer\|platforming]] loop. Supporting mechanics are still important when they give those actions context.
 
+In a delivery game, the core loop may be selecting cargo, choosing a route, navigating and receiving payment. Fuel consumption supports the loop because it makes the route decision important. A decorative customization system may still serve expression, but it doesn't necessarily belong on the critical path of every delivery. Identify which actions recur and which ones only support them before deciding what to prototype first.
+
 ### 1.5 Balancing Act:
 
 Tuning the amount of damage, recovery time or reward can change which actions are worthwhile. Decide what behavior you want first. Equal numerical values do not necessarily produce equally useful choices.
+
+If two weapons deal 40 damage per second against a stationary target, they may still behave very differently in a real encounter. One can fire continuously while moving and the other requires a brief commitment. Compare the damage opportunities against enemies that move or interrupt the attack. The useful balance target may be distinct tactical roles rather than identical damage in a spreadsheet.
 
 ### 1.6 Rule Systems:
 
@@ -60,6 +66,8 @@ Scoring, collision, physics and AI decision rules can all be mechanics when they
 
 Available actions create opportunities for agency, but the player also needs meaningful consequences and enough information to act on them. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
+A bridge with two visually different routes isn't much of a decision if both take the same time, offer the same risks and lead to the same consequence. If one consumes a limited battery and the other exposes a slower companion to danger, the player has something to weigh. Check their understanding before interpreting the route statistics. A heavily favored option might indicate missing information rather than a lack of balance.
+
 ### 1.8 Evolution Over Time:
 
 New abilities, altered rules and unlocks can give old mechanics new uses. Introduce them when the player has the knowledge to use them. Adding more rules for the sake of variety can make an existing system harder to read.
@@ -67,6 +75,8 @@ New abilities, altered rules and unlocks can give old mechanics new uses. Introd
 ### 1.9 Foundation for Dynamics and Aesthetics:
 
 Mechanics make certain dynamics possible, which in turn can produce experiences. A stamina cost might discourage constant attacking, encourage pauses and create tension. Whether the player actually feels tension is a separate observation.
+
+For a prototype about deliberate swordplay, establish an attack commitment, a limited recovery opportunity and an enemy cue. Watch whether players actually read the cue and choose when to commit. If the dominant behavior is repeatedly pressing attack, you have a dynamics problem to investigate before commissioning more dramatic effects. If deliberate timing occurs but the response still feels weak, examine presentation and the qualities of the control response.
 
 ### 1.10 Key Questions:
 
@@ -86,13 +96,19 @@ Dynamics are the behavior of the game as its mechanics run and interact with pla
 
 Some dynamics are anticipated, others emerge in play. A designer can intentionally encourage kiting, where players maintain distance while attacking, but interactions between enemy movement and range might also produce an unintended safe spot.
 
+Imagine a door that blocks projectiles but remains open when the player stands in its sensor. A player discovers that they can repeatedly step in and out to attack without exposing themselves. Neither rule alone prescribes that tactic. Test it against the intended encounter: does it create a satisfying use of space, or remove the enemy's ability to respond? Preserve emergent strategies that support the experience rather than fixing them just because they weren't in the original design document.
+
 ### 2.3 Player-Generated Experiences:
 
 Players take different routes, combine items and discover tactics that no single rule dictates. Observe those patterns rather than assuming the intended tactic is what everyone will use.
 
+In a cooperative salvage game, players may divide work into scouting, transport and defense even though the rules never assign classes. Observe whether these roles remain voluntary, rotate when circumstances change or put one person in a repetitive supporting task. The useful dynamic is the coordination and negotiation between players. A rigid class system could accidentally remove that dynamic.
+
 ### 2.4 Flow and Engagement:
 
 A challenge that matches a player's capabilities may support concentration and enjoyment, but it does not guarantee a flow state. Look at the rate of decisions, clarity of feedback and interruptions during play.
+
+Compare two versions of a puzzle room. One makes players wait for a gate animation after each attempt, while the other lets them immediately see the result and revise their solution. Both require the same reasoning. The second version may preserve concentration better, but only test results can tell you whether the faster feedback improves the experience. Avoid calling completion time a measure of flow.
 
 ### 2.5 Narrative Progression:
 
@@ -102,6 +118,8 @@ The order in which events happen can produce a player's own story. A rescue that
 
 An AI that changes tactics based on state can alter encounter behavior. Dynamic difficulty adjustment changes certain parameters in response to play. Neither means the game adapts well to every player.
 
+If an enemy retreats when low on health, that is a state-dependent behavior driven by its rules. If a game reduces enemy health after three failed attempts, it modifies the challenge based on player performance. Test those mechanisms separately. An adaptive system that changes the rules without explanation can make learning unreliable if the player expects their previous solution to remain valid.
+
 ### 2.7 Feedback Loops:
 
 A reinforcing feedback loop amplifies an initial change, while a balancing loop counteracts it. A kill rewarding equipment that makes more kills easier reinforces a lead. An increased maintenance cost for expanded territory can counteract it. These are different from the information feedback in [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
@@ -110,9 +128,13 @@ A reinforcing feedback loop amplifies an initial change, while a balancing loop 
 
 Pacing is the rhythm of demands, decisions and recovery. A wave of enemies followed by time to reload creates a different rhythm from a constant stream. Test how long the breaks need to be.
 
+A player who has just spent their final magazine needs time to recognize what happened, reload and make a new plan. A fixed ten-second pause may work for one play style and interrupt another. Test a pause that ends when the player chooses to continue against one that advances automatically. The mechanics establish the pacing opportunities, while players determine how they use them.
+
 ### 2.9 Engagement Curves:
 
 Plot encounter demands over time if the game needs alternating peaks and quieter moments. A chart of intended intensity is not a measurement of engagement. Check what players report and do during those moments.
+
+Record the demand and the behavior at the same point in the session. A wave of five enemies is an authored demand. A player switching to cover, conserving ammunition or retreating is observed behavior. Their account of feeling overwhelmed is a separate piece of evidence. Keep these three records apart, especially when an encounter looks good on a pacing chart but plays differently.
 
 ### 2.10 Player Agency Impact:
 
@@ -136,6 +158,8 @@ In MDA, aesthetics are qualities of the player's experience. The term is broader
 
 The same encounter can be tense for one player and relaxing for another. Decide whose experience you are designing for and test it. What a player feels is not something the mechanic can guarantee.
 
+A player who takes the fastest route through an escape sequence may be enjoying mastery. Another may simply want to get the sequence over with. Ask what they were trying to accomplish and what made the experience worthwhile or frustrating. Route time can support that discussion, but cannot tell you which kind of enjoyment occurred.
+
 ### 3.3 Eight Kinds of Fun:
 
 The 2004 MDA paper presents eight kinds of fun as a vocabulary, not a complete taxonomy or a checklist every game must satisfy. Several can happen at once. The following explanations apply those categories to design.
@@ -144,33 +168,49 @@ The 2004 MDA paper presents eight kinds of fun as a vocabulary, not a complete t
 
 Sensation is the experience of sensory pleasure. A satisfying acceleration curve, convincing impact sound or crisp visual change can support it. Good game feel also depends on input and response, not just polish.
 
+Test a jump with identical collision and travel distance in two presentations. Change the anticipation, impact and camera response while preserving the actual timing of control. If players describe one as weightier, investigate which cues support that impression. If it also becomes harder to land accurately, account for visibility and input response before calling it an improvement.
+
 ### 3.5 Fantasy:
 
 Fantasy is play as make-believe. A player might enjoy inhabiting the role of a detective, pilot or shopkeeper without needing a fantastical setting. What can they do in that role that makes it believable?
+
+For a mountain rescue fantasy, the player might need to assess the weather, carry equipment and choose a safe approach. A dramatic uniform and helicopter model can establish context, but they can't substitute for meaningful actions that express the role. Decide what the player does that makes them feel like a rescuer, then test whether the rules actually support that activity.
 
 ### 3.6 Narrative:
 
 Narrative is play as an unfolding story. It might come from authored scenes, character development or events players experience through systems. Give important moments space to register.
 
+An extraction system can produce a story when the player must abandon valuable cargo to help a teammate. The rule makes the decision possible, the circumstances give it meaning and the later discussion is part of the experience. You don't need a cutscene for every variation. Clear consequences and persistent context may be enough for the player to make sense of their own story.
+
 ### 3.7 Challenge:
 
 Challenge is the pleasure of overcoming demands. A difficult jump or a demanding deduction can be rewarding when players understand what they are trying to accomplish. Frustration is not evidence that challenge is working.
+
+If a puzzle can be solved by recognizing a pattern, a time limit adds a different demand. It may create pressure, but can also prevent a player from demonstrating their reasoning. Test the puzzle with and without the limit. Decide whether the experience is about finding the answer, finding it quickly or managing both demands.
 
 ### 3.8 Fellowship:
 
 Fellowship is the social experience of play. Coordination, rivalry and shared jokes can all help players feel connected. Putting people on the same server is not enough. Design opportunities to interact.
 
+Two players carrying an object together might need to coordinate direction, speed and timing. If one player can do all the meaningful work while the other holds a button, the shared task may become frustrating. Give each person information and decisions that matter. Observe whether they communicate, trade roles or develop shared techniques, rather than judging cooperation from the number of connected players.
+
 ### 3.9 Discovery:
 
 Discovery is the pleasure of finding something previously unknown. A hidden route, an unexpected enemy behavior or an unexplored system interaction can all serve it. Hints should preserve the opportunity to discover.
+
+A hidden shortcut can reward observing the relationship between two rooms. A shortcut marked on the map before the player sees the environment changes the task from discovery to following directions. Let the player notice meaningful evidence, and reserve explicit guidance for situations where progress would otherwise be blocked. Test both the discovery and the recovery path.
 
 ### 3.10 Expression:
 
 Expression is play as self-expression. Character customization, building, improvisation or choosing how to solve an encounter can let a player show something about themselves.
 
+Compare a building system that offers ten cosmetic wall patterns with one that lets players choose different layouts for the same functional goal. Both may support expression, but they give players different ways to communicate taste or priorities. Consider whether shared spaces let players recognize those differences and whether the system permits useful variation without imposing one optimal design.
+
 ### 3.11 Submission:
 
 Submission is play as a pastime. A familiar farming routine or a low-demand activity can be enjoyable when someone wants to spend time in a game without intense pressure. It is not a rule that the game must be meditative or passive.
+
+A quiet gardening activity may give someone a predictable task between more demanding missions. Its value can come from familiarity, rhythm or the freedom to stop. If a harvest is lost whenever someone interrupts the activity, the mechanic introduces urgency that may conflict with the intended experience. Decide whether the routine is an obligation or a pastime and test the available stopping points.
 
 ### 3.12 Player-Driven Aesthetics:
 
@@ -202,6 +242,8 @@ Use phases to examine how the rules and resulting behaviors change. The tutorial
 
 A phase transition can be triggered by a milestone, a story event, a resource threshold or an action. Check that players can tell what changed when it matters.
 
+Suppose a defense encounter changes to evacuation when a generator loses power. Specify whether the player can restore power, which doors remain usable and when the new objective becomes available. A transition that changes the encounter rules without a readable state change can make players continue using an obsolete strategy. Review the transition between phases, not just the individual phases.
+
 ### 4.5 Engagement and Flow:
 
 Changing demands and recovery time can support pacing. Matching challenge and skill is one consideration, not a guarantee of flow. See [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|emotional pacing]].
@@ -214,13 +256,19 @@ These are examples of an authored arc, not mandatory stages in every game.
 
 Give the player a safe opportunity to learn the basic rules and controls. Test whether they can use them without prompting.
 
+Teach a rule through a small action and an observable result. In a stealth game, give players a safe way to compare walking and crouching past a guard before placing them in a high-stakes situation. Then change the room layout and see whether they can apply the same rule without reproducing a memorized route.
+
 #### Rising Action:
 
 Increase demands, introduce complications or build upon skills the player has already practiced.
 
+Increase the demands by changing one relationship the player already understands. Add a second guard with an intersecting patrol before introducing an entirely different detection system. The player can reuse their knowledge while solving a more difficult problem. If the new situation requires an unexplained exception, it may be confusion rather than escalation.
+
 #### Climax:
 
 Bring important mechanics or conflicts together. A high point might be a boss encounter or a quiet but meaningful choice.
+
+A climactic delivery might require the player to choose between the safest route and a route that delivers medicine sooner. Its significance comes from knowing the consequences, not from increasing the vehicle's speed. Let the situation draw on earlier practice and make sure the player can understand the outcome of their decision.
 
 #### Falling Action:
 
@@ -250,9 +298,13 @@ Observe what players choose and ask why. A genre label does not tell you everyon
 
 If the goal is tense exploration, a limited light source might encourage careful movement. It might also make the game unreadable. Tune against the desired behavior and player feedback.
 
+Start by describing the decision a player should make in a dark room. Should they search each corner, manage a limited light source or avoid attracting attention? Those intentions may lead to different light and detection rules. If all three are implemented without a clear priority, the player may spend most of the session managing a flashlight instead of investigating the environment.
+
 ### 5.4 Dynamic Player Feedback:
 
 Gather observations from playtests, interviews, surveys and support channels. Separate what people did from what they say they wanted and what you infer.
+
+Record an observed action alongside the circumstance under which it occurred. A player might ignore a shield because its status indicator is unclear, because it consumes too much stamina or because they never encounter a useful defensive opportunity. Ask why they ignored it before deciding which rule to change. A feedback form alone would rarely distinguish these cases.
 
 ### 5.5 Adaptability and Personalization:
 
@@ -265,6 +317,8 @@ Consider what the player knows at the moment they make a decision. The explanati
 ### 5.7 Balancing Challenge and Skill:
 
 Tune demands relative to the player's skill and the intended experience. Some games deliberately ask players to be uncomfortable. Accessibility and readability are separate concerns from removing challenge.
+
+If trained players complete a timing task comfortably but new players struggle, first check whether both groups understand the cue. For a challenge based on reaction, increasing the opportunity window may be appropriate. For a challenge based on planning, the better change may be making the upcoming event clearer. Keep the intended skill distinct from incidental demands.
 
 ### 5.8 User Experience as a Priority:
 
@@ -290,9 +344,13 @@ Iteration is part of the original MDA approach. Move between mechanics, observed
 
 Build the smallest representation that can answer your design question. A greybox, a rough level built with simple shapes, might test movement but not the sensory impact of a horror scene.
 
+Use a paper representation if the question concerns resource decisions rather than game feel. Give the player a fixed set of tokens and two possible actions, then record how they spend the tokens. If you need to know whether a dodge responds at the right moment, use a playable prototype instead. Choose the fidelity that makes the relevant behavior observable.
+
 ### 6.3 Playtesting:
 
 Watch people play without solving the problem for them. Record the build, scenario and participant context so you know what each test can actually tell you.
+
+Before testing, name the desired dynamic and the evidence that might contradict it. An intended cycle of scouting and attacking might instead become a cycle of waiting for enemies to approach. Track where players stop, what they know and what actions are available. If the designer explains the correct tactic during the test, record that intervention separately.
 
 ### 6.4 User Feedback:
 
@@ -301,6 +359,8 @@ Feedback can come from interviews, surveys, community discussion and observation
 ### 6.5 Adaptation and Adjustment:
 
 Adjust the rule most likely to affect the observed problem. Compare behavior before and after. A change to presentation might be a better fix than changing mechanics.
+
+If a slow weapon is never used, compare its availability, reach, commitment time and opportunities to interrupt enemies before raising damage. A damage increase might make it dominant in the one situation where it already works. A shorter recovery or a wider set of relevant situations may address the underlying reason that players avoid it.
 
 ### 6.6 Balancing Act:
 
@@ -322,6 +382,8 @@ Use representative players to check whether an interaction makes sense and meets
 
 Choose a measure that answers a question. A high completion rate might reflect understanding, excessive ease or a skip. Pair numbers with observation and see [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]].
 
+Compare observations with a known denominator. Eight players spending a rare item out of ten who owned it means something different from eight out of a hundred. Account for whether players had the opportunity to act. Review the actual encounters and follow up in interviews before concluding that a higher use rate reflects a better experience.
+
 ## 7. Expanding the Model:
 
 Use other design tools when the three MDA perspectives do not answer your question.
@@ -337,6 +399,8 @@ The surrounding context matters, including platform, audience, budget, business 
 ### 7.3 Interdisciplinary Insights:
 
 Psychology, sociology, anthropology and human-computer interaction can help frame specific questions. Use evidence appropriate to the question, not scientific terms to make a design preference sound proven.
+
+A mechanic requiring the player to recognize an enemy's committed attack depends on timing, animation, sound and collision. Agree on which information is necessary before splitting the work across disciplines. If visual production changes the cue without preserving the timing contract, the original rule can remain correct while the resulting play changes. Design should describe and test the behavior, with implementation decisions made alongside the responsible specialists.
 
 ### 7.4 Cultural Considerations:
 
@@ -393,6 +457,8 @@ Repeat the test after the change. A new behavior might solve one problem and cre
 ### 8.4 Dynamic Player Engagement:
 
 Engagement changes during a session and over the lifetime of a game. Examine specific contexts, such as first-time play versus mastery.
+
+Imagine a survival loop in which every successful hunt creates enough food to ignore other food sources. More animals may increase activity without changing the decision. Instead, investigate storage rules, travel demands and the available alternatives. A different resource relationship may create more interesting planning behavior without requiring more content.
 
 ### 8.5 Emotional Impact:
 
@@ -457,6 +523,8 @@ In [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]], a limited resour
 ### 9.7 Innovation and Hybrid Genres:
 
 Hybrid games combine systems that may compete for attention or reinforce each other. Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] to investigate the specific interactions.
+
+Combining deckbuilding and action combat doesn't automatically produce a coherent game. Drawing cards can create interesting preparation choices, but stopping during every attack to read a hand may conflict with the intended combat rhythm. Prototype the point at which the two systems interact. The strongest hybrid often comes from a meaningful relationship between the mechanics rather than the number of genres represented.
 
 ### 9.8 Adaptability to Trends:
 
@@ -654,6 +722,25 @@ Affected systems:
 ```
 
 One change could be to increase dodge recovery while preserving stamina. Another could be to reduce stamina while preserving recovery. Compare them separately. Record whether players change *when* they dodge, not merely how often they dodge. Use the [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|concept test card]] for a larger feature and the [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|mechanic contract]] when specifying the agreed rule.
+
+## Investigate a dominant strategy
+
+Consider a small fictional encounter in which a player can attack or guard for each of six turns. Attacking earns two progress points. Guarding costs a turn but prevents the next enemy strike. The enemy strikes after turns two, four and six, and any unguarded strike costs three progress points.
+
+| Strategy | Attack points | Strike penalties | Final progress |
+|---|---:|---:|---:|
+| Attack every turn | 12 | 9 | 3 |
+| Guard before each strike | 6 | 0 | 6 |
+| Guard once, attack otherwise | 10 | 6 | 4 |
+
+These are deliberately simplified numbers. Each guard protects one strike, and the table assumes every guard happens immediately before a strike. The intended dynamic is reading the schedule and preparing for danger. A player may instead memorize the schedule without considering any other option. That isn't necessarily bad, but it is different from responsive tactical play.
+
+Try varying when the strike occurs while making its warning reliable. Preserve the attack and guard values. The next test can tell you whether players respond to the warning or repeat the previous schedule.
+
+> [!example]- Worked reasoning
+> If players still attack through every strike, don't immediately increase the penalty. Check whether they noticed the warning, whether they know guarding prevents the next strike and whether the final progress is meaningful to them. Changing a mechanic won't solve an information problem by itself.
+
+Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to investigate the warning and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to compare the two rule sets.
 
 ## References
 

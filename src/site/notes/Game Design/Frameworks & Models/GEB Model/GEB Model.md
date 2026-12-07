@@ -58,9 +58,13 @@ The evaluation problem is twofold. Does the game work as a game, and does it giv
 
 Design defines the decisions and feedback. Educators define suitable learning goals and help test assessment. UX identifies barriers to interaction. Bring subject experts in before the rules are baked into the prototype.
 
+For a flood-management training game, a subject specialist might reject a rule that lets a player eliminate flooding by simply building more pumps. A designer can keep the interesting resource allocation problem while changing the model so that downstream capacity matters. The educator identifies the target judgment and how to assess it, while engineering implements the agreed simulation. Decide who approves changes to the underlying model before producing content around it.
+
 #### Focus on Serious Games:
 
 Serious games serve a purpose beyond entertainment, including training, awareness and education. They do not all need a classroom setting or a conventional instructional structure.
+
+A museum game that encourages visitors to investigate an exhibit and a workplace simulation that rehearses a procedure have different requirements. The museum activity might be successful when visitors ask informed questions. A procedural simulation needs evidence that the learner can perform the relevant sequence under appropriate conditions. Use the GEB rubric to review the playable experience, then assess the actual purpose separately.
 
 ### 1.2 Importance of Integration:
 
@@ -70,9 +74,13 @@ Treat play and learning as related design problems, rather than building a compl
 
 If a water-management mechanic rewards reducing waste, the decision, outcome and lesson reinforce one another. If the system rewards collecting unrelated coins, the team has two competing objectives.
 
+Imagine a fictional watershed with water entering from upstream, a treatment plant and a downstream habitat. The player allocates limited processing capacity before releasing water. If the highest score comes from running the treatment plant at full capacity regardless of incoming flow, the economy may reward an incorrect rule of thumb. Give the learner information about changing conditions, and review whether the most effective strategies are consistent with the intended lesson.
+
 #### Whole-Game Approach:
 
 Review rules, learner needs, presentation and assessment together. A prototype may have accurate content but controls that prevent learners from demonstrating what they know.
+
+Create a small matrix of the target skill, the decision that uses it, the feedback that explains it and a way to test it outside the game. If a lesson appears only in a loading screen, it may be optional knowledge rather than a requirement of play. If a learner's failure comes from a difficult controller action, the assessment may be testing dexterity rather than the intended concept.
 
 ### 1.3 Alignment with Educational Goals:
 
@@ -82,9 +90,13 @@ State what learners should be able to do in terms you can observe.
 
 For example, given three water sources, select the safest one and explain the relevant evidence. Avoid 'understand water safety' without defining what counts as understanding.
 
+For the source-selection example, make two versions of the task with different labels, positions and water properties. A learner who selects the correct source in both and explains the relevant evidence demonstrates more than memorizing a location. Keep the standard appropriate to the audience and verify it with the educator. A simulated water decision must not be treated as certification of real-world safety.
+
 #### Instructional Design Principles:
 
 Instructional design is the planning of learning activities and feedback. Work from the task learners need to perform. Give them examples, guided practice and opportunities to try without help.
+
+If the target is selecting an appropriate bridge support, start with a demonstrated comparison, then ask learners to choose a support with guidance, and finally present a new bridge without the same hints. Don't introduce the most complicated controls during the first independent assessment. Decide which help is part of practice and which help would change what the assessment measures.
 
 ### 1.4 Application to Serious Games:
 
@@ -94,9 +106,13 @@ Different purposes require different tests. A safety-training simulation and an 
 
 Entertainment can help someone stay with a difficult task, but fun is not the only possible value. A rehearsal of an emergency may need to be uncomfortable or demanding.
 
+A rehearsal of a difficult conversation may be more useful when it allows someone to try an alternative response and reflect on the result than when it awards a high score for agreeing with the designer. Use qualified subject experts for the relevant domain. Evaluate whether learners can explain the consequences of their choices without declaring one scripted performance a universally correct behavior.
+
 #### Balancing Act:
 
 If players can win without applying the lesson, inspect the reward structure. If the lesson interrupts all play, try teaching it through the decisions themselves.
+
+In a circuit-learning game, a player might earn rewards for placing components rapidly even when they connect them incorrectly. Change the completion condition so it depends on a functioning circuit, then use speed only if speed serves the learning objective. An optional challenge for efficient layouts can remain separate from the core task. This lets the game reward experimentation without confusing activity with understanding.
 
 ### 1.5 Guiding Principles:
 
@@ -106,9 +122,13 @@ Use these practical questions alongside the published GEB rubric.
 
 Watch a learner attempt an unfamiliar task without a designer explaining it. If they cannot find the controls, you have a usability problem, not necessarily a learning problem.
 
+Give learners an easy way to inspect the available information before the scored task begins. For example, let them select and remove a bridge component in a sandbox without changing their assessment result. If they cannot operate the placement interaction, revise the interface or provide an appropriate alternative. Don't simplify the actual engineering relationship merely to compensate for an avoidable control problem.
+
 #### Integration Without Interruptions:
 
 Put useful knowledge inside the decisions that matter. A circuit puzzle can teach polarity through the behavior of its components rather than requiring a disconnected multiple-choice screen.
+
+If a player must understand a river's changing flow, put the relevant quantities in the environment and make them affect the route or resource decision. A short explanatory panel may still be useful when a concept cannot be inferred from the simulation. Place that explanation where the learner needs it, and let them return to it during practice. Integration doesn't require removing every reading activity.
 
 ## 2. Components of the GEB Framework:
 
@@ -138,6 +158,8 @@ Define the content, how learners will practice it and what evidence will count.
 
 Write goals that identify a task, conditions and a standard. A learner who memorizes a label may not know how to use the idea on a new problem.
 
+Write an objective in the form: given a particular condition, perform a defined action and demonstrate a stated standard. For the bridge example, ask learners to choose an arrangement that supports a specified fictional load, and explain why. An educator or subject expert determines whether that task and standard are appropriate. Completion of an unrelated challenge cannot substitute for that evidence.
+
 #### Instructional Design:
 
 Plan examples and practice around the difficulty of the target skill. Expert learners may need less guidance. Avoid unnecessary repetition when someone can already demonstrate mastery.
@@ -145,6 +167,8 @@ Plan examples and practice around the difficulty of the target skill. Expert lea
 #### Assessment Strategies:
 
 Separate assessment inside the game from assessment outside it. High scores may measure reflexes, prior knowledge or familiarity with the interface.
+
+Use an independent version of the bridge task with a different span and material budget. Ask the learner to predict a result before testing the structure. Success achieved by repeatedly changing parts until the system accepts them is not the same as a correct prediction. Record the first attempt separately from the final success and compare the explanation of the solution.
 
 ### 2.3 User Experience (UX) Principles:
 
@@ -154,6 +178,8 @@ User experience includes how people understand and operate the game, not just ho
 
 Check navigation, readability, error recovery and input. If a learner cannot return to a previous instruction, an assessment may measure memory for menus rather than the target skill.
 
+If a learner cannot tell which component is selected, a precise placement requirement may produce misleading results. Check whether the selection cue remains visible when the camera moves and whether an accidental placement can be undone. Test the controls using an unrelated practice task before asking the learner to demonstrate knowledge of the subject.
+
 #### Engagement:
 
 Observe persistence, experimentation and the reasons people stop. Compare that with what learners say. Long sessions can also mean they got stuck.
@@ -161,6 +187,8 @@ Observe persistence, experimentation and the reasons people stop. Compare that w
 #### Feedback and Rewards:
 
 Tell players what changed and why when they make a mistake. Rewards should reflect relevant progress rather than reward clicking through material. See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]].
+
+When a bridge fails, identify the span or joint where the modeled failure occurred and let the player inspect its relationship to the chosen structure. A red failure screen tells them the result but offers little basis for a revised prediction. Subject specialists should verify that the feedback describes the simplified model correctly and doesn't imply an unsupported real-world engineering conclusion.
 
 ### 2.4 Integration of Game, Education, and User Experience:
 
@@ -186,9 +214,13 @@ Resolve the target learning problem before estimating the size of the game.
 
 Decide whether the goal is factual recall, procedural practice, judgment, awareness or transfer. That choice determines what the prototype needs to demonstrate.
 
+A factual objective might ask players to identify a material's properties. A procedural objective asks them to use those properties in a particular sequence. A judgment objective might require a tradeoff between competing constraints. Build different assessments for these needs. If the game claims to teach transfer, plan a task that differs from the examples used during play.
+
 #### Identify Target Audience:
 
 Find out what players already know, how much time they have, where they will play and what accessibility support they need. Do not sort learners into fixed visual or auditory types.
+
+Ask a small group of intended learners to attempt a representative task before building an elaborate tutorial. Document the prior knowledge they demonstrate rather than assuming their age or job title determines it. A learner familiar with geometry but unfamiliar with a controller may need input practice, while someone experienced with games may need subject instruction.
 
 ### 3.2 Design:
 
@@ -197,6 +229,8 @@ Build the smallest playable version of the learning problem.
 #### Game Mechanics Design:
 
 Turn the target skill into a rule the learner can investigate. For a bridge-building task, combine materials under a load and see where the structure fails. Confirm the simplified physics with an expert.
+
+For a fictional bridge model, assign each support a load limit and define how the load is distributed. Make the relationship sufficiently visible that players can predict the effect of adding or moving a support. Confirm the abstraction with a specialist. A realistic-looking bridge is not a valid engineering model just because a physics simulation runs underneath it.
 
 #### Narrative Design:
 
@@ -214,6 +248,8 @@ A prototype should answer a question, not just look like a finished feature.
 
 Greybox the bridge with simple shapes and a load indicator. Test whether learners can connect the change they made to the failure they observe.
 
+Build two layouts with the same load and different support placement. Ask learners to predict the outcome before pressing the test button, then let them explain the result. If participants merely move pieces until they receive a success message, the prototype may need better feedback or a different task. Don't invest in final assets until the actual relationship is legible.
+
 #### Iterative Refinement:
 
 Test one revision against the previous version where practical. Separate failures in controls, rules and subject understanding. [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] offers a method for recording design risks and decisions.
@@ -225,6 +261,8 @@ Turn proven prototype behavior into a supported implementation.
 #### Integration of Learning Content:
 
 Check that representations and outcomes stay accurate as content expands. Have subject experts review exceptional cases, not only the tutorial.
+
+Give each teaching scenario a record of the rule, target skill and expected outcome. When a content designer creates an alternate bridge, compare its assumptions with the original. Check whether a new material or decorative object introduces an unintended shortcut. An expert review of the tutorial doesn't validate every scenario assembled from the same components.
 
 #### User Interface (UI) Design:
 
@@ -238,6 +276,8 @@ Evaluate playability and learning separately. Both matter.
 
 Use a baseline and an assessment aligned with the objective. Where transfer matters, test an unfamiliar problem rather than asking learners to repeat the game's exact solution.
 
+A practice challenge might show a guide indicating which support is most useful. A subsequent assessment removes the instructional guide but preserves accessible controls and all meaningful task information. Compare independent predictions and explanations before and after practice. If the score improves only while the guide is visible, investigate what the learner has internalized. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled Iteration]] for designing a comparison.
+
 #### User Feedback:
 
 Observe confusion and ask open questions about choices. A player who says the game is easy may still be missing the point. Record the evidence and uncertainty.
@@ -250,9 +290,13 @@ Deployment is part of the design context, especially when a school or workplace 
 
 Check device availability, install permissions, session lengths, accessibility and whether an internet connection is available. Choose distribution with those constraints in mind.
 
+A classroom with shared tablets and twenty-minute sessions may require local save state, an easy restart and a clear handoff between learners. A home learning game may instead rely on longer independent sessions. Review the actual deployment conditions before promising online features or assuming every participant has headphones and uninterrupted access. Coordinate device management with the responsible organization.
+
 #### Post-Launch Support:
 
 Assign responsibility for updating subject content, compatibility and support. Changes to rules may invalidate an old assessment, so version the tests and note what changed.
+
+If a simplified bridge model is corrected after release, previous assessment results may no longer be comparable to new ones. Record the affected tasks and model version. Work with educators to decide whether learners need to revisit specific exercises. Preserve appropriate records without collecting more information than the assessment requires.
 
 ## 4. Key Considerations:
 
@@ -310,6 +354,8 @@ Collect reports from learners and educators, but distinguish requests for featur
 
 If scores improved but independent performance did not, investigate what the scoring system is rewarding before adjusting the lesson.
 
+Suppose players can correctly assemble a circuit in the game but cannot explain why moving a switch changes the result. Inspect which task cues they relied on. They may have followed colors or memorized a pattern. Add a new circuit layout that preserves the underlying relationship while changing its appearance, and ask for a prediction rather than awarding another completion badge.
+
 ### **Adaptation to Educational Trends:**
 
 Adopt new teaching methods or technologies when evidence supports a specific need. Avoid rebuilding a working activity simply because a new platform exists.
@@ -326,6 +372,8 @@ Use the teaching method that serves the skill, then build an interaction around 
 
 Scaffolding is temporary support that helps a learner attempt a task they could not yet do alone. Introduce a worked example, then a partially assisted attempt, then an independent problem. Remove the help as competence grows.
 
+Don't confuse an accessible interaction with a hint that solves the learning task. A larger text label or alternative input method can stay available as support for access. A marker revealing the correct component might be temporary instructional guidance. Remove the latter gradually while keeping the former. Record what help was present when evaluating independent performance.
+
 #### **Feedback Loops:**
 
 Make the result of an action observable. A circuit should show where current cannot flow or a connection is wrong. Let the learner revise and try again. Feedback is not merely a reward animation.
@@ -333,6 +381,8 @@ Make the result of an action observable. A circuit should show where current can
 #### **Cognitive Load Management:**
 
 Working memory has limits. An elaborate HUD can consume attention needed for reasoning about the task. Reduce unrelated information while keeping the difficulty inherent to the skill. Test the effect, don't assume every simplification helps.
+
+During a circuit exercise, a learner needs to see the source, connections and relevant component state. A decorative reward animation, constant notification stream and competing timer may require attention unrelated to the target relationship. Compare the version with those demands against a simpler one, keeping the actual circuit problem unchanged. Don't remove necessary information or complexity from the concept itself.
 
 ### 6.2 Differentiated Instruction:
 
@@ -350,6 +400,8 @@ A preference for a diagram is not proof that someone learns better from diagrams
 
 Adapt the next exercise based on evidence of performance. Allow a route back to earlier material and avoid placing learners on a permanent track after one mistake.
 
+An adaptive game can offer an additional worked example after two incorrect predictions, but the reason for the mistakes may be a misunderstood label rather than missing knowledge. Provide a way to review instructions or choose a different practice problem. Use multiple observations before concluding a learner needs a particular path, and keep a route to the same independent assessment.
+
 ## 7. Evolving Educational Trends:
 
 Evaluate new technology against the learning task and cost, rather than assuming novelty improves learning.
@@ -366,6 +418,8 @@ AR overlays information on the physical environment. VR presents a simulated env
 
 Gamification adds game elements to another activity. A serious game is a playable experience with another purpose. Points and badges may track practice without necessarily making the lesson effective.
 
+A platform might award points for completing ten reading activities. Learners can optimize that reward by opening and closing lessons quickly unless completion is defined more carefully. Review whether a point indicates participation, practice or demonstrated understanding. Keep these meanings distinct. A progression system can encourage practice without claiming that its reward total measures learning.
+
 #### 3. **Mobile Learning:**
 
 Short sessions, touch controls, interrupted connectivity and small screens affect mobile learning. Save state and avoid losing progress when the app is interrupted.
@@ -378,9 +432,13 @@ Decide what question the data should answer before collecting it.
 
 Track relevant choices, attempts and independent results with appropriate consent. Completion rates alone do not measure learning. Keep records proportionate and protect learner privacy.
 
+Track only the events needed to investigate the objective. For example, record the task, initial prediction, chosen arrangement, provided guidance and result. A second attempt after a revealed answer differs from an independent correct prediction. Aggregate counts without these conditions can hide why scores changed. Agree with the organization on data retention and access before collecting personal learner records.
+
 #### 2. **Personalization Algorithms:**
 
 A personalization system might offer an easier exercise after repeated mistakes. It cannot reliably infer a fixed learning style or a private emotional state from clicks. Give learners a way to override an inappropriate recommendation.
+
+A system that detects repeated incorrect bridge predictions might recommend practice on load distribution. Make the recommendation explainable and reversible, with the option to skip to a different task. Don't use a few mistakes as a permanent classification of ability. An educator can help determine when the pattern is meaningful and when the recommendation would merely add unnecessary repetition.
 
 #### 3. **Iterative Design with User Feedback:**
 
@@ -405,6 +463,8 @@ Sensitive situations need content review and support from qualified people. Give
 #### 3. **Transparent Design Choices:**
 
 Explain purpose, data use and assessment rules. If a score affects grades or workplace evaluation, the learner should know what is being measured.
+
+A learner should know whether a scenario is illustrative, a practice exercise or a scored assessment. If the model simplifies materials or physical behavior, explain the scope of that abstraction before inviting real-world conclusions. Avoid making an assessment look like a certification unless a qualified organization has actually established that process.
 
 ### 8.2 Inclusivity and Diversity:
 
@@ -658,6 +718,50 @@ flowchart TD
 ```
 
 A learner who can solve a new version of a problem without the game's usual prompts gives better evidence of transfer than a high completion rate on the practiced version alone. Record the actual task, the assistance provided and the success criterion. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]].
+
+## Compare two designs with the same completion rate
+
+The following fictional classroom pilot compares two versions of a circuit-learning game. Each version has ten learners. The purpose is to investigate task interpretation, not to establish a statistically reliable comparison.
+
+| Outcome | Version A | Version B |
+|---|---:|---:|
+| Completed the game | 9 | 9 |
+| Correctly predicted a new circuit before play | 3 | 3 |
+| Correctly predicted a new circuit after play | 4 | 7 |
+| Used the correct relationship in an explanation afterward | 4 | 6 |
+
+Version A highlights the next component to place. Version B demonstrates the relationship first, then asks the learner to choose a component from several valid arrangements. Both versions can produce high completion. The independent task asks a different question: can the learner apply the relationship to a new example? More learners succeeded in the second sample, but the sample size, prior knowledge, task differences and test conditions would need scrutiny before making a broader claim.
+
+```mermaid
+xychart-beta
+    x-axis ["A1", "B1", "A2", "B2", "A3", "B3"]
+    y-axis "Learners" 0 --> 10
+    bar [9, 9, 4, 7, 4, 6]
+```
+
+A and B identify the two versions. The numbers identify the measure: 1 = completion, 2 = correct prediction after play, 3 = correct explanation. These counts are example observations, not GEB ratings.
+
+### Create a learning evidence record
+
+Use this alongside the published GEB rubric. It is a Crafting Play worksheet, not a replacement scoring system.
+
+```text
+Learning evidence record
+- Intended skill and audience:
+- Conditions and success standard:
+- Representative decision in play:
+- Help available during practice:
+- Independent assessment task:
+- Baseline evidence:
+- Subsequent evidence:
+- Alternative explanation:
+- Model limitations:
+- Next design change:
+- Educator or subject expert review:
+```
+
+> [!warning] Check what the game is teaching
+> A high GEB score can identify promising features and balance, but it doesn't prove learning occurred. Use an independent task aligned with the actual objective.
 
 ## Further Reading
 

@@ -73,6 +73,8 @@ If an object reacts to fire in one room and not in the next, players need a way 
 
 Collect observations, interviews and community reports. A repeated complaint can tell you where to investigate, but it does not necessarily tell you how to fix the problem. Decide what to test.
 
+A report that a climbing interaction feels unreliable might come from three distinct events: the player doesn't recognize a valid hold, the held input isn't accepted, or the character loses the hold unexpectedly. Reproduce the reported situation and record which state changes actually occurred. If only the first problem exists, changing the movement rules may introduce additional problems without making the interaction more understandable.
+
 ##### [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Iterative Prototyping]]:
 
 Prototype the uncertain part before committing to production. If players expect an attack to interrupt an enemy and it does not, test whether the problem is a rule, a cue or the expectation set by earlier encounters.
@@ -149,6 +151,8 @@ Onboarding teaches a player how to begin using the rules. Introduce a mechanic i
 
 Punishment is not inherently bad design. Losing resources, time or progress can create meaningful stakes. Investigate punishments that do not teach anything, are hard to anticipate, or cost more than the design needs. Preserve intentional challenge.
 
+Compare two checkpoint rules in a puzzle encounter. One sends the player back to the last relevant decision, while another repeats a long traversal section before they can reconsider the same puzzle. If the traversal has no bearing on the intended skill, the extra repetition may not serve the experience. Preserve the cost of a meaningful mistake while removing repetition that doesn't give the player a useful opportunity to learn.
+
 #### Enjoyment Across the Game:
 
 ##### **Narrative Engagement:**
@@ -159,9 +163,13 @@ Give the player a reason to care about an action beyond the immediate reward whe
 
 Agency isn't the number of options on screen. It is the player's ability to act with meaningful effects. If two approaches produce different risks or consequences, the decision may matter even if both reach the same destination. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 
+An injured companion may require assistance while the player is carrying equipment. Let the player put the equipment down, ask for help or take a different route if the intended experience involves choosing priorities. If the game silently rejects every action except one, the scene is an authored sequence rather than a decision. Make the actual available choices legible without pretending the game supports options it doesn't.
+
 ##### **Rewarding Exploration:**
 
 A secret, shortcut, unfamiliar encounter or bit of world history can be its own reward. Decide what exploration is meant to offer. If every corner contains a collectible, the player may start clearing a checklist instead of wondering what is around the corner.
+
+A player discovering a shortcut may value it because future trips become easier. A collectible placed at the end of the same route produces a different reason to explore. Test whether people are choosing routes out of curiosity, practical advantage or the desire to complete a list. Avoid placing collectibles everywhere if the intended behavior is reading the environment and developing knowledge of its layout.
 
 ### 1.4 User-Centric Decision Making:
 #### Embracing User-Centric Design:
@@ -240,6 +248,8 @@ Introduce a new demand after players have practiced its component skills. A late
 
 World changes can make a location worth revisiting. NPC schedules, changing resources or the consequences of a previous mission can all contribute. A full simulation is optional. Choose the smallest set of behaviors that supports the experience.
 
+A shop closing at dusk can create useful planning decisions if players know when it will close and what alternatives remain. If the schedule only causes a long wait after discovering an unavailable shop, it may add inconvenience without creating interesting play. Specify the few world-state changes that actually affect choices and give the player a reasonable way to understand or recover from them.
+
 #### Feedback and Iteration:
 
 ##### **Player-Generated Content:**
@@ -284,6 +294,8 @@ AI can respond to changed conditions through rules, state and perception. A guar
 ##### **Player-Environment Interaction:**
 
 Let actions change the properties of the environment if those changes produce useful decisions. Destroying a barricade can open a path for both sides. Check navigation, collision, state persistence and feedback with the relevant disciplines.
+
+In a combat space, a breakable barricade can give the player a shortcut, expose an enemy and remove useful cover. Define which systems need to know the state changed. An AI agent navigating through the old obstacle or a save that restores destroyed cover can undermine the player's understanding. Test the original, destroyed and restored states with the relevant disciplines before using the pattern throughout a level.
 
 #### Dynamic Iteration :
 
@@ -350,6 +362,8 @@ Coordination means everybody knows what they are responsible for and how their w
 
 Design pillars and constraints exist to protect the experience, not to freeze every early idea. A project can have stable rules at the point where systems depend on them while leaving other areas open to experiment.
 
+Suppose a traversal mechanic is still being tuned, but level designers need to build jump distances around it. Agree on a range the levels can support and identify which aspects remain experimental. This lets the team continue developing content without pretending that every early tuning value is final. If the mechanic needs to change outside that range, review the dependent levels before committing to the change.
+
 ##### **Flexibility in Design Evolution:**
 
 Make changes where the evidence points rather than trying to make every feature infinitely flexible. When a change affects another system's assumptions, identify the dependency and migration or retest needed.
@@ -374,6 +388,8 @@ Set boundaries for experiments. Define what an iteration is meant to preserve an
 
 Observe unexpected strategies before fixing them. An unintended traversal technique might open interesting choices, or it might bypass every important obstacle. Decide whether to retain, constrain or correct it based on how it affects the intended game.
 
+If players launch an object down a slope and discover an effective transport method, compare it with the intended progression. It might support ingenuity and reward understanding of the physics. If it bypasses every required delivery condition, inspect that condition rather than banning all object movement. Review how the tactic is communicated, repeated and supported across content.
+
 ### 2.5 Early Failure as a Natural Aspect:
 
 ##### **Cultural Embrace of Failure:**
@@ -383,6 +399,8 @@ A prototype that disproves an idea can save the team a great deal of work. Make 
 ##### **Learning Opportunities:**
 
 After a failed test, identify what the evidence actually tells you. A movement prototype might fail because the idea isn't compelling or because the input was broken. Separate the design result from implementation problems before abandoning the idea.
+
+For a failed stealth prototype, record whether players knew that crouching changed detection range and whether the detection rules operated correctly. If the answer to either question is no, you haven't adequately tested the planned decision. Fix the prerequisite and repeat the test before deciding the stealth mechanic itself lacks value. A failed experiment can be useful without being evidence against the entire concept.
 
 ##### **Iterative Design Mindset:**
 
@@ -532,6 +550,8 @@ Plan releases around readiness, dependencies and the team's ability to support t
 ##### Rigorous Update Testing:
 
 Test updates against the intended behavior and affected systems. Check regression cases, save compatibility and what happens when the player encounters existing state. QA and engineering determine suitable test coverage with design. Plan a rollback or recovery path.
+
+If a progression update changes the cost of an ability, test players who already own the ability as well as those who unlock it after the update. Check saved state, access requirements, feedback and downstream encounters using that ability. The intended new behavior may work in a new game while creating a confusing or invalid state for returning players. Agree on the affected systems and recovery plan before release.
 
 ##### Transparent Release Communication:
 
