@@ -78,6 +78,21 @@ Agree on which signals are informational and which are atmospheric. When a signa
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] offers a way to establish a consistent signal language across systems. Accessibility options can change how a signal is presented without requiring the player to interpret an entirely different game state.
 
+### Preserve the information when presentation changes
+
+In a maintenance station, the player must detect that a creature approaches from an adjacent corridor. The intended challenge is to decide whether to hide or take another route, not to identify an exact sound frequency or color.
+
+| Condition | Information available |
+|---|---|
+| Audio and visuals | Footsteps and a moving shadow indicate nearby movement. |
+| Audio unavailable | The movement is still readable through the shadow or an appropriate caption. |
+| Visual cue obscured | Directional sound or a spatial indicator conveys the nearby movement. |
+| Dialogue competing with the threat | The threat remains distinguishable, and required dialogue can be recovered. |
+
+Test whether the player recognizes the proximity and possible direction of danger in each condition, while keeping the creature's position and behavior unchanged. Don't make an alternative cue reveal information beyond the original design requirement. A marker with the exact location could remove uncertainty if the original signal only communicates nearby movement.
+
+Work with art, audio and accessibility specialists to determine feasible equivalent cues. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#The Four Primary Information Channels\|the four information channels]] and [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|the accessibility study path]] for related considerations.
+
 ## Examples from games
 
 - Ori and the Blind Forest (Moon Studios) uses layered environments, lighting, movement, character animation and music to support exploration, loss and discovery. Look at how the presentation changes with the events of play.

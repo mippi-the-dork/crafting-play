@@ -37,6 +37,25 @@ Try these starting points:
 
 You don't need to follow every reference before trying an exercise. Pick a source because it helps you resolve a question.
 
+### Choose a reference that the reader can actually use
+
+A good citation identifies the original work. A good link also takes the reader somewhere legitimate and useful. These aren't always the same thing.
+
+| Source | What to provide |
+|---|---|
+| Open research paper | The publisher, conference proceedings or authorized institutional repository, plus the relevant section, figure or table. |
+| Paywalled paper | The complete citation. Link to the official public record only if it identifies the work reliably, and clarify that the full text requires access. |
+| Book | Author, title, edition and relevant chapter or page when known. A publisher, library catalog or verified bookseller can help someone find or purchase it. |
+| Studio talk or documentation | The original studio, conference or official documentation, with the relevant topic or section. |
+| Private notes or unavailable work | A bibliographic citation if it can be verified. Don't publish a private link or an unofficial upload. |
+
+Check that a link opens without special account privileges, belongs to a reliable source and identifies the work you meant to cite. A freely downloadable file isn't necessarily an authorized copy. If its provenance or availability is uncertain, omit the link instead of asking your reader to take that risk.
+
+An official product page isn't the same as access to the full book. If you're citing a particular claim from a book, give enough information to locate the passage in a legitimate copy. Don't imply that a store description verifies the substance of a chapter.
+
+> [!tip] Cite the claim, not just the topic
+> A source about player motivation doesn't necessarily support every statement about rewards. Identify which claim the author actually makes, then distinguish your own design recommendation from that claim.
+
 ## Turn a source into a design test
 
 Imagine players leave a puzzle after a failed attempt. A motivation study might suggest examining whether they feel capable of making progress. A usability guide might suggest examining whether the failure is explained. Neither establishes the cause in this game.

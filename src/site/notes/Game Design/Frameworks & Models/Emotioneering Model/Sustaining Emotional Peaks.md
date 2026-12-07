@@ -18,6 +18,10 @@ A peak often depends on what came before it. A companion's rescue can feel meani
 
 Gradual escalation is one way to build anticipation. Start with smaller challenges or discoveries, then give later events more significance. You can also place an intense event early if it establishes a compelling problem. There's no rule that every game should start slowly or build toward a single climax.
 
+A peak can lose its significance before it even occurs. If the player has already rescued five interchangeable survivors by the time a major rescue arrives, the sixth one needs a different context or decision to distinguish it. That doesn't necessarily require a larger enemy or a more expensive cinematic. Establish who this survivor is, what the player has at stake and what makes this decision different from the earlier rescues.
+
+Ask players during a neutral debrief which encounter they remember and why. If they remember a routine earlier rescue because it involved a more interesting route decision, examine the planned peak's playable conditions before changing the presentation.
+
 ## Keep the situation worth responding to
 
 Imagine the station expedition from [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]]. The player is trying to reach shelter while a creature searches the station.
@@ -41,6 +45,26 @@ After a demanding encounter, give players an opportunity to reassess the situati
 Not every player needs the same amount of time. An experienced player might resolve the encounter quickly, while someone who struggled may need a longer break. Where feasible, let the player choose when to proceed or use reliable gameplay conditions to govern a transition.
 
 Player agency can also shape the peak. A successful strategy, a difficult decision or choosing to help a companion can give the outcome personal meaning. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/Emotioneering Model/Forging Emotional Bonds - Player Empathy and Connection\|Forging Emotional Bonds - Player Empathy and Connection]].
+
+### Compare pressure, recovery and meaningful change
+
+Suppose two versions of a station chase each last 90 seconds. Both have the same enemy, exit and number of required door interactions. In the first version, the creature pursues continuously. In the second, the player gains a brief opportunity to inspect a junction and choose an exit while the creature searches elsewhere.
+
+The chart shows fictional pressure targets on an informal 0 to 4 scale. The values describe the authored demand on attention and reaction, not measured fear.
+
+```mermaid
+xychart-beta
+    x-axis "Seconds" [0, 15, 30, 45, 60, 75, 90]
+    y-axis "Pressure target" 0 --> 4
+    line [1, 4, 4, 4, 4, 4, 0]
+    line [1, 4, 2, 1, 4, 3, 0]
+```
+
+The first line represents continuous pursuit. The second introduces a lower-pressure interval before the final escape. Neither is automatically superior. Continuous pursuit may suit a short, readable sprint. The interval may be useful if it creates an opportunity to interpret new information or select a route.
+
+Test both under equivalent conditions. Observe where people stop considering alternatives, repeat a previously successful response, or miss important cues. Ask which moment stood out and whether the interval felt like an opportunity or a delay. If players have no meaningful decision during the interval, it may be downtime rather than recovery.
+
+For the mathematical side of encounter scheduling, see [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]]. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for the player's own account of the experience.
 
 ## Examples from games
 

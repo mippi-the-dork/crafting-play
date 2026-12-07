@@ -50,6 +50,10 @@ Narrative context, the player's understanding and the systems available to them 
 
 Write down what you learned in playtests and what the next build will change. Check interpretations across different players, including people with different accessibility needs and familiarity with the genre. Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] to track changes across the experience instead of trying to maximize emotional intensity in every scene.
 
+A playtest might reveal that an intended feeling is no longer the most useful goal. Suppose the first encounter teaches how a creature reacts to light, while subsequent encounters give the player more ways to use that knowledge. The first may support unease and the later encounters may support confidence. If both are required to produce fear, the designer may end up invalidating what players learned.
+
+Record the revised objective alongside the original and identify what changed in the player's knowledge or abilities. The [[Game Design/Frameworks & Models/Emotioneering Model/Identifying Core Emotions\|core emotions chapter]] describes the working vocabulary. This chapter is concerned with the conditions that make the objective appropriate to a particular game and stage of play.
+
 ## Check whether the situation supports the intended feeling
 
 Imagine you want players to feel relief after crossing a dangerous flooded station. The timer, audio and rising water suggest urgency. But an experienced player knows the layout so well that the crossing becomes routine. A new player may spend most of the encounter trying to understand the controls.

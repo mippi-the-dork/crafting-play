@@ -40,6 +40,10 @@ This can give the team a shared direction without requiring every feature to exp
 
 The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] can help look across mechanics, story, aesthetics and technology. [[Game Design/Frameworks & Models/Emotioneering Model/Consistency Across Design Elements - Crafting a Cohesive Emotional Experience\|Consistency Across Design Elements - Crafting a Cohesive Emotional Experience]] is useful when evaluating whether their implementation works together.
 
+Consider a game about a community surviving a harsh winter. The theme isn't simply winter or survival. You might explore the tension between individual security and collective responsibility. The player's actions can express that through decisions about supplies, obligations and risk. The art direction can establish the scarcity of the setting, but the rules determine whether helping someone actually costs anything.
+
+A different game in the same setting could explore independence instead. That game might reward preparation and personal resourcefulness. Neither is inherently a better theme. The choice helps the team determine which decisions should recur and what kinds of consequences should matter.
+
 ## Theme and tone can change
 
 A game about loss doesn't need to be sad all the time. Humor, affection and ordinary routines can help establish what a player or character stands to lose. A game about heroism can include fear, doubt or failure without abandoning its theme.
@@ -71,3 +75,28 @@ Agree on the main ideas in an early design workshop, then examine a representati
 Ask what the player is repeatedly encouraged to do. Compare that with the ideas the game explores. Check which consequences are visible and which require an explanation. When players interpret the situation differently from the team, establish whether the interpretation is supported by the game or caused by missing information.
 
 See [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choices\|Feedback Loop for Creative Choices]] for making consequences readable and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for recording the team's findings. The objective is to understand whether the playable experience supports the intended theme, not to test whether every player gives the team an approved interpretation.
+
+## Review the same decision across disciplines
+
+Suppose the player runs a shelter and the theme is mutual care during hardship. A resident asks for medicine, but the progression system awards a bonus for finishing the day with unused supplies. The player can still help, but the reward may make withholding medicine the dominant route to progression.
+
+| Approach | Tradeoff |
+|---|---|
+| Keep the reward | The tension between self-interest and care may be intentional. The context needs to support that interpretation. |
+| Change the reward | Recognizing useful contributions may support the theme, but can turn assistance into a repetitive farming activity. |
+| Change the rule | Shared supply needs can make care part of the player's planning. Recheck recovery and failure conditions. |
+| Change presentation only | A meaningful acknowledgement can clarify the consequence, but won't undo an incentive that contradicts the intended design. |
+
+Work with narrative to establish why the resident needs help, with systems design to evaluate the economy, and with UX to communicate the effect of the decision. Art and audio can help establish the conditions and acknowledge the outcome. Don't ask those disciplines to compensate for a rule that consistently produces the opposite behavior.
+
+### Cross-discipline review checklist
+
+- [ ] State the theme as an idea or tension, not a genre label.
+- [ ] Identify a recurring player decision that expresses it.
+- [ ] Compare the rule, reward and consequence.
+- [ ] Check whether presentation communicates what the mechanic actually does.
+- [ ] Identify intentional exceptions or contrasts.
+- [ ] Observe how different players interpret the decision.
+- [ ] Record which discipline owns the next change and what evidence would justify it.
+
+The [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad]] offers a wider review of how mechanics, story, aesthetics and technology support one another. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Emotional Objectives]] helps convert this thematic question into a specific playable situation.

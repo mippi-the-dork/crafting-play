@@ -559,13 +559,19 @@ Kairos is used here to mean choosing the right moment, not just a particular tim
 
 Choose story beats based on what the player has experienced and what they already know. A betrayal lands differently if the player has spent time relying on the character. Check whether the scene is competing with combat or other demands.
 
+A survivor's confession might be more meaningful after the player has helped them than before the relationship exists. Gate the opportunity on the relevant interaction rather than a fixed elapsed time. If the player misses the encounter, decide whether the scene should move to another valid location, remain optional or be replaced with another means of communicating the information. The timing depends on what the player knows, not just where they are in a script.
+
 ##### Gameplay Rhythm:
 
 Alternate demands and recovery when that serves the experience. A few seconds after a tough encounter might give the player time to reload, explore, or process what happened. Do not insert downtime simply because a pacing diagram says you need it.
 
+In a defend-and-repair encounter, the quiet period doesn't need to last exactly ten seconds. It needs to give the player a reasonable opportunity to read the damage, choose a repair and commit to it. Advance when the objective is resolved or a clearly communicated limit expires. Test someone who performs the expected repair immediately and someone who needs time to understand it. [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] explains how to examine pressure and recovery independently of enemy count.
+
 ##### Cinematic Synchronization:
 
 Decide when a cinematic takes control, what the player loses access to, and how control returns. A scene can lose its effect if it interrupts an action the player had a reason to finish. Coordinate camera, animation and audio with the responsible teams.
+
+Suppose a door-opening cinematic runs when the player completes a repair, but the player is still holding an object that must be carried through the door. Design the handoff: confirm the repair, preserve the object's state, move the camera only if appropriate and return control at a point where the action makes sense. If a cutscene can be skipped, the same gameplay state must be reached when it ends or is skipped. Coordinate this contract with cinematic, animation and engineering.
 
 ### **4.2 Contextual Decision-Making:**
 
@@ -577,9 +583,13 @@ Make a choice matter to the situation rather than adding a choice just because t
 
 Use conditions, flags or branching dialogue to respond to previous choices when it serves character or story. Track what the game knows. An NPC responding to something that did not happen undercuts trust. [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]] covers the structure.
 
+A companion wants to comment on a ruined building. The player may be fighting, navigating a narrow ledge or already walking away. Give the line a priority and an expiry condition. A nonessential observation can wait or expire, while an important fact needs an alternate delivery method. [[Game Design/Narrative and Quest Design/Objective Design and Communication\|Objective Design and Communication]] helps decide which information must survive the interruption.
+
 ##### Strategic Challenges:
 
 Make the timing of a choice part of its value. Closing a gate early might protect an ally but block reinforcements. The decision is meaningful if the possible consequences are understandable and differ.
+
+In a tactical prototype, the player may see a reinforcement arrive while planning an attack. If the reinforcement appears after their choice is committed, it changes the consequence. If it arrives before commitment, it changes the decision. Decide which situation you intend, then telegraph the event accordingly. A useful test compares both timings with the rest of the encounter unchanged.
 
 ### **4.3 Player-Driven Kairos:**
 
@@ -591,6 +601,8 @@ Player decisions can change what happens immediately or much later. The timing o
 
 Let the world respond where the design benefits. An altered patrol route or changed relationship can create an opportunity the player chooses to act on. A fully simulated ecosystem is not necessary if a small set of rules produces the right situations.
 
+A moving platform that departs immediately upon arrival can punish the player for inspecting the destination. Let its departure depend on the intended challenge: a predictable cycle if timing is the skill, or an explicit player action if the ride is meant to provide a choice. Describe what happens if the player jumps off, reenters or arrives late. A moving environment shouldn't be unreliable simply because it's dynamic.
+
 ##### Customizable Endings:
 
 Multiple endings can express the consequences of choices across the game. They are optional, not a requirement for meaningful player-driven moments. Test whether different outcomes are supported by the preceding state and story.
@@ -600,6 +612,8 @@ Multiple endings can express the consequences of choices across the game. They a
 ##### Iterative Kairos Planning:
 
 Identify the conditions that make a moment work. Test the sequence, then change its placement, warning or trigger based on evidence. A prototype can reveal that the player is not ready for a beat that reads well on paper.
+
+A playtest might show that the final rescue decision occurs before players understand why the survivor matters. Don't commission a new ending first. Try moving the moment until after an earlier interaction, or changing the earlier setup. Review whether the decision has gained meaning while its rules remain unchanged. Save the test outcome in the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]].
 
 ##### Flexible Development Timelines:
 
@@ -622,7 +636,22 @@ Find the smallest implementation that supports the intended impact. Design owns 
 ##### Player-Centric Excellence:
 
 Evaluate what the player knows, can do and experiences at the moment. Use observed behavior and player reports. The size of the production effort does not establish the value of the moment.
- 
+
+Compare a perfectly synchronized animation that stalls the player's next action with a slightly less elaborate animation that allows an appropriate follow-up. The stronger choice depends on the intended feel and timing. Test the action at normal play speed and under pressure before asking animation to add detail. Give the team the desired response and acceptable constraints rather than assuming production polish alone will solve the design problem.
+
+### Diagnose which lens needs the work
+
+The same symptom can have different causes. Imagine that players never use a companion's boost ability when crossing a gap.
+
+| Lens | A possible problem | Next test |
+|---|---|---|
+| Deliberate | The boost provides no useful choice over a normal jump. | Compare routes and costs after players understand both. |
+| Organic | Using it interrupts the movement and companion systems in a way that feels unrelated to the challenge. | Observe the transition from movement to the boost and back. |
+| Reliable | The companion only responds under conditions players can't identify. | Repeat with equivalent states and check eligibility and feedback. |
+| Kairos | The opportunity expires before the player can recognize or act on it. | Vary when it becomes available without changing the rules. |
+
+The Clarity Model can help if players don't recognize that the boost is available. Emotioneering can help if the act of depending on the companion should matter to their relationship. Neither replaces the DORK question of whether the feature belongs in the experience at all.
+
 ## Applying DORK to a design problem
 
 Imagine you're building an action game with a heavy enemy that can be interrupted by a well-timed counter. In the first playtest, several players keep attacking during the windup, then complain that the enemy hits them through their attack. The combat rules may be working exactly as implemented. The experience is still failing.

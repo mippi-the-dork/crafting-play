@@ -73,6 +73,16 @@ Players can participate in shaping the situations that give emotions meaning. A 
 
 This doesn't mean the player needs unlimited choices or control over every event. A tightly authored game can support meaningful decisions about how to act and how to interpret a situation. See [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] and [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay - Enhancing Emotional Engagement]].
 
+### Two experiences with the same genre and mechanic
+
+Imagine two horror games using an identical flashlight with thirty seconds of charge. In the first, the player uses light to reveal a creature that is sensitive to it. The flashlight provides a defensive opportunity, so turning it on can feel empowering once the player understands the rule.
+
+In the second, the flashlight reveals hidden clues but doesn't protect the player. Spending the charge may support curiosity or unease, particularly if it leaves less light for the return trip. The genre, verb and resource are the same. The possible emotional responses differ because the player's reason for using the flashlight differs.
+
+Test the decision under both conditions. Ask what made players turn the light on or off and what they expected to happen. Don't assume a player who avoids using the flashlight is frightened. They may be conserving a resource they consider too valuable to spend.
+
+This is also why the genre glossary distinguishes the type of play from the setting and [[Game Design/Genre Dissection/Genre Glossary#Turn labels into a research note\|the claims a genre label makes]]. A horror-themed world alone doesn't tell you whether the player's activity supports tension, humor or accomplishment.
+
 ## Subverting genre expectations
 
 Sometimes the emotion you're looking for comes from an expectation that doesn't hold. In [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011), Peter Howell discusses a proposed approach to challenging learned expectations in games, particularly in horror. This supports thinking about prior knowledge as something the design can work with, rather than simply meeting or discarding it.

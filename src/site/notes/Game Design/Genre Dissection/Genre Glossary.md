@@ -18,7 +18,23 @@ A few distinctions are especially useful.
 | Theme | The subject, fiction or tone, such as historical or science fiction |
 | Purpose | What the experience is intended to accomplish, such as education |
 
-A store's tag system may use all these categories together. That's useful for discovery, but it doesn't tell you what a developer must build. See Thomas H. Apperley (2006), *Genre and Game Studies: Toward a Critical Approach to Video Game Genres*, and Dominic Arsenault (2009), *Video Game Genre, Evolution and Innovation*, for different research perspectives on classification.
+A store's tag system may use all these categories together. That's useful for discovery, but it doesn't tell you what a developer must build. See Thomas H. Apperley (2006), *Genre and Game Studies: Toward a Critical Approach to Video Game Genres*, and Dominic Arsenault (2009), [*Video Game Genre, Evolution and Innovation*](https://eludamos.org/index.php/eludamos/article/view/vol3no2-3), for different research perspectives on classification.
+
+### Use more than one kind of label when needed
+
+A game can be classified on several axes without those labels competing for the same space. Each tells you something different about the experience.
+
+| Axis | Example |
+|---|---|
+| Activity or genre | Puzzle, racing, strategy |
+| Structure | Open world, hub, run-based |
+| Participation | Cooperative, competitive, solo |
+| Setting or theme | Science fiction, historical, horror setting |
+| Medium or purpose | VR, tabletop adaptation, education |
+
+Some terms have different meanings depending on how they are used. Horror might describe a genre with mechanics that create vulnerability, or a setting applied to an otherwise straightforward action game. A cooperative racing game can use racing mechanics, shared objectives and a team-based participation model. The combination doesn't make the labels redundant.
+
+When two entries are similar, check which part of the game each describes. Don't remove a useful entry simply because it belongs to multiple families. Use [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|The Hybridization Collision Matrix]] when their rules compete, and [[Game Design/Genre Dissection/The Convention Subversion Framework\|The Convention Subversion Framework]] when you're deliberately changing an established expectation.
 
 ## Glossary by family
 

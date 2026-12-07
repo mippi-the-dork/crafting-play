@@ -87,3 +87,39 @@ Test a version where the bridge simply unlocks and a version where its use is vi
 This approach separates the intended emotion from its possible causes. It also helps narrative, audio and animation work on the same moment without needing each department to manufacture an identical emotional response.
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]].
+
+## Copy-ready emotional objective card
+
+Use one card per important moment. The player outcome is a hypothesis. The requirements describe conditions the team can implement and test.
+
+```text
+Emotional objective
+- Situation and prior context:
+- Intended experience:
+- Player's goal and available actions:
+- Meaningful consequence:
+- Required cues and state changes:
+- Intended contrast or recovery:
+- Observable behavior:
+- Neutral debrief question:
+- Evidence that would challenge our interpretation:
+- Owner and next prototype:
+```
+
+### Worked example: a costly rescue
+
+In Floodline Rescue, the player has 24 seconds to evacuate a survivor. The lift takes 12 seconds and consumes the only battery. The bridge takes 18 seconds and preserves it. These rules give the player a tradeoff, but do they care about the survivor?
+
+| Field | Filled example |
+|---|---|
+| Prior context | The survivor helped the player restore power earlier. |
+| Target | Concern during the route decision and relief after the survivor reaches safety. |
+| Action | Choose and traverse a route while keeping the survivor alive. |
+| Consequence | The survivor reaches refuge or the deadline expires. The battery is retained or spent. |
+| Evidence | Player describes the route decision and what mattered about the outcome. |
+| Competing explanation | Player only wants to preserve the battery or believes the bridge is unavailable. |
+| Next test | Compare the same rescue with and without the earlier shared problem. |
+
+Ask what mattered when making the route choice before bringing up the intended feeling. A player who says they used the lift because they couldn't see the bridge tells you about a communication problem. A player who clearly understands the situation and feels no concern gives you a reason to investigate the relationship.
+
+See [[Game Design/Frameworks & Models/Frameworks and Models#Floodline Rescue\|the shared rescue prototype]] for the mechanics and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping#Map different routes through the same encounter\|journey mapping]] to connect this objective to surrounding moments.

@@ -47,6 +47,14 @@ Red Dead Redemption 2 provides an example of character relationships, activities
 
 Meaningful feedback lets players understand the effects of their choices. That's different from having the game tell them exactly how they're supposed to feel.
 
+### Different responses to the same event
+
+Suppose a river overtakes the crossing after the player finishes helping a companion. One player reports relief that both survived, another feels regret about supplies they left behind and a third describes satisfaction at finding a clever route. The situation supports several interpretations without requiring three different mechanics.
+
+Choose the target that best supports the intended experience, then specify which conditions you can influence. If relief depends on understanding the threat has ended, test the boundary between danger and safety. If satisfaction depends on the player's strategy, test whether the route choice was actually available and understood.
+
+The [[Game Design/Frameworks & Models/Emotioneering Model/Considerations in Identifying Core Emotions\|considerations chapter]] helps you assess how audience, theme and prior knowledge change those conditions. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Copy-ready emotional objective card\|the objective card]] turns the chosen target into a production brief.
+
 ## Useful terminology
 
 | Term | What it means in practice |

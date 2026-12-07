@@ -109,6 +109,56 @@ In the expedition example, record what the player expects to find when they leav
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy and motivation]] for relating the activities to the broader experience.
 
+## Map different routes through the same encounter
+
+In the station expedition, the companion's absence doesn't mean the player will choose to search. A player may leave because they believe the creature is still nearby, or because they believe the companion will follow automatically. Model the alternatives before deciding which experience needs a change.
+
+```mermaid
+flowchart TD
+    A["Companion<br/>absent"] --> B{"Response?"}
+    B -->|Search| C["Face threat<br/>again"]
+    B -->|Leave| D["Reach refuge<br/>alone"]
+    C --> E["Discover<br/>outcome"]
+    D --> E
+```
+
+The end state of the map is a point of understanding, not necessarily the same story outcome. The player who searches might discover the companion has already escaped. The player who leaves might discover the companion never arrived. Both need evidence that explains what actually occurred.
+
+### Compare the target with a playtest
+
+Here are fictional observations from two playthroughs of the encounter. They illustrate how to document an observed map, not results from a real study.
+
+| Beat | Target | Player A | Player B |
+|---|---|---|---|
+| Safe room | Relief | Stops, checks inventory, reports relief | Keeps moving, thinks the threat still follows |
+| Separation | Concern | Notices absence, turns back | Leaves, assumes companion is following |
+| Resolution | Understand outcome | Finds companion, reports satisfaction | Is surprised by empty refuge |
+
+Don't average these into an intensity score. Player B didn't understand the situation at either transition. Investigate the safe room and companion state before changing the narrative outcome. Player A's report tells you what mattered in that particular playthrough, not that the design works for everyone.
+
+### Copy-ready journey map
+
+Record the route actually experienced and keep separate notes for the intended map. If a beat is skipped, mark it as skipped instead of filling in a guessed emotional reaction.
+
+```text
+Journey map
+- Encounter and build:
+- Starting knowledge and goal:
+- Beat or state:
+- Intended experience:
+- Available decisions:
+- Required information and cues:
+- Observed action:
+- Player's own account:
+- Alternative interpretation:
+- Next design question:
+```
+
+> [!tip] Map at the scale of a decision
+> Avoid assigning emotional targets to every second of an encounter. Mark the points where information, stakes, available actions or consequences change.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Copy-ready emotional objective card\|the emotional objective card]] to define an individual moment, then place it into the journey.
+
 ## Further reading
 
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.

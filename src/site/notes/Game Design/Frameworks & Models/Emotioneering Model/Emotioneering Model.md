@@ -6,7 +6,7 @@
 
 Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech. The [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative and quest design study path]] puts those emotional techniques alongside playable objectives, character actions and consequences.
 
-Emotional design is about the situations we create, what players can do about them and what those actions mean. Freeman's work explores techniques including giving supporting characters depth, making their relationships matter to the player, and deepening the player's identification with a role. His book is the source to consult for the original techniques. The broader planning, UX, analytics and production practices on this page are Crafting Play guidance.
+Emotional design is about the situations we create, what players can do about them and what those actions mean. Freeman's work explores techniques including giving supporting characters depth, making their relationships matter to the player, and deepening the player's identification with a role. His book is the source to consult for the original techniques. The linked publisher record identifies the out-of-print book and offers an authorized sample of Chapter 2, not the complete book. The broader planning, UX, analytics and production practices on this page are Crafting Play guidance.
 
 Use this approach with [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] when tracing rules to experiences, and with [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] when exploring possible emotional and motivational responses. An emotional goal is a hypothesis. Players aren't obliged to feel what we wrote in the design document.
 
@@ -26,6 +26,14 @@ Here's an original design exercise. A rival who previously sabotaged your equipm
 We don't need to tell the player that they are conflicted. The situation gives them the opportunity to weigh competing concerns. In a playtest, ask what each option meant to them and whether they understood its likely cost. If everyone keeps the kit because they don't know the rival exists until this scene, the issue may be setup, not the size of the reward.
 
 This is Crafting Play's example, inspired by Freeman's discussion of emotional complexity, not a technique or scene copied from the book.
+
+### How to use this guide
+
+Freeman's original work is the starting point for thinking about emotionally meaningful situations and characters. The ten-part workflow below is Crafting Play's application of those ideas to production. It includes topics that aren't presented as Freeman's taxonomy, such as analytics, interface design and live operations.
+
+Start with the emotional objective, then follow the parts of the workflow that address the problem you're working on. If a choice has no personal significance, begin with the relationship and context. If that context is already working but the response isn't readable, look at feedback and presentation. If the experience changes depending on player behavior, map those alternatives before trying to tune a single scripted sequence.
+
+The [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|journey map]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objective]] are separate artifacts: the first follows the experience through play, and the second defines the conditions for an individual moment. Book references in this guide identify the original works or their official publisher records, not unofficial copies.
 
 ## 1. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Define Emotional Objectives]]:
 
@@ -151,9 +159,13 @@ Review the most informative evidence with the people responsible for the feature
 
 Consistency means that the player can understand how the experiences fit together. A sudden shift can be appropriate if the context supports it. Examine whether an apparent inconsistency comes from the story, timing, controls or feedback.
 
+Consistency doesn't mean presenting the same emotion everywhere. If a companion normally waits while the player collects supplies but abruptly abandons them in a later encounter, that difference can be meaningful if the situation explains it. If it occurs only because the companion's behavior changes between level scripts, the player may interpret it as a bug. Agree on the baseline behavior before designing the exception. See [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement\|Consistent World Logic]].
+
 ### 1.7 Emotionally Resonant Moments:
 
 A major reveal needs setup. Give the player something to understand, care about or anticipate before the payoff. Consider whether they can miss the setup, repeat the scene after failure or arrive with a different relationship history.
+
+Give the player an opportunity to understand why the moment matters before adding spectacle. For example, a bridge collapsing is an obstacle. A bridge collapsing after the player helped a group cross it may be a loss of a shared achievement, or a reason to protect the next route. Which interpretation is plausible depends on the actions and relationships you established earlier. [[Game Design/Frameworks & Models/Emotioneering Model/Sustaining Emotional Peaks\|Sustaining Emotional Peaks]] covers how to build and resolve these moments.
 
 ### 1.8 Emotional Archetypes:
 
@@ -166,6 +178,8 @@ Adjust the experience based on actual observations, rather than changing it to m
 ### 1.10 Documentation and Communication:
 
 Record the intended beat, player action, system state, information the player receives, possible variants and the test question. A small diagram or a playable reference can communicate this better than a list of adjectives.
+
+A useful emotional brief describes the situation, the action the player owns, the consequence, the cues and the evidence you want to collect. Give each discipline requirements that it can implement without prescribing a subjective reaction. For a rescue, audio might communicate the last threat ending, while level design provides room to reassess and gameplay confirms the survivor's arrival. Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Turn an emotional objective into a production brief\|the production brief]] as a starting point.
 
 ## 2. **Understand Your Audience:**
 
@@ -339,9 +353,13 @@ Story gives context to decisions and consequences. Narrative and gameplay can su
 
 Map the main beats and the range of player routes through them. A quiet moment can give a major revelation space to register. Test the sequence in play, not solely as a screenplay.
 
+A story arc can require an outcome without requiring one route through it. In an investigation, the player needs to understand that a witness has withheld information. They might reach that conclusion through a document, a contradiction in dialogue or another witness. Define the minimum facts needed at the next beat and what can remain optional. This lets narrative and level design decide how to stage discoveries without quietly making every clue mandatory.
+
 ### **Character Development:**
 
 Define what a character wants, what they fear, what they do under pressure and how that changes. An NPC can reveal more through a contradictory action than through an explanation of their entire history.
+
+A character's change is strongest when there is a believable difference in how they respond to an equivalent situation. A cautious companion refuses to enter danger early on. Later they volunteer to scout after the player has demonstrated that retreat is possible. The two behaviors can use the same AI capabilities, with different conditions. Record which prior events support the change and what happens if the player hasn't experienced them.
 
 ### [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Player Agency]]:
 
@@ -355,13 +373,19 @@ Rules can create an emotional situation even when there is no spoken dialogue.
 
 For fear, try a threat that forces the player to choose when to move. For pride, consider a skill that can be learned and expressed. Test how the mechanics actually change behavior rather than assigning a feeling to each verb.
 
+Compare two rules for a medical kit. In one version, spending it is required to advance. In the other, helping a rival consumes the same kit the player might need later. The second version gives the player an opportunity to weigh another person's needs against their own. It can produce concern, resentment or no emotional investment at all. Test whether players recognize the rival and the cost before adjusting the outcome. [[Game Design/Frameworks & Models/Emotioneering Model/Integration with Gameplay - Enhancing Emotional Engagement\|Integration with Gameplay]] examines how rules support such situations.
+
 ### **Player Choices:**
 
 A meaningful choice should affect something players value, whether that is resources, relationships, risk or expression. Check that the consequences are readable and proportionate.
 
+When a player can abandon or help a survivor, clarity about the possible consequences matters more than showing an exact moral value for each option. They need to understand the likely danger and their possible responses. They don't necessarily need a prediction of every later story event. This distinction lets you preserve uncertainty without making the choice arbitrary.
+
 ### **Interactive Emotional Feedback:**
 
 Let the world and characters respond to what happened. A companion's change in behavior can communicate a relationship shift. Make the feedback understandable without telling the real player how they must feel.
+
+The survivor might later open a route for the player, showing that help had a lasting consequence. Compare that with a message awarding ten relationship points. Both can communicate a changed state, but they invite different interpretations. Test whether players recognize the connection without asking leading questions. If they don't, revisit the timing or the way the world responds.
 
 ## 5. **Aesthetics and Atmosphere:**
 
@@ -371,13 +395,19 @@ Presentation shapes what players notice and how they interpret a situation. It a
 
 Work with art to use lighting, composition, scale, movement and color to establish a mood. Preserve visibility of important interactions. Color preferences and associations vary.
 
+In a shelter that has been abandoned, the useful visual question might be which activity stopped unexpectedly. A meal left untouched can suggest interruption, while an empty storage shelf could imply scarcity. Leave room for interpretation unless a particular fact is required for a gameplay decision. The lighting may establish atmosphere, but critical objects still need to be readable in the player's actual camera view.
+
 ### **Audio Design:**
 
 Work with audio to decide what the player needs to hear, what the sound implies and when silence is useful. Offer alternative signals for important information. A louder score isn't a guarantee of greater emotion.
 
+A station's warning alarm might stop once power is restored, but silence can also be interpreted as a failed sound effect. Establish the alarm's relationship to the state earlier and communicate the change through an appropriate second channel. Work with audio to decide what the player should notice and how the cue competes with speech or threats. See [[Game Design/Frameworks & Models/Emotioneering Model/Visual and Audio Representation in Emotional Design\|Visual and Audio Representation in Emotional Design]].
+
 ### **Environmental Storytelling:**
 
 Use objects, damage, placement and traces of prior activity to tell a story the player can discover. Make sure important clues can be found and interpreted within the intended route.
+
+A workshop can tell the story of a rushed escape through abandoned tools and a route blocked from the inside. If the player must know which exit was used, ensure the required clue lies along an available route and can be inspected. Optional details can reward curiosity without making progress dependent on noticing every prop. [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]] covers how to make the environment a source of discoverable information.
 
 ## 6. **Player Feedback and Rewards:**
 
@@ -391,6 +421,8 @@ Show the result of an action promptly enough for the player to associate it with
 
 Choose rewards that support the intended experience. A relationship scene may be more appropriate than experience points after a rescue. Avoid rewarding behavior that contradicts the theme.
 
+Imagine a rescue that awards extra currency for finishing quickly. Players may learn to leave a slow companion behind if that saves time, even when the story emphasizes mutual care. Compare a completion condition that requires both characters to reach safety with one that measures the player's speed alone. Test which actions people prioritize. Don't remove a reward simply because it's numerical. Review the behavior it makes worthwhile.
+
 ### **Dynamic Feedback:**
 
 Feedback can respond to game state, player choices and accessibility settings. Do not claim to detect a real player's emotional state from behavior alone.
@@ -403,9 +435,13 @@ UX encompasses how players understand, control and navigate the experience.
 
 Reduce friction that doesn't serve the design. A tense inventory decision may be intended, while a confusing menu layout is not. [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] provides more ways to examine information problems.
 
+A repair interface may be a deliberate point of vulnerability when the player needs to decide whether it's safe to stop. A menu that hides the threat without warning creates a different problem. Decide which information should remain available while the repair is in progress, and give the player a deliberate way to cancel. Review the interaction in its gameplay context, not only in a UI mockup.
+
 ### **Accessibility:**
 
 Support access to the intended experience through alternative inputs, captions, readable text and configurable effects. Test these options instead of assuming emotional intensity requires a particular sensory effect.
+
+If a player is supposed to realize that a previously safe room is now occupied, footsteps alone may not convey that fact to everyone. A visible disturbance or caption can communicate the meaningful information without revealing the occupant's exact location. Test whether the alternatives preserve the intended uncertainty and available responses, rather than trying to make every presentation identical. See [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|Game UX, UI and Accessibility Design]].
 
 ### **Adaptive Design:**
 
@@ -419,13 +455,19 @@ The goal is to learn what actually happened in play and why.
 
 Observe players without explaining the intended emotional outcome beforehand. Ask neutral questions afterward. Record the sequence and conditions so that the finding can be reproduced.
 
+Suppose a player rushes a planned farewell scene. They may feel uncomfortable, may not care about the character, or may believe a timer is still running. Observe the preceding activity and ask what they thought was happening when they left. If the timer was their concern, increasing the scene's emotional intensity won't solve the misleading state. Keep the observed action separate from the interpretation.
+
 ### **Iterative Design:**
 
 Compare one targeted change against the earlier build. If a scene is confusing, first investigate the missing information rather than amplifying its drama.
 
+Start with a version where the survivor introduces themselves immediately before the rescue. In the next version, let the player and survivor solve a small shared problem earlier. Keep the rescue conditions unchanged. Compare whether the relationship is recognized and whether that changes what the player considers when choosing a route. This helps investigate the setup without confusing it with difficulty tuning.
+
 ### **Quantitative Metrics:**
 
 Use structured self-report where appropriate and combine it with observations. A completion count, replay or session length can support an interpretation, but cannot establish a specific emotion.
+
+If six people in a test say a reunion surprised them, record what they mean by surprise and what happened in their playthroughs. A count can organize observations, but it doesn't tell us whether that surprise was welcome. Small formative samples help identify problems to investigate. They aren't a reliable estimate of how every future player will react. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] provides a more detailed evidence workflow.
 
 ## 9. **Community and Social Elements:**
 
@@ -720,5 +762,5 @@ If the player never understood the survivor was in danger, increasing the intens
 ## Further Reading
 
 - Freeman, David E. (2003, copyright 2004). [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.
-- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters. A different framework for analyzing emotions and motivations in games.
-- Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. A practical approach to player experience goals, prototyping and testing.
+- Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters (publisher and purchase information). A different framework for analyzing emotions and motivations in games.
+- Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop/Fullerton/p/book/9781032607016). 5th edition. CRC Press (publisher and purchase information). A practical approach to player experience goals, prototyping and testing.

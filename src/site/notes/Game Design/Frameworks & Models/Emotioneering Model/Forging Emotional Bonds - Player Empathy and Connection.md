@@ -89,6 +89,19 @@ Ask what the player understood about the character, what mattered about the deci
 
 See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for evidence collection and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|Emotional Journey Mapping]] for identifying which earlier interactions make later moments meaningful.
 
+## Compare mandatory help with voluntary help
+
+Imagine a companion who drops a supply bag when moving across a dangerous area. In version A, the door remains locked until the player returns the bag. In version B, returning it is optional. Opening the door requires the same actions in both versions after the player makes that decision.
+
+When helping is mandatory, completion alone tells you the player satisfied a progression condition. In the optional version, returning the bag may provide evidence of a preference, but the reason is still uncertain. The player could be attached to the companion, expect a reward or simply prefer completing every available task.
+
+Keep the reward and relationship context stable. In a follow-up test, change only the earlier interactions with the companion. Ask what the bag meant to the player, what they expected would happen and why they decided to help or leave. Evaluate whether players recognize the companion's needs, share concern for them or simply follow the rule.
+
+> [!note] Attachment and compliance are different
+> A player can follow instructions without feeling attached to a character. A player can feel attached and still decide not to help if the apparent cost is too high.
+
+[[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]] helps determine which choices the player owns. The [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics chapter]] helps separate observations from interpretations.
+
 ## Further reading
 
 - Freeman, David E. [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders, published 2003, copyright 2004.

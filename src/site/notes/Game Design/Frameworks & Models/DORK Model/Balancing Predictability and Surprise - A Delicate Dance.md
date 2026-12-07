@@ -70,3 +70,11 @@ Consider the timing of a surprise, what information the player has, the cost of 
 Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Pacing - Crafting Dynamic Player Experiences\|Emotional Pacing - Crafting Dynamic Player Experiences]] for the timing of changes and [[Game Design/Frameworks & Models/Emotioneering Model/Primary and Secondary Emotions\|Primary and Secondary Emotions]] for distinguishing surprise from excitement, fear or amusement.
 
 During playtests ask what players expected to happen before explaining the result. If a surprise doesn't work, investigate whether the player formed the required expectation, recognized what changed and had a meaningful way to interpret or respond to it.
+
+### A predictable rule can support an unpredictable result
+
+In a tactical encounter, let an enemy select one of two clearly telegraphed attack patterns. The player knows how to respond to each, but doesn't know in advance which will occur. The uncertainty concerns the situation, not whether the controls will work.
+
+Now make the same telegraph sometimes resolve into the opposite attack with no further information. The player can no longer reliably choose the response they learned. That might serve a specific deception mechanic if the game establishes how deception works, but it also risks making both observations useless.
+
+Compare the two versions without changing the enemy's damage or attack frequency. Ask players what they expected before acting and how they would respond next time. If they can explain a new rule after the deception, it may have expanded their understanding. If they say the cue can't be trusted at all, investigate whether you've removed the basis for a meaningful decision. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]].

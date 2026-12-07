@@ -37,7 +37,7 @@ Imagine a locked gate that opens when a player restores power. Keep the input, r
 | Agency | The capacity to act with meaningful effects. | The player chooses which route to open based on what lies beyond it. |
 | Game feel | The experienced quality of controlling and interacting with the game. | The input response, timing, animation, sound and resistance of the lever. |
 
-These are working terms for Crafting Play, not definitions shared word for word by every researcher. Carlo Fabricatore's [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007) considers mechanics from the perspective of the activities players carry out with them. His [*Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay*](https://pure.hud.ac.uk/en/publications/underneath-and-beyond-mechanics-an-activity-theoretical-perspecti/) (2018) also considers why the activity matters to the person playing. The same gate can be a navigation obstacle, a tactical advantage or a meaningful story event.
+These are working terms for Crafting Play, not definitions shared word for word by every researcher. Carlo Fabricatore's *Gameplay and Game Mechanics Design: A Key to Quality in Videogames* (OECD Expert Meeting on Videogames and Education, 2007) considers mechanics from the perspective of the activities players carry out with them. His [*Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay*](https://pure.hud.ac.uk/en/publications/underneath-and-beyond-mechanics-an-activity-theoretical-perspecti/) (2018, public university publication record) also considers why the activity matters to the person playing. The same gate can be a navigation obstacle, a tactical advantage or a meaningful story event.
 
 For a more detailed breakdown of player actions, look at the [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]]. To examine what players learn from states and signals, see the [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]]. The [[Game Design/Genre Dissection/Genre Glossary\|Genre Glossary]] covers genre-specific vocabulary rather than general design terms.
 
@@ -75,9 +75,17 @@ Work with the people affected by a design and the specialists who can evaluate i
 
 Include players, developers and other stakeholders when their knowledge can answer a question. For an educational game, ask educators and learners what success looks like. For multiplayer, compare direct observations with community feedback. Player reports are a valuable source of questions, not proof of cause or representative opinion.
 
+A community of expert players might ask you to remove a defensive mechanic because it limits advanced techniques. New players may rely on that same mechanic to survive their first encounter. Both groups are describing real problems, but removing the mechanic could transfer the cost from one group to another.
+
+Review the request against the intended audience, the actual use of the mechanic and the alternatives available to each group. Try a change that preserves early protection while allowing advanced players to make a more demanding choice. Observe both groups before deciding. [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]] covers how to turn reports into design questions rather than treating the most visible response as a vote.
+
 ## Future-Forward Thinking:
 
 Virtual reality, AI and other technologies can support new interactions or learning opportunities when they serve a design goal. Prototype their role and evaluate limitations before investing in them. For a serious game, the [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] can help evaluate the game and its educational content. Assess whether players actually learn or transfer the intended skill separately.
+
+Imagine a designer proposing procedural dialogue for an investigation game. The useful question isn't whether the technology can generate thousands of lines. It's whether the player can trust the clues, distinguish fact from speculation and reach a valid deduction. Specify the facts that must remain stable, test contradictory outputs and define what happens when generation fails. An authored line may be the right solution for a critical clue.
+
+Use [[Game Design/Procedural Content Design/Procedural Content Design Fundamentals\|Procedural Content Design Fundamentals]] to decide what to generate and [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] to review the evidence the player needs.
 
 ## Choose the model that fits the question
 
@@ -105,6 +113,23 @@ For a first design exercise, choose one model, write a hypothesis, and test it. 
 
 Use the [[Game Design/Learning Game Design/Beginner Study Path\|beginner study path]] to apply a small number of these lenses to a first prototype, rather than reading every model before making anything.
 
+### Choose an artifact as well as a model
+
+A framework is useful when it changes what you investigate or what you build next. If the team selects a model but walks away with the same feature list and no testable question, reconsider the purpose of the exercise.
+
+| Problem | Useful output |
+|---|---|
+| Players misunderstand a mechanic | A prediction test (SSM) or shared communication pattern (Clarity). |
+| A rule produces an unwanted strategy | A mechanic-to-dynamics trace (MDA or RMDA). |
+| The intended experience doesn't match the artifact | A play sequence review (DDE) or cross-element review (Elemental Tetrad). |
+| The feature feels disconnected from the game | A purpose, integration, reliability and timing record (DORK). |
+| A situation doesn't matter to the player | An emotional objective or relationship beat (Emotioneering), or an assessment of psychological needs (PENS). |
+| Players finish a learning activity without learning | A separate assessment of gameplay and educational content (GEB), followed by a learning test. |
+
+For Floodline Rescue, begin with the observation that the player thought the bridge was blocked. The first deliverable might be a sketch of what an available bridge looks like. It doesn't need to be a thirty-page framework report. If the sketch works in the rescue and fails at the next bridge, the problem has become a shared design pattern rather than a single encounter fix.
+
+Keep the original author's scope distinct from your application. [[Game Design/Learning Game Design/Reading Game Design Research#Choose a reference that the reader can actually use\|Reading Game Design Research]] explains how to trace an idea back to a legitimate source.
+
 ## An extra lens for evaluating a playable build
 
 If you already have a playable sequence and need to investigate the conditions that support enjoyment, try the [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]]. It examines eight areas including challenge, control, goals and feedback. Use the Floodline Rescue review on that page alongside the thirteen-model comparison below. It isn't a requirement to evaluate all fourteen models every time you change a mechanic.
@@ -124,9 +149,9 @@ The player has 24 seconds when they reach the junction. These times include the 
 
 ```mermaid
 flowchart TD
-    A["Junction: 24s left"] --> L["Lift: 12s, spend battery"]
-    A --> B["Bridge: 18s, keep battery"]
-    L --> S["Survivor reaches safety"]
+    A["Junction: 24s left"] --> L["Lift: 12s<br/>Spend battery"]
+    A --> B["Bridge: 18s<br/>Keep battery"]
+    L --> S["Survivor<br/>reaches safety"]
     B --> S
 ```
 
@@ -156,10 +181,10 @@ Start with SSM if a player misunderstands the bridge. Observe their prediction b
 
 ```mermaid
 flowchart TD
-    A{"Understand<br/>the choice?"} -->|No| B["SSM or Clarity"]
-    A -->|Yes| C{"Behavior<br/>as intended?"}
-    C -->|No| D["AGE or MDA"]
-    C -->|Yes| E["PENS or<br/>emotional lenses"]
+    A{"Understand<br/>choice?"} -->|No| B["SSM /<br/>Clarity"]
+    A -->|Yes| C{"Intended<br/>behavior?"}
+    C -->|No| D["AGE /<br/>MDA"]
+    C -->|Yes| E["PENS /<br/>emotion"]
 ```
 
 This isn't a required order. If the survivor cannot enter the lift because of a collision problem, fix that with the appropriate developer before trying to measure player motivation.

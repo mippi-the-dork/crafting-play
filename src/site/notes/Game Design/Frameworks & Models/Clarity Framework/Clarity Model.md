@@ -56,6 +56,20 @@ The following are Crafting Play's extrapolations, not a list of official Clarity
 
 In a game, the most important interface might be a character's pose, the geometry of a room, the physics of an object or the cost of an action. The UI is still part of the model, but it isn't the center of it. The [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design\|Game UX, UI and Accessibility Design]] study path develops interaction, information, navigation and access in more detail while Clarity remains a model for the whole game.
 
+### Find the part of Clarity that addresses your problem
+
+The principles explain how to establish a shared language. The pillars explain where information can break down. The diagnostic sections help you investigate why a player misunderstood a particular situation. You don't need to read them in sequence to use the model.
+
+| Problem in a build | Start here |
+|---|---|
+| Designers implement the same interaction differently | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Designing a Clarity Pattern\|Designing a Clarity Pattern]] |
+| Players miss a cue or read it incorrectly | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#The Closed-Loop Communication and Signal Pipeline\|Communication pipeline]] |
+| Players see too much information at once | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Cognitive Load Mechanics in Systemic Game Design\|Cognitive load]] |
+| Information is withheld as part of a challenge | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Access and Denial of Information by Design\|Access and denial]] |
+| The team needs to review a greybox | [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model#Systemic Audit Workflows and Grey-Box Diagnostics\|Greybox diagnostics]] |
+
+For example, a player pulls a lever, hears a motor and walks toward a gate that hasn't opened. Before improving the artwork, ask whether the gate lacked power, the motor sound meant something different, or the opening was delayed. The solution depends on the point where the player's understanding diverged from the actual state.
+
 ## Five Foundational Design Principles
 
 The previous table describes the architectural connections to the source design system. The five principles below explain how to use that thinking in game development. They support the four clarity pillars later in this page. The principles guide the way we build the game, while the pillars give us perspectives for reviewing the result.
@@ -558,6 +572,13 @@ Test both the first interaction and a later encounter using the same pattern. Ob
 
 If players can operate the tutorial door but can't recognize why the elevator won't move, the teaching may have worked for a single asset without establishing the concept. The next iteration might change the shared pattern rather than adding a prompt to every elevator.
 
+Test the same pattern in three contexts. Put an unpowered gate in a safe room, an equivalent gate under threat and a gate that lacks power for a different reason. The first teaches the visual language. The second tells you whether players can still read it under pressure. The third tests whether they understand the rule rather than recognizing one prop.
+
+A player who learns the first gate but fails at the third may have memorized an object's appearance instead of learning the shared state. Check whether the current pattern communicates the gate's condition and the action that might change it. If the reason for failure differs, preserve the common unavailable state but let players inspect the specific cause.
+
+> [!tip] Verify exceptions too
+> An exception can teach a new rule, but it shouldn't look like an accidental failure of the old one. Document why it differs, where that difference is communicated and how players can recover if their first prediction is wrong.
+
 ### Share and maintain the pattern
 
 A useful pattern record contains the purpose, states, possible actions, information requirements, presentation alternatives, exceptions, supporting examples and acceptance tests. It also identifies which systems and assets implement it.
@@ -714,9 +735,9 @@ Test the pattern in a second location without teaching it again. See whether pla
 
 - Clarity Design System team (originally VMware). [*Clarity Design System*](https://clarity.design/documentation/) documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
 - Sweller, John, Jeroen J. G. van Merriënboer and Fred Paas (2019). *Cognitive Architecture and Instructional Design: 20 Years Later*. Educational Psychology Review, 31, 261-292.
-- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition. See affordances, signifiers, feedback and conceptual models.
+- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (publisher and purchase information). See affordances, signifiers, feedback and conceptual models.
 - Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
-- Dillon, Roberto (2014). [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content).
+- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*. International Journal of Computer and Information Technology, 3(2), pp. 188-193. See the [author's institutional publication record](https://portfolio.jcu.edu.au/researchers/roberto.dillon).
 
 Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.
 
