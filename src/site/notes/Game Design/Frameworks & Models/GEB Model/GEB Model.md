@@ -438,6 +438,8 @@ A platform might award points for completing ten reading activities. Learners ca
 
 Short sessions, touch controls, interrupted connectivity and small screens affect mobile learning. Save state and avoid losing progress when the app is interrupted.
 
+A learner who stops halfway through arranging a circuit shouldn't have to start the entire activity again when the phone receives a call. Preserve the arrangement and distinguish an unfinished assessment from an incorrect answer. Test resuming while a hint is visible, before submitting an answer and after the result has been recorded. Work with engineering to determine which state needs to persist.
+
 ### 7.2 Data-Informed Design:
 
 Decide what question the data should answer before collecting it.
@@ -527,6 +529,8 @@ Review the original goal, scope, assumptions, playtest evidence and observed out
 #### Adapting to Player Feedback:
 
 If learners ask for fewer instructions, determine whether they are already proficient or whether the instructions are poorly timed. Test both explanations.
+
+Try presenting the same instruction before the task in one version and at the first relevant decision in another. Keep the practice problem and available help unchanged. Record whether learners can apply the principle without prompting on a new layout. If both groups perform similarly but the second spends less time looking for the correct control, the timing change may have improved usability without changing learning.
 
 #### Refinement of Assessment Strategies:
 
@@ -799,6 +803,41 @@ A useful assessment rubric can describe observable evidence:
 - Explains why an alternative repair would not resolve the observed fault.
 
 Have a subject expert review the hypothetical machine and rubric before applying them to any real training context. This exercise is a design example, not a procedure for operating equipment. The rubric is separate from the published GEB scoring system.
+
+## When the same result hides different learning
+
+Imagine a fictional tile-based water-routing game. Players must direct six units of water to a reservoir. A narrow channel accepts two units and a wide channel accepts four. Each channel can feed the reservoir independently. A full reservoir is the completion condition.
+
+Learner A examines the channel capacities, then selects both channels. Learner B presses every open gate until the reservoir fills. Both complete the level. They haven't necessarily demonstrated the same understanding.
+
+```mermaid
+flowchart TD
+    A["Reservoir fills"] --> B["Inspect choice"]
+    B --> C["Reasoning"]
+    B --> D["Trial and error"]
+    C --> E["New layout"]
+    D --> E
+```
+
+Present a second task where the reservoir needs six units but the available channels have capacities of one, two and five. The learner must select channels without exceeding the required amount. There is one valid combination: one and five. Keep the channel inspection controls familiar and change their positions so the earlier motor sequence no longer works.
+
+Ask the learner to explain why the three channels together would deliver too much. A correct selection plus a relevant explanation is better evidence of the intended skill than level completion alone.
+
+> [!tip] Test the skill again later
+> An immediate new layout can provide evidence of transfer within the game. If remembering the principle matters, present a new layout after a separate activity or at a later session. Don't describe that as real-world transfer unless you've assessed the corresponding real-world task.
+
+### Keep the assistance policy visible
+
+| Test condition | What you can investigate |
+|---|---|
+| Capacities always visible | Applying the rule with access to evidence |
+| Capacity labels become visible on inspection | Whether learners know what information to seek |
+| Solution highlighted after an incorrect answer | Recovery during guided practice |
+| No solution hint on a fresh layout | Independent application under those conditions |
+
+Decide with the educator which condition matches the learning objective. A hint can be a useful part of a learning activity without being appropriate in an independent assessment. Don't remove accessible presentation or alternative controls just to make the assessment harder.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] when comparing assistance policies. Keep the underlying capacity rules stable so you know which change you're evaluating. These tasks are Crafting Play examples, separate from the formal GEB rubric.
 
 ## Further Reading
 

@@ -109,6 +109,23 @@ Don't hide these conditions in a long tooltip that nobody sees at the point of d
 
 Use [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] for shared credit, [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for implementation boundaries, and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the UX practice exercise]] to test whether the player can explain why their progress changed or didn't.
 
+## Show a requirement that changes during play
+
+A field tool unlock requires investigating three unique sites. The player has completed sites A and B and returns to A to finish an optional task. They should see two of three unique sites investigated, even if the optional task grants a new reward.
+
+Now imagine site C becomes unavailable because the player chose a different story route. The requirement can remain achievable if another eligible site exists. The progress display needs to represent the rule that the system actually uses.
+
+| Event | Progress toward the tool |
+|---|---|
+| Investigate A | 1/3 |
+| Investigate B | 2/3 |
+| Revisit A | 2/3 |
+| Investigate eligible replacement site D | 3/3 |
+
+Don't make a display update on every completion event if the rule counts unique sites. Record the set of eligible completed sites and derive progress from that set. If the game changes the eligible set, check whether a player can still complete the requirement.
+
+Test whether the player can name their next useful action when a previously available site is unavailable. A more elaborate progress bar doesn't help if there's no valid way forward.
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005), *ACM Computers in Entertainment*.

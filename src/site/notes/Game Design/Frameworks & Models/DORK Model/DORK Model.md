@@ -30,6 +30,21 @@ flowchart TD
     T -.->|Revise| O
 ```
 
+The linked headings throughout this chapter lead to dedicated articles. Read the short explanations here to understand their place in DORK, then follow the heading when you need implementation considerations, examples or a way to test that principle. You don't need to read every article before applying the model.
+
+### Choose a lens before you revise the mechanic
+
+Consider a door that takes two seconds to open in a stealth game. A tester says that opening it feels bad. Four designers might propose four different fixes, all based on the same complaint.
+
+| Observation in the build | First lens to investigate |
+|---|---|
+| The door doesn't create a meaningful risk or choice. | Deliberate Design |
+| Every patrol route makes the same door irrelevant. | Organic Integration |
+| Identical doors accept input at different distances. | Reliable Consistency |
+| The alert cue comes after the player is committed. | Kairos Moments |
+
+Each observation suggests a different first experiment. Reducing the opening time may help the last case but leave the other three untouched. Ask the tester to describe a specific attempt, inspect the actual state and choose a hypothesis before editing the parameter. The lens identifies what to investigate; it doesn't decide which implementation must change.
+
 ## 1. **Deliberate Design:**
 
 Every feature needs a reason to exist. A player should be able to understand the possibilities the game offers, act with intent and recognize the response. That does not mean every game needs familiar controls or predictable outcomes. It means unfamiliar rules need a way for players to learn them.

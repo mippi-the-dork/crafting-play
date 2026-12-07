@@ -88,6 +88,22 @@ Record the issue, evidence, decision, owner, build and verification results in a
 
 When players express attachment to a character or desire for more of a particular experience, consider whether further content serves the game's purpose. A finished story may be stronger when it stays finished. Record what the team learned and carry those findings into future designs.
 
+## Separate a change in the game from a change in the audience
+
+Suppose a chapter originally has a quiet opening followed by a difficult escape. A patch shortens the opening. Afterward, a larger proportion of players complete the chapter, but several reviews describe the escape as less meaningful.
+
+The completion rate tells us something changed; it doesn't explain why. Returning players may already know the story and route, while first-time players may have lost context that the opening established.
+
+| Compare | Question |
+|---|---|
+| First-time players, same route | Do they recognize the character and the reason to escape? |
+| Returning players, same route | Does the shorter opening reduce unwanted repetition? |
+| First-time players who leave early | Where does the task or story lose them? |
+
+If you have permission to collect the relevant evidence, distinguish these groups in event data and voluntary follow-up. Don't infer a feeling from completion alone. Before proposing another patch, establish whether you can preserve context for first-time players while reducing repetition for returning players.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for recording the evidence and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|live experimentation]] for evaluating revisions.
+
 ## Further reading
 
 - Livingston, Ian. *Post-launch in Games User Research*. In [*Games User Research*](https://academic.oup.com/book/26677), edited by Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke. Oxford University Press, 2018.

@@ -135,6 +135,22 @@ Show players the actual rule variants rather than asking them to choose between 
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the hybridization collision matrix]].
 
+## Decide which audience problem to solve first
+
+A prototype offers quick-swap equipment to help players respond to threats. During a test, five experienced players ask for a larger quick-swap menu, while three new players have difficulty finding the existing swap command. Adding six more slots might satisfy the first request while making the second problem worse.
+
+Write down the tasks behind the requests.
+
+| Observed task | Candidate design change |
+|---|---|
+| Expert switches between several prepared tools. | Test additional bindings or presets. |
+| New player tries to find the active equipment control. | Test cue placement and terminology. |
+| Both groups make accidental swaps during combat. | Examine input acceptance and cancellation. |
+
+Choose which task must work for the intended audience and the current milestone. A preference count alone doesn't establish the priority. Test the changes separately so a larger menu isn't credited with resolving a discoverability problem it didn't address.
+
+Use [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|usability testing]] for the actual interaction evaluation.
+
 ## Further reading
 
 - Stephen Boyd Davis and Christina Carini, *Constructing a Player-Centred Definition of Fun for Video Games Design*, HCI 2004 proceedings.

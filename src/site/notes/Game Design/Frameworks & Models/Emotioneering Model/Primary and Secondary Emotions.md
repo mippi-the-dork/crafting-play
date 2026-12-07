@@ -74,6 +74,20 @@ A player might report relief at getting through an encounter, disappointment at 
 
 Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|the measurement plan]] to record reports alongside the actions and game states that preceded them.
 
+## Give the same action a different meaning
+
+Imagine a player closes a gate as someone is approaching. In one version, the person behind them deliberately asked the player to secure the gate. In another, the player mistakenly believes that person is already inside. The input, animation and gate state are identical.
+
+| Situation | Possible reported feeling |
+|---|---|
+| The player fulfills a request and stops a threat. | Relief, pride |
+| The player realizes they left someone behind. | Regret, concern |
+| The player never noticed the approaching character. | Indifference or confusion |
+
+These are possible interpretations, not predictions. Ask what the player believed was happening at the moment they closed the gate, then what they felt when they saw the result. The first question establishes the context for the second.
+
+An emotional objective can name one intended feeling and still make room for other responses. If the intended feeling depends on a mistaken belief, investigate whether the mistake is earned by the fiction or caused by unclear interaction information.
+
 ## Further reading
 
 - Ekman, Paul. *An Argument for Basic Emotions*. Cognition and Emotion, 1992.

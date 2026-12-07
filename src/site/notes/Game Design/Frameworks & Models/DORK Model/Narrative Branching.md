@@ -132,6 +132,31 @@ A useful review includes players with different cultural backgrounds and experie
 
 For the next iteration, change the smallest thing that addresses a demonstrated problem. Sometimes it is a missing state condition. Sometimes it's an unclear choice description. Sometimes the entire decision has no real purpose and needs a different design. [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] covers how to test that kind of question cheaply.
 
+## Retain consequences when routes reconnect
+
+Suppose a character can either rescue a trapped mechanic or take a shortcut to the station. Both routes reach the same repair bay, but the rescue changes who arrives there and which repairs are available.
+
+```mermaid
+flowchart TD
+    A["Blocked route"] --> B["Rescue"]
+    A --> C["Shortcut"]
+    B --> D["Repair bay"]
+    C --> D
+    D --> E["Check rescue state"]
+```
+
+The shared repair bay doesn't need two complete versions. The state that matters is the person's availability, the player's remaining resources and what each character knows. Keep those facts separate from the dialogue branch identifier.
+
+| State at arrival | Available consequence |
+|---|---|
+| Mechanic rescued and present | Offers a repair |
+| Mechanic rescued but delayed | Repair becomes available after arrival |
+| Shortcut taken | Player must find another repair method |
+
+Define what happens if a player revisits the rescue site after taking the shortcut. Can they still help? What does that change? Decide whether the story allows that change before the team writes the scenes. Test overlapping quest updates and save/reload so two routes don't leave contradictory character states.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states and dependencies]] to specify these conditions rather than adding another narrative branch to solve each exception.
+
 ## Further reading
 
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.

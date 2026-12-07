@@ -124,6 +124,23 @@ These are our examples of possible sources of a response, not a reproduction of 
 
 Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|emotional and functional challenge]] to decide whether the activity itself should be demanding or whether it needs to leave room for interpretation.
 
+## Put the emotional choice in the player's hands
+
+In a fictional rescue encounter, a companion is injured and asks for help. The objective is to make the player feel responsible for their safety. In the first version, a cutscene shows the player character lifting the companion. In the second, the player decides when to leave cover, how to reach the companion and whether to spend a limited resource on protection.
+
+```mermaid
+flowchart TD
+    A["Companion requests help"] --> B["Player chooses approach"]
+    B --> C["Rescue attempt"]
+    C --> D["Companion responds"]
+```
+
+The second version offers responsibility through action, but it can fail for ordinary mechanical reasons. If the player can't tell how to initiate the rescue, the encounter may produce annoyance at the controls rather than concern for the companion.
+
+Keep the character's request and the result comparable when testing the two versions. Record what the player did, what they believed was at risk and what they felt. If the playable version strengthens engagement but repeatedly creates input confusion, investigate the interaction rather than removing the decision immediately.
+
+See [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|player interaction design]] for the rescue interaction and [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|emotional journey mapping]] for the moments before and after it.
+
 ## Further reading
 
 - Hunicke, Robin, Marc LeBlanc and Robert Zubek. [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI, 2004.

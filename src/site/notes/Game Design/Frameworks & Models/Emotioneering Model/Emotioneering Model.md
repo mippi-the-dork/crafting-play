@@ -35,6 +35,10 @@ Start with the emotional objective, then follow the parts of the workflow that a
 
 The [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping\|journey map]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objective]] are separate artifacts: the first follows the experience through play, and the second defines the conditions for an individual moment. Book references in this guide identify the original works or their official publisher records, not unofficial copies.
 
+The linked section headings lead to more detailed chapters. Use the explanations here to understand how the subjects fit together, then follow the relevant heading when you need examples, production methods or exercises. The workflow is a reference you can enter at different points, not a series of steps that must all be completed in order.
+
+For example, if the player already cares about a character but can't predict what a dialogue choice will do, start with the expectation and agency articles. Rewriting the character's backstory may add work without addressing the problem.
+
 ## 1. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|Define Emotional Objectives]]:
 
 Write down the intended experience before choosing the dramatic scene or the mechanic that will carry it.

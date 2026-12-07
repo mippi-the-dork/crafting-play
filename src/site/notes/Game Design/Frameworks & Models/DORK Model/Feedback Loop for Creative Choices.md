@@ -95,6 +95,19 @@ A player makes a shelter with a particular arrangement of parts. A success score
 
 In [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Harbor Relay]], different allocations communicate different priorities. The world can respond to those allocations without labeling one player morally better. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for finding out what the result meant to the player.
 
+## Recognize a choice that wasn't part of the scoring plan
+
+In a construction game, a player builds a narrow bridge with an elaborate arch. The bridge supports the required load and costs the same as a straight one. The scoring system only measures cost and load, so both builds receive identical ratings.
+
+That may be correct. A player who enjoys expression doesn't necessarily need a higher score for decoration. The game can acknowledge the choice by preserving the build, letting the player photograph it, or providing a useful way to compare their own versions.
+
+Consider the opposite case: the arch blocks a vehicle route. Show the clearance problem at the affected point and let the player decide whether to change the arch or move the road. A large "bad design" message tells them less than a readable collision preview.
+
+> [!tip] Acknowledgment and judgment are different
+> Make the consequence legible even when the game has no reason to declare the player's preference correct or incorrect.
+
+Test whether players understand which constraints are mandatory and which aspects are theirs to decide. For an explicit design of action results, see [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|clear action feedback]].
+
 ## Further reading
 
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009), DiGRA.

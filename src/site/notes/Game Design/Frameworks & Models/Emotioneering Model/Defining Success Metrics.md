@@ -113,6 +113,28 @@ When someone reports frustration, that word alone doesn't identify the design pr
 
 These are invented records to illustrate the method. Don't convert the categories into a diagnostic score or assume the account captures every cause. Frome's *Eight Ways Videogames Generate Emotion* (2007) offers a descriptive way to separate performance, story, presentation and other aspects of play. Use [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|the challenge exercise]] to test a proposed cause with a small build change.
 
+## Make the comparison denominator explicit
+
+Imagine two versions of a fictional rescue encounter. In each version, 20 participants reach the rescue decision. In version A, 12 voluntarily describe concern for the companion when asked afterward; in version B, 15 do. All 40 participants answer the same question.
+
+$$
+p_A = \frac{12}{20} = 0.60, \qquad
+p_B = \frac{15}{20} = 0.75
+$$
+
+The difference is 15 percentage points in this illustrative sample. It isn't proof that the change reliably increases concern across the audience.
+
+If only 15 people in version B answered the question, reporting 15 of 15 as the proportion reporting concern, without stating that only 15 of 20 answered, would obscure the five missing responses. Keep the number eligible, the number who answered and the number reporting the target feeling distinct.
+
+| Measure | What to record |
+|---|---|
+| Opportunity | Reached the comparable decision |
+| Response | Answered the same voluntary question |
+| Interpretation | Described the target feeling in their own words |
+| Context | Explained what contributed to the feeling |
+
+Report the wording and classification method alongside the result. Check whether different reviewers classify the same response similarly. A small difference in reported feeling may be less important than the reason players gave for it. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] before setting the success criterion.
+
 ## Further reading
 
 - Bradley, Margaret M. and Peter J. Lang. *Measuring Emotion: The Self-Assessment Manikin and the Semantic Differential*. Journal of Behavior Therapy and Experimental Psychiatry, 1994.

@@ -426,6 +426,8 @@ A mechanic requiring the player to recognize an enemy's committed attack depends
 
 The same icon, theme or action can carry different meanings across cultures. Test interpretations instead of assuming a single audience is universal.
 
+Consider a negotiation game that uses a hand gesture to indicate agreement. If players interpret the gesture differently, they may commit to a trade when they intend to decline it. The trade mechanic remains unchanged, but interpretation changes the observed dynamic. Work with localization and UX to test equivalent cues in context, including the actual confirmation and cancellation flow.
+
 ### 7.5 Technological Advancements:
 
 New devices and technologies can change which interactions are practical. Prototype their use before assuming a new feature improves the experience.
@@ -437,6 +439,8 @@ Storytelling can be analyzed through the experience it produces and the systems 
 ### 7.7 Player Agency:
 
 Agency requires meaningful opportunities to affect play. Examine what outcomes actually change, not how many actions are available.
+
+A game offers three paths across a market. All three lead to the same encounter, but one lets the player gather information in advance, another spends a limited resource and the third preserves the resource at the cost of a longer route. Even though the paths reconnect, the decisions can matter. Check whether the encounter actually responds to the information, resources and time the player brings into it.
 
 ### 7.8 Ethical and Social Implications:
 
@@ -782,6 +786,36 @@ Now introduce a second rule. Every successful hit interrupts an enemy action for
 > Compare an enemy that attempts a long interruptible attack with an enemy that has brief attack windows or cannot be interrupted. Record the player's opportunity to attack, the enemy's completed actions and damage actually received. Equal nominal damage doesn't guarantee equal encounter behavior.
 
 Use the damage comparison as a starting point, not as a target for making both weapons identical. Decide whether one is meant to reward commitment and the other pressure. Preserve the distinct purpose if the resulting trade-offs serve the game.
+
+## One rule change, different dynamics
+
+Imagine a cooperative game in which two players are carrying supplies through a station. Each player can lock a nearby door for five seconds with one charge. The charge returns when both players reach a checkpoint.
+
+In a narrow corridor with one pursuing enemy, locking a door behind the pair creates a temporary safe route. One person might carry supplies while the other covers their retreat. In a room with two routes, the same door rule can split the pair if the player behind the door doesn't know which route the other has taken.
+
+| Context | Possible behavior | Experience to investigate |
+|---|---|---|
+| One route, shared retreat | Coordinate the lock and move together | Fellowship, relief |
+| Two routes, split team | Lock early and pursue separate goals | Tension, confusion |
+| Reusable alternate route | Save the charge for a different threat | Discovery, strategic choice |
+
+These aren't guaranteed outcomes. The layout is part of the mechanical context, and each resulting pattern needs to be observed. If players keep splitting unintentionally, first check whether they understand the door's state and their partner's location. Then test a rule change, such as allowing an early release, against the intended commitment.
+
+### Look at the same situation from both perspectives
+
+```mermaid
+flowchart TD
+    A["Player: locked out"] --> B["Observed: team splits"]
+    B --> C["Rule: lock lasts 5 s"]
+    C --> D["Designer: test early release"]
+    D --> E["Observe the next attempt"]
+```
+
+Working backward from a reported experience helps us form a hypothesis; it doesn't establish causation. If the player was already trying to explore alone, a lock may not be the reason the team separated. Record which player pressed the control, when their partner arrived and what they were trying to do.
+
+The original MDA paper uses the designer and player perspectives to describe the relationship between mechanics, dynamics and aesthetics.[^mda-perspectives] This door comparison is an applied example. Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|player trust]] to examine expectations established by earlier interactions.
+
+[^mda-perspectives]: Hunicke, LeBlanc and Zubek (2004), [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/), section "MDA in Detail", p. 2 of the paper (the diagram comparing the designer and player perspectives).
 
 ## References
 

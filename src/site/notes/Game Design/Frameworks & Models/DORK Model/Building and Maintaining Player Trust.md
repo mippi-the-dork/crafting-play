@@ -88,3 +88,22 @@ In a live game, the promises established by previous versions matter when rules 
 
 Trust between people also depends on reliable permission, protection and review rules. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
 
+## Review a change to an established rule
+
+A cooperative salvage game lets players recall their drone from anywhere. The team wants to introduce a maximum recall distance because unlimited recall removes the risk of sending the drone ahead. The old rule was explicitly taught during onboarding, and players routinely leave the drone on elevated platforms.
+
+| Approach | Consequence to review |
+|---|---|
+| Apply the new range without warning | Existing players may leave equipment beyond the recall radius. |
+| Explain the range only in patch notes | Returning players who don't read the notes can encounter the same problem. |
+| Warn before sending a drone beyond range | Players can choose whether to accept the risk. |
+| Provide an exception for pre-update saves | Existing stranded drones can be recovered without permanently retaining the old rule. |
+
+The designer decides what commitment the new rule should create. Engineering and QA need to establish what happens to already saved drone state, while UX determines whether the warning is readable in the relevant view. The community team can explain the change and the recovery steps.
+
+- [ ] Test a save with the drone already outside the new range.
+- [ ] Test a new player who has never learned the unlimited rule.
+- [ ] Test the case where a moving platform carries the drone beyond range.
+- [ ] Confirm that the player understands whether recovery is possible before committing.
+
+A deliberate new limitation can serve the design. A player losing access to their equipment because a previous assumption silently changed is a separate problem. See [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|live balance changes]] for version transitions.

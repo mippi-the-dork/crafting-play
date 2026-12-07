@@ -113,6 +113,22 @@ Vary the timing of later encounters. A familiar grazer might be a quick job, whi
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design#Choose an emotional moment without prescribing a reaction\|the emotional objective example]].
 
+## Pace opportunities when the player decides when to move
+
+A player approaches a ruined gate and hears an approaching patrol. They might spend two seconds crossing, wait behind cover or explore a nearby room before moving. A fixed sequence of dramatic cues that assumes they cross immediately can get out of sync with their actions.
+
+```mermaid
+flowchart TD
+    A["Hear patrol"] --> B["Observe or wait"]
+    B --> C["Commit to crossing"]
+    C --> D["Reach safety or encounter threat"]
+    D --> E["Recovery opportunity"]
+```
+
+Instead of timing every cue from the moment the player enters the area, decide which ones follow actual changes in the situation. The patrol may continue according to its simulation, but a relief cue can depend on reaching a protected space. If the player retreats, the encounter should still make sense.
+
+Test a fast crossing, a long wait and a retreat. Check whether warnings remain useful, whether the player can read a change in threat and whether the recovery opportunity occurs at the appropriate moment. This doesn't require every sound to be reactive. It requires the presentation to remain consistent with what the player is experiencing.
+
 ## Further reading
 
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.
