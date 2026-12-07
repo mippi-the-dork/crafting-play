@@ -85,7 +85,37 @@ Designers can use personas to identify competing requirements. Narrative can use
 
 Use [[Game Design/Frameworks & Models/DORK Model/Aligning Player Expectations Through Iterative Prototyping\|Aligning Player Expectations Through Iterative Prototyping]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] to turn the decisions a persona informs into testable questions.
 
+## Keep evidence attached to a persona
+
+Pruitt and Grudin describe maintaining supporting documentation that links persona characteristics to research.[^persona] A short summary on a whiteboard can still be useful, provided the designers can look up what it's based on.
+
+Imagine that you're investigating how players resume a quest after an absence. The following records are fictional.
+
+| Persona statement | Supporting observation | Open question |
+|---|---|---|
+| Often returns in short sessions | Four participants described playing in 15-minute breaks | Is that typical of the intended audience? |
+| Struggles to resume a multi-part quest | Three resumed at the wrong location | Was the log unclear or had the world changed? |
+| Wants automatic reminders | No direct evidence | Would reminders help or become irritating? |
+
+The third statement is a hypothesis, not a characteristic. Keep it separate until it can be tested.
+
+### Copy-ready persona evidence record
+
+```
+Persona or working audience:
+Design decision:
+Relevant observed behavior:
+Participant context and evidence:
+What the player reported:
+Assumption that remains untested:
+Evidence that would change the profile:
+```
+
+If a profile no longer helps you make a decision, revise or retire it. See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|recruiting playtesters]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction worksheet]].
+
 ## Further reading
 
 - Pruitt, John and Jonathan Grudin. *Personas: Practice and Theory*. Designing for User Experiences, 2003.
 - Cooper, Alan. *The Inmates Are Running the Asylum*. 1999.
+
+[^persona]: John Pruitt and Jonathan Grudin (2003), [*Personas: Practice and Theory*](https://www.microsoft.com/en-us/research/wp-content/uploads/2017/03/pruitt-grudinold.pdf), Figure 1 and the accompanying discussion of supporting documentation, evidence links and follow-up visits.

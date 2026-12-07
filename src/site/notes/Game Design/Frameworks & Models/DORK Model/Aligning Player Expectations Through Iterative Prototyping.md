@@ -65,9 +65,30 @@ Make the things you're likely to change easy to change. Expose tuning values, us
 
 At the end of a test, record the question, version, participants, observations, limitations and next decision. Keep failed experiments when they teach the team something. A new build should either test a new question or address a known problem.
 
+## Decide what the prototype cannot answer
+
+Houde and Hill describe three dimensions of prototyping: role, look and feel, and implementation. An investigation can focus on one or combine several.[^prototype] A playable build is not necessarily a better test than a paper exercise if both answer different questions.
+
+You're proposing a tool that lets players redirect a stream of water to drive machinery in a fictional factory.
+
+| Question | Cheapest useful prototype | What it cannot establish |
+|---|---|---|
+| Does redirecting water create interesting decisions? | Tiles and tokens with fixed flow rules | How it feels to aim the tool |
+| Can a player read the flow at a glance? | A single animated room with temporary controls | Whether the simulation scales |
+| Can the system handle branching and reconnecting pipes? | A technical test with scripted input | Whether the activity is enjoyable |
+
+Bring the prototypes together once the critical assumptions hold. An implementation test belongs with engineering when you're testing performance or architectural feasibility. The designer should still specify the behavior and constraints that the technical solution needs to preserve.
+
+> [!tip] State the limits before the review
+> Write one sentence explaining what the prototype deliberately leaves out. It helps prevent a review of unfinished art from turning into an argument about the mechanic.
+
+Use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept test card]] to define the next question. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to decide what evidence would justify expanding the prototype.
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*. The three prototype purposes come from this chapter.
 - Tracy Fullerton, [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). A game-specific reference for prototyping, playtesting and iteration.
 
 For a concrete exercise in isolating character, camera and input changes, try [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]].
+
+[^prototype]: Stephanie Houde and Charles Hill (1997), [*What Do Prototypes Prototype?*](https://hci.stanford.edu/courses/cs294h/2006/readings/houde-prototypes-97.pdf), Section 3.2, Figure 1, and Section 3.3. The authors describe the dimensions and illustrate three investigations of one proposed application.

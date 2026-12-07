@@ -51,6 +51,30 @@ A facilitator can silently make these decisions at a physical table. A digital s
 
 Use [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]] to specify state and timing, and [[Game Design/Genre Dissection/Game Genres/Party - Board Games\|Party - Board Games]] to consider group participation.
 
+## Decide how the game resolves an interrupted turn
+
+A paper delivery game gives each player two actions. A player reveals a card that allows a second player to move a shared token before a delivery is resolved.
+
+If the delivery was legal when chosen but not after the interruption, what happens?
+
+| Possible rule | Consequence |
+|---|---|
+| Recheck on resolution | The interrupt can invalidate a delivery |
+| Commit when selected | The interrupt affects only later actions |
+| Refund invalid action | The player can choose a different legal action |
+
+None is automatically correct. The first makes interruption consequential. The second protects commitments. The third can preserve flexibility, but needs a rule for what information carries into the new choice.
+
+Before implementing a digital version, resolve the following boundary conditions.
+
+- [ ] Two reactions are available at the same time.
+- [ ] The target becomes unavailable during a reaction.
+- [ ] An action costs a resource before its effect resolves.
+- [ ] A player has no legal action remaining.
+- [ ] The end condition is reached during an interrupt.
+
+Write the rule in a form a different person can adjudicate without asking you. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] to distinguish a legal attempt from a committed outcome.
+
 # Digital Board Games
 
 Digital board games represent board-like rules through software. Some adapt physical games, while digital-native titles use the format without needing a physical original.

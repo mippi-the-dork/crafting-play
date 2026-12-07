@@ -270,6 +270,24 @@ These are informal interview questions based on the needs studied by PENS resear
 
 If your question is why the player returns for another rescue reward, [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis]] offers a different vocabulary. If you're examining the behavior produced by the timer and travel rules, start with [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]]. For test design and interpretation, see [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the UX practice exercise]].
 
+## Don't confuse a feature with a satisfied need
+
+The original 2006 study used several research designs. Its fourth study surveyed people with MMO experience and found that reported satisfaction of the three needs was associated with enjoyment and intended future play.[^pens-study] That is evidence about reported experience, not proof that adding an arbitrary choice, challenge or social feature will produce it.
+
+Imagine two versions of a fictional rescue game. In both, the player completes a rescue.
+
+| Version | Behavior | Question to ask |
+|---|---|---|
+| A | Follows the single highlighted path | Did the player understand and endorse the plan? |
+| B | Chooses an alternate path | Did the choice express a preference or simply avoid an obscure prompt? |
+
+The player in A may have felt greater autonomy than the player in B. A clear, willingly chosen goal can support autonomy without presenting a menu of paths. Conversely, forcing a choice between poorly understood options may not.
+
+> [!note] Don't score need satisfaction from mechanic counts
+> Three routes do not establish more autonomy than one route. A high win rate does not establish competence. A party of four does not establish relatedness.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] to understand the reasons behind a choice and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics#Separate the feeling from the source\|separate the feeling from the source]] to distinguish those reports from observable outcomes.
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.
@@ -280,3 +298,4 @@ If your question is why the player returns for another rescue reward, [[Game Des
 
 When working on live games, separate motivation and healthy return behavior from activity metrics. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
 
+[^pens-study]: Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski (2006), [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://selfdeterminationtheory.org/SDT/documents/2006_RyanRigbyPrzybylski_MandE.pdf), Study 4 (participants, measures and results) and General discussion. The survey sample and measures limit what can be inferred about causation.

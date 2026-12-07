@@ -72,6 +72,28 @@ Before making a design change, identify which motive and which player goal it se
 
 Don't turn understanding motivation into a way to exploit players' vulnerabilities. Optional purchases should be clear, fair and genuinely optional. A player's decision to spend money or return every day isn't proof that the design is serving them well.
 
+## Test why a player chose an activity
+
+Suppose players spend most of a playtest gathering ore. You intended an exploration game, and someone suggests increasing the reward for discovering landmarks. Before making that change, find out why gathering dominates.
+
+```mermaid
+flowchart TD
+    A[Observe gathering] --> B[Ask why]
+    B --> C[Compare explanations]
+    C --> D[Change one rule]
+    D --> E[Observe again]
+```
+
+| Possible explanation | A small test |
+|---|---|
+| Gathering is satisfying on its own | Offer an optional area with the same activity and no progression reward |
+| Crafting requires too much ore | Reduce the required amount and keep gathering behavior unchanged |
+| Players don't notice landmarks | Improve the landmark information without changing rewards |
+
+A participant might enjoy gathering and also feel obligated to do it. Don't force those reasons into mutually exclusive categories. Record competing explanations, then choose a test that could distinguish them.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record the sequence\|the observation record]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.

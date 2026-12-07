@@ -48,6 +48,29 @@ If a player asks what they missed, investigate whether the game communicates the
 
 See [[Game Design/Frameworks & Models/DORK Model/Progression Transparency\|progression transparency]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] when intervention becomes the main source of decisions.
 
+## Make offline progress explainable
+
+An idle workshop produces 6 fictional components per hour and has room to store 18. It begins empty. Assuming a constant production rate, the time to fill is three hours.
+
+$$
+Q(t)=\min(18,6t)
+$$
+
+Here $t$ is elapsed time in hours. The cap limits storage, not the player's ability to return.
+
+```mermaid
+xychart-beta
+    x-axis "Hours away" [0, 1, 2, 3, 4, 5]
+    y-axis "Stored components" 0 --> 18
+    line [0, 6, 12, 18, 18, 18]
+```
+
+If the player returns after five hours, explain that 18 components are ready and production paused when storage filled. Don't suggest that the player lost something by being away.
+
+Test the same return summary when the storage is empty, partly full and full. Also test whether spending components resumes production correctly. If time advances across a closed session, the implementation needs explicit rules for elapsed time and duplicate claims.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Reproduce the balance model in a spreadsheet\|the resource balance spreadsheet]] to compare this capped system with an uncapped balance model, and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|healthy engagement]] to consider whether the return loop respects player time.
+
 # Idle Games
 
 Idle games allow progress without constant input. They may continue while the game is open, use elapsed time to calculate offline progress or require periodic decisions. The player usually influences what the automated system does.

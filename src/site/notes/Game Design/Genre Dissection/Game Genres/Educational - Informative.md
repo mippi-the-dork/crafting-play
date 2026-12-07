@@ -48,6 +48,25 @@ If learners click every valve until a success animation appears, they may comple
 
 Use [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB]] to assess the relationship between the gameplay and learning objective. [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|The mathematics practice exercise]] illustrates how to make an underlying quantitative rule testable.
 
+## Compare learning with completion
+
+A review of serious-game studies by Wouters and colleagues found better learning and retention on average compared with conventional instruction, but did not find a statistically significant advantage in motivation.[^learning] The result does not establish that every educational game is effective, or that game completion measures knowledge.
+
+Design a fictional water distribution exercise. Learners must supply two tanks from one pump without exceeding a pipe's capacity. Give them a second exercise after play with different pipe positions and capacities.
+
+| Participant | In-game completion | New allocation task |
+|---|---|---|
+| A | Pass | Pass |
+| B | Pass | Fail |
+| C | Fail | Pass |
+| D | Fail | Fail |
+
+These invented records show why neither measure replaces the other. B may have learned the specific controls or followed a hint without learning the concept. C might understand the capacity constraint but struggle with the interface.
+
+Use the new task to check understanding, not recall of the same solution. Keep assistance and prior knowledge in the record. A subject expert should review the problem and what counts as a sound answer.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|testing player understanding]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|designing evidence]].
+
 # Learning Adventures
 
 Learning adventures place subject knowledge within an exploratory story or problem. The learner should use the target skill to make progress, not merely answer unrelated questions to unlock a cutscene.
@@ -209,3 +228,5 @@ Gauthier and Jenkinson compared a molecular biology serious game with a similar 
 For an educational game, test the intended subject knowledge independently of the score. If the lesson is a capacity constraint, give learners an unfamiliar allocation problem where the correct reasoning is needed, not another picture of the same room. A subject expert can help judge whether the new task measures the desired knowledge. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
 
 Reference: Gauthier, Andrea and Jodie Jenkinson. *Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*. Computers & Education, 127, 2018.
+
+[^learning]: Pieter Wouters, Christof van Nimwegen, Herre van Oostendorp and Erik D. van der Spek (2013), [*A Meta-Analysis of the Cognitive and Motivational Effects of Serious Games*](https://doi.org/10.1037/a0031311), Journal of Educational Psychology 105(2), 249-265, abstract and moderator analyses. The comparison combines studies with differing instructional contexts.

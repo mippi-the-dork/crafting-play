@@ -85,3 +85,22 @@ Use [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player
 A reliable [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|mantling or vaulting contract]] lets players use familiar surface cues without testing every object from scratch.
 
 The [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|systemic environmental interactions]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] chapters explore shared rules and intentional exceptions.
+
+## Document exceptions to a reusable rule
+
+A fictional adventure game allows a player to burn dry vines. A wet vine doesn't burn, and a decorative vine never reacts. The player has no way to distinguish the latter two.
+
+The first exception could be a meaningful state. The second could be a production limitation. They look like the same failure to someone playing.
+
+| Object | Rule | Necessary cue |
+|---|---|---|
+| Dry vine | Can ignite | Dry surface and established interaction shape |
+| Wet vine | Cannot ignite until dry | Water or dampness |
+| Decorative vegetation | No supported interaction | Distinct visual language or inaccessible placement |
+
+When the interaction appears in several levels, keep the rule and meaningful exceptions in a shared specification. If an asset can't support the rule, decide whether to change its presentation, add the behavior, or remove it from the player's reach.
+
+> [!warning] Don't rely on undocumented exceptions
+> A puzzle that works only because a prop ignores the game's usual rules may teach the player to distrust similar props elsewhere.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] for the rule, and [[Game Design/Frameworks & Models/SSM Framework/SSM Framework#Keep the actual world state and the player's belief separate\|the state and belief comparison]] to test whether the exception makes sense to the player.

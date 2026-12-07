@@ -59,10 +59,9 @@ There's no need to examine A's other reply to know that A can't beat B under min
 
 ```mermaid
 flowchart TD
-    S["Choose a move"] --> B["B: worst reply 0"]
-    S --> A["A: opponent reply -1"]
-    A --> C["Skip remaining replies"]
-    B --> D["Keep B"]
+    B["B: worst reply 0"] --> A["A: reply worth -1"]
+    A --> C["Prune other A replies"]
+    C --> D["Keep B"]
 ```
 
 An AI with limited search time may stop before reaching the end of the game. It then needs an evaluation function, an estimate of the value of the current position. That estimate isn't the same as a known win or loss.
@@ -71,7 +70,7 @@ If you're designing an opponent with adjustable difficulty, separate search dept
 
 Try the same small board position with two different search limits. Record which moves change and whether those changes look believable to a player. See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
 
-For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of Alpha-Beta Pruning* (1975).
+For the search method, see Donald E. Knuth and Ronald W. Moore, [*An Analysis of Alpha-Beta Pruning*](https://doi.org/10.1016/0004-3702%2875%2990019-3) (1975). The first part describes the search method and proves its correctness under its assumptions.
 
 ### References
 

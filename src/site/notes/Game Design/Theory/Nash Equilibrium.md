@@ -248,13 +248,10 @@ For a finite pure-strategy payoff table, test each possible unilateral change by
 
 ```mermaid
 flowchart TD
-    A["Choose a strategy profile"] --> B["Hold others fixed"]
-    B --> C["Test one player's alternatives"]
-    C --> D{"Better payoff possible?"}
-    D -->|Yes| X["Not an equilibrium"]
-    D -->|No| E{"All players checked?"}
-    E -->|No| B
-    E -->|Yes| F["Nash equilibrium"]
+    A["Choose strategy profile"] --> B["Hold others fixed"]
+    B --> C["Check each player"]
+    C --> D{"Any better payoff?"}
+    D --> F["Yes: not Nash<br/>No: Nash equilibrium"]
 ```
 
 ## Try it yourself
@@ -289,6 +286,31 @@ Don't treat these frequencies as target usage rates. They rely on the payoffs be
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to change one payoff at a time and compare equilibria. For a related exercise, see [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|the Fortnite route model]].
 
+## Payoff changes can move the equilibrium without improving the game
+
+Consider this fictional two-player route game. The payoff units represent each player's own objective. Both choose at the same time, and each receives the stated payoff.
+
+| A / B | Short route | Long route |
+|---|---:|---:|
+| Short route | (1, 1) | (4, 3) |
+| Long route | (3, 4) | (2, 2) |
+
+If the other takes the short route, taking the long route earns 3 instead of 1. If the other takes the long route, taking the short route earns 4 instead of 2. There are two pure Nash equilibria, where players choose different routes.
+
+Suppose the designer adds a bonus of 3 to every player who takes the short route.
+
+> [!example]- Work out the new best responses
+> | A / B | Short route | Long route |
+> |---|---:|---:|
+> | Short route | (4, 4) | (7, 3) |
+> | Long route | (3, 7) | (2, 2) |
+>
+> Taking the short route now pays more regardless of the other player's choice. Both choosing it is the only equilibrium. If the goal was to spread players across the map, the bonus works against that design goal.
+
+A mathematical equilibrium describes resistance to unilateral changes under stated assumptions. It doesn't tell you whether the resulting activity is fun, fair, varied or technically feasible. Check what the designer needs players to do before deciding that one equilibrium is better than another.
+
+See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and [[Game Design/Theory/Repeated Games and Strategies\|repeated interactions]].
+
 ## References
 
 - Nash, John F., Jr. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
@@ -297,4 +319,3 @@ Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
 
 Use payoff models to examine social incentives, not to predict friendship. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
-

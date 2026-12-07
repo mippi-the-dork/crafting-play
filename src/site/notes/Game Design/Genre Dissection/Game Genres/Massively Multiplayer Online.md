@@ -48,6 +48,26 @@ If the bridge opens only for the final contributor, the shared objective has bec
 
 Use [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|the multiplayer practice exercise]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|the social design practice exercise]] to specify player relationships. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]].
 
+## Design for the number of players who arrive
+
+Imagine a persistent world event where players repair three pumps before floodwater reaches a settlement. You expect 12 participants but need it to work in a quiet shard as well as a crowded one.
+
+| Participants | Fixed requirement | Example outcome |
+|---:|---:|---|
+| 2 | 24 repairs | 12 each |
+| 6 | 24 repairs | 4 each |
+| 12 | 24 repairs | 2 each |
+| 24 | 24 repairs | 1 each |
+
+Assume each repair contributes equally and every participant helps. The table exposes an effort problem, not a prediction of event success. At two participants the task might be tedious. At 24 it may end before late arrivals understand what to do.
+
+A prototype could set a minimum workload and add secondary objectives as participation increases. Define whether the event scales with players present at the start, players currently contributing, or another deliberate measure. Test joining, leaving and rejoining near the completion boundary.
+
+> [!tip] Separate completion and contribution
+> Completing the event doesn't establish that everyone had an opportunity to participate. Record who arrived, which tasks were available and which contributions were accepted.
+
+See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives and resources]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|persistent communities]]. Determine technical feasibility with engineering before promising a scale target.
+
 # MMORPG
 
 MMORPGs combine persistent online relationships and communities with character progression and role-playing. They can have authored story content, open zones, instanced activities or a mix.
@@ -189,4 +209,3 @@ Design the match population, elimination and reset rules independently of servic
 **World of Warcraft: Plunderstorm (2024 original event)**: A battle royale mode within an MMO service. Match rules and persistent MMO character systems are distinct.
 
 Persistent worlds support relationships even when players are not online together. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Asynchronous Social Play\|Asynchronous Social Play]].
-

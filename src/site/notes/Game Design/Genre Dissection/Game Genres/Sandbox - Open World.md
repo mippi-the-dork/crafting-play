@@ -51,6 +51,28 @@ If every object is a special-case scripted prop, adding more terrain will not so
 
 See [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|the world design practice exercise]] and [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|exploration loops and discovery]]. Compare [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] for model fidelity.
 
+## Test a rule outside its authored encounter
+
+The valley prototype establishes that crates can be moved and stacked. Now add a ledge, a shallow stream and a broken lookout ladder. Do not create a separate scripted crate interaction for each obstacle.
+
+```mermaid
+flowchart TD
+    A[Define crate rule] --> B["Test three contexts:<br/>stream, ledge, access"]
+    B --> C[Record exceptions]
+```
+
+These outcomes are possible uses of the rule, not promises that any specific physics implementation supports them. Define mass, dimensions, placement constraints and persistence, then test the actual relationships.
+
+| Result | Design question |
+|---|---|
+| Works at all three sites | Does the world communicate these opportunities? |
+| Only works at the stream | Is the limitation a rule or an encounter-specific exception? |
+| Bypasses the entire level | Is that desirable expression or does it skip required progression? |
+
+Track cases where an interaction transfers to a new context. Work with engineering to identify which objects and states must persist when returning to the area.
+
+See [[Game Design/Procedural Content Design/Authored and Generated Content\|authored and generated content]] and [[Game Design/Frameworks & Models/DORK Model/Consistent World Logic - Nurturing Player Engagement#Document exceptions to a reusable rule\|world logic]].
+
 # Open World RPG
 
 Open world RPGs combine character growth, quests and systemic or authored exploration in a relatively open environment. The map may also contain restricted regions, instanced dungeons or gated progression.

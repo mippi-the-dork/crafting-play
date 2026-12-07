@@ -48,6 +48,37 @@ Replay the same chart with calibration or a corrected device configuration, with
 
 Use [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] for input acknowledgement and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] for the cues. Compare [[Game Design/Genre Dissection/Game Genres/Action\|Action]] when timing is only one part of a spatial decision.
 
+## Distinguish a timing bias from inconsistent timing
+
+For a short calibration test, record the signed timing error $e_i$ for each accepted or missed input that can be matched to a target. Positive values mean input was judged late.
+
+$$
+e_i=t_{input,i}-t_{target,i}
+$$
+
+The mean signed error estimates bias in this sample. The spread of the errors tells you how consistent the inputs are.
+
+| Attempt | A error (ms) | B error (ms) |
+|---|---:|---:|
+| 1 | 55 | -55 |
+| 2 | 60 | 50 |
+| 3 | 65 | -65 |
+| 4 | 60 | 70 |
+
+Both sets are fictional. A averages 60 ms late, while B averages zero. B nevertheless varies substantially from attempt to attempt.
+
+```mermaid
+xychart-beta
+    x-axis "Attempt" [1, 2, 3, 4]
+    y-axis "Signed error (ms)" -80 --> 80
+    line [55, 60, 65, 60]
+    line [-55, 50, -65, 70]
+```
+
+A is the nearly flat line. B is the alternating line. A stable offset may be useful to investigate for calibration, but doesn't prove device latency is the cause. B suggests that merely shifting the timing window may not solve the problem. Check the cue, input device, timing reference and repeatability with engineering.
+
+For an actual test, use more than four inputs and record misses as well as hits. Don't derive calibration only from the successful notes, since that hides errors outside the acceptance window.
+
 # Dance
 
 Dance games translate choreographed steps, poses or body movements into control. Some judge directional contact, while others estimate body motion from cameras or tracked controllers.

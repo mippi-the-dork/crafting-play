@@ -63,6 +63,26 @@ Cultural context matters too. Colors, gestures, symbols, clothing and spatial co
 
 For a review, ask the player to identify possible actions and dangerous states without coaching them. Watch how they behave when several signals compete. Compare what they thought a signal meant with its actual rule. A consistent mistake usually means the team has a communication problem, not just a player who wasn't paying attention.
 
+## Specify what survives a change in presentation
+
+An interactable maintenance hatch can be painted red in a workshop and covered in snow outdoors. If the material is the only cue, the environmental variation might hide what the player can do.
+
+| State | Primary cue | Reinforcement |
+|---|---|---|
+| Available | Recognizable handle and outline | Local interaction prompt |
+| In use | Moving handle and opening panel | Progress feedback |
+| Unavailable | Fixed handle or visible obstruction | Reason when approached |
+
+Agree on the state meanings before the assets are made. The visual styling can vary without inventing new meanings for the states.
+
+- [ ] Test the object from the intended interaction distance.
+- [ ] Test the cue under the darkest and brightest expected lighting.
+- [ ] Check occlusion by characters, effects and nearby props.
+- [ ] Confirm that a second cue communicates essential information independently of color.
+- [ ] Record any intentionally different behavior for the same object family.
+
+The designer owns the interaction and state requirements, not every artistic treatment. Review with art, UI and accessibility colleagues when the signal crosses more than one system. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|communicating attempts and outcomes]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|environmental communication]].
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013), for signifiers and feedback.

@@ -8,7 +8,7 @@
 
 Candy Crush Saga (King, 2012) gives the player a board, a limited number of moves and an objective. The player chooses a swap, the board resolves matching pieces and new pieces may appear. Level goals differ, and special candies and boosters can alter the board in different ways. For a contrast with strategic interaction under perfect information, see the [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory\|chess case study]]. Both involve planning on a board, but one doesn't require an adversary making choices.
 
-King's help articles *Controls: How to Switch and Match Candies*, *Which Game Modes Will I Find?* and *What Are Boosters?* describe the player-facing rules. The exact board-generation implementation, probabilities and commercial systems aren't established by those descriptions.
+King's help articles [*Controls: How to Switch and Match Candies*](https://candycrush.zendesk.com/hc/en-us/articles/360000750278-Controls-how-to-switch-and-match-candies), [*Which Game Modes Will I Find?*](https://candycrush.zendesk.com/hc/en-us/articles/360000754897-Which-game-modes-will-I-find) and [*What Are Boosters?*](https://candycrush.zendesk.com/hc/en-us/articles/360000750998-What-are-Boosters) describe the player-facing rules. The exact board-generation implementation, probabilities and commercial systems aren't established by those descriptions.
 
 ## Where game theory applies
 

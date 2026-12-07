@@ -8,7 +8,7 @@
 
 A player approaches a camp and notices a fire, several enemies, loose objects and nearby terrain. They can choose a direct fight, look for a different route or experiment with how objects interact. Shared world rules make several of those approaches plausible. Compare experimentation with shared rules in the [[Game Design/Theory/Case Studies/Minecraft - Game Theory\|Minecraft case study]], including contexts where other players introduce strategic interaction.
 
-Nintendo's official features overview describes player-directed exploration. Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa discuss convention-breaking design changes in their GDC 2017 presentation, *Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild*. That does not establish that the game's systems are formal game theory implementations.
+Nintendo's official features overview describes player-directed exploration. Takuhiro Dohta, Hidemaro Fujibayashi and Satoru Takizawa discuss convention-breaking design changes in their GDC 2017 presentation, [*Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild*](https://gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions). That does not establish that the game's systems are formal game theory implementations.
 
 ## Decision theory and systemic play
 
@@ -50,7 +50,17 @@ Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity 
 
 ## Put a value on scouting
 
-In the previous route model, let p be the chance the enemy is alerted. The direct route is worth 5 - 8p and the alternate route is worth 3 - p. They're equal at p = 2/7, or about 28.6%.
+In the previous route model, let $p$ be the estimated probability that the enemy is alerted. The expected utilities are:
+
+$$
+U_D=5(1-p)-3p=5-8p
+$$
+
+$$
+U_A=3(1-p)+2p=3-p
+$$
+
+The two are equal at $p=2/7$, or about 28.6%. Below that threshold, the direct route is preferred under these assumptions. Above it, the alternate is preferred.
 
 Suppose p is 25%. Without more information, the direct route has an expected payoff of 3, compared with 2.75 for the alternate route.
 

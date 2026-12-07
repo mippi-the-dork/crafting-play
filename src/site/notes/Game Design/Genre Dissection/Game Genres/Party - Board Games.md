@@ -51,6 +51,26 @@ One fast round may work because the group already knows the designer. Ask a seco
 
 Use [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|the social design practice exercise]] for group relationships and [[Game Design/Genre Dissection/Game Genres/Tabletop\|Tabletop]] for independent rules testing. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] offers a way to investigate connection and agency without assuming all groups want the same social experience.
 
+## Compare shared play time with waiting time
+
+Four players take turns in a fictional delivery game. Each active turn lasts 20 seconds and no one else is allowed to act. A complete circuit takes 80 seconds. A person waits 60 seconds between turns.
+
+$$
+f_{active}=\frac{20}{80}=25\%
+$$
+
+That is a measure of formal activity, not enjoyment. Players may enjoy watching a rival make a difficult decision or chatting between turns. They may also be waiting for a task that they can't influence.
+
+Compare a second version that lets players prepare their next route while another player acts. It can reduce idle waiting without making every decision simultaneous.
+
+| Observe | Ask |
+|---|---|
+| People prepare routes in advance | Was preparation useful or did later turns invalidate it? |
+| People talk through one another's moves | Is discussion enjoyable or does it take away ownership? |
+| Turns end sooner | Is play clearer or are players being rushed? |
+
+Keep the stop condition and number of rounds the same. Include people who need extra time for reading, decision-making or input. Use [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|social design fundamentals]] to examine participation rather than optimizing only round duration.
+
 # Board Game Adaptations
 
 Board game adaptations translate a physical ruleset into a digital interface. The design challenge is to preserve the decisions while changing how players inspect the state, take actions and understand consequences.

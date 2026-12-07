@@ -214,6 +214,26 @@ Budget the prototype around unknowns, not presentation fidelity. Once the combin
 
 See [[Game Design/Genre Dissection/The Hybridization Collision Matrix\|the collision matrix]], [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|the design production practice exercise]] and [[Game Design/Technical Game Design/Technical Design Practice Exercise\|the technical design practice exercise]].
 
+## Estimate the costly variation, not just the first example
+
+A fictional exploration project has 12 authored rooms. The team proposes three interchangeable tools that can each solve the main obstacle in every room.
+
+If each tool needs an individually authored solution in each room, the simplest coverage estimate is:
+
+$$
+N_{checks}=N_{rooms}N_{tools}=12\times3=36
+$$
+
+That is 36 room/tool pairings, not 36 separate levels or 36 engineer-days. Shared rules might let a single implementation support several pairings. Combinations of two tools, persistent changes and unusual ordering may add cases that this estimate does not include.
+
+| Approach | Production implication |
+|---|---|
+| Script each solution | Each room has its own authoring and maintenance burden |
+| Use shared interaction rules | More work on the underlying rules and validation |
+| Restrict tools by room | Lower coverage burden, but fewer opportunities for expression |
+
+Prototype one representative room with all three tools before estimating the remaining rooms. Record which pieces of the solution are reusable, which are custom and which need another discipline. Review the [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping process]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|shared rule change example]].
+
 ## Further reading
 
 - Tony Cannon and contributors, GGPO networking SDK documentation, for one implementation of rollback.

@@ -123,6 +123,32 @@ Record the input, the action requested, the actual state and the player's expect
 
 Refer to [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] for collecting useful evidence and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] for recording fixes and retests.
 
+## Resolve the action before the player presses the button
+
+Suppose a fictional third-person game shares one input between collecting an item and opening a door. The player stands within range of both. Moving the camera slightly changes the priority while they are pressing the button.
+
+```mermaid
+flowchart TD
+    A[Find valid targets] --> B[Select target]
+    B --> C[Show action]
+    C --> D[Input received]
+    D --> E[Recheck validity]
+    E --> F[Commit or explain]
+```
+
+The prompt and the committed action should agree. One possible contract is to retain the selected target during a hold, unless it becomes invalid. If the target is destroyed or the player moves out of range, cancel the attempt and explain the result rather than silently switching to a different action.
+
+| Test | Expected behavior for this contract |
+|---|---|
+| Press while the door is selected | Open the door if it remains valid |
+| Move during a hold | Keep the original target if valid |
+| Target disappears | Cancel and explain |
+| Release before completion | Cancel without committing |
+
+These are proposed rules for the prototype, not a universal interaction standard. A different game might require rapid retargeting. The important part is that the rule matches what the player sees.
+
+See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|input design]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]].
+
 ## Further reading
 
 - Norman, Don. [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Revised and expanded edition, 2013.

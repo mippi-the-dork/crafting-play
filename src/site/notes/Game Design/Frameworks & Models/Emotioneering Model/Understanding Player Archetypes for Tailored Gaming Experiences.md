@@ -94,7 +94,27 @@ Build [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Pe
 
 During a playtest, record the player's goals, experience with the genre, what opportunities they noticed, what they actually did and why they say they did it. Review the results by context and by the interests the game aims to support. Don't use the archetypes as a way to exclude inconvenient feedback.
 
+## Let the same player have different reasons to play
+
+Yee's analysis grouped ten motivational components into three broad categories. The original table distinguishes, for example, optimizing a build from advancing it, and cooperating on a task from forming a relationship.[^yee] Those distinctions can matter when you're deciding what content to build.
+
+In a fictional crafting game, three participants complete the same item recipe.
+
+| Participant's stated reason | Potential design support |
+|---|---|
+| Wants to find the cheapest recipe | Comparable input costs and readable alternatives |
+| Wants to give a useful item to a friend | Safe, clear gifting and a way to request items |
+| Wants the item to match a costume | Appearance preview and material options |
+
+All three count as completed crafts in telemetry. That event alone can't classify their motives. The same person might have all three reasons.
+
+Try two variations of one activity, such as a recipe with alternate input costs and a recipe with expressive customization. Keep the effort and progression reward comparable. Record what each participant chooses and ask what made the choice worthwhile. Only expand the feature if the activity supports an interest your design intends to serve.
+
+See [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|motivations and goals]] for interview prompts and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] for a different model of need satisfaction.
+
 ## Further reading
 
 - Bartle, Richard A. [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1996.
 - Yee, Nick. [*Motivations for Play in Online Games*](https://doi.org/10.1089/cpb.2006.9.772). CyberPsychology & Behavior, 2006.
+
+[^yee]: Nick Yee (2006), [*Motivations for Play in Online Games*](https://www.nickyee.com/pubs/Yee%20-%20Motivations%20%282006%29.pdf), CyberPsychology & Behavior 9(6), pp. 772-775, Table 1 and the accompanying component descriptions. The study concerns online multiplayer role-playing games.
