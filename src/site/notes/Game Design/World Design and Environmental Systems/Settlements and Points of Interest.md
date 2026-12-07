@@ -42,4 +42,48 @@ A POI can also be read from a distance before players commit to a journey. Give 
 
 Prototype service access without decoration. Ask a returning player to prepare for another trip, and see whether the routes support that task. See [[Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology\|Social Spaces and Encounter Topology]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC Routines and Schedules]].
 
+## Compare the same services in two layouts
+
+A settlement has a clinic, supply vendor, route board and exit toward the ruins. The player arrives at the dock and needs to recover, buy an item and decide whether to take the road out.
+
+The following layouts use hypothetical walking times, with bidirectional paths and no queues. They are small graphs to test circulation, not prescriptions about architecture.
+
+### Layout A: services along the main trip
+
+```mermaid
+flowchart TD
+    D[Dock] <-->|5 s| C[Clinic]
+    C <-->|5 s| V[Vendor]
+    V <-->|5 s| B[Route board]
+    B <-->|5 s| E[Exit]
+```
+
+A returning player can visit all three services on the way out in 20 seconds of walking. An injured player reaches the clinic quickly.
+
+### Layout B: services on separate branches
+
+```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":8,"padding":6}}}%%
+flowchart LR
+    D[Dock] <-->|5 s| S[Square]
+    S <-->|10 s| C[Clinic]
+    S <-->|10 s| V[Vendor]
+    S <-->|5 s| B[Board]
+    S <-->|5 s| E[Exit]
+```
+
+Board represents the route board. The same trip takes 60 seconds: 5 seconds to the square, two 20-second round trips, a 10-second trip to the board and back, then 5 seconds to the exit.
+
+The second layout may be worthwhile if the square supports social encounters or the clinic visit feels like a visit to a distinct part of town. But four repeated journeys in a preparation loop can make an otherwise appealing town tiring. Decide which visits should be frequent, which are occasional and which are optional.
+
+| Player trip | A | B |
+|---|---:|---:|
+| Full preparation | 20 s | 60 s |
+| Dock to clinic | 5 s | 15 s |
+| Dock to exit | 20 s | 10 s |
+
+Try both using primitive shapes. Add an optional conversation near the square and see whether the additional travel creates opportunities for players to choose another activity or simply interrupts their preparation. Keep travel times and outcomes separate from subjective ratings of atmosphere.
+
+Read [Circulation in The Level Design Book](https://book.leveldesignbook.com/process/layout/flow/circulation) for additional discussion of how movement through a layout supports different uses.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

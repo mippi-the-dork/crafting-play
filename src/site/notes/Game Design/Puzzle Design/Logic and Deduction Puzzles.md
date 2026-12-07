@@ -51,3 +51,34 @@ These counts assume exactly one item per container. Each revised clue now contri
 A clue can still be worth keeping when it is logically redundant. It might establish the intended reasoning path or confirm an important inference. But you should know what happens when you remove it, especially if a generator chooses clues independently.
 
 Write the correct arrangement, enumerate possible alternatives and inspect which clues eliminate them. If a puzzle is meant to be solvable without guessing, also trace what a player can deduce from the clues they have actually found. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]].
+
+## Exercise: count the valid arrangements
+
+Use the original three-container puzzle. Let B, K and M stand for battery, key and map. Each row is a distinct left-to-right arrangement. Before looking at the answer, mark which rows satisfy both of these clues:
+
+- The battery is not in the middle.
+- The map is to the right of the battery.
+
+There are $3! = 6$ arrangements when every item is distinct and each container holds exactly one.
+
+| Arrangement | Valid? |
+|---|---|
+| B K M | |
+| B M K | |
+| K B M | |
+| K M B | |
+| M B K | |
+| M K B | |
+
+> [!example]- Show the reasoning
+> Only B K M and B M K satisfy both clues. K B M fails the first clue. K M B fails the second. M B K fails both. M K B fails the second. The clue that the key isn't in the left container doesn't distinguish the remaining arrangements.
+>
+> Add the clue that the key isn't in the right container. B K M remains and B M K is eliminated. The puzzle now has exactly one valid arrangement.
+
+If the lock accepts either of the first two assignments before giving the extra clue, the puzzle may be perfectly valid as an open-ended task. If the lock accepts only B K M, the player needs enough evidence to reject B M K. Otherwise they're guessing which of two valid configurations the designer had in mind.
+
+### Check the number of solutions under partial information
+
+Distinguish the full clue set from the set a player can find before operating the lock. If the discriminating clue is inside the locked container, the puzzle is circular unless another valid route makes it available. Test a player who bypasses optional rooms and one who encounters the clues in reverse order.
+
+For a generated puzzle, enumerating all solutions is feasible for this tiny case. Larger puzzles may need a more efficient solver. Have the generator report zero solutions, one solution or multiple solutions according to the design contract. Uniqueness alone doesn't prove that the puzzle can be solved through an enjoyable reasoning process.

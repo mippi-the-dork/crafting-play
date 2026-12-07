@@ -54,3 +54,36 @@ A designer tuning awareness needs to see the sight range, cone, occlusion checks
 Preserve the agent ID, relevant tuning revision, inputs and selected actions in a reproducible trace. For random choices, capture the seed and relevant state where feasible. Avoid relying on a seed alone if execution order or other inputs affect results.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|Gameplay Debug Visualization]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-Facing Tool UX]] for readable tools and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|Data-Driven Gameplay Definitions]] for keeping shared tuning distinct from runtime instance state.
+
+## Separate decision failure from action failure
+
+An enemy on a balcony fails to move into cover. The debug record shows that two points were evaluated.
+
+| Decision layer | Recorded result |
+|---|---|
+| Perception | Player visible |
+| Eligibility | Point A occupied, B available |
+| Scoring | B scores 0.82 |
+| Commitment | Reserve B succeeds |
+| Action | Route to B becomes invalid |
+| Recovery | Release B and reevaluate |
+
+The selection was valid when it happened. Increasing the cover score won't repair an invalid route. The first incorrect behavior would be keeping the reservation or trying the same blocked route without an appropriate recovery policy.
+
+When reporting this to engineering or a technical designer, include the agent's role, the scene, the relevant inputs, the candidate list and rejection reasons, the reservation outcome and the action result. If the failure occurs after an environmental change, record the change relative to the decision. An isolated screenshot of a target point won't contain that information.
+
+```
+AI issue record
+- Scenario and starting state:
+- Expected player-facing behavior:
+- Agent role:
+- Relevant perception and memory:
+- Candidate validity and scores:
+- Selected action and reservation:
+- Action result:
+- Expected recovery:
+- First unexpected result:
+- Reproduction and owner:
+```
+
+A designer can use this record to identify whether to tune the intended behavior, adjust the layout or ask engineering to investigate shared state and navigation. Don't require every designer to debug the underlying implementation before reporting a reproducible defect.

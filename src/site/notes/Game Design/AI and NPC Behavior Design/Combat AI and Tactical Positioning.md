@@ -52,3 +52,30 @@ The best cover for an enemy isn't necessarily the best encounter for the player.
 Author restrictions around useful lanes, attack permissions and readable commitments. Let an enemy choose a less protected position when its role requires it to apply pressure. Test the resulting encounter rather than only the selected point.
 
 See [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|Utility-Based AI]] for scoring and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for pressure across several enemies.
+
+## Include the cost of changing position
+
+Return to the weighted scoring example. The enemy occupies B, which scores 0.71. C scores 0.72. Both are valid. A new position is only selected if its score improvement exceeds a switching margin of 0.05 plus a normalized travel-risk penalty.
+
+$$
+S_{new} - S_{current} > m + r
+$$
+
+Here $m$ is the switching margin and $r$ is the additional travel-risk penalty. These fictional terms use the same normalized score units. A position becoming invalid overrides the switching margin, because maintaining it may no longer be an option.
+
+| Case | Improvement | Required margin |
+|---|---:|---:|
+| C, no travel risk | 0.01 | 0.05 |
+| New point, low risk | 0.14 | 0.08 |
+| New point, high risk | 0.14 | 0.17 |
+
+The first case stays at B. The second moves if that candidate is otherwise valid and the agent has permission to change position. The third stays. At the exact boundary, this policy stays because the comparison is strict.
+
+> [!example]- Worked decision
+> A new point scores 0.85 and its travel-risk penalty is 0.03. Against B, its improvement is 0.14, greater than the required 0.08. Now increase travel risk to 0.12 without changing the point's score. The required margin becomes 0.17, so the agent should stay. If B becomes unavailable, the system must choose a valid recovery action rather than apply a margin against an invalid current point.
+
+Test movement commitment separately from position choice. A candidate can become invalid while the agent travels toward it. Define what happens if another enemy occupies it, the route closes or the player leaves its useful firing angle. The agent may reevaluate, finish moving or recover according to its action contract.
+
+Epic's [Environment Query System Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/environment-query-system-overview-in-unreal-engine) describes filtering and scoring candidates. The switching policy here is a design layer you can apply to such a query, not an engine default.
+
+See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] for decision records and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] for resolving competing reservations.

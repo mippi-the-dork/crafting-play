@@ -48,4 +48,43 @@ If the gate sends a state-change message every frame while open, downstream syst
 
 Test two sources changing together, a repeated notification and a save during the transition. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]].
 
+## Resolve competing sources and cyclic effects
+
+Three rooms contain connected electrical conductors. The game uses a binary energized state. Two generators may supply the network, and a switch can disconnect one of the conductors. Energized objects are hazardous under this game's authored rules.
+
+```mermaid
+flowchart TD
+    G1[Source A] --> C1[Conductor 1]
+    G2[Source B] --> C2[Conductor 2]
+    C1 --- C2
+    C2 --- C3[Conductor 3]
+    C3 --- C1
+```
+
+The triangle represents a cycle. If every conductor tells its neighbors to turn on whenever it receives an on message, the event may continue indefinitely. More importantly, turning off Source A doesn't necessarily make the network safe while Source B is still supplying it.
+
+One simple design contract is to calculate the energized set from active sources and connected conductors after changes to the network. Visit each reachable conductor once per calculation. Compare the result with the previous energized set and only emit a state-change notification for conductors whose state actually changes. The algorithm is an implementation choice to discuss with engineering, not a demand for a particular system.
+
+| Source A | Source B | Connected network |
+|---|---|---|
+| Off | Off | De-energized |
+| On | Off | Energized |
+| Off | On | Energized |
+| On | On | Energized |
+
+Now disconnect conductor 3 from both of its neighbors. With no direct source, it becomes de-energized even while conductors 1 and 2 remain energized. Restore either connection and its state changes again. When the last source stops, the entire connected network should become de-energized.
+
+### Author a regression fixture
+
+- [ ] Two generators activated during the same update.
+- [ ] One source removed while another remains.
+- [ ] Last source removed while the network contains a cycle.
+- [ ] Conductor separated and reconnected.
+- [ ] A hazard effect already running when its source disappears.
+- [ ] Save and load with one source supplying an isolated portion.
+
+Define whether navigation and collision respond immediately or at an agreed commit boundary. A visual spark might continue briefly after power is disconnected, but it must not imply that an electrically safe path is still hazardous if the player must make a timing decision.
+
+Do not interpret this fictional network as a real electrical simulation. It specifies only the relationships needed for this game's interaction rules.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

@@ -66,6 +66,23 @@ Neither branch alone supplies both prerequisites in this example. Place the miss
 
 For example, a mandatory door needs knowledge of a shared power limit and a way to read an inactive machine. A branch that only teaches the second idea isn't enough on its own. Provide the first idea on the required route or make the final room itself teach it. Test arrival from each branch with first-time players. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]].
 
+## Verify knowledge after a branch rejoins
+
+Imagine an introductory area where the player chooses either a raised walkway or the service tunnels. The walkway teaches that powered gates close when power is removed. The tunnels teach that a battery can be moved between sockets. A final puzzle requires both ideas.
+
+Instead of requiring every player to visit both branches, include a short optional practice interaction near the final room. The missing idea needs to be discoverable from either route. Give experienced players a reason to bypass the practice if they already understand the relationship.
+
+| Arrival | Prior lesson | Still needed |
+|---|---|---|
+| Walkway only | Power-dependent gates | Move a battery |
+| Tunnels only | Move a battery | Power-dependent gates |
+| Both branches | Both ideas | Combine them |
+| Skip or checkpoint | Unknown | Both ideas available locally |
+
+The final room could begin with an accessible spare socket beside a gate and a safe place to try moving the battery. This teaches the missing relationship without solving the combined puzzle. The test is whether a player arriving from either branch can predict the gate's response before attempting the required combination.
+
+If the player presses the switch repeatedly because the gate's feedback is unclear, repeating the tutorial may not solve the problem. Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] to diagnose the evidence at the decision point.
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).

@@ -50,3 +50,46 @@ Write an intent statement in terms of player behavior. For example, the protecto
 Test the protector alone and alongside a pursuer. A protector may cover the only escape route while the pursuer closes in, creating a trap rather than a useful tactical decision. Adjust positioning rules or encounter layout before simply reducing their damage.
 
 Use [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|Combat AI and Tactical Positioning]] to specify position choice and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] to define how roles share opportunities.
+
+## Author a readable handoff between two roles
+
+A fictional storage yard contains a patrolling scout and a stationary protector. The player can hide, create a noise or use an alternate route. The scout's job is to investigate and communicate a threat. The protector's job is to temporarily deny a useful approach, not chase the player across the whole level.
+
+| Contract | Scout | Protector |
+|---|---|---|
+| Entry | Hears disturbance | Receives alert |
+| Action | Investigate | Guard approach |
+| Limit | Search locally | Stay in assigned zone |
+| Exit | Report or time out | Release after alert expires |
+| Counterplay | Distract or evade | Bypass or disrupt |
+
+The scout sends a location report, not perfect knowledge of the player's current position. When the player moves elsewhere, the protector still has to decide what to do with the report. Otherwise the handoff defeats the point of hiding.
+
+```mermaid
+flowchart TD
+    A[Scout hears noise] --> B[Investigates]
+    B -->|Report| C[Protector guards]
+    C --> D[Alert expires]
+    D --> E[Return to post]
+```
+
+Record what happens when the scout's investigation finishes without finding anything, when the scout is removed before reporting, and when a new report arrives while the protector is already guarding. Each case should have a specified response. Don't make the scout responsible for restarting the protector after every search unless that behavior is part of the contract.
+
+## Copy-ready role contract
+
+```
+Agent role:
+Player decision it supports:
+Information available:
+Allowed actions:
+Prohibited actions:
+Entry and exit conditions:
+Handoff recipient and payload:
+Readable acknowledgment:
+Timeout and failure response:
+Counterplay:
+Single-agent test:
+Group test:
+```
+
+Try the same yard with two scouts instead. If the main difference is that the player receives twice as many similar disturbances, the mixed-role encounter may be more valuable. Test whether players can use the scout's limitations and recognize why the protector changed its position, not merely whether they can defeat both agents.

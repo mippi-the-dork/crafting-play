@@ -61,6 +61,33 @@ A bypass isn't automatically a bug. If the design supports creative solutions, a
 
 Use the map in [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]]. Remove the connection between the service hall and relay. Which routes remain? Which optional decision disappears? Then add a one-way shortcut and test whether it can strand a player. Write down the changes to objective reachability before building the geometry.
 
+## Test an optional resource against required progression
+
+The player arrives at a junction carrying one fuse. A required elevator needs a fuse, and an optional supply locker also accepts a fuse. Both consume it when activated. The level has no other fuse at the moment.
+
+```mermaid
+flowchart TD
+    J[Junction with fuse] --> E[Elevator]
+    J --> S[Supply locker]
+    E --> X[Exit]
+    S --> N[No fuse left]
+```
+
+The locker doesn't block a physical path. It changes whether the remaining objective can be completed. If the player spends the fuse without understanding that the elevator needs it, returning to the junction won't restore progression.
+
+| Design option | Consequence |
+|---|---|
+| Elevator uses a separate key | Optional spending cannot block the exit |
+| Another fuse is reachable | Resource choice creates a detour |
+| Locker uses no fuse | Optional reward no longer competes with exit |
+| Fuse can be recovered | Player can reverse the decision at a cost |
+
+There isn't a universally correct option. If resource commitment is central to the level, the second or fourth option may support it. If the locker is only intended to reward optional exploration, separating the resources might be cleaner.
+
+Test every reachable combination of fuse availability and gate state, including consuming the resource before discovering the elevator. Then run the same sequence after a save and reload. Avoid forcing the only solution to depend on a player remembering to save in a particular slot.
+
+See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and Resource Management]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] for the wider effect of optional resource commitments.
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

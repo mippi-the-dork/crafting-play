@@ -42,4 +42,33 @@ Consider a skilled player jumping over the gate. If this route is intentionally 
 
 Create a test case for each entrance before and after activation. Observe whether the player understands why the route is closed and what can change it. A locked door with no feedback isn't automatically a useful goal. See [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
 
+## Separate forward access from return access
+
+Consider a fictional maintenance complex. The player needs to turn on a relay in the yard to open a powered bridge. The bridge leads to a control room. From inside the control room the player can turn off the relay. The initial design has no other route back across the bridge.
+
+```mermaid
+flowchart TD
+    Y[Relay yard] -->|Power on| B[Bridge]
+    B --> C[Control room]
+    C -->|Power off| X[Bridge closes]
+```
+
+The first part of the journey is reachable. The last transition can strand the player. If the control room contains the exit objective, that may be acceptable after completion, but if the player needs to return to the yard or retrieve equipment it is a progression failure.
+
+Define an explicit return rule before building the level. One option is a mechanical exit latch that opens a separate maintenance hatch from the control room regardless of power. Another is to disallow turning off the relay if doing so would strand the player, with a readable reason. These options produce different kinds of play. A return latch allows the player to experiment with power. A lockout prevents a particular action.
+
+| Starting state | Test action | Expected outcome with hatch |
+|---|---|---|
+| Yard, power off | Approach bridge | Bridge unavailable |
+| Yard, power on | Cross bridge | Control room reachable |
+| Room, power off | Use return hatch | Yard reachable |
+| Saved in room, power off | Reload | Hatch remains usable |
+
+For a small graph, you can enumerate states by pairing the player's location with the relevant world flags, rather than checking the map once. If power is binary and there are three rooms, there are at most six such combinations before adding more variables. Some may not be reachable at all. The goal is to find reachable states from which a required objective or recovery path is no longer possible.
+
+> [!warning] Test the checkpoint, not just the doorway
+> If loading restores a player's location but not the corresponding gate state, a route that works during normal play can fail after a reload. Test the stored combination of location, state, required item and recovery access.
+
+A project can deliberately allow sequence breaks. Write the supported bypass in the objective dependency rules, and verify later events and access from the skipped state. See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]].
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

@@ -51,3 +51,32 @@ A command to hold position might be accepted but later become impossible because
 Give story or hint behaviors an explicit priority relative to player control. A companion shouldn't answer a puzzle before the player has an opportunity to reason through it. An optional hint request or a declared inactivity condition can give the designer control over when guidance becomes available.
 
 Watch whether players spend their time playing or managing the companion. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding and First-Time Player Experience]] to assess the impact on control and learning.
+
+## Test a command through interruption and recovery
+
+The player tells a companion to hold down a pressure plate while they investigate the next room. The command should be acknowledged, attempted, maintained until canceled or interrupted, and reported as unable to continue when necessary.
+
+```mermaid
+flowchart TD
+    A[Command received] --> B{Can attempt?}
+    B -->|No| C[Refuse with reason]
+    B -->|Yes| D[Move to plate]
+    D --> E{Reached?}
+    E -->|Yes| F[Hold position]
+    E -->|No| G[Report failure]
+    F -->|Hazard or cancel| H[Release and report]
+```
+
+Acknowledging the command isn't the same as occupying the plate. If a locked door blocks the route, the companion should report that it couldn't reach the plate. If the plate becomes dangerous and self-preservation overrides the order, the player needs information that the plate is no longer held. The gate's behavior should follow actual plate occupancy rather than the command's requested state.
+
+| Fixture | Expected result |
+|---|---|
+| Plate reachable | Move and maintain pressure |
+| Route blocked | Report inability |
+| Hazard begins | Release under agreed policy |
+| Player cancels | Stop and release |
+| Save during hold | Restore or explain changed state |
+
+A different character might deliberately refuse to enter danger, even if the path is valid. Establish that behavior before the player is required to rely on the companion.
+
+Test whether the player can recover from each failure without issuing the same command repeatedly. A command UI can look polished while the gameplay still leaves the player without information or recourse.

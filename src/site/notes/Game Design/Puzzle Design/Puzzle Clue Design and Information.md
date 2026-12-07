@@ -47,7 +47,36 @@ The table is not a walkthrough. It describes which facts need to be discoverable
 
 Test the evidence at the point where it matters. If players think the seal disappears when they change modes, inspect the state feedback before simplifying the route. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design Practice Exercise]] and [[Game Design/Puzzle Design/Puzzle Hint Systems\|Puzzle Hint Systems]].
 
+## Exercise: diagnose the wrong inference
+
+In a fictional two-seal room, each gate carries an embossed symbol. A mode switch changes the active symbol and the matching gates open. The player has collected one seal. The exit requires both seals, regardless of the current mode.
+
+Present the following evidence without telling the player the route.
+
+| Observation | What the player sees |
+|---|---|
+| Exit | Two seal sockets, one filled |
+| Mode switch | Triangle is selected |
+| Triangle gate | Open and marked with a triangle |
+| Square gate | Closed and marked with a square |
+| Seal display | One filled slot |
+
+Ask which gate will open after switching to square, what will happen to the collected seal and what they believe the exit requires. Then allow them to act and compare the actual result with their prediction.
+
+> [!example]- Worked assessment
+> The square gate opens and the triangle gate closes. The already-collected seal remains collected. The exit still needs the second seal.
+>
+> A player could reasonably believe changing the mode resets both seals if the seal display flashes or vanishes during the change. Test whether the filled indicator remains readable after switching. If a player expects the square gate to open but heads to the wrong doorway, investigate its location and symbol visibility instead of adding a new rule explanation.
+
+The goal is to locate missing or ambiguous evidence. If you explain the route to the player before they make a prediction, you won't know whether the existing clues supported it.
+
+### Match the meaning across sensory channels
+
+A color change can help distinguish modes, but a required distinction should not depend on color alone. Give the switch, gates and status display compatible shapes or labels. If a sound confirms a mode change, keep a persistent visible state that communicates the selected mode after the sound ends. The alternatives need to convey equivalent gameplay information, not merely indicate that something happened.
+
+Try the puzzle with color distinctions removed or reduced, sound off, and the ordinary supported camera and display settings. These are useful inspection cases, not substitutes for testing with people who have relevant access needs. See [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]].
+
 ## Further reading
 
-- Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).
-- Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).
+- Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).

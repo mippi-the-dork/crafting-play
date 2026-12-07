@@ -45,4 +45,38 @@ The reference must answer a question. A lighthouse behind the player can still h
 
 Run an uncoached return trip after players reach the ridge. Record the points where they stop, rotate the camera or open the map. Keep navigation aids available according to the game's accessibility options. See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]].
 
+## Test orientation when the main landmark disappears
+
+Build a short route in a greybox. The player starts at the dock and needs to reach the ridge. A beacon is visible above the ridge from the dock, but a building hides it along the mill approach. A chimney remains visible from the mill and a distinctive stair leads toward the ridge.
+
+```mermaid
+flowchart TD
+    Dock[Dock] --> J[Square]
+    J --> M[Mill approach]
+    J --> R[Ridge stairs]
+    M --> R
+    R --> B[Beacon]
+```
+
+This diagram shows connections, not sightlines. Walk each approach using the actual player camera. At the square, the beacon should help establish the general direction. At the mill, the chimney identifies the current location, but the stair still needs to be distinguishable as a route. A distant landmark and a usable local turn are different pieces of information.
+
+### Compare two navigation conditions
+
+Use the same layout, destination and initial instructions. In one version, retain an objective marker. In another, present the environmental references without that extra directional marker, where participants can comfortably use that condition. Keep other accessibility aids available. Test first-time approaches with comparable groups rather than asking the same player to forget a route they have learned.
+
+Record at each junction:
+
+- [ ] Does the player identify the destination or a useful reference?
+- [ ] Do they choose a route that can reach the destination?
+- [ ] Can they recognize where they are once the main landmark disappears?
+- [ ] Can they return to the dock from the ridge?
+- [ ] Does night, rain or a different camera setting remove the information they relied on?
+
+Don't equate a slower return trip with a failure. A player may choose to investigate something on the way. Ask them where they intended to go before classifying a wrong turn.
+
+> [!tip] Distinguish orientation from route selection
+> The player can know that the beacon is north and still not know how to get around the mill. If they consistently face the correct direction but select an impassable approach, add information about the usable connection rather than another distant landmark.
+
+For practical examples of navigation aids, see [Wayfinding in The Level Design Book](https://book.leveldesignbook.com/process/blockout/wayfinding).
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].

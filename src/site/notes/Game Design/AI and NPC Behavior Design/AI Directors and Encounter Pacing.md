@@ -24,7 +24,7 @@ Set constraints on spawn positions, timing and repeated actions. Protect quiet o
 
 For example, a director may allow no new combat encounters during a scripted recovery room, cap the number of active threats and choose from authored spawn opportunities once the group leaves. The individual agents still decide how to behave.
 
-Michael Booth's *From Counter-Strike to Left 4 Dead: Creating Replayable Cooperative Experiences* (GDC, 2009) is further reading on replayable cooperative design. Use [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]], [[Game Design/Procedural Content Design/Procedural Encounter Design\|procedural encounters]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to evaluate the actual experience.
+Michael Booth's [*Replayable Cooperative Game Design: Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/GDC2009_ReplayableCooperativeGameDesign_Left4Dead.pdf) (GDC, 2009) is further reading on replayable cooperative design. Use [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]], [[Game Design/Procedural Content Design/Procedural Encounter Design\|procedural encounters]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to evaluate the actual experience.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
@@ -36,18 +36,57 @@ Imagine a director with a pressure estimate from 0 to 100. It can introduce an e
 
 ```mermaid
 flowchart TD
-    A["Evaluate pressure<br/>and context"] --> B{"Recovery required?"}
-    B -->|Yes| C["No new encounters"]
-    C --> D["Wait for<br/>recovery conditions"]
-    D --> A
-    B -->|No| E{"Pressure below 60<br/>and legal?"}
-    E -->|Yes| F["Select encounter"]
-    E -->|No| A
-    F --> A
+    A[Update recovery] --> B{In recovery?}
+    B -->|Yes| W[Wait]
+    B -->|No| C{Below 60?}
+    C -->|No| W
+    C -->|Yes| D{Legal spawn?}
+    D -->|No| W
+    D -->|Yes| E[Select encounter]
 ```
 
-The state of recovery persists until its exit conditions hold. Otherwise one small change in pressure could cause repeated alternation between escalation and recovery. Existing enemies don't disappear when new encounters are suspended unless that is an explicit rule.
+Repeat this evaluation on each update. The state of recovery persists until its exit conditions hold. Otherwise one small change in pressure could cause repeated alternation between escalation and recovery. Existing enemies don't disappear when new encounters are suspended unless that is an explicit rule.
 
 These fictional thresholds are only a tuning example. Michael Booth's *The AI Systems of Left 4 Dead* (AIIDE 2009) describes an approach to adaptive encounter pacing based on estimated intensity. The estimate is a useful control signal, not direct access to what players feel.
 
 Protect authored events, safe spaces, spawn visibility and resource budgets. Test a player who moves quickly between areas, one who deliberately waits and one who stays in low health for an extended period. Use [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]] and [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural Encounter Design]] to define the opportunities a director can choose.
+
+## Compare recovery with the same encounter budget
+
+Create two recorded pressure traces for a fictional director using the preceding thresholds. The director can evaluate at five-second intervals. It enters Recovery at pressure 80 or higher and needs pressure to remain at or below 40 for 10 seconds to leave it. If pressure rises above 40, the recovery interval resets. Both players have the same maximum of two new encounter opportunities. For this example, a new encounter requires a legal spawn point and pressure below 60 while outside Recovery.
+
+The pressure values are illustrative inputs, not measured human emotion. Start both traces in Recovery after reaching pressure 85.
+
+| Elapsed | Player A | Player B |
+|---:|---:|---:|
+| 0 s | 85 | 85 |
+| 5 s | 55 | 45 |
+| 10 s | 35 | 35 |
+| 15 s | 30 | 48 |
+| 20 s | 25 | 35 |
+| 25 s | 35 | 30 |
+| 30 s | 50 | 25 |
+
+```mermaid
+xychart-beta
+    title "Recovery pressure"
+    x-axis "Seconds" [0, 5, 10, 15, 20, 25, 30]
+    y-axis "Pressure" 0 --> 100
+    line [85, 55, 35, 30, 25, 35, 50]
+    line [85, 45, 35, 48, 35, 30, 25]
+```
+
+The two traces start together. Trace A (blue) descends to 25 at 20 seconds, then rises. Trace B (gray) has a rebound at 15 seconds and reaches 25 at 30 seconds. The table provides the exact values in case the lines are difficult to distinguish. Assuming the threshold remains satisfied between samples, A completes Recovery at 20 seconds. B resets its interval at 15 seconds and completes Recovery at 30 seconds.
+
+Recovery ending only makes selection available again. It doesn't force the director to introduce a new enemy. In this example, a selection can occur on the same evaluation as Recovery ends if all other requirements are met.
+
+| Guardrail | Test |
+|---|---|
+| Two-encounter budget | Never admit a third encounter |
+| Legal spawn | Reject a visible spawn or blocked entry |
+| Authored quiet area | No new encounters while inside |
+| Existing agents | Continue their current behavior |
+
+When comparing real runs, also record damage, available resources, player position, time spent on objectives and what players say about the recovery opportunity. A director that always postpones encounters for players with low health may encourage deliberate damage or prolonged waiting. Define a policy for that situation before tuning thresholds.
+
+See Michael Booth's [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) for the original presentation published by Valve. The thresholds and traces above are an original teaching example, not the game's implementation.

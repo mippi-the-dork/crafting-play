@@ -51,4 +51,45 @@ If the player must take a detour to reach the repair point, add that cost. If th
 
 Playtest both the discovery and later use. Watch for players who unlock the bridge but forget it exists. The shortcut may need a clear view of its familiar exit. See [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|World Pacing and Travel]].
 
+## Calculate when a shortcut actually pays off
+
+Extend the earlier example. Suppose the original route takes 45 seconds per crossing and the new bridge takes 15 seconds. Reaching and repairing the bridge adds 75 seconds to the first expedition, separate from the crossing itself. Ignore variation in movement speed and danger for this calculation.
+
+Let $n$ be the number of subsequent crossings, $t_o$ the original crossing time, $t_s$ the shortcut time and $c$ the acquisition cost.
+
+$$
+T_o = nt_o
+$$
+
+$$
+T_s = c + nt_s
+$$
+
+The shortcut saves time when $n(t_o-t_s)>c$. With a 30-second saving per crossing and a 75-second acquisition cost, the first net saving occurs after three crossings.
+
+| Crossings | Original total | Shortcut total |
+|---:|---:|---:|
+| 1 | 45 s | 90 s |
+| 2 | 90 s | 105 s |
+| 3 | 135 s | 120 s |
+| 4 | 180 s | 135 s |
+
+This doesn't tell you whether the shortcut is fun. A one-time discovery may be valuable because it gives the player a better understanding of the geography. Equally, a series of mandatory return trips might make the shortcut effectively compulsory. Check the expected use count in actual objectives rather than selecting a repair time that looks balanced in isolation.
+
+### Check the direction of a connection
+
+```mermaid
+flowchart TD
+    H[Hub] <-->|Original| Y[Yard]
+    Y -->|Drop| T[Tunnel]
+    T -->|Repair hatch| H
+```
+
+A new shortcut from the yard to the tunnel is a one-way drop. The tunnel only returns to the hub after its hatch has been repaired. If the repair consumes an item the player doesn't have, they can't return. An attractive connection has become a trap.
+
+Before admitting the player through the drop, guarantee a usable exit, make the hatch operable from the tunnel without additional resources, or communicate the commitment and provide a recovery path. Test entering with an empty inventory and loading a checkpoint inside the tunnel.
+
+> [!tip] Evaluate actual travel costs
+> A route is not automatically better because its geometric length is shorter. Count waits, loading, repeated interactions, stamina recovery and navigation errors as appropriate to the game. Keep these separate from risk or resource expenditure until you have a reason to combine them.
+
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
