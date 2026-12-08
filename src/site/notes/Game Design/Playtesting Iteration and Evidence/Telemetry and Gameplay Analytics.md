@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/telemetry-and-gameplay-analytics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on designing useful gameplay event records and interpreting them in context.
+> **Status: Established.** Practical notes on designing useful gameplay event records and interpreting them in context.
 
 Telemetry is data recorded by the game about what happens during play. Analytics is the process of examining that data to answer a question. A dashboard showing ten million events doesn't tell you anything useful unless you know what those events mean, when they're recorded and which players they represent. [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|Economic accounting]] helps determine which resource creation, removal and transfer events need to be recorded separately. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] develops how event definitions help diagnose an accepted attack, a rejected request and a valid hit. For group interactions, [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] covers observations across participants rather than just individual action counts. For generated content, [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|procedural playtesting]] examines which candidate inputs, failures and output measures help explain a result.
 
@@ -48,6 +48,14 @@ The absence of a completion event is not proof that a player deliberately abando
 
 Coordinate implementation with engineering and analytics. Design should establish which questions the events need to answer, not invent a storage system without the people who maintain it.
 
+### Test duplicate delivery and missing outcomes
+
+For a fictional test, sessions P01 and P02 start, both reach the junction, and P01 activates the relay and finishes. The completion event for P01 is delivered twice with the same event identifier. P02 has no recorded end event.
+
+Deduplicating the event gives one observed completion from two eligible starts, not two completions. P02 remains unresolved unless there is other evidence about its outcome. If the player starts a new session after a crash, assign a new session identity rather than treating all events from the same account as one run.
+
+Agree on deduplication scope, how to identify late events and when the observation window closes with the analytics and engineering owners. Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] before interpreting a change in the funnel.
+
 ## Don't collect everything by default
 
 Collect only data needed for a specified purpose. Avoid unnecessary personal information, raw chat, device identifiers or precise location. Follow the team's consent, privacy, security and retention practices. Aggregate results where possible. Don't assume an internal identifier is anonymous.
@@ -60,7 +68,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exerci
 
 ## Further reading
 
-- Anders Drachen and Shawn Connor, *Game Analytics for Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Anders Drachen and Shawn Connor, [*Game Analytics for Games User Research*](https://academic.oup.com/book/26677/chapter-abstract/195460224) (2018), in *Games User Research*.
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 In a released game, version and observation-window differences can distort a measure. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].

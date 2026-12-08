@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practice-exercise/","dg-note-properties":{},"title":"Playtesting Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
+> **Status: Established.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
 
 This exercise takes the paper version of [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] and gives you a concrete research question. You don't need an engine, a research lab or a large audience to practice the process. You do need a consistent procedure and an honest account of what the evidence can tell you.
 
@@ -43,7 +43,7 @@ Recruit consenting first-time players. You can run a few exploratory sessions if
 3. At the first arrival at the junction, give version B its comparison card. Give no extra instruction to version A.
 4. Ask both groups the same neutral questions before the first route choice. "What options do you see? What do you expect each to cost? What needs to happen before you can exit?" Record answers without correcting them.
 5. Let the player continue. Record choices, resource state and invalid actions. If they ask for help, offer a standard prompt such as "You can consult the rules provided." Note any help and whether it changes their behavior.
-6. End when the player wins, has no legal action left, chooses to stop or reaches a predefined session limit. Agree on that limit before testing. Mark incomplete observations separately.
+6. End when the player wins, can no longer reach a legal winning state, chooses to stop or reaches a predefined session limit. Agree on that limit before testing. Mark incomplete observations separately.
 7. Ask why they chose their route, what surprised them and what they would do differently.
 
 The questions at the junction may prompt participants to look for costs more carefully than they normally would. They are part of this procedure, so the comparison is about comprehension under that procedure. A follow-up could use silent observation to investigate unprompted behavior.
@@ -52,7 +52,7 @@ The questions at the junction may prompt participants to look for costs more car
 
 For this exercise, comprehension means correctly identifying the two route costs from the junction to the relay (both time and energy) and the activation requirement. Record partial answers too, even though the illustrative dataset uses a simple yes/no score.
 
-An independent win means the participant reaches the exit with an active relay and no moderator help beyond the standardized instructions and assessment questions. An assisted win occurs after extra moderator help. A failed session ends without a win. Incomplete sessions due to interruption or missing records need separate labels.
+An independent win means the participant reaches the exit with an active relay and no moderator help beyond the standardized instructions and assessment questions. An assisted win occurs after extra moderator help. A loss is a session in which winning becomes impossible under the rules. Voluntary stops and reaching the session limit without a win are separate outcomes. A technical interruption or missing record is incomplete. Count all eligible starts when reporting wins by the defined limit, and report missing outcomes separately rather than treating them as known losses.
 
 | Field | Record |
 |---|---|
@@ -62,29 +62,36 @@ An independent win means the participant reaches the exit with an active relay a
 | First route | Yard, hall or other action |
 | Event sequence | Action, location, time, energy, objective state |
 | Intervention | What was said and at which action |
-| Outcome | Independent win, assisted win, loss or incomplete |
+| Outcome | Independent win, assisted win, loss, voluntary stop, limit reached or incomplete |
 | Interview notes | Participant's own description and possible explanations |
 
 Use [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|telemetry]] to translate the event sequence into a log if building a digital version.
 
 ## Analyze the invented example
 
-These twelve rows are synthetic. No person was recruited and no playtest actually occurred.
+These twelve rows are synthetic. No person was recruited and no playtest actually occurred. Correct is the defined comprehension score. Invalid counts rejected requests.
 
-| ID | Version | Correct understanding | First approach | Outcome | Invalid requests |
-|---|---|---|---|---|---:|
-| P01 | A | Yes | Yard | Independent win | 0 |
-| P02 | A | No | Hall | Independent win | 1 |
-| P03 | A | No | Hall | Assisted win | 2 |
-| P04 | A | No | Yard | Loss | 2 |
-| P05 | A | Yes | Hall | Independent win | 0 |
-| P06 | A | No | Yard | Loss | 1 |
-| P07 | B | Yes | Hall | Independent win | 0 |
-| P08 | B | Yes | Yard | Independent win | 0 |
-| P09 | B | Yes | Hall | Independent win | 1 |
-| P10 | B | No | Yard | Loss | 1 |
-| P11 | B | Yes | Yard | Independent win | 0 |
-| P12 | B | Yes | Hall | Independent win | 0 |
+**Version A**
+
+| ID | Correct | Route | Outcome | Invalid |
+|---|---|---|---|---:|
+| P01 | Yes | Yard | Independent win | 0 |
+| P02 | No | Hall | Independent win | 1 |
+| P03 | No | Hall | Assisted win | 2 |
+| P04 | No | Yard | Loss | 2 |
+| P05 | Yes | Hall | Independent win | 0 |
+| P06 | No | Yard | Loss | 1 |
+
+**Version B**
+
+| ID | Correct | Route | Outcome | Invalid |
+|---|---|---|---|---:|
+| P07 | Yes | Hall | Independent win | 0 |
+| P08 | Yes | Yard | Independent win | 0 |
+| P09 | Yes | Hall | Independent win | 1 |
+| P10 | No | Yard | Loss | 1 |
+| P11 | Yes | Yard | Independent win | 0 |
+| P12 | Yes | Hall | Independent win | 0 |
 
 Count the outcomes for both versions from the raw rows above. Write down an interpretation and one alternative explanation before revealing the comparison.
 
@@ -102,6 +109,14 @@ Count the outcomes for both versions from the raw rows above. Write down an inte
 > Version B has more correct answers and independent wins in this invented example. The number choosing the hall is unchanged. That's useful because comprehension doesn't require everyone to make the same choice. One participant in A succeeds despite an incorrect initial explanation, and one in B still fails.
 >
 > The sample is far too small to make a confident population claim. The synthetic rows do not establish any real preference, causal effect or player behavior. They are a way to practice interpreting mixed outcomes and examining exceptions. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+### Check what was actually measured
+
+Suppose a thirteenth participant assigned to B reaches the junction but the comparison card is accidentally missing. No valid outcome is recorded. B now has five recorded independent wins from seven assigned participants, with one incomplete session. Among the six complete records, five are independent wins.
+
+Keep those two summaries distinct. The first is the documented win count relative to assignment, not a claim that the missing participant lost. The second excludes the incomplete record and may be biased. Report the protocol error and decide whether to repeat that condition. Don't quietly remove the participant to keep the better-looking fraction.
+
+The invented original dataset contains no incomplete records. Its independent win difference is 2 of 6, or about 33 percentage points. Its comprehension difference is 3 of 6, or 50 percentage points. Neither difference measures enjoyment.
 
 ## Make a decision
 

@@ -87,7 +87,7 @@ Those are examples of learning through repeated play. Formal repeated-game effec
 
 #### Reputation and Trust Building
 
-In Among Us, a group that plays several rounds together may remember how someone behaved, although roles can change each round. In Civilization, players may remember whether an ally kept an agreement. In Dota 2, teammates may learn each other's preferred roles if they play together again.
+In [Among Us](https://www.innersloth.com/games/among-us/), the classic mode assigns impostor and crewmate roles. A group playing several matches together may remember how someone acted in previous matches, even though their roles can change. This is a possible social effect, not an assertion that the game measures trust. In Civilization, players may remember whether an ally kept an agreement. In Dota 2, teammates may learn each other's preferred roles if they play together again.
 
 Persistent identities and reliable history make reputation possible. Anonymous matchmaking and changing opponents can weaken direct reputation effects. Community reputation can extend beyond a single opponent, but also creates risks of harassment, mistaken identification and exclusion. Design reporting and appeal systems with moderation rather than turning player suspicion into punishment.
 
@@ -121,7 +121,7 @@ Use variety where it creates different decisions, rather than simply creating mo
 
 | Example | Repeated-play feature | Design question |
 |---|---|---|
-| No Man's Sky | Procedurally generated places to explore | Do variations create new opportunities, or repeat the same decision? |
+| [No Man's Sky](https://www.nomanssky.com/about/) | Procedurally generated places to explore | Do variations create new opportunities, or repeat the same decision? |
 | Tetris and Candy Crush Saga | Increasing demands or varied puzzle layouts, depending on mode and level | Can players apply prior knowledge to the next challenge? |
 | Left 4 Dead | AI Director changes encounter pacing and population | Are players given time to recover, and can they still understand the threats? |
 | Civilization | Different civilizations, maps and strategies | Are several approaches worth exploring under different conditions? |
@@ -334,7 +334,7 @@ See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someo
 ## Further Reading
 
 - Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapter 8, including the treatment of infinitely and finitely repeated games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
-- Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. A study of repeated interaction and cooperation, including strategy comparisons.
+- Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. The [author’s research archive](https://public.websites.umich.edu/axe/CC/ECHome.html) provides related materials and the second tournament rules. See also his original tournament paper, [*Effective Choice in the Prisoner’s Dilemma*](https://doi.org/10.1177/002200278002400101) (1980). Results depend on the tournament rules and submitted strategies.
 - Flood, Merrill M. (1952). [*Some Experimental Games*](https://www.rand.org/pubs/research_memoranda/RM789-1.html). RAND Research Memorandum RM-789-1-PR. Early experimental work on strategic interaction.
 - Valve. [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.
 

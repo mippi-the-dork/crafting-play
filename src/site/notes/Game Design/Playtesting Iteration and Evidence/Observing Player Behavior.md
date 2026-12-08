@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/observing-player-behavior/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working reference for recording what happens in a playtest.
+> **Status: Established.** A practical reference for recording what happens in a playtest.
 
 A player walks into a room, stops for six seconds, checks the inventory and leaves. That's an observation. "They were bored" is an interpretation. They may have been planning, looking for a resource or waiting for the game to respond. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] offers concrete examples of which action and state events to observe. In a group, [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] helps separate observations of individual actions from the shared outcome. [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle playtesting]] applies this distinction to the strategies and assumptions that players develop. [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Usability testing]] applies these observations to how players navigate, interpret and operate the game.
 
@@ -29,6 +29,18 @@ Introduce the session as an evaluation of the design, not of the participant. Gi
 If a participant looks at you for help, try a neutral prompt such as "What would you normally do here?" Don't ask it every time they hesitate. Repeated prompting can make the experience artificial.
 
 Decide in advance when to intervene. If a mandatory task blocks the rest of the session, let the participant attempt it for a reasonable time, then offer a standard prompt or move them to a later state. Record assisted completion separately from independent completion.
+
+### Record help at the point it occurs
+
+For a fictional three-step interaction, keep the event order explicit.
+
+| Event | Record |
+|---|---|
+| 1 | Player presses interact at a locked gate. Nothing changes. |
+| 2 | Moderator says, "Check the power panel." |
+| 3 | Player activates the panel and opens the gate. |
+
+This is assisted completion. It doesn't show whether the player would have discovered the panel without help. A neutral question asked as part of every session is different from an extra hint that supplies the solution. Define both in the procedure and record departures. Don't infer from the successful outcome that the initial clue worked.
 
 ## Think aloud or watch silently?
 
@@ -108,6 +120,6 @@ When observers disagree, check the recording or event trace if available. Don't 
 
 ## Further reading
 
-- Mirweis Sangin, *Observing the player experience: The art and craft of observing and documenting Games User Research* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
-- Tom Knoll, *The think-aloud protocol* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Mirweis Sangin, [*Observing the player experience: The art and craft of observing and documenting Games User Research*](https://academic.oup.com/book/26677/chapter-abstract/195456889) (2018), in *Games User Research*.
+- Tom Knoll, [*The think-aloud protocol*](https://academic.oup.com/book/26677/chapter-abstract/195457270) (2018), in *Games User Research*.
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

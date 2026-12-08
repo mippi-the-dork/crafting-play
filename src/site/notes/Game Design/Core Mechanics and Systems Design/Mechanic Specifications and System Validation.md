@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/mechanic-specifications-and-system-validation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working chapter on documenting and validating playable rules.
+> **Status: Established.** A chapter on documenting and validating playable rules.
 
 A mechanic specification isn't a pitch. It's the agreement between the people building the mechanic about what the player should experience, how the rules behave and what needs to be tested. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]] to investigate whether the specified behavior supports the intended experience. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] provides examples of the invariants and transaction behavior a resource specification should cover. [[Game Design/Combat Design/Combat Documentation and Production\|Combat documentation]] provides an example specification for timing, contact and action eligibility. For one example involving simultaneous requests, work through the [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|Relay Pair exercise]]. [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]] gives you a small example where a complete rule model can be checked independently of presentation. For generated content, [[Game Design/Procedural Content Design/Generation Validation and Repair\|generation validation]] covers additional requirements and failure policies. [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] offers a small example of verifying an interaction flow and its state changes.
 
@@ -57,7 +57,21 @@ If two valid requests arrive close together, the game must accept at most one an
 | Opening at 1 second | Complete transition | Open, no additional charge |
 | Open | Interact | Open, no charge |
 
-Specify whether the gate can be crossed before the animation completes. If the geometry is also blocking the shortcut, collision must agree with the documented traversal state. That detail needs level design and engineering input.
+For this example, the gate blocks passage in Closed and Opening and permits passage only in Open. The visual motion and collision need to communicate this rule consistently. Agree with level design and engineering on how to handle obstructing actors if a future version closes again.
+
+### Test saved progress and interruption
+
+For this gate, loading pauses elapsed simulation time and restores the opening progress. It doesn't charge again. Time spent outside the simulation doesn't contribute to the one-second duration.
+
+| Starting condition | Expected result |
+|---|---|
+| Opening at 0.75 s, energy 0 | After another 0.24 s of simulation, still Opening and blocked |
+| Same state after 0.25 s | Open and passable, energy 0 |
+| Save at 0.75 s, then load | Restore Opening at 0.75 s, paid |
+| Leave interaction range while Opening | Opening continues, with no refund |
+| Duplicate completion after Open | No second transition or cost |
+
+These are expected outcomes for this specification, not a report from a tested engine. Choose a numerical tolerance appropriate to the runtime clock. In a discrete simulation, define completion as the first update reaching or passing the threshold. The test should use that rule, rather than requiring an exact floating-point equality.
 
 ## Test the design separately from implementation
 
@@ -128,7 +142,7 @@ These cases establish behavior, not whether the player feels like a capable fiel
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*, second edition.
-- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698) (2012).
 
 The wider [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] chapters explain how those system rules become a shared contract across the team.
 

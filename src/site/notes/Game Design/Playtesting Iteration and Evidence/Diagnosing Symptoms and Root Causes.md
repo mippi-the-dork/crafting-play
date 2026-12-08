@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/diagnosing-symptoms-and-root-causes/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working approach to design diagnosis, not a formal guarantee of finding a single root cause.
+> **Status: Established.** A practical approach to design diagnosis, not a formal guarantee of finding a single root cause.
 
 A tester dies at the same doorway four times. You could lower enemy damage. That may stop the deaths, but it might also remove the only interesting decision in the room. First find out what causes the failures.
 
@@ -45,9 +45,15 @@ Try to reproduce the condition without changing the game. Inspect the input, sta
 
 Triangulation means checking a question from different types of evidence. A player report, video recording and event log can support different parts of the explanation.
 
-Suppose the player says a gate ignored their input. The recording shows they pressed interact, and the event log reports a rejection due to insufficient energy. That supports the hypothesis that rejection feedback was unclear. It doesn't prove the cost itself was a good design. That's a separate question.
+Suppose the player says a gate ignored their input. The recording shows they pressed interact, and the event log reports a rejection due to insufficient energy. That establishes that the request was rejected for lack of energy, assuming the log is correct. Unclear rejection feedback is a plausible explanation for the report, not yet a demonstrated cause. It doesn't prove the cost itself was a good design. That's a separate question.
 
 When evidence conflicts, investigate why. The log might be missing an event or the recorded input might belong to a different action.
+
+### Distinguish a cue problem from a rules problem
+
+In a fictional gate test, the player has one energy unit and the gate costs two. The request is correctly rejected. A clearer cue might explain the rejection but cannot make the gate affordable. Repeat the same request with two energy units and verify that it succeeds, then repeat the one-unit case with a clearer rejection cue.
+
+The first comparison checks eligibility at the boundary. The second investigates whether players understand the rejection. Keep cost and eligibility unchanged in the cue test. If the two-unit request also fails, investigate the rules or their implementation before making a balance change.
 
 ## Consider whether the behavior is a problem
 
@@ -95,7 +101,7 @@ Use a small situation in which two plausible explanations would predict differen
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
-- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Pejman Mirza-Babaei, [*Reporting user research findings to the development team*](https://academic.oup.com/book/26677/chapter-abstract/195460088) (2018), in *Games User Research*.
 
 For movement-related symptoms, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] identifies which character, camera and control values might help isolate the cause.
 

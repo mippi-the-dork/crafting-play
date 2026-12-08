@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/movement-tuning-and-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on measuring response and diagnosing combined 3Cs problems.
+> **Status: Established.** Chapter on measuring response and diagnosing combined 3Cs problems.
 
 A playtester says the character feels clumsy. That's a useful observation, but it isn't yet a tuning instruction. Ask what the player tried to do, where it happened and what the game actually did.
 
@@ -27,6 +27,19 @@ Create two versions that differ in one important parameter where practical. Comp
 Measure outcomes such as overshoots, collisions, successful landings, time to recover and the number of camera corrections. Ask players whether they could predict the behavior. A completion rate alone doesn't tell you why somebody failed.
 
 Include a range of experience levels and supported input methods. An experienced designer who has been tuning the controller for weeks may anticipate its quirks without noticing them. Avoid assuming that expert performance represents the intended audience.
+
+### Compare the expected stopping distance with the trace
+
+For an ideal controller moving at 6 m/s, with constant braking from the moment the request is accepted, the two candidate braking magnitudes above predict these results.
+
+| Braking (m/s²) | Time to stop | Distance |
+|---:|---:|---:|
+| 10 | 0.6 s | 1.8 m |
+| 20 | 0.3 s | 0.9 m |
+
+If input release is followed by 0.1 s of unchanged travel before braking starts, both distances increase by 0.6 m. Measure from release and from acceptance separately. The second measurement checks braking itself, while the first includes the delay.
+
+The figures assume no slope, external force or speed change during the delay. Use the actual velocity trace for a controller with nonlinear braking. A player may prefer the slower stop if weight and momentum are intended. Check the meaningful margin in [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|the movement metrics chapter]] before changing the shared value.
 
 ## Check the combined conditions
 

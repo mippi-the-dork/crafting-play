@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-practice-exercise/","dg-note-properties":{},"title":"Level Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original level design exercise for Crafting Play. Its paper rules and route calculations have been checked. It has not been validated with human playtests or a playable engine build.
+> **Status: Established.** Original level design exercise for Crafting Play. Its paper rules and route calculations have been checked. It has not been validated with human playtests or a playable engine build.
 
 Relay Annex builds on [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]], but the problem changes. Instead of choosing abstract cache actions, you're designing a small space with routes, an objective, a hazard and a detour. It's a new scenario with its own rules. Don't carry over Signal Station's resource values. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|playtesting exercise]] uses this same paper game to compare two presentations of the route information.
 
@@ -40,7 +40,7 @@ Start at E with 10 time units, 5 energy units, relay inactive and salvage uncoll
 
 At R, activating the relay costs one time unit and no energy. It can only happen once and remains active when you leave. At S, collecting the optional salvage costs one time unit and no energy. It can only happen once. The exit is available only after relay activation. Entering X wins and ends play. Salvage is a separate optional achievement, not a win requirement.
 
-Choose a legal action and pay its full costs before changing state. If you can't pay, nothing changes. You may end an action with zero time or energy. If you cannot reach the exit, you lose. For a paper session, stop when a player chooses to give up or cannot perform another legal action. All rules and costs are public.
+Choose a legal action and pay its full costs before changing state. If you can't pay, nothing changes. You may end an action with zero time or energy. If no sequence of legal actions can reach the exit, you lose even if other actions are still legal. For a paper session, stop at that point if it can be established, or when the player chooses to give up or cannot perform another legal action. Record voluntary stops separately from known losses. All rules and costs are public.
 
 The graph represents the same seven places and legal connections as the paper layout. It is not a scale drawing. Time and energy costs remain in the table.
 
@@ -57,16 +57,26 @@ flowchart TD
 
 ## Verify the routes
 
-| Route | Time remaining | Energy remaining | Salvage | Result |
-|---|---:|---:|---|---|
-| E, J, Y, R, Activate, X | 4 | 1 | No | Win |
-| E, J, H, R, Activate, X | 3 | 3 | No | Win |
-| E, J, H, S, Collect, H, R, Activate, X | 0 | 3 | Yes | Win |
-| E, J, Y, R, Activate, H, S, Collect, H, R, X | Impossible | Impossible | N/A | Cannot pay all required costs |
+Remaining resources are listed as (time, energy).
+
+| Route | Resources left | Salvage | Result |
+|---|---|---|---|
+| E, J, Y, R, Activate, X | (4, 1) | No | Win |
+| E, J, H, R, Activate, X | (3, 3) | No | Win |
+| E, J, H, S, Collect, H, R, Activate, X | (0, 3) | Yes | Win |
+| E, J, Y, R, Activate, H, S, Collect, H, R, X | Impossible | N/A | Cannot pay all required costs |
 
 The exposed route saves one time but consumes two more energy than the hall route. Neither is strictly better if reserves are considered separately. If the only goal is to win, both succeed. The store is accessible from the sheltered route within the budget. The return trip after reaching the relay from the yard cannot be completed within the original time budget.
 
 Try to find other legal winning sequences and identify actions that are permitted but make victory impossible. A route graph alone doesn't establish solvability because travel consumes resources and the exit depends on objective state.
+
+### Check a valid action that spends the winning margin
+
+Take E to J, H and S, collect salvage, then return to H. At H you have 4 time and 5 energy, the relay is inactive and salvage is collected. Reaching R, activating and exiting costs exactly 4 time and 2 energy. The direct plan can still win.
+
+Returning from H to J is legal and costs 2 time, but leaves only 2 time. Even the shortest route from J to an active exit costs 5 time while the relay is inactive. The player has entered a losing state despite having several legal actions left. Record the difference between an invalid action and a legal action that removes the last winning route.
+
+Use [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|Graphs Paths and Reachability]] to model remaining resources and objective state, not just room connections.
 
 ## Build the blockout
 

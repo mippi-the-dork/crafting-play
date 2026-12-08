@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/movement-metrics-and-level-integration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on establishing shared measurements that support gameplay and level production.
+> **Status: Established.** Chapter on establishing shared measurements that support gameplay and level production.
 
 A level designer builds a beautiful staircase, but the character snags on the third step. The stairs were built against a reference image, not the character's step height and collision.
 
@@ -73,6 +73,14 @@ xychart-beta
 Bars show reaction distance alone. The line shows total ideal distance including braking. It grows faster than speed under these assumptions.
 
 These are hypothetical agreed test conditions, not measured human reaction times or real-world vehicle safety guidance. The camera must reveal the barrier before the applicable distance. If players still miss it, check attention, cue contrast, actual speed and the stopping rule. See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
+
+## Calculate a usable approach speed
+
+Imagine the camera reveals a barrier 3 m ahead of the character's collision surface. Reserve 0.5 m of that distance as a design margin. With the same reaction delay of 0.25 s and braking magnitude of 8 m/s², the available stopping distance is 2.5 m.
+
+At 4 m/s the ideal required space is 2 m, leaving the specified margin intact. At 5 m/s it is 1.25 + 1.5625 = 2.8125 m, exceeding the available space. The maximum ideal approach speed for those assumptions is about 4.63 m/s. It isn't a controller recommendation or a measured human limit.
+
+Test the measured reveal distance from the collision surface rather than the camera position. If the required approach speed is higher, the team can change visibility, braking, geometry or the intended challenge. Don't simply ask the level designer to widen every room.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

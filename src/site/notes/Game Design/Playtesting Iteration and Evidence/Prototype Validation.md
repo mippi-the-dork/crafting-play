@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/prototype-validation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on matching prototypes to the evidence a design decision requires.
+> **Status: Established.** Chapter on matching prototypes to the evidence a design decision requires.
 
 A prototype is a way to answer a question. If you're testing whether a resource system creates interesting choices, a paper game might be enough. If you want to know whether aiming a weapon feels responsive, you need a playable implementation of the input, camera and motion. A beautiful mockup of the weapon won't answer that.
 
@@ -31,6 +31,12 @@ Don't let a missing feature accidentally dominate the test. If the prototype can
 Verify the prototype behaves as specified. A route that charges twice on entry changes the experiment because the player isn't experiencing the intended cost. Functional verification should catch that before testing a resource choice. See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic validation]].
 
 Then test the intended experience. Does the player know why they have to spend energy? Are there meaningful alternatives? Do they reconsider when their reserves fall? Those are design questions, not assertions a unit test can resolve.
+
+### Check whether the fixture still answers the question
+
+Two builds use the same scanner rule, but one plays a warning sound that is missing in the other. If your question is whether players can time a crossing from the warning, that difference is part of the test. If your question is whether the energy penalty produces a meaningful trade-off, the missing sound may interfere with the comparison.
+
+Before collecting player observations, run the same known input and state sequence in both builds. Verify the scanner activates, announces its state, detects a player only under the declared conditions and applies the penalty once. Use the [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract|mechanic contract]] for the expected behavior. If the fixture fails, record the defect and repair it before drawing conclusions about the intended trade-off.
 
 ## Decide what to keep
 

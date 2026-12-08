@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to playtesting in game production.
+> **Status: Established.** Introduction to playtesting in game production.
 
 A friend plays your prototype for twenty minutes and says it's great. A QA tester reports that the exit gate never opens after a failed objective. A playtester you don't know walks past the gate three times and eventually quits. All three reports might matter, but they're answering different questions. For story-driven prototypes, [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] distinguishes whether a quest works from whether players understand or care about it.
 
@@ -43,6 +43,14 @@ A player can struggle with a deliberate puzzle and enjoy solving it. Another may
 Penelope Sweetser and Peta Wyeth's [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005) proposes criteria involving attention, challenge, skill, control, goals, feedback, immersion and social interaction. The original investigation used expert reviews of two real-time strategy games. It's a useful set of prompts for studying experience, not a universal questionnaire that proves a game is fun.
 
 Observe whether an obstacle is part of the intended play or whether it prevents the player from participating. [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objectives]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] help separate those questions.
+
+## Decide which results can be compared
+
+In a tutorial test, one player reaches the gate alone, another reaches it after you point out the switch, and a third stops because the build crashes. All three sessions can teach you something, but don't count them as three independent completions.
+
+Set a standard procedure for help and interruptions. A crash is a functional defect and may leave the experience question unresolved. Record it rather than silently replacing that participant. A player who chooses to stop in a working build is a different observation.
+
+A designer can run a small session to decide what to investigate next. Bring in user research when recruitment, moderator effects, sensitive questions or a decision requiring larger-scale evidence exceed the team's expertise. See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters|recruitment]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
 
 ## Exercise: one build, three tests
 

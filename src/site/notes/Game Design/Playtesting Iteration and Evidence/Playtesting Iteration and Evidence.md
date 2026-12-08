@@ -44,7 +44,7 @@ The [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and 
 
 The four workbooks support different points in development. Use [[Game Design/Workbooks & Tools/Ideation & Discovery/Unfiltered Ideation & The Context Dump\|the Context Dump]] to capture assumptions and unknowns, [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test]] to choose what to prototype, [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to investigate a playable build and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to record what was learned. You don't need four separate meetings for every small design change.
 
-The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] and [[Game Design/Level and Encounter Design/Level and Encounter Design\|level and encounter design]] sections provide concrete material to test. Their practica are intentionally small enough to run a session without an engine. As you study, keep a question, an observation and a proposed next step for each design experiment. Don't turn every observation into a feature request.
+The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]] and [[Game Design/Level and Encounter Design/Level and Encounter Design\|level and encounter design]] sections provide concrete material to test. Their exercises are intentionally small enough to run a session without an engine. As you study, keep a question, an observation and a proposed next step for each design experiment. Don't turn every observation into a feature request.
 
 ## Tools for your next test
 

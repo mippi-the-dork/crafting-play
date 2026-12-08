@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/research-questions-and-design-hypotheses/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on turning design uncertainty into a testable question.
+> **Status: Established.** Practical notes on turning design uncertainty into a testable question.
 
 "We need to playtest the level" isn't a useful research question. You could run ten sessions and come away with forty unrelated observations without knowing what to change. A narrative hypothesis might concern what players believe a choice will accomplish. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] offers ways to investigate that belief. The [[Game Design/Puzzle Design/Puzzle Playtesting\|puzzle playtesting chapter]] offers examples of more specific questions about clue interpretation and attempted solutions.
 
@@ -41,6 +41,12 @@ Avoid changing the target after seeing the result just to make a candidate look 
 | Is the gate state unclear? | Players can explain the condition but can't tell whether activation has occurred. |
 
 These questions need different fixes. [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosis]] helps keep them separate.
+
+### Separate the measure from the decision
+
+Suppose the goal is that players can compare two routes before commitment. A fictional test has four required answers: time and energy for each route. Define a correct answer before the test, allow equivalent wording and retain partial answers.
+
+For a first exploratory round, you might investigate a cue if two or more participants independently confuse the columns. This is a team decision rule for investigating the problem, not a statistically established threshold. If no one confuses the columns but players still choose a route they can't afford, investigate affordability and action feedback instead. If they deliberately choose the costly route with enough resources, don't mark the choice wrong.
 
 ## Record the limits
 

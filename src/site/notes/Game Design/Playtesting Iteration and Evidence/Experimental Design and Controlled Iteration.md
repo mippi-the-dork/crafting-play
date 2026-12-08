@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/experimental-design-and-controlled-iteration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on comparing design variants and learning from controlled changes.
+> **Status: Established.** Practical notes on comparing design variants and learning from controlled changes.
 
 If you change a weapon's damage, reload speed, sound and enemy placement in the same build, you may end up with better combat. But you won't know which change caused the improvement, or whether one change compensated for another. When participants affect one another, use [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to consider the group as part of the test conditions. For a small puzzle model where you can isolate one rule change, try [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine]]. [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Procedural playtesting]] covers comparing changing generator settings across fixed and new inputs.
 
@@ -38,6 +38,19 @@ An interaction effect is different. A wider doorway might help controller player
 
 In online multiplayer tests, players sharing a match can affect one another. Randomizing individual players into different versions may contaminate the comparison if their behavior changes their opponents' experiences. Choose the unit of assignment and analysis to match the structure of the game.
 
+### Compare combinations when two changes interact
+
+Suppose a wider doorway and a longer camera offset are candidates. The following is an invented fixture with ten attempts per combination, not a real study.
+
+| Doorway | Short offset | Long offset |
+|---|---:|---:|
+| Narrow | 4 of 10 | 5 of 10 |
+| Wide | 5 of 10 | 9 of 10 |
+
+The longer offset improves the observed success fraction by 10 percentage points in the narrow doorway and 40 in the wide one. The difference between those improvements is 30 percentage points. The result suggests an interaction worth investigating. It doesn't establish one in the population without an appropriate design and analysis.
+
+Testing only the doorway with the short offset could miss the combination. Testing only both changes together would hide which combinations contributed. Keep the outcome and starting conditions defined for all four cells. If the same player makes repeated attempts, don't treat those attempts as ten independent players.
+
 ## Don't overclaim
 
 Random assignment, appropriate sample size, comparable measurement and reliable implementation help support causal conclusions. A small informal comparison can still identify a promising design change, but it doesn't automatically establish causality or generalize to every player.
@@ -62,8 +75,8 @@ The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 
 ## Further reading
 
-- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), experimental design chapters.
-- Ronny Kohavi, Diane Tang and Ya Xu, *Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing* (2020).
+- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), [Choosing an experimental design](https://itl.nist.gov/div898/handbook/pri/section3/pri3.htm).
+- Ron Kohavi, Diane Tang and Ya Xu, [*Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing*](https://doi.org/10.1017/9781108653985) (2020).
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 During full production, changes can affect the work of several departments. [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative design in production]] describes ways to contain experiments and retest shared behavior.

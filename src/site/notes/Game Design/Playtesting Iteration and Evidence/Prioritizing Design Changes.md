@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/prioritizing-design-changes/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Practical notes on selecting changes after playtesting.
+> **Status: Established.** Practical notes on selecting changes after playtesting.
 
 Playtesting can produce more problems than the team has time to address. If every observation becomes a task, the backlog grows faster than the game improves. The designer needs a way to decide which work moves the game toward its intended experience.
 
@@ -42,6 +42,12 @@ The [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check
 
 For small teams, the same person may investigate, design and implement. For larger teams, share relevant evidence with the person responsible for the system. Design can explain why an outcome is wrong without prescribing a technical implementation that belongs to engineering.
 
+### Close the loop on evidence
+
+In a fictional gate review, QA confirms a save/load defect and players also report that the power cue is hard to understand. Give the persistence issue to the responsible feature owner with a reproducible state sequence. Keep the cue issue open as a separate design question.
+
+After the persistence fix, verify the saved states at the defined boundaries. Then compare the cue in a functioning build with fresh participants. If the cue is now understood but the cost still produces poor decisions, investigate the trade-off. Don't close every related finding just because one fix shipped.
+
 ## Verify the fix, not just the ticket
 
 If a change addresses a navigation issue, run a fresh first-time test. If it changes a rule, verify the functional behavior and look for effects on other systems. A closed ticket doesn't establish that players understand the new version.
@@ -77,7 +83,7 @@ Don't prioritize by adding unrelated numbers into a single score. Explain what t
 
 ## Further reading
 
-- Pejman Mirza-Babaei, *Reporting user research findings to the development team* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
+- Pejman Mirza-Babaei, [*Reporting user research findings to the development team*](https://academic.oup.com/book/26677/chapter-abstract/195460088) (2018), in *Games User Research*.
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 When changes compete for limited staff and time, combine your evidence with [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]].

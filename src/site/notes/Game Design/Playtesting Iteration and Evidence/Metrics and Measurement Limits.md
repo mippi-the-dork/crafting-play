@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/metrics-and-measurement-limits/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to interpreting quantitative evidence. Examples are invented and not industry benchmarks.
+> **Status: Established.** Introduction to interpreting quantitative evidence. Examples are invented and not industry benchmarks.
 
 Numbers are useful when they describe something you care about. They become dangerous when you start treating the number as the experience. [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] applies distribution and cohort comparisons to currency stocks and purchasing power. In multiplayer, [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|matchmaking]] is one example of why a single average can hide very different player experiences. For puzzles, [[Game Design/Puzzle Design/Puzzle Playtesting\|puzzle playtesting]] distinguishes completion, hints, abandoned attempts and evidence of understanding. [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful variation]] considers why the number of generated outputs is not a measure of how differently people play them. In [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|usability testing]], completion time and input count need to be interpreted alongside the intended decisions and observed problems.
 
@@ -47,6 +47,17 @@ Even in a hypothetical independent random sample, the uncertainty for a proporti
 
 For exploratory sessions, report actual counts and context. If an important decision needs reliable quantitative inference, plan the sample and statistical method before collecting results with a qualified researcher.
 
+### Check the denominator before comparing speed
+
+Consider two invented sets of ten attempts with the same task limit. In version A, eight players finish in 30 seconds each. In B, four finish in 20 seconds each. The others don't finish within the limit.
+
+| Measure | A | B |
+|---|---:|---:|
+| Completion by the limit | 8 of 10 | 4 of 10 |
+| Mean time among finishers | 30 s | 20 s |
+
+B has a lower completion time among finishers and a lower completion rate. Those finishers may be a different mix of players. The figures don't establish that B made the task faster for everyone. Report both outcomes, investigate why people didn't finish, and don't assign an invented completion time to those who never reached the goal.
+
 ## A metric is not the target experience
 
 A change that increases time spent in a level may improve exploration or make wayfinding worse. Lowering difficulty may improve completion while removing a satisfying challenge. Increased retention isn't evidence of improved well-being, and pressure to return can harm the player experience.
@@ -86,7 +97,7 @@ See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It#A repo
 
 ## Further reading
 
-- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), confidence intervals for proportions and exploratory data analysis.
+- NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), [Confidence intervals for proportions](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm) and exploratory data analysis.
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.
