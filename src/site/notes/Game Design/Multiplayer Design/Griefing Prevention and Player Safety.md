@@ -23,12 +23,13 @@ These changes have costs. Removing friendly collision might also remove intentio
 The design can prevent opportunities for harm and give players a recovery path. Review and enforcement are separate from immediate protection.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":14,"rankSpacing":25,"padding":7}}}%%
 flowchart TD
-    A["Player interaction"] --> B{"Rules permit it?"}
-    B -->|No| X["Prevent action"]
-    B -->|Yes| C["Resolve interaction"]
-    C --> D["Offer protective controls"]
-    D --> E["Route reports for review"]
+    A["Interaction"] --> B{"Allowed?"}
+    B -->|No| X["Prevent"]
+    B -->|Yes| C["Resolve"]
+    C --> D["Offer protection"]
+    D --> E["Review reports"]
 ```
 
 ## Don't make the affected player do all the work
