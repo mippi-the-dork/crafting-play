@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systems-design-practice-exercise/","dg-note-properties":{},"title":"Systems Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original paper prototype and exercises created for Crafting Play. The initial rules have been checked by enumerating their possible action sequences, not validated with players.
+> **Status: Established.** Original paper prototype and exercises created for Crafting Play. The initial rules have been checked by enumerating their possible action sequences, not validated with players.
 
 Signal Station is a tiny resource-management game. You can play it with pencil and paper, build it in a spreadsheet or implement it in an engine. The point isn't to turn it into a commercial game. It's to practice defining rules, examining their interactions and changing them with a clear design goal. When you have tested these abstract resource decisions, try [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] to design routes and objectives in a space. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting fundamentals]] can help you plan a session with this prototype. For a longer-horizon resource exercise, [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Foundry Dispatch]] models investment, production and opportunity costs across eight rounds.
 
@@ -69,6 +69,26 @@ Before testing, make a prediction. B, C and Exit now require a total of seven en
 Play each of the previous routes again, recording the first legal action that differs. Compare B, Recharge, C, Exit with B, C, Recharge, Exit. Both are legal in this variant and finish with E=1, T=0 and S=7.
 
 This is a controlled change, not a decision that the original game was poorly balanced. Use [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|tuning]] to decide whether the extra cost helps the intended experience.
+
+## Distinguish a legal action from a recoverable state
+
+Start from the original E=6, T=5 and S=0. Compare the first steps below. For each, ask whether any sequence of remaining legal actions achieves the goal, not just whether another action can be taken.
+
+| First action | New E, T, S | Example winning continuation |
+|---|---|---|
+| A | 4, 3, 2 | C, Exit |
+| B | 3, 4, 3 | C, Exit |
+| C | 4, 3, 4 | A, Exit |
+| Recharge | 6, 4, 0 | B, C, Exit |
+
+After A then B, the state is (1, 2, 5). Recharge would leave (3, 1, 5), so the remaining cache C still can't be collected and followed by an exit. That state has legal actions but no winning continuation.
+
+Try finding all winning sequences in the baseline by listing every legal action at each state. Stop a branch at Exit or when no action can be paid for, and don't count invalid attempts as another path. Don't count choosing to stop as a winning sequence.
+
+> [!EXAMPLE]- Check your enumeration
+> The original rules admit 10 ordered winning sequences: two orders of A and C without recharge, two orders of B and C without recharge, and six permutations of B, C and Recharge before Exit. A and C with Recharge would require six time in total. Collecting all three caches also leaves no time to exit.
+
+If this exercise is meant to reward planning, deciding which remaining options are viable is part of the challenge. If the player is supposed to be able to recover after every error, the rules need a recovery action or a different failure boundary.
 
 ## Add one rule at a time
 

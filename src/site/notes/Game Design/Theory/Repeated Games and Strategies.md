@@ -335,7 +335,7 @@ See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someo
 
 - Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapter 8, including the treatment of infinitely and finitely repeated games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. A study of repeated interaction and cooperation, including strategy comparisons.
-- Flood, Merrill M. (1952). *Some Experimental Games*. RAND Research Memorandum RM-789-1. Early experimental work on strategic interaction.
+- Flood, Merrill M. (1952). [*Some Experimental Games*](https://www.rand.org/pubs/research_memoranda/RM789-1.html). RAND Research Memorandum RM-789-1-PR. Early experimental work on strategic interaction.
 - Valve. [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.
 
 The game examples are design interpretations. Specific rules and features vary by edition and mode.

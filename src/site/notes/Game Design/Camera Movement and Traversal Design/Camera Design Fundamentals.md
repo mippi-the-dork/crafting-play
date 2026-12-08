@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the camera as the player's source of spatial information.
+> **Status: Established.** Working chapter on the camera as the player's source of spatial information.
 
 The camera is a gameplay system. It determines what the player has a chance to notice, how they judge distances and whether their next action makes sense.
 
@@ -39,19 +39,19 @@ $$
 W=2d\tan\left(\frac{f}{2}\right)
 $$
 
-Use the same distance unit for $d$ and $W$. Convert degrees if your math function expects radians. This does not describe the visible width on angled ground or through obstacles.
+Use the same distance unit for $d$ and $W$. The distance must be positive and the horizontal field of view must be between 0 and 180 degrees, excluding both ends. Convert degrees if your math function expects radians. This does not describe the visible width on angled ground or through obstacles.
 
 ## Define player and system authority
 
 A camera can be player-controlled, authored, automatic or a combination. Decide which source controls orientation and position under each condition. If the player turns the camera to inspect a door, an automatic recentering system shouldn't immediately defeat that intention. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assistance]].
 
-Build the camera with representative character speed and level geometry. A camera that works on an open plain may be unusable in a hallway. John Nesky's *50 Camera Mistakes* (GDC, 2014) is further reading on camera problems including visibility, spatial judgment and comfort. Itay Keren's *Scroll Back* (2015) explores camera behavior in side-scrolling games.
+Build the camera with representative character speed and level geometry. A camera that works on an open plain may be unusable in a hallway. John Nesky's [*50 Camera Mistakes*](https://www.gdcvault.com/play/1020460/) (GDC, 2014) is further reading on camera problems including visibility, spatial judgment and comfort. Itay Keren's [*Scroll Back*](https://media.gdcvault.com/gdc2015/presentations/Keren_Itay_ScrollBack.pdf) (2015) explores camera behavior in side-scrolling games.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 ## Perspective and control aren't the same decision
 
-The grammatical shorthand of first, second and third person helps describe who supplies the viewpoint, but it doesn't define the input system or even the camera projection.
+First-person and third-person are familiar game camera terms. Here we use second-person as a working term for a separate observer supplying the view while the player controls another subject. Usage varies. These labels don't define the input system or camera projection.
 
 | View | Controlled subject | Source of view |
 |---|---|---|
@@ -83,5 +83,19 @@ xychart-beta
 These are three sampled widths on a plane perpendicular to the viewing direction. This is not a measurement of screen readability or visibility through walls.
 
 A wider image may preserve awareness but lose the detail needed to read an attack. Test both the presence of the enemy and whether its wind-up is recognizable at the target display size. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]].
+
+## Check the aspect ratio as part of the camera contract
+
+If the game holds vertical FOV fixed, changing the aspect ratio changes the horizontal coverage. Imagine a symmetric perspective camera with a vertical FOV of 60 degrees, looking at a perpendicular plane 5 m away. Its visible height is about 5.77 m.
+
+| Aspect ratio | Visible width |
+|---|---:|
+| 4:3 | 7.70 m |
+| 16:9 | 10.26 m |
+| 21:9 | 13.47 m |
+
+These values are width-to-height ratios multiplied by the visible height. If the game instead keeps horizontal FOV fixed, the vertical coverage changes. Letterboxing, split-screen and safe areas can change the usable view again.
+
+Don't approve a camera only at the aspect ratio you happen to use in the editor. Put a relevant exit, threat or landing point near each edge and test what players can see on supported displays.
 
 Capture the intended camera transform, solved transform and any visibility fallback separately in your debug build. If players lose the enemy, you'll know whether the original composition was wrong or collision displaced a good camera.

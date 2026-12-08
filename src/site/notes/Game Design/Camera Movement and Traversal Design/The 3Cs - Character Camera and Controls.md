@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/the-3cs-character-camera-and-controls/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the relationship between the three foundations of player interaction.
+> **Status: Established.** Working chapter on the relationship between the three foundations of player interaction.
 
 You can have a perfectly tuned jump that nobody can land because the camera hides the destination. You can have a beautiful camera that makes a character run in the opposite direction to what the player expects. Fixing one problem in isolation may create another.
 
@@ -130,6 +130,19 @@ First-person, third-person and [[Game Design/Camera Movement and Traversal Desig
 
 For any view change, identify the body that receives input, the body that supplies the view, and the reference frame in which a directional input is interpreted. They can be three separate things. Don't silently tie input interpretation to the active rendering camera if the game supports a cut, remote view or independent observer.
 
+## Compare a change to speed against a shared level metric
+
+Suppose a corridor provides 1.2 m of stopping space after the player decides to brake. Use the earlier ideal braking model on level ground.
+
+| Character speed | Braking distance | Margin in 1.2 m |
+|---:|---:|---:|
+| 4 m/s | 0.8 m | 0.4 m |
+| 6 m/s | 1.8 m | -0.6 m |
+
+At 6 m/s, the character can't stop within that space even if braking begins immediately. To stop in 1.2 m under constant braking, the magnitude must be at least 15 m/s². That addresses the motion constraint but not whether the player can see the edge or recognize when to brake.
+
+If a designer wants to preserve the 10 m/s² braking behavior instead, the layout needs more space or the player needs information earlier. Test the three Cs together before changing the level metrics for every corridor. This example excludes input latency, slopes and collision tolerances. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration|kinematics]].
+
 ## Approve the interaction, not three components
 
 Use a short sequence of actual play as an approval gate. For an exploration controller, have the player sprint toward a doorway, turn sharply, stop near an edge, interact with a target and recover after an interrupted action. Run the same sequence with camera assistance off, where supported, and with the primary alternative input method.
@@ -138,8 +151,8 @@ Record failures by activity rather than assigning them to a department on first 
 
 ## Further reading
 
-- Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.
-- Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021), Chapter 10.
+- Scott Rogers, [*Level Up! The Guide to Great Video Game Design*](https://www.wiley.com/en-us/shop/general-end-user-computing/level-up%21-the-guide-to-great-video-game-design-3rd-edition-p-9781394298761), third edition, Levels 5 through 7.
+- Richard Lemarchand, [*A Playful Production Process: For Game Designers (and Everyone)*](https://mitpress.mit.edu/9780262045513/a-playful-production-process/) (2021), Chapter 10.
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282).
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].

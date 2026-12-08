@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-movement-and-traversal-practice-exercise/","dg-note-properties":{},"title":"Camera Movement and Traversal Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original paper exercise on how character motion, camera framing and controls affect the same traversal task.
+> **Status: Established.** Original paper exercise on how character motion, camera framing and controls affect the same traversal task.
 
 ## Switchback Yard
 
@@ -198,5 +198,18 @@ Return to the side-view jump from section 1. Keep the launch point, speed and ve
 The original trajectory crosses y = 0.6 at t = 0.2 and t = 0.6. On the descending crossing, x = 3.6 + 4 × 0.6 = 6.0. The character hasn't reached the landing walkway, which begins at x = 6.4. Under this fixture's point and descending-crossing assumptions the jump fails.
 
 To reach the start of the desired zone from the launch marker on the descending crossing, the required horizontal speed is (6.6 - 3.6) / 0.6 = 5 m/s. The baseline maximum is 4 m/s. If you don't want to change the controller, reposition the landing walkway or alter its elevation and recalculate.
+
+## 8. Find the permitted launch speed range
+
+Return to the original equal-height platforms. At the marked launch position x = 3.6, the desired zone starts at 6.6 and ends at 8.0. The flight lasts 0.8 seconds. Solve both boundaries rather than only calculating the minimum speed.
+
+| Boundary | Required speed |
+|---|---:|
+| Start of desired zone | 3.75 m/s |
+| End of desired zone | 5.5 m/s |
+
+The baseline 4 m/s maximum allows a full-speed jump into the zone. The 6 m/s maximum allows a player to exceed the upper bound. In the paper model, 5 m/s lands at x = 7.6. If the controller only permits full speed when launching, 6 m/s overshoots the zone at this marker.
+
+Now suppose the desired zone stays fixed, but the launch position can range from 3.2 to 4.0 inclusive. At a fixed speed of 4 m/s, the landing interval is x = 6.4 to 7.2. Not every possible launch is within the desired zone. The earliest launch that reaches it is x = 3.4. Decide whether to move the cue, change the jump or accept a wider landing zone.
 
 This fixture still excludes actual side collision and edge contact. In a real prototype check the complete path and collision shape before treating a landing as legal. Compare with [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump design]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]].

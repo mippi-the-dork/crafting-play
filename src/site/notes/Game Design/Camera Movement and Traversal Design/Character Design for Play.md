@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/character-design-for-play/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the character as the player's means of acting in the game.
+> **Status: Established.** Working chapter on the character as the player's means of acting in the game.
 
 A character's personality can be expressed by how they move as much as by what they say. A heavy character who stops instantly may feel different from one who needs space to brake. Neither behavior is inherently better. Which one serves the game?
 
@@ -25,7 +25,7 @@ Body dimensions and the rendered model don't always match the actual collision b
 
 ## Which part is in charge of motion?
 
-Animation can follow simulated movement, or a system can take motion from an animation and apply it to the character. The latter is often called root motion. Some games mix these methods. For example, walking can respond continuously to movement input while a mantle uses an authored motion with a specific start and end.
+Animation can follow simulated movement, or a system can take motion from an animation and apply it to the character. The latter is often called root motion when a character uses movement extracted from an animated root. See [Epic Games' root motion documentation](https://dev.epicgames.com/documentation/unreal-engine/root-motion-in-unreal-engine) for one engine's implementation. Some games mix these methods. For example, walking can respond continuously to movement input while a mantle uses an authored motion with a specific start and end.
 
 Decide which source determines position and facing in each state, who can interrupt the action, whether collision may shorten it and how the animation responds. Don't let the animation and controller both apply full movement to the same action.
 
@@ -54,6 +54,21 @@ Draw these shapes temporarily over the character in a development build. Walk ne
 A large playable character may need a wider turn radius, longer anticipation or different step behavior. Don't equate size with slowness automatically. Start from the fantasy and the decisions the character is intended to make.
 
 If two playable characters have different heights, record the camera target height separately from eye height and collision height. A shared camera offset may frame one character well and hide the other behind scenery. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]]. Verify these dependencies before building enough character-specific assets that changing the metric becomes expensive.
+
+## Test an action where motion authority changes
+
+Consider a character controlled by simulation during walking and by authored motion during a short mantle. At the top of the ledge, the player must regain steering. Choose when that handoff happens and which gameplay state permits it.
+
+| Test | Expected in this example |
+|---|---|
+| Mantle begins | Walking movement stops supplying displacement |
+| Obstruction halfway through | Collision prevents penetration and enters recovery |
+| Authored motion finishes normally | Grounded state resumes and steering becomes available |
+| Motion is interrupted | No second completion from the abandoned action |
+
+Test holding the movement stick all the way through the mantle and releasing it before the end. A fresh movement request may need to be evaluated immediately on returning to walking, rather than inheriting a direction recorded at mantle start.
+
+The designer supplies the expected states and transition behavior. Animation and engineering choose how to deliver the motion without applying it twice. See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|state transitions]].
 
 ## Express expertise through capability and limitation
 

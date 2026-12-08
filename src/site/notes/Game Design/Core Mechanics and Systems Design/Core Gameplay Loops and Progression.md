@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/core-gameplay-loops-and-progression/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A foundation for identifying gameplay loops, their scale and their relationship to progression.
+> **Status: Established.** A foundation for identifying gameplay loops, their scale and their relationship to progression.
 
 If you describe an RPG as "fight, loot, level up, repeat," you've described a broad structure. You haven't yet explained what makes fighting interesting or what players think about while they do it. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] examines how spaces and transitions influence the timing of those activities.
 
@@ -47,7 +47,8 @@ flowchart TD
     C --> D["Observe the result"]
     D -->|"Not fixed"| B
     D -->|"Fixed"| E["Decide what to do next"]
-    E --> A
+    E -->|"Another job"| A
+    E -->|"Finish"| F["End session"]
 ```
 
 ## Separate loop from reward
@@ -116,8 +117,24 @@ Test a version with fewer preparation steps but the same encounter choices. If p
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Reward the job rather than the incidental action\|the reward design example]].
 
+## Use a loop trace to find where the activity breaks down
+
+Suppose two fictional repair sessions each last ten minutes. In both, the player has two minutes of field activity. The remaining time is distributed differently.
+
+| Activity | Trace A | Trace B |
+|---|---:|---:|
+| Choose job and prepare | 6 min | 2 min |
+| Field activity | 2 min | 2 min |
+| Travel and loading | 1 min | 5 min |
+| Review results | 1 min | 1 min |
+| Total | 10 min | 10 min |
+
+The field activity occupies 20% of both sessions, but the apparent bottleneck is different. In A, investigate preparation decisions and menu friction. In B, investigate travel, loading and whether the journey has its own useful decisions. A single time-per-loop metric would hide that distinction.
+
+Use a trace of actual player actions and record where they intended to stop. Treat time spent thinking or exploring as an activity, not automatically as waste. Don't remove a decision just to increase completions per hour.
+
 ## Further reading
 
-- Emmanuel Guardiola, *The Gameplay Loop: A Player Activity Model for Game Design and Analysis* (2016), ACE conference proceedings.
+- Emmanuel Guardiola, [*The Gameplay Loop: A Player Activity Model for Game Design and Analysis*](https://doi.org/10.1145/3001773.3001791) (2016), ACE conference proceedings.
 - Carlo Fabricatore, [*Underneath and Beyond Mechanics: An Activity-Theoretical Perspective on Meaning-Making in Gameplay*](https://pure.hud.ac.uk/en/publications/underneath-and-beyond-mechanics-an-activity-theoretical-perspecti/) (2018).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

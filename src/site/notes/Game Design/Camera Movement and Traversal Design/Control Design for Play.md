@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/control-design-for-play/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on translating player intentions into actions and movement.
+> **Status: Established.** Working chapter on translating player intentions into actions and movement.
 
 Imagine holding the stick forward as a third-person camera swings around a corner. Does the character keep heading toward the door, or start running wherever the camera now faces?
 
@@ -73,6 +73,25 @@ Test small aiming corrections, full-speed turns and rapid reversals separately. 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
 [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|Vector normalization]] and [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] help distinguish input magnitude from requested world movement.
+
+## Make the dead zone and response curve separate decisions
+
+Use a radial dead zone of 0.20 for this fictional controller. Let r be the raw stick magnitude, capped at 1. Values at or below 0.20 produce zero. Above that boundary, remap the remaining range to 0 through 1 before applying the response curve.
+
+$$
+m=\max\left(0,\frac{r-0.2}{0.8}\right)
+$$
+
+| Raw magnitude | Remapped output | Squared output |
+|---:|---:|---:|
+| 0.20 | 0 | 0 |
+| 0.40 | 0.25 | 0.0625 |
+| 0.60 | 0.50 | 0.25 |
+| 1.00 | 1 | 1 |
+
+Keep the original direction when the magnitude is nonzero. This example assumes an isotropic radial dead zone, not independent dead zones on the two axes. Without the remapping, the output could jump from zero to a nonzero value at the boundary.
+
+Try the same small direction changes with both curves before adjusting the full-stick turn speed. Test drift, diagonals, a full reversal and neutral release. These parameters are starting experiments, not device standards.
 
 ## Specify what happens when the input stays held
 

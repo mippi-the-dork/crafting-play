@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/designing-player-actions-and-interactions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working guide to designing player verbs, interactions and their constraints.
+> **Status: Established.** A working guide to designing player verbs, interactions and their constraints.
 
 The fact that a game lets you jump doesn't tell you what jumping is for. You might jump to navigate gaps, avoid an attack, reach a resource, express yourself or gain a positional advantage. The mechanic needs to be designed around the activity it enables. [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest design]] uses the same interaction contracts to turn narrative situations into things the player can actually do. [[Game Design/Combat Design/Attack Timing and Commitment\|Attack timing and commitment]] applies this distinction to combat actions with explicit startup, active and recovery phases. [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer intent in procedural content]] uses intended actions and decisions to guide what a generator should produce. See [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|player interaction design]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|input design]] for the connection between an action and how players request it.
 
@@ -25,7 +25,7 @@ Use the [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|
 
 ## Build an interaction contract
 
-Think of the contract as what the player should reasonably expect of an affordance. An affordance is a possibility for action. A signifier is the cue that helps someone recognize that possibility.
+Think of the contract as what the player should reasonably expect of an affordance. An affordance describes what an agent can do with something, relative to their capabilities. A signifier is a perceivable cue that helps them recognize a possible action. Don Norman discusses that distinction in [*Affordances and Design*](https://jnd.org/affordances-and-design/) and his revised edition of *The Design of Everyday Things*.
 
 If a handle can be pulled, make it possible for players to discover that without needing a different hint on every object. That doesn't mean every handle must work identically. Exceptions should have a reason and a signal.
 
@@ -87,6 +87,21 @@ Focus is not permission. If the action must be within 1.5 m when committed, a re
 
 This table ignores obstacles and other permissions. Add target identity, focus ownership and cancellation to the test. If a moving object leaves reach after the press but before contact, specify whether the game cancels, follows or commits to the original position. Use [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal Affordances and Environmental Communication]] for readable targeting.
 
+## Test which target an input actually commits to
+
+Suppose the player focuses a crate at 1.4 m, presses interact, and the crate moves to 1.6 m before an authored contact event. The door next to it remains eligible at 1.2 m.
+
+For this design, the accepted request remembers the crate's identity, then checks its range again at contact. If the crate is out of reach, the action cancels without spending the item. It doesn't silently operate the door instead.
+
+| Case at contact | Result |
+|---|---|
+| Original crate still within reach | Resolve on crate |
+| Original crate outside reach | Cancel, no spend |
+| Original crate destroyed | Cancel, no spend |
+| Door is closer than crate | No retargeting |
+
+A different game might deliberately select a target at contact time. That choice needs a preview or cue that makes the outcome predictable. Document whether target selection happens when the request is received, accepted or resolved.
+
 ## Worked specification: a powered gate
 
 A gate opens a shortcut after the player restores power. The design problem isn't just making the door move. The player needs to tell whether power is available, which side can operate it and whether opening the gate changes the route permanently.
@@ -130,7 +145,7 @@ A maintenance role may need a way to release a commitment as well as make one. I
 
 ## Further reading
 
-- Miguel Sicart, *Defining Game Mechanics* (2008).
+- Miguel Sicart, [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008).
 - Roberto Dillon, [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content) (2014).
 - Donald A. Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013), for affordances, signifiers and feedback in interaction design.
 

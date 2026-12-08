@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-and-responsiveness/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on the interaction between controls, motion and feedback.
+> **Status: Established.** Working notes on the interaction between controls, motion and feedback.
 
 A mechanic can follow the correct rules and still feel wrong. The character might take too long to react, the camera might hide the landing spot or the game might fail to communicate that a hit connected. Before tuning damage or jump height, work out which part of the interaction is causing the problem. [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry\|Spatial metrics]] helps separate a movement tuning problem from a geometry or camera problem. [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|Accessibility testing]] helps identify input or feedback barriers that a standard control test may miss. [[Game Design/Combat Design/Combat Game Feel\|Combat game feel]] looks specifically at input, accepted contact, hit reactions and the perceived force of an action. [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input design]] covers mapping, buffering and differences in input needs.
 
@@ -103,7 +103,7 @@ Measure the exact event you intend to tune. A high-speed camera recording the ph
 
 Give the team a testable target and a small repeatable scene rather than a request to add more juice. Juice is informal shorthand for exaggerated or satisfying presentation. It can help communicate a mechanic, but can't repair broken eligibility. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] for synchronization and [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|Game Feel Practice Exercise]] for isolating timing from presentation.
 
-For further study, Seth Coster's GDC session *Forgiveness Mechanics: Reading Minds for Responsive Gameplay* looks at input allowances that support intended actions.
+For further study, Seth Coster's GDC session [*Forgiveness Mechanics: Reading Minds for Responsive Gameplay*](https://gdcvault.com/play/1026606/Forgiveness-Mechanics-Reading-Minds-for) looks at input allowances that support intended actions.
 
 ## Diagnose the same symptom in different genres
 
@@ -131,9 +131,23 @@ Compare A with B to investigate the onset of feedback, then B with C to investig
 
 Design owns the target interaction feel and decision cost. Audio, animation and UX propose ways to communicate acceptance and progress. Engineering measures when the request is accepted and when the result commits. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration#Separate the contact pose from the committed result\|animation and commitment]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction card]].
 
+## Isolate a delay with event pairs
+
+A single input-to-feedback number can't tell you whether the action is slow or the presentation is late. Consider these two hypothetical captures, using the same simulation and presentation clock.
+
+| Event | Trial A | Trial B |
+|---|---:|---:|
+| Request arrives | 0 ms | 0 ms |
+| State commits | 20 ms | 60 ms |
+| Confirmation appears | 80 ms | 80 ms |
+
+Both show confirmation at 80 ms. In A, the state-to-confirmation interval is 60 ms. In B, it's 20 ms. Reducing animation or rendering delay won't repair the longer request-to-commit interval in B. Changing eligibility in A won't necessarily improve the late cue.
+
+When you run this test, also record rejected requests and input events that never arrived. An average calculated only from accepted presses excludes the very failures that may make the action feel unreliable. Use the [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] model to separate those cases.
+
 ## Further reading
 
-- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2008).
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (publisher edition copyright 2009).
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|frame independence]] support consistent motion and feedback, but they still need playtesting.

@@ -403,5 +403,5 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources#Settle a sh
 
 - Nash, John F. (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
 - Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 13 and 14 for the core and Shapley value. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
-- Shapley, Lloyd S. (1953). *A Value for n-Person Games*. In *Contributions to the Theory of Games II*, 307-317. Princeton University Press.
+- Shapley, Lloyd S. (1953). [*A Value for n-Person Games*](https://doi.org/10.1515/9781400881970-018). In *Contributions to the Theory of Games II*, 307-318. Princeton University Press.
 - Games in the examples are Crafting Play's illustrative design readings, not claims about the developers' use of formal game theory. Exact rules vary by edition and mode.

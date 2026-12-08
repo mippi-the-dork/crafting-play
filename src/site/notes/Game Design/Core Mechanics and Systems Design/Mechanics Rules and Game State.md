@@ -2,11 +2,11 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/mechanics-rules-and-game-state/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working foundation for describing mechanics and state. The definitions here are Crafting Play's operational vocabulary, not a proposed universal definition of game mechanics.
+> **Status: Established.** Working foundation for describing mechanics and state. The definitions here are Crafting Play's operational vocabulary, not a proposed universal definition of game mechanics.
 
 A designer says, "The player can open the door." An engineer asks, "Can they open it while it's locked? While it's moving? While someone else is operating it?" The answers aren't implementation details. They're part of the design. Quest progression is one application of this model. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest states and dependencies]] uses explicit transitions, optional flags and terminal states. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] applies these rules to accepted hits, protection and defeat conditions. [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared resources]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] examine cases where these actions can conflict. For puzzles, [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|rules and solution spaces]] shows how these state changes define which outcomes are reachable. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and state communication]] shows how the interface can expose those rules without revealing information the game intentionally hides.
 
-A mechanic is a designed way for an agent or a system to interact with and change the game. A rule is a condition or relationship governing what can happen. A state is the relevant information about the game at a particular moment. The terms overlap depending on the author. In *Defining Game Mechanics* (2008), Miguel Sicart describes mechanics in terms of methods used by agents to interact with the game, distinguishing them from the rules that constrain those interactions. Carlo Fabricatore's [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007) examines mechanics through the activities players carry out with them. Both are useful when thinking about what a player can actually do.
+A mechanic is a designed way for an agent or a system to interact with and change the game. A rule is a condition or relationship governing what can happen. A state is the relevant information about the game at a particular moment. The terms overlap depending on the author. In [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008), Miguel Sicart describes mechanics in terms of methods used by agents to interact with the game, distinguishing them from the rules that constrain those interactions. Carlo Fabricatore's [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://pure.hud.ac.uk/en/activities/gameplay-and-game-mechanics-design-a-key-to-quality-in-video-game/) (2007) examines mechanics through the activities players carry out with them. Both are useful when thinking about what a player can actually do.
 
 ## Break down a mechanic
 
@@ -75,6 +75,22 @@ An invariant is a condition the system is supposed to preserve. Examples include
 
 State conditions and transition rules help the team agree what has to remain true. Engineering decides how best to maintain that truth, including what happens when multiple requests occur at the same time.
 
+## Resolve conflicting requests against the same state
+
+Suppose a gate is closed, powered and unlocked. Two players request opening on the same simulation tick. The game needs only one transition from Closed to Opening. It doesn't need two animations, two charges for using the gate or two notifications claiming it has opened.
+
+For this example, accept requests in a declared order and evaluate each against the current committed state. The first changes Closed to Opening. The second sees Opening and receives an already-opening response. This is one possible contract, not a requirement for a particular threading or networking implementation.
+
+| Event | Expected committed result |
+|---|---|
+| Two open requests while Closed | One opening transition |
+| Repeat while Opening | No new transition or charge |
+| Power lost before open completes | Jammed, passage not yet available |
+| Motion completion arrives after jamming | Ignore the stale completion |
+| Power restored, reset accepted | Start a new opening operation |
+
+Track the identity of the active operation so a completion from a previous attempt can't reopen the gate after it was interrupted. A developer can then test that only a currently valid completion changes the route. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]].
+
 ## Design exercise
 
 Pick a familiar interaction, such as reloading a weapon, watering a plant or moving a piece on a board.
@@ -89,8 +105,8 @@ Try it with a friend using paper tokens. Ask them to perform actions you didn't 
 
 ## Further reading
 
-- Miguel Sicart, *Defining Game Mechanics* (2008), Game Studies 8(2).
-- Carlo Fabricatore, [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://eprints.hud.ac.uk/id/eprint/20927/) (2007).
+- Miguel Sicart, [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008), Game Studies 8(2).
+- Carlo Fabricatore, [*Gameplay and Game Mechanics Design: A Key to Quality in Videogames*](https://pure.hud.ac.uk/en/activities/gameplay-and-game-mechanics-design-a-key-to-quality-in-video-game/) (2007).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|Locomotion states and transitions]] applies these rules to grounded movement, airborne movement, hanging and other movement states.

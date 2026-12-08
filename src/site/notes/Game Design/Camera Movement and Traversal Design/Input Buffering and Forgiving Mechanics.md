@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/input-buffering-and-forgiving-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on protecting player intent around narrow timing and spatial boundaries.
+> **Status: Established.** Working chapter on protecting player intent around narrow timing and spatial boundaries.
 
 A player presses jump a little early and the character doesn't jump. They press again too late and fall. The player knows exactly what they want to do. The question is how strict the game should be about the timing.
 
@@ -17,7 +17,7 @@ Forgiving mechanics make reasonable allowances for imperfect execution. They don
 | Corner correction | Tries a small legal displacement around a collision edge. | Passing through blockers or changing intended routes. |
 | Landing assistance | Helps resolve a near miss under documented conditions. | Snapping to a platform the player didn't intend to reach. |
 
-Maddy Thorson discusses several of these techniques in *Celeste & Forgiveness*, including timing allowances, adjustments to the jump peak and corner handling. The appropriate thresholds depend on your game.
+Maddy Thorson discusses several of these techniques in [*Celeste & Forgiveness*](https://maddymakesgames.com/articles/celeste_and_forgiveness/index.html), including timing allowances, adjustments to the jump peak and corner handling. The appropriate thresholds depend on your game.
 
 ## Define the boundaries
 
@@ -72,6 +72,20 @@ Think of a pending request as a small record with its action, source context, cr
 | Action denied by lack of resource | Drop it or retain until expiry, with readable feedback. |
 | Controller context changes | Clear or explicitly transfer the request. |
 | Pause or slow motion | Specify simulation time or real time. |
+
+## Decide what a second press means
+
+Suppose an action first becomes legal on tick 6, and the buffer has an inclusive lifetime of three ticks. The player presses at tick 2, releases, then presses again at tick 4.
+
+If the latest press replaces the earlier one, the second request expires at tick 7 and executes at tick 6. If the first request is retained without replacement, it expires at tick 5 and neither press executes. Both rules can be implemented, but they serve different expectations.
+
+| Input policy | Expected result |
+|---|---|
+| Latest press replaces | One execution at tick 6 |
+| Retain first and discard subsequent presses | No execution |
+| Queue both independently | First expires, second executes at tick 6 |
+
+The last policy requires rules for multiple valid requests, consumption and any resource costs. Don't extend a request's expiry simply because the player continues holding the button unless that is the intended mechanic. See [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]].
 
 A 100 ms window represents about six 60 Hz intervals or three 30 Hz intervals. That doesn't mean an implementation using a fixed number of rendered frames will behave consistently across both rates. Record time in a defined clock and test on different frame rates and update schedules.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practice-exercise/","dg-note-properties":{},"title":"Game Feel Practice Exercise"}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and test cases.
+> **Status: Established.** Working chapter with practical examples and test cases.
 
 ## Signal Bench
 
@@ -93,6 +93,21 @@ Those are hypotheses, not results. Record actual accepted press times, missed at
 Extend the exercise by specifying a cancellation rule, an input device change or a second competing action. Define the rule before adding tests. This base model doesn't describe continuous input, multiple simultaneous presses, animation canceling or concurrency.
 
 Use [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]], [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] to move from this toy model into a real prototype. For longer movement and combat exercises, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]] and [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]].
+
+## 5. Extend the fixture with cancellation
+
+Keep variant D, including its 3-tick buffer and 2-tick confirmation delay. Now allow a cancellation event to clear an unaccepted request. Cancellation is processed before the eligibility check on its tick. It doesn't undo an activation that already succeeded. Use one press per trial as before.
+
+| Press | Cancel | Expected result |
+|---:|---:|---|
+| 2 | 3 | No activation |
+| 2 | 4 | No activation |
+| 2 | 5 | Accepted 4, confirmed 6 |
+| 1 | None | Accepted 4, confirmed 6 |
+
+The second case matters because cancellation and eligibility occur on the same tick. If you reverse their ordering, that case changes. The third case prevents an after-the-fact cancellation from reporting a failed activation when the gameplay has already committed.
+
+This is an extension to the paper rules, not part of the spreadsheet below. Don't assume the sheet simulates an event it has no input for.
 
 ## Premade spreadsheet
 
