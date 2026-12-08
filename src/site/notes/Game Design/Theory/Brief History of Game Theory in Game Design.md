@@ -20,9 +20,9 @@ The early mathematical work addresses specific problems, such as dividing an est
 
 Start with a real design problem. What can each player do, what does each player know, and what do they stand to gain or lose? [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance\|Game theory in video game design]] explains how to build a small model without confusing its predictions with the results of a playtest.
 
-## Through the Years: [Chronology of Game Theory](https://drive.google.com/file/d/1-SMx4CYlZT3HdEIi8LZVGXSinVY_Bi9I/view?usp=drive_link)
+## Through the Years: Chronology of Game Theory
 
-The linked chronology by Paul Walker (2012 version) provides a useful starting point for reading the history of the field. The examples and explanations below include later developments and applications to design.
+The chronology by Paul Walker (2012 version), listed in Further Reading, provides a useful starting point for reading the history of the field. The examples and explanations below include later developments and applications to design.
 
 ### Ancient to 1700s: Early Strategic Concepts
 
@@ -82,9 +82,9 @@ A Cournot equilibrium occurs when each firm's output is a best response to the o
 
 #### 1871: Charles Darwin and Evolutionary Game Theory
 
-Charles Darwin discussed sex ratios and selection in *The Descent of Man* (1871). The idea that the success of a reproductive strategy can depend on how common alternatives are is relevant to later evolutionary reasoning. The modern sex-ratio argument and formal evolutionary stable strategies were developed later.
+Charles Darwin discussed sex ratios and selection in *The Descent of Man* (1871). The idea that the success of a reproductive strategy can depend on how common alternatives are is relevant to later evolutionary reasoning. The modern sex-ratio argument and formal evolutionarily stable strategies were developed later.
 
-John Maynard Smith and George R. Price formalized the evolutionary stable strategy (ESS) idea in *The Logic of Animal Conflict* (1973). An ESS resists invasion by sufficiently rare alternative strategies under the model's conditions.[^ess] This is different from saying that a strategy is permanently unbeatable in every situation.
+John Maynard Smith and George R. Price formalized the evolutionarily stable strategy (ESS) idea in *The Logic of Animal Conflict* (1973). An ESS resists invasion by sufficiently rare alternative strategies under the model's conditions.[^ess] This is different from saying that a strategy is permanently unbeatable in every situation.
 
 Consider a competitive game's population of builds. If a build is everywhere, a good counter to it may become more valuable. That's an analogy to frequency-dependent payoffs, not evidence that a game's build distribution will necessarily reach an ESS.
 
@@ -118,9 +118,9 @@ Between 1921 and 1927, Emile Borel published work on games and mixed strategies,
 
 Borel obtained results for limited classes of games. The general finite two-player zero-sum result came with von Neumann's work.
 
-#### 1928: John von Neumann's "[On the Theory of Games of Strategy](https://drive.google.com/file/d/1Thk_uZ9Jx3C4TtSY7g7L2EOc0KnMGQRK/view?usp=drive_link)"
+#### 1928: John von Neumann's "On the Theory of Games of Strategy"
 
-John von Neumann proved the minimax theorem for finite two-player zero-sum games in 1928. With mixed strategies allowed, the largest payoff the maximizing player can guarantee equals the smallest upper bound the minimizing player can impose. This shared number is the value of the modeled game.
+John von Neumann proved the minimax theorem for finite two-player zero-sum games in 1928. With mixed strategies allowed, the largest payoff the maximizing player can guarantee equals the smallest upper bound the minimizing player can impose. This shared number is the value of the modeled game. The original German paper is *Zur Theorie der Gesellschaftsspiele* ([Springer publication and purchase record](https://link.springer.com/article/10.1007/BF01448847)); the English title above refers to a later translation.
 
 Don't apply the theorem unchanged to non-zero-sum games. A resource trade in which both players gain, for instance, doesn't have the same opposing-payoff structure.
 
@@ -134,37 +134,37 @@ When designing negotiations, ask what happens when agreement fails. A player wit
 
 Game theory developed into a more organized field, with explicit mathematical models and laboratory experiments.
 
-#### 1944: John von Neumann and Oskar Morgenstern's "[Theory of Games and Economic Behavior](https://drive.google.com/file/d/1rg9SMpAA3i4g9aWXDrJsLU4HHWWnd_jR/view?usp=drive_link)"
+#### 1944: John von Neumann and Oskar Morgenstern's "Theory of Games and Economic Behavior"
 
-Von Neumann and Morgenstern's *Theory of Games and Economic Behavior* (1944) established a broad mathematical framework for studying strategic interactions and their economic applications. It covers utility, strategies, expected outcomes, zero-sum games and coalition-based analysis. The framework makes assumptions explicit rather than claiming to predict every human choice.
+Von Neumann and Morgenstern's *Theory of Games and Economic Behavior* (1944) established a broad mathematical framework for studying strategic interactions and their economic applications. It covers utility, strategies, expected outcomes, zero-sum games and coalition-based analysis. The framework makes assumptions explicit rather than claiming to predict every human choice. Princeton University Press offers a [commemorative edition for purchase](https://press.princeton.edu/books/paperback/9780691130613/theory-of-games-and-economic-behavior).
 
-#### 1950-1951: John Nash's "[Non-Cooperative Games](https://drive.google.com/file/d/17aiWF9p5RyTYU4H_jL38Zx3CJUvPHNM5/view?usp=drive_link)"
+#### 1950-1951: John Nash's "Non-Cooperative Games"
 
-Nash introduced his equilibrium result in [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and developed non-cooperative games in his 1950 doctoral thesis. The linked journal paper, [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529), was published in 1951. The supplied PDF contains that journal article.
+Nash introduced his equilibrium result in [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and developed non-cooperative games in his 1950 doctoral thesis. The journal paper, *Non-Cooperative Games*, was published in 1951. The bibliographic entry in Further Reading identifies the publication.
 
 A [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]] is a strategy profile where no player can improve their own expected payoff by changing strategy alone, given the other players' strategies. Every finite game has at least one Nash equilibrium when mixed strategies are available.
 
 A Nash equilibrium needn't be fair, efficient or unique. It's a stability concept under specified assumptions. Learn how these models differ from coalition-based approaches in [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]].
 
-#### 1952: Merrill M. Flood's "[Some Experimental Games](https://drive.google.com/file/d/1aYZtMLdNfgbyvzizxRSTAW54OwF8YJ4i/view?usp=drive_link)"
+#### 1952: Merrill M. Flood's "Some Experimental Games"
 
-Merrill Flood and Melvin Dresher conducted an experiment in 1950 involving the payoff structure now associated with the Prisoner's Dilemma. Flood reported experimental games in a 1952 RAND memorandum, *Some Experimental Games*, followed by a 1958 journal publication of the same title.[^flood]
+Merrill Flood and Melvin Dresher conducted an experiment in 1950 involving the payoff structure now associated with the Prisoner's Dilemma. Flood reported experimental games in a 1952 RAND memorandum, [*Some Experimental Games*](https://www.rand.org/pubs/research_memoranda/RM789-1.html), followed by a 1958 journal publication of the same title.[^flood]
 
 The dilemma highlights a conflict between individual incentives and collective outcomes. Both players can be better off if both cooperate, even though defection is individually advantageous regardless of the other's action in the standard one-shot game. [[Game Design/Theory/Repeated Games and Strategies\|Repeated games]] explain why future interactions can change the incentives.
 
-#### 1956: Melvin Dresher's "[Theory of Games of Strategy](https://drive.google.com/file/d/17okq915hnul1FMo4CNkvNmN3SqXJRdES/view?usp=drive_link)"
+#### 1956: Melvin Dresher's "Theory of Games of Strategy"
 
-Dresher helped develop mathematical and experimental work on games at RAND. The linked *Theory of Games of Strategy* is a 1956 RAND paper (P-994).
+Dresher helped develop mathematical and experimental work on games at RAND. [*Theory of Games of Strategy*](https://www.rand.org/pubs/papers/P994.html) is a 1956 RAND paper (P-994), available through RAND's public archive.
 
-His connection to the Prisoner's Dilemma is especially relevant to the study of cooperation under individual incentives. That doesn't make the dilemma a formal cooperative game, and the supplied paper shouldn't be cited as the origin of coalition theory. For mathematical coalition analysis, start with von Neumann and Morgenstern and the later work of Lloyd Shapley.
+His connection to the Prisoner's Dilemma is especially relevant to the study of cooperation under individual incentives. That doesn't make the dilemma a formal cooperative game, and the paper shouldn't be cited as the origin of coalition theory. For mathematical coalition analysis, start with von Neumann and Morgenstern and the later work of Lloyd Shapley.
 
 ### 1960s: Empirical Studies and Applications
 
 Researchers increasingly compared mathematical predictions with decisions people actually made in controlled experiments.
 
-#### 1960: Lester B. Lave's "[An Empirical Description of the Prisoner's Dilemma Game](https://drive.google.com/file/d/1I4nwq_VjuzBYSeNyDkocoTr5zsoHBZwS/view?usp=drive_link)"
+#### 1960: Lester B. Lave's "An Empirical Description of the Prisoner's Dilemma Game"
 
-Lester B. Lave's 1960 RAND report, *An Empirical Description of the Prisoner's Dilemma Game*, investigates this problem experimentally. His later journal article, *An Empirical Approach to the Prisoners' Dilemma Game*, appeared in 1962. These are distinct bibliographic entries.
+Lester B. Lave's 1960 RAND report, *An Empirical Description of the Prisoner's Dilemma Game*, investigates this problem experimentally. His later journal article, *An Empirical Approach to the Prisoners' Dilemma Game*, appeared in 1962 ([publisher record](https://academic.oup.com/qje/article-abstract/76/3/424/1886515)). These are distinct bibliographic entries. An authorized public copy of the 1960 report hasn't been verified, so its bibliographic entry is retained without a download link.
 
 #### Background on Lester B. Lave
 
@@ -342,6 +342,19 @@ flowchart TD
 
 Read [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value]] before modeling random outcomes, or [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#Compare the reward for leaving a coalition\|the coalition reward example]] for agreements. The historical sequence is useful for learning why these tools differ. It is not a list of steps every game must implement.
 
+## Separate a historical source from a design interpretation
+
+A theorem can be useful long before a developer adopts it explicitly. Keep those claims separate when writing a design analysis.
+
+| Claim | Evidence required |
+|---|---|
+| A mathematical result was published | Original paper or verified publication record |
+| A rule appears in a game | Official rules, documentation or reproducible observation |
+| The rule resembles a formal model | The writer's stated assumptions and reasoning |
+| Developers used that model | A direct developer account or production evidence |
+
+A payoff matrix you build for a game is your interpretation. Showing that a mechanic creates the same incentives as a mathematical example doesn't prove how that mechanic was originally designed.
+
 ## Further Reading
 
 - Paul Walker, *A Chronology of Game Theory* (September 2012).
@@ -353,7 +366,7 @@ Read [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Dis
 - John von Neumann, *On the Theory of Games of Strategy* (1928).
 - Frederik Zeuthen, *Problems of Monopoly and Economic Warfare* (1930).
 - John von Neumann and Oskar Morgenstern, *Theory of Games and Economic Behavior* (1944).
-- John F. Nash, [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529) (1951).
+- John F. Nash, [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48) (1950) and *Non-Cooperative Games*, Annals of Mathematics 54(2), pp. 286-295 (1951).
 - Merrill M. Flood, *Some Experimental Games* (1952 RAND memorandum, 1958 journal article).
 - Melvin Dresher, *Theory of Games of Strategy* (1956 RAND paper).
 - Lester B. Lave, *An Empirical Description of the Prisoner's Dilemma Game* (1960 RAND paper) and *An Empirical Approach to the Prisoners' Dilemma Game* (1962).

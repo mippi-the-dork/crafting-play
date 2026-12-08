@@ -60,6 +60,24 @@ The key is to reduce the effect of the disruptive action without requiring the a
 
 A game with destructive friendly abilities needs clear allowances and recovery, not a generic promise that every teammate will behave. Define safe test scenarios with synthetic accounts and review the rules with the people responsible for player safety. See [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
 
+## Test a legitimate use and a harmful use together
+
+In a co-op construction prototype, a teammate can close a gate to keep enemies away from a shared base. Closing the gate is useful until another teammate needs to get through it. Removing the action entirely would eliminate the useful defense as well as the misuse.
+
+| Situation | Desired outcome |
+|---|---|
+| Enemy approaching | Defender can close the gate |
+| Ally left outside | Ally has a reliable way to re-enter |
+| Ally needs to leave | Defender can't indefinitely prevent departure |
+| Gate owner disconnects | Access doesn't depend on the absent player |
+
+Ask QA to test each transition, including the defender leaving while the gate is closed. If the only way to recover is to abandon the match, estimate what the affected participant loses. A player shouldn't have to sacrifice earned progress to escape an avoidable interaction.
+
+> [!TIP] Keep the protective mechanic useful
+> Evaluate every protective rule against the legitimate action it limits. An automatic gate that opens for every approaching actor may remove the reason the gate was built in the first place.
+
+See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives and resources]] for ownership rules.
+
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).

@@ -69,6 +69,21 @@ Suppose 20 players enter a tutorial room. Twelve complete it, five leave the roo
 
 The observed completion fraction by the cutoff is 12 of 20, or 60%. Among the 17 resolved observations, 12 completed, about 70.6%. Neither number alone gives the eventual completion rate for all 20. Keep the observation window and unresolved cases visible. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] to understand why people stopped.
 
+## A higher report rate can mean several things
+
+A fictional online game receives 40 distinct reports concerning 2,000 eligible matches before a reporting interface change and 60 concerning another 2,000 afterward. The number of matches with any report isn't known; multiple reports may concern the same match.
+
+| Measure | Before | After |
+|---|---:|---:|
+| Reports per 100 eligible matches | 2 | 3 |
+| Matches with a confirmed violation | Unknown | Unknown |
+
+Reports per 100 matches increased by one, or 50% relative to the earlier value. That doesn't establish an increase in violations. The new interface may be easier to use, the populations may differ, or the incidence of disruptive play may have changed.
+
+Distinguish the number of reports, number of distinct reported incidents, number reviewed, number confirmed and number corrected. For confirmed incidents, distinguish the reporting window from the resolution window; an incident still under review isn't a negative result.
+
+See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It#A report isn't a finding|the example of false flags]] for a separate measurement problem involving the rate of actual violations.
+
 ## Further reading
 
 - NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), confidence intervals for proportions and exploratory data analysis.

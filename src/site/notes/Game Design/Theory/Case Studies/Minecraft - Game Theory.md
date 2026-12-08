@@ -145,7 +145,7 @@ In a Stackelberg-style model, a leader commits to an action first and a follower
 
 Suppose a leader builds public infrastructure before a second group decides whether to duplicate or trade for its output. Model the follower's response to each possible investment, then evaluate the leader's choices. If resources are widely available or other suppliers can enter easily, early investment may not create enduring market power. The result is a hypothesis about a configured server.
 
-## Evolutionary Stable Strategies (ESS) and Macro-Automation
+## Evolutionarily Stable Strategies (ESS) and Macro-Automation
 
 ### 1. The Shift from Manual Labor to Automated Optima
 
@@ -157,7 +157,7 @@ To make an evolutionary model, define what reproduction, imitation or strategy a
 
 ## Spatial Information Asymmetry and Chunk-Level Fog of War
 
-### 1. Infinite Voxel Geography and Hidden Architectures
+### 1. Large Voxel Worlds and Hidden Architectures
 
 World size and hidden underground structures can create incomplete knowledge. Chunks organize the world technically, but they aren't a formal fog-of-war system. Visibility, travel, map items, permissions and access to information all affect what players know. Use the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to separate intended uncertainty from unclear interaction feedback.
 
@@ -272,6 +272,25 @@ flowchart TD
 
 The model is independent of Minecraft's actual crop growth. Compare a version with visible shared stock against one where players cannot see the reserve. Then compare a collection limit with a voluntary agreement. Decide whether the desired activity is negotiation, individual planning or simply harvesting. The [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Reproduce the balance model in a spreadsheet\|resource balance model]] helps examine the rate mismatch before adding player decisions.
 
+## When a first move becomes a commitment
+
+Imagine an optional server economy with two suppliers. One supplier can build a large workshop or a small one. A second supplier observes the completed investment, then decides to trade with the first or build a competing workshop. Assume the investment can't be undone before the second decision.
+
+| First supplier | Second supplier | Payoffs (first, second) |
+|---|---|---:|
+| Large | Trade | (6, 3) |
+| Large | Compete | (1, 1) |
+| Small | Trade | (2, 2) |
+| Small | Compete | (3, 4) |
+
+Work backward. After a large investment, the second supplier prefers trade (3 over 1). After a small investment, competition is preferable (4 over 2). Knowing these responses, the first supplier chooses the large workshop for a payoff of 6 rather than 3.
+
+This is a sequential game solved by backward induction under specified assumptions. It's a simplified commitment example, not the full Stackelberg quantity competition model. The numbers are invented and don't represent vanilla Minecraft prices.
+
+If the first supplier can dismantle the workshop at no cost before the choice is resolved, or if the second supplier can't see the investment, the model needs to change. Moving first alone doesn't establish an advantage.
+
+Test the same allocation with visible and hidden commitment. Record what the second player knew, whether the first player's decision was reversible, and whether new information changed the response. See [[Game Design/Theory/Game Theory|Game Theory]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|Shared Objectives and Resources]].
+
 ### References
 
-Mojang Studios, *All Game Modes in Minecraft* and *Spawning and Dying in Minecraft*. Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
+Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.

@@ -53,3 +53,19 @@ A timed contest accepts scoring actions before an authoritative cutoff. At 9.990
 Specify the basis for evaluation before testing. Check a simultaneous score from each team, a delayed result, a repeated score request and a client displaying a result before it is confirmed. Where outcomes are irreversible, work with engineering to make the transition from active match to final record unambiguous.
 
 Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] to define the timing contract. Review the player-facing explanation in [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
+
+## Separate the contest result from the investigation
+
+A fictional ranked match ends with Team A winning 5 to 4. One participant is reported after the result is recorded. The report is a request to investigate, not a finding. Decide separately what happens to the result, the participants' progression and any account action.
+
+| State | What needs to be defined |
+|---|---|
+| Result recorded | Who can see the result and whether it's provisional |
+| Investigation open | Whether rank changes are held or applied normally |
+| Violation confirmed | Which competitive outcomes can be corrected |
+| No violation found | Preserve legitimate results |
+| Decision reversed | Restore affected records and explain the correction |
+
+A correction to the standings doesn't necessarily make affected players whole. They may have lost an opportunity to qualify or spent limited entry resources. Define the recovery rule before the first ranked season rather than improvising a different remedy for each incident.
+
+Design owns the competitive consequences and player explanation in collaboration with the enforcement and operations owners. Security and moderation determine evidence requirements; engineering owns authoritative records and implementation. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It|cheating prevention]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery and compensation]].

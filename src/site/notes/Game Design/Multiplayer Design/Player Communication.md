@@ -53,6 +53,20 @@ Prototype the communication rule alongside the mechanic. A marker that becomes o
 
 Playtest with voice disabled, then with voice enabled. Look for what each participant understands, who initiates decisions and how quickly a misunderstood message can be corrected. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] to check the communication contract.
 
+## Decide what a message can prove
+
+A player in a hidden-information game marks a room as dangerous. The recipients need to understand whether that marker means the player witnessed an enemy, suspects one is present or simply wants to avoid the area.
+
+| Message | Meaning |
+|---|---|
+| Enemy seen | The sender reports a recent observation |
+| Suspected danger | The sender has an inference or concern |
+| Avoid this route | The sender requests a different action |
+
+Don't make all three messages identical if the distinction affects the choice. On the other hand, don't force players to select from a long vocabulary when a single marker is enough to coordinate a low-risk action.
+
+Test with one inaccurate report, one stale report and one correct report. Ask recipients what they believe and how they would respond. A message transmitted successfully isn't necessarily a message understood correctly. See [[Game Design/Theory/Case Studies/Among Us - Game Theory|the Among Us case study]] for information and suspicion.
+
 ## Further reading
 
 - Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).

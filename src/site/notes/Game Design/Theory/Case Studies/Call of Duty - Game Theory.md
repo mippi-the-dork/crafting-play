@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/call-of-duty-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This case study uses Call of Duty: Modern Warfare III (2023) multiplayer as its main reference. Other titles, modes and patches can change the rules.
+> **Status: Established.** This case study uses Call of Duty: Modern Warfare III (2023) multiplayer as its main reference. Other titles, modes and patches can change the rules.
 
 Call of Duty is a useful study of how information, positioning and reward structures affect competitive play. The question isn't whether its developers explicitly used game theory. It's whether a designer can use [[Game Design/Theory/Game Theory\|Game Theory]] to examine the strategic consequences of the game's rules. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|Fortnite case study]] examines related positioning decisions under a shrinking play area, rather than a fixed team objective.
 
@@ -14,7 +14,7 @@ Team Deathmatch rewards team eliminations, and individual fights contribute to t
 
 ### 2. Objective-Based Tactical Modes
 
-In Modern Warfare III's Domination, teams capture control points to earn score. Hardpoint uses a rotating objective that scores while a team controls it. Search and Destroy uses round-based plant and defuse objectives with limited lives within a round. These rules change the value of time, location and survival.
+In Modern Warfare III's Domination, teams capture control points to earn score. Hardpoint uses a rotating objective that scores while a team controls it. Search and Destroy uses round-based plant and defuse objectives with one life per player in a round. These rules change the value of time, location and survival.
 
 ### 3. Loadout Customization and Asymmetric Variables
 
@@ -40,13 +40,13 @@ A player rarely knows every opponent's position. Sound, sightlines, minimap rule
 
 ### Nash Equilibrium in Call of Duty
 
-A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses under a particular payoff model. Common tactics, frequent weapon choices or rapidly changing strategies aren't proof of equilibrium.
+A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual best responses under a particular payoff model. Common tactics, frequent weapon choices or rapidly changing strategies aren't proof of equilibrium. The two strategy categories below are possible responses, not established equilibria.
 
-#### 1. Aggressive / Rushing Strategy Equilibrium
+#### 1. Aggressive / Rushing Strategy
 
 Early pressure may deny the enemy a useful position and create information. But it can also expose the player or leave an objective undefended. If the opponent's response changes, so does the value of rushing.
 
-#### 2. Defensive / Holding Strategy Equilibrium
+#### 2. Defensive / Holding Strategy
 
 Defending a position may create an advantage through cover, familiar angles and teammates. If the opponent can rotate to a different objective, use equipment or take another route, holding is not automatically optimal.
 
@@ -178,6 +178,27 @@ In a fictional team objective prototype, one player can defend the capture area 
 
 Record the objective state before the decision and after the engagement. Counting eliminations without recording what the team needed at that moment may reward the wrong behavior in the design review. See [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared objectives and resources]].
 
+## Work backward from the objective rotation
+
+Activision's Hardpoint guide recommends learning the order of objective locations. The following fictional greybox example demonstrates why that knowledge can matter. It isn't an estimate of travel times or scoring rates in a real Call of Duty map.
+
+Assume the current point expires in 12 seconds. A teammate needs eight seconds to travel to the next location and three seconds to get into a useful defensive position.
+
+$$t_{	ext{latest departure}}=12-8-3=1\ 	ext{s}$$
+
+| Leave after | Position ready after | Relative to rotation |
+|---:|---:|---|
+| 0 s | 11 s | 1 s early |
+| 1 s | 12 s | On time |
+| 4 s | 15 s | 3 s late |
+
+The player who leaves immediately might surrender useful time on the old point; the one who stays might arrive too late to establish a defense. A teammate holding the old point can change that decision. These are readiness times, not predicted control seconds or guaranteed score.
+
+> [!TIP] Test both ends of a rotation
+> Record the control state at the old and new objectives, the time each role reaches its useful position and the cost of leaving. A faster rotation isn't automatically a better team decision.
+
+Greybox two routes with different exposure and travel times. Run the same objective configuration twice, changing only the travel time of one route. Ask whether the team can still split its attention between finishing the old objective and preparing the new one.
+
 ### References
 
-Activision, *Modern Warfare III Multiplayer: How to Play*, *Multiplayer Mode: Hardpoint*, *Modern Warfare III Mode: Domination*, and *In-Game Terms* (Modern Warfare III, 2023). These describe specific player-facing rules rather than internal algorithms.
+Activision, official Modern Warfare III (2023) guides: [Multiplayer: How to Play](https://www.callofduty.com/guides/training/call-of-duty-modern-warfare-III-training-multiplayer-how-to-play), [Hardpoint](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-hardpoint), [Domination](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-modes-guides-domination), [Search & Destroy](https://www.callofduty.com/guides/multiplayer-modes/call-of-duty-modern-warfare-iii-play-guides-modes-search-destroy), [Weapons and Loadouts](https://www.callofduty.com/guides/multiplayer-pre-game/call-of-duty-modern-warfare-III-campaign-play-guides-weapons-loadouts), and [In-Game Terms](https://www.callofduty.com/guides/getting-started/call-of-duty-modern-warfare-iii-play-guides-getting-started-in-game-terms). These describe specific player-facing rules rather than internal algorithms.

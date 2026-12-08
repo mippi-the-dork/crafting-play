@@ -195,8 +195,42 @@ Don't judge success by ban counts alone. More bans could mean better detection, 
 
 Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] to record changes and their side effects. Some players will still seek unfair advantages regardless of the design. Keep testing against abuse throughout production.
 
+## A report isn't a finding
+
+Suppose a test set contains 10,000 player-matches, each independently labeled according to the competition's rules. A player-match is one player's participation in one match. In this hypothetical test, 100 contain a violation. A review system flags 90% of the violations and 1% of the legitimate player-matches.
+
+| Actual state | Flagged | Not flagged |
+|---|---:|---:|
+| Violation (100) | 90 | 10 |
+| Legitimate (9,900) | 99 | 9,801 |
+| Total | 189 | 9,811 |
+
+Only 90 of the 189 flags, approximately 47.6%, correspond to a violation. The other 99 are false flags. Ten violations are still missed. These are invented values, not estimates of any live anti-cheat system.
+
+The probability of a flag given a violation isn't the probability of a violation given a flag. When actual violations are uncommon, even a small false-positive rate may produce a substantial review burden.
+
+> [!WARNING] Don't turn a design metric into an enforcement rule
+> Reports, unusual statistics and automated flags aren't interchangeable with established violations. Enforcement requires appropriate evidence standards, specialist review, privacy safeguards and a way to correct mistakes.
+
+Track exposure to confirmed violations per eligible match, review outcomes per evaluated flag, time to resolution and the effect of changes on legitimate players. Use the same eligibility criteria and observation window when comparing cohorts. The [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement chapter]] covers denominators.
+
+## Test the incentive, not the accusation
+
+Imagine a competitive cooperative mode where an optional personal reward encourages players to ignore the team objective. Don't immediately classify that behavior as cheating. First establish whether the behavior is permitted. If it is, the reward structure itself may be the problem.
+
+| Test condition | Design question |
+|---|---|
+| Personal reward only | Does the team objective lose participants? |
+| Shared reward only | Can someone receive rewards without useful contribution? |
+| Combined reward | Does useful support count even without a final hit? |
+| Interrupted participation | Can a legitimate disconnect invalidate earned credit? |
+
+Keep the map, opponent difficulty and objective rules fixed when comparing the reward conditions. Define useful participation before the test and inspect the actions behind the score. If a change reduces prohibited behavior but also makes legitimate play harder, include that cost in the decision.
+
+See [[Game Design/Multiplayer Design/Competitive Integrity|competitive integrity]] for result contracts and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing|abuse case testing]] for test fixtures.
+
 ### Further reading
 
-- Riot Games, *VALORANT Anti-Cheat: What, Why, and How* (2020). A developer account of layered cheat prevention, detection and measurement.
-- Valve, *Anti-cheat and Game Bans*, Steamworks Documentation. Technical recommendations and enforcement scope.
+- Riot Games, [*VALORANT Anti-Cheat: What, Why, and How*](https://playvalorant.com/en-gb/news/dev/valorant-anti-cheat-what-why-and-how/) (2020). A developer account of layered cheat prevention, detection and measurement.
+- Valve, [*Anti-cheat and Game Bans*](https://partner.steamgames.com/doc/features/anticheat), Steamworks Documentation. Technical recommendations and enforcement scope.
 - Riot Games, *Community Pact*. Examples of distinctions among prohibited competitive behaviors.

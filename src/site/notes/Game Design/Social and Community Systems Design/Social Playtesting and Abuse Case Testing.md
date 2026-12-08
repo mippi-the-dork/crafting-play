@@ -78,3 +78,20 @@ Responsible owner:
 For repeated unwanted offers, test the declared request limits without exposing real players to harassment. Include legitimate accessibility input patterns so the test does not accidentally penalize someone for interacting slowly or differently.
 
 A product may need specialist safety testing beyond a designer's game mechanic fixture. Do not treat a table of expected outcomes as an approved conduct policy. See [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals#Trace a report without exposing a player\|the report flow]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|the fixture chapter]].
+
+## Run the same case from both perspectives
+
+A fictional guild inventory permits officers to approve requests for shared materials. The designer wants officers to manage limited resources without giving them an opportunity to strand a member's personal items.
+
+Start with two synthetic members and one synthetic officer. Each member contributes three personal items to a common project, then requests withdrawal before the contribution becomes final. Run the same fixture twice, exchanging the member accounts. The expected result must depend on the stated permission and ownership rules, not the test operator's personal relationship with the officer.
+
+| Observer | Evidence |
+|---|---|
+| Requester | Can see whether the request was granted, declined or pending |
+| Officer | Can see available resources and authorized decisions |
+| Other member | Doesn't receive private details of another person's request |
+| QA | Can compare expected item ownership with the authoritative record |
+
+Repeat with the officer absent, with a request arriving during approval, and after a permissions change. Use scripted accounts and fictitious identities; don't recruit someone to endure actual harassment or reveal private player information. A failed case is evidence about the product, not a judgment of the tester.
+
+Link the result to the relevant [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|ownership specification]] and record the safeguard that failed rather than only the visible symptom.
