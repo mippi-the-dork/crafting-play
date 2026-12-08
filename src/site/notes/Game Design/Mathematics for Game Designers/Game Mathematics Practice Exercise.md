@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/game-mathematics-practice-exercise/","dg-note-properties":{},"title":"Game Mathematics Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original worked exercise connecting math, tuning and verification.
+> **Status: Established.** Original worked exercise connecting math, tuning and verification.
 
 ## Relay Turret
 
@@ -78,7 +78,7 @@ For (4, 3), the sight line crosses x = 2 at y = 1.5, outside the wall. For (4, 2
 
 Now change the timing. Start with the original 0.5-second shot interval and make a target lose eligibility from time 0.4 through 0.8 seconds inclusive. Under a fixed schedule that skips ineligible shots without resetting the timer, the shots at 0.5, 1.0 and 1.5 seconds result in zero, one and one accepted shots respectively. The first accepted shot occurs at 1.0 seconds.
 
-If the firing timer should instead reset whenever a target is lost, specify when it restarts and calculate the new first shot time. Don't reuse the original expected defeat time in either case. Both policies change when accepted shots can occur.
+If the firing timer resets whenever a target is lost, specify when it restarts. For example, if eligibility is regained at a recorded event at 0.9 seconds and the timer restarts then, the first shot occurs at 1.4 seconds. The fixed schedule would still produce its first accepted shot at 1.0 seconds. Don't reuse the original expected defeat time in either case. Both policies change when accepted shots can occur.
 
 | What to inspect | Expected evidence |
 |---|---|
@@ -117,12 +117,18 @@ $$
 
 The result is 1.736 simulation seconds. The original model averaged 1.32 seconds, so an average-damage shortcut would miss the exact effect of the discrete hit thresholds.
 
+## Variant: change the damage weight
+
+Return to 24 health. Change tickets 7 through 9 to high damage, leaving tickets 0 through 6 at low damage. The high-shot probability is now 0.3. The probability of defeat on the second shot is 1 - 0.7² = 0.51. The other 49% of runs end on the third shot.
+
+The expected number of accepted shots is 2(0.51) + 3(0.49) = 2.49. With continuous eligibility and the same interval of 0.5 seconds, the expected defeat time is 1.245 seconds. Compare this change with reducing the shot interval instead. The two changes may affect the same average time but produce different damage feedback and movement opportunities.
+
 ### Verify your model
 
 - [ ] Every accepted shot draws exactly one ticket.
 - [ ] The run ends immediately when cumulative damage meets the health threshold.
 - [ ] No further shots or ticket draws occur after defeat.
-- [ ] The probabilities of first defeat on shots two, three and four sum to one.
+- [ ] The probabilities of first defeat sum to one for each health and ticket-weight variant.
 - [ ] Replaying the original 24-health case gives the original distribution.
 
 If a target becomes ineligible and shots are skipped, the distribution of accepted shots isn't necessarily the distribution of elapsed time. Return to the obstruction and timing exercise to define that schedule separately.

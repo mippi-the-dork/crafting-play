@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/nash-equilibrium/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers the basic concept, worked examples and applications in game design.
+> **Status: Established.** This page covers the basic concept, worked examples and applications in game design.
 
 ## **Understanding Nash Equilibrium**
 
@@ -20,7 +20,7 @@ John Nash introduced the concept in his 1950 paper, [*Equilibrium Points in N-Pe
 
 ### **Definition and Key Characteristics**
 
-A Nash equilibrium is a set of strategies in which each player's strategy is a best response to the strategies chosen by everyone else.
+A Nash equilibrium is a strategy profile (one strategy for each player) in which each player's strategy is a best response to the strategies chosen by everyone else.
 
 A few terms matter here.
 
@@ -75,6 +75,8 @@ Consider another hypothetical encounter. Two players must choose a route through
 | Right | (0, 0) | (3, 3) |
 
 Both choosing Left and both choosing Right are pure-strategy equilibria. Neither player benefits from moving alone. Left gives them a better shared result, but if they expect each other to go Right, neither has a reason to switch. This example is symmetric, meaning swapping the players doesn't change the payoff structure. Symmetry itself doesn't guarantee multiple equilibria.
+
+There is also a mixed equilibrium. If B chooses Left with probability p, A expects 4p from Left and 3(1 - p) from Right. Equating them gives p = 3/7. If A uses the same probability, both are best responding and each expects 12/7. The mixed result is worse for both than either coordinated pure equilibrium. Randomizing isn't always a desirable solution to a coordination problem.
 
 **Coordination and Conflict**
 
@@ -147,7 +149,7 @@ A scripted dialogue tree alone isn't proof of an equilibrium. [[Game Design/Fram
 
 ### Implications for Game Design
 
-An equilibrium may feature one dominant strategy, multiple strategies, or a mix. If one loadout crowds out every other interesting option, investigating its incentives can help. The designer still has to decide what strategic diversity, counterplay and fairness mean for the game.
+An equilibrium can involve pure strategies, mixed strategies or both across the players. A dominant strategy is a best response regardless of what the other players choose. Neither route in the coordination example is dominant. If one loadout crowds out every other interesting option, investigating its incentives can help. The designer still has to decide what strategic diversity, counterplay and fairness mean for the game.
 
 ## Designing for Nash Equilibrium
 
@@ -334,7 +336,7 @@ Write the same interaction as a strategic-form table. The defender's strategy sp
 | Bypass | (2, 1) | (2, 1) |
 | Approach | (0, 0) | (4, 3) |
 
-Bypass and block is a Nash equilibrium: the attacker can't improve by approaching, and the defender's choice has no effect if the attacker bypasses. Approach and allow is another Nash equilibrium. But only the latter is subgame perfect.
+Bypass and block is a Nash equilibrium: the attacker can't improve by approaching, and the defender's choice has no effect if the attacker bypasses. Approach and allow is another pure-strategy Nash equilibrium. There are mixed-strategy Nash equilibria too: if the attacker always bypasses and the defender plans to block with probability at least 1/2, approaching is worth at most 2. Only approach and allow is subgame perfect.
 
 ### Solve from the last decision first
 
@@ -355,7 +357,7 @@ See [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Impor
 
 ## References
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). Authorized electronic-access site; see section 6.2, Subgame Perfect Equilibrium.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). The authors provide authorized electronic access. See sections 2.2 and 6.2 for Nash equilibrium and subgame perfection.
 
 - Nash, John F., Jr. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Nash, John (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.

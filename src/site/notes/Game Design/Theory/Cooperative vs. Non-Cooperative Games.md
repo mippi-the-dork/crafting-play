@@ -39,7 +39,7 @@ Imagine three expedition characters, A, B and C. Alone, each can earn 2 units of
 | Any pair | 7 |
 | All three | 12 |
 
-An allocation of (4, 4, 4) gives each player more than working alone, and any pair receives 8, more than it could earn by leaving. The total is 12. Under these assumptions, no coalition can improve the payoff of all its members by separating. This is an example of an allocation in the core, the set of allocations no coalition can block. An allocation of (8, 2, 2) is unstable by this test because B and C could earn 7 together instead of 4.
+An allocation of (4, 4, 4) gives each player more than working alone, and any pair receives 8, more than it could earn by leaving. The total is 12. Under these assumptions, no coalition can improve the payoff of all its members by separating. This is an example of an allocation in the core, the set of feasible full-coalition allocations no coalition can block. In this transferable-utility model, a coalition blocks an allocation if it can divide its own value so that every member receives strictly more. An allocation of (8, 2, 2) is unstable by this test because B and C could earn 7 together instead of 4.
 
 This does not tell us what a real party will agree on. It helps inspect the incentives. Other solution concepts, including the Shapley value (which averages marginal contributions over orders of joining), answer different questions. Real games often include rewards that cannot be divided, such as a unique item, status or story choice.
 
@@ -66,7 +66,7 @@ These games are examples of shared-goal gameplay. Their rules can also be analyz
 
 | Game | Shared task | Design lesson |
 |---|---|---|
-| Pandemic | Players use distinct roles to contain disease outbreaks and discover cures. | Limited actions and a shared state make prioritization a group problem. |
+| [Pandemic](https://www.zmangames.com/game/pandemic/) | Players use distinct roles to contain disease outbreaks and discover cures. | Limited actions and a shared state make prioritization a group problem. |
 | Overcooked | Prepare and serve meals under time pressure. | Chopping, cooking and delivering can become bottlenecks for one another. |
 | Forbidden Island | Retrieve four treasures and escape before the island floods. | A changing shared environment makes timing and resource use meaningful. |
 | Gloomhaven | Tactical scenarios within a campaign, with distinct character abilities and individual goals. | Shared success can coexist with personal incentives and incomplete information. |
@@ -362,6 +362,8 @@ $$
 
 That gives approximately 4.67, 3.17 and 2.17 credits. The exact fractions sum to 10. The rounded figures sum to 10.01, so a game paying out whole credits or hundredths needs a rounding rule.
 
+If the smallest unit is one hundredth of a credit, first round down to 4.66, 3.16 and 2.16. That leaves two hundredths undistributed. All three exact shares have the same fractional remainder, so use a declared tie-breaking order. Giving the two hundredths to A and B yields (4.67, 3.17, 2.16), which sums to 10. Check that the implemented division still meets the coalition constraints. If jobs repeat, consider rotating the tie-breaking order so that the same role doesn't always lose the fraction.
+
 ### Check whether the allocation is stable
 
 A contribution-based allocation and an allocation in the core aren't necessarily the same thing. Compare each coalition's proposed share with what it could produce independently.
@@ -391,7 +393,7 @@ Compare three implementations:
 | Shared escrow | The system holds the salvage until the agreed distribution. |
 | Immediate role payout | Each member receives a share when the job completes. |
 
-The first is a strategic interaction with an unenforced promise. The latter two change the feasible actions and payoffs; they can make an agreement binding. A non-cooperative game model can also represent the enforcement mechanism explicitly. The game being played in a team doesn't determine which formal model is appropriate.
+The first is a strategic interaction with an unenforced promise. The latter two change the feasible actions and payoffs. They can make an agreement binding. A non-cooperative game model can also represent the enforcement mechanism explicitly. The game being played in a team doesn't determine which formal model is appropriate.
 
 Test departures, disconnections and disagreements over eligibility. The design team specifies who has a claim on the reward, when that claim becomes final and what constitutes cancellation. Engineering determines how to preserve those guarantees.
 

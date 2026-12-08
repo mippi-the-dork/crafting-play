@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/graphs-paths-and-reachability/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use nodes and connections to reason about routes and dependencies.
+> **Status: Established.** Use nodes and connections to reason about routes and dependencies.
 
 A level designer wants to know which doors are reachable after the player gets a key. Drawing the whole world in detail isn't necessary to answer the connectivity question.
 
@@ -18,9 +18,9 @@ A graph is a collection of nodes and edges. A node can represent a room, a quest
 | B to D | 7 |
 | C to D | 2 |
 
-The fewest connections from A to D is two, via B or C. The cheapest route is A, B, C, D with cost 5. Counting connections alone would miss it.
+The fewest connections from A to D is two, via B or C. The cheapest route is A, B, C, D with cost 5. Counting connections alone would miss it. A to B to D costs 9, and A to C to D costs 7. A to B to C to D costs 2 + 1 + 2 = 5.
 
-Breadth-first search visits nodes in order of their distance measured in edges, making it useful for reachability and shortest paths when edge costs are equal. Dijkstra's algorithm finds minimum cost routes with nonnegative edge weights. A* can use a heuristic, an estimate of remaining cost, to guide the search. Its optimality depends on details including the heuristic and how revisiting nodes is handled.
+Breadth-first search visits nodes in order of their distance measured in edges, making it useful for reachability and shortest paths when edge costs are equal. Dijkstra's algorithm finds minimum cost routes with nonnegative edge weights. A* can use a heuristic, an estimate of remaining cost, to guide the search. For minimum-cost paths with nonnegative edge weights, use a nonnegative heuristic that never overestimates the remaining cost and is zero at the goal. Allow a node to be reopened when a cheaper path to it is found, or use a consistent heuristic if the implementation never reopens closed nodes. Stop when the goal is removed from the minimum-priority queue, not when it is first discovered. A heuristic is consistent when its estimate at a node is no greater than the cost of any outgoing edge plus the estimate at its destination.
 
 The same weighted graph as the table. Going through B and C costs 5, even though it takes more edges than the two-edge routes.
 
@@ -86,4 +86,4 @@ If the lift route is supposed to lead to the exit, the first choice is a softloc
 > [!TIP] Track only state that matters to reachability
 > A character's current costume may be irrelevant to route access, while a consumed key changes the available edges.
 
-Amit Patel's *Introduction to the A\* Algorithm* illustrates choosing a graph representation and searching it. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] for applying reachability testing to authored content.
+Amit Patel's [*Introduction to the A\* Algorithm*](https://www.redblobgames.com/pathfinding/a-star/introduction.html) illustrates choosing a graph representation and searching it. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] for applying reachability testing to authored content.

@@ -67,6 +67,14 @@ xychart-beta
 
 The threshold above belongs to this payoff matrix. Don't use it as a universal tuning target.
 
+For a symmetric prisoner's dilemma, let T be the temptation payoff for defecting against cooperation, R the reward for mutual cooperation, P the punishment payoff for mutual defection and S the payoff for cooperating against defection. Assume T > R > P > S, perfect observation and no rewards outside the modeled rounds. Comparing R/(1 - d) with T + dP/(1 - d) gives the grim-trigger condition
+
+$$
+d\geq\frac{T-R}{T-P}
+$$
+
+If the game instead continues after each round with a constant probability q independent of the players' actions, and the players discount any next-round payoff by a factor b, the effective discount factor is d = qb. For q = 0.8 and b = 0.75, d = 0.6, which satisfies the condition in the sharing example. This assumes risk-neutral expected payoff accounting and d < 1. Don't use continuation rules to pressure people into staying in a session.
+
 ### Impact on Player Behavior
 
 Players can learn mechanics, infer other people's strategies or change relationships over time. These are different processes. A better understanding of an opponent may change choices even if the payoff structure stays constant.
@@ -325,9 +333,9 @@ See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someo
 
 ## Further Reading
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See section 8.10, Finitely Repeated Games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapter 8, including the treatment of infinitely and finitely repeated games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. A study of repeated interaction and cooperation, including strategy comparisons.
 - Flood, Merrill M. (1952). *Some Experimental Games*. RAND Research Memorandum RM-789-1. Early experimental work on strategic interaction.
-- Valve. *The AI Systems of Left 4 Dead* (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.
+- Valve. [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.
 
 The game examples are design interpretations. Specific rules and features vary by edition and mode.

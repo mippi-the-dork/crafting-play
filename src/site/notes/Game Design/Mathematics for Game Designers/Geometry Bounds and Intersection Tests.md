@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/geometry-bounds-and-intersection-tests/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Turn spatial conditions into explicit geometric rules.
+> **Status: Established.** Turn spatial conditions into explicit geometric rules.
 
 A player steps into a pickup radius. The designer expects the pickup to trigger at exactly 2 meters. The engine might actually check overlap between two collision shapes, not distance between centers. Those rules produce different boundaries.
 
@@ -16,9 +16,11 @@ A player steps into a pickup radius. The designer expects the pickup to trigger 
 | Segment | A finite part of a line between two points. |
 | Capsule | A rounded collision shape useful for many moving characters. |
 
-Two circles with center distance d and nonnegative radii r1 and r2 overlap or touch if d <= r1 + r2, assuming contact counts. For circles at (0, 0) and (3, 4) with radii 2 and 3, distance is 5 and they touch. For a strict overlap rule they do not overlap in area.
+Two filled disks with center distance d and nonnegative radii r1 and r2 overlap or touch if d <= r1 + r2, assuming contact counts. For positive radii, use a strict inequality if you require positive-area overlap. A zero-radius shape is a point and has no area. Testing only the circular boundaries is a different problem. For circles at (0, 0) and (3, 4) with radii 2 and 3, distance is 5 and they touch. For a strict overlap rule they do not overlap in area.
 
-Two axis-aligned boxes in 2D overlap or touch if their intervals overlap or touch on both axes. For intervals [aMin, aMax] and [bMin, bMax], the condition is max(aMin, bMin) <= min(aMax, bMax). Check x and y separately. Rotated boxes need a different test.
+Two axis-aligned boxes in 2D overlap or touch if their intervals overlap or touch on both axes. For intervals [aMin, aMax] and [bMin, bMax], the condition is max(aMin, bMin) <= min(aMax, bMax). Check x and y separately. Rotated boxes need a different test. For positive-size boxes, use strict inequalities on both axes if contact alone should not count.
+
+For example, let box A cover x = 0 to 3 and y = 0 to 2. Box B covers x = 2 to 4 and y = 3 to 5. The x intervals overlap from 2 to 3, but the y intervals are separated, so the boxes don't touch. Moving B down one unit gives contact along y = 2. Moving it down another unit produces an area of overlap.
 
 A broad phase is a fast way to find possible collisions. The more detailed narrow phase resolves which candidates actually satisfy the collision rule. A broad bounding box might contain empty space, so a candidate isn't proof of a hit.
 
@@ -38,7 +40,7 @@ $$
 
 The closest point is $\mathbf{q}=\mathbf{a}+t(\mathbf{b}-\mathbf{a})$. Here $t=0.5$, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the circle. If both endpoints coincide, use the point-distance test instead of dividing by zero.
 
-For a target at (5, 2), the closest point is still (5, 0), but the distance is 2 meters and the test fails.
+For a target at (5, 2), the closest point is still (5, 0), but the distance is 2 meters and the test fails. For a target at (12, 0), the unclamped fraction is 1.2. Clamp it to 1, so the closest point is the endpoint (10, 0), again 2 meters away. An infinite-line test would incorrectly report a hit.
 
 A segment test models a point moving along a line. If the projectile has volume, use a suitable swept shape or expand the simple static target shape by the projectile radius where that geometry permits it. For moving targets, collision timing gets more involved. Work with engineering to resolve which hit happened first, especially when a wall and a target share a step. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
 
@@ -48,7 +50,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 Suppose a pickup's influence is a sphere of radius 2 meters. A character's center is 2.4 meters from the pickup center. If the rule uses center distance alone, the character is outside. If the character is represented by a sphere of radius 0.5 meters and the rule uses overlap, it may be eligible.
 
-For two spheres with centers $\mathbf{a}$ and $\mathbf{b}$ and nonnegative radii $r_a,r_b$, contact counts when
+For two filled spheres with centers $\mathbf{a}$ and $\mathbf{b}$ and nonnegative radii $r_a,r_b$, contact counts when
 
 $$
 \|\mathbf{b}-\mathbf{a}\|^2\leq(r_a+r_b)^2

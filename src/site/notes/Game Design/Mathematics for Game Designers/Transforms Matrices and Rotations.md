@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/transforms-matrices-and-rotations/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Move between spaces and combine spatial changes.
+> **Status: Established.** Move between spaces and combine spatial changes.
 
 A rotating platform has an interaction socket attached to it. When the platform rotates, the socket should move with it. A transform expresses a relationship between coordinate spaces, typically involving translation, rotation and scale.
 
@@ -26,7 +26,7 @@ Multiply the matrix by the column vector to get (0, 2). Translate it by (4, 3) t
 
 Euler angles depend on rotation order and can encounter gimbal lock, where parameters lose an independent rotation degree of freedom. Quaternions avoid that particular parameterization problem, but interpolation still requires care about normalization and choosing the intended arc. Prefer the engine's tested rotation operations rather than hand-writing the conversion.
 
-An inverse transform converts in the opposite direction when it exists. A transform with zero scale along an axis can't generally be inverted. Nonuniform scale combined with rotation can introduce complications such as shear. Distinguish transforming a point from transforming a direction or a surface normal.
+An inverse transform converts in the opposite direction when it exists. A transform with zero scale along an axis can't generally be inverted. Nonuniform scale combined with rotation can introduce complications such as shear. Distinguish transforming a point from transforming a direction or a surface normal. A direction doesn't receive translation. A surface normal under a general invertible linear transform M is transformed by the inverse transpose of M and normalized, rather than simply multiplied by M. This matters when a surface is scaled differently along different axes. See [section 10.4.2 of Dunn and Parberry](https://gamemath.com/book/graphics.html) for the normal transformation.
 
 Reference Fletcher Dunn and Ian Parberry's *3D Math Primer for Graphics and Game Development*, chapters on matrices and orientation. Use [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]] for camera and control applications.
 
@@ -76,7 +76,9 @@ $$
 
 For a pure orthonormal rotation matrix, its inverse equals its transpose. That shortcut doesn't apply to arbitrary scaled matrices.
 
+Try scaling the local point (1, 1) by (2, 1) and rotating it by 90 degrees. With no translation, scaling then rotating gives (2, 1) then (-1, 2). Rotating then scaling gives (-1, 1) then (-2, 1). The two results differ. Specify which coordinate space a nonuniform scale belongs to before combining it with rotation.
+
 > [!WARNING] Don't mix matrix conventions
 > Some references and engine APIs use row vectors and others use column vectors. Check multiplication order before copying a formula. The same physical transformation may be written differently.
 
-Try transforming the socket to world space and back, then rotate the platform to another angle. Fletcher Dunn and Ian Parberry discuss those conventions in *3D Math Primer for Graphics and Game Development*, chapters 4 through 6. See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for related use cases.
+Try transforming the socket to world space and back, then rotate the platform to another angle. Fletcher Dunn and Ian Parberry discuss those conventions in [*3D Math Primer for Graphics and Game Development*](https://gamemath.com/book/), chapters 4 through 6. The book uses row-vector notation in its matrix examples, while this chapter uses column vectors. See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for related use cases.

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/trigonometry-angles-and-circles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Apply angles, sine, cosine and tangent to gameplay geometry.
+> **Status: Established.** Apply angles, sine, cosine and tangent to gameplay geometry.
 
 You want eight projectiles evenly spaced around a character. Think about the circle as a set of directions instead of placing each projectile by hand.
 
@@ -19,17 +19,23 @@ For eight directions, the angular step is 360° / 8 = 45°. Use a = i × 45° fo
 | 180° | (-1, 0) |
 | 270° | (0, -1) |
 
-Use atan2(y, x) under this convention to find a heading from a nonzero displacement, preserving quadrant information. A plain atan(y/x) loses that information and has a division problem when x is zero. Check your engine's argument order and output units.
+Use atan2(y, x) under this convention to find a heading from a nonzero displacement, preserving quadrant information. A plain atan(y/x) loses that information and has a division problem when x is zero. Check your engine's argument order and output units. A zero displacement has no defined heading, even if a particular math library returns a number.
 
-Tangent is useful for extracting a width or height from an angle. In an ideal perspective camera, visible horizontal width at a plane perpendicular to the view, distance d from the camera, is 2d tan(FOV/2). If d = 5 meters and horizontal field of view is 90°, the width is 10 meters. It doesn't tell you whether an obstacle blocks the actual view.
+Tangent is useful for extracting a width or height from an angle. In an ideal perspective camera, visible horizontal width at a plane perpendicular to the view, distance d from the camera, is 2d tan(FOV/2). This formula assumes d > 0 and a horizontal field of view greater than 0 and less than 180 degrees. If d = 5 meters and horizontal field of view is 90°, the width is 10 meters. It doesn't tell you whether an obstacle blocks the actual view.
 
-Try aiming from the four quadrants and across the angle wrap boundary. [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]], [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|rotations]] use these relationships.
+Try aiming from the four quadrants and across the angle wrap boundary. A character facing 350 degrees and aiming for 10 degrees should turn 20 degrees counterclockwise, not 340 degrees clockwise. Let c be the current angle and t the target angle, both in degrees. Compute the shortest signed difference as
+
+$$
+\Delta=((t-c+180)\bmod 360)-180
+$$
+
+Use a modulo operation that produces a nonnegative remainder. The reverse turn is -20 degrees. Exactly opposite directions give -180 degrees under this convention. Choose and document the tie behavior. [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]], [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|rotations]] use these relationships.
 
 ## Build a fan of projectiles without duplicating the center
 
 An aimed attack fires five projectiles across a 60-degree arc, including both boundaries. Measured relative to the aim direction, the offsets should be -30, -15, 0, 15 and 30 degrees.
 
-For N projectiles including both ends of an arc of width W, with N at least 2, the offset of projectile i is -W/2 + i × W/(N - 1), for i from 0 through N - 1. If N is 1, place the shot at the center and avoid division by zero.
+For N projectiles including both ends of an arc of width W, with N at least 2, the offset of projectile i is -W/2 + i × W/(N - 1), for i from 0 through N - 1. If N is 1, place the shot at the center and avoid division by zero. If N is 0, create no shots. Use this fan formula for a width from zero up to but not including 360 degrees. A zero-width fan puts every shot on the same direction, which may or may not be intended.
 
 With four projectiles, the offsets are -30, -10, 10 and 30 degrees. There is no center shot. If the design requires one, choose an odd count or define a different pattern.
 

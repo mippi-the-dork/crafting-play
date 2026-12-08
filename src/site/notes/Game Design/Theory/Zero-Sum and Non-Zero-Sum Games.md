@@ -8,7 +8,7 @@ Two players fight for the last health pickup. One gets it and the other doesn't.
 
 Game theory studies decisions where the outcome depends on more than one decision-maker. A payoff is a number representing how much a player values an outcome under the assumptions of the model. Payoffs aren't necessarily the same as score, currency, damage or real-world enjoyment.
 
-In a zero-sum model, the total of all players' payoffs is zero for every possible outcome. In a constant-sum model the total is always the same number. We can convert a constant-sum model to a zero-sum one by subtracting fixed amounts that add up to the total. If the total varies across possible outcomes, it's non-zero-sum. The sign of the total can be positive or negative.
+In a zero-sum model, the total of all players' payoffs is zero for every possible outcome. In a constant-sum model the total is always the same number. We can convert a constant-sum model to a zero-sum one by subtracting fixed amounts that add up to the total. A constant total other than zero is literally non-zero-sum before that conversion, but strategically equivalent to zero-sum. In this chapter, we'll group constant-sum models with zero-sum models and use non-constant-sum for models whose total varies across outcomes. The sign of the total can be positive or negative.
 
 This distinction is different from whether the game allows cooperation, or whether the players happen to cooperate. See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|Cooperative vs. Non-Cooperative Games]] for that separate distinction.
 
@@ -21,7 +21,7 @@ Here's a simple hypothetical two-player contest for a resource. Each cell lists 
 | A claims left | (+1, -1) | (0, 0) |
 | A claims right | (0, 0) | (-1, +1) |
 
-Every total is zero. The unequal outcomes in the two contested locations could represent different advantages in this invented model. The players' interests are exactly opposed under these payoffs. That doesn't mean each input or point exchange must be equal and opposite.
+Every total is zero. The unequal outcomes in the two contested locations could represent different advantages in this invented model. The players' interests are exactly opposed under these payoffs. In a two-player zero-sum game, A's maximin strategy maximizes the minimum expected payoff A can guarantee. B's minimax strategy minimizes the maximum expected payoff A can obtain. In this table A can guarantee zero by always choosing Left, and B can hold A to zero by always choosing Right. These choices form a Nash equilibrium. In finite two-player zero-sum games, allowing mixed strategies makes the maximin and minimax values equal. That doesn't mean each input or point exchange must be equal and opposite.
 
 A match that pays one point for a win, zero for a loss and half a point each for a draw has a constant total of one point. Subtract half a point from each payoff to represent the same preferences as zero-sum.
 
@@ -36,7 +36,7 @@ A match that pays one point for a win, zero for a loss and half a point each for
 | Trading simulation | A closed transfer of a fixed quantity between the modeled participants | New value, costs and other economic changes |
 | Poker | Net chip transfers between players with no fees or outside contributions | Rake, tournament structures and other rewards |
 
-Choose the payoff measure before classifying the interaction. Real stock markets are not generally zero-sum, and a poker hand with a fee paid to an outside party changes the total for the players.
+Choose the payoff measure before classifying the interaction. Real stock markets are not generally zero-sum, and a poker hand with a fee paid to an outside party reduces the total for the players. A fixed fee makes the total a negative constant, while a fee that varies with the outcome can make the total non-constant.
 
 ### Design Strategies
 
@@ -74,7 +74,7 @@ Consider two players who can contribute to a shared generator or keep their reso
 
 The totals are 6, 5, 5 and 2. This is a non-zero-sum prisoner's dilemma model. Keeping resources is individually better regardless of the other player's choice, but both contributing produces a better shared outcome than both keeping. The model shows why adding a shared objective alone doesn't guarantee cooperation.
 
-Pandemic offers a shared win or loss for a cooperative board-game group. RPG parties and MMO guilds may produce rewards for several players through shared effort, trading or information. RTS alliances may make cooperation useful for a time while leaving incentives to defect. In each case define the participants and payoffs before classifying the interaction.
+[Pandemic](https://www.zmangames.com/game/pandemic/) offers a shared win or loss for a cooperative board-game group. RPG parties and MMO guilds may produce rewards for several players through shared effort, trading or information. RTS alliances may make cooperation useful for a time while leaving incentives to defect. In each case define the participants and payoffs before classifying the interaction.
 
 ### Design Strategies for Non-Zero-Sum Games
 
@@ -213,7 +213,7 @@ If the prize itself were allocated fully in every outcome and nothing else chang
 
 ### Compare individual incentives and combined results
 
-If B contests, A prefers yielding (0 instead of -1). If B yields, A prefers contesting (4 instead of 0). Each has the same incentives in reverse. The two outcomes where one contests and the other yields are Nash equilibria.
+If B contests, A prefers yielding (0 instead of -1). If B yields, A prefers contesting (4 instead of 0). Each has the same incentives in reverse. The two outcomes where one contests and the other yields are pure-strategy Nash equilibria. There is also a symmetric mixed equilibrium. If B contests with probability p, A expects 4(1 - p) - p from contesting and zero from yielding. These are equal when p = 4/5. If both use that probability independently, neither can improve their expected payoff by changing their own distribution.
 
 Both are better in total credits than the fight, but this doesn't mean the player who yields is satisfied with the result. If the cache can be split without fighting, (2, 2) improves both players' payoffs relative to (-1, -1). This is a Pareto improvement over the fight: someone gains and nobody loses. It isn't a Pareto improvement over (4, 0), since the player receiving four would lose two.
 
@@ -227,5 +227,5 @@ Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is o
 ## Further Reading
 
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. A formal treatment of strategic games and equilibria. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 2 and 3 for strategic games and equilibrium, including zero-sum games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.
