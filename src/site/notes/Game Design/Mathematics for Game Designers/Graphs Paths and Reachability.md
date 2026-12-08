@@ -22,9 +22,17 @@ The fewest connections from A to D is two, via B or C. The cheapest route is A, 
 
 Breadth-first search visits nodes in order of their distance measured in edges, making it useful for reachability and shortest paths when edge costs are equal. Dijkstra's algorithm finds minimum cost routes with nonnegative edge weights. A* can use a heuristic, an estimate of remaining cost, to guide the search. For minimum-cost paths with nonnegative edge weights, use a nonnegative heuristic that never overestimates the remaining cost and is zero at the goal. Allow a node to be reopened when a cheaper path to it is found, or use a consistent heuristic if the implementation never reopens closed nodes. Stop when the goal is removed from the minimum-priority queue, not when it is first discovered. A heuristic is consistent when its estimate at a node is no greater than the cost of any outgoing edge plus the estimate at its destination.
 
-The same weighted graph as the table. The heavier blue connections show the cheapest route, A to B to C to D. It costs 5, even though it takes more edges than the two-edge routes. All five connections are two-way.
+The same weighted graph as the table. The heavier connections show the cheapest route, A to B to C to D. It costs 5, even though it takes more edges than the two-edge routes. All five connections are two-way.
 
-![Weighted graph with A above B and C, D below them, and a direct connection from B to C. Costs: A-B 2, A-C 5, B-C 1, B-D 7 and C-D 2. The cheapest route is A-B-C-D.](/img/crafting-play/weighted-route-graph.svg)
+```mermaid
+flowchart TD
+    A ---|2| B
+    A ---|5| C
+    B ---|7| D
+    C ---|2| D
+    B ---|1| C
+    linkStyle 0,3,4 stroke-width:3px
+```
 
 ## Represent the actual rules
 
