@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-metrics-and-gameplay-geometry/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
+> **Status: Established.** Practical notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
 
 A two-meter doorway isn't automatically a good doorway. A character may fit through it while the camera clips the wall. Two players may need to pass each other. An enemy may be taller than the character. Measure what has to work, not just what looks right. [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|Spatial puzzles]] uses these measurements to test movement requirements and interaction relationships. Use [[Game Design/Procedural Content Design/Procedural Level and World Design\|procedural level design]] to examine why a connected room graph still needs geometry and traversal validation.
 
@@ -33,6 +33,19 @@ If a character travels at a constant five meters per second, crossing a twenty-m
 For a simple jump model with constant gravity, no air control, starting and ending at the same height, and horizontal speed held at four meters per second, a measured airborne time of 0.8 seconds gives a horizontal range of 3.2 meters. That theoretical distance isn't a safe gap width. Collision shape, takeoff timing, landing constraints and control forgiveness affect the reachable envelope. [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Spatial combat]] develops the relationship between character position, collision and apparent reach.
 
 Build a test range with gaps and elevations in known increments. Test at low and high approach speeds. Record what most players can do reliably, as well as the physical maximum. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel]] for input buffering and coyote time.
+
+### Calculate a passing width before building the fixture
+
+Suppose two agents have circular horizontal collision footprints, each 0.8 m in diameter. For both to pass side by side in a straight corridor, their combined width is 1.6 m in ideal alignment. If you require 0.1 m between them and 0.1 m from each wall, the calculated corridor width is 1.9 m.
+
+| Requirement | Width |
+|---|---:|
+| Two footprints | 1.6 m |
+| Separation between agents | 0.1 m |
+| Wall clearance, both sides | 0.2 m |
+| Total | 1.9 m |
+
+This assumes a straight corridor, no overhanging equipment and no extra movement tolerance. It doesn't guarantee actual passing behavior. Test at an angle, during a turn and with the controller and AI avoidance settings in use. If agents won't pass, inspect navigation and collision before widening the entire level. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]].
 
 ## Gameplay geometry
 
@@ -84,6 +97,6 @@ The relevant opening is the space available to the collision shape, not necessar
 
 ## Further reading
 
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and modular kit design chapters.
-- Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and [modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular).
+- Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

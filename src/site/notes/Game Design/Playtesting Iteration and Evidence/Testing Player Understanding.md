@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-understanding/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on observing what players have learned rather than assuming that completion establishes understanding.
+> **Status: Established.** Chapter on observing what players have learned rather than assuming that completion establishes understanding.
 
 A player finishes a tutorial without making a mistake. Was it because they understood the rules, because they followed the prompts, or because the tutorial prevented every other action?
 
@@ -52,6 +52,14 @@ Cases 1-4 use the original workshop (loads 1, 2 and 3). Case 4 can start with th
 Don't show all the cases as a continuous test if practice effects will compromise your question. For example, if you need to know what players infer from the first two demonstrations, collect their initial prediction before showing the rejection. Then collect later predictions after they have had a chance to learn.
 
 The transfer cases are deliberately close to the lesson. A delayed or more structurally different task would test different claims. If there is only one gate to open in an actual game, consider how much evidence you really need before adding a formal test.
+
+### Add a case where the wrong explanation predicts success
+
+Start workshop one with the two-unit machine active. Ask whether the three-unit machine can be activated. Someone who believes the generator allows up to two machines may predict success, while someone using the four-unit capacity rule should predict rejection.
+
+Now turn off the two-unit machine and request the three-unit machine. With it active, request the one-unit machine. Both are valid and the final load is four. This distinguishes a failed request caused by load from a belief that the three-unit machine is broken or always forbidden.
+
+Record the first prediction before showing any result. The later answers are evidence of learning during the test, not evidence that the player knew the rule at entry.
 
 ## Compare two teaching versions
 

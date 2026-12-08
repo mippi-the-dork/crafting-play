@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/recruiting-and-selecting-playtesters/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on participant selection and responsible preparation for playtesting.
+> **Status: Established.** Practical notes on participant selection and responsible preparation for playtesting.
 
 Testing with your team is fast. But people who built the game already know how it works. They may also know which parts are unfinished and unconsciously compensate for them. If you're testing onboarding, those aren't the players you need. [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer playtesting]] adds group familiarity and role composition to the recruitment decisions. [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Usability testing]] needs participants with relevant experience and access needs for the particular task.
 
@@ -21,6 +21,14 @@ Recruit participants based on the question you're asking, not just who happens t
 Don't turn these into rigid stereotypes. A player who rarely plays shooters might be excellent at spatial puzzles. Record experience relevant to your test.
 
 Use a short screening questionnaire that asks about actual behavior and experience, not whether someone likes your idea. Avoid disclosing the specific hypothesis in a way that tells the participant what answer you want.
+
+### Match recruitment to the comparison
+
+Suppose you're comparing two first-time tutorials, with eight controller players and eight mouse and keyboard players available. If input method matters to the task, don't put every controller player in version A and every mouse player in version B. One possible plan assigns four of each group to each version, randomly within each group.
+
+That balances the recorded input method, not all differences between the players. Sixteen people still aren't necessarily enough for a population estimate. If a participant has already played either tutorial, don't fill an empty first-time slot with them. Report the missing session and recruit another eligible participant if possible.
+
+Keep the selection conditions and assignment record separate from the player's contact details. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
 
 ## How many people?
 
@@ -49,6 +57,21 @@ A limitation is useful information for the next session. The point is to make a 
 ## Exercise: recruit for a question
 
 Choose a prototype and write three inclusion criteria directly related to the research question. Write one criterion you can remove because it doesn't matter. Identify groups you haven't represented and decide which ones need to be included in the next round. Write a short invitation explaining the activity and the voluntary nature of participation.
+
+## Copy-ready recruitment brief
+
+```text
+Decision the test informs:
+Relevant experience and prior exposure:
+Supported input and access arrangements:
+Inclusion and exclusion criteria, with reasons:
+Recruitment method and assignment:
+Session demands and recording:
+Voluntary participation and compensation:
+Groups not represented:
+```
+
+Ask only for details that affect the study. A question about which input methods someone uses is more useful here than a broad demographic profile.
 
 ## Further reading
 

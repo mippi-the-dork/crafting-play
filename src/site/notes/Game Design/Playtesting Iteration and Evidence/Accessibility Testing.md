@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/accessibility-testing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to identifying access barriers in game design. It is not a substitute for specialist accessibility review or applicable platform requirements.
+> **Status: Established.** Introduction to identifying access barriers in game design. It is not a substitute for specialist accessibility review or applicable platform requirements.
 
 A player can't react to a warning they can't perceive. They can't execute a required action if its input demands are incompatible with the way they play. Neither problem tells you whether the intended challenge is interesting. For coordination tools, see [[Game Design/Multiplayer Design/Player Communication\|player communication]] and test with voice disabled as a separate condition. [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle accessibility]] examines the specific demands of reading clues, reasoning and manipulating puzzle objects. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] describes accommodations and where to involve relevant specialists before testing.
 
@@ -25,7 +25,7 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 ## Use guidance, then test with players
 
-Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg) provide practical starting points for different barriers and interaction areas. Review the relevant guidance early and again as features develop.
+Microsoft's [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) and [*Gaming and Disability Player Experience Guide*](https://learn.microsoft.com/en-us/xbox/accessibility/gadpeg) provide practical starting points for different barriers and interaction areas. Review the relevant guidance early and again as features develop.
 
 A checklist can help discover missing support. It cannot establish that a particular person can complete a task with their preferred setup. Recruit people with relevant lived experience and support their participation. A simulation of a disability or a nondisabled tester turning off sound can help find some issues, but isn't a replacement for lived experience.
 
@@ -36,6 +36,19 @@ Don't ask participants to disable assistive technology or perform a task in a wa
 A remapped control might work during regular movement but fail in a tutorial prompt. Reduced screen shake may remove a cue that was the only evidence of an impact. A larger interface could hide an important objective marker. Accessibility options touch game rules and feedback, not just settings menus.
 
 Test settings during representative encounters, transitions, save/load, failure and recovery. Check that necessary cues remain available. Coordinate with QA and specialists on platform requirements and functional regression.
+
+### Test combinations and recovery, not just isolated settings
+
+Consider a required switch with two controls: a default hold and a supported toggle alternative. The toggle must obey the same range, eligibility and cancellation rules. A larger text setting must still show the cost and state of the action.
+
+| Fixture | Expected behavior |
+|---|---|
+| Toggle, then leave range | Action cancels according to the specified rule |
+| Toggle plus larger text | Cost, progress and cancellation remain readable |
+| Reload after selecting toggle | Saved input preference is respected unless the player changed it |
+| Cancel, then retry | No duplicate cost or stale completion |
+
+The table is an invented functional test contract. It doesn't establish that the interaction is usable for any particular person. Test combined settings in real play, including what happens after a missed cue or interruption. Bring UX, QA and the relevant accessibility specialists into the review before committing to changes that affect supported configurations.
 
 ## Keep findings actionable and private
 
@@ -64,8 +77,8 @@ Record the barrier, setting, task and consequence. An unreadable mandatory actio
 
 ## Further reading
 
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) (living developer guidance).
-- Microsoft, [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg) (living developer guidance).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) (living developer guidance).
+- Microsoft, [*Gaming and Disability Player Experience Guide*](https://learn.microsoft.com/en-us/xbox/accessibility/gadpeg) (living developer guidance).
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
 
 Test supported camera and movement options with the relevant users. [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion comfort and accessibility]] covers the specific interaction concerns.

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-learning-and-mental-models/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on learning rules, applying them in new situations and designing the feedback that supports that process.
+> **Status: Established.** Chapter on learning rules, applying them in new situations and designing the feedback that supports that process.
 
 A player opens a door by shooting a nearby switch. In the next room they shoot the light beside the door and nothing happens. What did the first room actually teach them?
 
@@ -62,6 +62,12 @@ Ask the player to predict what happens if they turn off the one-unit machine and
 > [!EXAMPLE]- Expected result
 > The two-unit machine remains on. The three-unit machine stays off because two plus three exceeds four. The two-machine explanation would have predicted success. The load explanation predicts rejection. The player could now turn off the two-unit machine and power the one-unit and three-unit machines together.
 
+### Test the exact boundary and rejection
+
+Use the original workshop with the one-unit and three-unit machines on. The generator is at its capacity. Request the two-unit machine. It must remain off, with the other two still on. Switch the three-unit machine off, then request the two-unit machine. The load is now three.
+
+A player might correctly predict rejection while expecting the generator to shut down everything. Ask what they expect to remain active, not just whether the request will succeed. That's a different part of the rule.
+
 ## Test a rule somewhere else
 
 Introduce a second workshop whose machine loads are two, two and four. The generator capacity is still four. Change the layout and labels, not the control behavior.
@@ -74,5 +80,5 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 
 ## Further reading
 
-- Howell, Peter, Brett Stevens and Mark Eyles. *Disrupting the Player's Schematised Knowledge of Game Components*. DiGRA, 2014, pp. 9-13.
+- Howell, Peter, Brett Stevens and Mark Eyles. [*Disrupting the Player's Schematised Knowledge of Game Components*](https://doi.org/10.26503/dl.v2014i1.636). DiGRA, 2014, pp. 9-13.
 - [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] examines the distinction between system state, story and the player's mental model.

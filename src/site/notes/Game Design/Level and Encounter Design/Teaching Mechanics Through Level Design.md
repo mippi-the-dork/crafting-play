@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/teaching-mechanics-through-level-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Practical notes on teaching rules through playable situations.
+> **Status: Established.** Practical notes on teaching rules through playable situations.
 
 A tutorial can tell the player how to jump. A level can show them why jumping matters. The difference is that one provides information and the other gives the player an opportunity to use it. [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observation]] helps distinguish completing a prompted task from independently applying the rule. [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching puzzle mechanics]] looks at how to test whether players can transfer a learned rule to a different arrangement. [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding]] covers the larger path from startup through the first meaningful decisions.
 
@@ -69,6 +69,21 @@ Draw the possible entrances to the later encounter. For each entrance, ask which
 
 See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]] for distinguishing a learned prediction from a remembered route.
 
+### Compare the lesson with a changed arrangement
+
+In a fictional scanner room, a solid barrier blocks detection. The safe practice area lets the player see a sweep cross open floor while a barrier interrupts the sweep. The next room uses the same rule but places the barrier on the opposite side.
+
+Observe whether the player looks for a barrier and chooses a position before the scanner arrives. If the player just follows a highlighted path in both rooms, the result doesn't distinguish learning from following the prompts. Preserve the rule but remove the solution marker in the transfer room, keeping necessary threat information available.
+
+| Case | Evidence to collect |
+|---|---|
+| Original arrangement | Prediction and first attempt |
+| Changed arrangement | Unprompted prediction and barrier choice |
+| Prior lesson skipped | Whether safe practice is found |
+| Supported access settings | Whether the sweep and protection are still communicated |
+
+If a player can't perceive the rule, fix access before interpreting a failed attempt as a learning problem. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|Testing Player Understanding]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing|Accessibility Testing]].
+
 ## Copy-ready route lesson card
 
 ```
@@ -86,9 +101,9 @@ Reuse the card for each mandatory mechanic. A correct route through the first ro
 
 ## Further reading
 
-- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), process chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [process overview](https://book.leveldesignbook.com/process/overview).
 
 For movement verbs, see [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] and [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting\|climbing, mantling and vaulting]] for examples of teaching consistent surface rules.
 

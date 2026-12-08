@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-expression-and-constraints//","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on allowing players to express intentions through rules, actions and constraints.
+> **Status: Established.** Chapter on allowing players to express intentions through rules, actions and constraints.
 
 Two players complete the same mission. One carefully avoids damage to the town. The other makes the fastest possible rescue. If the game recognizes both approaches, the mission can support different ways of playing without needing two entirely different stories.
 
@@ -50,6 +50,14 @@ This exercise deliberately avoids a combined morality or efficiency score. A rea
 
 See [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for recognizing the resulting state and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for evaluating whether the choice achieves its intended purpose.
 
+### Don't rank choices that serve different goals
+
+After restoring the radio with three starting tokens, the player can repair the pump or complete both the shelter and beacon. Both consume the remaining two tokens. Repairing the pump protects the workshop, while the other combination provides two different services.
+
+Counting completed tasks makes the second combination look better. That count ignores what each task does. If the intended experience is expressing priorities, don't silently introduce a score that makes one of these choices objectively superior.
+
+In a later test, ask the player what they wanted to preserve before committing. Check which legal options support that intention and whether the response is legible. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|Testing Player Agency]] to record the result.
+
 ## Exercise: change one constraint
 
 Change the initial supply to four work tokens. After repairing the radio, the player can now repair the pump and one other task, or open the shelter and light the beacon with a token left over. They still can't do everything.
@@ -61,6 +69,6 @@ Then try five tokens. All tasks are affordable. Observe whether the original dec
 
 ## Further reading
 
-- Jerrett, Adam, Peter Howell and Neil Dansey. *Creating Meaningful Games through Values-Driven Design Principles*. DiGRA, 2020, Consolidated Design Principles.
+- Jerrett, Adam, Peter Howell and Neil Dansey. [*Creating Meaningful Games through Values-Driven Design Principles*](https://doi.org/10.26503/dl.v2020i1.1158). DiGRA, 2020, Consolidated Design Principles.
 - [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]]
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]

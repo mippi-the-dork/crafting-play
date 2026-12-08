@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/greyboxing-and-blockouts/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A practical workflow for early playable level construction.
+> **Status: Established.** A practical workflow for early playable level construction.
 
 The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps decide which parts of the experience need representative fidelity. Try the [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] rules as a small exercise in separating combat decisions from real-time geometry before creating a blockout. For spaces built around manipulation and reasoning, see [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|spatial and environmental puzzles]]. For testing layouts produced by a generator, see [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]].
 
@@ -36,6 +36,14 @@ Test one encounter with three alternative room sizes before choosing one. Keep d
 
 If you need to test an effect that depends on art, build the smallest representative example of that effect. A stealth area may need a rough lighting pass to test detection rules. A horror sequence may need enough audio to test anticipation. This is still a prototype. The level isn't ready for final art just because one placeholder looks appealing.
 
+### Keep a playable baseline
+
+In one blockout the player can see the objective immediately before turning a corner. In the next, a wall shifts and hides the objective until after the turn. Keep a saved original layout and make the candidate separately. Don't overwrite the only known working version.
+
+Write down the question and what remains unchanged. Test both with the same controller, starting state, objective and rules. Record when the objective first becomes visible and whether the player can reach it. Then test with fresh players if first-time discovery matters.
+
+A designer who has already walked both routes knows where the objective is. Their traversal check is useful but doesn't establish that new players will find it. See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
+
 ## Decide when to move forward
 
 | Evidence | Handoff question |
@@ -54,7 +62,7 @@ In the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|
 
 ## Further reading
 
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), layout and blockout chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [layout](https://book.leveldesignbook.com/process/layout) and [blockout](https://book.leveldesignbook.com/process/blockout) chapters.
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
 

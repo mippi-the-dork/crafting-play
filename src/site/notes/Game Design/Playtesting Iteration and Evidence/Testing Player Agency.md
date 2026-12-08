@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-agency//","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing whether a game supports the player's intentions and makes the effects of their decisions understandable.
+> **Status: Established.** Chapter on testing whether a game supports the player's intentions and makes the effects of their decisions understandable.
 
 A playtester says the game didn't let them make the decision they wanted. A designer points at the four available choices. Both can be right. None of those choices may have pursued the player's actual goal.
 
@@ -44,6 +44,24 @@ Ask players what they hoped to accomplish before they commit, when doing so won'
 
 These are hypothetical observations, not target answers. A person who doesn't care about the shelter isn't necessarily confused. They may be expressing a different priority.
 
+### Verify every ending profile before testing presentation
+
+With two tokens remaining, the legal optional outcomes are:
+
+| Optional work | Tokens left |
+|---|---:|
+| None | 2 |
+| Pump | 0 |
+| Shelter | 1 |
+| Beacon | 1 |
+| Shelter and beacon | 0 |
+
+Completing the pump plus either one-token task isn't legal. The shelter and beacon can be activated in either order, producing the same final state. Each task can only be completed once.
+
+Check both versions against this list. If version B allows an extra task or changes its cost, it isn't just a presentation variant anymore. If version A hides an effect before departure but earlier feedback reveals it, record what players already know. A player may recognize their influence without seeing the final scene.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic validation]] to verify the result and the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|playtesting exercise]] for recording a comparable session.
+
 ## Ask without supplying the answer
 
 - What were you trying to accomplish?
@@ -76,6 +94,6 @@ If the game already supports the desired action but the player couldn't discover
 
 ## Further reading
 
-- Frome, Jonathan. *Eight Ways Videogames Generate Emotion*. DiGRA, 2007.
+- Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://doi.org/10.26503/dl.v2007i1.325). DiGRA, 2007.
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]]
 - [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]]

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/critical-paths-and-optional-exploration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on routes, objective dependencies and optional content.
+> **Status: Established.** Practical notes on routes, objective dependencies and optional content.
 
 A critical path is the sequence of required progression through a game or level. It may include a choice of routes. If two paths lead to the same required destination, neither physical path is necessarily mandatory. The objective is. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest states and dependencies]] explains how to separate required progression from optional discoveries so an alternate route does not accidentally block a mission. [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing\|Puzzle sequencing]] examines situations where one challenge depends on understanding another. [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|Content constraints]] help define which progression relationships must hold when the path is generated.
 
@@ -61,6 +61,14 @@ A bypass isn't automatically a bug. If the design supports creative solutions, a
 
 Use the map in [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]]. Remove the connection between the service hall and relay. Which routes remain? Which optional decision disappears? Then add a one-way shortcut and test whether it can strand a player. Write down the changes to objective reachability before building the geometry.
 
+### Calculate whether the detour is actually optional
+
+In Relay Annex, the direct yard route ends with four time and one energy remaining. The direct hall route ends with three time and three energy. The hall and store route wins with zero time and three energy.
+
+Remove the hall-to-relay connection in both directions, keeping every cost unchanged. The yard remains a winning route. The store can still be visited, but collecting salvage and returning through the hall and junction before taking the yard costs seven additional time units compared with the direct yard route. The original four-unit reserve isn't enough.
+
+The store is physically reachable, but acquiring its salvage and winning is no longer possible. Test the resource state and objective together. See [[Game Design/Level and Encounter Design/Level Design Practice Exercise#Verify the routes|the route ledger]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|reachability]].
+
 ## Test an optional resource against required progression
 
 The player arrives at a junction carrying one fuse. A required elevator needs a fuse, and an optional supply locker also accepts a fuse. Both consume it when activated. The level has no other fuse at the moment.
@@ -91,7 +99,7 @@ See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Mana
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), layout and flow chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [layout chapter](https://book.leveldesignbook.com/process/layout).
 
 [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|Traversal abilities]] change which routes are reachable and what it costs to use them. Test new combinations against the existing gates.
 

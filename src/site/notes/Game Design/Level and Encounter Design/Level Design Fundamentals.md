@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to designing playable spaces. Examples are original unless attributed.
+> **Status: Established.** Introduction to designing playable spaces. Examples are original unless attributed.
 
 Imagine two identical enemies with the same behavior. Put one at the end of a long corridor and the other just around a corner. The player faces a different problem in each case. The enemies haven't changed. Their relationship to the player and the space has.
 
@@ -49,6 +49,14 @@ Open worlds, puzzle rooms and competitive arenas ask different questions. An ope
 
 Use [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|player fantasy]] to identify the role the space supports and [[Game Design/Genre Dissection/Genre Dissection\|genre conventions]] to understand what players are likely to expect. Build around the actual game, not a template simply because it worked elsewhere.
 
+### Build a small comparison before committing to the layout
+
+Suppose a technician must choose whether to cross an exposed room or take a sheltered route. In one layout, a player can see both entrances from a safe junction. In another, the longer route is only visible after entering the exposed room.
+
+Keep movement, hazards, objectives and route costs fixed. Observe where the player first discovers each route, what they know before committing and whether they can reconsider. A change in route preference may come from discovering an alternative, not from preferring its cost.
+
+Define the conditions that must survive art production: reachable entrances, visibility from the approach, collision clearance, and the commitment point. The art team can redesign the room's appearance without changing those conditions. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts|greyboxing]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise|Relay Annex]] to test the layout.
+
 ## Exercise: change only the space
 
 Place a target and a movable obstacle in a small playable room. Keep the target, player's speed and available actions unchanged. Test three placements of the obstacle. Which placement makes the player move, which gives them a choice, and which makes the target difficult to see? Describe the effect without attributing an emotion you haven't observed.
@@ -75,4 +83,4 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), introduction and layout chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [layout chapter](https://book.leveldesignbook.com/process/layout).

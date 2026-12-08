@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/player-interviews-and-feedback/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Practical notes on interviews, self-reports and feedback.
+> **Status: Established.** Practical notes on interviews, self-reports and feedback.
 
 A player tells you that the game needs more ammunition. That doesn't necessarily mean increasing ammunition is the right fix. Maybe they couldn't tell that a weak point existed. Maybe they spent twenty rounds because the hit feedback was unclear. Their experience matters, even if their proposed solution isn't the one you should build. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] gives examples of post-session questions about goals, alternatives and expected story consequences.
 
@@ -35,6 +35,14 @@ A short questionnaire can collect comparable responses, particularly when you ha
 Existing research instruments have specific questions, scoring and use conditions. Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman discuss psychological perspectives on experience in *User Experience in Digital Games*. That work is a reminder that cognition, emotion and motivation can be related but distinct, not a reason to invent one combined experience score.
 
 Don't modify a published questionnaire and claim its original validation still applies. If you make your own simple question, label it as such. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
+
+### Record the prompt as part of the answer
+
+A player says the gate feels unfair after being asked if it felt unfair. Another uses the same word without prompting. Both reports matter, but the questions weren't equivalent.
+
+In a fictional test, ask "What did you expect to happen when you pressed interact?" Record the reply and ask which information supported that expectation. If you need a rating afterward, define what the scale means and allow the player to say the question doesn't apply.
+
+Don't treat a missing rating as a zero. Don't turn a summary of your interview notes into a direct quotation. Separate what was said from your interpretation, and retain the prompt and relevant context.
 
 ## Feedback after public release
 
@@ -72,5 +80,5 @@ When a player says a decision didn't matter, ask what they expected to influence
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).
-- Steve Bromley, *Interviewing players* (2018), in [*Games User Research*](https://academic.oup.com/book/26677).
-- Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008), in *Human-Computer Interaction*.
+- Steve Bromley, [*Interviewing players*](https://academic.oup.com/book/26677/chapter-abstract/195456659) (2018), in *Games User Research*.
+- Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, [*User Experience in Digital Games*](https://www.intechopen.com/chapters/5728) (2008), in *Human Computer Interaction*.

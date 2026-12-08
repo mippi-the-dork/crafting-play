@@ -30,11 +30,13 @@ A match that pays one point for a win, zero for a loss and half a point each for
 | Example | What can be modeled as zero-sum | What that leaves out |
 |---|---|---|
 | Street Fighter or Mortal Kombat | A two-player match using win/loss payoff | Damage, enjoyment, character learning and separate reward systems |
-| Chess or Checkers | Win +1, draw 0, loss -1 | Clock use, ratings and learning |
-| Risk | A single winner's fixed prize distributed among players, with a constant total | Alliances, diplomacy and individual preferences |
+| [Chess](https://handbook.fide.com/chapter/E012023) or Checkers | Win +1, draw 0, loss -1 | Clock use, ratings and learning |
+| [Risk](https://instructions.hasbro.com/en-us/instruction/risk-game) | A hypothetical fixed prize assigned to the sole winner | Alliances, diplomacy and individual preferences |
 | Basketball, soccer or tennis | A two-team win/loss payoff with a defined draw rule | Actual game scores do not necessarily sum to a constant |
 | Trading simulation | A closed transfer of a fixed quantity between the modeled participants | New value, costs and other economic changes |
 | Poker | Net chip transfers between players with no fees or outside contributions | Rake, tournament structures and other rewards |
+
+The chess payoffs in the table are a modeled utility scale. FIDE's usual scoring is one point for a win, half a point for a draw and zero for a loss (Article 10.1). The utility model subtracts half a point from each score and doubles the result. The fixed prize for Risk is a modeling assumption, not an actual prize awarded by its rules.
 
 Choose the payoff measure before classifying the interaction. Real stock markets are not generally zero-sum, and a poker hand with a fee paid to an outside party reduces the total for the players. A fixed fee makes the total a negative constant, while a fee that varies with the outcome can make the total non-constant.
 
