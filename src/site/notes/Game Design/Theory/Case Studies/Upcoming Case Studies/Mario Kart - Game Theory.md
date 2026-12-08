@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/mario-kart-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study focuses on Mario Kart 8 Deluxe (Nintendo, 2017), particularly ordinary races. Battle modes, custom item configurations and other Mario Kart titles have different rules.
+> **Status: Established.** This case study focuses on Mario Kart 8 Deluxe (Nintendo, 2017), particularly ordinary races. Battle modes, custom item configurations and other Mario Kart titles have different rules.
 
 # Mario Kart
 
@@ -33,7 +33,7 @@ The design point is counterplay. If one choice did better against every response
 
 Item systems can create opportunities for changes in position. The important questions are how often those opportunities arise, whether players can respond and whether skill still matters. Competitive and casual audiences may prefer different trade-offs.
 
-Nintendo documents configurable item rules, including changes to which items occur. Test rules separately rather than describing one fixed balance for every match. A mechanism that helps trailing racers does not automatically make the game fair, nor does it imply every player prefers close races.
+Nintendo documents configurable item rules. Test which items are available under the selected settings. Test rules separately rather than describing one fixed balance for every match. A mechanism that helps trailing racers does not automatically make the game fair, nor does it imply every player prefers close races.
 
 A terminal ranking can be modeled as constant sum if it distributes fixed points. Enjoyment, progression and team goals may have different payoff structures. See [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games\|Zero-Sum and Non-Zero-Sum Games]].
 
@@ -69,6 +69,28 @@ In your racing or combat prototype, examine how much time separates a threat cue
 
 See [[Game Design/Theory/Nash Equilibrium\|mixed strategies]] and [[Game Design/Combat Design/Combat Design Practice Exercise\|combat design practice exercise]].
 
+## Give a defensive action enough time to happen
+
+Nintendo's racing guide describes holding certain items behind the kart to protect against some incoming items. This creates a useful question for a designer: does the player have enough information and time to use a defensive option, assuming one is available?
+
+Imagine a fictional kart prototype. A projectile warning appears 0.7 seconds before impact. The player needs 0.35 seconds to notice and decide, 0.1 seconds for input and processing, and 0.15 seconds for the defense to become effective. These are hypothetical test values.
+
+$$t_{\text{margin}}=0.7-(0.35+0.1+0.15)=0.10\,\text{s}$$
+
+| Warning | Total response | Margin |
+|---|---:|---:|
+| 0.5 s | 0.6 s | -0.1 s |
+| 0.7 s | 0.6 s | 0.1 s |
+| 1.0 s | 0.6 s | 0.4 s |
+
+A negative margin means the modeled player cannot complete the response before impact. The positive margin doesn't guarantee success. Players vary, and the correct item may be unavailable. The numbers aren't reaction-time recommendations or measured Mario Kart behavior.
+
+### Test defense without removing the attacker's choice
+
+Run a fixed approach to an invented threat with several warning durations. Record what the defending player noticed, whether they chose the right response, and whether the defensive state became active in time. Try the same encounter when the defensive item has already been spent. A good cue can't make an unavailable action possible.
+
+If success increases after lengthening the warning, compare whether the attacker can still create an opportunity through timing or resource management. Counterplay isn't the same thing as guaranteed immunity. See [[Game Design/Combat Design/Defense and Counterplay|defense and counterplay]] and [[Game Design/Combat Design/Telegraphing and Combat Readability|combat telegraphing]].
+
 ### References
 
-Nintendo, [*Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals*](https://www.nintendo.com/jp/ichikara/aabpa/index_en.html) and *How to Start a Local or Online Multiplayer Game (Mario Kart 8 Deluxe)*. The payoff matrix is original and hypothetical.
+Nintendo, [*Beginner Basics for Mario Kart 8 Deluxe: Fundamental Techniques for Getting the Lead on Your Rivals*](https://www.nintendo.com/jp/ichikara/aabpa/index_en.html) [*Learn useful techniques to aim first place*](https://www.nintendo.com/jp/ichikara/aabpa/02_en.html), and [*How to Start a Local or Online Multiplayer Game*](https://en-americas-support.nintendo.com/app/answers/detail/a_id/29175/) for race settings. The payoff matrix is original and hypothetical.

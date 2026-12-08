@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/fortnite-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This study focuses on the Battle Royale format, rather than treating every Fortnite mode as the same game. Rules, items and match structure can change by season.
+> **Status: Established.** This study focuses on the Battle Royale format, rather than treating every Fortnite mode as the same game. Rules, items and match structure can change by season.
 
 # Fortnite
 
@@ -66,6 +66,25 @@ When you test a shrinking playable area, record route choices by starting equipm
 
 See [[Game Design/Theory/Nash Equilibrium\|mixed strategies]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|level design practice exercise]].
 
+## Compare travel time with the time available
+
+A closing playable area creates a deadline. Imagine a fictional map with 18 seconds before a route becomes unsafe. Reaching the same destination takes 10 seconds along an exposed path and 15 seconds through a sheltered passage. The player also needs two seconds after arrival to reach a useful position.
+
+| Route | Travel | Setup | Time left |
+|---|---:|---:|---:|
+| Exposed | 10 s | 2 s | 6 s |
+| Sheltered | 15 s | 2 s | 1 s |
+
+Subtract travel and setup time from the deadline. If a delay of three seconds occurs, the exposed route still has three seconds of margin; the sheltered route is two seconds late.
+
+This doesn't prove the exposed route is safer. It may contain an opponent, and the deadline only models one hazard. The sheltered route could still be the better choice when the player starts earlier or has information about enemy positions. Both routes must be evaluated against their own exposure and recovery options.
+
+### Make the route choice readable
+
+In a greybox, put a recognizable destination at the end of each route. Give the player a clear warning of the deadline without revealing every opponent. Then test three conditions: no known opposition, a visible obstacle and an uncertain report of opposition.
+
+Record the route selected, start time, actual arrival time, position changes and available recovery actions. Don't classify every late arrival as a route balance problem. The player may have misunderstood the countdown, waited deliberately, or been prevented from moving. See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal routes]] for the spatial problem and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|behavior observation]] for recording decisions.
+
 ### References
 
-Epic Games, official *Fortnite Battle Royale* mode description. The route model is a fictional example, not match data.
+Epic Games, [official *Fortnite Battle Royale* mode description](https://www.fortnite.com/@epic/battle-royale). The route model is a fictional example, not match data.

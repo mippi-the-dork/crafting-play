@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/the-legend-of-zelda-breath-of-the-wild-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study examines The Legend of Zelda: Breath of the Wild (Nintendo, 2017) as a single-player systemic adventure. It distinguishes strategic interaction from decision-making against an environment.
+> **Status: Established.** This case study examines The Legend of Zelda: Breath of the Wild (Nintendo, 2017) as a single-player systemic adventure. It distinguishes strategic interaction from decision-making against an environment.
 
 # The Legend of Zelda: Breath of the Wild
 
@@ -74,6 +74,28 @@ In a game, scouting might cost time, a consumable or exposure. The warning signs
 
 Try building an encounter with a readable lookout position and a riskier shortcut. Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to assess the cues and the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|level design practice exercise]] to test route decisions.
 
+## Scouting doesn't have to be perfect
+
+Return to the earlier direct-or-alternate route example. Rather than learning the enemy's state with certainty, imagine a lookout gives a warning cue that occurs 80% of the time when enemies are alerted and 20% when they're unaware. Keep the original 25% prior probability of alert.
+
+| Actual state | Warning | No warning |
+|---|---:|---:|
+| Alerted | 0.20 | 0.05 |
+| Unaware | 0.15 | 0.60 |
+
+These numbers are joint probabilities. Given a warning, the probability of alert is $0.20/0.35$, or 57.1%. Without a warning, it's $0.05/0.65$, or 7.7%. The first estimate exceeds the earlier 28.6% route threshold; the second doesn't.
+
+A player who trusts this model chooses the alternate route after a warning and the direct route otherwise. Expected utility is:
+
+$$0.20(2)+0.15(3)+0.05(-3)+0.60(5)=3.70$$
+
+Compared with the best uninformed choice worth 3, the imperfect information is worth 0.70 utility units before its cost. Perfect information was worth 1.25. A cue can be useful without being certain.
+
+> [!TIP] Give the player a reason to believe the cue
+> A warning can be ambiguous by design, but it needs a readable relationship to the game state. If a cue becomes stale or the state can change during observation, your original probability model no longer describes the choice.
+
+In a fictional encounter, compare a reliable cue, an ambiguous cue and no cue. Keep the underlying enemy state fixed for matched tests. Measure whether players recognize the cue, whether it changes their choice, and whether they can explain why. Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]] and [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] to plan the test.
+
 ### References
 
-Nintendo, *The Legend of Zelda: Breath of the Wild* official features overview. Dohta, Fujibayashi and Takizawa (2017), GDC presentation named above. The numerical decision model is a fictional teaching example.
+Nintendo, [*The Legend of Zelda: Breath of the Wild* official features overview](https://zelda.nintendo.com/features/). Dohta, Fujibayashi and Takizawa (2017), GDC presentation named above. The numerical decision model is a fictional teaching example.

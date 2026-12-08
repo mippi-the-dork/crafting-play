@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/league-of-legends-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study focuses on standard Summoner's Rift team play. Champion, item and objective rules vary by patch.
+> **Status: Established.** This case study focuses on standard Summoner's Rift team play. Champion, item and objective rules vary by patch.
 
 # League of Legends
 
@@ -65,6 +65,27 @@ You can also change what players know rather than changing the rewards. An early
 
 Test the reward change and the communication change separately. Record aborted attempts, the time between a teammate's signal and their arrival, and the outcome when only one player commits. See [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]].
 
+## Trade an immediate opportunity for a shared one
+
+Consider a fictional team objective prototype with one player currently collecting resources in a lane. Joining an allied contest takes four seconds and costs an expected 60 units of personal resource gain. The contest could also give the team an opportunity worth 200 comparable utility units, if it succeeds. Ignore other costs for this example.
+
+If the player joining changes the team's estimated probability of success from 30% to 70%, the marginal expected team benefit is:
+
+$$200(0.70-0.30)=80$$
+
+Relative to the assumed cost of 60, joining improves the combined utility by 20. If another ally can arrive without them and their contribution changes success probability by only 10 percentage points, the benefit is 20 and the net change is -40.
+
+These are made-up utilities expressed in a common unit, not gold values, objective rewards or measured win rates from League of Legends. The point is to compare a player's marginal contribution with the opportunity they give up. Counting the whole objective reward as that player's contribution overstates their effect.
+
+> [!NOTE] The value of a teammate isn't their share of the scoreboard
+> A role can make an objective possible without being the person who collects the reward. Look at what happens if the contribution is absent.
+
+### Build a useful comparison
+
+Test the same objective with and without a supporting player. Track resources lost elsewhere, the time until the team is ready and the outcome of the contest. Then vary the warning time without changing the reward. If the support action becomes more common, distinguish a better-informed decision from a stronger incentive.
+
+See [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives]].
+
 ### References
 
-Riot Games, [*How to Play League of Legends*](https://www.leagueoflegends.com/en-us/how-to-play/). The model describes a simplified coordination problem, not empirical League of Legends rewards or developer intent.
+Riot Games, [*How to Play League of Legends*](https://www.leagueoflegends.com/en-us/how-to-play/) and [*2026 Season One Gameplay Preview*](https://www.leagueoflegends.com/en-us/news/dev/dev-2026-season-one-gameplay-preview/) (vision and ward changes in that season). The model describes a simplified coordination problem, not empirical League of Legends rewards or developer intent.

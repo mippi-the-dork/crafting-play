@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/the-sims-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study focuses on The Sims 4 (Maxis, 2014), with examples modeled around its life simulation structure. Expansions and updates can change particular actions and goals.
+> **Status: Established.** This case study focuses on The Sims 4 (Maxis, 2014), with examples modeled around its life simulation structure. Expansions and updates can change particular actions and goals.
 
 # The Sims
 
@@ -55,11 +55,13 @@ Suppose two autonomous characters both rate the computer as their preferred obje
 You could give the object a reservation system in your own simulation. A reservation is a temporary claim on an interaction slot, distinct from actually occupying it.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":14,"rankSpacing":25,"padding":7}}}%%
 flowchart TD
-    A["Choose an object"] --> B{"Slot available?"}
-    B -->|Yes| C["Reserve and approach"]
-    B -->|No| D["Choose another action"]
-    C --> E["Use or release slot"]
+    A["Choose object"] --> B{"Slot free?"}
+    B -->|Yes| C["Reserve"]
+    B -->|No| D["Try another"]
+    C --> E["Approach"]
+    E --> F["Use or release"]
 ```
 
 Set a timeout and release the reservation if the character can't reach the object, cancels the action or becomes unavailable. If you don't handle these cases, a character can effectively block an object without ever using it.
@@ -70,6 +72,27 @@ Track abandoned actions, time spent waiting, and how long reservations go unused
 
 See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
 
+## Schedule against a deadline, not just preference
+
+Consider a fictional household with one workstation and two characters. Character A needs it for three minutes and has a deadline of four minutes from now. Character B needs it for two minutes and has a deadline of seven minutes. Assume uninterrupted use, instant handoff and both characters available.
+
+| Order | A finishes | B finishes |
+|---|---:|---:|
+| A then B | 3 min | 5 min |
+| B then A | 5 min | 2 min |
+
+The first order meets both deadlines; the second misses A's. If both characters choose solely based on the duration of their own activity, they may prefer different orders. A scheduler can resolve the conflict without either character behaving as a formal strategic player.
+
+The simplest priority rule is to compare how much time remains after a task is completed. A has one minute of spare time, B has five. But an urgent new task or a reservation that expires changes what the scheduler should do. Don't assume one ordering rule always works for every set of tasks.
+
+### Test the right to change your mind
+
+Run the schedule again with A canceling before reaching the workstation, B changing activity after reservation and a third character arriving while the workstation is occupied. Record accepted claims, releases, actual occupancy and waiting time.
+
+If the player can manually redirect a character, define whether the redirection cancels a reservation immediately or waits for completion. A useful simulation should be able to recover from changes in player intent. The prioritization model is a design exercise, not a statement about Maxis's internal scheduler.
+
+See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared resource reservations]] and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision making]].
+
 ### References
 
-Maxis and Electronic Arts, *The Sims 4 Player's Guide* (2014) and *Whims, Aspirations, and Goals: A Quick Guide* (2014). The household payoff matrix is a hypothetical example, not the game's AI implementation.
+Maxis and Electronic Arts, [*The Sims 4 Player's Guide*](https://cdn-assets-ts4.pulse.ea.com/Guide/TheSims4_Players_Guide.pdf) (2014) and [*Whims, Aspirations, and Goals: A Quick Guide*](https://www.ea.com/games/the-sims/the-sims-4/news/whims-aspirations-goals) (2014). These describe the original release. The household payoff matrix is a hypothetical example, not the game's AI implementation.

@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/civilization-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This study uses Sid Meier's Civilization VI (Firaxis Games, 2016) as its reference. Expansion rules and multiplayer settings should be specified before deeper analysis.
+> **Status: Established.** This study uses Sid Meier's Civilization VI (Firaxis Games, 2016) as its reference. Expansion rules and multiplayer settings should be specified before deeper analysis.
 
 # Civilization
 
 A Civilization match asks players to make decisions whose consequences might not become apparent for many turns. Settling a city, developing infrastructure, researching a technology or committing an army changes future opportunities. Other civilizations pursue their own goals while those decisions unfold. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]] provides a different example of individual contributions and shared or competing interests over time.
 
-Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual and the Gathering Storm expansion manual (2019) describe different rules, including the expansion's diplomatic victory structure. See [[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X strategy]].
+Civilization VI includes several victory routes, diplomacy, city development and military competition. The original 2016 manual describes multiple victory paths. Gathering Storm adds a World Congress and diplomatic victory, as described in the publisher's expansion announcement. See [[Game Design/Genre Dissection/Game Genres/Strategy#4X\|4X strategy]].
 
 ## Opportunity cost and strategic interdependence
 
@@ -64,6 +64,30 @@ You haven't removed the incentive to protect yourself. You've changed the incent
 
 Test the same setup with public treaties and with private promises. Watch whether players change their initial actions, whether misunderstandings cause escalation, and whether the cost of breaking a treaty leaves any interesting reason to do so. This is a useful variation on [[Game Design/Theory/Cooperative vs. Non-Cooperative Games\|cooperation and binding agreements]] and [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]].
 
+## How much does the next turn matter?
+
+Return to the original development-or-arming matrix. Assume the two civilizations interact indefinitely and both use a strategy that develops as long as neither has armed, then arms forever following any defection. This is a hypothetical repeated game with publicly observed choices and unchanged per-turn payoffs.
+
+Let $\delta$ be the discount factor, between zero and one. A high value means future payoffs matter more. Developing every turn is worth:
+
+$$V_C=\frac{4}{1-\delta}$$
+
+Arming once against a developing neighbor earns 5 now, then 2 per future turn under the specified response:
+
+$$V_D=5+\frac{2\delta}{1-\delta}$$
+
+Remaining cooperative is at least as valuable when $\delta \geq 1/3$. At a discount factor of 0.5, cooperation is worth 8 and defection is worth 7. At 0.25, they are worth approximately 5.33 and 5.67 respectively.
+
+The calculation assumes credible retaliation, no mistakes, a stationary payoff model and no known final turn. It doesn't predict diplomacy in Civilization VI, whose objectives and circumstances evolve.
+
+### Test the value of preserving an agreement
+
+In a prototype, compare a one-turn agreement, a three-turn agreement and an agreement with no announced end. Record the first unilateral military investment, the response and whether the parties resume cooperation after an accidental breach.
+
+A harsh response can discourage defection but also make recovery from a misunderstanding difficult. Test a proportionate response alongside permanent retaliation. The model is a starting point for designing consequences, not an argument that every treaty should be enforced in the same way.
+
+See [[Game Design/Theory/Repeated Games and Strategies|Repeated Games and Strategies]] for finite and repeated interactions.
+
 ### References
 
-Firaxis Games and 2K, *Civilization VI Online Manual* (2016), and *Civilization VI: Gathering Storm Manual* (2019). Numerical payoffs are hypothetical.
+Firaxis Games and 2K, [*Civilization VI Online Manual*](https://cdn.akamai.steamstatic.com/steam/apps/289070/manuals/CIV_VI_25TH_ONLINE_MANUAL_ENG.pdf) (2016), and [*Gathering Storm* expansion overview](https://newsroom.2k.com/games/sid-meiers-civilization-vi-gathering-storm) (2019). Numerical payoffs are hypothetical.

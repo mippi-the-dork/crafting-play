@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/candy-crush-saga-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. It focuses on ordinary single-player level play, with a separate note on social and commercial systems. Further playtesting and source coverage are planned.
+> **Status: Under Review.** It focuses on ordinary single-player level play, with a separate note on social and commercial systems. Further playtesting and source coverage are planned.
 
 # Candy Crush Saga
 
@@ -18,9 +18,9 @@ A useful model for a limited-move puzzle is sequential decision-making. An actio
 
 ## Worked example: Immediate match or future opportunity?
 
-Suppose a fictional board has two legal moves remaining. The player must clear three blockers. Both choices below have been simplified to expected results across two moves. The probabilities are invented, not based on Candy Crush Saga's implementation.
+Suppose a fictional board has two moves left in its move budget. The player must clear three blockers. Both choices below have been simplified to expected results across two moves. The probabilities are invented, not based on Candy Crush Saga's implementation.
 
-| Choice | Chance of clearing 3 blockers | Chance of clearing 1 blocker | Expected blockers cleared |
+| Choice | Clear 3 | Clear 1 | Mean clear |
 |---|---:|---:|---:|
 | A: Direct match | 50% | 50% | 2 |
 | B: Set up a chain | 60% | 40% | 2.2 |
@@ -52,10 +52,10 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 Imagine you're testing a board with four blockers left and one move remaining. You have two ways to resolve that move.
 
-| Move | Possible results | Average cleared | Chance of winning |
+| Move | Results | Mean clear | Win chance |
 |---|---|---:|---:|
-| Guaranteed clear | Clear two every time | 2 | 0% |
-| Cascade attempt | Clear four 45% of the time, none otherwise | 1.8 | 45% |
+| Guaranteed clear | 2 (100%) | 2 | 0% |
+| Cascade attempt | 4 (45%); 0 (55%) | 1.8 | 45% |
 
 The reliable move clears more on average. It can't win this board. The cascade attempt is the better choice if completion is the only goal and there are no other rewards at stake.
 
@@ -64,6 +64,37 @@ This is why tuning around average tile removal alone is misleading. The value of
 In your puzzle prototype, record the remaining moves, the remaining objective and the options available before a player commits. Compare the completion chance for each option, not just the expected damage or clearance. If you find that the risky move is always necessary, check whether your board generator has left room for deliberate planning.
 
 See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value and variance]] and try the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|puzzle design practice exercise]].
+
+## Plan a move after seeing the result
+
+A move in a match-3 puzzle can create a different board depending on how pieces fall and refill. The decision isn't just which swap to make now. It's what you'll do once you can see the result.
+
+In a fictional two-move board, a setup move produces one of two possible board states. The probabilities below describe the first resolution. The success chances describe the best remaining move in each state.
+
+| Board state | Chance | Win chance next move |
+|---|---:|---:|
+| Blockers exposed | 60% | 75% |
+| Blockers covered | 40% | 25% |
+
+The chance of winning with this plan is:
+
+$$P(\text{win})=0.6(0.75)+0.4(0.25)=0.55$$
+
+A different first move gives a 40% completion chance. The setup plan is better under these assumptions. That doesn't mean a large cascade always improves the board. The calculation depends on the remaining choices and the actual level objective.
+
+> [!TIP] Don't count a setup that the player can't recognize
+> If players can't identify the useful follow-up after a cascade, the board may technically offer a solution without providing a readable decision. Test recognition separately from mathematical solvability.
+
+### Test a fixed sequence against a variable sequence
+
+Build a small fictional board and record the states before and after each swap. First replay an identical refill sequence, then use several controlled sequences. Keep the move limit and objective unchanged.
+
+- Record whether the player identifies the goal and anticipates the first change.
+- Record the follow-up choice before showing its outcome.
+- Calculate completion separately for each starting state and sequence.
+- Check whether at least one recognizable alternative exists when the first plan fails.
+
+A fixed seed helps reproduce a defect. It isn't a representative sample of every possible board. For a production fixture, see [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures and regression checks]].
 
 ### References
 

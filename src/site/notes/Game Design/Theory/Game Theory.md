@@ -35,10 +35,10 @@ Start with the definition and basic concepts below, then look at the case studie
 ## 3. Player Decision-Making
 
 - ### Understanding Player Psychology
-    - Explore [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|player behavior]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]]. A dedicated treatment of strategic preferences and biases is planned.
+    - Explore [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|player behavior]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|observation]]. Two players may value the same outcome differently: one values rank, another wants to practice a new strategy. Ask what each player believes and values before assuming that a different choice is irrational. The [[Game Design/Theory/Case Studies/Among Us - Game Theory|Among Us case study]] distinguishes observed evidence from confidence.
 
 - ### Risk and Reward in Games
-    - Start with [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|trade-offs]]. Further work will address risk preferences in strategic models.
+    - Start with [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|trade-offs]]. Expected utility depends on the value assigned to an outcome, not merely its numerical reward. A player may prefer a reliable result to a larger uncertain one. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory|Candy Crush Saga case study]] illustrates how a completion threshold can change the preferred action.
 
 - ### Impact of Game Mechanics on Decision-Making
     - See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] for information, resources, timing and constraints.
@@ -49,7 +49,7 @@ Start with the definition and basic concepts below, then look at the case studie
     - Study [[Game Design/Theory/Nash Equilibrium\|best responses and dominant strategies]] alongside [[Game Design/Combat Design/Defense and Counterplay\|counterplay]].
 
 - ### Adaptive Strategies in Multiplayer Games
-    - Start with [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|live balance changes]]. Further work will address changing strategies over time.
+    - Start with [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust\|live balance changes]]. An opponent who observes your repeated behavior can change their response. A counter can become less valuable once the original strategy becomes uncommon. Record choices by matchup and experience instead of interpreting a changing aggregate selection rate as proof of equilibrium.
 
 - ### Examples of Strategic Gameplay in Popular Games
     - Explore the [[Game Design/Theory/Analysis of Successful Game Designs\|case studies]] for worked examples with explicit players, choices and payoffs.
@@ -60,7 +60,7 @@ Start with the definition and basic concepts below, then look at the case studie
     - Compare [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrity]] with [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and the strategic models above.
 
 - ### Balancing Game Mechanics and Player Abilities
-    - Start with [[Game Design/Combat Design/Combat Balancing and Tuning\|combat balancing]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|mechanic tuning]]. A dedicated treatment of strategic matchups across skill levels is planned.
+    - Start with [[Game Design/Combat Design/Combat Balancing and Tuning\|combat balancing]] and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|mechanic tuning]]. Measure whether a counter is available, understood and executable. A move that theoretically beats another may not be a practical response at the intended skill level. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Mario Kart - Game Theory|Mario Kart case study]] explores the time available for counterplay.
 
 - ### Case Studies of Game Balancing
     - Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to test a change in one of the [[Game Design/Theory/Analysis of Successful Game Designs\|case-study models]].
@@ -71,10 +71,10 @@ Start with the definition and basic concepts below, then look at the case studie
     - Start with [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|economy fundamentals]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|reward design]].
 
 - ### Trade, Auctions, and Resource Allocation
-    - See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity and resource allocation]]. A dedicated treatment of bargaining and auctions is planned.
+    - See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|scarcity and resource allocation]]. A trade can benefit both participants, even when their preferred prices differ. Compare each player’s alternatives if no agreement occurs. Treat bidding rules, information disclosure and settlement as design choices, rather than assuming that an auction will always produce a fair price.
 
 - ### Player Interaction through Economic Models
-    - See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy exploits]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]]. Further work will address asymmetric information in trade.
+    - See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|economy exploits]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]]. If one player knows an item’s condition and the other does not, the usefulness of a price depends on what the buyer can verify. Define what information is public, how ownership transfers and how mistakes are resolved. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|shared ownership]].
 
 ## 7. Artificial Intelligence and Game Theory
 
@@ -82,21 +82,21 @@ Start with the definition and basic concepts below, then look at the case studie
     - Start with [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI decision making]] for the distinction between strategic models and other approaches to AI behavior.
 
 - ### Designing Intelligent and Adaptive AI Opponents
-    - Use the [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI behavior practice exercise]] to test opponent behavior. A dedicated treatment of adaptive strategic opponents is planned.
+    - Use the [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI behavior practice exercise]] to test opponent behavior. An adaptive opponent needs observable inputs and a bounded set of responses. Separate discovering the player’s pattern from deciding how the opponent should react. Test whether the response is readable and still allows the player to learn.
 
 - ### Future Trends in AI and Game Design
-    - Planned: examine game-theoretic AI research and its practical limits.
+    - Strategic search is useful when another participant’s response matters. Its computational cost grows with the choices and depth considered. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory|chess case study]] illustrates why search budget matters. Evaluate decision quality, response time and predictability separately.
 
 ## 8. Interactive Design Elements Influenced by Game Theory
 
 - ### Branching Narratives and Player Choices
-    - Planned: distinguish strategic interaction between characters from ordinary branching choices. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
+    - A branch is strategic when the consequences depend on another decision-maker’s response. Choosing an existing authored branch is not sufficient. For example, a negotiation can include a credible refusal, while simply choosing which room to visit is a planning decision. See [[Game Design/Frameworks & Models/DORK Model/Narrative Branching\|Narrative Branching]].
 
 - ### Dynamic Game Environments
-    - See [[Game Design/Theory/Repeated Games and Strategies\|repeated interaction]] and [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|the Breath of the Wild case study]]. Further work will address state-dependent strategic models.
+    - See [[Game Design/Theory/Repeated Games and Strategies\|repeated interaction]] and [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|the Breath of the Wild case study]]. A change in terrain, resources or timing can alter the available actions and the value of each response. Recalculate the model when those conditions change instead of reusing the same payoff table.
 
 - ### Player Engagement through Interactive Design
-    - Planned: investigate how strategic choices affect behavior, without assuming they produce engagement.
+    - A strategic decision can be deep but inaccessible or tedious. Test whether players can identify their options, anticipate responses and learn from the outcome. Measure willingness to try another strategy, not merely time spent playing.
 
 ## 9. Case Studies: Game Theory in Action
 
@@ -112,18 +112,18 @@ Start with the definition and basic concepts below, then look at the case studie
 ## 10. Future Trends and Innovations in Game Theory and Design
 
 - ### Emerging Technologies and Their Impact
-    - Planned: examine emerging research and tools with evidence of practical benefits.
+    - When evaluating strategic simulation tools, distinguish a demonstration of a model from a production-ready workflow. Start with a small fixture whose answer you can calculate independently. Assess whether the tool identifies a problem a designer can actually address.
 
 - ### Predictions for Future Game Design
-    - Planned: distinguish predictions from demonstrated results.
+    - Separate possibilities from evidence. A model that predicts a useful strategy under simplified rules may not predict behavior in a live game with different preferences, communication and implementation costs.
 
 - ### Closing Thoughts and Encouragement for Aspiring Designers
-    - Planned: collect study and practice suggestions.
+    - Start with one consequential choice in a familiar game, then change one payoff or information rule. Explain how the model’s prediction changes and compare it with a playtest. Use the [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Record the assumptions before solving|model card]] to keep track of assumptions.
 
 ## 11. Additional Resources
 
 - #### Glossary of Game Theory Terms
-    - Planned: define common terms. Start with players, strategies, information, payoffs, best responses and equilibrium.
+    - **Player:** a modeled decision-maker. **Strategy:** a complete plan for available decisions. **Payoff:** the value assigned to an outcome. **Best response:** a strategy that maximizes payoff given others’ strategies. **Equilibrium:** a profile of strategies satisfying a specified stability condition. **Information:** what a player knows when choosing. A [[Game Design/Theory/Nash Equilibrium|Nash equilibrium]] is one particular equilibrium concept.
 
 - #### Further Reading and Resources
     - Start with John Nash's 1950 paper and Martin Osborne's introductory text. Further citations appear in individual concept pages.

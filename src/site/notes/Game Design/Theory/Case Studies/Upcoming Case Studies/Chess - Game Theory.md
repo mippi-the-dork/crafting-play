@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/chess-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study uses ordinary chess rules and a simplified endgame model. Future expansion can examine tournament incentives and computational analysis in more depth.
+> **Status: Established.** This case study uses ordinary chess rules and a simplified endgame model. Future expansion can examine tournament incentives and computational analysis in more depth.
 
 # Chess
 
@@ -20,7 +20,7 @@ Chess can be modeled as a finite extensive-form game under appropriate terminati
 
 Suppose a player has two candidate moves in a deliberately simplified position. The opponent also has two possible replies to either move. The values below are hypothetical terminal utilities from the first player's perspective, not chess engine evaluations.
 
-| First player | Opponent reply 1 | Opponent reply 2 | Worst result |
+| Move | Reply 1 | Reply 2 | Worst |
 |---|---:|---:|---:|
 | Move A | +1 | -1 | -1 |
 | Move B | 0 | +1 | 0 |
@@ -33,7 +33,7 @@ This result doesn't mean human players are expected to search all possible futur
 
 With win, draw and loss utilities of +1, 0 and -1, the two players' terminal payoffs sum to zero. The conventional 1, 0.5, 0 points instead produce a constant sum of 1.
 
-Optimal strategies against each other would give a game-theoretic value. Standard chess is not solved, and historical opening popularity or strong engine play is not proof of its exact value. A strong move in a position is not itself a [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]].
+Optimal strategies against each other would give a game-theoretic value. No solved value for standard chess is assumed in this analysis; historical opening popularity or strong engine play is not proof of its exact value. A strong move in a position is not itself a [[Game Design/Theory/Nash Equilibrium\|Nash Equilibrium]].
 
 Tournament standpoints may differ. Two players could both prefer a draw to a risky result given league standings. A tournament payoff model might include ranking points or qualification prospects rather than merely the board result.
 
@@ -70,7 +70,31 @@ If you're designing an opponent with adjustable difficulty, separate search dept
 
 Try the same small board position with two different search limits. Record which moves change and whether those changes look believable to a player. See [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC behavior practice exercise]].
 
-For the search method, see Donald E. Knuth and Ronald W. Moore, [*An Analysis of Alpha-Beta Pruning*](https://doi.org/10.1016/0004-3702%2875%2990019-3) (1975). The first part describes the search method and proves its correctness under its assumptions.
+For the search method, see Donald E. Knuth and Ronald W. Moore, *An Analysis of Alpha-Beta Pruning* (1975), Artificial Intelligence 6(4), pp. 293-326 ([publisher record and purchase options](https://doi.org/10.1016%2F0004-3702%2875%2990019-3)). The first part describes the search method and proves its correctness under its assumptions.
+
+## The board isn't always the whole state
+
+FIDE's 2023 Laws of Chess distinguish a claim of a draw based on three occurrences of an equivalent position from the automatic draw at five occurrences (Articles 9.2 and 9.6). Equivalence depends on the player to move and the moves available, not just where the pieces are drawn. Castling rights and en passant possibilities can matter. These are rule-defined history conditions, not observations about how often players repeat moves.
+
+A board game prototype with repetition rules therefore needs enough state to determine whether a move is legal and whether play should end.
+
+| State to retain | Why it matters |
+|---|---|
+| Side to move | Determines whose choices are available |
+| Piece placement | Defines spatial constraints |
+| Move rights | May change legal moves |
+| Relevant history | Supports repetition and duration rules |
+
+> [!WARNING] A screenshot isn't always a reproducible game state
+> Two boards that look identical can have different legal actions or draw conditions. Include the relevant history in a saved test fixture.
+
+### Give the search a budget
+
+Imagine a small fictional strategy game with three legal choices at every nonterminal position. Searching four plies (individual turns) reaches $3^4=81$ leaves. Searching six reaches $3^6=729$ leaves. Including internal nodes, the complete four-ply tree has 121 nodes and the six-ply tree has 1,093.
+
+Actual branching factors vary with the position. Pruning and repeated positions can change the work required. These counts illustrate the cost of deeper search, not the size of the chess game tree.
+
+When you tune an opponent, compare its choice at two search budgets against the same test positions. Also measure response time, the ability to recover after mistakes and whether the opponent's decisions look consistent with the intended skill level. [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|AI decision making]] discusses other approaches to choosing behavior.
 
 ### References
 

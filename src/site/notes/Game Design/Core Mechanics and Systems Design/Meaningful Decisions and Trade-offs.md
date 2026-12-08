@@ -104,6 +104,17 @@ xychart-beta
 
 Use the table to retain the second measure. The time chart alone cannot determine the preferred route.
 
+## Find the value of changing your mind
+
+A fictional vehicle approaches a fork. The shorter route has an unknown hazard; the longer one offers reliable progress. A lookout can reveal a useful cue, but it consumes time. It matters whether the player can act on that cue before committing to a route.
+
+Separate three choices: select a route without scouting, scout then choose a route, or commit to a route that can't be reversed. If the information arrives after commitment, it may help a future attempt but won't help this one.
+
+> [!TIP] Don't give information after the decision it was meant to support
+> Test when players first understand the cue and when the last useful opportunity to respond occurs. A readable warning can still arrive too late.
+
+See [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory#Scouting doesn't have to be perfect|the scouting example]] to compare imperfect information with perfect information under an explicit payoff model.
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).

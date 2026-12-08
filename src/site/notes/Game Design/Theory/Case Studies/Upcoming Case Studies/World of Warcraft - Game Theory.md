@@ -2,13 +2,13 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/world-of-warcraft-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** First draft. This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Specific expansion, server, difficulty and reward rules need to be identified before further analysis.
+> **Status: Under Review.** This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Specific expansion, server, difficulty and reward rules need to be identified before further analysis.
 
 # World of Warcraft
 
 World of Warcraft (Blizzard Entertainment, 2004) combines character development with a persistent multiplayer service. Players can participate in individual activities, coordinated group encounters, competitive modes, social communities and trade. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory\|League of Legends case study]] looks at the same broad question of team and individual incentives in a bounded competitive match instead. See [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] for how persistent character development can affect group play.
 
-Blizzard's official *New Players Starter Guide: Welcome to World of Warcraft* provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]].
+Blizzard's official *Getting Started on your Free Trial* guide provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]].
 
 ## Where game theory applies
 
@@ -25,7 +25,7 @@ Consider two players whose group needs both to perform a shared mechanic. Each c
 | Handle mechanic | (4, 4) | (1, 5) |
 | Personal action | (5, 1) | (0, 0) |
 
-If B handles the mechanic, A prefers the personal action (5 rather than 4). If B takes the personal action, A prefers handling the mechanic (1 rather than 0). The incentives are symmetric. Two equilibria exist: one handles the mechanic while the other takes the personal action.
+If B handles the mechanic, A prefers the personal action (5 rather than 4). If B takes the personal action, A prefers handling the mechanic (1 rather than 0). The incentives are symmetric. Two pure-strategy equilibria exist: one handles the mechanic while the other takes the personal action.
 
 This exposes a mismatch between the modeled requirement for two contributions and the players' local rewards. One possible design response is to reward visible mechanical contribution or reduce the personal cost of handling the mechanic. Test whether that actually changes behavior. This is not a description of an actual raid encounter.
 
@@ -67,6 +67,31 @@ Test how the mechanic is communicated to each role, whether the assigned player 
 
 See [[Game Design/Combat Design/Combat Design Practice Exercise\|combat design practice exercise]] and [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|social design fundamentals]].
 
+## Decide whether a role needs redundancy
+
+Imagine a fictional group encounter with two simultaneous jobs: intercept an incoming threat and activate a console. Each assigned player completes their job with 90% probability, independently in this simple model. Both jobs must succeed.
+
+$$P(\text{both})=0.9^2=0.81$$
+
+Now give the console operator a backup teammate who can attempt the console if the first player fails. Assume the fallback has an independent 90% success probability, enough time to act and no additional effect on the intercept.
+
+$$P(\text{console})=1-(0.1)^2=0.99$$
+
+The encounter success chance becomes $0.9(0.99)=0.891$, or 89.1%, compared with 81%. The improvement is 8.1 percentage points, not a guarantee that more players will improve every encounter. If both players misunderstand the same cue, their failures may be correlated. If the backup must abandon the intercept, the model no longer applies.
+
+### Test useful recovery rather than mandatory redundancy
+
+In your prototype, let one role miss its response. Give the group a readable recovery opportunity, then check whether another participant can act in time without leaving their own responsibility unfulfilled. Test with unfamiliar players as well as an experienced party.
+
+| Condition | Measure |
+|---|---|
+| Both roles succeed | Clear responsibility and completion |
+| Console operator fails | Backup opportunity and response |
+| Shared cue misunderstood | Whether the group can diagnose the problem |
+| Backup unavailable | Whether recovery is still possible |
+
+Use [[Game Design/Combat Design/Combat Encounter Pacing|combat encounter pacing]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to record the results. A contribution that prevents failure can be as important as direct damage.
+
 ### References
 
-Blizzard Entertainment, *New Players Starter Guide: Welcome to World of Warcraft*. The payoff matrix models a fictional contribution problem rather than an actual World of Warcraft reward system.
+Blizzard Entertainment, [*Getting Started on your Free Trial*](https://worldofwarcraft.blizzard.com/en-us/start). The payoff matrix models a fictional contribution problem rather than an actual World of Warcraft reward system.

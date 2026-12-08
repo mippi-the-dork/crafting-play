@@ -57,7 +57,7 @@ Each provides a useful strategic question. Define the mode, rules, participants 
 
 ## Case Studies: Highly Successful Games
 
-These examples were selected for their teaching value, not ranked by sales or measured design quality. The linked case studies are under review. Their page-level status describes the state of the material.
+These examples were selected for their teaching value, not ranked by sales or measured design quality. The linked studies have individual maturity indicators. Their page-level status describes the state of the material.
 
 | Study | Design question |
 |---|---|
@@ -187,6 +187,19 @@ For a shipped game, keep the version, mode, equipment, matchmaking conditions an
 In your own prototype, construct a counterexample rather than waiting for one to occur. Pay escort rewards for proximity in one build and for protection of the carrier in another. Keep the route and threats constant. Watch who guards, who collects the reward and who can still complete the objective alone. If both models predict the same behavior, find a condition where their predictions differ before choosing one.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] to plan the comparison.
+
+## Choose a case study by the problem you have
+
+A useful case study should help you answer a question about your own game. Don't start with the genre or the game's reputation alone.
+
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory#Give the search a budget|Chess]]: What does it cost to reason further ahead?
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/Civilization - Game Theory#How much does the next turn matter?|Civilization]]: When is preserving an agreement worth more than a short-term gain?
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory#Plan a move after seeing the result|Candy Crush Saga]]: How does a changing board affect the next action?
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory#Scouting doesn't have to be perfect|Breath of the Wild]]: How useful is imperfect information?
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory#Decide whether a role needs redundancy|World of Warcraft]]: When does a second chance help a group recover?
+- [[Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory#Trade an immediate opportunity for a shared one|League of Legends]]: How do you measure one player's contribution when the outcome is shared?
+
+Use a model only for the question it can answer. A probability of completion doesn't establish whether the presentation is understandable. A best response doesn't establish whether the player enjoys executing it. For each case, record one model prediction and one observable result that could contradict it.
 
 ### Further reading
 

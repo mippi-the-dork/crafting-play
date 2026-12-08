@@ -51,3 +51,15 @@ The puzzle is solvable because at least one route reaches the goal. It isn't rec
 For a finite state graph, find the states reachable from the initial state. Then search backward from all goal states along reversed legal connections. States found in the first search but not the second cannot reach a goal under the modeled rules.
 
 If failure is an intended part of the puzzle, include the documented reset or retry policy in the analysis where appropriate. Don't silently treat reset as a normal solution step. See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+
+## Account for the next decision after a random outcome
+
+A fictional puzzle has a limited number of actions remaining. One action can resolve in two different ways, changing the set of available moves. A path in a deterministic solution graph is no longer sufficient to describe the player's plan. The plan must also state what to do after each outcome.
+
+| First result | Legal follow-up | Completion possible? |
+|---|---|---|
+| Bridge opens | Cross bridge | Yes |
+| Bridge stays closed | Use alternate route | Yes |
+| Both routes blocked | Reset (if permitted) | No, without reset |
+
+Test the legal choices after each modeled resolution. If you record only successful paths, you won't discover that a plausible random outcome removed all progress opportunities. If probabilities matter, enumerate them where practical and distinguish completion probability from reachability. See [[Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory|the Candy Crush Saga case study]] for an illustrative calculation.

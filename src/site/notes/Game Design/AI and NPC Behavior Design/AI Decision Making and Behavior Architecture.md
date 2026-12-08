@@ -64,3 +64,18 @@ A healing action can have the same requirements and effects in all these systems
 Jeff Orkin describes a combination of action planning and a small state machine in *Three States and a Plan: The AI of F.E.A.R.* (GDC 2006). Epic's *StateTree* documentation describes a hierarchical state machine with selection and transition mechanisms inspired in part by behavior trees. These are examples of different design and implementation choices, not prescriptions for your project.
 
 Read [[Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI\|Finite State Machines for Game AI]], [[Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers\|Behavior Trees for Game Designers]], [[Game Design/AI and NPC Behavior Design/Utility-Based AI\|Utility-Based AI]] and [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]]. Choose an approach based on the problems designers will author and debug repeatedly.
+
+## Treat a decision budget as part of the specification
+
+A fictional guard can evaluate nearby patrol points or investigate a reported disturbance. Set a decision budget and define what happens if it cannot evaluate every option before the next update. It could retain its previous valid choice, use an approved fallback, or continue the search at a later update.
+
+| Test condition | Expected design behavior |
+|---|---|
+| No useful target | Return to a valid patrol or idle |
+| Target becomes invalid | Cancel or replace the decision |
+| Budget exhausted | Use the stated fallback |
+| New urgent event | Reconsider according to priority |
+
+Don't require designers to prescribe thread scheduling or low-level search optimizations. Specify the response the player should see and the conditions under which the NPC may retain, interrupt or replace a decision. Engineers can then choose an implementation that meets that contract.
+
+See [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory|the chess case study]] for a simple search-cost example and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures]] for repeatable validation.
