@@ -88,3 +88,35 @@ If the required item costs 20 credits instead, what is the variable model's chan
 > Only the zero-credit outcome fails. Subtract 12.5% from 100% to get 87.5%.
 
 A reward system with bad luck protection or player-selected missions will need different assumptions. See [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates\|progression gates]] for why the whole distribution matters.
+
+## Expected value after receiving new information
+
+Expected value depends on the probability distribution at the time the decision is made. If a player receives useful information, calculating with the original probabilities can lead to the wrong recommendation.
+
+A fictional survey tool checks whether a deposit is rich or poor. Three in ten deposits are rich. It reports a strong reading for 80% of rich deposits and 20% of poor deposits. Mining a rich deposit yields 12 credits; mining a poor deposit yields 2. The extraction cost is 5 credits in either case.
+
+Without a reading, the expected net return is
+
+$$
+E=0.3(12)+0.7(2)-5=0
+$$
+
+Among 100 deposits with those frequencies, expect 24 rich and 14 poor deposits to produce a strong reading. Given a strong reading, the fraction that are rich is 24/38. The conditional expected net return becomes
+
+$$
+E_{strong}=\frac{24}{38}(12)+\frac{14}{38}(2)-5
+\approx 3.32
+$$
+
+| Observation | Chance of rich deposit | Expected net return |
+|---|---:|---:|
+| No reading yet | 30% | 0 |
+| Strong | 63.2% | 3.32 |
+| Weak | 9.7% | -2.03 |
+
+> [!EXAMPLE]- Check the value of the information
+> Suppose skipping a deposit earns nothing, the survey is free, and the player always mines after a strong reading and skips after a weak one. Strong readings occur 38% of the time. The average net return of that policy is $0.38(3.32)\approx1.26$ credits per deposit. Using the exact conditional return gives 1.26. A survey costing more than that wouldn't be worth using under these assumptions.
+
+This calculation values the reading under a specific action policy and objective. It doesn't account for survey time, a player who likes mining anyway or a deposit that another player can take while they wait. Test whether the information is accurate enough to act on and arrives while the choice is still available.
+
+For a strategic example where hidden information concerns an opponent rather than a deposit, see [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Make a decision with incomplete information|incomplete information]].

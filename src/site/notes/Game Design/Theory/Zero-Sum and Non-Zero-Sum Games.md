@@ -195,8 +195,37 @@ If $S(o)=0$ for every outcome in the model, it is zero-sum. If $S(o)=c$ for a fi
 
 When modeling a game with several reward currencies, write the payoff unit beside each table. If you don't have a defensible conversion between currency, reputation and time, show separate payoff tables rather than inventing a combined score.
 
+## Include the cost of competing
+
+A game can transfer a fixed prize without producing a constant total payoff once costs are included. Consider two players contesting a four-credit salvage cache. Each can contest or yield. If both contest, they each spend three credits and split the cache. If only one contests, that player takes the cache without spending anything. If neither contests, the cache remains unclaimed.
+
+| A / B | Contest | Yield |
+|---|---:|---:|
+| Contest | (-1, -1) | (4, 0) |
+| Yield | (0, 4) | (0, 0) |
+
+Both players contesting the cache destroys more resources than it distributes. The total net payoffs are -2, 4, 4 and 0. This is neither zero-sum nor constant-sum.
+
+If the prize itself were allocated fully in every outcome and nothing else changed hands, its allocation would sum to four credits. The net economy is a different model. The salvage cache also has a different owner before collection, so specify whether unclaimed salvage is in the world inventory or belongs to a third party.
+
+> [!NOTE] Transfer versus removal
+> If the three-credit cost is paid to an NPC vendor, it leaves the player economy but may remain in the wider economy. If it is destroyed on use, it leaves both. Write down the boundary before describing a resource as lost.
+
+### Compare individual incentives and combined results
+
+If B contests, A prefers yielding (0 instead of -1). If B yields, A prefers contesting (4 instead of 0). Each has the same incentives in reverse. The two outcomes where one contests and the other yields are Nash equilibria.
+
+Both are better in total credits than the fight, but this doesn't mean the player who yields is satisfied with the result. If the cache can be split without fighting, (2, 2) improves both players' payoffs relative to (-1, -1). This is a Pareto improvement over the fight: someone gains and nobody loses. It isn't a Pareto improvement over (4, 0), since the player receiving four would lose two.
+
+Try allowing a negotiated split in a prototype. Is the offer binding once accepted? Can someone steal the cache while the other is reading the offer? If negotiation exposes one player to an attack, the new decision has costs missing from the original table.
+
+> [!TIP] Use a net ledger
+> Record the prize, ammunition consumed, repair cost and travel cost separately. Combine only values in compatible units. A positive total net currency return isn't evidence of fairness or enjoyment.
+
+Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is only useful if the players can carry it out|agreement enforcement]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|reward incentives]] to investigate the resulting decisions.
+
 ## Further Reading
 
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. A formal treatment of strategic games and equilibria.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. A formal treatment of strategic games and equilibria. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.

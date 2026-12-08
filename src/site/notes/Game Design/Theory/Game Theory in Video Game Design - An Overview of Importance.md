@@ -232,10 +232,61 @@ Before adjusting damage or score, draw a short timeline showing when each player
 
 See [[Game Design/Theory/Nash Equilibrium\|equilibrium]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Combat Design/Defense and Counterplay\|defense and counterplay]].
 
+## Make a decision with incomplete information
+
+Suppose a rival may be carrying a heavy shield or light equipment. The rival knows their own loadout. The player doesn't, but can see a silhouette that sometimes resembles a shield. Unlike a hidden coin flip, the rival has their own decisions and objectives. Modeling the player's belief is one step toward modeling the strategic interaction.
+
+Assume 40% of rivals have shields. In a controlled visibility test, the shield-like cue is seen 75% of the time against shielded rivals and 25% of the time against light rivals.
+
+| Actual loadout | Encounters out of 100 | Shield-like cue |
+|---|---:|---:|
+| Shield | 40 | 30 |
+| Light | 60 | 15 |
+| Total | 100 | 45 |
+
+Among encounters where the cue appears, 30 out of 45 actually involve a shield. The probability of a shield given the cue is therefore two-thirds. This is Bayes' rule expressed as counts.
+
+$$
+P(S\mid C)=\frac{P(C\mid S)P(S)}{P(C\mid S)P(S)+P(C\mid \neg S)P(\neg S)}
+$$
+
+Here $S$ means the rival has a shield and $C$ means the cue was observed.
+
+Say a direct attack earns -3 payoff against a shield and +6 against light equipment. A cautious flank costs time but earns +1 regardless of the loadout. Before looking for the cue, the direct attack has expected payoff $0.4(-3)+0.6(6)=2.4$. After seeing the shield-like cue, the expected payoff becomes $\frac23(-3)+\frac13(6)=0$. The flank now has greater expected payoff.
+
+> [!EXAMPLE]- What if the cue is absent?
+> There are 10 shield encounters without a cue and 45 light encounters without a cue. The probability of a shield is 10/55, or about 18.2%. The expected payoff of attacking is approximately 4.36. Under these assumptions it beats flanking.
+
+This isn't a full Bayesian game solution. It treats the rival's loadout distribution and response as fixed. If rivals can choose their equipment, disguise a silhouette or adapt after seeing the approach, those actions and incentives must enter the model. The probability of the cue may change because of strategy, not just visibility.
+
+Test whether players see the cue, interpret it and have time to use it. A mathematically useful cue that nobody understands doesn't provide practical counterplay.
+
+## Record the assumptions before solving
+
+Use this model card for one specific interaction. Keep it small enough to revise after a playtest.
+
+```text
+Interaction:
+Players and objectives:
+Choices each player can make:
+Order of commitment:
+Information each player has:
+Payoff units and sources:
+Rules that enforce agreements:
+Can the same players meet again?
+Assumptions about behavior:
+Predicted decision and reason:
+Observation that would challenge it:
+```
+
+Start by testing the prediction, not by asking players to validate your equation. Record what they thought was at stake and which alternatives they considered. If the best option in the model wasn't even visible to them, change the information design or the model before tuning the payoff.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions#Expected value after receiving new information|conditional expected value]] and [[Game Design/Theory/Game Theory#Pick a model based on the problem you're trying to solve|model selection]].
+
 ## Further Reading
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Bartle, Richard (1996). [*Hearts, Clubs, Diamonds, Spades: Players Who Suit MUDs*](https://mud.co.uk/richard/hcds.htm). Journal of MUD Research, 1(1).
 - Fullerton, Tracy (2024). [*Game Design Workshop: A Playcentric Approach to Creating Innovative Games*](https://www.routledge.com/Game-Design-Workshop-A-Playcentric-Approach-to-Creating-Innovative-Games-Fifth-Edition/Fullerton/p/book/9781032607009). 5th edition. CRC Press. Separate player-centered design and testing methods.

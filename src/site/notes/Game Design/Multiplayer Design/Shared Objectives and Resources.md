@@ -52,18 +52,19 @@ Suppose a team has five energy. A repair requires three and a scan requires two.
 | A cancels before commit | 5 | 2 | 3 |
 | B completes scan | 3 | 0 | 3 |
 
-Nothing disappeared when A cancelled. The reservation was released. B's completion consumed two exactly once.
+Reject an unavailable resource request and explain why. Nothing disappeared when A cancelled. The reservation was released. B's completion consumed two exactly once.
 
 A reservation blocks someone else from using part of the pool, so define what happens when it expires, the player disconnects or the action is interrupted. A client shouldn't be able to keep a resource indefinitely just by holding an interaction open. Work with engineering on the authoritative state and transaction rules.
 
 ```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 14, "rankSpacing": 30}}}%%
 flowchart TD
-    A["Request resource"] --> B{"Available?"}
-    B -->|No| C["Reject<br/>and explain"]
+    A["Request"] --> B{"Available?"}
+    B -->|No| C["Reject"]
     B -->|Yes| D["Reserve"]
-    D --> E{"Action commits?"}
-    E -->|Yes| F["Consume<br/>reservation"]
-    E -->|No| G["Release<br/>reservation"]
+    D --> E{"Commit?"}
+    E -->|Yes| F["Consume"]
+    E -->|No| G["Release"]
 ```
 
 ## Don't confuse shared contribution with shared ownership
@@ -86,3 +87,23 @@ Use the separate shared-charge relay extension from [[Game Design/Multiplayer De
 This is an example decision to serialize attempts, not a recommendation that all cooperative interactions forbid assistance. If the game should reward two players collaborating, design a different rule and test it separately.
 
 The feature designer owns the shared cost, success and cooperation rules. Networking specialists determine how to implement the authoritative result and reconcile delayed updates. UX communicates busy, cancelled and completed states to both players. QA checks the resulting behavior with supported network conditions. See [[Game Design/Multiplayer Design/Network-Aware Game Design#Choose the shared result before discussing replication\|the networking example]] and [[Game Design/Multiplayer Design/Multiplayer Playtesting#Build a test matrix instead of changing everything at once\|multiplayer test matrix]].
+
+## Settle a shared reward after someone leaves
+
+Three players retrieve 12 salvage credits. One player finds the cache, another moves it and the third opens the extraction gate. The game grants each participant a four-credit claim when the cache is delivered. Before delivery, the salvage belongs to the objective rather than to the carrier.
+
+The designer needs to decide when the claim becomes vested, meaning the player has earned it under the rules and can't lose it simply because their connection ends.
+
+| Event | Example settlement rule |
+|---|---|
+| A leaves before delivery | A receives no vested claim yet. |
+| A disconnects after delivery | A retains their four-credit claim. |
+| A rejoins after settlement | Restore the existing claim, don't award it again. |
+| A is replaced before delivery | Apply the stated participation rule to the replacement. |
+
+If the game redistributes A's share at the moment of disconnection, it may encourage players to eject teammates before payout. If it awards an unconditional share on joining, players may enter and leave without contributing. Both are incentive problems, separate from the technical problem of making the payout happen once.
+
+> [!TIP] Test the boundary of the reward
+> Leave just before and just after the documented settlement event. Compare each participant's ledger. Repeat the test with a disconnect, reconnect and host migration if supported.
+
+The participation rule needs to be visible before players begin the job. Don't require a last hit from every role if the intended contribution includes opening a route or defending a teammate. Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is only useful if the players can carry it out|agreement enforcement]] for the underlying strategic model and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|shared ownership]] for the social consequences.

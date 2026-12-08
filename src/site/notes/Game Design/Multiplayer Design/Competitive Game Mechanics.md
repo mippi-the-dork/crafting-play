@@ -70,6 +70,25 @@ Possible responses include ending the round early when the result becomes mathem
 
 Try a second version where reaching a target score ends play immediately. Check how control, risk and defensive strategy change when the match has no fixed end time. Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|Meaningful Decisions and Trade-offs]] and [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive Integrity]] to define what players can reasonably infer about the result.
 
+## Check whether a threat is credible
+
+A defender can seal a doorway by spending their only shield charge. A visible shield charge tells an attacker that the option exists, but not whether using it is worthwhile. If spending the charge makes defending the next objective impossible, an experienced attacker might approach anyway.
+
+Run a short test with the next objective visible to both sides. Start by giving the defender one charge.
+
+| Situation | Decision to inspect |
+|---|---|
+| Attacker approaches alone | Does the defender seal the door or save the charge? |
+| Attacker approaches with support | Does the additional threat justify spending it? |
+| Defender has a second charge | Does the ability to recover change the response? |
+| Defender already sealed the door | Can the attacker choose another route? |
+
+Don't infer a credible threat from an animation or an ability description. It depends on what the defender stands to gain and lose when the opponent actually challenges it.
+
+Test the attacker and defender separately after each attempt. Ask what each thought the other would do and why. If the defender always saves the charge, changing its animation won't make the threat credible. Changing its cost or the consequence of allowing passage might.
+
+See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someone tests it|the sequential payoff model]] for the formal distinction between a Nash equilibrium and a subgame-perfect equilibrium.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

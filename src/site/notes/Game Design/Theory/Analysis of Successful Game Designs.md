@@ -166,6 +166,28 @@ When studying a shipped game, select one recurring decision. Do not begin by try
 
 Use the [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook#Separate observation, explanation and recommendation\|design autopsy record]] when drawing lessons from an existing game. Use the [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|prediction card]] when bringing one of those lessons into your own prototype.
 
+## Look for the counterexample before recommending a mechanic
+
+A successful outcome doesn't establish how a player reached it. Suppose a recording shows a convoy of players guarding a cargo carrier. They win the encounter. A second recording shows an unguarded carrier losing. You might conclude that an escort incentive caused the first group to cooperate.
+
+Before recommending an escort bonus, inspect the cases where this explanation ought to fail.
+
+| Case to seek | What it could reveal |
+|---|---|
+| Escorts receive no bonus but still guard | Friendship, shared success or another incentive could explain it. |
+| Players earn the bonus without guarding | The reward condition may not measure the job. |
+| Escorts guard but the carrier loses | Cooperation is not sufficient to guarantee success. |
+| A solo carrier succeeds | Another viable route or skill advantage may exist. |
+
+For a shipped game, keep the version, mode, equipment, matchmaking conditions and source of the observation with the claim. A patch note can establish that a rule changed; it doesn't establish why every player reacted to it. A developer presentation may establish a stated intent; it doesn't prove that the intended behavior occurred. A replay can establish what happened in that encounter; it doesn't establish how frequently it happens in the population.
+
+> [!NOTE] Separate the design reading from the source
+> Label a payoff matrix you constructed as an illustrative model. Unless the developers published those payoffs or a corresponding model, don't present it as their balancing methodology.
+
+In your own prototype, construct a counterexample rather than waiting for one to occur. Pay escort rewards for proximity in one build and for protection of the carrier in another. Keep the route and threats constant. Watch who guards, who collects the reward and who can still complete the objective alone. If both models predict the same behavior, find a condition where their predictions differ before choosing one.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] to plan the comparison.
+
 ### Further reading
 
 - Martin J. Osborne, *An Introduction to Game Theory* (2004).

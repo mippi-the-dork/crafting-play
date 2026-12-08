@@ -66,6 +66,23 @@ The settlement's visible change can also be a consequence without being currency
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|the economy design practice exercise]].
 
+## Test whether a reward changes the choice at the right moment
+
+A two-player delivery task pays each participant four credits on completion. A player can instead abandon their share of the work for a personal pickup worth six. Assume the partner can't finish alone and that there is no other reward. A completion payout of four gives the abandoning player a two-credit advantage when the other person keeps working.
+
+A three-credit completion bonus could make finishing worth seven, but it also raises currency issuance. An alternative rule could allow the partner to finish through a slower route and pay them for doing so.
+
+| Proposed change | Question for the designer |
+|---|---|
+| Increase completion payout | Does the extra issuance fit the economy? |
+| Reserve the personal pickup until delivery | Does this remove a desired temptation? |
+| Make delivery recoverable alone | Is extra work an acceptable cost for the remaining player? |
+| Record contribution toward a later reward | Does the later reward matter now, and can players understand how to earn it? |
+
+This simplified model assumes the choice to abandon is intentional. Don't use a missed contribution as proof of that intent. A player may have lost connection or misunderstood which job was theirs.
+
+Measure the actual cost to each participant, including the time spent waiting for the partner. If the individual benefit of abandonment disappears but the mechanic becomes frustrating, the change hasn't necessarily improved the experience. See [[Game Design/Theory/Repeated Games and Strategies#Does knowing the final round change the strategy?|final-round incentives]] and [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games#Include the cost of competing|net payoff accounting]].
+
 ## Further reading
 
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).

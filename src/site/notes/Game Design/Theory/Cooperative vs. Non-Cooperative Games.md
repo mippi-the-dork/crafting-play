@@ -323,9 +323,83 @@ For an allocation $(x_A,x_B,x_C)$, the grand coalition distributes 12 units. A t
 
 This check assumes members can redistribute their reward freely. If the game gives each role a nontransferable reward, or leaves players unable to communicate and commit, the coalition model needs different assumptions.
 
+## Allocate a reward when each role contributes differently
+
+The earlier model assumes interchangeable players. In a game with specialized roles, different combinations may produce different amounts. Suppose a salvage crew consists of a cutter (A), a hauler (B) and a surveyor (C). All rewards are transferable credits. The crew can agree to a division before working.
+
+| Crew | Value produced |
+|---|---:|
+| A | 2 |
+| B | 1 |
+| C | 1 |
+| A + B | 7 |
+| A + C | 5 |
+| B + C | 3 |
+| A + B + C | 10 |
+
+The empty crew produces nothing. How much should each member receive? A person's value in isolation doesn't account for what they enable others to do. Nor does counting the last action on a job tell us how much the other roles contributed.
+
+### Calculate the Shapley value
+
+The Shapley value allocates the full coalition's value by averaging each member's marginal contribution over every possible order in which members can join. The join orders are a mathematical device, not a claim about the order of actions during play.
+
+For example, if B and C are already working together, adding A increases their output from 3 to 10. A's contribution to that coalition is 7.
+
+| Join order | A adds | B adds | C adds |
+|---|---:|---:|---:|
+| A, B, C | 2 | 5 | 3 |
+| A, C, B | 2 | 5 | 3 |
+| B, A, C | 6 | 1 | 3 |
+| B, C, A | 7 | 1 | 2 |
+| C, A, B | 4 | 5 | 1 |
+| C, B, A | 7 | 2 | 1 |
+
+Average each column:
+
+$$
+(x_A,x_B,x_C)=\left(\frac{28}{6},\frac{19}{6},\frac{13}{6}\right)
+$$
+
+That gives approximately 4.67, 3.17 and 2.17 credits. The exact fractions sum to 10. The rounded figures sum to 10.01, so a game paying out whole credits or hundredths needs a rounding rule.
+
+### Check whether the allocation is stable
+
+A contribution-based allocation and an allocation in the core aren't necessarily the same thing. Compare each coalition's proposed share with what it could produce independently.
+
+| Coalition | Allocated share (approx.) | Independent value |
+|---|---:|---:|
+| A + B | 7.83 | 7 |
+| A + C | 6.83 | 5 |
+| B + C | 5.33 | 3 |
+
+Each individual also receives at least their solo value. In this particular model the Shapley allocation is in the core. Don't infer that this holds for every coalition game.
+
+> [!EXAMPLE]- Try increasing the surveyor's solo value
+> Change C's solo production to 3 and leave the other entries unchanged. Recalculate the marginal contributions. Compare each member's new allocation with their solo value, then check every pair again. The new allocation is 4.33, 2.83 and 2.83 (rounded). C can earn 3 alone, so the Shapley allocation is no longer in the core.
+
+A live game rarely has reliable measurements of every possible party combination. Start with the small parties players can actually form. Measure useful output, completion time and resource cost rather than damage alone. If a player's benefit can't be transferred between roles, don't pretend the table represents a transferable currency.
+
+## An agreement is only useful if the players can carry it out
+
+A crew agrees that the person who finds salvage will distribute it when they reach camp. What prevents that person from leaving with the entire reward?
+
+Compare three implementations:
+
+| Rule | What each player can rely on |
+|---|---|
+| Personal promise | The finder can still change their mind. |
+| Shared escrow | The system holds the salvage until the agreed distribution. |
+| Immediate role payout | Each member receives a share when the job completes. |
+
+The first is a strategic interaction with an unenforced promise. The latter two change the feasible actions and payoffs; they can make an agreement binding. A non-cooperative game model can also represent the enforcement mechanism explicitly. The game being played in a team doesn't determine which formal model is appropriate.
+
+Test departures, disconnections and disagreements over eligibility. The design team specifies who has a claim on the reward, when that claim becomes final and what constitutes cancellation. Engineering determines how to preserve those guarantees.
+
+See [[Game Design/Multiplayer Design/Shared Objectives and Resources#Settle a shared reward after someone leaves|settlement of shared rewards]].
+
 ## Further Reading
 
 - Nash, John F. (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. The sections on strategic and coalitional games treat the two model families separately.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 13 and 14 for the core and Shapley value. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Shapley, Lloyd S. (1953). *A Value for n-Person Games*. In *Contributions to the Theory of Games II*, 307-317. Princeton University Press.
 - Games in the examples are Crafting Play's illustrative design readings, not claims about the developers' use of formal game theory. Exact rules vary by edition and mode.

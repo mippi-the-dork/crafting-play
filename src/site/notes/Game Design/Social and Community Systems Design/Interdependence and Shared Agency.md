@@ -79,3 +79,24 @@ Test the vertical slice with a deliberate interruption, a player who doesn't spe
 | Both reach for winch | Clear current control and result |
 
 Compare an alternate design where every repair is reset to zero on interruption. Does the additional coordination produce interesting timing decisions, or just repeat work? Measure retries and whether each player adjusts their next action based on their partner's work.
+
+## Make commitments readable without forcing agreement
+
+A bridge repair needs a winch operator and a brace installer. Both intend to repair the bridge, but the operator may also want to leave early to inspect a hazard. A generic ready indicator doesn't tell the installer whether the operator has committed to holding the winch setting.
+
+Distinguish three states:
+
+| State | Meaning |
+|---|---|
+| Available | A player is present and can take the job. |
+| Intent announced | They signal that they intend to help. |
+| Job committed | The game has accepted a specific action with declared cancellation rules. |
+
+A voluntary intent signal should be revocable. A committed action may be cancellable too, but cancellation should have a comprehensible effect on the shared job. In the bridge example, the installer should know whether the tension remains stable when the operator leaves.
+
+Test the states with no voice chat. Can someone enter a standby role without implying an agreement? Can both players change plans without leaving the other person waiting indefinitely? A good response may be a clear signal, a reassignment option or a preserved partial result. It doesn't have to be a penalty.
+
+> [!NOTE] Intent isn't enforcement
+> A player saying they're ready doesn't establish a binding agreement. Only the documented rules determine which actions become unavailable or what happens when someone changes their mind.
+
+See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is only useful if the players can carry it out|enforceable agreements]] for the modeling distinction.

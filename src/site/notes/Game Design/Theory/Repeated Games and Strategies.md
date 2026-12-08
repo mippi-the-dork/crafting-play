@@ -283,9 +283,49 @@ The faster-growing line is honoring the agreement. The lines meet at two rounds.
 > [!TIP] Test the final exchange
 > If a player has nothing to gain from future cooperation, breaking the agreement may become attractive. Check whether your reputation, matchmaking or persistence rules create the future consequence you're assuming.
 
+## Does knowing the final round change the strategy?
+
+The earlier comparison between honoring and breaking an agreement assumed a particular punishment policy. What if both players are free to choose their strategies anew, including whether to carry out that punishment?
+
+Consider a fictional two-player trading game. Each round, both choose simultaneously and observe the result before the next round. The payoffs are transferable credits, and players maximize their own total credits.
+
+| A / B | Honor | Break |
+|---|---:|---:|
+| Honor | (3, 3) | (0, 5) |
+| Break | (5, 0) | (1, 1) |
+
+Breaking is strictly dominant in the one-round game: it earns more regardless of the other player's action. The pair would earn more together by honoring, but each has an individual incentive to break.
+
+Now play exactly three identical rounds, with no reward outside these rounds, common knowledge of payoffs and rationality, and no binding agreements.
+
+| Round | Reasoning |
+|---|---|
+| 3 | No future round remains, so both prefer breaking. |
+| 2 | Round 3 play can't credibly change to honoring as a reward for good behavior. Both prefer breaking now. |
+| 1 | The same reasoning applies to round 2. Both prefer breaking. |
+
+Backward induction predicts breaking in all three rounds in the subgame-perfect equilibrium. The total is three credits per player rather than the nine each would receive if they both honored throughout.
+
+This result concerns a finite repetition of this specific game with a unique stage-game equilibrium. It doesn't say that people never cooperate on the final round of a real game. They may care about their reputation outside the match, enjoy helping others, have incomplete information about their partner or value something beyond credits.
+
+### Change the last decision rather than hiding it
+
+Try adding an individual settlement bonus of three credits for honoring in the final round, regardless of what the other player does. In that round the honor payoffs become 6 against honor and 3 against break. The break payoffs remain 5 and 1 respectively. Honoring now strictly dominates breaking in the final round.
+
+Does this fix the first two rounds? Not by itself. The settlement bonus doesn't depend on the earlier history, so the same backward reasoning still predicts breaking in the first two rounds.
+
+A different feature could make the final reward contingent on both players' recorded fulfillment of an earlier commitment. Model the accounting and what players can observe before selecting a bonus. The reward needs to matter when someone is deciding whether to defect, not merely after they have committed.
+
+> [!TIP] Run a final-round playtest
+> Play the same three exchanges under three conditions: known final round, an uncertain continuation, and a known final round with a history-dependent settlement reward. Tell people the actual continuation rule. Compare choices immediately before the end and ask what they expected from their partner.
+
+An uncertain continuation is not the same as an infinite guaranteed session. A designer must also consider real session length, opt-outs and the player's ability to leave.
+
+See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someone tests it|subgame perfection]] and [[Game Design/Multiplayer Design/Multiplayer Session Design|session design]].
+
 ## Further Reading
 
-- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See the sections on repeated games and extensive-form games.
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See section 8.10, Finitely Repeated Games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Axelrod, Robert (1984). *The Evolution of Cooperation*. Basic Books. A study of repeated interaction and cooperation, including strategy comparisons.
 - Flood, Merrill M. (1952). *Some Experimental Games*. RAND Research Memorandum RM-789-1. Early experimental work on strategic interaction.
 - Valve. *The AI Systems of Left 4 Dead* (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.

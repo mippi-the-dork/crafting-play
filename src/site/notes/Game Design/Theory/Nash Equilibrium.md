@@ -311,7 +311,51 @@ A mathematical equilibrium describes resistance to unilateral changes under stat
 
 See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and [[Game Design/Theory/Repeated Games and Strategies\|repeated interactions]].
 
+## A threat can appear stable until someone tests it
+
+Nash equilibrium applies to complete strategies, including actions a player would take in situations that don't occur on the equilibrium path. In a sequential interaction, that can admit a threat the player wouldn't actually want to carry out.
+
+Imagine an attacker choosing to approach a checkpoint or take a bypass. The defender chooses whether to block or allow passage only if the attacker approaches. Payoffs are fictional utilities, with the attacker's listed first.
+
+```mermaid
+flowchart TD
+    A{Attacker} -->|Bypass| B["(2, 1)"]
+    A -->|Approach| C{Defender}
+    C -->|Block| D["(0, 0)"]
+    C -->|Allow| E["(4, 3)"]
+```
+
+The block costs the defender so much that allowing passage is preferable after an approach. However, the attacker might take the bypass if they believe the defender will block.
+
+Write the same interaction as a strategic-form table. The defender's strategy specifies what they'd do *if* the attacker approaches.
+
+| Attacker / Defender | Block if approached | Allow if approached |
+|---|---:|---:|
+| Bypass | (2, 1) | (2, 1) |
+| Approach | (0, 0) | (4, 3) |
+
+Bypass and block is a Nash equilibrium: the attacker can't improve by approaching, and the defender's choice has no effect if the attacker bypasses. Approach and allow is another Nash equilibrium. But only the latter is subgame perfect.
+
+### Solve from the last decision first
+
+Subgame-perfect equilibrium requires the strategy profile to be a Nash equilibrium in every subgame, including those that aren't reached during play. For this finite game with perfect information, backward induction gives the result:
+
+1. At the defender's decision, allowing gives 3 rather than 0.
+2. The attacker anticipates that response and compares approaching (4) with bypassing (2).
+3. The attacker approaches and the defender allows passage.
+
+A defender's stated intention to block isn't credible under these payoffs. Changing the block payoff for the defender from 0 to 4 would make blocking preferable after an approach. The attacker would then rationally bypass.
+
+> [!EXAMPLE]- Can a threat be enforced by the game?
+> Suppose the defender can lower a barrier before the attacker chooses a route. Once lowered, it can't be raised during that encounter. This is a different game: it introduces a commitment action and changes the order of decisions. Give lowering the barrier a cost and determine whether the defender prefers committing to it before any approach occurs. Don't reuse the original equilibrium without constructing the new decision tree.
+
+When designing a deterrent, test the situation where an opponent ignores it. A threat that relies on a player accepting an excessive cost might deter inexperienced opponents and fail against experienced ones. If you need a binding commitment, make it a real rule rather than a prediction about what players will do.
+
+See [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Decide when a choice becomes irreversible|decision order]] and [[Game Design/Multiplayer Design/Competitive Game Mechanics#Check whether a threat is credible|credible counterplay]].
+
 ## References
+
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). Authorized electronic-access site; see section 6.2, Subgame Perfect Equilibrium.
 
 - Nash, John F., Jr. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Nash, John (1951). [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529). Annals of Mathematics, 54(2), 286-295.

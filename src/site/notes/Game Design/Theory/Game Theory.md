@@ -148,7 +148,19 @@ Build a small payoff table, then give those choices to two testers. Write down t
 
 For hands-on practice, start with the [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|multiplayer design practice exercise]] or the [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|social design practice exercise]]. The [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|game mathematics practice exercise]] is useful if the calculations themselves are unfamiliar.
 
+### Look beyond a simultaneous payoff table
+
+- [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someone tests it|Credible threats]]: An opponent can react after you commit.
+- [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Make a decision with incomplete information|Incomplete information]]: A cue changes what you believe about an opponent.
+- [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#Allocate a reward when each role contributes differently|Coalition allocation]]: Specialized roles create unequal contributions.
+- [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games#Include the cost of competing|Net payoffs]]: Fighting consumes some of the prize's value.
+- [[Game Design/Theory/Repeated Games and Strategies#Does knowing the final round change the strategy?|Finite repetition]]: Everyone knows the match is about to end.
+
+The exercises use fictional values so you can change one assumption at a time. For a project, replace them with documented rules and evidence from the actual game. The [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Record the assumptions before solving|model card]] gives you a place to start.
+
 ## Further Reading
+
+- Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://www.economics.utoronto.ca/osborne/cgt/). Authorized electronic-access site; see the chapters on strategic and extensive games.
 
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press.
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
