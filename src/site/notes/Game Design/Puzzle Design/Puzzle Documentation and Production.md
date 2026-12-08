@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-documentation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on puzzle specifications, implementation dependencies and handoff.
+> **Status: Established.** Chapter on puzzle specifications, implementation dependencies and handoff.
 
 A puzzle designer draws a door, two switches and a platform on a whiteboard. Everyone agrees on the layout. A week later the gate closes when either switch is released, but the designer expected it to remain open after both switches had been activated once.
 
@@ -58,3 +58,33 @@ The layout and presentation can evolve while these rules remain stable. If the t
 For each generated layout, record its candidate identifier, generator configuration and test result. QA can reproduce an invalid result without needing to rediscover the same layout randomly.
 
 See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeds Randomness and Reproducibility]].
+
+## Document the same result across presentation and persistence
+
+For Switchyard Nine, assign stable identifiers to the two seals, conditional gates, switch, and exit. The generator can move the switch in a variant, but the rule that toggling is only legal at that switch still applies.
+
+| Fixture | Expected gameplay result |
+|---|---|
+| Toggle away from switch | Reject, no state or action-count change |
+| Toggle at switch | Mode changes, collected seals persist |
+| Reload a settled state | Restore cell, mode and seal identities consistently |
+| Enter exit with one seal | No completion, movement remains legal |
+| Enter exit with both seals | Complete once, no further actions |
+
+The reload fixture assumes an implementation supports saving settled puzzle states. It isn't an additional action in the paper model. A stage that uses an action limit also needs to restore its remaining budget.
+
+### Copy-ready puzzle change record
+
+```text
+Puzzle and variant ID:
+Intended realization:
+Changed rule or layout:
+Affected goal and recovery conditions:
+Affected shared components and cues:
+Known valid and invalid state fixtures:
+Acceptance checks:
+Playtest question:
+Open dependency and owner:
+```
+
+Link the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Rules|canonical rules]] rather than maintaining separate copies in the level document, UI specification and QA sheet. When a rule changes, the fixtures and the player-facing information need to change together.

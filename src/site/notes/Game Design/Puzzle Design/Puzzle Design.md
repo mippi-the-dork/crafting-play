@@ -31,6 +31,8 @@ Puzzles can carry a whole game or occupy a five-minute stretch of an adventure. 
 
 If you're studying puzzle games as a genre, start with [[Game Design/Genre Dissection/Game Genres/Puzzle\|the Puzzle genre reference]]. This section is about making puzzles, regardless of the game they're in.
 
+The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Verify the state model|Switchyard Nine state model]] provides a shared test fixture for the individual chapters in this section. Use it to separate verifying valid solutions from investigating how a player discovers them.
+
 ## Build something small
 
 Draw a room with one movable object, one switch and one exit. Decide what makes the switch work and what happens if the player removes the object. Then draw a second version that asks the player to use the same rules in a different order. Don't worry about environment art yet. Use [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|greyboxing]] when the layout matters, and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]] when the state changes are the tricky part.

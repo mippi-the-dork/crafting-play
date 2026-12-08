@@ -69,7 +69,7 @@ These games are examples of shared-goal gameplay. Their rules can also be analyz
 | [Pandemic](https://www.zmangames.com/game/pandemic/) | Players use distinct roles to contain disease outbreaks and discover cures. | Limited actions and a shared state make prioritization a group problem. |
 | [Overcooked](https://www.team17.com/games/overcooked) | Prepare and serve meals under time pressure. | Chopping, cooking and delivering can become bottlenecks for one another. |
 | [Forbidden Island](https://gamewright.com/product/Forbidden-island) | Retrieve four treasures and escape before the island floods. | A changing shared environment makes timing and resource use meaningful. |
-| Gloomhaven | Tactical scenarios within a campaign, with distinct character abilities and individual goals. | Shared success can coexist with personal incentives and incomplete information. |
+| [Gloomhaven](https://cephalofair.com/pages/the-world-of-gloomhaven) | Tactical scenarios within a cooperative campaign, with distinct character abilities and personal quests. | Shared success can coexist with individual incentives, such as fulfilling a character’s retirement condition. |
 | [Keep Talking and Nobody Explodes](https://keeptalkinggame.com/how-to-play-remotely/) | The defuser sees a bomb while experts use a separate manual. | The separation of information makes communication part of the challenge. |
 | [Spirit Island](https://shop.greaterthangames.com/products/spirit-island) | Spirits with different powers oppose invaders and protect the island. | Complementary abilities create decisions about where and when to combine effects. |
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/logic-and-deduction-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing puzzles around deductions from stated or discoverable constraints.
+> **Status: Established.** Chapter on designing puzzles around deductions from stated or discoverable constraints.
 
 Three marked containers hold a key, a battery and a map. Each holds one item. The player knows the key isn't in the left container, the map is to the right of the battery, and the battery isn't in the middle container. That gives them enough information to eliminate possibilities instead of guessing.
 
@@ -82,3 +82,18 @@ If the lock accepts either of the first two assignments before giving the extra 
 Distinguish the full clue set from the set a player can find before operating the lock. If the discriminating clue is inside the locked container, the puzzle is circular unless another valid route makes it available. Test a player who bypasses optional rooms and one who encounters the clues in reverse order.
 
 For a generated puzzle, enumerating all solutions is feasible for this tiny case. Larger puzzles may need a more efficient solver. Have the generator report zero solutions, one solution or multiple solutions according to the design contract. Uniqueness alone doesn't prove that the puzzle can be solved through an enjoyable reasoning process.
+
+## Exercise: test a clue that is true but unhelpful
+
+Use the revised three-container puzzle. Instead of giving every clue at the start, reveal that the map is to the right of the battery, then that the battery isn't in the middle. At that point there are two valid arrangements. The final clue that the key isn't on the right leaves one.
+
+| Information available | Candidate arrangements |
+|---|---:|
+| No clues | 6 |
+| Map right of battery | 3 |
+| Battery not middle as well | 2 |
+| Key not right as well | 1 |
+
+If you exchange the final clue for the original clue that the key isn't on the left, the number remains two. Decide whether that clue is a useful confirmation or an unnecessary distraction. If it is the only remaining clue, the lock needs to accept both arrangements or the puzzle needs more evidence.
+
+Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information#Check whether the clues eliminate the alternatives|clue sufficiency]] to trace the information available before each commitment. Don't confuse the number of candidates with measured player difficulty.

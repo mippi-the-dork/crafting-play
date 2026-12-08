@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-difficulty-and-sequencing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on difficulty, knowledge dependencies and ordering puzzles.
+> **Status: Established.** Chapter on difficulty, knowledge dependencies and ordering puzzles.
 
 Two puzzles take the same number of moves to solve. One has two obvious choices at every step. The other has six objects that can each be manipulated in different ways. The shortest path length is the same, but the player has a very different problem to work out. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how variable sequences can preserve the intended demands.
 
@@ -34,7 +34,7 @@ A branch can allow the player to work on another puzzle when stuck, but it can a
 | C | A and B | Persistent activation can replace a second participant. |
 | D | C | One activation must end before another begins. |
 
-The GameFlow model from Penelope Sweetser and Peta Wyeth (2005) distinguishes challenge, skill, control, goals and feedback as factors to examine. Its initial evaluation used two real-time strategy games, so treat it as a lens for discussing these puzzle problems, not a validated puzzle difficulty formula.
+The GameFlow model from Penelope Sweetser and Peta Wyeth (2005) distinguishes challenge, skill, control, goals and feedback as factors to examine. Its initial evaluation used expert reviews of two real-time strategy games, so treat it as a lens for discussing these puzzle problems, not a validated puzzle difficulty formula.
 
 Don't rank puzzles by how quickly you solve them. You already know the answer. Test first-time players, note which knowledge is missing and record whether they can make progress without a hint. Inspect difficulty separately from frustration caused by unclear feedback.
 
@@ -82,6 +82,14 @@ Instead of requiring every player to visit both branches, include a short option
 The final room could begin with an accessible spare socket beside a gate and a safe place to try moving the battery. This teaches the missing relationship without solving the combined puzzle. The test is whether a player arriving from either branch can predict the gate's response before attempting the required combination.
 
 If the player presses the switch repeatedly because the gate's feedback is unclear, repeating the tutorial may not solve the problem. Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Puzzle Clue Design and Information]] to diagnose the evidence at the decision point.
+
+## Separate knowledge prerequisites from physical prerequisites
+
+In the branch example, a player can complete the walkway or tunnels without understanding the lesson. Visiting both rooms proves neither concept was learned. Record whether the required evidence was encountered, whether the player predicted the result correctly and whether the interaction worked.
+
+Make a small transfer test near the final puzzle. A spare socket powers a gate while the battery is connected. A second socket is available and neither requires permanent commitment. Ask what will happen to the first gate when the battery is moved. This tests both concepts without requiring the final route to be revealed.
+
+If a player cannot discover the second socket, investigate the layout before concluding that they can't combine the rules. If they predict the first gate will remain open, investigate the feedback or the prior lesson. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|predictions before action]] to distinguish the two cases.
 
 ## Further reading
 

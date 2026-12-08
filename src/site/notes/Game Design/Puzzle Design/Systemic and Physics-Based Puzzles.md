@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/systemic-and-physics-based-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on puzzles built from reusable rules, simulated behavior and combinations of mechanics.
+> **Status: Established.** Chapter on puzzles built from reusable rules, simulated behavior and combinations of mechanics.
 
 Give the player a rope, a pulley and a movable platform. A scripted puzzle might have one accepted attachment point that starts a canned animation. A systemic puzzle might let them attach the rope to any valid point and work with the resulting forces.
 
@@ -75,12 +75,25 @@ flowchart TD
     E -->|No| G[Wait]
 ```
 
-Repeat the evaluation until success. Specify whether the gate remains open after the condition is lost. For this exercise, it latches open after success. Before success, removing a weight resets the timer. After success, moving the weights shouldn't revoke completion or grant another reward.
+Repeat the evaluation until success. Specify whether the gate remains open after the condition is lost. For this exercise, it latches open after success. Before success, reducing the supported load below ten resets the timer. After success, moving the weights shouldn't revoke completion or grant another reward.
 
 Test an alternate legal arrangement, a bouncing object, an object partially supported by nearby geometry and removal during the last frame of the hold. Test at supported simulation rates and with small placement differences. Give players a recovery route if an essential object falls outside the puzzle space.
 
 Patrick Traynor's [*System-Centric Puzzle Design in 'Patrick's Parabox'*](https://gdcvault.com/play/1034267/System-Centric-Puzzle-Design-in) (GDC 2024) is a developer talk about deriving puzzle challenges from reusable rules. The pressure platform is an original worked example.
 
-## Further reading
+### Check stability and identity separately
 
-- Patrick Traynor, *System-Centric Puzzle Design in 'Patrick's Parabox'*, GDC (2024).
+For the 0.5-second platform example, consider a paper evaluation of continuous supported-load intervals. The gate starts closed. Each interval is long enough to be measured exactly in this model.
+
+| Supported load and duration | Result |
+|---|---|
+| 10 for 0.49 s | Closed |
+| 10 for 0.50 s | Latched |
+| 10 for 0.30 s, then 6, then 10 for 0.30 s | Closed |
+| 14 for 0.50 s, then 0 | Remains latched |
+
+Two qualifying intervals separated by a load below the threshold don't add together. They are not 0.6 uninterrupted seconds. The last result shows why the completed state differs from the hold condition.
+
+Count the crate and each eligible weight once. Two contact notifications from the same weight must not turn its contribution from four into eight. Use an identity-based test fixture, not just a total-load fixture. A real implementation may need to account for partial support, settling behavior and discrete simulation updates. This paper test doesn't specify a physics solver or establish frame-rate independence.
+
+See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|reset behavior]] and [[Game Design/Puzzle Design/Puzzle Accessibility|equivalent feedback]] for communicating the interruption and latch.

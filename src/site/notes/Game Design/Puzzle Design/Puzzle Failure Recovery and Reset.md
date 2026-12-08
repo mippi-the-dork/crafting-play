@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-failure-recovery-and-reset/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on recovery, reversibility and the cost of a wrong attempt.
+> **Status: Established.** Chapter on recovery, reversibility and the cost of a wrong attempt.
 
 The player pushes a heavy block into a corner and can no longer move behind it. The exit is still locked. The game hasn't told them they've made the puzzle unsolvable, so they spend ten minutes searching for a different switch.
 
@@ -87,3 +87,17 @@ Use unique puzzle-owned object identifiers rather than counting every matching o
 > Reset must not create another copy of an object that still exists elsewhere or allow a committed reward to be claimed again. Check ownership and persistent state at the reset boundary.
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] for the distinction between transient objects and persistent records.
+
+## Specify which state wins when reset and completion overlap
+
+Use the pressure platform's 0.5-second hold as a paper fixture. Suppose the design chooses this ordering before completion: process reset first, then evaluate the new supported load. The initial configuration has no objects on the plate.
+
+| Request | Expected result |
+|---|---|
+| Reset at 0.4 s | Timer cleared, gate closed |
+| Reset on update that would first reach 0.5 s | Timer cleared, no completion |
+| Reset after committed completion | Apply the separate replay policy, do not grant completion again |
+
+This ordering is an example contract, not a requirement for every engine. Once completion has been committed, the result can't be quietly cancelled by resetting presentation. If the team chooses completion before reset instead, the middle case needs a different expected result.
+
+Coordinate with engineering and QA on atomic state changes and persistence, and with UX on the visible feedback. See [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles#Accept different methods when the required result holds|the platform rules]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic validation]].

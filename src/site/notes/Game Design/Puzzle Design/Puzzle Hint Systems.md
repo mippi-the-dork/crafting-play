@@ -2,21 +2,21 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-hint-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on optional guidance that helps players recover without unnecessarily solving the puzzle for them.
+> **Status: Established.** Chapter on optional guidance that helps players recover without unnecessarily solving the puzzle for them.
 
-Someone's been looking at the right door for several minutes. They know it needs power, but they haven't realized that two sockets share the same circuit. A message telling them to "find a power source" isn't useful. They already know that. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] helps identify whether a player needs a reasoning hint or a more readable presentation of information they already have.
+Someone's been looking at the right door for several minutes. They know it needs power, but they haven't realized that the lift no longer needs power once it reaches its destination. A message telling them to "find a power source" isn't useful. They already know that. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] helps identify whether a player needs a reasoning hint or a more readable presentation of information they already have.
 
 The hint needs to address the missing piece of understanding.
 
 ## Design a hint ladder
 
-A hint ladder is a sequence of increasingly specific guidance. The player chooses how far along it to go. For the circuit example:
+A hint ladder is a sequence of increasingly specific guidance. The player chooses how far along it to go. For the circuit example, one battery can power either a lift or a door, but not both at once. The lift stays at its destination after power is removed. Both sockets are reachable from the upper landing once the lift arrives, and the battery can be retrieved from the lift socket. The player needs to reach that landing and power the door.
 
 | Level | Hint |
 |---|---|
 | Orientation | Inspect both sides of the power panel. |
-| Relationship | The diagram connects the two sockets to the same circuit. |
-| Rule reminder | Either socket can power the door, but only one can be active at a time. |
+| Relationship | The diagram shows which socket powers the lift and which powers the door. |
+| Rule reminder | The lift stays raised without power. The door needs the battery in its own socket. |
 | Next action | Try moving the battery from the lift socket to the door socket. |
 | Solution | Give the full sequence, if requested and appropriate. |
 
@@ -57,6 +57,14 @@ A player might need to know where to look, which relationship matters or how to 
 
 After a hint, offer another situation that uses the same rule without the hint. Don't count completing the suggested move as independent understanding. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]].
 
+## Check the hint against the remaining budget
+
+In the nine-action Switchyard Nine variant, take A, D, G, H, E. Four actions have been spent and the southern seal has been collected. Five remain. A direct requested next-action hint can recommend toggling at E. The sequence Toggle, F, C, F, I fits the budget exactly.
+
+If the player moves from E back to D instead, only four actions remain. They can't complete the puzzle from that state within the limit. Telling them to inspect the switch would send them toward an impossible solution. Offer the documented restart instead, and explain that there aren't enough actions remaining.
+
+For the unlimited baseline, the same detour doesn't prevent completion. Include the active rule variant and remaining actions when deciding which hint applies. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Check the remaining action budget at a decision|the budget example]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery]].
+
 ## Further reading
 
-- Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).
+- Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).

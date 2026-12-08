@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/teaching-puzzle-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on introducing mechanics and transferring knowledge between puzzles.
+> **Status: Established.** Chapter on introducing mechanics and transferring knowledge between puzzles.
 
 The first room teaches the player that a battery powers one machine. The next room contains three machines and one battery. The interesting question isn't how quickly they remember the first room. It's whether they understand that the battery can be moved and reused. [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding]] covers the other interactions a player may need to learn before reaching the puzzle.
 
@@ -50,7 +50,17 @@ In [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Mo
 
 Don't introduce an unrelated timer or change the controls during that test. You need to be able to tell whether the player learned the rule or simply learned to avoid a particular object.
 
+## Transfer the lesson without preserving the route
+
+In Switchyard Nine, the baseline switch is at E. A generated variant can use B, D, F or H. The switch location changes but the seal and gate rules do not.
+
+The variant with the switch at B changes how the player can reach the switch. Both layouts have a nine-action minimum, but that doesn't make the teaching situation equivalent. A player who memorized a path to E may now be looking for a switch that isn't there.
+
+Test recognition of the switch, a predicted gate change and the persistence of the collected seal separately. Let the player reason about the new arrangement. If the switch itself is hard to find, investigate wayfinding before attributing the failure to the puzzle rule.
+
+Use [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Generate a small family of valid layouts|the verified variants]] and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
-- Ira Fay, Jesse Schell and Naomi Clark, *Teaching Puzzle Design*, GDC (2019).
+- Ira Fay, Jesse Schell and Naomi Clark, [*Teaching Puzzle Design*](https://gdcvault.com/play/1025845/Teaching-Puzzle), GDC (2019).

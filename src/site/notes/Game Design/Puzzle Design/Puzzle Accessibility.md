@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-accessibility/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on separating the intended puzzle challenge from avoidable access barriers.
+> **Status: Established.** Chapter on separating intended puzzle challenges from avoidable access barriers.
 
 A puzzle asks the player to work out which circuits connect. The only way to distinguish the circuits is red versus green wiring. Color recognition has become a requirement even though the intended challenge is following the connections. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] provides broader methods for examining the barriers that can arise across the entire game.
 
@@ -57,13 +57,13 @@ Use the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Rules\|Switc
 
 Use the same underlying state for all representations. For example, after switching to Triangle, B-C and C-F are open while D-G and G-H are closed. Other orthogonal connections remain open. The alternate representation should report the same result without revealing the best next move.
 
-An inspection doesn't count as a puzzle action in this model. Pressing a mode switch, by contrast, changes the state and counts as a move in the action model. A remapped input must invoke the same state change as the original control.
+An inspection doesn't count as a puzzle action in this model. Toggling the mode at E is a legal action and costs one action, but the player stays in the same cell. A remapped input must invoke the same state change as the original control.
 
 ### Verify equivalence
 
 - [ ] Start in Circle mode and inspect the conditional gates.
 - [ ] Change mode at E and verify that both forms of feedback update.
-- [ ] Inspect a locked exit before collecting both seals.
+- [ ] Enter I before collecting both seals and verify that it does not complete the puzzle.
 - [ ] Collect a seal, inspect it and confirm that inspection doesn't change progress.
 - [ ] Repeat a known valid sequence using alternate controls and compare states and action count.
 
@@ -75,7 +75,7 @@ Microsoft's Xbox Accessibility Guidelines 103 and 107 offer useful guidance for 
 
 A pressure-platform puzzle asks the player to judge whether a supported load is sufficient and stable. The relevant information is not just whether a light appears green. The player also needs to know whether the gate has latched or whether the hold timer is still running.
 
-Use three distinct states: insufficient, accumulating and complete. Pair each with a visible label or shape. If audio is used, provide a non-audio presentation for every state that matters.
+Use three persistent states: insufficient, accumulating and complete. Communicate interruption as a distinct transition back to insufficient, even if it happens between two inspections. Pair the states with visible labels or shapes. If audio is used, provide a non-audio presentation for every state that matters.
 
 | State | Equivalent information |
 |---|---|
@@ -91,6 +91,14 @@ Test someone moving the weight just before the timer finishes. Can they tell why
 Avoid assuming every accessibility aid removes the challenge. A numeric load display may reveal information intended to be inferred, while a clear threshold indicator preserves that inference. Which presentation is appropriate depends on whether judging the load, composing the objects or timing an action is the intended puzzle.
 
 Use [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|the pressure platform exercise]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] to identify each transition. Record which cue conveys each state when other channels are unavailable.
+
+## Preserve equivalent information when settings change
+
+Suppose a player collects the southern seal and reaches E in Circle mode. They enable narration, then toggle to Triangle. The newly enabled channel needs to communicate the settled state immediately as well as future changes. It shouldn't require the player to toggle back just to hear the current mode.
+
+Check the current location, both seal identities, the current mode and each conditional gate. Next, switch the display settings while the player remains at E and verify that the counters and legal moves haven't changed. Entering the exit with one seal must still leave the puzzle incomplete.
+
+The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Verify the state model|canonical state model]] is the baseline. An optional route preview that computes an efficient solution is a different form of assistance, not a replacement for perceiving the current state.
 
 ## Further reading
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/reasoning-discovery-and-experimentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on how players develop and revise their understanding during puzzles.
+> **Status: Established.** Chapter on how players develop and revise their understanding during puzzles.
 
 A player notices that a powered object changes its behavior near a metal surface. They move it closer, see a stronger effect and try another surface. Each action gives them information, even if it hasn't brought them closer to the exit.
 
@@ -44,6 +44,20 @@ Avoid adding an unrelated state change during the demonstration. If a timer open
 
 See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]].
 
+## Exercise: find a test that distinguishes two explanations
+
+A light turns on when the player stands on a plate. It might be activated by the player's proximity to the plate, or by eligible mass on the plate. In this separate paper example, the proximity rule would activate the light whenever the player is inside a marked region. The load rule would activate it whenever an eligible object or the player is on the plate.
+
+| Situation | Proximity rule | Load rule |
+|---|---|---|
+| Player on plate | On | On |
+| Player beside plate, inside region | On | Off |
+| Crate on plate, player outside region | Off | On |
+
+The first observation supports both explanations. The other two distinguish them. Give the player a safe way to test the relationship rather than explaining the rule immediately after the first success.
+
+Keep the feedback visible when the player moves away. If the light disappears behind the camera, the experiment might be legal but the evidence isn't available. See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics|Teaching Puzzle Mechanics]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|prediction tests]].
+
 ## Give observation and prediction a place in the loop
 
 Emmanuel Guardiola's 2016 gameplay activity model distinguishes actions with direct game representation from perceptual and cognitive activities that may not appear as an input. Searching and making a plan can be part of gameplay even when no button is pressed.
@@ -52,4 +66,4 @@ When reviewing a puzzle trace, record how long the player had a view of the rele
 
 Use the prediction cases in [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] to investigate an explanation without assuming that every moment spent outside an input is wasted.
 
-Reference: Guardiola, Emmanuel. *The Gameplay Loop: a Player Activity Model for Game Design and Analysis*. ACE, 2016, Methodology for a Gameplay Loop.
+Reference: Guardiola, Emmanuel. [*The Gameplay Loop: a Player Activity Model for Game Design and Analysis*](https://doi.org/10.1145/3001773.3001791). ACE, 2016, Methodology for a Gameplay Loop.

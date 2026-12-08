@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing puzzle comprehension, actions, recovery and evidence.
+> **Status: Established.** Chapter on testing puzzle comprehension, actions, recovery and evidence.
 
 A tester spends eleven minutes in a room, then opens the door. Was the puzzle successfully designed? They might have worked out the rules, or they might have tried every switch until something happened.
 
@@ -52,3 +52,32 @@ A shortest-path solver verifies a different property than a first-time player te
 Record whether the player has seen the puzzle before. If you're testing a new clue, repeating the same arrangement may let them use yesterday's solution even if the clue is worse. Create an equivalent arrangement that requires the same knowledge but a different answer, and test whether it remains equivalent in the ways that matter.
 
 The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Relay Workshop transfer test]] includes concrete predictions that distinguish a device-count rule from a total-load rule. A correct attempt is more informative when you also know which result the player expected.
+
+## Separate the assistance record from the completion record
+
+Imagine eight synthetic first attempts in a puzzle test. Three players complete without help, two complete after a hint, one abandons and two reach the session limit without completing. These are invented results for practicing analysis.
+
+| Outcome | Attempts |
+|---|---:|
+| Independent completion | 3 |
+| Assisted completion | 2 |
+| Abandoned | 1 |
+| Session limit without completion | 2 |
+
+Five of eight completed under the permitted test conditions. Three of eight completed independently. Reporting five completions as independent puzzle understanding would conceal the assistance. Excluding the three incomplete attempts would produce a misleading completion rate.
+
+Record the state where the first hint was given and the player's next unprompted prediction. A correct action after being told which button to press isn't evidence that the player can apply the rule elsewhere. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|Testing Player Understanding]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to plan the next test.
+
+### Copy-ready attempt record
+
+```text
+Puzzle variant and entry state:
+Prior exposure:
+Predicted rule and evidence:
+Action and result:
+First assistance (if any):
+Reset or retry:
+Final outcome:
+Transfer prediction:
+Next test:
+```
