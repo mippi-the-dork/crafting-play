@@ -85,6 +85,7 @@ For the study path, see [[Game Design/Technical Game Design/Technical Game Desig
 For the pickup example, the inventory owns the accepted quantity. The world object consumes only what the inventory actually accepted.
 
 ```mermaid
+%%{init: {"sequence":{"actorMargin":25,"width":100,"messageMargin":25}}}%%
 sequenceDiagram
     participant P as Pickup
     participant I as Inventory

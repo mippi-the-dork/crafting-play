@@ -35,8 +35,9 @@ Each sequence must define what happens if the condition changes while an action 
 The example tree prioritizes retreat, attack, investigate, then patrol. The compact diagram shows initial eligibility on one evaluation, not the full tick or failure semantics. The text tree above specifies the actual conditions. Read it alongside your implementation's execution rules.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    S["Selector, highest priority first"] --> R{"Retreat eligible?"}
+    S["Selector, highest<br/>priority first"] --> R{"Retreat eligible?"}
     R -->|Yes| A["Retreat"]
     R -->|No| Q{"Attack eligible?"}
     Q -->|Yes| B["Attack"]

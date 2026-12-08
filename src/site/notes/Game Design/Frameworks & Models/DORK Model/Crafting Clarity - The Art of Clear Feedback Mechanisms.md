@@ -75,6 +75,7 @@ A player holds interact to repair a broken generator. The animation starts, the 
 Define the action lifecycle before designing the effects.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Request repair"] --> B{"Eligible?"}
     B -->|No| C["Explain rejection"]

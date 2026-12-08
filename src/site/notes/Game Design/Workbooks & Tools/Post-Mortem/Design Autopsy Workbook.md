@@ -51,11 +51,12 @@ For an internal teardown, bring the original decision records from the [[Game De
 
 Every phase in this workbook uses a standardized 3-step loop:
 
-|**Step**|**Phase Stage**|**Primary Action**|**Plain-English Meaning**|**Expected Output**|
-|---|---|---|---|---|
-|**Step 1**|**Concept Guardrail**|Read & Understand|Learn the forensic principle and analytical trap to avoid.|A clear lens for evaluating system interaction.|
-|**Step 2**|**Stress-Test Audit**|Analyze & Evaluate|Map observed symptoms onto the audit table and run diagnostics.|An identified design win, collision, or subversion failure.|
-|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the finalized Markdown block directly to your project vault.|Reusable design recommendations for your knowledge base.|
+1. **Concept Guardrail**: Read & Understand. Learn the forensic principle and analytical trap to avoid. **Output:** A clear lens for evaluating system interaction.
+
+2. **Stress-Test Audit**: Analyze & Evaluate. Map observed symptoms onto the audit table and run diagnostics. **Output:** An identified design win, collision, or subversion failure.
+
+3. **Spec Sheet Entry**: Extract & Document. Copy the finalized Markdown block directly to your project vault. **Output:** Reusable design recommendations for your knowledge base.
+
 
 ### 5. The 3 Autopsy Classifications
 

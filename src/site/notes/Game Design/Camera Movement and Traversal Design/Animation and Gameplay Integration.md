@@ -33,12 +33,13 @@ Imagine a committed shove. These times are fictional, intended to start a conver
 A montage marker or animation event can help synchronize the effect. But if the pose is blended out before the marker, the game still needs a defined result. If the shove was canceled before 200 ms, no contact should be evaluated. If contact already resolved, a late cancellation doesn't undo it unless the rules explicitly support reversal. Use a unique action instance so that retries, blending transitions and overlapping events cannot accidentally resolve the same contact twice.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Accepted action"] --> B["Anticipation and motion"]
-    B --> C{"Canceled before contact?"}
-    C -->|Yes| X["Return without contact"]
-    C -->|No| D["Evaluate contact once"]
-    D --> E["Recovery and handoff"]
+    A["Accepted action"] --> B["Anticipation<br/>and motion"]
+    B --> C{"Canceled<br/>before contact?"}
+    C -->|Yes| X["Return without<br/>contact"]
+    C -->|No| D["Evaluate<br/>contact once"]
+    D --> E["Recovery<br/>and handoff"]
 ```
 
 The contact event must agree with the perceived contact point, not just the length of the clip. See [[Game Design/Combat Design/Attack Timing and Commitment\|attack phases]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|the spatial combat contract]].

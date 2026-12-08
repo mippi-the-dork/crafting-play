@@ -47,6 +47,7 @@ The designer could reduce braking distance, widen the view, adjust look-ahead or
 The interaction loop keeps all three Cs connected. The camera is one source of feedback, alongside sound, haptics and other cues.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     P["Player intention"] --> I["Controls:<br/>interpret input"]
     I --> C["Character:<br/>resolve action"]
@@ -54,7 +55,7 @@ flowchart TD
     W --> V["Camera:<br/>frame the action"]
     V -.->|"Camera-relative"| I
     W --> F["Other feedback"]
-    V --> J["Player interpretation"]
+    V --> J["Player<br/>interpretation"]
     F --> J
     J --> P
 ```

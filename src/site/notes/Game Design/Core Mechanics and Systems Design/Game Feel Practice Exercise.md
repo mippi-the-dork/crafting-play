@@ -26,6 +26,7 @@ Compare four variants.
 A buffer lifetime of zero means the request is only valid on its press tick. A lifetime of three means it is valid on press tick through press tick + 3, inclusive. The presentation delay affects the visible confirmation only. It does not change eligibility or actual success. The simulation can continue beyond the legal window to display a confirmation.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     P["Press"] --> E{"Request<br/>still valid?"}
     E -->|No| X["Discard"]

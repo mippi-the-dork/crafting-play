@@ -57,6 +57,7 @@ Watch whether players spend their time playing or managing the companion. Use [[
 The player tells a companion to hold down a pressure plate while they investigate the next room. The command should be acknowledged, attempted, maintained until canceled or interrupted, and reported as unable to continue when necessary.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A[Command received] --> B{Can attempt?}
     B -->|No| C[Refuse with reason]

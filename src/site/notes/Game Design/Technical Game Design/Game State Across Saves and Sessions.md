@@ -25,6 +25,7 @@ Test saves before, during and after the transition. Include old versions, missin
 The player earns a unique reward. A save is taken before the grant. Another is taken after the grant. Decide which facts distinguish those cases and how recovery avoids a second grant.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Reward request"] --> B{"Already claimed?"}
     B -->|"Yes"| C["No new grant"]

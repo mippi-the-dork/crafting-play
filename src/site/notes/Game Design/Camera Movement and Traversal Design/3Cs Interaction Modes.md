@@ -10,15 +10,33 @@ An interaction mode is a combination of rules active during a particular activit
 
 ## Example: third-person exploration
 
-Consider a single-player exploration game with free movement, aiming, mantling and short authored sequences. The table illustrates one possible design. It isn't a standard configuration.
+Consider a single-player exploration game with free movement, aiming, mantling and short authored sequences. The following mode records illustrate one possible design. It isn't a standard configuration.
 
-| Mode | Character | Camera | Controls |
-|---|---|---|---|
-| Explore | Facing follows requested movement when moving. | Free orbit, with collision handling. | Move relative to camera yaw, look independently. |
-| Aim | Facing follows aim yaw, movement can strafe. | Shoulder framing, reduced optional follow. | Move relative to aim yaw, look changes aim. |
-| Mantle | Authored traversal motion, collision checked. | Follow destination and keep landing readable, preserve allowed manual look. | No normal movement until completion, an explicit cancel or interruption. |
-| Authored sequence | Motion is fixed by the sequence. | Authored framing within safety constraints. | Movement disabled, skip or cancel if supported. |
-| Recover | Resume appropriate movement state once safe. | Restore legal view and the current framing policy. | Restore valid context, clear requests that no longer belong. |
+- **Explore**
+  - Character: Facing follows requested movement when moving.
+  - Camera: Free orbit, with collision handling.
+  - Controls: Move relative to camera yaw, look independently.
+
+- **Aim**
+  - Character: Facing follows aim yaw, movement can strafe.
+  - Camera: Shoulder framing, reduced optional follow.
+  - Controls: Move relative to aim yaw, look changes aim.
+
+- **Mantle**
+  - Character: Authored traversal motion, collision checked.
+  - Camera: Follow destination and keep landing readable, preserve allowed manual look.
+  - Controls: No normal movement until completion, an explicit cancel or interruption.
+
+- **Authored sequence**
+  - Character: Motion is fixed by the sequence.
+  - Camera: Authored framing within safety constraints.
+  - Controls: Movement disabled, skip or cancel if supported.
+
+- **Recover**
+  - Character: Resume appropriate movement state once safe.
+  - Camera: Restore legal view and the current framing policy.
+  - Controls: Restore valid context, clear requests that no longer belong.
+
 
 Define exactly which input means cancel during a mantle. If cancel is permitted only during its approach phase, say so. When the character is in the air after cancellation, normal grounded motion isn't automatically available.
 
@@ -92,3 +110,25 @@ For any mode that can end unexpectedly, build one debug shortcut that forces the
 - [ ] A canceled mode cannot restore its old camera or input rules later.
 
 Test the same checks when the mode ends normally, when it is interrupted and when a supported skip ends it.
+
+
+## Copy-ready mode handoff worksheet
+
+Use one record for each supported transition. Fill in the outgoing and incoming modes before deciding which subsystem handles each part of the handoff.
+
+```markdown
+### Mode transition
+- From / to:
+- Entry request and required conditions:
+- Character state and movement authority:
+- Camera authority and valid framing:
+- Input basis and permitted actions:
+- Held direction / buffered action policy:
+- Priority on simultaneous requests:
+- Normal completion:
+- Forced interruption or cancellation:
+- First playable update test:
+- Owner and unresolved dependencies:
+```
+
+Run the same record against a normal exit and a forced interruption. If either case changes the rules, record the difference rather than adding an exception that only exists in code.

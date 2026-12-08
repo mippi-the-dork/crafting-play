@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/coordinate-systems-and-reference-frames/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Understand where a position or direction is measured.
+> **Status: Established.** Understand where a position or direction is measured.
 
 A character walks forward while the camera rotates. Forward relative to the character might no longer be forward relative to the camera. Both directions are valid. They describe different reference frames.
 
@@ -17,6 +17,10 @@ A coordinate system describes positions relative to an origin and axes. A refere
 
 In a 2D world with +x right and +y up, a character at (4, 2) with no rotation or scaling has a socket at local (1, 0). The socket's world position is (5, 2). If the character is rotated 90 degrees counterclockwise around its origin, that socket moves to (4, 3). The socket's local position didn't change.
 
+![World-space socket positions before and after rotation around the character origin at (4, 2). The one-unit local x offset remains the same.](/img/crafting-play/local-world-socket.svg)
+
+The origin stays at (4, 2). Rotation changes the world direction of the local offset, not its length. If the character also moves one unit to the right after rotating, the socket moves to (5, 3).
+
 ## State the convention
 
 A 3D engine may use different axes for forward and up than another engine. It may use a different handedness, which describes how its axes relate to orientation. A screen coordinate system often has y increasing downward. Don't copy a rotation or movement formula without checking these differences.
@@ -29,7 +33,7 @@ See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\
 
 Suppose a top-down camera rotates 90 degrees counterclockwise from its initial alignment with the world. Its right direction is now (0, 1) and its forward direction on the ground plane is (-1, 0). If the player presses right and forward together, the raw world displacement direction is (-1, 1).
 
-Clamp the combined input length to 1 if diagonals should have the same maximum speed as cardinal movement. The resulting direction is approximately (-0.707, 0.707). At 4 m/s, that's roughly (-2.828, 2.828) m/s.
+Clamp the combined input length to 1 if diagonals should have the same maximum speed as cardinal movement. The resulting unit direction is approximately (-0.707, 0.707). At 4 m/s, that's roughly (-2.828, 2.828) m/s.
 
 | Input (right, forward) | World direction before clamping |
 |---|---|
@@ -44,7 +48,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 ## Build a world direction from a local input
 
-Suppose a top-down camera has unit right vector $\mathbf{r}=(0,1)$ and unit forward vector $\mathbf{f}=(-1,0)$ on the movement plane. The input has right component $h$ and forward component $v$.
+Suppose a top-down camera has unit right vector $\mathbf{r}=(0,1)$ and unit forward vector $\mathbf{f}=(-1,0)$ on the movement plane. The input has right component $h$ and forward component $v$. The combined request $\mathbf{w}$ is dimensionless. Multiply the clamped request by a maximum speed to obtain a requested velocity.
 
 $$
 \mathbf{w}=h\mathbf{r}+v\mathbf{f}

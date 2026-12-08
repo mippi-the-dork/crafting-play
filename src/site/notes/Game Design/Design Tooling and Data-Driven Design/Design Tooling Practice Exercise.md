@@ -21,11 +21,12 @@ An import is a full replacement, not a patch. Parse all candidate rows and rejec
 The importer validates a candidate table before replacing accepted data. In this exercise, failure leaves the complete prior table unchanged.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Candidate table"] --> B{"Valid IDs and costs?"}
+    A["Candidate table"] --> B{"Valid IDs<br/>and costs?"}
     B -->|"Yes"| C{"References exist?"}
-    C -->|"Yes"| D{"No dependency cycle?"}
-    D -->|"Yes"| E["Replace accepted table"]
+    C -->|"Yes"| D{"No dependency<br/>cycle?"}
+    D -->|"Yes"| E["Replace<br/>accepted table"]
     B -->|"No"| F["Reject entire batch"]
     C -->|"No"| F
     D -->|"No"| F
@@ -70,6 +71,7 @@ The importer checks that the base revision matches the accepted revision before 
 The final table contains lamp at 10, coil at 30 and beacon at 60, with the original prerequisite chain intact. Replaying the first import against revision 3 must not overwrite the accepted table.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Candidate and<br/>base revision"] --> B{"Base is current?"}
     B -->|No| C["Report conflict"]

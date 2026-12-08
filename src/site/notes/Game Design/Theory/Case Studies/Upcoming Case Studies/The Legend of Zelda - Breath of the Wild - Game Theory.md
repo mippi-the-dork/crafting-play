@@ -87,7 +87,13 @@ These numbers are joint probabilities. Given a warning, the probability of alert
 
 A player who trusts this model chooses the alternate route after a warning and the direct route otherwise. Expected utility is:
 
-$$0.20(2)+0.15(3)+0.05(-3)+0.60(5)=3.70$$
+$$
+\begin{aligned}
+E[U]&=0.20(2)+0.15(3)\\
+&\quad+0.05(-3)+0.60(5)\\
+&=3.70
+\end{aligned}
+$$
 
 Compared with the best uninformed choice worth 3, the imperfect information is worth 0.70 utility units before its cost. Perfect information was worth 1.25. A cue can be useful without being certain.
 

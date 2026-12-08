@@ -19,12 +19,13 @@ A hard constraint cannot be relaxed under the selected policy. A preference is s
 | Connection quality safety floor | Better connection within permitted range |
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Join queue"] --> B["Filter eligible candidates"]
-    B --> C["Evaluate match quality"]
+    A["Join queue"] --> B["Filter eligible<br/>candidates"]
+    B --> C["Evaluate<br/>match quality"]
     C --> D{"Acceptable match?"}
     D -->|Yes| E["Offer or form match"]
-    D -->|No| F["Wait or relax preferences"]
+    D -->|No| F["Wait or relax<br/>preferences"]
     F --> B
 ```
 

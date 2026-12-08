@@ -42,11 +42,12 @@ Before diagnosing a feature, check its earlier [[Game Design/Workbooks & Tools/P
 
 Every phase uses the same three steps. Work through the relevant phases in order when possible, but return to earlier questions when a new dependency appears.
 
-|**Step**|**Phase Stage**|**Primary Action**|**Plain-English Meaning**|**Expected Output**|
-|---|---|---|---|---|
-|**Step 1**|**Concept Guardrail**|Read & Understand|Learn the core design rule and the trap to avoid.|A clear mental model of the failure state.|
-|**Step 2**|**Stress-Test Audit**|Analyze & Evaluate|Map your build's symptoms onto the audit table and run Red Flag tests.|An identified design flaw and recovery protocol.|
-|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the finalized Markdown block directly to your project vault.|An actionable task list for your team.|
+1. **Concept Guardrail**: Read & Understand. Learn the core design rule and the trap to avoid. **Output:** A clear mental model of the failure state.
+
+2. **Stress-Test Audit**: Analyze & Evaluate. Map your build's symptoms onto the audit table and run Red Flag tests. **Output:** An identified design flaw and recovery protocol.
+
+3. **Spec Sheet Entry**: Extract & Document. Copy the finalized Markdown block directly to your project vault. **Output:** An actionable task list for your team.
+
 
 ### 4. Protocol: The 3 Recovery Action Paths
 

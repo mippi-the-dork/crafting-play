@@ -25,13 +25,14 @@ Assistance might offer a wider target-selection cone, keep an interactable in vi
 Example arbitration for a follow camera that lets the player override automatic orientation. Exact priorities and transition conditions are authored rules.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Requested camera change"] --> B{"Player override allowed?"}
-    B -->|Yes| C["Use player orientation"]
+    A["Requested<br/>camera change"] --> B{"Player override<br/>allowed?"}
+    B -->|Yes| C["Use player<br/>orientation"]
     B -->|No| D["Apply active mode"]
     C --> E["Resolve legal pose"]
     D --> E
-    E --> F["Present and communicate mode"]
+    E --> F["Present and<br/>communicate mode"]
 ```
 
 ## Avoid a fight for control

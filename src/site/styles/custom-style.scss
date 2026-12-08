@@ -146,6 +146,16 @@ body.markdown-preview-view main.content {
         padding-block: 0.25em;
     }
 
+    /* Preserve the matrix when columns need to be compared. On phones
+       reduce cell padding before resorting to horizontal scrolling. */
+    @media (max-width: 480px) {
+        .table-wrapper table :is(th, td) {
+            padding-inline: 0.45em;
+            white-space: normal;
+            line-height: 1.45;
+        }
+    }
+
     .table-wrapper:focus-visible,
     pre:focus-visible,
     mjx-container[display="true"]:focus-visible,

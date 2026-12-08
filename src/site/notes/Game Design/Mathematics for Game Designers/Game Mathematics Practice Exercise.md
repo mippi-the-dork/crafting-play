@@ -108,7 +108,11 @@ The chance of two high shots is $0.2^2=0.04$. The chance of three low shots is $
 The expected defeat time is the sum of each time multiplied by its probability.
 
 $$
-E[t]=0.04(1)+0.448(1.5)+0.512(2)=1.736
+\begin{aligned}
+E[t]&=0.04(1)+0.448(1.5)\\
+&\quad+0.512(2)\\
+&=1.736
+\end{aligned}
 $$
 
 The result is 1.736 simulation seconds. The original model averaged 1.32 seconds, so an average-damage shortcut would miss the exact effect of the discrete hit thresholds.

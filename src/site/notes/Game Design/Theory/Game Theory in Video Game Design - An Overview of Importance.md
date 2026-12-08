@@ -247,7 +247,16 @@ Assume 40% of rivals have shields. In a controlled visibility test, the shield-l
 Among encounters where the cue appears, 30 out of 45 actually involve a shield. The probability of a shield given the cue is therefore two-thirds. This is Bayes' rule expressed as counts.
 
 $$
-P(S\mid C)=\frac{P(C\mid S)P(S)}{P(C\mid S)P(S)+P(C\mid \neg S)P(\neg S)}
+P(S\mid C)=\frac{P(C\mid S)P(S)}{P(C)}
+$$
+
+The probability of observing the cue includes both possible loadouts.
+
+$$
+\begin{aligned}
+P(C)&=P(C\mid S)P(S)\\
+&\quad+P(C\mid\neg S)P(\neg S)
+\end{aligned}
 $$
 
 Here $S$ means the rival has a shield and $C$ means the cue was observed.

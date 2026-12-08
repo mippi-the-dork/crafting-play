@@ -32,11 +32,12 @@ When a question comes from the [[Game Design/Workbooks & Tools/Ideation & Discov
 
 Each phase has three steps. Start in order so each builds on the previous one. Go back when you learn something that changes an earlier assumption.
 
-|**Step**|**Phase Stage**|**Primary Action**|**Expected Output**|
-|---|---|---|---|
-|**Step 1**|**Concept Guardrail**|Read & Understand|Learn the core design principle and failure mode|
-|**Step 2**|**Stress-Test Audit**|Analyze & Evaluate|Complete the audit table and run the Red Flag diagnostic test|
-|**Step 3**|**Spec Sheet Entry**|Extract & Document|Copy the updated Markdown block, decisions and open questions to your vault|
+1. **Concept Guardrail**: Read & Understand. **Output:** Learn the core design principle and failure mode
+
+2. **Stress-Test Audit**: Analyze & Evaluate. **Output:** Complete the audit table and run the Red Flag diagnostic test
+
+3. **Spec Sheet Entry**: Extract & Document. **Output:** Copy the updated Markdown block, decisions and open questions to your vault
+
 
 #### Step 1: Read the Concept Guardrail
 

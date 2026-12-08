@@ -53,7 +53,10 @@ Greybox a heated floor between two safe platforms. The floor stays cool for four
 Start the player at the edge with no initial movement. If acceleration and movement startup add 0.5 seconds to the crossing, the required interval becomes 2.5 seconds. The latest safe departure is 1.5 seconds after the start of the cool interval, assuming the floor becomes hazardous at exactly four seconds.
 
 $$
-t_{	ext{latest}} = t_{	ext{cool}} - t_{	ext{cross}} = 4 - 2.5 = 1.5	ext{ s}
+\begin{aligned}
+t_{\mathrm{latest}} &= t_{\mathrm{cool}}-t_{\mathrm{cross}}\\
+&= 4-2.5=1.5\,\mathrm{s}
+\end{aligned}
 $$
 
 | Departure after cool starts | Result |

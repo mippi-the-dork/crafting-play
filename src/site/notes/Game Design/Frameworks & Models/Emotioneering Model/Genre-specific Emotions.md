@@ -22,31 +22,105 @@ See [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]], [[Game 
 
 These examples are starting points for design. Some labels describe genres, others describe structures, modes of interaction or presentation technologies. They can overlap. For example, a VR survival game can also be an open-world puzzle adventure.
 
-| Genre or form of play | Activities or qualities | Possible emotional targets | Game examples |
-| --- | --- | --- | --- |
-| [[Game Design/Genre Dissection/Game Genres/Action\|Action]] | Fast decisions, movement, combat and execution. | Excitement, tension, pride, triumph. | Devil May Cry, Bayonetta |
-| [[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]] | Exploration, discovery, overcoming obstacles. | Curiosity, wonder, satisfaction. | The Legend of Zelda |
-| [[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG) | Character progression, role expression, decisions and relationships. | Attachment, pride, regret, accomplishment. | Mass Effect |
-| [[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]] | Planning, adaptation, resource management and anticipating opponents. | Anticipation, tension, satisfaction, triumph. | Civilization VI |
-| [[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]] | Understanding a simulated system, experimentation, construction, management and selective realism. | Curiosity, satisfaction, fulfillment, pride, frustration. | The Sims, Cities: Skylines |
-| [[Game Design/Genre Dissection/Game Genres/Horror\|Horror]] | Threat, vulnerability, uncertainty and confronting the unsettling. | Fear, dread, suspense, relief. | Resident Evil |
-| [[Game Design/Genre Dissection/Game Genres/Sports\|Sports]] | Competition, teamwork and performance within rules. | Excitement, tension, disappointment, triumph. | FIFA series |
-| [[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]] | Reading opponents, timing, execution and counterplay. | Anticipation, frustration, pride, elation. | Street Fighter, Mortal Kombat |
-| [[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]] | Discovering rules, testing hypotheses and solving problems. | Curiosity, confusion, surprise, satisfaction. | Portal |
-| Survival | Managing resources and coping with environmental or other threats. | Tension, anxiety, relief, accomplishment. | The Forest |
-| Stealth | Reading threats, concealment, timing and planning. | Suspense, anticipation, relief, pride. | Metal Gear Solid |
-| [[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Open World]] | Navigating spaces, choosing destinations and exploring systems. | Curiosity, awe, excitement. Felt freedom and immersion may accompany them. | The Witcher 3: Wild Hunt |
-| [[Game Design/Genre Dissection/Game Genres/Racing\|Racing]] | Speed, route choice, vehicle handling and relative performance. | Exhilaration, tension, elation. | Forza Horizon |
-| [[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational]] | Learning, experimenting and applying knowledge. | Curiosity, satisfaction, pride, frustration. | Kerbal Space Program |
-| [[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music/Rhythm]] | Timing, rhythm, performance and pattern learning. | Joy, exhilaration, euphoria, pride. Flow may be a related experience. | Beat Saber |
-| Mystery/Investigation | Interpreting clues, making deductions and testing explanations. | Intrigue, doubt, surprise, satisfaction. | L.A. Noire |
-| Comedy/Parody | Humor, absurdity, contrast, satire and subversion. | Amusement, surprise, embarrassment. | South Park: The Stick of Truth |
-| Interactive Drama | Interpersonal situations, decisions and narrative consequences. | Empathy or concern, regret, affection, unease. | Heavy Rain |
-| Virtual Reality (VR) | Embodied interaction, spatial presence and perception. | Awe, curiosity, anxiety, surprise. | Half-Life: Alyx |
+- **[[Game Design/Genre Dissection/Game Genres/Action\|Action]]**
+  - Activities or qualities: Fast decisions, movement, combat and execution.
+  - Possible emotional targets: Excitement, tension, pride, triumph.
+  - Game examples: Devil May Cry, Bayonetta
+
+- **[[Game Design/Genre Dissection/Game Genres/Adventure\|Adventure]]**
+  - Activities or qualities: Exploration, discovery, overcoming obstacles.
+  - Possible emotional targets: Curiosity, wonder, satisfaction.
+  - Game examples: The Legend of Zelda
+
+- **[[Game Design/Genre Dissection/Game Genres/Role-playing\|Role-playing]] (RPG)**
+  - Activities or qualities: Character progression, role expression, decisions and relationships.
+  - Possible emotional targets: Attachment, pride, regret, accomplishment.
+  - Game examples: Mass Effect
+
+- **[[Game Design/Genre Dissection/Game Genres/Strategy\|Strategy]]**
+  - Activities or qualities: Planning, adaptation, resource management and anticipating opponents.
+  - Possible emotional targets: Anticipation, tension, satisfaction, triumph.
+  - Game examples: Civilization VI
+
+- **[[Game Design/Genre Dissection/Game Genres/Simulation\|Simulation]]**
+  - Activities or qualities: Understanding a simulated system, experimentation, construction, management and selective realism.
+  - Possible emotional targets: Curiosity, satisfaction, fulfillment, pride, frustration.
+  - Game examples: The Sims, Cities: Skylines
+
+- **[[Game Design/Genre Dissection/Game Genres/Horror\|Horror]]**
+  - Activities or qualities: Threat, vulnerability, uncertainty and confronting the unsettling.
+  - Possible emotional targets: Fear, dread, suspense, relief.
+  - Game examples: Resident Evil
+
+- **[[Game Design/Genre Dissection/Game Genres/Sports\|Sports]]**
+  - Activities or qualities: Competition, teamwork and performance within rules.
+  - Possible emotional targets: Excitement, tension, disappointment, triumph.
+  - Game examples: FIFA series
+
+- **[[Game Design/Genre Dissection/Game Genres/Fighting\|Fighting]]**
+  - Activities or qualities: Reading opponents, timing, execution and counterplay.
+  - Possible emotional targets: Anticipation, frustration, pride, elation.
+  - Game examples: Street Fighter, Mortal Kombat
+
+- **[[Game Design/Genre Dissection/Game Genres/Puzzle\|Puzzle]]**
+  - Activities or qualities: Discovering rules, testing hypotheses and solving problems.
+  - Possible emotional targets: Curiosity, confusion, surprise, satisfaction.
+  - Game examples: Portal
+
+- **Survival**
+  - Activities or qualities: Managing resources and coping with environmental or other threats.
+  - Possible emotional targets: Tension, anxiety, relief, accomplishment.
+  - Game examples: The Forest
+
+- **Stealth**
+  - Activities or qualities: Reading threats, concealment, timing and planning.
+  - Possible emotional targets: Suspense, anticipation, relief, pride.
+  - Game examples: Metal Gear Solid
+
+- **[[Game Design/Genre Dissection/Game Genres/Sandbox - Open World\|Open World]]**
+  - Activities or qualities: Navigating spaces, choosing destinations and exploring systems.
+  - Possible emotional targets: Curiosity, awe, excitement. Felt freedom and immersion may accompany them.
+  - Game examples: The Witcher 3: Wild Hunt
+
+- **[[Game Design/Genre Dissection/Game Genres/Racing\|Racing]]**
+  - Activities or qualities: Speed, route choice, vehicle handling and relative performance.
+  - Possible emotional targets: Exhilaration, tension, elation.
+  - Game examples: Forza Horizon
+
+- **[[Game Design/Genre Dissection/Game Genres/Educational - Informative\|Educational]]**
+  - Activities or qualities: Learning, experimenting and applying knowledge.
+  - Possible emotional targets: Curiosity, satisfaction, pride, frustration.
+  - Game examples: Kerbal Space Program
+
+- **[[Game Design/Genre Dissection/Game Genres/Music - Rhythm\|Music/Rhythm]]**
+  - Activities or qualities: Timing, rhythm, performance and pattern learning.
+  - Possible emotional targets: Joy, exhilaration, euphoria, pride. Flow may be a related experience.
+  - Game examples: Beat Saber
+
+- **Mystery/Investigation**
+  - Activities or qualities: Interpreting clues, making deductions and testing explanations.
+  - Possible emotional targets: Intrigue, doubt, surprise, satisfaction.
+  - Game examples: L.A. Noire
+
+- **Comedy/Parody**
+  - Activities or qualities: Humor, absurdity, contrast, satire and subversion.
+  - Possible emotional targets: Amusement, surprise, embarrassment.
+  - Game examples: South Park: The Stick of Truth
+
+- **Interactive Drama**
+  - Activities or qualities: Interpersonal situations, decisions and narrative consequences.
+  - Possible emotional targets: Empathy or concern, regret, affection, unease.
+  - Game examples: Heavy Rain
+
+- **Virtual Reality (VR)**
+  - Activities or qualities: Embodied interaction, spatial presence and perception.
+  - Possible emotional targets: Awe, curiosity, anxiety, surprise.
+  - Game examples: Half-Life: Alyx
+
 
 VR is a medium and interaction context, not a genre. Open world is primarily a structure, while education describes a purpose that can span genres. They're included because they suggest useful design conditions. None of these categories guarantees the listed feelings.
 
-Genre examples also change across entries, modes and players. A competitive racing mode and an open-world drive in the same game can produce different experiences. Use the table to ask questions, not to decide which emotions a game is allowed to explore.
+Genre examples also change across entries, modes and players. A competitive racing mode and an open-world drive in the same game can produce different experiences. Use these examples to ask questions, not to decide which emotions a game is allowed to explore.
 
 ## Combining genre and theme
 

@@ -42,7 +42,11 @@ The cross product takes two 3D vectors and creates a vector perpendicular to bot
 
 $$
 \mathbf{a}\times\mathbf{b}=
-(a_yb_z-a_zb_y,\ a_zb_x-a_xb_z,\ a_xb_y-a_yb_x)
+\begin{pmatrix}
+a_yb_z-a_zb_y\\
+a_zb_x-a_xb_z\\
+a_xb_y-a_yb_x
+\end{pmatrix}
 $$
 
 Suppose the ground normal is (0, 0, 1), and the desired travel direction is (1, 0, 0). Normal crossed with travel gives (0, 1, 0). That is a sideways direction for this mathematical convention. Reversing the operands gives (0, -1, 0).

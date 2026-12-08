@@ -58,10 +58,11 @@ Zero is an intentional override here. An absent value means inherit. Don't use z
 When the family reload duration changes to 1.8 seconds, a variant inheriting it should also change. A variant with an explicit 2-second override stays at 2. Show the effective value and its origin together in the editor. A flattened runtime definition may be useful, as long as the author can still trace it back to the source.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Family defaults"] --> C["Resolve effective definition"]
-    B["Explicit variant overrides"] --> C
-    C --> D["Validate resolved values"]
+    A["Family defaults"] --> C["Resolve effective<br/>definition"]
+    B["Explicit variant<br/>overrides"] --> C
+    C --> D["Validate<br/>resolved values"]
     D --> E["Runtime instance"]
 ```
 

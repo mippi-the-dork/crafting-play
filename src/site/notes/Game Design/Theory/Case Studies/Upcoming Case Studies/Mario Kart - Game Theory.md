@@ -75,7 +75,12 @@ Nintendo's racing guide describes holding certain items behind the kart to prote
 
 Imagine a fictional kart prototype. A projectile warning appears 0.7 seconds before impact. The player needs 0.35 seconds to notice and decide, 0.1 seconds for input and processing, and 0.15 seconds for the defense to become effective. These are hypothetical test values.
 
-$$t_{\text{margin}}=0.7-(0.35+0.1+0.15)=0.10\,\text{s}$$
+$$
+\begin{aligned}
+t_{\mathrm{margin}}&=0.7-(0.35+0.1+0.15)\\
+&=0.10\,\mathrm{s}
+\end{aligned}
+$$
 
 | Warning | Total response | Margin |
 |---|---:|---:|

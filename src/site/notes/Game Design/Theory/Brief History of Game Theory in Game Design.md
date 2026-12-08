@@ -285,11 +285,18 @@ The economics prize recognized several researchers whose work helps explain stra
 
 John Nash, John Harsanyi and Reinhard Selten received the 1994 prize for their work on equilibria in non-cooperative games.
 
-| Researcher | Contribution | Design question it can help frame |
-|---|---|---|
-| John Nash | Equilibrium in non-cooperative games | Can a player improve their outcome by changing strategy alone? |
-| John Harsanyi | Games with incomplete information, including uncertainty about player types and payoffs | What does a player believe about an opponent's privately known capabilities or objectives? |
-| Reinhard Selten | Subgame perfection and trembling-hand perfection | Is a threat credible when the time comes to carry it out? Is the solution robust to small probabilities of mistakes? |
+- **John Nash**
+  - Contribution: Equilibrium in non-cooperative games
+  - Design question it can help frame: Can a player improve their outcome by changing strategy alone?
+
+- **John Harsanyi**
+  - Contribution: Games with incomplete information, including uncertainty about player types and payoffs
+  - Design question it can help frame: What does a player believe about an opponent's privately known capabilities or objectives?
+
+- **Reinhard Selten**
+  - Contribution: Subgame perfection and trembling-hand perfection
+  - Design question it can help frame: Is a threat credible when the time comes to carry it out? Is the solution robust to small probabilities of mistakes?
+
 
 Selten's refinements address different weaknesses of basic equilibrium analysis. Perfect Bayesian equilibrium is a separate concept and shouldn't be attributed to Selten alone.
 

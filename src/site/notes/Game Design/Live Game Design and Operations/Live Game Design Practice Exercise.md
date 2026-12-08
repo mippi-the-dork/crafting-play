@@ -35,12 +35,13 @@ Intended revision V1 grants 10. V2 mistakenly grants 15. A grant key is (account
 Final supply is 115 credits. Initial supply was 60. Planned grants were 50, actual grants are 55. The extra 5 belongs to A's day 2 grant. This exercise preserves it rather than clawing it back.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    Q["Reward or recovery request"] --> E{"Eligible and authorized?"}
+    Q["Reward or<br/>recovery request"] --> E{"Eligible and<br/>authorized?"}
     E -->|No| X["No grant"]
     E -->|Yes| K{"Grant key exists?"}
     K -->|Yes| X
-    K -->|No| G["Record key and grant together"]
+    K -->|No| G["Record key and<br/>grant together"]
     G --> R["Confirm result"]
 ```
 

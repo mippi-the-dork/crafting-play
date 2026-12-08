@@ -25,10 +25,11 @@ Don't make an object respawn where it might duplicate itself. Specify what is re
 A reset is a state transition, not a reward operation. This example separates whether recovery is needed from how it is performed.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Player cannot progress"] --> B{"Reachable goal?"}
-    B -->|Yes| C["Continue or offer hint"]
-    B -->|No| D["Offer defined recovery"]
+    A["Player cannot<br/>progress"] --> B{"Reachable goal?"}
+    B -->|Yes| C["Continue or<br/>offer hint"]
+    B -->|No| D["Offer defined<br/>recovery"]
     D --> E["Restore valid state"]
     E --> F["Verify dependencies"]
 ```

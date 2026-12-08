@@ -17,12 +17,13 @@ Asynchronous social play allows people to affect one another without needing to 
 Don't assume an action remains valid after a patch. A route marker might point through a door that has moved. A replay might depend on a changed simulation. Decide whether old records are migrated, annotated, hidden or retired.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Player contributes"] --> B["Validate and store"]
-    B --> C["Recipient discovers it later"]
-    C --> D{"Still valid and permitted?"}
+    B --> C["Recipient<br/>discovers it later"]
+    C --> D{"Still valid<br/>and permitted?"}
     D -->|Yes| E["Use or acknowledge"]
-    D -->|No| F["Explain or omit safely"]
+    D -->|No| F["Explain or<br/>omit safely"]
 ```
 
 A shared project shouldn't require someone to stay logged in until the final contribution happens. Separate contribution eligibility from award claim time. Respect current privacy and block rules when displaying old interactions.

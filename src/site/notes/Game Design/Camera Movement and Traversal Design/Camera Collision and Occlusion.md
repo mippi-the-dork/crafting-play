@@ -24,14 +24,15 @@ Define which geometry can obstruct the camera and which can fade. A transparent 
 A camera update first resolves a legal position, then evaluates useful framing. The actual implementation may combine checks, but both requirements need to hold.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Desired camera pose"] --> B{"Legal pose?"}
     B -->|No| C["Find legal fallback"]
-    B -->|Yes| D["Check subject visibility"]
+    B -->|Yes| D["Check subject<br/>visibility"]
     C --> D
     D --> E{"Useful framing?"}
     E -->|Yes| F["Present view"]
-    E -->|No| G["Evaluate alternate framing"]
+    E -->|No| G["Evaluate<br/>alternate framing"]
 ```
 
 ## Don't use one ray as proof of visibility

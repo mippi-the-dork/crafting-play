@@ -93,12 +93,13 @@ Use [[Game Design/Frameworks & Models/DORK Model/Feedback Loop for Creative Choi
 Use the four checks before making a commitment. When the test reveals a collision, fix or accept the trade-off deliberately and validate again.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Proposed hybrid"] --> B["Four compatibility checks"]
-    B --> C["Prototype the riskiest overlap"]
+    A["Proposed hybrid"] --> B["Four compatibility<br/>checks"]
+    B --> C["Prototype the<br/>riskiest overlap"]
     C --> D{"Conflict resolved?"}
     D -->|Yes| E["Retain and verify"]
-    D -->|No| F["Revise or narrow scope"]
+    D -->|No| F["Revise or<br/>narrow scope"]
     F --> C
 ```
 

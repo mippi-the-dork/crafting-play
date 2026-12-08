@@ -17,11 +17,12 @@ A social affordance is an opportunity to interact that people can discover and u
 Permission to join a party isn't permission to expose someone's location or personal details. Treat permission as specific to the action and allow players to revoke it where appropriate.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
     A["Interaction offered"] --> B{"Recipient accepts?"}
-    B -->|Yes| C["Perform agreed interaction"]
+    B -->|Yes| C["Perform agreed<br/>interaction"]
     B -->|No| D["No interaction"]
-    C --> E["End or revoke permissions"]
+    C --> E["End or revoke<br/>permissions"]
 ```
 
 Don't make declining a request a public humiliation. Limit repeated requests and respect blocks. If a player joins a private activity, make it clear whether other people can join later.

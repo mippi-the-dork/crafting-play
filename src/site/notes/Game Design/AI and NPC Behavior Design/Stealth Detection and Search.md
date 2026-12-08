@@ -31,13 +31,14 @@ See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|percep
 A guard hears a sound at a storage room. It walks there, waits 2 seconds while checking the area, then checks one nearby hiding spot if that spot is reachable. It returns to its routine if no new evidence appears.
 
 ```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
 flowchart TD
-    A["Hear sound"] --> B["Investigate position"]
+    A["Hear sound"] --> B["Investigate<br/>position"]
     B --> C["Check area"]
     C --> D{"New evidence?"}
     D -->|Yes| E["Evaluate evidence"]
-    D -->|No| F["Check nearby hiding spot"]
-    F --> G["Return to routine if clear"]
+    D -->|No| F["Check nearby<br/>hiding spot"]
+    F --> G["Return to<br/>routine if clear"]
 ```
 
 This is a basic search sequence, not the complete guard state machine. A confirmed sighting can interrupt it at any point. A blocked route needs its own fallback and feedback.
