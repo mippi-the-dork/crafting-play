@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/brief-history-of-game-theory-in-game-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The historical notes and design examples are a starting point for study.
+> **Status: Under Review.** The historical notes and design examples are a starting point for study. Several early chronology entries still require primary-source review.
 
 Game theory didn't start as a way to make video games. It developed through problems in law, mathematics, economics and biology. Those problems give us useful tools for analyzing choices in games today.
 
@@ -120,7 +120,7 @@ Borel obtained results for limited classes of games. The general finite two-play
 
 #### 1928: John von Neumann's "On the Theory of Games of Strategy"
 
-John von Neumann proved the minimax theorem for finite two-player zero-sum games in 1928. With mixed strategies allowed, the largest payoff the maximizing player can guarantee equals the smallest upper bound the minimizing player can impose. This shared number is the value of the modeled game. The original German paper is *Zur Theorie der Gesellschaftsspiele* ([Springer publication and purchase record](https://link.springer.com/article/10.1007/BF01448847)); the English title above refers to a later translation.
+John von Neumann proved the minimax theorem for finite two-player zero-sum games in 1928. With mixed strategies allowed, the largest payoff the maximizing player can guarantee equals the smallest upper bound the minimizing player can impose. This shared number is the value of the modeled game. The original German paper is *Zur Theorie der Gesellschaftsspiele* ([Springer publication and purchase record](https://link.springer.com/article/10.1007/BF01448847)). The English title above refers to a later translation.
 
 Don't apply the theorem unchanged to non-zero-sum games. A resource trade in which both players gain, for instance, doesn't have the same opposing-payoff structure.
 
@@ -324,7 +324,7 @@ Selten's work matters when the timing of decisions matters. A player might threa
 
 Harsanyi's work helps distinguish uncertainty about the game itself, such as another player's type or payoff, from uncertainty about moves already made. These are different ways a strategic model can represent missing information.
 
-For the historical and formal context, see Reinhard Selten, *Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit* (1965), and John C. Harsanyi, *Games with Incomplete Information Played by "Bayesian" Players*, Parts I-III (1967-1968). Their 1994 Nobel lectures offer related explanations.
+For the historical and formal context, see Reinhard Selten, *Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit* (1965), and John C. Harsanyi, *Games with Incomplete Information Played by "Bayesian" Players*, Parts I-III (1967-1968). [Harsanyi’s prize lecture](https://www.nobelprize.org/uploads/2018/06/harsanyi-lecture.pdf) discusses incomplete information, and [Aumann’s prize lecture](https://www.nobelprize.org/uploads/2018/06/aumann-lecture.pdf) provides context for Bayesian and perfect equilibrium.
 
 Try reading [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] and [[Game Design/Theory/Repeated Games and Strategies\|repeated games]] with the question of timing in mind, then compare [[Game Design/Theory/Case Studies/Among Us - Game Theory\|hidden roles in Among Us]].
 
@@ -362,14 +362,22 @@ A theorem can be useful long before a developer adopts it explicitly. Keep those
 
 A payoff matrix you build for a game is your interpretation. Showing that a mechanic creates the same incentives as a mathematical example doesn't prove how that mechanic was originally designed.
 
+## Check the evidence behind a historical claim
+
+Consider the claim that a particular game used a minimax model. A game manual might establish that both players can choose from a set of opposing actions. That supports an analysis of the rules. It doesn't establish that the developers calculated a minimax value.
+
+Create two records for the same example. In the first, write the observed rules, your assumed payoffs and what an opponent can change. In the second, record any direct account describing the team's design process. If you have only the first record, describe your analysis as an application of the theory, not evidence of its adoption.
+
+For a worked distinction between a rule and a model, see [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory|the chess case study]].
+
 ## Further Reading
 
-- Paul Walker, *A Chronology of Game Theory* (September 2012).
+- Paul Walker, *A Chronology of Game Theory* (2012 version).
 - Robert J. Aumann and Michael Maschler, *Game Theoretic Analysis of a Bankruptcy Problem from the Talmud* (1985).
 - Augustin Cournot, *Researches into the Mathematical Principles of the Theory of Wealth* (1838).
 - Charles Darwin, *The Descent of Man, and Selection in Relation to Sex* (1871).
 - Francis Y. Edgeworth, *Mathematical Psychics* (1881).
-- Ulrich Schwalbe and Paul Walker, *Zermelo and the Early History of Game Theory* (2001).
+- Ulrich Schwalbe and Paul Walker, [*Zermelo and the Early History of Game Theory*](https://www.sciencedirect.com/science/article/pii/S0899825600907942) (2001). A [University of Canterbury working paper](https://ageconsearch.umn.edu/record/263784/) is available through the University of Minnesota repository.
 - John von Neumann, *On the Theory of Games of Strategy* (1928).
 - Frederik Zeuthen, *Problems of Monopoly and Economic Warfare* (1930).
 - John von Neumann and Oskar Morgenstern, *Theory of Games and Economic Behavior* (1944).
@@ -379,7 +387,7 @@ A payoff matrix you build for a game is your interpretation. Showing that a mech
 - Lester B. Lave, *An Empirical Description of the Prisoner's Dilemma Game* (1960 RAND paper) and *An Empirical Approach to the Prisoners' Dilemma Game* (1962).
 - John Maynard Smith and George R. Price, *The Logic of Animal Conflict* (1973).
 - Thomas C. Schelling, *The Strategy of Conflict* (1960).
-- Oriol Vinyals et al., *Grandmaster Level in StarCraft II Using Multi-Agent Reinforcement Learning* (2019).
+- Oriol Vinyals et al., [*Grandmaster Level in StarCraft II Using Multi-Agent Reinforcement Learning*](https://www.nature.com/articles/s41586-019-1724-z) (2019).
 - The Royal Swedish Academy of Sciences, Economic Sciences prize information (1994 and 2005).
 
 [^bankruptcy]: Aumann and Maschler (1985), [*Game Theoretic Analysis of a Bankruptcy Problem from the Talmud*](https://www.sciencedirect.com/science/article/pii/0022053185901024), Journal of Economic Theory 36(2), pp. 195-197, Table I. The three allocations are reported there. Sections 3-6 explain the general rule and its connection to the nucleolus.

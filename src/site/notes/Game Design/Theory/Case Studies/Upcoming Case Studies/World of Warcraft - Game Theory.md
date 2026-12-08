@@ -2,17 +2,17 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/world-of-warcraft-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Specific expansion, server, difficulty and reward rules need to be identified before further analysis.
+> **Status: Established.** This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Historical examples refer to retail Dragonflight at launch and The War Within Season 1. The numerical encounter and trade models are fictional.
 
 # World of Warcraft
 
 World of Warcraft (Blizzard Entertainment, 2004) combines character development with a persistent multiplayer service. Players can participate in individual activities, coordinated group encounters, competitive modes, social communities and trade. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/League of Legends - Game Theory\|League of Legends case study]] looks at the same broad question of team and individual incentives in a bounded competitive match instead. See [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] for how persistent character development can affect group play.
 
-Blizzard's official *Getting Started on your Free Trial* guide provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]].
+Blizzard's official [*Getting Started on your Free Trial*](https://worldofwarcraft.blizzard.com/en-us/start) guide provides context for dungeons, raids, guilds and the Auction House. These features do not establish one common strategy across every version of the game. See [[Game Design/Genre Dissection/Game Genres/Massively Multiplayer Online#MMORPG\|MMORPG]].
 
 ## Where game theory applies
 
-In an ordinary group encounter, players depend on one another. Damage, threat management, healing and encounter mechanics require different contributions. A person who pursues an individual goal without accounting for the group's needs may make the encounter harder.
+In an ordinary group encounter, players depend on one another. As one specific reference, Blizzard’s [The War Within Season 1 overview](https://worldofwarcraft.blizzard.com/en-us/news/24137817) describes Nerub-ar Palace as an eight-boss raid with Raid Finder, Normal, Heroic, Mythic and Story Mode. The entry requirements and release schedule differ across those modes. Compare a Normal raid group with other Normal groups before attributing a difference in success to player incentives. Do not extrapolate the following model to Mythic or assume identical group sizes, mechanics or rewards. Damage, threat management, healing and encounter mechanics require different contributions. A person who pursues an individual goal without accounting for the group's needs may make the encounter harder.
 
 A guild gives some players reasons to cooperate again in the future. Reputation, relationships and collective planning may change the cost of a short-term decision. Entry requirements and reward systems can also make some forms of participation more valuable than others.
 
@@ -31,7 +31,7 @@ This exposes a mismatch between the modeled requirement for two contributions an
 
 ## Trade, specialization and trust
 
-Professions, resource acquisition and trade can allow players to specialize and exchange goods. A buyer and seller may both value an exchange, so it needn't be zero-sum. The Auction House is a particular exchange mechanism, not proof of market equilibrium.
+Professions, resource acquisition and trade can allow players to specialize and exchange goods. Blizzard’s [Dragonflight profession overview](https://worldofwarcraft.blizzard.com/en-us/news/23876529/dragonflight-making-it-with-professions) describes public, guild and personal crafting orders at launch. A customer could offer a commission and a crafter could fulfill the order. Specialization and recipe difficulty influenced crafted quality. Those rules create decisions about which orders to accept and where to invest skill. Later patches changed details, so this example refers to the launch design rather than every version of the service. A buyer and seller may both value an exchange, so it needn't be zero-sum. The Auction House is a particular exchange mechanism, not proof of market equilibrium.
 
 Repeated interactions can build expectations and confidence, but guild membership does not guarantee cooperation. Reward distribution, attendance and conflict resolution can affect who wants to participate. See [[Game Design/Theory/Repeated Games and Strategies\|Repeated Games and Strategies]] and [[Game Design/Theory/Case Studies/Minecraft - Game Theory\|Minecraft - Game Theory]] for a different persistent multiplayer example.
 
@@ -91,6 +91,20 @@ In your prototype, let one role miss its response. Give the group a readable rec
 | Backup unavailable | Whether recovery is still possible |
 
 Use [[Game Design/Combat Design/Combat Encounter Pacing|combat encounter pacing]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to record the results. A contribution that prevents failure can be as important as direct damage.
+
+## Why a crafter might decline an order
+
+Suppose a fictional crafting order offers a commission of 40 gold. The crafter has to supply materials worth 15 gold and forgoes another job worth 20 gold in net earnings. Ignore fees in this model.
+
+$$
+\text{Net earnings}=40-15=25
+$$
+
+The order gives an additional 5 gold relative to the other job. If the customer offers 30 instead, net earnings drop to 15 and the other job becomes preferable. The break-even commission is 35 gold under these assumptions.
+
+The customer may value a specific quality, a predictable delivery time or working with a guildmate. The crafter may value skill progression or a future relationship. Those additional benefits can change the reservation price. This is a model of competing opportunities, not an estimate of live Auction House prices.
+
+For your economy prototype, write down who supplies each material, the fee, the commission, the resulting item quality and what happens if nobody accepts the order. Test public and restricted orders separately. See [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems|Crafting and Conversion Systems]] and [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange|Currencies Prices and Exchange]].
 
 ### References
 

@@ -32,7 +32,7 @@ Explain how rank changes and provide practice routes. Use adjustable difficulty 
 
 ### Examples and Hypothetical Solutions
 
-Overwatch endorsements and League of Legends Honor are examples of social recognition, not evidence that commendations prevent cheating. A hypothetical fair play matchmaking pool needs validated signals, an appeal process and enough players to support it.
+[Overwatch endorsements](https://overwatch.blizzard.com/en-us/news/patch-notes/live/2018/6/) and [League of Legends Honor](https://www.leagueoflegends.com/en-us/news/dev/dev-honor-and-behavioral-systems-update/) are examples of social recognition, not evidence that commendations prevent cheating. A hypothetical fair play matchmaking pool needs validated signals, an appeal process and enough players to support it.
 
 ## Social Acceptance / Peer Influence
 
@@ -48,7 +48,7 @@ Group achievements can support shared goals, but don't punish innocent teammates
 
 ### Examples and Hypothetical Solutions
 
-Dota 2's behavior score and the historical Counter-Strike: Global Offensive Overwatch replay review illustrate behavior and peer-review tools. A hypothetical Community Champions program could recognize mentoring without giving volunteers sanctioning powers. Guard against popularity contests and coordinated false reports.
+Dota 2's [Overwatch replay review](https://www.dota2.com/newsentry/3025824821114909461) and the historical [Counter-Strike: Global Offensive Overwatch system](https://blog.counter-strike.net/overwatch/) illustrate peer-review tools. Dota's developer documentation describes using reviewer accuracy to help determine eligibility. A hypothetical Community Champions program could recognize mentoring without giving volunteers sanctioning powers. Guard against popularity contests and coordinated false reports.
 
 ## Lack of Consequences / Anonymity
 
@@ -64,7 +64,7 @@ Offer accessible reporting and an appeal route. Keep sensitive enforcement detai
 
 ### Examples and Hypothetical Solutions
 
-Riot has used phone or multi-factor verification in particular competitive contexts. Don't assume all Valorant ranked players need a phone number. Valve's historical CS:GO Trust Factor is an example of account-based matchmaking. A hypothetical separate sanctioned pool ('Cheater Island') might limit contact with fair players, but needs safeguards against false positives and doesn't establish rehabilitation.
+Riot has used phone or [multi-factor verification](https://support.riotgames.com/en-us/valorant/account/riot-mobile-mfa-verification-for-valorant-faq) in particular competitive contexts. Don't assume all Valorant ranked players need a phone number. Valve's historical [CS:GO Trust Factor](https://blog.counter-strike.net/2020/02/28792/) is an example of account-based matchmaking. A hypothetical separate sanctioned pool ('Cheater Island') might limit contact with fair players, but needs safeguards against false positives and doesn't establish rehabilitation.
 
 ## Revenge / Frustration
 
@@ -80,7 +80,7 @@ Use training, adjustable PvE difficulty and moderated support where justified. D
 
 ### Examples and Hypothetical Solutions
 
-Destiny 2's historical Guided Games offered a route for experienced and newer players to group up. League of Legends has used feedback on reports. A hypothetical Fair Play Ambassador could help explain rules or guide newcomers, but enforcement belongs to trained staff.
+Destiny 2's historical [Guided Games](https://www.bungie.net/7/en/News/article/46226) offered a route for experienced and newer players to group up. League of Legends has used [feedback on reports](https://support.riotgames.com/en-us/league-of-legends/security/player-reporting-guide-and-faq). A hypothetical Fair Play Ambassador could help explain rules or guide newcomers, but enforcement belongs to trained staff.
 
 ## Experimentation / Curiosity
 
@@ -96,7 +96,7 @@ Give immediate feedback on experiments, reward creative solutions and isolate te
 
 ### Examples and Hypothetical Solutions
 
-Minecraft Creative Mode and Kerbal Space Program's modding ecosystem offer authorized ways to experiment. A hypothetical Discovery Lab could let players manipulate items and scenarios in a separate environment with no competitive or economy rewards.
+Minecraft Creative Mode and Kerbal Space Program's [modding community](https://forum.kerbalspaceprogram.com/forum/36-ksp1-mod-development/) offer authorized ways to experiment. A hypothetical Discovery Lab could let players manipulate items and scenarios in a separate environment with no competitive or economy rewards.
 
 ## Perceptual Misalignment of Rewards Versus Effort Investment
 
@@ -112,7 +112,7 @@ Review time-to-reward across players with different schedules. Use meaningful mi
 
 ### Examples and Hypothetical Solutions
 
-Destiny 2's historical milestones and Warframe's Mastery Rank progression illustrate visible goals and different sources of progress. A hypothetical Effort Points system would need to reward meaningful activity, rather than raw hours or easily repeated inputs. Test whether it makes the original problem worse.
+Destiny 2's historical [milestones](https://www.bungie.net/7/en/News/article/47127) and Warframe's [Mastery Rank progression](https://support.warframe.com/hc/en-us/articles/218718097-Mastery-Basics) illustrate visible goals and different sources of progress. A hypothetical Effort Points system would need to reward meaningful activity, rather than raw hours or easily repeated inputs. Test whether it makes the original problem worse.
 
 ## Compensation for Confidence or Skills
 
@@ -128,7 +128,7 @@ Give feedback that explains errors, role-specific practice and personal progress
 
 ### Examples and Hypothetical Solutions
 
-Rocket League training packs let players practice specific shots. Overwatch's Role Queue illustrates role-based matchmaking, not proof of less cheating. A hypothetical Skill Mastery system could reward demonstrated skills through optional exercises and cosmetics.
+Rocket League's [custom training packs](https://www.rocketleague.com/news/community-spotlight--training-packs-for-new-drivers) let players practice specific shots. Overwatch's original [Role Queue](https://overwatch.blizzard.com/en-us/news/23060961/) illustrates role-based matchmaking, not proof of less cheating. A hypothetical Skill Mastery system could reward demonstrated skills through optional exercises and cosmetics.
 
 ## Thrill Seeking
 
@@ -228,6 +228,24 @@ Imagine a competitive cooperative mode where an optional personal reward encoura
 Keep the map, opponent difficulty and objective rules fixed when comparing the reward conditions. Define useful participation before the test and inspect the actions behind the score. If a change reduces prohibited behavior but also makes legitimate play harder, include that cost in the decision.
 
 See [[Game Design/Multiplayer Design/Competitive Integrity|competitive integrity]] for result contracts and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing|abuse case testing]] for test fixtures.
+
+## Specify what happens to a legitimate result
+
+A cooperative match gives its participants 20 tokens on completion. A player disconnects after completing their assigned task, then rejoins before the match ends. The server confirmation arrives twice because the client retries its request. This isn't evidence of cheating.
+
+Work with engineering to specify one reward grant per eligible player and result. Use a stable result identifier so repeating a confirmation doesn't create a new grant. The client should be able to recover its view of the accepted grant after reconnecting.
+
+| Fixture | Expected result |
+|---|---|
+| Normal completion | One grant of 20 |
+| Same accepted result delivered twice | One grant of 20 |
+| Eligible player reconnects | One grant of 20 |
+| Result not yet confirmed | No new grant, show pending |
+| Ineligible player | No grant, explain the rule |
+
+The important design decision is eligibility, including legitimate interruption and recovery. Engineering owns the authoritative transaction and security implementation. QA can exercise the repeated delivery and disconnect cases without teaching people how to abuse a live service.
+
+See [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience|Economy Exploits and Resilience]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|Game State Across Saves and Sessions]].
 
 ### Further reading
 

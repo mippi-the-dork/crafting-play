@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/kinematics-speed-and-acceleration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Predict idealized motion before testing it in a game.
+> **Status: Established.** Predict idealized motion before testing it in a game.
 
 A moving platform starts at rest and speeds up to 4 meters per second in 2 seconds. If the acceleration stays constant, it accelerates at 2 meters per second squared.
 
@@ -10,7 +10,7 @@ Kinematics describes motion without requiring a model for the forces causing it.
 
 - Velocity after time t is v = v0 + at.
 - Position is x = x0 + v0t + 0.5at².
-- When acceleration is zero, displacement is constant velocity times time.
+- When acceleration is zero, displacement is constant velocity times time. These equations use signed velocity and acceleration along the chosen axis, with time measured from the initial state.
 
 For this platform starting at x0 = 0:
 
@@ -62,7 +62,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 ## Predict stopping space before building the level
 
-A character travels at speed $v_0$ along a straight path. Braking applies constant acceleration opposite the motion, with magnitude $b>0$. Under these ideal conditions, the time and distance needed to stop are
+A character travels at speed $v_0$ along a straight path. Braking applies constant acceleration opposite the motion, with magnitude $b>0$. Use a nonnegative initial speed and stop applying this model when speed reaches zero. Under these ideal conditions, the time and distance needed to stop are
 
 $$
 t_{\text{stop}}=\frac{v_0}{b}
@@ -83,6 +83,8 @@ If the player cannot begin braking until 0.2 seconds after a cue first appears, 
 | 9 m/s | 0.75 s | 3.375 m |
 
 The important difference is that braking distance increases with speed squared. A modest change to sprint speed might invalidate an existing route.
+
+If the initial speed is zero, the stop time and distance are both zero. If braking magnitude is zero and the character is moving, this model gives no finite stopping time. It would be a mistake to divide by zero or let the braking equation reverse velocity after the stop. When evaluating a movement trace, identify the first stop rather than extending the constant acceleration indefinitely.
 
 ### Practice problem
 

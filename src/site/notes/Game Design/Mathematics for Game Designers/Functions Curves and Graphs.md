@@ -2,9 +2,9 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/functions-curves-and-graphs/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Turn relationships between gameplay values into something you can inspect.
+> **Status: Established.** Turn relationships between gameplay values into something you can inspect.
 
-A shield recharges faster when the player remains out of combat. A function describes how one or more inputs produce an output. A graph lets you see how that output changes.
+A shield begins recharging when the player leaves combat. A function assigns one output to each permitted input (or combination of inputs). A graph lets you see how that output changes.
 
 Suppose the shield restores 10 points per second, starts at 15 and has a maximum of 50. For elapsed time t >= 0, the value is S(t) = min(50, 15 + 10t).
 
@@ -44,6 +44,12 @@ A graph with a sharp corner may be exactly what the design needs. The shield sto
 Plot S(t) using a graphing calculator or a spreadsheet. Change the rate and cap independently. Find the first time the shield reaches maximum. Watch the units on both axes and identify whether the game updates continuously or in discrete steps.
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]] develop these shapes further.
+
+## Test the values between samples
+
+A curve editor may show only a few keys even though the game evaluates the rule at many intermediate values. The interpolation between keys matters. For the shield example, linear interpolation between samples at 3 and 4 seconds gives 47.5 points at 3.5 seconds, while evaluating the capped rule gives 50. Both sampled endpoints are correct.
+
+If the curve is stored as keys with linear interpolation, include the key at 3.5 seconds or evaluate the formula directly. If you use a smooth interpolation method, inspect the result for overshoot. Test exactly at the cap, just before it and just after it. See [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing|Interpolation Easing and Smoothing]].
 
 ## Author a capped distance-based ability
 
@@ -87,6 +93,6 @@ A graph of the function can help you spot an unintended jump between regions. Th
 Change the outer radius to 10 meters while keeping the inner radius at 2 meters and full damage at 40. What is the damage at 6 meters?
 
 > [!EXAMPLE]- Worked answer
-> The falloff spans 8 meters. A distance of 6 is halfway through that falloff, so damage is 20. The new slope is -5 damage per meter rather than -10.
+> The falloff spans 8 meters. A distance of 6 is halfway through that falloff, so damage is 20. The new slope is -5 damage per meter rather than -10 damage per meter.
 
 This change makes the attack deal more damage across much of its old range. If you wanted to expand the radius without changing the slope, you would need another control or a different rule. See [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]].

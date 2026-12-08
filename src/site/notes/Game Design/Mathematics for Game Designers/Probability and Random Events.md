@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/probability-and-random-events/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Reason about what can happen and how often.
+> **Status: Established.** Reason about what can happen and how often.
 
 A lockpick succeeds with probability 0.3 on each attempt. A player fails three times. That doesn't mean the next attempt is now guaranteed to work. If the attempts are independent and the chance remains fixed, each attempt still has probability 0.3.
 
@@ -17,13 +17,21 @@ Probability is a number from 0 to 1 describing an event under a stated model. In
 | At least one success in three attempts | 1 - 0.343 = 0.657 |
 | Exactly one success in three attempts | 3 × 0.3 × 0.7² = 0.441 |
 
-Independent events don't change each other's probability. Mutually exclusive events cannot occur together. A single loot draw may be sword or shield, but not both. The events are mutually exclusive, not independent if both have nonzero probability.
+For independent events, knowing that one occurred does not change the probability of the other, provided the conditioning event has nonzero probability. Mutually exclusive events cannot occur together. A single loot draw may be sword or shield, but not both. The events are mutually exclusive, not independent if both have nonzero probability.
 
-Conditional probability considers an event given another known event. A reward that can only drop from a boss has different chances depending on whether we're talking about a boss kill or any encounter.
+Conditional probability considers an event given another known event. If $P(B)>0$, then $P(A\mid B)=P(A\cap B)/P(B)$. If the conditioning event has probability zero in this discrete model, that fraction is undefined. A reward that can only drop from a boss has different chances depending on whether we're talking about a boss kill or any encounter.
 
 A pity system that increases success chance after failure changes the model. So does drawing without replacement from a deck. Calculate outcomes under those rules rather than applying the independent-trial formula automatically.
 
 Probability describes distributions, not what must happen to an individual player. Playtest how failures and streaks feel. See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|randomness and fairness]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value]].
+
+## Keep the denominator tied to eligibility
+
+In a fictional encounter test, 100 runs contain 40 boss victories. A rare material appears in 10 of those victories and nowhere else. The chance of the material per run is 10/100, or 10%. Given a victory, the chance is 10/40, or 25%.
+
+If the player wins 40% of the time and the reward is conditional on winning, the overall chance is $0.4(0.25)=0.1$. These are different measurements. Track the number of eligible victories as well as the number of runs. If there are no victories, the measured drop rate per victory is undefined, not zero.
+
+This distinction matters when comparing players at different difficulty settings. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|Metrics and Measurement Limits]].
 
 ## Compare independent drops with a shuffled bag
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/candy-crush-saga-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** It focuses on ordinary single-player level play, with a separate note on social and commercial systems. Further playtesting and source coverage are planned.
+> **Status: Established.** It focuses on ordinary single-player level play, with a separate note on social and commercial systems. The numerical examples are teaching models, not measurements of the live game.
 
 # Candy Crush Saga
 
@@ -31,9 +31,9 @@ If the goal instead required at least one blocker, both choices would satisfy it
 
 ## Where strategic interdependence can appear
 
-Events with competition or cooperation between players may introduce strategic interactions. Specify the event and its rules before using [[Game Design/Theory/Game Theory\|Game Theory]]. A leaderboard with fixed submitted scores is different from a timed competition in which people react to one another.
+King describes the [Episode Race](https://candycrush.zendesk.com/hc/en-us/articles/360001846038--Episode-Race) as a competition to finish an episode ahead of other participants, with rewards for performance. That adds a time-based objective to the level completion problem. It does not establish that opponents are reacting to one another in real time. Specify the event and its rules before using [[Game Design/Theory/Game Theory\|Game Theory]]. A leaderboard with fixed submitted scores is different from a timed competition in which people react to one another.
 
-A developer's decision to sell a booster and a player's decision whether to acquire it can also be modeled as interacting incentives, but that is a commercial system rather than ordinary puzzle solving. A design analysis should examine how costs, disclosures and available alternatives affect player autonomy. Do not assume a purchase is necessary or that a failure was intentionally engineered to cause spending.
+The commercial system changes the available choices. King explains in [How do lives work?](https://candycrush.zendesk.com/hc/en-us/articles/360000750878-How-do-lives-work) that after running out of moves a player can acquire extra moves or retry using a life. Players can also send lives to friends without spending their own lives. The booster guide identifies both free sources and purchases using Gold Bars. These are separate rules from the swap and refill problem. A design analysis should examine how costs, disclosures and available alternatives affect player autonomy. Do not assume a purchase is necessary or that a failure was intentionally engineered to cause spending.
 
 ## What to test in a prototype
 
@@ -96,6 +96,26 @@ Build a small fictional board and record the states before and after each swap. 
 
 A fixed seed helps reproduce a defect. It isn't a representative sample of every possible board. For a production fixture, see [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures and regression checks]].
 
+## A race changes what counts as a useful move
+
+Assume a fictional event in which two players race to clear the same number of levels. One player can start a difficult board now or spend time practicing a similar board first. Their choice depends on the time remaining, their own completion prospects and the rival's progress. If race progress isn't visible, the player is making a decision under incomplete information. If the rival cannot react to the player's choice, a model of independent completion times may be more useful than a simultaneous payoff matrix.
+
+Test puzzle difficulty separately from the event deadline. A player who understands the board may still feel pressured to take a less deliberate action when the timer is short. Record moves, retries and the time left at each decision, rather than using the final race position as a measure of puzzle skill.
+
+### Separate the extra-move offer from the puzzle
+
+In a paper prototype, let a completed attempt cost one life. After a failed attempt, offer two extra moves for a fictional currency cost of 5, allow a new attempt using a life, or let the player leave without an additional cost. Write the outcome of each option before asking someone to select it.
+
+| Option | What the player needs to know |
+|---|---|
+| Extra moves | Cost, number of moves and remaining objective |
+| Retry | What resets and how another life is used |
+| Leave | What progress is lost or retained |
+
+Use identical failed board states when comparing the presentation of these options. Check whether players understand the cost and can decline the offer without confusion. Don't mistake offer acceptance for evidence that the puzzle is enjoyable or fairly tuned. See [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design|Responsible Monetization Design]].
+
+This exercise tests a design hypothesis. It doesn't estimate King’s commercial outcomes or establish how its board generator works.
+
 ### References
 
-King, official Candy Crush Saga Help Center articles named above. The probabilities and payoff model are fictional teaching examples.
+King, official Candy Crush Saga Help Center articles linked throughout the chapter. These describe player-facing features, which can vary by event and account. The probabilities and payoff models are fictional teaching examples.

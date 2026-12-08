@@ -38,7 +38,7 @@ A [[Game Design/Theory/Nash Equilibrium\|Nash equilibrium]] describes mutual bes
 
 A communal tree farm can be harvested and replanted or harvested without replacement. Players sharing a nearby resource may face a tension between immediate output and future availability.
 
-**Hypothetical one-period payoffs:** A and B value their own immediate output. The higher number is better. Neither can see the other's decision before choosing.
+**Hypothetical one-period payoffs:** A and B value their own output across the modeled period. The higher number is better. The units include the value of keeping enough nearby trees for the next gathering trip, not just the number harvested today. Neither can see the other's decision before choosing.
 
 | A / B | Replant | Take only |
 |---|---:|---:|
@@ -57,7 +57,7 @@ Redstone machines, crop farms and iron farms can reduce the time required per un
 
 Mechanism design asks how rules can be chosen to produce a desired outcome when people pursue their own objectives. Incentive compatibility has a more precise meaning than simply making cooperative play appealing: the prescribed behavior must be consistent with the mechanism's strategic requirements.
 
-A server administrator might reward maintaining communal infrastructure, allow private land claims or create a permissions system. Rather than assuming a rule eliminates griefing, examine whether players can benefit by violating or working around it. See Eric S. Maskin (2007), *Mechanism Design: How to Implement Social Goals*, and the [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] for a separate approach to tracing design choices to player experience.
+A server administrator might reward maintaining communal infrastructure, allow private land claims or create a permissions system. Rather than assuming a rule eliminates griefing, examine whether players can benefit by violating or working around it. See Eric S. Maskin (2007), [*Mechanism Design: How to Implement Social Goals*](https://www.nobelprize.org/uploads/2018/06/maskin_lecture.pdf), and the [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] for a separate approach to tracing design choices to player experience.
 
 ### 2. Player Expectation and Rule Transparency
 
@@ -69,7 +69,7 @@ If an area is protected, communicate the boundary and permitted actions before a
 
 Common-pool resources are difficult to exclude people from and diminish when someone uses them. A nearby forest, public farm or limited mining area can approximate this problem. A resource that can be renewed or acquired elsewhere may have different constraints.
 
-Elinor Ostrom, *Governing the Commons* (1990), studied how real communities manage shared resources through arrangements beyond a simple choice between state control and private ownership. Her findings suggest questions for server design, not mandatory conditions for every virtual community.
+Elinor Ostrom, [*Governing the Commons*](https://www.cambridge.org/core/books/governing-the-commons/A8BB63BC4A1433A50A3FB92EDBBB97D5) (1990, publisher record), studied how real communities manage shared resources through arrangements beyond a simple choice between state control and private ownership. Her findings suggest questions for server design, not mandatory conditions for every virtual community.
 
 | Governance consideration | Possible server application |
 |---|---|
@@ -79,7 +79,8 @@ Elinor Ostrom, *Governing the Commons* (1990), studied how real communities mana
 | Monitoring | Can participants identify resource use without intrusive surveillance? |
 | Graduated consequences | Can incidents be handled proportionately? |
 | Conflict resolution | Is there a clear way to challenge an unfair decision? |
-| Recognition and nested organization | Can groups govern local projects under wider server rules? |
+| Recognition of the right to organize | Can players agree on local rules within server policy? |
+| Nested organization | Can local projects coordinate with wider server groups? |
 
 ### 2. Collective-Choice Arrangements and Local Governance
 
@@ -119,7 +120,7 @@ Tit-for-tat begins with cooperation and then mirrors the other player's previous
 
 ### 1. The Problem of Cheap Talk and Credible Deterrence
 
-A promise to defend a trade route costs little to make. Other players may evaluate whether the speaker has reason and ability to follow through. A signal is informative when it helps distinguish relevant types or intentions, not merely because it looks impressive. Michael Spence (2001), *Signaling in Retrospect and the Informational Structure of Markets*, provides a reference for the economic theory.
+A promise to defend a trade route costs little to make. Other players may evaluate whether the speaker has reason and ability to follow through. A signal is informative when it helps distinguish relevant types or intentions, not merely because it looks impressive. Michael Spence (2001), [*Signaling in Retrospect and the Informational Structure of Markets*](https://www.nobelprize.org/uploads/2018/06/spence-lecture.pdf), provides a reference for the economic theory.
 
 ### 2. Architectural Projections and Resource Displays as Deterrence
 
@@ -139,7 +140,7 @@ A server currency can be created or removed through configured systems. Inflatio
 
 ### 1. Sequential Game Dynamics and Early Server Openings
 
-In a Stackelberg-style model, a leader commits to an action first and a follower responds after observing it. Early investment in a farm may fit a sequential model if the commitment is observable and changes the follower's choices. Simply joining a server first is not enough. See Heinrich von Stackelberg (1934), *Market Structure and Equilibrium*, for the original economic model.
+In a Stackelberg-style model, a leader commits to an action first and a follower responds after observing it. Early investment in a farm may fit a sequential model if the commitment is observable and changes the follower's choices. Simply joining a server first is not enough. See Heinrich von Stackelberg (1934), [*Market Structure and Equilibrium*](https://link.springer.com/book/10.1007/978-3-642-12586-7) (publisher record for the English translation), for the original economic model.
 
 ### 2. Monopolizing Supply Chains and Market Capture
 
@@ -149,11 +150,11 @@ Suppose a leader builds public infrastructure before a second group decides whet
 
 ### 1. The Shift from Manual Labor to Automated Optima
 
-Automation can spread through imitation when players see its benefits. Efficiency alone does not prove that a strategy is evolutionarily stable. An ESS is a strategy that resists invasion by a small population using an alternative strategy under specified fitness and interaction assumptions.
+Automation can spread through imitation when players see its benefits. Efficiency alone does not prove that a strategy is evolutionarily stable. An ESS is a strategy that, under the specified fitness and interaction assumptions, performs better than any sufficiently rare alternative in the resulting mixed population.
 
 ### 2. Population-Level Convergence and Macro-Server Stabilization
 
-To make an evolutionary model, define what reproduction, imitation or strategy adoption means for this player population. Compare the performance of a common strategy against a small group using an alternative. Without those assumptions and payoffs, widespread automation is observed adoption, not proof of an ESS. See John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*.
+To make an evolutionary model, define what reproduction, imitation or strategy adoption means for this player population. Compare the performance of a common strategy against a small group using an alternative. Without those assumptions and payoffs, widespread automation is observed adoption, not proof of an ESS. See John Maynard Smith and George R. Price (1973), [*The Logic of Animal Conflict*](https://www.nature.com/articles/246015a0).
 
 ## Spatial Information Asymmetry and Chunk-Level Fog of War
 
@@ -179,7 +180,7 @@ Persistent identities can make previous behavior relevant to subsequent exchange
 
 ### 1. The High-Stakes Penalty of Death in Sandbox Environments
 
-Kahneman and Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*, model choices relative to reference points. A player who expects to keep equipment may view losing it differently from simply not acquiring it. The theory doesn't specify a universal ratio for how a Minecraft player feels.
+Kahneman and Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*, model choices relative to reference points. A player who expects to keep equipment may view losing it differently from simply not acquiring it. The theory doesn't specify a universal ratio for how a Minecraft player feels. See [Kahneman’s prize lecture](https://www.nobelprize.org/uploads/2018/06/kahnemann-lecture.pdf), particularly the discussion of reference-dependent preferences.
 
 In ordinary Survival, dropped inventory may be recoverable, with exceptions and settings. Hardcore has different consequences for death. The value at stake is shaped by preparation, recoverability and the player's personal goals.
 
@@ -291,6 +292,19 @@ If the first supplier can dismantle the workshop at no cost before the choice is
 
 Test the same allocation with visible and hidden commitment. Record what the second player knew, whether the first player's decision was reversible, and whether new information changed the response. See [[Game Design/Theory/Game Theory|Game Theory]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|Shared Objectives and Resources]].
 
+## Check the communal stock before changing the rules
+
+For a fictional shared farm, start each day with 20 mature trees. Two players harvest 6 trees each. At the next measurement, 8 trees have matured. The stock is now 16. If harvest and regrowth stay fixed, the second day ends with 12. Those figures are a stock ledger, not a prediction of Minecraft tree growth.
+
+| Day | Opening | Taken | Matured | Closing |
+|---|---:|---:|---:|---:|
+| 1 | 20 | 12 | 8 | 16 |
+| 2 | 16 | 12 | 8 | 12 |
+
+When fewer than 12 trees remain, the harvest rule must change or the attempt fails. Compare a shared harvest limit, individual plots and a communal replanting agreement. Measure opening stock, actual harvest, regrowth and whether new players can obtain resources. The governance question is who can make or enforce the rule. The simulation question is whether the resource recovers.
+
+See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|Scarcity and Resource Management]] for resource conservation and recovery.
+
 ### References
 
-Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), *The Logic of Animal Conflict*. Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
+Mojang Studios, [*All Game Modes in Minecraft*](https://help.minecraft.net/hc/en-us/articles/360058743992-Minecraft-Differences-Between-Creative-Survival) and [*Spawning and Dying in Minecraft*](https://www.minecraft.net/en-us/article/spawning-and-dying). Elinor Ostrom (1990), *Governing the Commons*, and (2009), *Beyond Markets and States: Polycentric Governance of Complex Economic Systems*. John Nash (1950), [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Robert Axelrod and William D. Hamilton (1981), [*The Evolution of Cooperation*](https://doi.org/10.1126/science.7466396). John Maynard Smith and George R. Price (1973), [*The Logic of Animal Conflict*](https://www.nature.com/articles/246015a0). Daniel Kahneman and Amos Tversky (1979), *Prospect Theory: An Analysis of Decision under Risk*. The server scenarios and numerical payoffs are original illustrative models.
