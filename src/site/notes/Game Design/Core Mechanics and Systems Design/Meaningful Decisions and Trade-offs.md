@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/meaningful-decisions-and-trade-offs/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working chapter with original examples and exercises.
+> **Status: Established.** Chapter on comparing choices, costs and consequences.
 
 A player choosing between two buttons isn't necessarily making an interesting decision. If one button always produces a better result at the same cost, the other is just a trap for someone who hasn't figured out the game yet. [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative agency]] examines trade-offs where the consequences are expressed through characters and story rather than numerical rewards alone. [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and resource management]] examines why a limit can support a choice or make an action so costly that players avoid it. [[Game Design/Combat Design/Defense and Counterplay\|Defense and counterplay]] examines trade-offs between avoiding a threat, absorbing it and committing to an attack. [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Puzzle reasoning]] examines choices that produce useful information even when they do not immediately advance the objective.
 
@@ -22,7 +22,7 @@ The value of each option depends on the current [[Game Design/Core Mechanics and
 
 ## Costs, benefits and opportunity cost
 
-A cost doesn't have to be a resource deducted from an inventory. It can be commitment, positioning, attention or access to another option. Opportunity cost is what you give up by choosing one action instead of the best available alternative.
+A cost doesn't have to be a resource deducted from an inventory. It can be commitment, positioning, attention or access to another option. Opportunity cost is the value of the best alternative you give up. It depends on which alternatives are actually available and how you value them.
 
 A player who chooses to reload now gives up the chance to shoot during that time. A player who spends their construction budget on a bridge gives up some of the defenses they could have built. These costs can matter even when a game has no currency.
 
@@ -42,7 +42,7 @@ The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity M
 
 ## Dominance, preference and deliberate constraints
 
-An option dominates another under a given objective if it is at least as good in every relevant situation and better in some. In a strict sense, it dominates strictly if it's better in every relevant situation. Define the objective and the situations before applying those labels. If two weapons have identical costs and handling but one does more damage against everything, damage-focused players have little reason to choose the weaker one.
+An option weakly dominates another under a given objective if it is at least as good in every relevant situation and better in at least one. Strict dominance requires it to be better in every relevant situation. Define the objective and the situations before applying those labels. If two weapons have identical costs and handling but one does more damage against everything, damage-focused players have little reason to choose the weaker one.
 
 Don't assume that every player shares that objective. Someone might choose a weapon for its sound, appearance or the challenge it creates. A story decision can be meaningful without optimization. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player fantasy and motivation]] helps explain why different players value different outcomes.
 
@@ -115,8 +115,21 @@ Separate three choices: select a route without scouting, scout then choose a rou
 
 See [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory#Scouting doesn't have to be perfect|the scouting example]] to compare imperfect information with perfect information under an explicit payoff model.
 
+## Check which choices are available before comparing their value
+
+Use the original [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Setup and rules|Signal Station rules]]. You have one action to collect each cache, one optional recharge and a required exit. Compare A, C, Exit with B, C, Exit.
+
+| Route | Energy left | Time left | Salvage |
+|---|---:|---:|---:|
+| A, C, Exit | 1 | 0 | 6 |
+| B, C, Exit | 0 | 1 | 7 |
+
+Both win. The baseline has no bonus for spare reserves or extra salvage. If you introduce a score for finishing with the most salvage, the second route scores higher. If you introduce a requirement to leave with at least one energy, it no longer qualifies. B, C, Recharge, Exit does qualify, finishing with two energy, zero time and seven salvage.
+
+The scoring rule and the eligibility rule are different changes. Test which routes remain available before asking players whether an option feels worth taking. This is a paper comparison, not evidence of player preferences.
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
-- Greg Costikyan, *Uncertainty in Games* (2013).
+- Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013).

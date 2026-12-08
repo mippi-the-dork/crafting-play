@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/balancing-and-tuning-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes about parameter changes and the tests needed to support them.
+> **Status: Established.** Chapter about parameter changes and the tests needed to support them.
 
 Tuning is the work of changing a system's parameters to produce the behavior you're looking for. Balance is the relationship between those systems, options and outcomes relative to the game's goals. Increasing a weapon's damage is tuning. Establishing whether that weapon has a useful role without crowding out the other weapons is a balance question. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] helps you determine which parameter changes actually contributed to an observed effect. [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|Economy balance]] goes deeper into long-term stocks, purchasing power and differences between player groups. [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat balancing]] compares action performance during short openings as well as over longer engagements.
 
@@ -87,11 +87,27 @@ xychart-beta
 
 Test different target integrity values and protection rules before concluding that one breakpoint is the right tuning target. A weapon may feel stronger because it removes an entire threat exposure, not because each number appears much larger. See [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat Balancing and Tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]].
 
+## Compare the effects of two tuning proposals
+
+Use the [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Setup and rules|Signal Station baseline]]. Compare the three cases below independently rather than applying both changes at once.
+
+| Rule set | Ordered winning sequences |
+|---|---:|
+| Original | 10 |
+| B costs 4 energy instead of 3 | 6 |
+| B grants 1 salvage instead of 3 | 2 |
+
+Increasing B's cost makes recharge necessary for every winning sequence that includes B. Recharging before collecting any cache wastes the recovery because energy is already at maximum. The four remaining winning orders that use B have recharge after at least one cache and before Exit.
+
+Reducing its reward to one means B with C no longer reaches six salvage. A with C is still viable, and collecting all three cannot leave enough time for Exit. Those two orders of A and C are the only winning sequences.
+
+These counts describe the legal paper model, not how often a player chooses each route. The cost change retains a choice between cache pairs. The reward change removes it. Which serves your design goal? Use the [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Run a tuning experiment|tuning experiment]] to test the routes before asking players about their decisions.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
-- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+- Joris Dormans, [*Simulating Mechanics to Study Emergence in Games*](https://research.hva.nl/en/publications/simulating-mechanics-to-study-emergence-in-games/) (2011).
 
 For a movement-specific comparison, use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]].
 

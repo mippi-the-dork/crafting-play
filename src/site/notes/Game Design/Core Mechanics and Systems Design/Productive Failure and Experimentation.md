@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/productive-failure-and-experimentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing mistakes that give players an opportunity to learn, recover and try something different.
+> **Status: Established.** Chapter on designing mistakes that give players an opportunity to learn, recover and try something different.
 
 A player activates the wrong machine and gets a failure sound. They try another button, get the same sound and eventually find the combination that opens the door. They succeed, but they may have learned nothing about why it opened.
 
@@ -32,7 +32,7 @@ Compare three versions of the response.
 | --- | --- | --- |
 | A | A generic failure tone. | Retry immediately. |
 | B | The two active units remain visible and the attempted additional three units exceed the four-unit capacity indicator. | Retry immediately. |
-| C | The same information as B. | Reset to all machines off and restore the starting load before retrying. |
+| C | The same information as B. | Reset to all machines off, with zero load, before retrying. |
 
 A and B isolate the information available after the failure. B and C change the recovery cost. Keep the rules, controls and starting state fixed for each comparison. Ask whether the player changes their prediction, not just whether they complete the task faster.
 
@@ -52,8 +52,21 @@ Rilla Khaled's chapter *Questions Over Answers: Reflective Game Design* (2018) p
 
 A machine puzzle has an answer under its rules. A rescue dilemma might invite players to reconsider what they value, even after they understand the rules perfectly. Don't turn every reflective choice into a lesson with a score that tells the player what they should believe. See [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] for an example of the second kind of problem.
 
+## Keep a failed experiment useful
+
+In Relay Workshop, start with the one-unit and three-unit machines on. The player requests the two-unit machine, which must be rejected. Under the original contract, the load remains four. In version C, explicitly reset after the rejection has been communicated. Don't let the reset disguise the reason the attempted action failed.
+
+Now ask the player to predict what happens if the three-unit machine is switched off and the two-unit machine is switched on.
+
+- In version B, the one-unit machine remains on, so the final load is three.
+- In version C, the machines start off after reset. Restore the one-unit and three-unit machines before repeating that prediction test, so the starting state and expected result match B.
+
+Record the reset and any additional actions as recovery cost, not as wrong answers. Check the player's prediction from the same state before comparing whether they understood the rejection. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models#Test the exact boundary and rejection|the original boundary example]].
+
+A useful test compares the lesson learned, the cost of recovering and whether the next situation can be handled without help.
+
 ## Further reading
 
-- Gauthier, Andrea and Jodie Jenkinson. *Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*. Computers & Education, 127, 2018, pp. 66-89.
-- Khaled, Rilla. *Questions Over Answers: Reflective Game Design*. In Playful Disruption of Digital Media, Springer, 2018, section 6.
+- Gauthier, Andrea and Jodie Jenkinson. [*Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*](https://discovery.ucl.ac.uk/id/eprint/10076986/). Computers & Education, 127, 2018, pp. 66-89.
+- Khaled, Rilla. [*Questions Over Answers: Reflective Game Design*](https://link.springer.com/book/10.1007/978-981-10-1891-6). In Playful Disruption of Digital Media, Springer, 2018, pp. 3-27.
 - [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] covers recovery state and system boundaries.

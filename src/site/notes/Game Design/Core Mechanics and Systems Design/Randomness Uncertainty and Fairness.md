@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/randomness-uncertainty-and-fairness/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on uncertainty, probability and player perception.
+> **Status: Established.** Chapter on uncertainty, probability and player perception.
 
 Randomness is one way to create uncertainty. It isn't the only one. A player can be uncertain about an opponent's intentions, an unexplored room, their own execution or the consequences of a story decision even if the game itself uses no random numbers. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] helps interpret observed outcomes without confusing small samples with the underlying distribution. In a deterministic puzzle, the player may still be uncertain about how a rule works or which actions to take. See [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|reasoning and experimentation]]. [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeded generation]] examines how the resulting content can be reproduced and how filtering changes selection probabilities.
 
@@ -50,7 +50,7 @@ Games aren't required to use independent draws. Designers can use a shuffled bag
 |---|---|---|
 | Independent draws | Each draw uses the same probabilities | Streaks remain possible |
 | Shuffled bag | Draw from a known set without replacement until reshuffled | Recent outcomes change what's left |
-| Weighted draws | Outcomes have different selection probabilities | Small weights may be hard to notice in play |
+| Weighted draws | Outcomes have different selection probabilities | Weighting alone does not prevent streaks |
 | Failure protection | A defined rule increases success odds or guarantees an outcome after failures | Reduces some streaks but changes the probability model |
 
 Make sure the description of the odds matches the actual system. If a rule changes the odds over time, a fixed probability label can mislead the player. [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward design]] gives a worked example of the gap between expected attempts and actual reward availability.
@@ -73,7 +73,24 @@ Test forced outcomes to cover rare cases. Then simulate many trials to check whe
 
 Shuffle six cards, four marked success and two marked failure. Draw one after each decision without replacement, then reshuffle after the sixth draw. Compare that to rolling a six-sided die where four faces represent success and two represent failure. The first draw has the same success probability in both cases. Later draws behave differently. Try making five decisions with each rule and record how knowing previous outcomes changes your plan.
 
+## Compare the same initial odds with different histories
+
+Start with the six-card exercise above. The independent die and the shuffled bag initially give the same probability of success, four out of six.
+
+| Previous draws | Next success: die | Next success: bag |
+|---|---:|---:|
+| None | 2/3 | 2/3 |
+| One failure | 2/3 | 4/5 |
+| Two failures | 2/3 | 1 |
+| Two successes | 2/3 | 1/2 |
+
+These values assume the bag was not reshuffled between the draws. After two failures, all remaining cards are successes. With the die, the probability of three failures in the first three specified rolls is 1/27. With the bag it is zero. Both systems yield four successes on average per six draws, but the bag guarantees exactly four every full bag.
+
+The bag reset is part of the rule. If the player can restart an encounter, specify whether it restores the partially used bag or starts a fresh one. That changes both the probability model and what a player can learn from previous outcomes.
+
+Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability and random events]] to check the difference between conditional odds and long-run averages. Test the information you provide about the bag separately from the distribution itself.
+
 ## Further reading
 
-- Greg Costikyan, *Uncertainty in Games* (2013).
+- Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013).
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

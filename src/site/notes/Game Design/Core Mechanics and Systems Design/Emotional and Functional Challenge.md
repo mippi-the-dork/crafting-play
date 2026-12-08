@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/emotional-and-functional-challenge/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working chapter on separating the work of performing an action from the work of interpreting a difficult situation.
+> **Status: Established.** Chapter on separating the work of performing an action from the work of interpreting a difficult situation.
 
 A puzzle asks the player to find a way to open a gate. A story asks whether the player should open that gate at all. You can make either problem harder without changing the other.
 
@@ -31,14 +31,14 @@ This is a fictional exercise. A rescue worker controls a ferry with room for two
 
 The radio says that a second ferry may arrive, but there's no confirmed time. There is also a marked shelter on the dock, with a clear route from the waiting area.
 
-The player can choose a pair, offer to move the remaining person to the shelter or wait for another report. Make the consequences of waiting clear to the player. Don't imply that a choice is reversible if the ferry immediately leaves.
+The mechanic can board with either the partner or the operator, with assistance from the rescue worker. The partner won't board unless the mechanic is also boarding. The player can offer to escort anyone remaining to the shelter, which has room for all three, or wait for another report. For the A/B comparison, start both at the final boarding decision and hold the wait option fixed before the trial. Make the consequences of waiting clear to the player. Don't imply that a choice is reversible if the ferry immediately leaves.
 
 Build three versions of the same encounter.
 
 | Version | Functional demand | Emotional demand |
 | --- | --- | --- |
 | A | Select two people with a simple interaction. | Interpret the needs and uncertain rescue situation. |
-| B | Escort people to the ferry while managing a closing boarding window. | Same situation as A. |
+| B | Escort people to the ferry while managing a closing boarding window. | Same character circumstances as A, with the possibility of an execution failure. |
 | C | Use the simple interaction from A. | Receive confirmed information about the next ferry and its capacity before choosing. |
 
 A and B let you investigate whether the extra task changes how the player approaches the decision. A and C examine the role of uncertainty. Keep the character information and interface consistent where possible.
@@ -59,7 +59,17 @@ The responses differ. Fix the input or signifiers in the first case. Repair the 
 
 See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs\|meaningful decisions and trade-offs]] for designing choices, [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Objectives in Game Design\|emotional objectives]] for establishing the intended experience and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|emotional design evaluation]] for planning evidence. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] helps distinguish access barriers from the intended task.
 
+## Separate the intended choice from the result delivered
+
+In Last Ferry, the available pairs are the mechanic and partner, or the mechanic and operator. The operator and partner alone are not a valid pair because the partner refuses to board without the mechanic. Tell the player about that refusal before they commit. Both valid pairs leave one person on the dock.
+
+Record the player's intended pair before testing version B. If they chose the mechanic and partner but missed the boarding window, record the execution failure separately from the choice. A shorter interaction with an accessible input method may preserve the intended judgment without producing the same execution demand.
+
+For version C, choose a specific information change for the test, such as confirmation that the next ferry has two spare seats and a known arrival time. Keep the shelter, boarding rules and character needs the same. Don't promise the remaining person's safety unless the scenario actually guarantees it.
+
+Ask which responsibility the player prioritized and what they believed would happen to those remaining. A designer can't infer an emotional response just from who boarded. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|player interviews]] for ways to ask without suggesting a preferred answer.
+
 ## Further reading
 
-- Cole, Tom, Paul Cairns and Marco Gillies. *Emotional and Functional Challenge in Core and Avant-garde Games*. CHI PLAY, 2015, Discussion and Future Work.
-- Mekler, Elisa, Stefan Rank, Sharon Steinemann and Ioanna Iacovides. *Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*. CHI PLAY workshop paper, 2016.
+- Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/). CHI PLAY, 2015, Discussion and Future Work.
+- Mekler, Elisa, Stefan Rank, Sharon Steinemann, Max Birk and Ioanna Iacovides. [*Designing for Emotional Complexity in Games: The Interplay of Positive and Negative Affect*](https://eprints.whiterose.ac.uk/id/eprint/130555/). CHI PLAY workshop paper, 2016.

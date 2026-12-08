@@ -113,7 +113,7 @@ Competitive gameplay commonly asks players to pursue their own success. A non-co
 |---|---|---|
 | [Chess](https://handbook.fide.com/chapter/E012023) | Two opposing players choose moves with a win/draw/loss payoff. | It is zero-sum under the usual normalized outcome payoffs, not necessarily under every measure of enjoyment or skill. |
 | Fortnite | Battle royale positioning, looting and combat against other parties. | Squad modes contain cooperation within teams. Win rewards and individual progression need not have the same payoff structure. |
-| Monopoly | Players compete for property and trade. | Negotiation can be modeled through individual choices, and the bank changes the quantity of money held by players. |
+| [Monopoly](https://instructions.hasbro.com/en-in/instruction/monopoly-game) | Players compete for property and trade. | The official rules give players money from the bank when passing GO and return money to the bank through taxes. Player-held cash is not conserved. |
 | StarCraft | Resource allocation, scouting and unit choices against an opponent. | Asymmetric factions can still be balanced. |
 | The Elder Scrolls V: Skyrim | A single player explores, fights and chooses quests. | Playing alone is not the formal definition of a non-cooperative game. An AI opponent can be modeled as a strategic player only if it has meaningful modeled choices and objectives. |
 | Street Fighter | Two players choose attacks, defenses and responses to openings. | The win/loss payoff does not describe the value of every interaction. |

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/resource-flows-and-feedback-loops/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on resource behavior, with simplified numerical examples.
+> **Status: Established.** Chapter on resource behavior, with simplified numerical examples.
 
 Resources give actions a context. A sprint that costs nothing behaves differently from a sprint that consumes stamina. A weapon that uses plentiful ammunition behaves differently from a weapon that draws from a scarce shared pool. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] explores how resource constraints affect recoveries and the number of decisions a player can make before defeat. When more than one person can spend the same pool, [[Game Design/Multiplayer Design/Shared Objectives and Resources\|shared resources]] adds rules for ownership and ordering.
 
@@ -98,12 +98,30 @@ xychart-beta
     line [4, 9, 6, 3, 8, 5]
 ```
 
-The sum of grants is 10, the sum of costs is 9 and the net change is 1. ==A resource balance is a stock, not a rate.== If the third repair occurred before the second delivery, it would still be legal at a balance of 3, leaving zero. A fourth repair would be rejected until the next grant. Check sequence eligibility as well as aggregate totals. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Economy Design Practice Exercise]] for spreadsheet-based experiments. Ernest Adams and Joris Dormans' GDC presentation *Introducing Machinations: A New Way to Design Game Mechanics* covers visual models and simulation of game mechanics.
+The sum of grants is 10, the sum of costs is 9 and the net change is 1. ==A resource balance is a stock, not a rate.== If the third repair occurred before the second delivery, it would still be legal at a balance of 3, leaving zero. A fourth repair would be rejected until the next grant. Check sequence eligibility as well as aggregate totals. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Economy Design Practice Exercise]] for spreadsheet-based experiments. Ernest Adams and Joris Dormans' GDC presentation [*Introducing Machinations: A New Way to Design Game Mechanics*](https://www.gdcvault.com/play/1031520/Introducing-Machinations-A-New-Way) covers visual models and simulation of game mechanics.
+
+## Account for the resource that never enters the stock
+
+Return to the station that starts with four cells. Give it a capacity of eight and keep the five-cell delivery and three-cell repair. Assume a delivery grants only what fits, with any excess lost. A repair must have all three cells available when requested.
+
+| Event | Actual change | Balance |
+|---|---:|---:|
+| Start | 0 | 4 |
+| Deliver | +4 | 8 |
+| Repair | -3 | 5 |
+| Repair | -3 | 2 |
+| Attempt repair | 0 | 2 |
+| Deliver | +5 | 7 |
+| Repair | -3 | 4 |
+
+The two deliveries offer ten cells but add nine. One is lost at the capacity boundary. The rejected repair consumes nothing and has no repair effect. The three accepted repairs consume nine. The final balance is four, not five.
+
+If the delivery and repair are requested together at seven cells, the order matters. Delivery then repair ends at five. Repair then delivery ends at eight. Decide which update policy the design needs instead of relying on a clamp to resolve the sequence. Use [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State#Resolve conflicting requests against the same state|conflicting requests]] to capture the ordering and communicate it to engineering.
 
 ## Further reading
 
-- Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
-- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+- Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).
+- Joris Dormans, [*Simulating Mechanics to Study Emergence in Games*](https://research.hva.nl/en/publications/simulating-mechanics-to-study-emergence-in-games/) (2011).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates and time]], [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] make flows explicit and help check the units.

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systemic-design-and-emergence/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working chapter about shared rules and the behavior that develops between them.
+> **Status: Established.** Chapter about shared rules and the behavior that develops between them.
 
 Systemic design is about building rules that can work together across different situations. Rather than scripting every possible solution to a problem, you define interactions that the player can recognize, combine and test. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] applies those shared rules to specific spatial situations. [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic storytelling]] looks at how these interactions can produce stories that no one authored as a fixed sequence. [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems\|Crafting and conversion]] explores how simple recipes can produce wider patterns when they share ingredients and production capacity. [[Game Design/Combat Design/Enemy Group Composition\|Enemy group composition]] examines interactions that do not appear when enemies are tested individually. Use [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|systemic puzzles]] to explore how shared rules can create unexpected but valid solutions. [[Game Design/Procedural Content Design/Procedural Content Design Fundamentals\|Procedural content generation]] is a related but distinct approach, in which rules produce the content players interact with.
 
@@ -75,10 +75,26 @@ Create three paper objects that share one rule. Make a fourth object that intera
 
 If one system recognizes a repaired pump and another recognizes an open shelter, their responses can coexist without specifying a separate quest for the combination. Write each effect against its authoritative fact. Check whether their interactions create unintended costs or override each other. See [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] for a five-profile paper model where the effects are independent. Real simulations may need tests for effects that interact rather than simply coexist.
 
+## Change the shared rule rather than scripting an exception
+
+Use the [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models#Worked example: Relay Workshop|Relay Workshop]] capacity of four. Treat the one-unit machine as an alarm, the two-unit machine as a pump and the three-unit machine as a motor. Start with the pump active and turn on the motor.
+
+Compare two explicit allocation contracts:
+
+| Requested change | Reject excess load | Motor has priority |
+|---|---|---|
+| Motor requested with pump on | Pump stays on, motor off | Pump turns off, motor on |
+| Alarm requested afterward | Pump and alarm on | Motor and alarm on |
+| Motor switched off | Already off, pump and alarm stay on | Alarm stays on, pump stays off |
+
+In the priority variant, a motor request sheds the pump only if needed to fit the load. A shed machine stays off until explicitly requested again. Other requests exceeding capacity are rejected. The alarm is never shed. An explicit off request for an already inactive machine changes nothing. These are new rules for the variant, not the original workshop rules.
+
+With the same inputs, the shared rule changes which parts of the environment remain useful. You don't need a separate mission script for each combination. But if a mission requires the pump to stay active, the priority variant needs a test for that dependency. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|gameplay state ownership]] to keep the mission and the power system in agreement.
+
 ## Further reading
 
-- Jesper Juul, *The Open and the Closed: Games of Emergence and Games of Progression* (2002), Computer Games and Digital Cultures conference proceedings.
-- Joris Dormans, *Simulating Mechanics to Study Emergence in Games* (2011).
+- Jesper Juul, [*The Open and the Closed: Games of Emergence and Games of Progression*](https://jesperjuul.net/text/openandtheclosed.html) (2002), Computer Games and Digital Cultures conference proceedings.
+- Joris Dormans, [*Simulating Mechanics to Study Emergence in Games*](https://research.hva.nl/en/publications/simulating-mechanics-to-study-emergence-in-games/) (2011).
 - Joris Dormans, [*Integrating Emergence and Progression*](https://dl.digra.org/index.php/dl/article/view/593) (2011), DiGRA conference proceedings.
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 

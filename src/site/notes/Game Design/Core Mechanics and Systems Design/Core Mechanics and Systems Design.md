@@ -27,7 +27,7 @@ None of these replaces playing the game.
 
 ## Study path
 
-These chapters can be read in order or used as a reference when something breaks.
+These chapters can be read in order or used as a reference when something breaks. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Setup and rules|Signal Station rules]] support the worked comparisons of tuning, cost and available choices. Use the [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models#Worked example: Relay Workshop|Relay Workshop]] for experiments with shared rules and recovery.
 
 | Topic | What you'll learn to do |
 |---|---|
