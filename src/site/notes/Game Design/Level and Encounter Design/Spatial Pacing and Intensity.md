@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-pacing-and-intensity/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working chapter about how the intensity and rhythm of play change across spaces and time.
+> **Status: Established.** Chapter on how demands and activities change across spaces and time.
 
 Imagine a level where every room contains a fight. The first might be exciting. The sixth might be exhausting, or simply become routine. If the game never gives the player room to recover, the most demanding encounter has little contrast with everything around it. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how to preserve the spacing and sequence of activities when the layout changes. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] considers which information and decisions compete during these moments.
 
@@ -54,14 +54,29 @@ A doorway can conceal a threat until the player crosses it. A window can preview
 
 Avoid prescribing a rest beat at a universal time interval. Test how long the actual activities take, how many interruptions occur and whether the intended change in demand is noticeable.
 
+## Measure recovery opportunity rather than empty rooms
+
+Consider two hypothetical versions of the same route. Both require 30 seconds of active hazard crossing and 20 seconds of safe travel. The hazards don't follow the player into a safe section. The first route groups three ten-second crossings together. The second alternates the crossings with two ten-second safe sections.
+
+| Route | Activity sequence |
+|---|---|
+| A | Hazard 10, hazard 10, hazard 10, safe 20 |
+| B | Hazard 10, safe 10, hazard 10, safe 10, hazard 10 |
+
+Both take 50 seconds in the planned traversal. A requires 30 continuous seconds under the hazard, while B requires at most ten. The 20 seconds of safety in A come after all three hazards. In B, the same total provides two opportunities to recover before the final hazard.
+
+If a recovery action requires 12 uninterrupted seconds, B's individual safe sections aren't long enough. More frequent breaks aren't automatically more useful breaks. Check which actions can actually be completed during them.
+
+These numbers describe an authored schedule with fixed durations, not measured player intensity. Use [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty|procedural pacing]] to investigate the same constraint when the sequence can vary.
+
 ## Exercise: plot the real sequence
 
 Record a playthrough of a small level. Mark activity changes, pauses, damage, retries and navigation errors against time. Compare those events with the planned beat table. Where did the player spend longer than expected? Was that time spent making interesting decisions or recovering from a problem? Choose one change that affects the transition between two beats.
 
 ## Further reading
 
-- Michael Booth, *The AI Systems of Left 4 Dead* (AIIDE 2009).
+- Michael Booth, [*The AI Systems of Left 4 Dead*](https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (AIIDE 2009).
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), pacing and flow chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [pacing chapter](https://book.leveldesignbook.com/process/preproduction/pacing).
 
 At a larger scale, [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]] builds rhythms between travel, discovery, encounters and recovery.

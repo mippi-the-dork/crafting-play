@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-practice-exercise/","dg-note-properties":{},"title":"Puzzle Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original paper exercise. The complete finite-state model and worked solutions have been checked. The exercise has not yet been tested with human participants.
+> **Status: Established.** Original paper exercise. Its finite-state model and worked solutions have been checked. It has not yet been tested with human participants.
 
 ## Switchyard Nine
 
@@ -86,6 +86,17 @@ Disable the switch at E. Keep the starting mode, seal locations and gate conditi
 
 Now restore the switch and introduce a limit of eight legal actions. A player who uses all eight without completing the puzzle loses the attempt and can restart. The original nine-action minimum makes that version impossible. Test a nine-action limit instead. It requires a shortest route, and 4 of the 11,832 legal action histories of length nine complete the puzzle. This is not an estimated probability of success.
 
+### Check the remaining action budget at a decision
+
+Follow A, D, G, H, E in the nine-action variant. Four actions have been spent, the southern seal is collected, and the player is at the switch in Circle mode. Five actions remain.
+
+Toggling here, then moving F, C, F, I wins at the limit. Moving from E back to D instead spends one action without collecting the other seal or changing mode. There is no route to completion within the four remaining actions from D.
+
+> [!NOTE] A valid move can end the attempt's prospects
+> The move to D is allowed. It doesn't become an invalid move just because the remaining budget makes the puzzle impossible. Keep the legal action, the loss condition and the reset behavior separate.
+
+This check assumes the nine-action variant, not the unlimited baseline. Use [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|solution spaces]] to include the remaining budget when evaluating a state.
+
 ## Run a small player test
 
 Start with the baseline and let players inspect the whole grid. Record where they move, when they change modes and whether they understand what the switch changes. If they visit C's closed gates first, see whether the blocked movement communicates why it failed. Watch whether they try to return to G after changing modes.
@@ -106,7 +117,7 @@ Choose one legal movement rule from the existing exercise and propose a change. 
 | Redundancy | Does the new rule create new choices or just extra steps? |
 | Explanation | Can a player infer why the new action works? |
 
-A solvable puzzle is not necessarily interesting. A longer solution is not necessarily harder in a useful way. Playtest the reasoning, not just completion. Patrick Traynor's GDC session *System-Centric Puzzle Design in 'Patrick's Parabox'* discusses mechanic iteration and puzzle playtesting. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].
+A solvable puzzle is not necessarily interesting. A longer solution is not necessarily harder in a useful way. Playtest the reasoning, not just completion. Patrick Traynor's GDC session [*System-Centric Puzzle Design in 'Patrick's Parabox'*](https://www.gdcvault.com/play/1034415/System-Centric-Puzzle-Design-in) discusses mechanic iteration and puzzle playtesting. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype Validation]].
 
 ## Generate a small family of valid layouts
 
@@ -116,15 +127,17 @@ Before testing, define the generator contract. A valid layout must have a reacha
 
 Use the same breadth-first state search as the baseline. To find states with no route to success, reverse the legal transitions and search backward from every completed state. Compare that result with the states reachable from the start.
 
-| Switch position | Reachable states | Dead ends | Minimum actions | Shortest sequences |
-|---|---:|---:|---:|---:|
-| B | 60 | 0 | 9 | 3 |
-| D | 60 | 0 | 9 | 3 |
-| E (baseline) | 60 | 0 | 9 | 4 |
-| F | 60 | 0 | 9 | 3 |
-| H | 60 | 0 | 9 | 3 |
+All five candidates meet the contract. Each has 60 reachable states, including two terminal goal states, no dead ends and a minimum solution length of nine actions. Only the number of shortest sequences varies.
 
-All five candidates meet the contract. The comparison includes both terminal goal states when counting reachable states. It doesn't count invalid movement requests as actions.
+| Switch position | Shortest sequences |
+|---|---:|
+| B | 3 |
+| D | 3 |
+| E (baseline) | 4 |
+| F | 3 |
+| H | 3 |
+
+The comparison doesn't count invalid movement requests as actions.
 
 The five layouts share the same shortest solution length, but the set of shortest sequences changes. A player might find the switch easier to notice or more convenient to reach in one version. Those differences are not captured by the shortest-path calculation.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/playtesting-and-iterating-on-levels/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working introduction to testing and improving levels. A deeper section on playtest methodology is planned.
+> **Status: Established.** A practical introduction to evaluating and improving playable levels.
 
 The level designer knows the way through the level. They know which ledges are climbable, where enemies appear and which doors don't open. That knowledge makes them a poor substitute for a player encountering the level for the first time. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting section]] expands the methods for observation, participant choice, experimental comparisons and evidence interpretation. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] explores how to distinguish a failure to read a threat from execution or collision problems. The same issue arises when the designer already knows a puzzle solution. See [[Game Design/Puzzle Design/Puzzle Playtesting\|puzzle playtesting]].
 
@@ -49,6 +49,24 @@ Record the location, game state, observable behavior, interpretation and next te
 
 Include accessibility in the test plan. Check important choices with supported options, different inputs and reduced visual or sound cues. Test failure recovery and unusual approach directions. Automated tests can help detect broken path or state dependencies, but they won't determine whether an encounter feels good.
 
+## Test an approach, a return trip and a recovery
+
+A first-time player reaches the junction in Relay Annex. They take the hall, return to the junction and then decide to take the yard. Their second arrival isn't equivalent to their first. They have more knowledge and fewer resources.
+
+Use three separately reset fixtures. In each case record the incoming route, remaining resources and whether the player already knows the destination.
+
+| Fixture | What to check |
+|---|---|
+| Entry to junction | First discovery of both routes and costs |
+| Hall to junction | Reorientation and current resource information |
+| Rejected travel | Correct explanation of the cost and what remains possible |
+
+The second fixture can be reproduced in the paper model by moving E to J, J to H and H back to J. Five time units and five energy remain. The yard route from J requires five time and four energy including relay activation and exit. It is still winnable, but there's no remaining time at completion. A test that resets the resource counters at the junction would miss that constraint.
+
+If you want to study route discovery, use fresh players. If you want to study reorientation, let them build familiarity first. If you use both in the same session, record the sequence instead of treating the observations as independent participants.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and the [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|Relay Annex playtesting exercise]] for recording comparable evidence.
+
 ## Exercise: compare a revision
 
 Test the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] blockout with a new player. Record where they hesitate and which route they choose. Select one problem, make one identifiable change and test the new version under comparable conditions with a fresh player. Compare the observations without declaring that a small sample represents every player.
@@ -58,8 +76,8 @@ Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health C
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), process and learning chapters.
-- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [playtesting chapter](https://book.leveldesignbook.com/process/blockout/playtesting).
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
 
 If a player misses a jump or gets stuck at a corner, use [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning and playtesting]] to separate geometry, camera and character behavior.
 

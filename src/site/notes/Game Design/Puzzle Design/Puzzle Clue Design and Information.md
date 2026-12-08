@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-clue-design-and-information/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on clue structure, visibility and interpretation.
+> **Status: Established.** Chapter on clue structure, visibility and interpretation.
 
 A player finds a photograph of three people in uniforms. They can see their names, their ranks and a wall clock behind them. Which detail matters? If the intended answer comes from the clock, there's no reason yet to assume the player will look at it rather than the uniforms.
 
@@ -75,6 +75,16 @@ The goal is to locate missing or ambiguous evidence. If you explain the route to
 A color change can help distinguish modes, but a required distinction should not depend on color alone. Give the switch, gates and status display compatible shapes or labels. If a sound confirms a mode change, keep a persistent visible state that communicates the selected mode after the sound ends. The alternatives need to convey equivalent gameplay information, not merely indicate that something happened.
 
 Try the puzzle with color distinctions removed or reduced, sound off, and the ordinary supported camera and display settings. These are useful inspection cases, not substitutes for testing with people who have relevant access needs. See [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle Accessibility]].
+
+## Check whether the clues eliminate the alternatives
+
+Imagine three storage lockers, A, B and C. One contains a key. A valid maintenance record says the key is not in A. A second valid record says the key is in a locker next to A. The lockers are ordered A, B, C in a straight row and each has only its immediate neighbors.
+
+Both statements together identify B. In fact the second alone identifies B. If you intended a two-clue deduction, A's position at the end made the first clue unnecessary.
+
+Change the layout to C, A, B, keeping the statements and labels. Now the key could be in C or B. There isn't enough information. Replace the first record with one saying the key is not in C. Together the two records identify B, while either record alone leaves two possible lockers.
+
+Before building a complicated narrative around the clues, write the set of candidates remaining after each piece of evidence. This checks logical sufficiency, not whether players will discover or correctly interpret the records. See [[Game Design/Puzzle Design/Logic and Deduction Puzzles|Logic and Deduction Puzzles]] for more reasoning examples.
 
 ## Further reading
 

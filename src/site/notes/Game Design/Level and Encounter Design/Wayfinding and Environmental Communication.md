@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/wayfinding-and-environmental-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes about helping players understand and navigate a space.
+> **Status: Established.** Practical notes about helping players understand and navigate a space.
 
 A player walks past the door you spent two weeks building, follows a brightly lit corridor and ends up in a storage room with nothing useful inside. Your first instinct might be to add a waypoint to the door. Before doing that, look at what the level is already telling them. When the missed information is required to solve a puzzle, [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|clue design]] helps distinguish finding it from interpreting it. If the map changes between runs, [[Game Design/Procedural Content Design/Procedural Level and World Design\|procedural level design]] considers which navigation cues and relationships must remain readable. See [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|diegetic and non-diegetic interfaces]] for ways information can exist within or outside the fictional world.
 
@@ -60,6 +60,16 @@ Test two versions with the same topology and resource rules. One may make the Wo
 
 Level design owns spatial communication. Art helps establish a consistent visual language, UX defines the information the player needs at each moment, and systems design preserves the cost and rule. Don't lower the restore cost just because the first blockout hid the solution. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|the feedback states]] and [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Variant: give the shortcut a resource cost\|the separate shortcut variant]].
 
+## Test what a cue actually tells the player
+
+In the Signal Crossing production variant, a visible relay can tell the player where they need to go. It doesn't necessarily tell them where to get the charge they need. A sign pointing to the Workshop may identify a route but still leave the recharge function unclear.
+
+Separate three observations during a first-time test. Can the player identify the goal? Do they recognize the Workshop as a source of charge? Can they work out a route from where they are? If they reach the relay with one charge, note whether the rejection directs their investigation toward the missing resource.
+
+Then test a return approach. A sign visible only to players coming from Entry won't necessarily help a player returning from Relay. Keep the physical routes and movement rules unchanged while comparing the placement of cues. Record what is visible from the actual camera, not the view from the editor.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|Testing Player Understanding]] for recording predictions and [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] for evidence that must support a specific inference.
+
 ## Inspect the junction before changing the rules
 
 - [ ] From each supported approach, identify what the player can see before choosing.
@@ -72,9 +82,9 @@ The [wayfinding chapter of The Level Design Book](https://book.leveldesignbook.c
 
 ## Further reading
 
-- Kevin Lynch, *The Image of the City* (1960).
-- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), layout and flow chapters.
+- Kevin Lynch, [*The Image of the City*](https://mitpress.mit.edu/9780262620017/the-image-of-the-city/) (1960), chapter III.
+- Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [wayfinding chapter](https://book.leveldesignbook.com/process/blockout/wayfinding).
 
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects how early a player can see a cue, while [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] connects environmental signifiers to actual movement permissions.
 

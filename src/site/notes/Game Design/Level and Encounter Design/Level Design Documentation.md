@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-documentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** A working reference for communicating level design intent and production requirements.
+> **Status: Established.** A practical reference for communicating level design intent and production requirements.
 
 A level document should help a team make a playable space. It isn't a novel describing a perfect walkthrough. The player can arrive from another direction, skip a fight or spend ten minutes looking for a route. Document the conditions that matter rather than pretending you can predict every action. For a room that depends on a sequence of state changes, see [[Game Design/Puzzle Design/Puzzle Documentation and Production\|puzzle documentation]]. When authoring reusable modules, [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]] covers how to preserve manual edits and document dependencies.
 
@@ -57,14 +57,38 @@ These are behavior checks. Observe actual play separately to find out whether th
 
 Record which questions are still open. A provisional width isn't an approved metric. A rough estimate of travel duration isn't a performance target. Make the distinction visible so other people don't build expensive work on an untested assumption.
 
+## Track the effect of a change across artifacts
+
+In Relay Annex, the hall connects to the storage room. Suppose art proposes moving the store entrance to the yard to improve the composition. That is not merely moving a door. It changes the progression graph and which route supports the optional objective.
+
+Before approving the move, check the [[Game Design/Level and Encounter Design/Level Design Practice Exercise#Verify the routes|original route ledger]]. Update the graph and define the new connection costs before calculating new outcomes. The old ledger cannot verify the new layout. If only the visual placement changes and the graph is preserved, test that players can still find and use the connection.
+
+Use one shared identifier for the affected connection in the layout, issue record and acceptance fixture. A sketch can change without breaking the link between the documents.
+
+### Copy-ready change record
+
+```text
+Area and connection ID:
+Current functional requirement:
+Proposed change:
+Layout or rule change:
+Affected artifacts and shared contracts:
+Open decisions and owner:
+Acceptance fixtures:
+Player test question:
+Review result:
+```
+
+Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes|Managing Design Changes]] when the change affects another discipline's work. The level designer owns the spatial intent, not every supporting implementation.
+
 ## Exercise: hand off a small space
 
 Write a one-page brief and draw the layout of one room. Include three functional requirements and five acceptance tests. Give it to someone else to build a blockout. Where their version differs from yours, determine whether it breaks the intended behavior or simply represents a valid alternative.
 
 ## Further reading
 
-- Joel Burgess and Nathan Purkeypile, *Modular Level Design for Skyrim* (GDC 2013).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), process chapters.
+- Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [process overview](https://book.leveldesignbook.com/process/overview) and [layout](https://book.leveldesignbook.com/process/layout) chapters.
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|game design documentation]] to connect the level spec to the current project goals and feature contracts. [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature handoff]] covers the material another designer needs to continue authoring.

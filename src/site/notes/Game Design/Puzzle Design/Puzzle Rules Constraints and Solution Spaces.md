@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-rules-constraints-and-solution-spaces/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on puzzle state, valid actions, constraints and solution verification.
+> **Status: Established.** Chapter on puzzle state, legal actions, constraints and solution verification.
 
 A player pushes a box onto a plate. Does the door stay open after they move the box? Can two objects activate the plate together? Do heavy objects count differently from light ones? For generated puzzles, [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|content constraints]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|validation]] apply similar reasoning to whole families of candidates.
 
@@ -51,6 +51,16 @@ The puzzle is solvable because at least one route reaches the goal. It isn't rec
 For a finite state graph, find the states reachable from the initial state. Then search backward from all goal states along reversed legal connections. States found in the first search but not the second cannot reach a goal under the modeled rules.
 
 If failure is an intended part of the puzzle, include the documented reset or retry policy in the analysis where appropriate. Don't silently treat reset as a normal solution step. See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset\|Puzzle Failure Recovery and Reset]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]].
+
+### Check what the state representation leaves out
+
+In Switchyard Nine, reaching E in Circle mode with no seals and reaching E in Circle mode with the southern seal collected are different states. Their legal movement choices may be identical, but the same route to the exit doesn't necessarily win from both.
+
+Start at E in Circle mode. Ask what happens if the player toggles, moves to F, C, F and I. If the southern seal is already collected, that five-action sequence completes the puzzle. If not, the sequence reaches I with only one seal and play continues.
+
+Now add a nine-action limit to the original exercise. The same location, mode and collected seals can have different prospects depending on how many actions remain. Include that remaining budget in the state when checking whether an attempt can still win. Don't reuse the unlimited-action graph to label every state recoverable.
+
+The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Verify the state model|Switchyard Nine state model]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|Graphs Paths and Reachability]] explain how to search the modeled states.
 
 ## Account for the next decision after a random outcome
 

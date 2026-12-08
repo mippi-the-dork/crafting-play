@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/encounter-design-and-composition/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on building encounters from space, objectives and gameplay rules.
+> **Status: Established.** Practical notes on building encounters from space, objectives and gameplay rules.
 
 An encounter is a situation that asks the player to respond. Combat is one kind of encounter. Crossing a moving hazard, negotiating with a character, operating several machines under pressure and coordinating a group traversal are encounters too. [[Game Design/Puzzle Design/Puzzle Design Fundamentals\|Puzzle fundamentals]] gives you another way to specify an encounter where reasoning is the main challenge. [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural encounter design]] specifies which combinations of encounters, spaces and player capabilities are compatible.
 
@@ -49,6 +49,23 @@ For a competitive map, compare routes, travel times, visibility, resources and o
 
 For a single-player game, difficulty needn't be evenly distributed. A difficult side encounter can be useful if its commitment and recovery rules are clear. Don't confuse [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balance]] with making every situation equally easy.
 
+## Test the overlap between roles
+
+Consider a separate paper encounter with three positions: entry, cover and exit. The player can move one connection per turn, or wait. Entry connects to cover and cover connects to exit. Movement is resolved before the threat checks the player's position. The player starts at entry before turn one. Exit is safe and ends the encounter immediately.
+
+A fixed scanner sweeps entry on odd turns and cover on even turns. If it detects the player, the attempt fails. The player can see the next sweep before moving. In the baseline, moving to cover on turn one and then to exit on turn two works.
+
+Now add a second scanner that sweeps cover on odd turns. Entry and cover are both threatened on turn one. There is no legal movement or wait that avoids detection. The additional scanner didn't create a harder timing decision. It removed the solution.
+
+| Turn one action | One scanner | Both scanners |
+|---|---|---|
+| Wait at entry | Detected | Detected |
+| Move to cover | Safe | Detected |
+
+Try delaying the second scanner's first sweep until turn three, or adding another reachable protected position. Decide which arrangement preserves an opening and which creates a new decision. Check the same entry timing before tuning damage, and again from alternate spawn conditions. Use [[Game Design/AI and NPC Behavior Design/Group AI and Coordination|group coordination]] to consider overlapping threat roles in a larger encounter.
+
+These are discrete paper rules, not a recommendation for a real scanner's timing.
+
 ## Exercise: replace an enemy with geometry
 
 Build one encounter and play it several times. Remove a threat, then add a wall or reposition a resource to create a similar movement decision. Compare the two versions. Did the new geometry change behavior in the way you predicted? Was the original threat actually needed? If a player solves the situation in another legitimate way, test that approach too.
@@ -56,7 +73,7 @@ Build one encounter and play it several times. Remove a threat, then add a wall 
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
-- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), combat and layout chapters.
+- Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [encounter design](https://book.leveldesignbook.com/process/combat/encounter) and [layout](https://book.leveldesignbook.com/process/layout) chapters.
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|Combat AI and tactical positioning]] develops agents' decisions within these spaces. [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group coordination]] covers shared pressure and occupancy.

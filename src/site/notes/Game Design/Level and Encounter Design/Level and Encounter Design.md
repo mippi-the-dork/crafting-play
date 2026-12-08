@@ -38,6 +38,8 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 | [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels\|Playtesting and Iterating on Levels]] | Observe navigation, decisions, failure and pacing in a playable build. |
 | [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Level Design Practice Exercise]] | Design, test and revise a small original station map. |
 
+The [[Game Design/Level and Encounter Design/Level Design Practice Exercise#Verify the routes|Relay Annex route ledger]] is a shared example for this section. Use the paper model to check progression and resource constraints, then use a playable blockout to investigate spatial communication, movement and encounter behavior.
+
 ## Where to begin
 
 If you've never made a level, don't start with an entire city. Take a single action and give it a reason to exist in a space. Build two routes to the same destination with different costs. Ask a friend to play without telling them which one to take. Watch where they look and why they commit.

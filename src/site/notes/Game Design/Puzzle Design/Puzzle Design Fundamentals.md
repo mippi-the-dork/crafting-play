@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to the goals, rules and decisions that make a puzzle.
+> **Status: Established.** Introduction to the goals, rules and decisions that make a puzzle.
 
 A drawer has a four-digit lock. The answer is written on a note right next to it. In isolation, the player is copying information rather than solving a problem. Move the note somewhere unexpected and the task becomes finding it. Give the player several records that together identify the code, and now they have a reasoning problem.
 
@@ -43,7 +43,23 @@ Prototype the intended realization with the smallest set of pieces. Let players 
 
 Use [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Reasoning Discovery and Experimentation]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|Puzzle Rules Constraints and Solution Spaces]]. Save new mechanics or extra objects until you know what meaningful decision they add.
 
+## Exercise: test the realization, not the button press
+
+Return to the two-socket example. There is one movable battery. Socket A latches when powered and remains latched after the battery is removed. Socket B only stays powered while the battery is inserted. The door opens when A is latched and B is powered.
+
+| Battery location | A latched? | Door |
+|---|---|---|
+| B before visiting A | No | Closed |
+| A after insertion | Yes | Closed |
+| B after visiting A | Yes | Open |
+
+Moving the battery directly to B is legal but doesn't solve the puzzle. The same battery location produces a different result after visiting A. The latch is part of the state and must be communicated.
+
+Give the player the chance to observe whether A stays latched after removing the battery. Ask what they think would happen if they move it to B before allowing the next action. If they can explain the rule but can't move the battery due to awkward controls, investigate the interaction rather than simplifying the reasoning.
+
+Next, try [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine]], where a collected seal persists across a mode change.
+
 ## Further reading
 
-- Randy Smith, *Helping Your Players Feel Smart: Puzzles as User Interface*, GDC (2009).
-- Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).
+- Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).

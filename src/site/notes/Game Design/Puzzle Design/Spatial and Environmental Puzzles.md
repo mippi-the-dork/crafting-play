@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/spatial-and-environmental-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on puzzles that use geometry, movement, objects and environmental state.
+> **Status: Established.** Chapter on puzzles that use geometry, movement, objects and environmental state.
 
 A gate is visible from a balcony. The switch that operates it is on the floor below, and the player must somehow reach the balcony again before the gate closes. The same rule would be a completely different puzzle if the switch were right next to the gate.
 
@@ -42,8 +42,22 @@ If the intended challenge is finding the route, not executing precise movement, 
 
 Prototype the exact geometry before tuning the duration. Test with supported movement settings and input devices. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|Kinematics Speed and Acceleration]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]].
 
+### Define the threshold and the timing margin
+
+For the six-second gate example, suppose the player must travel 20 meters to enter the gate and another meter to clear it. At a constant 4 m/s, clearing it takes 5.25 seconds. If the timer starts before a 0.5-second turn, with no other losses, the total is 5.75 seconds and the remaining margin is 0.25 seconds.
+
+| Requirement | Ideal elapsed time |
+|---|---:|
+| Reach entrance | 5 s |
+| Clear gate | 5.25 s |
+| Turn and clear gate | 5.75 s |
+
+If a real controller needs more time than the assumed turn or acceleration, the route may not work. Specify the closing rule at exactly six seconds and test obstruction and recovery separately. If the gate waits for the player to clear it safely, document that behavior rather than treating the gate's visible position as the only condition.
+
+Use [[Game Design/Level and Encounter Design/Level Design Documentation|level design documentation]] to record the geometry, timer start, arrival condition and tests. The numbers above are a simplified paper fixture, not a tested movement profile.
+
 ## Further reading
 
-- Jolie Menzel, *Level Design Workshop: Solving Puzzle Design*, GDC (2016).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
 
 [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]] help specify the physical rules that a spatial puzzle depends on.
