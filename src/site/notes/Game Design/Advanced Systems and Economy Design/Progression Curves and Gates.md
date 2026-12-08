@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/progression-curves-and-gates/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to progression pace, unlock conditions and player capability.
+> **Status: Needs Polish.** Working guide to progression pace, unlock conditions and player capability.
 
 A player gains three levels in the first hour and then plays five hours without unlocking anything new. That might fit a game about mastering a fixed toolkit. If the promise was a steady series of new choices, the pacing is probably working against the promise.
 

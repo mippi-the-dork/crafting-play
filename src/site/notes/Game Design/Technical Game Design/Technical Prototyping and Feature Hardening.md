@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-prototyping-and-feature-hardening/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Deliberately move an experiment toward maintainable production behavior.
+> **Status: Needs Polish.** Deliberately move an experiment toward maintainable production behavior.
 
 A throw prototype only has to show whether aiming and release feel interesting. A production throw ability must also handle interruption, invalid targets, control remapping, blocked trajectories, animation transitions, save and network behavior where applicable.
 

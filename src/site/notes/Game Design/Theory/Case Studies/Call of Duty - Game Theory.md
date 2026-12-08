@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/call-of-duty-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study uses Call of Duty: Modern Warfare III (2023) multiplayer as its main reference. Other titles, modes and patches can change the rules.
+> **Status: Polished.** This case study uses Call of Duty: Modern Warfare III (2023) multiplayer as its main reference. Other titles, modes and patches can change the rules.
 
 Call of Duty is a useful study of how information, positioning and reward structures affect competitive play. The question isn't whether its developers explicitly used game theory. It's whether a designer can use [[Game Design/Theory/Game Theory\|Game Theory]] to examine the strategic consequences of the game's rules. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/Fortnite - Game Theory\|Fortnite case study]] examines related positioning decisions under a shrinking play area, rather than a fixed team objective.
 

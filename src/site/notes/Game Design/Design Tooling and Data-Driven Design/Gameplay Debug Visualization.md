@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/gameplay-debug-visualization/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Show the gameplay rule, not just its visual effect.
+> **Status: Needs Polish.** Show the gameplay rule, not just its visual effect.
 
 An enemy appears to detect the player through a wall. Drawing a large sphere around the NPC doesn't prove what the perception system checked. The tool needs to show the actual rays, candidate targets, conditions and decision result.
 

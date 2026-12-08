@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/fortnite-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This study focuses on the Battle Royale format, rather than treating every Fortnite mode as the same game. Rules, items and match structure can change by season.
+> **Status: Polished.** This study focuses on the Battle Royale format, rather than treating every Fortnite mode as the same game. Rules, items and match structure can change by season.
 
 # Fortnite
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-practice-exercise/","dg-note-properties":{},"title":"Level Design Practice Exercise"}
 ---
 
-> **Status: Established.** Original level design exercise for Crafting Play. Its paper rules and route calculations have been checked. It has not been validated with human playtests or a playable engine build.
+> **Status: Polished.** Original level design exercise for Crafting Play. Its paper rules and route calculations have been checked. It has not been validated with human playtests or a playable engine build.
 
 Relay Annex builds on [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station]], but the problem changes. Instead of choosing abstract cache actions, you're designing a small space with routes, an objective, a hazard and a detour. It's a new scenario with its own rules. Don't carry over Signal Station's resource values. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|playtesting exercise]] uses this same paper game to compare two presentations of the route information.
 

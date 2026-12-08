@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-mission-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on generating missions with coherent objectives, dependencies and consequences.
+> **Status: Needs Polish.** Working chapter on generating missions with coherent objectives, dependencies and consequences.
 
 A mission generator chooses an agent, a target, a location and a reward. It asks the player to retrieve an item from someone who already gave it away in an earlier quest.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-knowledge-memory-and-beliefs/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on separating world facts from what an agent knows.
+> **Status: Needs Polish.** Working chapter on separating world facts from what an agent knows.
 
 The engine knows the player's location. That doesn't mean a guard should. If the guard walks to the player's new hiding place after losing sight, the problem may be the information it receives rather than its pathfinding.
 

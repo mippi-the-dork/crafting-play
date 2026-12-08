@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/player-interviews-and-feedback/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes on interviews, self-reports and feedback.
+> **Status: Polished.** Practical notes on interviews, self-reports and feedback.
 
 A player tells you that the game needs more ammunition. That doesn't necessarily mean increasing ammunition is the right fix. Maybe they couldn't tell that a weak point existed. Maybe they spent twenty rounds because the hit feedback was unclear. Their experience matters, even if their proposed solution isn't the one you should build. [[Game Design/Narrative and Quest Design/Narrative Playtesting\|Narrative playtesting]] gives examples of post-session questions about goals, alternatives and expected story consequences.
 

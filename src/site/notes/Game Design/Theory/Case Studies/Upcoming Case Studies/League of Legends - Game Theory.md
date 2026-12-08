@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/league-of-legends-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study focuses on standard Summoner's Rift team play. Champion, item and objective rules vary by patch.
+> **Status: Polished.** This case study focuses on standard Summoner's Rift team play. Champion, item and objective rules vary by patch.
 
 # League of Legends
 

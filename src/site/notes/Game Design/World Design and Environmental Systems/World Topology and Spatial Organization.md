@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-topology-and-spatial-organization/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on mapping connections, dependencies and meaningful routes.
+> **Status: Needs Polish.** Working chapter on mapping connections, dependencies and meaningful routes.
 
 Before you decide where the forest goes, decide what it connects. A route from the town to a mine can be short on a map but long in play if it crosses a bridge, climbs a cliff and requires a detour.
 

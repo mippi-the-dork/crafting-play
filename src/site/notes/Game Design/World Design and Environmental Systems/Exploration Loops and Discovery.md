@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/exploration-loops-and-discovery/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on giving curiosity a repeatable gameplay purpose.
+> **Status: Needs Polish.** Working chapter on giving curiosity a repeatable gameplay purpose.
 
 A player notices a light on a distant hill. They leave the main road, climb to a small station, find out why the light is on and decide whether to follow a second signal. The discovery changes what they know and what they might do next.
 

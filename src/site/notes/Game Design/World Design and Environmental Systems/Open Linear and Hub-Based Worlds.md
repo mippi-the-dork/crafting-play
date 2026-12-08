@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/open-linear-and-hub-based-worlds/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on choosing world structure around player activity and production needs.
+> **Status: Needs Polish.** Working chapter on choosing world structure around player activity and production needs.
 
 An open world isn't a requirement for exploration. A narrow route can still contain discoveries, hidden doors and meaningful decisions. Conversely, a world with no gates can feel repetitive if every route leads to the same activity.
 

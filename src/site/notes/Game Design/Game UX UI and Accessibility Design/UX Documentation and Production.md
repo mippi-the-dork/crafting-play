@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/ux-documentation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on making UX decisions visible and testable across the production team.
+> **Status: Needs Polish.** Working chapter on making UX decisions visible and testable across the production team.
 
 A mockup shows an inventory with a selected item and an Equip button. It looks finished. But it doesn't show how the player got there, what happens when the item is unavailable or where focus returns after the player cancels.
 

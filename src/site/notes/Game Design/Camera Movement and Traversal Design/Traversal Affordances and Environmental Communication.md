@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/traversal-affordances-and-environmental-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on helping players predict how surfaces and routes can be used.
+> **Status: Needs Polish.** Working chapter on helping players predict how surfaces and routes can be used.
 
 When a player sees a waist-high wall, they may expect to climb over it. The wall's appearance suggests an action. If the game refuses every attempt without explaining why, the player learns to probe the environment rather than trust what it communicates.
 

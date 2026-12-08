@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/defining-success-metrics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page describes a practical measurement plan for emotional design. The examples are invented for illustration. The named research instruments have their own administration and scoring requirements.
+> **Status: Needs Polish.** This page describes a practical measurement plan for emotional design. The examples are invented for illustration. The named research instruments have their own administration and scoring requirements.
 
 Before a playtest, decide what you want to learn. If you're testing whether players feel attached to a companion, recording how many of them complete the mission is probably not enough.
 

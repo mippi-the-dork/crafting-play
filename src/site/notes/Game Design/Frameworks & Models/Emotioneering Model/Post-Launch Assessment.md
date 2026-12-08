@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/post-launch-assessment/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working guide to evaluating player experience after release. The example data is fictional and intended to demonstrate a design investigation.
+> **Status: Needs Polish.** This is a working guide to evaluating player experience after release. The example data is fictional and intended to demonstrate a design investigation.
 
 After launch, the team gets to see how people play the game outside the controlled conditions of development. Some players will take routes nobody on the team anticipated. Others will arrive with expectations shaped by streams, reviews, friends or experiences with similar games. [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry and analytics]] helps distinguish recorded behavior from explanations of that behavior.
 

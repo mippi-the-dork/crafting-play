@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/productive-failure-and-experimentation/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on designing mistakes that give players an opportunity to learn, recover and try something different.
+> **Status: Polished.** Chapter on designing mistakes that give players an opportunity to learn, recover and try something different.
 
 A player activates the wrong machine and gets a failure sound. They try another button, get the same sound and eventually find the combination that opens the door. They succeed, but they may have learned nothing about why it opened.
 

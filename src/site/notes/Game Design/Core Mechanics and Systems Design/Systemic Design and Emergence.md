@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/systemic-design-and-emergence/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter about shared rules and the behavior that develops between them.
+> **Status: Polished.** Chapter about shared rules and the behavior that develops between them.
 
 Systemic design is about building rules that can work together across different situations. Rather than scripting every possible solution to a problem, you define interactions that the player can recognize, combine and test. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] applies those shared rules to specific spatial situations. [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic storytelling]] looks at how these interactions can produce stories that no one authored as a fixed sequence. [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems\|Crafting and conversion]] explores how simple recipes can produce wider patterns when they share ingredients and production capacity. [[Game Design/Combat Design/Enemy Group Composition\|Enemy group composition]] examines interactions that do not appear when enemies are tested individually. Use [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|systemic puzzles]] to explore how shared rules can create unexpected but valid solutions. [[Game Design/Procedural Content Design/Procedural Content Design Fundamentals\|Procedural content generation]] is a related but distinct approach, in which rules produce the content players interact with.
 

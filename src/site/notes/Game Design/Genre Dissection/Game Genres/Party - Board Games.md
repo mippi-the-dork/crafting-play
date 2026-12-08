@@ -4,7 +4,7 @@
 
 # Party - Board Games
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Party and board games describe overlapping formats and social experiences rather than one genre. A party game emphasizes playing with other people in a shared social setting. A board game organizes play through a board or structured shared state, whether physical or digital. A complex strategy board game may not work as a casual party game at all.
 

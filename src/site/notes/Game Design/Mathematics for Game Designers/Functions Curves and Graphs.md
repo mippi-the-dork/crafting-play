@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/functions-curves-and-graphs/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Turn relationships between gameplay values into something you can inspect.
+> **Status: Polished.** Turn relationships between gameplay values into something you can inspect.
 
 A shield begins recharging when the player leaves combat. A function assigns one output to each permitted input (or combination of inputs). A graph lets you see how that output changes.
 

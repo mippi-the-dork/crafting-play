@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-documentation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on coordinating world structure, content and environmental rules across teams.
+> **Status: Needs Polish.** Working chapter on coordinating world structure, content and environmental rules across teams.
 
 The map says the bridge is open, the quest spreadsheet says it requires power, and an NPC route uses it before the player reaches the generator. The project has three versions of the same world rule.
 

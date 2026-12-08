@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/candy-crush-saga-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** It focuses on ordinary single-player level play, with a separate note on social and commercial systems. The numerical examples are teaching models, not measurements of the live game.
+> **Status: Polished.** It focuses on ordinary single-player level play, with a separate note on social and commercial systems. The numerical examples are teaching models, not measurements of the live game.
 
 # Candy Crush Saga
 

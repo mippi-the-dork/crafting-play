@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/prototypes-and-vertical-slices/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on choosing the right playable evidence for the current decision.
+> **Status: Needs Polish.** Working chapter on choosing the right playable evidence for the current decision.
 
 Prototype the dangerous unknown first. If you aren't sure a wall-running mechanic is enjoyable, a beautiful level built around it won't answer that question any better than a simple space with the right movement and feedback.
 

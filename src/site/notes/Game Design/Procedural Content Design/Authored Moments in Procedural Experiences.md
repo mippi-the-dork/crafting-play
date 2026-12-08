@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/authored-moments-in-procedural-experiences/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on protecting deliberate gameplay and narrative moments within variable content.
+> **Status: Needs Polish.** Working chapter on protecting deliberate gameplay and narrative moments within variable content.
 
 The player reaches a ridge just as the storm clears and a distant structure becomes visible. The moment depends on orientation, timing and the player's ability to stop and look. A terrain generator that places the ridge behind an obstruction can break the scene without producing an invalid map.
 

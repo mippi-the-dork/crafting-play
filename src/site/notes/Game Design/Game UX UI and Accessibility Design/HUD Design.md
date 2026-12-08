@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/hud-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the heads-up display and how it supports decisions during gameplay.
+> **Status: Needs Polish.** Working chapter on the heads-up display and how it supports decisions during gameplay.
 
 The player is aiming at an enemy while checking health, ammunition, a minimap and a growing list of status effects. Each display was useful when tested by itself. Together, they compete with the fight.
 

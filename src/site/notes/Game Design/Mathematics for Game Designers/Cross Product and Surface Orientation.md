@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/cross-product-and-surface-orientation/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Work with perpendicular vectors and sidedness.
+> **Status: Polished.** Work with perpendicular vectors and sidedness.
 
 A character walks along a wall. You need to find a direction along the wall rather than directly into it. A surface normal describes a perpendicular direction from a surface. Cross products can help construct perpendicular directions in 3D.
 

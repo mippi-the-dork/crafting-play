@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/information-architecture-for-games/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on organizing information around the player's goals and decisions.
+> **Status: Needs Polish.** Working chapter on organizing information around the player's goals and decisions.
 
 A player wants to know why they can't craft a tool. The recipe is on one screen, their resources are on another, and the missing unlock is buried in a progression menu. All the information exists, but completing the task requires a tour of the interface.
 

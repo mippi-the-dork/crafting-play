@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/combat-ai-and-tactical-positioning/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on decisions that create readable threats, counterplay and spatial pressure.
+> **Status: Needs Polish.** Working chapter on decisions that create readable threats, counterplay and spatial pressure.
 
 The enemy always selects the nearest cover point. That's easy to implement, but the point may face the wrong direction, be occupied by another enemy or offer no useful shot.
 

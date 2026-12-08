@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-game-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Launching a game doesn't settle every design decision. Players discover strategies, reach progression limits and expose problems that weren't obvious in development. But shipping a new feature every week isn't a design goal.
 

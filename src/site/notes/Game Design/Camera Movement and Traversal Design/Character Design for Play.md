@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/character-design-for-play/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working chapter on the character as the player's means of acting in the game.
+> **Status: Polished.** Chapter on the character as the player's means of acting in the game.
 
 A character's personality can be expressed by how they move as much as by what they say. A heavy character who stops instantly may feel different from one who needs space to brake. Neither behavior is inherently better. Which one serves the game?
 

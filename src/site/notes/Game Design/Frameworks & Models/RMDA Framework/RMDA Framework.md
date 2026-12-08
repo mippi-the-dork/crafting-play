@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/rmda-framework/rmda-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers the published #RMDA proposal and a practical way to use it when designing and tuning a game.
+> **Status: Needs Polish.** This page covers the published #RMDA proposal and a practical way to use it when designing and tuning a game.
 
 You're building a loot-driven action game. The desired experience is discovery and the satisfaction of finding useful gear. Then someone adds a shop that sells every item the player could find. The shop works perfectly. The loot loop doesn't.
 

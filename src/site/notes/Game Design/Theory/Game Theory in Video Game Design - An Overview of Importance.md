@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/game-theory-in-video-game-design-an-overview-of-importance/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page introduces mathematical game theory as a design tool. Start here if you haven't studied it before.
+> **Status: Needs Polish.** This page introduces mathematical game theory as a design tool. Start here if you haven't studied it before.
 
 A team has two ways to attack a capture point. The shortest route is easy to defend, and the longer route has better cover. Which should the attackers take? It depends on the defenders. And where should the defenders go? That depends on what the attackers do. See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] for how these choices fit into a playable match.
 

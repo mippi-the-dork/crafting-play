@@ -4,7 +4,7 @@
 
 # Puzzle
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Puzzle games ask players to work out a solution using rules and information. A solution may require reasoning, spatial manipulation, pattern recognition, language or physical experimentation. Speed can matter, but the useful distinction is what makes the player reconsider their approach. [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching mechanics through level design]] describes how to introduce and combine rules in a sequence of puzzles. For designing puzzles across genres, start with the dedicated [[Game Design/Puzzle Design/Puzzle Design\|Puzzle Design study path]].
 

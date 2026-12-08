@@ -4,7 +4,7 @@
 
 # Fighting
 
-> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Needs Polish.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Fighting games are built around the exchange between combatants. Reading an opponent, controlling space, committing to an attack, defending and responding are central to the play. Some focus on competitive duels, others on groups of opponents or expressive single-player combat. The categories below describe different rules, camera arrangements and combat structures.
 

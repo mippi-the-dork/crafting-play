@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/frameworks-and-models/","dg-note-properties":{}}
 ---
 
-> **Status: Overview.** This page helps you choose a framework or model for a design question. The individual pages explain the original ideas, their limits and practical applications.
+> **Status: Early Development.** This page helps you choose a framework or model for a design question. The individual pages explain the original ideas, their limits and practical applications.
 
 If you're new to game design, the [[Game Design/Welcome\|Welcome page]] has a short study route. Use the table below when you already have a design question.
 

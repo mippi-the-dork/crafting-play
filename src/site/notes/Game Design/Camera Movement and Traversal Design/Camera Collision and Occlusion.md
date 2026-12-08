@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-collision-and-occlusion/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on maintaining useful visibility around geometry and other subjects.
+> **Status: Needs Polish.** Working chapter on maintaining useful visibility around geometry and other subjects.
 
 The character fits through a doorway, but the camera doesn't. When the player tries to turn, the view snaps into the character's back and hides the exit.
 

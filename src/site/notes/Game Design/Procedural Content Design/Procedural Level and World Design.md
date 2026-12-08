@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-level-and-world-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on generating playable layouts, world structure and spatial relationships.
+> **Status: Needs Polish.** Working chapter on generating playable layouts, world structure and spatial relationships.
 
 A dungeon generator connects ten rooms. The map is connected, but a required doorway is too narrow for the character, a key is beyond the lock it opens and the only return route requires jumping farther than the player can jump.
 

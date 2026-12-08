@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/post-mortem/design-autopsy-workbook/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
+> **Status: Needs Polish.** Run the diagnostics as questions, not verdicts. The sample tables and percentages are teaching examples. Label observations, hypotheses, confirmed findings and proposals separately. External teardowns cannot establish internal production causes or private telemetry.
 
 # How to Use This Workbook
 

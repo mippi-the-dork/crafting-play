@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/accessibility-design-and-accommodations/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on accessible game design. Specific needs, standards and platform requirements need review with relevant specialists and players.
+> **Status: Needs Polish.** Working chapter on accessible game design. Specific needs, standards and platform requirements need review with relevant specialists and players.
 
 A game asks the player to decide which enemy to engage first. The only distinction between attackable and protected enemies is a small color shift. Players who can't perceive that shift cannot make the intended decision using the information provided.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-practice-exercise/","dg-note-properties":{},"title":"Puzzle Design Practice Exercise"}
 ---
 
-> **Status: Established.** Original paper exercise. Its finite-state model and worked solutions have been checked. It has not yet been tested with human participants.
+> **Status: Polished.** Original paper exercise. Its finite-state model and worked solutions have been checked. It has not yet been tested with human participants.
 
 ## Switchyard Nine
 

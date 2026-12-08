@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/systemic-environmental-interactions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on interacting world rules and the consequences of combining them.
+> **Status: Needs Polish.** Working chapter on interacting world rules and the consequences of combining them.
 
 A player rolls a metal crate into a flooded room and activates a generator. Does the crate conduct power? Does the water become dangerous? Can the player use the same rules somewhere else?
 

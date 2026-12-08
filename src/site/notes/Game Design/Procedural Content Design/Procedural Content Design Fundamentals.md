@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to content generation as a design and production tool.
+> **Status: Needs Polish.** Working introduction to content generation as a design and production tool.
 
 A forest changes every time players begin a new run. The trees move, the rocks change position and the foliage looks different. But every route leads to the same fight, with the same decisions and the same reward.
 

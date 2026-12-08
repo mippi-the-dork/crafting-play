@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/numbers-units-and-ratios/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Get comfortable with the numbers used to describe gameplay.
+> **Status: Polished.** Get comfortable with the numbers used to describe gameplay.
 
 A designer changes a character's speed from 400 to 600. How much faster is that? If the numbers mean centimeters per second, the character moves from 4 to 6 meters per second. That's a 50% increase, not 200% and not an increase of 2 meters every frame.
 

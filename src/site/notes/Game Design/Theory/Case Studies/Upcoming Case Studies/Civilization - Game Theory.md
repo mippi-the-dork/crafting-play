@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/civilization-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This study uses Sid Meier's Civilization VI (Firaxis Games, 2016) as its reference. Expansion rules and multiplayer settings should be specified before deeper analysis.
+> **Status: Polished.** This study uses Sid Meier's Civilization VI (Firaxis Games, 2016) as its reference. Expansion rules and multiplayer settings should be specified before deeper analysis.
 
 # Civilization
 

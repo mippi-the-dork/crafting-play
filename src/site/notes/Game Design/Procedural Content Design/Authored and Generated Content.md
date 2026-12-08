@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/authored-and-generated-content/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on selecting where to author, generate or combine content.
+> **Status: Needs Polish.** Working chapter on selecting where to author, generate or combine content.
 
 The reveal at the end of a chapter needs a particular sightline, a character performance and time for the player to understand what they're seeing. The route to that reveal might benefit from variation. Generating both for the sake of consistency would put the wrong part of the experience at risk.
 

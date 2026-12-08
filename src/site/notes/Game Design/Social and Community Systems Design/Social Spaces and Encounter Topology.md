@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-spaces-and-encounter-topology/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Social spaces are places where players can see, meet, watch or interact with other people. The shape of the space and the tasks inside it influence which interactions happen.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/performance-aware-gameplay-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Define scale and degradation without guessing at runtime costs.
+> **Status: Needs Polish.** Define scale and degradation without guessing at runtime costs.
 
 One destructible crate works fine. Two hundred crates that all spawn effects, notify AI agents and run collision queries may behave differently, even if each is cheap on its own. The designer should communicate how many might be active and why.
 

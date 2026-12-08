@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/game-ai-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing NPC behavior for the player experience.
+> **Status: Needs Polish.** Working chapter on designing NPC behavior for the player experience.
 
 A guard who always finds the player may be very good at winning. They may also be terrible at creating interesting stealth gameplay. Game AI isn't a contest to make the smartest possible opponent.
 

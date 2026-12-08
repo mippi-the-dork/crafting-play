@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/reputation-and-commendation-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Reputation is information people use to decide how much trust to place in others. A commendation is a way to recognize a particular contribution. Neither is a complete measure of someone's character.
 

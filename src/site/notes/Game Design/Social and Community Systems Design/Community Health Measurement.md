@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/community-health-measurement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Community health isn't one activity metric. People can send more messages because they're enjoying each other's company or because they're arguing about a broken rule. More isn't automatically better.
 

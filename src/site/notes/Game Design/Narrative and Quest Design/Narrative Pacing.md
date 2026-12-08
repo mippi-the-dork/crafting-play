@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-pacing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to the order and timing of story information.
+> **Status: Needs Polish.** Working guide to the order and timing of story information.
 
 A player can miss the best-written line in your game because they're busy trying not to die. That's a pacing problem, not necessarily a writing problem. [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored moments in procedural experiences]] examines how variable surrounding content can interfere with a deliberately paced scene.
 

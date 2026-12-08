@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-encounter-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on generating encounter compositions that fit the space and the player's available options.
+> **Status: Needs Polish.** Working chapter on generating encounter compositions that fit the space and the player's available options.
 
 A generator places three ranged enemies in a narrow corridor because their total threat rating fits the budget. The player has nowhere to take cover and can't approach without being attacked from all three directions. The same enemies might have worked in a larger room with multiple entrances.
 

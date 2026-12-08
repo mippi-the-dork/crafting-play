@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/welcome/","tags":["gardenEntry"],"dg-note-properties":{}}
 ---
 
-> **Status: Overview.** Crafting Play is a living handbook. It will grow over time, and you can use the material here now without reading it cover to cover.
+> **Status: Early Development.** Crafting Play is a living handbook. It will grow over time, and you can use the material here now without reading it cover to cover.
 
 Game design is the work of deciding what players can do, what happens when they do it, and why that experience matters. If you've ever watched someone play your prototype and thought, "That's not how I expected them to use it," you're already looking at a design problem.
 
@@ -235,12 +235,11 @@ The status near the top of a page tells you where the material is in its develop
 
 | Status | What to expect |
 |---|---|
-| Planned | A topic is identified but the material is still to come. |
-| Overview | A useful high-level introduction. |
-| In Development | Substantive material that is actively being expanded or revised. |
-| Under Review | Material being checked for accuracy, readability or author approval. This includes some first drafts. |
-| Established | Material reviewed within its current scope, still open to future improvement. |
+| Early Development | This page is still early in development and will lack a lot of substance. It has the outline of what I want to cover and the structure for what needs to be expanded upon. |
+| In Development | This page has some substance to it. It's still a work in progress, though, and there's much work left to do before I'd consider it high quality. |
+| Needs Polish | This page is approaching maturity. It's robust enough to be useful to most people, but not quite up to my standards and goals for content on Crafting Play. |
+| Polished | This page is mature and should be a solid page to rely on. It might still get updates here and there, but for the most part, it's done. |
 
-A short overview isn't necessarily less useful than a longer page. A first draft isn't the same as a verified reference. Where a model is attributed to another author, the source names and titles help you find the original work. Crafting Play's examples and adaptations are identified separately.
+Page length alone doesn't determine its status. A short, thoroughly reviewed reference can be Polished, while a longer chapter may still need work. Where a model is attributed to another author, the source names and titles help you find the original work. Crafting Play's examples and adaptations are identified separately.
 
 For each concept, try to explain it in your own words, find an example in a game, and test the idea on something small. If you disagree with a model, identify the assumption you disagree with and find a case where it breaks.

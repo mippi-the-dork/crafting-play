@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/hitboxes-hurtboxes-and-spatial-combat/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to spatial combat rules and the relationship between collision and presentation.
+> **Status: Needs Polish.** Working guide to spatial combat rules and the relationship between collision and presentation.
 
 The player swings at an enemy who appears to be within reach, but nothing happens. On the next attempt, the attack lands from farther away. Before increasing attack range, find out what the game actually checks.
 

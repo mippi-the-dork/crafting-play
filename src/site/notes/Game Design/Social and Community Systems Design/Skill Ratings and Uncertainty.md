@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/skill-ratings-and-uncertainty/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A skill rating is an estimate of how someone will perform under a particular rule set. It isn't the person's true skill, an entitlement to win or a measure of their character. New accounts may have less reliable estimates than experienced ones.
 

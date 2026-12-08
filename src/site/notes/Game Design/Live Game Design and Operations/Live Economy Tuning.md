@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-economy-tuning/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Changing a live reward changes more than the earning rate for new players. Existing accounts may have stockpiles, valuable items and plans based on old rates. Work out who gains, who loses and whether the change creates an exploit.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/first-person-camera-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on first-person viewing, aiming and perception.
+> **Status: Needs Polish.** Working chapter on first-person viewing, aiming and perception.
 
 A first-person camera usually puts the viewpoint close to the character's eyes. The player gets a direct view of the world but has less information about their own body, feet and nearby surroundings.
 

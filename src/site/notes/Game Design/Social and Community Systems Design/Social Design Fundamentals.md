@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Ask what a player should be able to do with another person that they couldn't do alone. Sometimes the answer is simply share a moment. Other times it's solve a problem that requires another person's information, tools or judgment.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/onboarding-and-first-time-player-experience/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the first-time player experience and teaching a game through play.
+> **Status: Needs Polish.** Working chapter on the first-time player experience and teaching a game through play.
 
 A new player starts the game and receives six messages about upgrades, currencies, movement, crafting and missions before they've done anything useful. None of the messages are wrong. The player simply doesn't have a reason to care about most of them yet.
 

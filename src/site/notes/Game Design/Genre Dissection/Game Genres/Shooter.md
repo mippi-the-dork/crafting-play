@@ -4,7 +4,7 @@
 
 # Shooter
 
-> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Needs Polish.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Shooters make aiming, firing and positioning central to how the player resolves challenges. Some demand fast execution, others reward patience, teamwork or resource management. A gun doesn't make a game a shooter by itself. Look at what the player spends their time doing and what they need to learn. [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter composition]] examines how threat placement and geometry support those activities. [[Game Design/Combat Design/Ranged Combat Design\|Ranged combat design]] develops how distance, aiming, travel and geometry affect fictional actions. [[Game Design/Multiplayer Design/Competitive Integrity\|Competitive integrity]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] cover additional concerns in an online shooter.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/learning-game-design/cross-discipline-design-practice-exercise/","dg-note-properties":{},"title":"Cross-Discipline Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Working chapter with a practical exercise or study activity.
+> **Status: Needs Polish.** Working chapter with a practical exercise or study activity.
 
 ## Signal Crossing
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-playtesting-and-validation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing connectivity, progression, pacing and player interpretation.
+> **Status: Needs Polish.** Working chapter on testing connectivity, progression, pacing and player interpretation.
 
 A world can be technically connected and still be impossible to navigate without a quest marker. Another world can be easy to navigate but have a route that becomes inaccessible after the wrong state change.
 

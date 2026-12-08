@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/logic-and-deduction-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on designing puzzles around deductions from stated or discoverable constraints.
+> **Status: Polished.** Chapter on designing puzzles around deductions from stated or discoverable constraints.
 
 Three marked containers hold a key, a battery and a map. Each holds one item. The player knows the key isn't in the left container, the map is to the right of the battery, and the battery isn't in the middle container. That gives them enough information to eliminate possibilities instead of guessing.
 

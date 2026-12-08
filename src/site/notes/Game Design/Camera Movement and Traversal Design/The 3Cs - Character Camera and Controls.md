@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/the-3cs-character-camera-and-controls/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working chapter on the relationship between the three foundations of player interaction.
+> **Status: Polished.** Chapter on the relationship between the three foundations of player interaction.
 
 You can have a perfectly tuned jump that nobody can land because the camera hides the destination. You can have a beautiful camera that makes a character run in the opposite direction to what the player expects. Fixing one problem in isolation may create another.
 

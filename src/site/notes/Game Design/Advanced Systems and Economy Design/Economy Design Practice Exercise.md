@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/economy-design-practice-exercise/","dg-note-properties":{},"title":"Economy Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original economy exercise. You can play this on paper, in a spreadsheet or in a simple prototype.
+> **Status: Needs Polish.** Original economy exercise. You can play this on paper, in a spreadsheet or in a simple prototype.
 
 ## Foundry Dispatch
 

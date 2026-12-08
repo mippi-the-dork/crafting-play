@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-navigation-and-movement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on separating route selection from locomotion and local avoidance.
+> **Status: Needs Polish.** Working chapter on separating route selection from locomotion and local avoidance.
 
 An NPC wants to reach a door but gets stuck beside a chair. Its goal may be correct. The problem could be the navigation data, the path, local avoidance, collision or the locomotion controller.
 

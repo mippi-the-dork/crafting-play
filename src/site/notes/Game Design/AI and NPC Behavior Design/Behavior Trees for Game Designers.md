@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/behavior-trees-for-game-designers/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on reading behavior trees as structured decisions and actions.
+> **Status: Needs Polish.** Working chapter on reading behavior trees as structured decisions and actions.
 
 A behavior tree is a hierarchy of nodes used to organize decisions and actions. Designers can often read the tree and see which behavior is eligible, running or failing. That doesn't mean the tree will automatically produce readable gameplay.
 

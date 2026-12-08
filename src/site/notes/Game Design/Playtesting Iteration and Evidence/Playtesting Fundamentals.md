@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Introduction to playtesting in game production.
+> **Status: Polished.** Introduction to playtesting in game production.
 
 A friend plays your prototype for twenty minutes and says it's great. A QA tester reports that the exit gate never opens after a failed objective. A playtester you don't know walks past the gate three times and eventually quits. All three reports might matter, but they're answering different questions. For story-driven prototypes, [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] distinguishes whether a quest works from whether players understand or care about it.
 

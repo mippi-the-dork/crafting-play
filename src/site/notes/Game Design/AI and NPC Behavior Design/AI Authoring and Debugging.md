@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-authoring-and-debugging/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on helping designers inspect, tune and maintain agent behavior.
+> **Status: Needs Polish.** Working chapter on helping designers inspect, tune and maintain agent behavior.
 
 An enemy doesn't attack. Without useful debug information, the team may spend hours adjusting attack scores when the actual problem is an invalid navigation destination.
 

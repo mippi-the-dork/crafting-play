@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/feature-prioritization-and-scope-control/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on protecting player value when production capacity changes.
+> **Status: Needs Polish.** Working chapter on protecting player value when production capacity changes.
 
 You have time for two more features. One is a new weapon type. One solves a problem with the existing combat loop. One adds a better inventory flow. Which matters most?
 

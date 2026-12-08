@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-documentation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on puzzle specifications, implementation dependencies and handoff.
+> **Status: Polished.** Chapter on puzzle specifications, implementation dependencies and handoff.
 
 A puzzle designer draws a door, two switches and a platform on a whiteboard. Everyone agrees on the layout. A week later the gate closes when either switch is released, but the designer expected it to remain open after both switches had been activated once.
 

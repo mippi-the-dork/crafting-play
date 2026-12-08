@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on turning a collection of locations into a playable world.
+> **Status: Needs Polish.** Working chapter on turning a collection of locations into a playable world.
 
 A player sees a mountain from a village, learns that there's a relay station on it, takes a road through the forest and returns through a tunnel they opened along the way. The individual spaces matter, but so do the relationships between them.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/sportsmanship-and-competitive-social-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Competition asks players to oppose each other under shared rules. It doesn't require players to dislike one another. Design makes it easier or harder to treat opponents as people.
 

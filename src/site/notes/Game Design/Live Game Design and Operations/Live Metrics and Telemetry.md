@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-metrics-and-telemetry/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Telemetry is recorded information about what happened in a game. Designers help define the questions and events needed to answer them. Engineering and data teams normally own pipelines, security and data quality.
 

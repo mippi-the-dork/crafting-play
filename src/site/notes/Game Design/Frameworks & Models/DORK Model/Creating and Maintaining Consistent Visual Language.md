@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/creating-and-maintaining-consistent-visual-language/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Additional game-specific visual breakdowns are planned.
+> **Status: Needs Polish.** Additional game-specific visual breakdowns are planned.
 
 Visual language is the set of patterns a game uses to communicate meaning through what the player sees. A silhouette tells you what an enemy might do. A material suggests whether a surface can be climbed. An icon tells you which resource you're spending. Players learn these patterns through repeated encounters, so changing them without a reason can cause mistakes even when the art looks great. [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding]] explains how these patterns also help players interpret a space. [[Game Design/Combat Design/Telegraphing and Combat Readability\|Combat readability]] applies this language to attacks, responses and outcomes. [[Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density\|Visual hierarchy]] considers how these patterns compete for attention during play.
 

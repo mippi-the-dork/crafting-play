@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-affordances-and-smart-objects/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on making world interactions usable by non-player agents.
+> **Status: Needs Polish.** Working chapter on making world interactions usable by non-player agents.
 
 A civilian wants to sit at a bench. It needs more than a position. It needs to know whether the bench is usable, how to approach it, what action to perform and what happens if someone else is already sitting there.
 

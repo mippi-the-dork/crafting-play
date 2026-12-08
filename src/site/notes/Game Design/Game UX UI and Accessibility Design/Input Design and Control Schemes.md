@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/input-design-and-control-schemes/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing controls around player actions, context and access needs.
+> **Status: Needs Polish.** Working chapter on designing controls around player actions, context and access needs.
 
 A player presses the same button to reload, interact and pick up an item. In a quiet room, the mapping makes sense. In combat, they try to reload and pick up another weapon instead.
 

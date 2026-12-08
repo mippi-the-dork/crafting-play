@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/inventory-and-itemization/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to designing items, storage and equipment decisions.
+> **Status: Needs Polish.** Working guide to designing items, storage and equipment decisions.
 
 A player opens a reward chest, receives a sword, opens their inventory, compares 14 stats and discovers the sword is worse than what they already own. That entire interruption may have produced no meaningful decision. [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information architecture]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] apply those decisions to an equipment screen.
 

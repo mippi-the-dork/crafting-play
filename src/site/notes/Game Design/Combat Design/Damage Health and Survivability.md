@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/damage-health-and-survivability/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on damage, protection, recovery and survivability in fictional games.
+> **Status: Needs Polish.** Working notes on damage, protection, recovery and survivability in fictional games.
 
 An enemy with 100 health dies in four hits from a weapon that deals 25 damage. Raise that enemy's health to 101 and it now takes five hits. A one-point change has added an entire attack to the encounter.
 

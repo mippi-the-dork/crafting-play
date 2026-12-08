@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/the-legend-of-zelda-breath-of-the-wild-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study examines The Legend of Zelda: Breath of the Wild (Nintendo, 2017) as a single-player systemic adventure. It distinguishes strategic interaction from decision-making against an environment.
+> **Status: Polished.** This case study examines The Legend of Zelda: Breath of the Wild (Nintendo, 2017) as a single-player systemic adventure. It distinguishes strategic interaction from decision-making against an environment.
 
 # The Legend of Zelda: Breath of the Wild
 

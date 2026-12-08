@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-perception-and-awareness/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on deciding what agents can detect and how awareness changes.
+> **Status: Needs Polish.** Working chapter on deciding what agents can detect and how awareness changes.
 
 The player walks behind a guard, makes a noise and hides behind a crate. The guard turns toward the sound. That's a very different outcome from the guard immediately knowing where the player is.
 

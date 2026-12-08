@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/navigating-genre-conventions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a practical overview. The genre research pages cover individual genres and their conventions in more detail.
+> **Status: Needs Polish.** This is a practical overview. The genre research pages cover individual genres and their conventions in more detail.
 
 Players bring knowledge from other games into yours. If they see a health bar, an inventory grid or a familiar first-person weapon view, they start making assumptions about what they can do. Those assumptions can save you a lot of onboarding work, provided the game actually behaves the way its presentation suggests.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-pacing-and-travel/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on shaping the rhythm between destinations and activities.
+> **Status: Needs Polish.** Working chapter on shaping the rhythm between destinations and activities.
 
 The player leaves a difficult encounter, crosses an open field and hears machinery before reaching the next region. Nothing has attacked them for a while, but the journey still has a role.
 

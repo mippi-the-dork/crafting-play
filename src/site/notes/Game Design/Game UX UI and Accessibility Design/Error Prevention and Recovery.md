@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/error-prevention-and-recovery/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on preventing unintended actions and giving players ways to recover.
+> **Status: Needs Polish.** Working chapter on preventing unintended actions and giving players ways to recover.
 
 The player meant to equip a weapon. They pressed the adjacent Salvage button and lost the weapon permanently. The interface performed exactly what the input requested, but it didn't support what the player intended to do.
 

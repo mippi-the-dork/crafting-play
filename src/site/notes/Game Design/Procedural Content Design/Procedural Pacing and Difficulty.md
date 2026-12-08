@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-pacing-and-difficulty/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on shaping the order, spacing and intensity of generated activities.
+> **Status: Needs Polish.** Working chapter on shaping the order, spacing and intensity of generated activities.
 
 Two generated levels contain the same four encounters and the same amount of ammunition. One spaces the battles apart and lets players recover. The other places all four fights back to back. Their resource totals are equal, but their demands on the player are different.
 

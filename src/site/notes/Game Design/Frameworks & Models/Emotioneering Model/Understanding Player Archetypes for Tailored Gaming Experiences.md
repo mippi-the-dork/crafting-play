@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/understanding-player-archetypes-for-tailored-gaming-experiences/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page combines published player motivation research with Crafting Play's working archetypes. The fourteen examples below are design prompts, not a validated classification or a personality test.
+> **Status: Needs Polish.** This page combines published player motivation research with Crafting Play's working archetypes. The fourteen examples below are design prompts, not a validated classification or a personality test.
 
 Two players can spend the same amount of time playing an RPG and care about completely different things. One wants to finish every quest. The other wants to find out what happens if they ignore the quests and explore the wilderness. If you give them both a bigger quest checklist, you've probably only solved one person's problem.
 

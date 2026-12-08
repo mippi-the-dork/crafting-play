@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working chapter on the camera as the player's source of spatial information.
+> **Status: Polished.** Chapter on the camera as the player's source of spatial information.
 
 The camera is a gameplay system. It determines what the player has a chance to notice, how they judge distances and whether their next action makes sense.
 

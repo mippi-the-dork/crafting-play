@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/learning-game-design/reading-game-design-research/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use this page when a framework, study or example informs a design decision.
+> **Status: Needs Polish.** Use this page when a framework, study or example informs a design decision.
 
 A source is useful when you know what it can tell you. A paper about player motivation can help you ask why someone plays. It can't tell you that a particular reward will make your game fun.
 

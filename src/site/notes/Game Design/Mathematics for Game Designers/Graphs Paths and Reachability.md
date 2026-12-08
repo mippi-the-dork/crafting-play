@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/graphs-paths-and-reachability/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Use nodes and connections to reason about routes and dependencies.
+> **Status: Polished.** Use nodes and connections to reason about routes and dependencies.
 
 A level designer wants to know which doors are reachable after the player gets a key. Drawing the whole world in detail isn't necessary to answer the connectivity question.
 

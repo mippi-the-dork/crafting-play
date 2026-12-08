@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/competitive-game-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to opposing goals, counterplay and competitive structure.
+> **Status: Needs Polish.** Working guide to opposing goals, counterplay and competitive structure.
 
 A player discovers a strategy that wins every match against every reasonable response. If that strategy is available to both sides, the game may be symmetric, but the decisions may still be weak.
 

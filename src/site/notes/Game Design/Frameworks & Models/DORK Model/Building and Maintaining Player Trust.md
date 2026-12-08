@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/building-and-maintaining-player-trust/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is supporting guidance for Mippi's original [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], particularly Deliberate Design, Reliable Consistency and the timing of Kairos Moments.
+> **Status: Needs Polish.** This is supporting guidance for Mippi's original [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], particularly Deliberate Design, Reliable Consistency and the timing of Kairos Moments.
 
 A player learns that dodging through an enemy's attack avoids damage. An hour later, an apparently identical attack hits them in the middle of a dodge. They don't know whether the timing was different, the enemy had a different ability or the game simply ignored its own rules. [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosis]] helps determine whether the problem comes from the rule, its implementation or the way the game communicates it. A contested online result needs clear rules and consistent treatment too. See [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrity]]. In puzzles, [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|teaching mechanics]] examines how to challenge an assumption without contradicting established rules. [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error prevention and recovery]] addresses consequences a player did not intend to trigger.
 

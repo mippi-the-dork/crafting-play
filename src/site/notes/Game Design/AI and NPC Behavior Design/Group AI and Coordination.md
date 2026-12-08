@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/group-ai-and-coordination/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing multiple agents that act together without overwhelming each other or the player.
+> **Status: Needs Polish.** Working chapter on designing multiple agents that act together without overwhelming each other or the player.
 
 Three guards independently select the same doorway. All three are making locally sensible decisions, but the group is now blocking itself.
 

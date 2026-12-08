@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-incident-triage/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A live incident is an unexpected problem in a released game needing coordinated attention. It might be a progression blocker, crash, exploit or outage. The immediate job is to reduce harm and establish facts.
 

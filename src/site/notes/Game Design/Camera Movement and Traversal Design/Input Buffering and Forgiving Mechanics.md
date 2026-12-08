@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/input-buffering-and-forgiving-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working chapter on protecting player intent around narrow timing and spatial boundaries.
+> **Status: Polished.** Chapter on protecting player intent around narrow timing and spatial boundaries.
 
 A player presses jump a little early and the character doesn't jump. They press again too late and fall. The player knows exactly what they want to do. The question is how strict the game should be about the timing.
 

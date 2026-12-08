@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/balancing-predictability-and-surprise-a-delicate-dance/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is supporting guidance for the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], especially Reliable Consistency and Kairos Moments.
+> **Status: Needs Polish.** This is supporting guidance for the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]], especially Reliable Consistency and Kairos Moments.
 
 A predictable action can produce a surprising result. A fire source ignites dry wood, the burning wood blocks a route, and smoke draws a guard to the player. Each rule might be familiar, but the situation they create together is new. The [[Game Design/Theory/Case Studies/Upcoming Case Studies/The Legend of Zelda - Breath of the Wild - Game Theory\|Breath of the Wild case study]] is a practical example of making combinations surprising without requiring every rule to be unpredictable.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/prioritizing-design-changes/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes on selecting changes after playtesting.
+> **Status: Polished.** Practical notes on selecting changes after playtesting.
 
 Playtesting can produce more problems than the team has time to address. If every observation becomes a task, the backlog grows faster than the game improves. The designer needs a way to decide which work moves the game toward its intended experience.
 

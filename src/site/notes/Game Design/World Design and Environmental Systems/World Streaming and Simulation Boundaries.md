@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-streaming-and-simulation-boundaries/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing around loaded regions, changing simulation detail and transitions.
+> **Status: Needs Polish.** Working chapter on designing around loaded regions, changing simulation detail and transitions.
 
 A player leaves a village, walks across the map and returns. The village might not have been fully simulated while they were away. That isn't automatically a problem. The important question is whether the game's promises remain true.
 

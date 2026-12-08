@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/nash-equilibrium/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This page covers the basic concept, worked examples and applications in game design.
+> **Status: Polished.** This page covers the basic concept, worked examples and applications in game design.
 
 ## **Understanding Nash Equilibrium**
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/environmental-hazards-and-conditions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing environmental pressure as readable gameplay.
+> **Status: Needs Polish.** Working chapter on designing environmental pressure as readable gameplay.
 
 A rising river can change the route, threaten resources and create a reason to seek higher ground. If the player only discovers the current is too strong after being swept away, the problem might be the cue rather than the hazard.
 

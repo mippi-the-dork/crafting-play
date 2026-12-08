@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-simulation-and-performance-budgets/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on defining acceptable agent detail and behavior at scale.
+> **Status: Needs Polish.** Working chapter on defining acceptable agent detail and behavior at scale.
 
 A city has two hundred visible and distant residents. Fully evaluating every decision on every simulation update may be unnecessary. But reducing detail can cause visible changes or break consequences players care about.
 

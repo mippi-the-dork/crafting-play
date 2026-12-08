@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/wayfinding-and-environmental-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes about helping players understand and navigate a space.
+> **Status: Polished.** Practical notes about helping players understand and navigate a space.
 
 A player walks past the door you spent two weeks building, follows a brightly lit corridor and ends up in a storage room with nothing useful inside. Your first instinct might be to add a waypoint to the door. Before doing that, look at what the level is already telling them. When the missed information is required to solve a puzzle, [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|clue design]] helps distinguish finding it from interpreting it. If the map changes between runs, [[Game Design/Procedural Content Design/Procedural Level and World Design\|procedural level design]] considers which navigation cues and relationships must remain readable. See [[Game Design/Game UX UI and Accessibility Design/Diegetic and Non-Diegetic Interfaces\|diegetic and non-diegetic interfaces]] for ways information can exist within or outside the fictional world.
 

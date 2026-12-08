@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/debugging-gameplay-behavior/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Trace the first divergence instead of patching the symptom.
+> **Status: Needs Polish.** Trace the first divergence instead of patching the symptom.
 
 A player presses dodge but the character doesn't move. The problem might be input, a blocked request, stamina, locomotion state, collision or animation. Changing the dodge distance won't fix a request that never reached the movement system.
 

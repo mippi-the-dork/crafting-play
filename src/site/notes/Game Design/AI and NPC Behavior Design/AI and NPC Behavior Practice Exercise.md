@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practice-exercise/","dg-note-properties":{},"title":"AI and NPC Behavior Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original paper exercise on perception, limited knowledge, priority and decision timing.
+> **Status: Needs Polish.** Original paper exercise on perception, limited knowledge, priority and decision timing.
 
 ## Gatehouse Watch
 

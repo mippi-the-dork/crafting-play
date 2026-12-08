@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/third-person-camera-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on follow, orbit, shoulder and target-aware cameras.
+> **Status: Needs Polish.** Working chapter on follow, orbit, shoulder and target-aware cameras.
 
 A third-person camera lets the player see the character and nearby space. That can make movement and combat easier to read, but it introduces another moving object that needs to fit into the world.
 

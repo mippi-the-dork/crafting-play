@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/settlements-and-points-of-interest/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing destinations with a reason to exist and a reason to visit.
+> **Status: Needs Polish.** Working chapter on designing destinations with a reason to exist and a reason to visit.
 
 A town isn't just a collection of vendors and quest markers. It's a place where players recover, gather information, make decisions and recognize changes in the world.
 

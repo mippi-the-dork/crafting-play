@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on testing puzzle comprehension, actions, recovery and evidence.
+> **Status: Polished.** Chapter on testing puzzle comprehension, actions, recovery and evidence.
 
 A tester spends eleven minutes in a room, then opens the door. Was the puzzle successfully designed? They might have worked out the rules, or they might have tried every switch until something happened.
 

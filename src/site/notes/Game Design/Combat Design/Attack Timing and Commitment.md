@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/attack-timing-and-commitment/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to attack phases, timing and interruption rules.
+> **Status: Needs Polish.** Working guide to attack phases, timing and interruption rules.
 
 The player presses Attack, sees their character begin a swing and then presses Dodge. What happens? If the attack can always be cancelled, there may be little risk in starting it. If the attack can't ever be cancelled, the player needs to understand the commitment they made.
 

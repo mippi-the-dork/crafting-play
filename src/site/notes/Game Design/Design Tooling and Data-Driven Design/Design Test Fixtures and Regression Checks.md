@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/design-test-fixtures-and-regression-checks/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Make design checks repeatable without confusing them with playtests.
+> **Status: Needs Polish.** Make design checks repeatable without confusing them with playtests.
 
 A designer changes an enemy's wind-up, and a training encounter that worked yesterday stops teaching the dodge. It's easy to notice the change if there's a test scene with a known starting state. It's much harder if the only way to reproduce the issue is to play a campaign from the beginning.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/world-density-and-content-distribution/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on spacing meaningful opportunities and estimating content workload.
+> **Status: Needs Polish.** Working chapter on spacing meaningful opportunities and estimating content workload.
 
 A large map with one hundred points of interest tells you almost nothing about how it plays. Some may be too close together to read clearly, others may require long journeys with no meaningful decisions.
 

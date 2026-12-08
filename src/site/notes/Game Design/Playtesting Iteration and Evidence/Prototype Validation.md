@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/prototype-validation/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on matching prototypes to the evidence a design decision requires.
+> **Status: Polished.** Chapter on matching prototypes to the evidence a design decision requires.
 
 A prototype is a way to answer a question. If you're testing whether a resource system creates interesting choices, a paper game might be enough. If you want to know whether aiming a weapon feels responsive, you need a playable implementation of the input, camera and motion. A beautiful mockup of the weapon won't answer that.
 

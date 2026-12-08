@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/thematic-consistency/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is an applied design guide for expressing theme through the game as a whole.
+> **Status: Needs Polish.** This is an applied design guide for expressing theme through the game as a whole.
 
 A game about loyalty can ask the player to help a friend at a cost to themselves. A game about exploitation can give the player a reason to question a system they've benefited from. The theme comes through in what the game asks players to consider, not just in what its characters say. [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental storytelling]] explores how spatial evidence can support or contradict those themes. [[Game Design/Narrative and Quest Design/Narrative Design Fundamentals\|Narrative design fundamentals]] connects a theme to the actual activity, rules and consequences the player experiences.
 

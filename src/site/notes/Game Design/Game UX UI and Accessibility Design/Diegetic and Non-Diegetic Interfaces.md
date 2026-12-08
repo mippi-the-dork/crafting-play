@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/diegetic-and-non-diegetic-interfaces/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on where interface information exists relative to the world and fiction.
+> **Status: Needs Polish.** Working chapter on where interface information exists relative to the world and fiction.
 
 A character checks a device on their wrist to read the remaining oxygen. Another game presents the same value in the corner of the screen. Both can communicate the resource. Neither is automatically more readable or more immersive.
 

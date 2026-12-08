@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/reward-design-and-incentives/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on rewarding player behavior without reducing motivation to a payout.
+> **Status: Needs Polish.** Working notes on rewarding player behavior without reducing motivation to a payout.
 
 If a game pays twice as much for repeating the first mission as it does for trying the second, don't be surprised when players keep repeating the first. They may even tell you they dislike it. The reward system has made that behavior attractive. [[Game Design/Procedural Content Design/Procedural Mission Design\|Procedural mission design]] covers how generated objectives and rewards remain consistent with the world state. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and state communication]] covers how players can understand which reward was actually received.
 

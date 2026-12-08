@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/learning-game-design/game-design-in-practice/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with a practical exercise or study activity.
+> **Status: Needs Polish.** Working chapter with a practical exercise or study activity.
 
 Game design is about the choices, rules and experiences that people encounter while playing a game. Designing a door isn't just deciding that it opens. It's deciding what the player can do with it, when that action is useful, what prevents it from working and how the game communicates the result.
 

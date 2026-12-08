@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/responsible-monetization-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to monetization choices that respect the player. This is design guidance, not legal or platform compliance advice.
+> **Status: Needs Polish.** Working introduction to monetization choices that respect the player. This is design guidance, not legal or platform compliance advice.
 
 A game can have a currency system without selling anything. Monetization is how the product earns real-world revenue. The two systems can interact, but the player should never have to decode the game economy to understand a real-money purchase.
 

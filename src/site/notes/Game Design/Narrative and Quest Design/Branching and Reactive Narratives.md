@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/branching-and-reactive-narratives/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on branching, reconvergence and state-driven responses.
+> **Status: Needs Polish.** Working notes on branching, reconvergence and state-driven responses.
 
 A branch is a point where the narrative can follow different paths. Reactivity is the game's ability to respond to a relevant action or state. You can have a largely linear story with considerable reactivity, and a branching story that barely recognizes what players did.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/control-design-for-play/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working chapter on translating player intentions into actions and movement.
+> **Status: Polished.** Chapter on translating player intentions into actions and movement.
 
 Imagine holding the stick forward as a third-person camera swings around a corner. Does the character keep heading toward the door, or start running wherever the camera now faces?
 

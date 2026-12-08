@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-convention-subversion-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a Crafting Play design framework, not a validated psychological risk model. The worksheets and examples are intended for use in prototype reviews.
+> **Status: Needs Polish.** This is a Crafting Play design framework, not a validated psychological risk model. The worksheets and examples are intended for use in prototype reviews.
 
 Players learn more than the controls when they play a game. They learn what a door means, which spaces are safe, what an objective marker is asking them to do, and what happens when they fail. They bring some of that knowledge from other games.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/weapons-and-ability-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to designing weapons and abilities around their roles.
+> **Status: Needs Polish.** Working guide to designing weapons and abilities around their roles.
 
 A weapon can have impressive statistics and still be redundant. If the player already has a faster tool with more range that costs less to use, the new weapon needs more than a different mesh.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/learning-game-design/beginner-study-path/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with a practical exercise or study activity.
+> **Status: Needs Polish.** Working chapter with a practical exercise or study activity.
 
 This is a practice route, not a course with a required number of weeks. Work at the pace that lets you build something and learn from it. You can use paper for most of these assignments. Use an engine when movement, timing or physical space is the question.
 

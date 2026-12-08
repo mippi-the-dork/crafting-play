@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/concept-development-and-pre-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on moving from an idea to a credible production direction.
+> **Status: Needs Polish.** Working chapter on moving from an idea to a credible production direction.
 
 You've got a pitch for a game about exploring flooded ruins. The pitch could describe a stealth game, a traversal game or a resource-management game. Before you commit to building a world, find out which activity actually deserves to be at the center of the experience.
 

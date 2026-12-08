@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/enemy-group-composition/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on designing combat situations from several interacting enemy roles.
+> **Status: Needs Polish.** Working notes on designing combat situations from several interacting enemy roles.
 
 Two enemies that are perfectly readable on their own can become difficult to read when both attack at once. A third enemy might create a great priority decision, or it might make every intended response impossible. For a cooperative encounter, test these relationships alongside [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team composition]]. [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural encounters]] covers rules for selecting groups that work with the surrounding space.
 

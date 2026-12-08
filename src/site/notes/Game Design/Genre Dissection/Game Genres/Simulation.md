@@ -4,7 +4,7 @@
 
 # Simulation
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Simulation games model selected parts of a real or fictional system and let players interact with their consequences. Accuracy is always relative to what is being modeled. The goal may be training, experimentation, storytelling, managing resources or enjoying the sensation of operating a vehicle. [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy simulation]] provides a small reproducible model for examining resource stocks and changes over time. See [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles\|systemic and physics puzzles]] for challenges that depend on understanding simulated behavior.
 

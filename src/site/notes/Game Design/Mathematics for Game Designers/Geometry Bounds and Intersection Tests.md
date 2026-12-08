@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/geometry-bounds-and-intersection-tests/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Turn spatial conditions into explicit geometric rules.
+> **Status: Polished.** Turn spatial conditions into explicit geometric rules.
 
 A player steps into a pickup radius. The designer expects the pickup to trigger at exactly 2 meters. The engine might actually check overlap between two collision shapes, not distance between centers. Those rules produce different boundaries.
 

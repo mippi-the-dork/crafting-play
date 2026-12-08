@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/shared-objectives-and-resources/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on shared goals, ownership and resource decisions.
+> **Status: Needs Polish.** Working chapter on shared goals, ownership and resource decisions.
 
 Two players are carrying supplies out of a flooded facility. Each has a personal score, but both need the same fuel to open the exit. If the score rewards picking up fuel and never rewards spending it, the rules are telling players to hoard the very thing their team needs.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/stealth-detection-and-search/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing readable detection, investigation and recovery.
+> **Status: Needs Polish.** Working chapter on designing readable detection, investigation and recovery.
 
 A player hides behind a wall after a guard spots them. If the guard immediately moves to their new location, hiding has little value. If the guard forgets instantly, getting spotted may have no consequence.
 

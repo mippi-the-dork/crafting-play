@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/interiors-exteriors-and-vertical-worlds/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on connecting spaces that differ in scale, access and orientation.
+> **Status: Needs Polish.** Working chapter on connecting spaces that differ in scale, access and orientation.
 
 A city street may connect to a shop, an underground tunnel and a rooftop. These are different spaces, but players understand them as one place if the connections make sense.
 

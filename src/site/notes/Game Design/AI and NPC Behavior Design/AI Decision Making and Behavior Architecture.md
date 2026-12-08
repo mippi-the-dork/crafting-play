@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-decision-making-and-behavior-architecture/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on choosing decision models that support the intended behavior.
+> **Status: Needs Polish.** Working chapter on choosing decision models that support the intended behavior.
 
 Don't start an AI feature by arguing over behavior trees versus state machines. Start with what the agent has to decide, how often the decision changes and how you want to author it.
 

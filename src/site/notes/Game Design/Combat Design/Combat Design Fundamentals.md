@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to combat design as a playable discipline.
+> **Status: Needs Polish.** Working introduction to combat design as a playable discipline.
 
 If the player is supposed to feel like an improvising survivor, giving them unlimited ammunition, instant healing and no reason to move might work against that fantasy. Those rules could be exactly right for a game about overwhelming power.
 

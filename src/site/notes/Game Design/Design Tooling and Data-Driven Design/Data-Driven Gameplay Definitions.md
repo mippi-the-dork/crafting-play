@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/data-driven-gameplay-definitions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Separate authored definitions from mutable gameplay instances.
+> **Status: Needs Polish.** Separate authored definitions from mutable gameplay instances.
 
 Twenty weapons might all use the same firing system. Their magazine capacity, damage, spread and reload duration differ. A designer shouldn't need to change logic to alter each of those values.
 

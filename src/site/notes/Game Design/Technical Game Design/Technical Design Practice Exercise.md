@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-design-practice-exercise/","dg-note-properties":{},"title":"Technical Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original timed interaction contract exercise.
+> **Status: Needs Polish.** Original timed interaction contract exercise.
 
 ## Capacitor Lock
 

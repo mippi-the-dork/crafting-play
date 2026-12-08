@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/technical-game-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The technical designer's role and the problems it solves.
+> **Status: Needs Polish.** The technical designer's role and the problems it solves.
 
 A designer wants a heavy door that can be opened by two players together. An engineer can build a system to open it. Someone still has to work out how the two input requests are recognized, what happens when one player lets go, what the animation needs to communicate and which parts level designers need to author.
 

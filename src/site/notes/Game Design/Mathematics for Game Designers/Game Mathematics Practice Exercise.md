@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/game-mathematics-practice-exercise/","dg-note-properties":{},"title":"Game Mathematics Practice Exercise"}
 ---
 
-> **Status: Established.** Original worked exercise connecting math, tuning and verification.
+> **Status: Polished.** Original worked exercise connecting math, tuning and verification.
 
 ## Relay Turret
 

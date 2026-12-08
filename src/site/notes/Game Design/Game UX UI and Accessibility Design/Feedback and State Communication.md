@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/feedback-and-state-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on communicating action results and changes in game state.
+> **Status: Needs Polish.** Working chapter on communicating action results and changes in game state.
 
 The player presses the button to open a chest. The button prompt disappears, but the chest stays shut. Did the game accept the action? Is the chest locked? Is a server response pending? The player has no way to know.
 

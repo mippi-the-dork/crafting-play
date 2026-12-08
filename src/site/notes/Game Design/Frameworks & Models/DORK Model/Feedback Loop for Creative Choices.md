@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/feedback-loop-for-creative-choices/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers design patterns for responding to player creativity. More finished-game case studies are planned.
+> **Status: Needs Polish.** This page covers design patterns for responding to player creativity. More finished-game case studies are planned.
 
 If a player finds a clever way around a problem, the game needs to understand enough about what happened to respond appropriately. That doesn't mean the game has to congratulate them. Sometimes the response is an enemy reacting to a noise, a door opening because the player found another power source, or a character remembering what the player did.
 

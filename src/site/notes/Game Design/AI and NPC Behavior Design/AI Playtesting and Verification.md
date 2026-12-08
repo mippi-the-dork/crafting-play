@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-playtesting-and-verification/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing agent decisions, execution and player interpretation.
+> **Status: Needs Polish.** Working chapter on testing agent decisions, execution and player interpretation.
 
 A guard never spots the player. That could be correct because the player hid successfully, or the guard's sight might be broken. Testing only the resulting win or loss won't explain the difference.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/elemental-tetrad-model/elemental-tetrad-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The core model is established. The production workflows and cross-framework mappings on this page are Crafting Play applications, with further case studies planned.
+> **Status: Needs Polish.** The core model is established. The production workflows and cross-framework mappings on this page are Crafting Play applications, with further case studies planned.
 
 A perfectly tuned combat system can still feel terrible if the animation hides when an attack becomes dangerous. A beautifully lit level can be impossible to navigate. A great story can ask players to behave in a way the reward system actively discourages.
 

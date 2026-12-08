@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-loops-and-decision-making/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working reference for the decisions that repeat during a combat encounter.
+> **Status: Needs Polish.** Working reference for the decisions that repeat during a combat encounter.
 
 A combat loop isn't just press attack, deal damage, repeat. The player might notice a threat, choose where to stand, make a commitment, evaluate the result and reconsider their plan.
 

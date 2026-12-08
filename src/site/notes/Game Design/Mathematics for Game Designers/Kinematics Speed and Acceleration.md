@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/kinematics-speed-and-acceleration/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Predict idealized motion before testing it in a game.
+> **Status: Polished.** Predict idealized motion before testing it in a game.
 
 A moving platform starts at rest and speeds up to 4 meters per second in 2 seconds. If the acceleration stays constant, it accelerates at 2 meters per second squared.
 

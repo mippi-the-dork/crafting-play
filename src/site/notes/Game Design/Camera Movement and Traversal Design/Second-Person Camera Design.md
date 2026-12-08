@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/second-person-camera-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on games that separate the controlled character from the subject supplying the player's view.
+> **Status: Needs Polish.** Working chapter on games that separate the controlled character from the subject supplying the player's view.
 
 A character you control runs across a room. You see them through the eyes of a guard on the other side. When the guard turns to follow a sound, your view moves with the guard even though you still control your original character.
 

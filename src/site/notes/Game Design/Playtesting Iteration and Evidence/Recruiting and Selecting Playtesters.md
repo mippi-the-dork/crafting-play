@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/recruiting-and-selecting-playtesters/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes on participant selection and responsible preparation for playtesting.
+> **Status: Polished.** Practical notes on participant selection and responsible preparation for playtesting.
 
 Testing with your team is fast. But people who built the game already know how it works. They may also know which parts are unfinished and unconsciously compensate for them. If you're testing onboarding, those aren't the players you need. [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer playtesting]] adds group familiarity and role composition to the recruitment decisions. [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Usability testing]] needs participants with relevant experience and access needs for the particular task.
 

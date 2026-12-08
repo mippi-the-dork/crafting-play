@@ -4,7 +4,7 @@
 
 # Strategy
 
-> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Needs Polish.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Strategy games ask players to make decisions about competing goals, resources and future consequences. Tactical decisions tend to concern the immediate situation, while strategic decisions shape the conditions under which later situations happen. Most games contain some mixture of both. [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and resource management]] looks at the economic pressures that make competing plans matter. When decisions depend on other people, [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|cooperative mechanics]] offer ways to specify the relationship.
 

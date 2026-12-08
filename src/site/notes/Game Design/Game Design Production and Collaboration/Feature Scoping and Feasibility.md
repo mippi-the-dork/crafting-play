@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/feature-scoping-and-feasibility/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on estimating design work by its real production footprint.
+> **Status: Needs Polish.** Working chapter on estimating design work by its real production footprint.
 
 A new enemy isn't just one more entry in a roster. It might need movement and combat logic, a rig, animations, hit reactions, sound cues, encounter support, accessibility work and a way for QA to reproduce its failures.
 

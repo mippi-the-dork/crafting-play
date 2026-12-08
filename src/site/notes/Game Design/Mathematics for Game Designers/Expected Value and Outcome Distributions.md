@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/expected-value-and-outcome-distributions/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Look beyond the average when evaluating rewards and damage.
+> **Status: Polished.** Look beyond the average when evaluating rewards and damage.
 
 Two skills each deal 10 damage on average. One always deals 10. The other deals 20 half the time and zero the rest. They may contribute the same expected damage, but they play very differently when a player needs to finish an enemy with 5 health.
 

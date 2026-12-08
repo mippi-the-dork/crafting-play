@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/reusable-gameplay-components-and-patterns/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Build shared interaction behavior with explicit variation points.
+> **Status: Needs Polish.** Build shared interaction behavior with explicit variation points.
 
 Three doors need to open differently. One slides, one rotates and one dissolves. They might share the same locked, opening, open and closing states even though their presentation differs.
 

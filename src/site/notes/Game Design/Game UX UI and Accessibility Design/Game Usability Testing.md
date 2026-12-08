@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-usability-testing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing how people interpret and operate the game.
+> **Status: Needs Polish.** Working chapter on testing how people interpret and operate the game.
 
 A tester says an equipment menu feels awkward. Another says it works fine. Rather than deciding whose opinion is right, ask each to perform a specific task and observe what happens.
 

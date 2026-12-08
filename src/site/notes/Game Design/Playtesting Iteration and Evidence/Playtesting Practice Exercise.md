@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/playtesting-practice-exercise/","dg-note-properties":{},"title":"Playtesting Practice Exercise"}
 ---
 
-> **Status: Established.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
+> **Status: Polished.** Original practice study for Crafting Play. The example dataset is invented for teaching, not the result of human playtests.
 
 This exercise takes the paper version of [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex]] and gives you a concrete research question. You don't need an engine, a research lab or a large audience to practice the process. You do need a consistent procedure and an honest account of what the evidence can tell you.
 

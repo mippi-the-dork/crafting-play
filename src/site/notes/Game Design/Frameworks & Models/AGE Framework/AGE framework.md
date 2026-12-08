@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/age-framework/age-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page explains Roberto Dillon's published A.G.E. framework, followed by Crafting Play applications to prototyping, onboarding, controls and design diagnosis.
+> **Status: Needs Polish.** This page explains Roberto Dillon's published A.G.E. framework, followed by Crafting Play applications to prototyping, onboarding, controls and design diagnosis.
 
 A player can jump, dash and climb. Those are actions. Using them to navigate a room full of hazards is gameplay. The feeling of getting through a difficult room after several attempts is part of the player's experience. [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat loops]] offers a practical example of tracing actions through a repeated activity.
 

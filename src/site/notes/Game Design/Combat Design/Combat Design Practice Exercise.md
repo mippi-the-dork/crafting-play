@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-design-practice-exercise/","dg-note-properties":{},"title":"Combat Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original combat design exercise. This abstract model can be played on paper. It isn't a simulation of real combat or an existing video game's combat system.
+> **Status: Needs Polish.** Original combat design exercise. This abstract model can be played on paper. It isn't a simulation of real combat or an existing video game's combat system.
 
 ## Clearance Drill
 

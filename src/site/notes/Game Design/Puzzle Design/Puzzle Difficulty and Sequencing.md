@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-difficulty-and-sequencing/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on difficulty, knowledge dependencies and ordering puzzles.
+> **Status: Polished.** Chapter on difficulty, knowledge dependencies and ordering puzzles.
 
 Two puzzles take the same number of moves to solve. One has two obvious choices at every step. The other has six objects that can each be manipulated in different ways. The shortest path length is the same, but the player has a very different problem to work out. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how variable sequences can preserve the intended demands.
 

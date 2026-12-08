@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-directors-and-encounter-pacing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on coordinating encounters and pressure above the individual agent level.
+> **Status: Needs Polish.** Working chapter on coordinating encounters and pressure above the individual agent level.
 
 A director looks at the current experience and chooses whether to introduce an encounter, create a recovery interval or change the mix of threats. It isn't the same as an enemy deciding where to move.
 

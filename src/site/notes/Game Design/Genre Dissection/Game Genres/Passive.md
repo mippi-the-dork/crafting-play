@@ -4,7 +4,7 @@
 
 # Passive
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Passive experiences are a broad descriptive grouping for games or interactive works that demand relatively little continuous input. Idle and incremental games may involve strategic choices separated by automated progress. Relaxation games, ambient art and non-interactive media can instead focus on observation, atmosphere or expression. They don't all share a progression loop.
 

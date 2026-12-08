@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/parameters-units-and-tuning-ranges/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Choose parameters that describe the intended behavior.
+> **Status: Needs Polish.** Choose parameters that describe the intended behavior.
 
 A movement system exposes a jump impulse, gravity scale and maximum vertical speed. A designer wants a jump that's one meter high and takes 0.4 seconds to reach its apex. The existing parameters are valid from an implementation perspective but make that design question harder to answer.
 

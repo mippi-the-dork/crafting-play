@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/identifying-core-emotions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
+> **Status: Needs Polish.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
 A core emotion is a feeling you want players to experience repeatedly or at particularly important moments in a game. It's a design target, not a promise that every player will feel the same way. [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Interviews]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]] help distinguish intended emotion from what players report.
 

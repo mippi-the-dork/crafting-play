@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-pacing-and-intensity/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on how demands and activities change across spaces and time.
+> **Status: Polished.** Chapter on how demands and activities change across spaces and time.
 
 Imagine a level where every room contains a fight. The first might be exciting. The sixth might be exhausting, or simply become routine. If the game never gives the player room to recover, the most demanding encounter has little contrast with everything around it. [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|Procedural pacing]] considers how to preserve the spacing and sequence of activities when the layout changes. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] considers which information and decisions compete during these moments.
 

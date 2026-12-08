@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/community-feedback-and-patch-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Players don't read internal design briefs. They experience what changes and decide whether the explanations match the game.
 

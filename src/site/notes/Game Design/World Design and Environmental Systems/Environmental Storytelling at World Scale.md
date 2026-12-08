@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/environmental-storytelling-at-world-scale/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on communicating history and change across connected places.
+> **Status: Needs Polish.** Working chapter on communicating history and change across connected places.
 
 A player finds a broken water pump, then sees abandoned fields, then reaches a settlement using stored water. No single room needs to explain the entire disaster. The relationship between places tells the story.
 

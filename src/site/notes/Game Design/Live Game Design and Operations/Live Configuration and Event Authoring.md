@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-configuration-and-event-authoring/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Live configuration lets a team change supported values and schedules without rebuilding every client. It's still a release. A bad data edit can break the game as thoroughly as a bad code change.
 

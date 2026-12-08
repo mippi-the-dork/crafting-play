@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/managing-design-changes/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on controlling the impact of changes without preventing experimentation.
+> **Status: Needs Polish.** Working chapter on controlling the impact of changes without preventing experimentation.
 
 We want to make the scanner work through walls. That's a small sentence with a potentially large production footprint.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/gameplay-timing-and-simulation-boundaries/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Distinguish simulation time, real time and presentation.
+> **Status: Needs Polish.** Distinguish simulation time, real time and presentation.
 
 A poison effect applies 10 damage every second for five seconds. Does it tick immediately? Does the final tick happen exactly as the effect expires? If the player pauses the game for a minute, does it still expire?
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/among-us-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study examines standard Classic-mode play in Among Us. Optional role settings and other modes can change the analysis.
+> **Status: Polished.** This case study examines standard Classic-mode play in Among Us. Optional role settings and other modes can change the analysis.
 
 Among Us (Innersloth, 2018) gives players an unusual problem. The people who appear to share your goal may be working against you. Information is incomplete, conversation changes beliefs and a safe-looking action may become dangerous depending on where somebody else goes. Compare the role of communication here with the group contributions in the [[Game Design/Theory/Case Studies/Upcoming Case Studies/World of Warcraft - Game Theory\|World of Warcraft case study]], where players can share a goal without having identical personal incentives. See [[Game Design/Multiplayer Design/Asymmetric Gameplay\|asymmetric gameplay]] and [[Game Design/Multiplayer Design/Player Communication\|player communication]] for the design problems behind those interactions.
 

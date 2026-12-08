@@ -4,7 +4,7 @@
 
 # Educational - Informative
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Educational games are designed with a learning objective, rather than simply containing facts or depicting a believable world. Players can learn from entertainment games too, but an educational claim needs evidence beyond successful play. [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching puzzle mechanics]] provides a small example of testing transfer to a new problem, rather than just repeating a demonstrated answer.
 

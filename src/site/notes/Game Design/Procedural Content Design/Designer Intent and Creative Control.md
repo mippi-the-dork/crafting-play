@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/designer-intent-and-creative-control/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on translating experience goals into rules that designers can inspect and change.
+> **Status: Needs Polish.** Working chapter on translating experience goals into rules that designers can inspect and change.
 
 "We want every run to feel different, with a growing sense of tension before the extraction." That's a reasonable design goal, but it isn't a specification for a generator. What should change? What does tension mean here? How do we know when a run has failed to deliver?
 

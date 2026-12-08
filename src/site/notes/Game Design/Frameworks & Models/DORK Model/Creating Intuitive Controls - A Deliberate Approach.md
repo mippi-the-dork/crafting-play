@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/creating-intuitive-controls-a-deliberate-approach/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies Deliberate Design and Reliable Consistency from Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to input design.
+> **Status: Needs Polish.** This page applies Deliberate Design and Reliable Consistency from Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to input design.
 
 The player presses a button to vault a low wall. Instead, their character opens a nearby door. Both actions use the same button, the game recognizes the input correctly, and neither feature has a bug when tested on its own. [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle accessibility]] looks at separating input demands from the intended reasoning challenge. See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|input design]] for context conflicts, remapping and alternative inputs.
 

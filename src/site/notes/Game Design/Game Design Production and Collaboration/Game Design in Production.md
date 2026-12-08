@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/game-design-in-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the designer's role from discovery through release.
+> **Status: Needs Polish.** Working chapter on the designer's role from discovery through release.
 
 A designer can write a great interaction spec, hand it off, and still end up with a mechanic nobody enjoys. The design work isn't done when the document is done. You need to see it running in context, work through the problems with the team and decide what needs to change.
 

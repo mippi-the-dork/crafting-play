@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/acceptance-criteria-and-working-with-qa/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on specifying observable behavior and collaborating on verification.
+> **Status: Needs Polish.** Working chapter on specifying observable behavior and collaborating on verification.
 
 "Make the door work" isn't a testable requirement. "When the player activates the unlocked door, it opens, permits passage and remains open until the specified close event" gives QA something to check.
 

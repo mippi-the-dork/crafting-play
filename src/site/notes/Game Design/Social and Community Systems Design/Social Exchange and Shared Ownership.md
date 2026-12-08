@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-exchange-and-shared-ownership/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A shared inventory is a social contract as well as an economy. If anyone can take every item, the group needs to understand that's possible. If the game promises a personal reward, don't put it in a container that another person can empty.
 

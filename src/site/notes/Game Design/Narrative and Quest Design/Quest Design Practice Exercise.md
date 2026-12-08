@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/quest-design-practice-exercise/","dg-note-properties":{},"title":"Quest Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original practice project. Build this quest on paper or with simple prototype tools before adding production assets.
+> **Status: Needs Polish.** Original practice project. Build this quest on paper or with simple prototype tools before adding production assets.
 
 ## Last Transmission
 

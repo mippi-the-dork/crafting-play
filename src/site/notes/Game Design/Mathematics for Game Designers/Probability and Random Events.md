@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/probability-and-random-events/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Reason about what can happen and how often.
+> **Status: Polished.** Reason about what can happen and how often.
 
 A lockpick succeeds with probability 0.3 on each attempt. A player fails three times. That doesn't mean the next attempt is now guaranteed to work. If the attempts are independent and the chance remains fixed, each attempt still has probability 0.3.
 

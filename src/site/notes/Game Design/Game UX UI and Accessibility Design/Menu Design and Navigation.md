@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/menu-design-and-navigation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on menus, screen flows and focus behavior across input methods.
+> **Status: Needs Polish.** Working chapter on menus, screen flows and focus behavior across input methods.
 
 A player opens the inventory with a controller, selects a weapon and opens its details. They press Back, and the menu returns to the first item rather than the weapon they were inspecting. Now they have to find it again.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/design-reviews-and-feedback/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on getting useful decisions from design reviews.
+> **Status: Needs Polish.** Working chapter on getting useful decisions from design reviews.
 
 A review where ten people list things they'd change isn't necessarily a useful design review. If the designer leaves with twenty contradictory action items, the team has made the problem bigger.
 

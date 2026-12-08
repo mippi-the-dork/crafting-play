@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/traversal-mechanics-and-abilities/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on traversal as a system of capabilities and route choices.
+> **Status: Needs Polish.** Working chapter on traversal as a system of capabilities and route choices.
 
 Traversal is more than getting the player from one location to another. It can be the game itself. Grappling, swimming, climbing, flying, sliding and dashing change which routes are possible, how long they take and what the player risks along the way.
 

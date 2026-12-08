@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/aligning-player-expectations-through-iterative-prototyping/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers the practical process. More production case studies are planned.
+> **Status: Needs Polish.** This page covers the practical process. More production case studies are planned.
 
 A prototype is a way to answer a question before committing to the cost of building the real thing. If you're developing an RPG, you probably don't need a finished character model, a skill tree and six enemy types to find out whether your basic attack and dodge mechanics work together. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] can help you identify the assumptions worth testing before those features become production commitments. The [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Signal Station exercise]] is a small example of testing rules on paper before building an engine prototype. [[Game Design/Level and Encounter Design/Greyboxing and Blockouts\|Greyboxing]] is the corresponding approach for testing spatial hypotheses in a playable level. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] develops this distinction between the question and the kind of prototype needed.
 

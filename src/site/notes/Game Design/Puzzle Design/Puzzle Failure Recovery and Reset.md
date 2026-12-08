@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-failure-recovery-and-reset/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on recovery, reversibility and the cost of a wrong attempt.
+> **Status: Polished.** Chapter on recovery, reversibility and the cost of a wrong attempt.
 
 The player pushes a heavy block into a corner and can no longer move behind it. The exit is still locked. The game hasn't told them they've made the puzzle unsolvable, so they spend ten minutes searching for a different switch.
 

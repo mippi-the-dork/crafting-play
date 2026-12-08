@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/crafting-and-conversion-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on crafting, recipe graphs and production constraints.
+> **Status: Needs Polish.** Working notes on crafting, recipe graphs and production constraints.
 
 A player gathers five ingredients, presses a button, gets a slightly better sword and throws away their old one. If every recipe works like that, ask whether gathering and conversion actually create decisions or just make a shop take longer.
 

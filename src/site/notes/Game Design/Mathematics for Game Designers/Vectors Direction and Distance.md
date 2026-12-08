@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/vectors-direction-and-distance/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Use points and vectors to describe spatial gameplay.
+> **Status: Polished.** Use points and vectors to describe spatial gameplay.
 
 An enemy is at (2, 1) and the player is at (5, 5), in meters. How far apart are they? Which way should the enemy turn? Subtract the two positions to get a displacement from enemy to player.
 

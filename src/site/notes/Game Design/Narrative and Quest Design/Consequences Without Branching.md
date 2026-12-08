@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/consequences-without-branching//","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on recognizing player decisions through state, presentation and authored responses without duplicating whole story paths.
+> **Status: Needs Polish.** Working chapter on recognizing player decisions through state, presentation and authored responses without duplicating whole story paths.
 
 A quest always ends with the same ferry departing. That doesn't mean every player has the same experience. What they accomplished before departure can affect the world, the people they leave behind and how they understand the ending.
 

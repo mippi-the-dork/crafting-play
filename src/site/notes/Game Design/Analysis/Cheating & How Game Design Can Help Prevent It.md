@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/analysis/cheating-and-how-game-design-can-help-prevent-it/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a design-focused working analysis. The ten categories are hypotheses for exploring incentives, not a validated psychological taxonomy or a way to identify individual cheaters.
+> **Status: Needs Polish.** This is a design-focused working analysis. The ten categories are hypotheses for exploring incentives, not a validated psychological taxonomy or a way to identify individual cheaters.
 
 A designer can't fix every kind of cheating by making the game more enjoyable. But we can reduce opportunities for unfair play, remove avoidable incentives and help players understand the rules. Security, online engineering, QA, moderation and platform teams need to be involved from the beginning. For the player-facing side of the problem, [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|the player trust guide]] examines the difference between fair rules, reliable communication and the player's confidence in both. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] develops the design specification for valid resource balances, item ownership and repeated transactions. Related design work includes [[Game Design/Multiplayer Design/Competitive Integrity\|competitive integrity]] and [[Game Design/Multiplayer Design/Griefing Prevention and Player Safety\|griefing prevention and player safety]].
 

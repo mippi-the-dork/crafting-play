@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/vehicle-handling-and-game-feel/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and test cases.
+> **Status: Needs Polish.** Working chapter with practical examples and test cases.
 
 Driving isn't just character movement at a higher speed. The player steers a vehicle that has a heading, a velocity, a turning limit and some relationship to the surface. A heavy truck, an arcade kart and a spacecraft may all move fast, but they offer different kinds of control.
 

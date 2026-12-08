@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/rates-time-and-frame-independence/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Express continuous rates and discrete updates without mixing units.
+> **Status: Polished.** Express continuous rates and discrete updates without mixing units.
 
 A player regenerates 12 health per second. A naive script adds 12 health every rendered frame. At 30 frames per second that's 360 health per second. At 60 it's 720. The rule is tied to display frequency instead of time.
 

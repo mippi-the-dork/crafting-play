@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/analysis-of-successful-game-designs/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The case studies are working analyses, not claims about the developers' original intent or proof of what caused a game's commercial success.
+> **Status: Needs Polish.** The case studies are working analyses, not claims about the developers' original intent or proof of what caused a game's commercial success.
 
 Pick a game you know well. What decisions do you make repeatedly? What changes when someone else makes a decision? And what makes you want to try again? Those questions are related, but they don't all belong to the same field of study. [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting fundamentals]] distinguishes observed play from conclusions drawn about the design.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-rules-constraints-and-solution-spaces/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on puzzle state, legal actions, constraints and solution verification.
+> **Status: Polished.** Chapter on puzzle state, legal actions, constraints and solution verification.
 
 A player pushes a box onto a plate. Does the door stay open after they move the box? Can two objects activate the plate together? Do heavy objects count differently from light ones? For generated puzzles, [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|content constraints]] and [[Game Design/Procedural Content Design/Generation Validation and Repair\|validation]] apply similar reasoning to whole families of candidates.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/social-npcs-and-relationships/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on creating understandable social behavior and interactions.
+> **Status: Needs Polish.** Working chapter on creating understandable social behavior and interactions.
 
 A character refuses to trade because the player attacked a member of their group. Another character still offers help because they have a different relationship. The interesting part is how the player understands those distinctions.
 

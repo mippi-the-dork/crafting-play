@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/cross-disciplinary-collaboration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on solving shared gameplay problems without prescribing another discipline's work.
+> **Status: Needs Polish.** Working chapter on solving shared gameplay problems without prescribing another discipline's work.
 
 A heavy door is supposed to communicate that it takes effort to open. Design has set the duration, animation has made a convincing movement, audio has added a heavy scrape, and engineering has wired the state. But the player can sprint away halfway through and the door stays locked forever.
 

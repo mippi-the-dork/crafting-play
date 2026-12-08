@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/visual-hierarchy-and-information-density/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on organizing visual attention and presenting dense information during play.
+> **Status: Needs Polish.** Working chapter on organizing visual attention and presenting dense information during play.
 
 A crafting screen has a price, a description, five stats, a preview, a list of required materials and a button. All of them use the same size, color and weight. The player has to read nearly everything to find the one missing ingredient.
 

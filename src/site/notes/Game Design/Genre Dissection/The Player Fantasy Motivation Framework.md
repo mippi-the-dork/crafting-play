@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-player-fantasy-motivation-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a Crafting Play framework for connecting intended player experience to genre, mechanics and session design. Its categories, matrices and scorecards are local design tools, informed by research but not validated psychological measurements.
+> **Status: Needs Polish.** This is a Crafting Play framework for connecting intended player experience to genre, mechanics and session design. Its categories, matrices and scorecards are local design tools, informed by research but not validated psychological measurements.
 
 A player who wants to feel like a resourceful survivor might enjoy being underpowered, scraping together supplies and finding a way out of danger. A player who wants to feel like a legendary warrior might enjoy cutting through a room full of enemies. Both could be playing the same underlying combat system. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] develops how a fantasy becomes a set of authored and expressive opportunities during play. [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|Build design]] shows how a fantasy can become a specific play style with strengths and limitations. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat design fundamentals]] develops how a combat fantasy translates into specific player behavior.
 

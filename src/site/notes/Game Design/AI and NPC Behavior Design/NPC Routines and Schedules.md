@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/npc-routines-and-schedules/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on creating repeatable daily activity that supports gameplay and believable places.
+> **Status: Needs Polish.** Working chapter on creating repeatable daily activity that supports gameplay and believable places.
 
 An NPC walks to work every morning, but the player never sees the journey and only cares whether the shop is open. Simulating the entire day in detail may not be worth the cost.
 

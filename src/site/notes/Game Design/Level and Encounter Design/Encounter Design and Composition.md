@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/encounter-design-and-composition/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes on building encounters from space, objectives and gameplay rules.
+> **Status: Polished.** Practical notes on building encounters from space, objectives and gameplay rules.
 
 An encounter is a situation that asks the player to respond. Combat is one kind of encounter. Crossing a moving hazard, negotiating with a character, operating several machines under pressure and coordinating a group traversal are encounters too. [[Game Design/Puzzle Design/Puzzle Design Fundamentals\|Puzzle fundamentals]] gives you another way to specify an encounter where reasoning is the main challenge. [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural encounter design]] specifies which combinations of encounters, spaces and player capabilities are compatible.
 

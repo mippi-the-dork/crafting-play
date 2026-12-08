@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/ranged-combat-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to ranged combat, fictional aiming mechanics and pressure at a distance.
+> **Status: Needs Polish.** Working introduction to ranged combat, fictional aiming mechanics and pressure at a distance.
 
 The player fires at an enemy and moves behind cover. The enemy responds by taking a different position. Good ranged combat can create a constant negotiation over distance, visibility and when to expose yourself.
 

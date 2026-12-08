@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/environmental-storytelling/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Introduction to the relationship between spatial design and narrative.
+> **Status: Polished.** Introduction to the relationship between spatial design and narrative.
 
 A room can tell a story before anybody speaks. A workbench with tools left halfway through a repair suggests something different from one that's been emptied and cleaned. A barricade facing inward tells the player that somebody was worried about what was inside, provided the space makes that interpretation plausible. [[Game Design/Narrative and Quest Design/Narrative Pacing\|Narrative pacing]] helps decide which story facts need to reach the player during traversal and which can remain discoveries. If that detail also supplies evidence for a puzzle, decide how players can discover and interpret it using [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|clue design]]. [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences\|Authored moments in procedural content]] considers which spatial and narrative relationships to preserve when the surrounding layout can change.
 

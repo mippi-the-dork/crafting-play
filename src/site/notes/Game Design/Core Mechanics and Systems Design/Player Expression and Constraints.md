@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-expression-and-constraints//","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on allowing players to express intentions through rules, actions and constraints.
+> **Status: Polished.** Chapter on allowing players to express intentions through rules, actions and constraints.
 
 Two players complete the same mission. One carefully avoids damage to the town. The other makes the fastest possible rescue. If the game recognizes both approaches, the mission can support different ways of playing without needing two entirely different stories.
 

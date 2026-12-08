@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/party-formation-and-group-continuity/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A party is a group of players who agree to play together. Design what happens before the activity starts, while it's running and after the result. The game should not surprise players about who can join or what the leader can do.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/boss-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to boss encounters, phases and distinctive combat challenges.
+> **Status: Needs Polish.** Working guide to boss encounters, phases and distinctive combat challenges.
 
 A boss with three times the health of an ordinary enemy doesn't automatically create a more interesting encounter. If the player learns everything they need in the first ten seconds, the rest may be repetition.
 

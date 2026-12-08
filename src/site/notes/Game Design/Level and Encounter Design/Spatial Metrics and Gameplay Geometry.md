@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/spatial-metrics-and-gameplay-geometry/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Practical notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
+> **Status: Polished.** Practical notes on measuring space in relation to the game's actual rules. All numerical examples are illustrative.
 
 A two-meter doorway isn't automatically a good doorway. A character may fit through it while the camera clips the wall. Two players may need to pass each other. An enemy may be taller than the character. Measure what has to work, not just what looks right. [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|Spatial puzzles]] uses these measurements to test movement requirements and interaction relationships. Use [[Game Design/Procedural Content Design/Procedural Level and World Design\|procedural level design]] to examine why a connected room graph still needs geometry and traversal validation.
 

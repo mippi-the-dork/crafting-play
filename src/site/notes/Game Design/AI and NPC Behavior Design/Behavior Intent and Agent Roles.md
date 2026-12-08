@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/behavior-intent-and-agent-roles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on specifying what an agent contributes to play.
+> **Status: Needs Polish.** Working chapter on specifying what an agent contributes to play.
 
 A designer asks for a smarter enemy. That's difficult to act on. A better request is that the enemy should retreat when isolated, seek an ally and then return with support.
 

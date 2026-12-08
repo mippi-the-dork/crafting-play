@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/player-identity-and-role/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on the player's relationship to their character and role.
+> **Status: Needs Polish.** Working notes on the player's relationship to their character and role.
 
 The player might control a defined character with established beliefs, a customizable avatar or a whole group of agents. Each arrangement changes what kind of choices make sense and what players expect the game to recognize.
 

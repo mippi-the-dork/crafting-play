@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-agency-and-meaningful-choices/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on designing meaningful narrative choices and consequences.
+> **Status: Needs Polish.** Working notes on designing meaningful narrative choices and consequences.
 
 Agency isn't the number of branches on a dialogue graph. It's the ability to act with intent and see that the action makes a meaningful difference within the game. The game can constrain a choice and still support agency. It can also promise a hundred choices that have no recognizable effect.
 

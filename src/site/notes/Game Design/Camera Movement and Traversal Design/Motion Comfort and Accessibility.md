@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/motion-comfort-and-accessibility/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on reducing avoidable barriers in movement, camera behavior and controls.
+> **Status: Needs Polish.** Working chapter on reducing avoidable barriers in movement, camera behavior and controls.
 
 Some players can enjoy a fast game but can't play for long when the camera shakes, swings or moves with every step. Others can track the scene but struggle with the precise stick motions required to keep the camera and character pointed in useful directions.
 

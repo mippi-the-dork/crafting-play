@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/seasonal-design-and-progression/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A season is a bounded period of content, rules or progression. It can offer a fresh challenge, storyline or different way to play. It doesn't need to reset the whole game.
 

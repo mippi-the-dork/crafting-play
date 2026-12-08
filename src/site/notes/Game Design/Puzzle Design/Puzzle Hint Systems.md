@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-hint-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on optional guidance that helps players recover without unnecessarily solving the puzzle for them.
+> **Status: Polished.** Chapter on optional guidance that helps players recover without unnecessarily solving the puzzle for them.
 
 Someone's been looking at the right door for several minutes. They know it needs power, but they haven't realized that the lift no longer needs power once it reaches its destination. A message telling them to "find a power source" isn't useful. They already know that. [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive load]] helps identify whether a player needs a reasoning hint or a more readable presentation of information they already have.
 

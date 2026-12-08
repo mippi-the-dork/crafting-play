@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/team-composition-and-player-roles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on responsibilities, composition and contribution in team games.
+> **Status: Needs Polish.** Working chapter on responsibilities, composition and contribution in team games.
 
 A support character can heal everyone on the team. That doesn't mean the person playing support has interesting decisions. If the only sensible thing to do is follow the strongest teammate and press heal whenever it's available, the role is doing a job without giving its player much of a game.
 

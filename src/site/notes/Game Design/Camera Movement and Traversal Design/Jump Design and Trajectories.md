@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/jump-design-and-trajectories/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on choosing jump height, timing, reach and landing behavior.
+> **Status: Needs Polish.** Working chapter on choosing jump height, timing, reach and landing behavior.
 
 A jump has several jobs. It needs to move the character, feel responsive, show a readable trajectory and give the player enough information to judge where they'll land.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-safety-defaults-and-privacy/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Social safety starts with who can reach whom, what information is visible and how a player can end contact. These decisions belong in the interaction specification, not just the moderation backlog.
 

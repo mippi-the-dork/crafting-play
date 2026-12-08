@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/economy-balance-and-inflation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working reference for diagnosing economy balance over time and across player groups.
+> **Status: Needs Polish.** Working reference for diagnosing economy balance over time and across player groups.
 
 Players have twice as much gold as they did last season. Does that mean the game has inflation? Not necessarily. If the items they buy cost the same and remain useful, their purchasing power has increased. If the same basket of goods now costs more, purchasing power per unit of currency has fallen. For differences in ability and access between players, see [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]].
 

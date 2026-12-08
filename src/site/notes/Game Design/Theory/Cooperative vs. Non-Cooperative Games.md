@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/cooperative-vs-non-cooperative-games/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page explains cooperative and non-cooperative game theory, then applies the distinction to cooperative and competitive gameplay.
+> **Status: Needs Polish.** This page explains cooperative and non-cooperative game theory, then applies the distinction to cooperative and competitive gameplay.
 
 Two players are trying to survive a raid. One can spend their last medkit saving the other. They share an objective, but the resource belongs to one player. Should they help? For practical ways to support teammates, see [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|cooperative mechanics]]. That chapter uses cooperation in the everyday gameplay sense.
 

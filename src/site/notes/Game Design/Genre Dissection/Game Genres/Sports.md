@@ -4,7 +4,7 @@
 
 # Sports
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Sports games adapt competition, physical abilities, rules and teamwork into player-controlled systems. Some reproduce a sport's detailed rules, while others use its recognizable structure to create new kinds of play.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-design-documentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working documentation guide for playable narrative.
+> **Status: Needs Polish.** Working documentation guide for playable narrative.
 
 A quest document can describe a moving story and still leave the implementer guessing what happens if the player leaves halfway through. Narrative documentation needs to explain both what the story means and how the game behaves.
 

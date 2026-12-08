@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/level-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Introduction to designing playable spaces. Examples are original unless attributed.
+> **Status: Polished.** Introduction to designing playable spaces. Examples are original unless attributed.
 
 Imagine two identical enemies with the same behavior. Put one at the end of a long corridor and the other just around a corner. The player faces a different problem in each case. The enemies haven't changed. Their relationship to the player and the space has.
 

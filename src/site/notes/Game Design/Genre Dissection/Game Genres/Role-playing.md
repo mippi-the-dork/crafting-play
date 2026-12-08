@@ -4,7 +4,7 @@
 
 # Role-playing
 
-> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Needs Polish.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Role-playing games (RPGs) let players inhabit and develop characters whose abilities, choices or relationships affect what happens. Character statistics, equipment, narrative decisions and party composition are common ways of supporting that experience. Not every RPG has branching dialogue, combat or a level system. [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Branching and reactive narratives]] addresses the content and state costs of supporting different character choices. [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|Character builds]] explores how equipment and abilities can support different roles without turning every choice into a raw stat ranking. [[Game Design/Combat Design/Weapons and Ability Design\|Weapons and abilities]] explores the action roles behind equipment and build decisions. In multiplayer RPGs, [[Game Design/Multiplayer Design/Team Composition and Player Roles\|team roles]] and [[Game Design/Multiplayer Design/Multiplayer Progression\|shared progression issues]] affect how those characters play together. When RPG content varies, [[Game Design/Procedural Content Design/Procedural Mission Design\|procedural mission design]] considers the dependencies between quests, locations and characters.
 

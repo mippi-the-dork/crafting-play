@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/defining-emotional-objectives-in-game-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
+> **Status: Needs Polish.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
 An emotional objective describes what you want the player to feel, when you want that experience to occur, and the circumstances that might support it. Write it so the people building the game can use it to make decisions. The [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation Framework]] helps distinguish an imagined role or experience from an individual feeling you might target during that experience.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-clue-design-and-information/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on clue structure, visibility and interpretation.
+> **Status: Polished.** Chapter on clue structure, visibility and interpretation.
 
 A player finds a photograph of three people in uniforms. They can see their names, their ranks and a wall clock behind them. Which detail matters? If the intended answer comes from the clock, there's no reason yet to assume the player will look at it rather than the uniforms.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-documentation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to communicating combat behavior across disciplines and keeping content maintainable.
+> **Status: Needs Polish.** Working guide to communicating combat behavior across disciplines and keeping content maintainable.
 
 An attack isn't implemented by writing "heavy strike" in a design document. Someone has to know when it becomes active, what happens on contact, which states it affects and how it interacts with every other action. [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural encounter design]] looks at how authored threats can be composed without dropping their gameplay requirements.
 

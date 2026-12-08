@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/generation-validation-and-repair/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on checking generated content and deciding what to do when it fails.
+> **Status: Needs Polish.** Working chapter on checking generated content and deciding what to do when it fails.
 
 A generator places a mandatory objective behind a door without generating a way to open the door. The design team adds a repair that spawns a key beside the entrance. Now the mission is technically completable, but the intended search for the key disappears.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/asynchronous-social-play/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Asynchronous social play allows people to affect one another without needing to be present at the same time. A message, ghost replay, shared project or delayed gift can connect players with different schedules.
 

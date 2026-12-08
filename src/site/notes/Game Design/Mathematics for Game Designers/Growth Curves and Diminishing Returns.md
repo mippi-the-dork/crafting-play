@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/growth-curves-and-diminishing-returns/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Tune how costs and benefits change across progression.
+> **Status: Polished.** Tune how costs and benefits change across progression.
 
 A character gains strength by upgrading gear. If each upgrade doubles its damage, balancing later encounters becomes very different from adding 5 damage per level. Neither curve is automatically bad. They support different progression experiences and impose different demands on content.
 

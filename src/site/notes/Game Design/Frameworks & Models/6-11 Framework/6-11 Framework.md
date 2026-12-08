@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/6-11-framework/6-11-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Roberto Dillon introduced the 6-11 Framework in *On the Way to Fun* (2010) and described it in a 2011 conference paper.
+> **Status: Needs Polish.** Roberto Dillon introduced the 6-11 Framework in *On the Way to Fun* (2010) and described it in a 2011 conference paper.
 
 A designer can make a combat encounter mechanically sound and still miss the intended emotional experience. The player may understand every rule but feel bored rather than threatened. Dillon's framework gives you a vocabulary for investigating that gap. [[Game Design/Combat Design/Combat Design Fundamentals\|Combat design fundamentals]] connects that intended emotion to specific interactions and conditions the designer can test.
 

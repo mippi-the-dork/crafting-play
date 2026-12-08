@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/animation-and-gameplay-integration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and test cases.
+> **Status: Needs Polish.** Working chapter with practical examples and test cases.
 
 You press dodge and the animation begins to crouch, but the character hasn't moved or become protected yet. The pose looks great. The dodge still fails. Design and animation need to agree on what the player can actually do during that pose.
 

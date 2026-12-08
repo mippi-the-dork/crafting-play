@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/enemy-archetypes-and-behaviors/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to enemy roles, behavior and the design of readable threats.
+> **Status: Needs Polish.** Working guide to enemy roles, behavior and the design of readable threats.
 
 An enemy that walks toward the player and attacks can be useful. Give it more health, another attack and a different appearance, and you may still have an enemy asking exactly the same question.
 

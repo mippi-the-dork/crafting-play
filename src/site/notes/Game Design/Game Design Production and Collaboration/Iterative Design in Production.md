@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/iterative-design-in-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on continuing to find and improve play once other disciplines depend on the feature.
+> **Status: Needs Polish.** Working chapter on continuing to find and improve play once other disciplines depend on the feature.
 
 Early prototypes can change every hour. Later, changing jump height can break hundreds of ledges, animations, enemy attacks and tutorial prompts. You still need to learn from play, but the cost of changing a shared rule has changed.
 

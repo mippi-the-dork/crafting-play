@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/spreadsheets-and-balance-models/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use tables to make design calculations inspectable and testable.
+> **Status: Needs Polish.** Use tables to make design calculations inspectable and testable.
 
 A spreadsheet can answer whether a reward schedule covers the expected cost of an upgrade before a prototype has an inventory screen. It cannot tell you whether players actually choose to save for that upgrade.
 

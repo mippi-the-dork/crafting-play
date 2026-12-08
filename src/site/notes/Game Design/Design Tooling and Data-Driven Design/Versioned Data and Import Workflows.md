@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/versioned-data-and-import-workflows/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Move authored data between tools without losing intent.
+> **Status: Needs Polish.** Move authored data between tools without losing intent.
 
 A designer edits damage values in a spreadsheet while someone else changes the same weapon definitions in the editor. The next import overwrites the newer edits. Neither person intended to replace the other's work.
 

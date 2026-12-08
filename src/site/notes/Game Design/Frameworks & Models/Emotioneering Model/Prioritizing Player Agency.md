@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/prioritizing-player-agency/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page combines research on agency in games with Crafting Play guidance for designing meaningful actions and choices.
+> **Status: Needs Polish.** This page combines research on agency in games with Crafting Play guidance for designing meaningful actions and choices.
 
 Giving a player a choice between two dialogue options doesn't necessarily give them more agency. If neither option expresses what they want to do, or the game reacts to both in a way that contradicts their expectations, the choice might feel like an obstacle. When a choice affects a story, [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|narrative agency]] helps distinguish what the player controls from what the game promises will happen. [[Game Design/Combat Design/Combat Loops and Decision Making\|Combat loops]] considers meaningful action opportunities under time and resource pressure.
 

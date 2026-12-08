@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-experimentation-and-guardrails/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 An A/B test compares versions under a controlled allocation of players. It's not simply a dashboard comparing before and after a patch. Random assignment can provide stronger evidence about a change if the groups are otherwise comparable.
 

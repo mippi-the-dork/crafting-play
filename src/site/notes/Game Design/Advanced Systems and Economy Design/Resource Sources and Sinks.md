@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/resource-sources-and-sinks/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working reference for accounting for resource creation, movement and removal.
+> **Status: Needs Polish.** Working reference for accounting for resource creation, movement and removal.
 
 You add repair costs to a multiplayer game to reduce the amount of gold in circulation. The person receiving the repair payment is another player. Gold moved from one account to another. It didn't leave the economy.
 

@@ -4,7 +4,7 @@
 
 # Sandbox - Open World
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Sandbox and open world are related, not identical. An open world gives players access to a large space with relatively flexible routes or objectives. A sandbox emphasizes tools and systems players can combine toward their own goals. A game can offer either without the other. [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical paths and optional exploration]] separates required progression from choices about movement and discovery. [[Game Design/Procedural Content Design/Procedural Level and World Design\|Procedural world design]] examines the constraints involved when parts of a world are generated.
 

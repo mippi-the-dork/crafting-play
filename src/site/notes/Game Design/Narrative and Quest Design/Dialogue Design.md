@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/dialogue-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on designing dialogue as an interaction.
+> **Status: Needs Polish.** Working notes on designing dialogue as an interaction.
 
 A conversation in a game isn't simply a scene that a player gets to read. The player might interrupt it, choose a response, return later or know something the other character doesn't. Even a conversation with no selectable choices needs to account for what the game is doing around it. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] considers dialogue presentation, speaker identification and alternate ways to access information.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/authoring-defaults-and-validation-rules/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Give authors useful defaults and actionable errors.
+> **Status: Needs Polish.** Give authors useful defaults and actionable errors.
 
 An encounter spawner has a minimum wave size of 6 and a maximum of 3. Both fields may individually be within their allowed ranges, but the combination doesn't make sense.
 

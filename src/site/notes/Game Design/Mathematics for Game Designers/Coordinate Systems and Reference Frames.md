@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/coordinate-systems-and-reference-frames/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Understand where a position or direction is measured.
+> **Status: Polished.** Understand where a position or direction is measured.
 
 A character walks forward while the camera rotates. Forward relative to the character might no longer be forward relative to the camera. Both directions are valid. They describe different reference frames.
 

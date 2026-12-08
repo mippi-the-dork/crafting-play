@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/sustaining-emotional-peaks/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page examines how to preserve the significance of emotionally intense moments without keeping players at maximum intensity.
+> **Status: Needs Polish.** This page examines how to preserve the significance of emotionally intense moments without keeping players at maximum intensity.
 
 A chase can be frightening when the player doesn't know whether they'll make it to safety. Extend the same chase for another ten minutes without changing the situation, and the player may start thinking about the controls, the route or how long the sequence is taking instead of the threat.
 

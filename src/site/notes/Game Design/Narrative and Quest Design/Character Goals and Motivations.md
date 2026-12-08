@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/character-goals-and-motivations/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes about designing characters whose goals create playable situations.
+> **Status: Needs Polish.** Working notes about designing characters whose goals create playable situations.
 
 A character can have a detailed biography and still be useless to a quest. If their goals don't affect what happens, the history becomes background information. Start with what they want right now and what they're willing to do to get it.
 

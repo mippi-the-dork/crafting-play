@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/cooperative-game-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to meaningful cooperation and shared success.
+> **Status: Needs Polish.** Working guide to meaningful cooperation and shared success.
 
 One person carries a key while the other opens a distant gate. That requires two people, but whether it's interesting depends on the decisions both people get to make. If the gate player stands still for most of the level, we've created a dependency without much gameplay.
 

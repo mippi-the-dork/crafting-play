@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/pre-production/concept-stress-test-workbook/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a Crafting Play workbook for concept validation. The thresholds and worked example are illustrative, not validated diagnostic cutoffs.
+> **Status: Needs Polish.** This is a Crafting Play workbook for concept validation. The thresholds and worked example are illustrative, not validated diagnostic cutoffs.
 
 # How to Use This Workbook
 

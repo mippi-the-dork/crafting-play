@@ -4,7 +4,7 @@
 
 # Gambling
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Gambling involves staking something of value on an uncertain outcome. Simulated gambling, random rewards and chance-based games may share presentation or mechanics without necessarily being real-money gambling. This distinction matters both to design and to player protection. Legal classification depends on jurisdiction and specific features, not on a genre label. For the separate question of real-money purchases, [[Game Design/Advanced Systems and Economy Design/Responsible Monetization Design\|responsible monetization]] discusses clear consent and the risks of paid random outcomes.
 

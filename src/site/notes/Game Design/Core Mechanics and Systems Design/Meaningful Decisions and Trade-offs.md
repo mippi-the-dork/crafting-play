@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/meaningful-decisions-and-trade-offs/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on comparing choices, costs and consequences.
+> **Status: Polished.** Chapter on comparing choices, costs and consequences.
 
 A player choosing between two buttons isn't necessarily making an interesting decision. If one button always produces a better result at the same cost, the other is just a trap for someone who hasn't figured out the game yet. [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative agency]] examines trade-offs where the consequences are expressed through characters and story rather than numerical rewards alone. [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and resource management]] examines why a limit can support a choice or make an action so costly that players avoid it. [[Game Design/Combat Design/Defense and Counterplay\|Defense and counterplay]] examines trade-offs between avoiding a threat, absorbing it and committing to an attack. [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|Puzzle reasoning]] examines choices that produce useful information even when they do not immediately advance the objective.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/3cs-interaction-modes/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on coordinating the 3Cs when gameplay changes interaction modes.
+> **Status: Needs Polish.** Working chapter on coordinating the 3Cs when gameplay changes interaction modes.
 
 The normal movement controller may be excellent, but the character stops obeying it when aiming, climbing or interacting. That's often where 3Cs problems become visible. The game changes what a player can do, what they can see and what their input means at the same time.
 

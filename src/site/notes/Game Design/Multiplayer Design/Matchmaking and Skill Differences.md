@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/matchmaking-and-skill-differences/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to skill estimates, grouping decisions and player-facing rank. More specialized rating models and live service examples are planned.
+> **Status: Needs Polish.** Working introduction to skill estimates, grouping decisions and player-facing rank. More specialized rating models and live service examples are planned.
 
 A player wins three matches in a row. Are they better than everyone else in their current group? Maybe. They might also have had stronger teammates, favorable matchups or more experience with a particular map.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-understanding/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on observing what players have learned rather than assuming that completion establishes understanding.
+> **Status: Polished.** Chapter on observing what players have learned rather than assuming that completion establishes understanding.
 
 A player finishes a tutorial without making a mistake. Was it because they understood the rules, because they followed the prompts, or because the tutorial prevented every other action?
 

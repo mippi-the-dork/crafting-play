@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/meaningful-variation-and-repetition/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on content diversity, repeated patterns and changes to player decisions.
+> **Status: Needs Polish.** Working chapter on content diversity, repeated patterns and changes to player decisions.
 
 A generator creates 10,000 dungeons by combining room layouts with different wall materials. A player can see that the dungeons look different. After a few runs, they realize the safest route and preferred weapon are always the same.
 

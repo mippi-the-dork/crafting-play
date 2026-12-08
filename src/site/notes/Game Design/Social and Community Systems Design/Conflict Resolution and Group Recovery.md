@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/conflict-resolution-and-group-recovery/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Not every disagreement is abuse. Two players might prefer different routes, disagree about loot or want different activity lengths. Some tension can make a social activity interesting. Unwanted contact and harmful conduct require different responses from ordinary strategy disagreements.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/game-genres/action/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers action and six related branches, with examples drawn from particular games and modes. It is a working genre reference, not a definitive taxonomy.
+> **Status: Needs Polish.** This page covers action and six related branches, with examples drawn from particular games and modes. It is a working genre reference, not a definitive taxonomy.
 
 # Action
 

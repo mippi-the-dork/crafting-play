@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/learning-game-design/learning-game-design/","dg-note-properties":{}}
 ---
 
-> **Status: Overview.** Suggested routes through the handbook. This path will evolve as more material is added.
+> **Status: Early Development.** Suggested routes through the handbook. This path will evolve as more material is added.
 
 If you're starting out, a handbook with hundreds of pages can feel impossible to get through. You don't need to read it in order. Pick something you want to make, then use the material that helps you make and test it.
 

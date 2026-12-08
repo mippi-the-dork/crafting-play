@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dde-model/dde-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The first three sections describe the published DDE framework. The production considerations in Sections 4-8 and the implementation checklist are Crafting Play applications, not extra pillars proposed by the authors.
+> **Status: Needs Polish.** The first three sections describe the published DDE framework. The production considerations in Sections 4-8 and the implementation checklist are Crafting Play applications, not extra pillars proposed by the authors.
 
 A locked gate can be a line of code, a piece of environment art, a challenge the player needs to overcome, and an important moment in a story. Each discipline may describe the same gate differently. When the gate causes a problem, knowing which aspect to change matters.
 

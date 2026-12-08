@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/gameplay-state-ownership-and-lifecycles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Track the owner, lifetime and reset behavior of gameplay facts.
+> **Status: Needs Polish.** Track the owner, lifetime and reset behavior of gameplay facts.
 
 A torch goes out when the player enters water. Who decides it's extinguished? The water volume, the torch visual effect, the inventory or the player character? If all four can edit the same fact, the answer becomes dependent on whichever script runs last.
 

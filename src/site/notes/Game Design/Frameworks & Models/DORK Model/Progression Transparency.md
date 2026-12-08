@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/progression-transparency/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
+> **Status: Needs Polish.** This page introduces progression communication and its relationship to motivation. More progression system breakdowns are planned.
 
 A player should be able to understand how what they're doing relates to where they're trying to go. That doesn't mean showing every number in the game. If a player wants to unlock a new ability, they need enough information to understand what it costs, what qualifies them for it, and whether their current actions are getting them closer. In a shared activity, [[Game Design/Multiplayer Design/Multiplayer Progression\|multiplayer progression]] also needs to explain how progress and credit are assigned to participants. [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games\|Information architecture]] considers how to make unlock requirements available where players need them.
 

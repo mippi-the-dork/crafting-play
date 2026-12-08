@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-content-cadence-and-roadmaps/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Cadence is the rhythm at which a game receives changes. Players learn when to expect content, and the team learns what it can afford to produce.
 

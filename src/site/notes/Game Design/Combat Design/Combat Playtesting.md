@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to investigating combat behavior, skill expression and access barriers.
+> **Status: Needs Polish.** Working guide to investigating combat behavior, skill expression and access barriers.
 
 A tester says that a boss is unfair. Increasing the player's health might help them survive, but it won't fix an attack they can't see or a dodge the game refuses to accept. When testing combat with other players, use [[Game Design/Multiplayer Design/Multiplayer Playtesting\|multiplayer playtesting]] to account for the group and connection conditions. [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Usability testing]] helps separate a difficult combat decision from difficulty using the controls or interpreting the cues.
 

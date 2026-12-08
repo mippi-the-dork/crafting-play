@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotioneering-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070) (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
+> **Status: Needs Polish.** Emotioneering is David E. Freeman's body of techniques for emotional depth and role identification in games, described in [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070) (published 2003, copyright 2004). The sections below are Crafting Play's applied emotional design guide, not a reproduction of Freeman's original technique taxonomy.
 
 Imagine a companion who always tells you how much they trust you, but never relies on anything you do. Then imagine one who hands you the last medical supply because they remember you helped them earlier. The second interaction can tell us something about the relationship through play, without requiring a speech. The [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative and quest design study path]] puts those emotional techniques alongside playable objectives, character actions and consequences.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/goal-oriented-planning/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing goals, actions, requirements and effects.
+> **Status: Needs Polish.** Working chapter on designing goals, actions, requirements and effects.
 
 An agent needs to reach a protected room. The door is locked, but a key is nearby. Instead of writing every possible sequence as a special rule, a planner can search for a sequence of actions whose effects satisfy a goal.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/trigonometry-angles-and-circles/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Apply angles, sine, cosine and tangent to gameplay geometry.
+> **Status: Polished.** Apply angles, sine, cosine and tangent to gameplay geometry.
 
 You want eight projectiles evenly spaced around a character. Think about the circle as a set of directions instead of placing each projectile by hand.
 

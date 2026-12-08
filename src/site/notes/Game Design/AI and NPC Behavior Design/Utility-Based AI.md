@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/utility-based-ai/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on selecting between competing actions using scores.
+> **Status: Needs Polish.** Working chapter on selecting between competing actions using scores.
 
 A wounded guard wants to heal, defend its post and fight the player. A fixed priority can make one behavior dominate every situation. Utility selection can express how attractive the eligible choices are under current conditions.
 

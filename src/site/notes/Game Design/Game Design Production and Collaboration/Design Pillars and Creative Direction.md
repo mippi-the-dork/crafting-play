@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/design-pillars-and-creative-direction/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on turning creative intent into usable decision rules.
+> **Status: Needs Polish.** Working chapter on turning creative intent into usable decision rules.
 
 A pillar that says the game should be fun won't help anyone decide whether to add a crafting system. Almost any feature can be pitched as fun.
 

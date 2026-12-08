@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-session-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on the boundaries of a multiplayer activity and the handling of interrupted participation.
+> **Status: Needs Polish.** Working chapter on the boundaries of a multiplayer activity and the handling of interrupted participation.
 
 A match doesn't begin at the first shot. It begins when people decide to join, select their roles and get ready. And the outcome isn't finished until the result has been recorded and the players know what happened. For generated sessions, [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|seeded generation]] considers how to repeat or inspect the content that participants received. See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|error prevention and recovery]] for making the consequences of leaving a shared session understandable.
 

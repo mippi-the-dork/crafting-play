@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/feature-contracts-and-gameplay-interfaces/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Describe what another system can rely on.
+> **Status: Needs Polish.** Describe what another system can rely on.
 
 A pickup asks the inventory to accept an item. If the inventory is full, the pickup should remain in the world. If the request succeeds, it should be removed once. That sounds obvious until three different pickup implementations each decide what success means.
 

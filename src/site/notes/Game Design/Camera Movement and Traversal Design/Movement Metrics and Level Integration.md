@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/movement-metrics-and-level-integration/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on establishing shared measurements that support gameplay and level production.
+> **Status: Polished.** Chapter on establishing shared measurements that support gameplay and level production.
 
 A level designer builds a beautiful staircase, but the character snags on the third step. The stairs were built against a reference image, not the character's step height and collision.
 

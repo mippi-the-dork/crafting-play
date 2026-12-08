@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/3cs-specifications-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on documenting, owning and maintaining the 3Cs as a shared design contract.
+> **Status: Needs Polish.** Working chapter on documenting, owning and maintaining the 3Cs as a shared design contract.
 
 If the gameplay designer changes jump speed, who tells the level designer? If a camera designer changes how the view rotates, who checks that the input mapping remains predictable?
 

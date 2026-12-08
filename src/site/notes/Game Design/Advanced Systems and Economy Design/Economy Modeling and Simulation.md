@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/economy-modeling-and-simulation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to building repeatable spreadsheet and simulation models before implementing a full game.
+> **Status: Needs Polish.** Working guide to building repeatable spreadsheet and simulation models before implementing a full game.
 
 If a designer changes the starting income in a spreadsheet and the later resource totals don't update, the spreadsheet isn't a model. It's a record of one example.
 

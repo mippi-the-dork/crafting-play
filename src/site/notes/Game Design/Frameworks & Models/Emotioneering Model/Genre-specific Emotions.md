@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/genre-specific-emotions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The emotion examples on this page are working design prompts. They describe possible experiences associated with genres and forms of play, not a universal taxonomy of player emotions.
+> **Status: Needs Polish.** The emotion examples on this page are working design prompts. They describe possible experiences associated with genres and forms of play, not a universal taxonomy of player emotions.
 
 A racing game can be tense, relaxing or hilarious. A horror game can be frightening, exciting or funny. Genre gives players some idea of what they'll be doing, but it doesn't prescribe how every player will feel.
 

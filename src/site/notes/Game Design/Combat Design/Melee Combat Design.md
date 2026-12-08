@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/melee-combat-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to close-range combat design in fictional games.
+> **Status: Needs Polish.** Working introduction to close-range combat design in fictional games.
 
 Melee combat often puts the player near the same threats they want to attack. That's an opportunity. Position, timing, direction, movement and commitment can all affect whether an attack is a good decision.
 

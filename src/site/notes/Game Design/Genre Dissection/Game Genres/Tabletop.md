@@ -4,7 +4,7 @@
 
 # Tabletop
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Tabletop games are played through shared physical or virtual components, rules and interactions. They include board games, card games, tabletop role-playing games, miniature games and other formats. A digital adaptation may reproduce the rules directly, alter them for a new interface or provide a tool for playing manually. The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Switchyard Nine exercise]] offers a small original paper exercise based on movement, constraints and state changes.
 

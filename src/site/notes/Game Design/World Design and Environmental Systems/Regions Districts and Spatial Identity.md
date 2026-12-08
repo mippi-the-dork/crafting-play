@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/regions-districts-and-spatial-identity/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on making large-scale areas distinguishable through play.
+> **Status: Needs Polish.** Working chapter on making large-scale areas distinguishable through play.
 
 If every district has the same street width, enemy layouts and interaction rules, changing the color of the buildings only goes so far. Players recognize a place through what they see and what they do there.
 

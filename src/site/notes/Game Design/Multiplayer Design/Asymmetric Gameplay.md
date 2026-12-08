@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/asymmetric-gameplay/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working notes on different player capabilities, perspectives and objectives.
+> **Status: Needs Polish.** Working notes on different player capabilities, perspectives and objectives.
 
 One player can see a route but can't interact with its obstacles. Another can manipulate the obstacles but can't see the entire route. They have different jobs, and what they communicate changes the decisions available to both.
 

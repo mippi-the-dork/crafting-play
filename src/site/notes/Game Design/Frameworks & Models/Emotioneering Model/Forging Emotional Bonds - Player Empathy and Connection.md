@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/forging-emotional-bonds-player-empathy-and-connection/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play guide to establishing player connection through game design. For David E. Freeman's original techniques, consult his Emotioneering book.
+> **Status: Needs Polish.** This is a working Crafting Play guide to establishing player connection through game design. For David E. Freeman's original techniques, consult his Emotioneering book.
 
 A companion says they trust you. Then, the first time you get into trouble, they run straight past you without helping. Which version of the character is the player going to believe? [[Game Design/Narrative and Quest Design/Character Goals and Motivations\|Character goals and motivations]] gives you a way to turn an emotional relationship into behavior that the player can observe and respond to.
 

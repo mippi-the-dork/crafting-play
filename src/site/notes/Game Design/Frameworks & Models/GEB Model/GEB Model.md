@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/geb-model/geb-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** The published Gaming Educational Balanced (GEB) Model was proposed by Kim Martinez, María Isabel Menéndez-Menéndez and Andres Bustillo in 2022. This page explains the published rubric and then develops practical serious-game design guidance around it.
+> **Status: Needs Polish.** The published Gaming Educational Balanced (GEB) Model was proposed by Kim Martinez, María Isabel Menéndez-Menéndez and Andres Bustillo in 2022. This page explains the published rubric and then develops practical serious-game design guidance around it.
 
 A serious game can be fun to play and still teach the wrong thing. Imagine a game that asks players to manage a wetland. If draining every pond earns the highest score, the game is teaching something through its rules, whether or not that was the designer's intention.
 

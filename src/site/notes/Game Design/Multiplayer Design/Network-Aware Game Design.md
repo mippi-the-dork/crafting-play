@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/network-aware-game-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to network constraints from a game designer's perspective. Implementation belongs to the engineering team.
+> **Status: Needs Polish.** Working introduction to network constraints from a game designer's perspective. Implementation belongs to the engineering team.
 
 On your screen, you reached cover. On your opponent's screen, their shot landed before you got there. Both representations make sense locally, but the game still needs one valid result. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|required feedback states]] help communicate requests that are pending, confirmed or rejected.
 

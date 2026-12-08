@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/genre-dissection/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is the main navigation and analysis page for Crafting Play's genre research. Individual genre entries will continue to evolve.
+> **Status: Needs Polish.** This is the main navigation and analysis page for Crafting Play's genre research. Individual genre entries will continue to evolve.
 
 Calling a game a shooter tells you something about how it plays. Calling it horror tells you something about the experience it's trying to create. Calling it an MMO tells you something about the structure of its shared world. Those labels aren't interchangeable. And a single game can be all three. [[Game Design/Narrative and Quest Design/Player Identity and Role\|Player identity and role]] helps compare the role offered by a game regardless of its genre label. [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|Game economy fundamentals]] gives us a way to examine resource decisions independently of genre labels. Use [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|multiplayer design fundamentals]] to separate the relationships between players from genre labels. [[Game Design/Puzzle Design/Puzzle Design\|Puzzle design]] is a discipline that can be applied across many of these genres.
 

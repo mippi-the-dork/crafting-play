@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/game-ux-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to user experience, usability and interface design in games.
+> **Status: Needs Polish.** Working introduction to user experience, usability and interface design in games.
 
 The player loses a fight. They tell you they couldn't dodge in time. Is the attack too quick, the input mapping confusing, the telegraph unreadable or the dodge mechanic not working as intended? Each explanation leads to a different fix.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/feature-ownership-and-decision-making/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on assigning decisions while respecting disciplinary expertise.
+> **Status: Needs Polish.** Working chapter on assigning decisions while respecting disciplinary expertise.
 
 When a feature breaks, the worst ownership model is "everyone owns it." Everyone can contribute, but someone needs to make sure the next decision actually happens.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/mastering-clear-action-feedback/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the Deliberate Design and Reliable Consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to player actions, using the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] as a complementary lens for communication.
+> **Status: Needs Polish.** This page applies the Deliberate Design and Reliable Consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to player actions, using the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] as a complementary lens for communication.
 
 The player presses jump and nothing appears to happen. They press it again. The character jumps, then performs another action when it lands. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and state communication]] covers the difference between a pending request and a confirmed result.
 

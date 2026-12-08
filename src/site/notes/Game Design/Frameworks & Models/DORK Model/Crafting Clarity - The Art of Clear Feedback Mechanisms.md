@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/crafting-clarity-the-art-of-clear-feedback-mechanisms/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the communication and consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to feedback across the game.
+> **Status: Needs Polish.** This page applies the communication and consistency principles of the [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] to feedback across the game.
 
 The player restores power to a station. They hear a generator start, see the lights come on and watch a nearby door unlock. They have a reason to understand that the state of the world changed. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] for the states an interaction may pass through.
 

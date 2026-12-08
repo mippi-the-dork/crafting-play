@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/feature-rollouts-and-compatibility/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A rollout makes a change available to a live population. A feature flag enables or disables a supported behavior. Neither guarantees that old and new clients, rules and saved state can safely coexist.
 

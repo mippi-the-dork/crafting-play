@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/seeds-randomness-and-reproducibility/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on deterministic generation, random choices and reproducible failures.
+> **Status: Needs Polish.** Working chapter on deterministic generation, random choices and reproducible failures.
 
 A tester finds an extraction route that leads into an unreachable room. By the time engineering opens the level, it has generated a different route. The original failure is gone.
 

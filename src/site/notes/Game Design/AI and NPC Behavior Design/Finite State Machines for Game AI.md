@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/finite-state-machines-for-game-ai/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing states, transition conditions and priorities.
+> **Status: Needs Polish.** Working chapter on designing states, transition conditions and priorities.
 
 A guard patrols, investigates a sound, chases a visible threat and returns to its post. If the behaviors and transitions are limited, a finite-state machine (FSM) can make that contract easy to understand.
 

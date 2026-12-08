@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/procedural-content-authoring-tools/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing tools that help content designers generate, inspect and revise output.
+> **Status: Needs Polish.** Working chapter on designing tools that help content designers generate, inspect and revise output.
 
 A designer clicks Generate and gets a useful room layout. They move one doorway by hand. The next time they regenerate the neighboring area, the tool deletes the doorway and restores the old layout. [[Game Design/Game UX UI and Accessibility Design/UX Documentation and Production\|UX documentation]] covers the task flows and interaction contracts that make tool behavior predictable.
 

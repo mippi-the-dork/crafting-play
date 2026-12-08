@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-assistance-and-player-control/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on balancing automatic camera behavior with deliberate player input.
+> **Status: Needs Polish.** Working chapter on balancing automatic camera behavior with deliberate player input.
 
 A player rotates the camera to look at a landmark, and the game turns it back toward the path. That automatic behavior may have been intended to help navigation. In this situation it makes exploration harder.
 

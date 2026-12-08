@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/competitive-integrity/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on competition rules, result validity and fair treatment.
+> **Status: Needs Polish.** Working chapter on competition rules, result validity and fair treatment.
 
 A match can be mechanically balanced and still feel unfair. A player might lose after an unclear tie-breaker, receive a penalty for a server outage or discover that the winning strategy depended on an unintended map exploit.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-learning-and-mental-models/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on learning rules, applying them in new situations and designing the feedback that supports that process.
+> **Status: Polished.** Chapter on learning rules, applying them in new situations and designing the feedback that supports that process.
 
 A player opens a door by shooting a nearby switch. In the next room they shoot the light beside the door and nothing happens. What did the first room actually teach them?
 

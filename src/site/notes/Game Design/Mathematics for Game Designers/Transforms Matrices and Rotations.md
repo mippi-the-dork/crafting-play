@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/transforms-matrices-and-rotations/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Move between spaces and combine spatial changes.
+> **Status: Polished.** Move between spaces and combine spatial changes.
 
 A rotating platform has an interaction socket attached to it. When the platform rotates, the socket should move with it. A transform expresses a relationship between coordinate spaces, typically involving translation, rotation and scale.
 

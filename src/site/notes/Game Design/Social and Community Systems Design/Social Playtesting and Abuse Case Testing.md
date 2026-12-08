@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-playtesting-and-abuse-case-testing/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A social feature can work perfectly in a playtest with friendly coworkers and break when people don't know or trust each other. Test ordinary play, misunderstandings, access barriers and deliberately disruptive behavior in controlled settings.
 

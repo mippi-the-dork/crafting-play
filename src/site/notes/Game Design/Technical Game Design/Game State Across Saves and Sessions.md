@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/game-state-across-saves-and-sessions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Specify what loads, resets, migrates and stays consistent.
+> **Status: Needs Polish.** Specify what loads, resets, migrates and stays consistent.
 
 The player closes a game while a quest reward is halfway through its animation. On return, should the quest be complete? Should the reward be in their inventory? These aren't independent questions. A save can capture a state that is internally inconsistent if the completion flag and grant aren't recorded under the same rule.
 

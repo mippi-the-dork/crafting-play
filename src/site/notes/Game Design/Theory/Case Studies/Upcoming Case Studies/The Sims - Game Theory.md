@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/the-sims-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study focuses on The Sims 4 (Maxis, 2014), with examples modeled around its life simulation structure. Expansions and updates can change particular actions and goals.
+> **Status: Polished.** This case study focuses on The Sims 4 (Maxis, 2014), with examples modeled around its life simulation structure. Expansions and updates can change particular actions and goals.
 
 # The Sims
 

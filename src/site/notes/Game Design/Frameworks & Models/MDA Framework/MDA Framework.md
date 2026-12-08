@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/mda-framework/mda-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page explains the original MDA framework and develops practical ways to use it.
+> **Status: Needs Polish.** This page explains the original MDA framework and develops practical ways to use it.
 
 You can tune a mechanic until it feels right in isolation and still get a game that plays wrong. The problem often lies in what happens when that mechanic interacts with the rest of the game. [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic design]] gives you tools for tracing those interactions, and [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|balancing and tuning]] helps you test the effects of a parameter change. [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Controlled iteration]] can help establish which changes produced different behavior. [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] offers a small original rule set for examining how specific mechanics produce different decision patterns.
 

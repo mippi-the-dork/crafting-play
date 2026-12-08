@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/zero-sum-and-non-zero-sum-games/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page introduces the formal distinction between zero-sum and non-zero-sum payoff models and applies it to game design.
+> **Status: Needs Polish.** This page introduces the formal distinction between zero-sum and non-zero-sum payoff models and applies it to game design.
 
 Two players fight for the last health pickup. One gets it and the other doesn't. Is that a zero-sum game? Maybe. It depends on what we're measuring, and which players and outcomes are part of the model. The payoff example in [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] shows why competing over an objective need not make every payoff zero-sum.
 

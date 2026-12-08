@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/systemic-and-physics-based-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on puzzles built from reusable rules, simulated behavior and combinations of mechanics.
+> **Status: Polished.** Chapter on puzzles built from reusable rules, simulated behavior and combinations of mechanics.
 
 Give the player a rope, a pulley and a movable platform. A scripted puzzle might have one accepted attachment point that starts a canned animation. A systemic puzzle might let them attach the rope to any valid point and work with the resulting forces.
 

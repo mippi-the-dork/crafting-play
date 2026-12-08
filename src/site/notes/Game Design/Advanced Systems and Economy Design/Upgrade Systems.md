@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/upgrade-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to making upgrade decisions meaningful over time.
+> **Status: Needs Polish.** Working guide to making upgrade decisions meaningful over time.
 
 The upgrade menu promises 10% more damage, but the enemies still take the same number of hits to kill. The next upgrade offers another 10%, and that one reduces an encounter by an entire attack cycle. Those upgrades are not equivalent in play, even if the displayed percentages match. [[Game Design/Combat Design/Combat Balancing and Tuning\|Combat tuning]] examines the breakpoints that can make a modest numerical change alter the actual encounter.
 

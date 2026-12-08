@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/environmental-state-and-persistence/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on making world changes reliable across visits and saves.
+> **Status: Needs Polish.** Working chapter on making world changes reliable across visits and saves.
 
 You restore a generator, leave the region and return to find its lights on but the powered door locked again. The world may be loading two versions of the same decision.
 

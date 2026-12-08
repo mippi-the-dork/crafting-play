@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/mentorship-and-helping-systems/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Helping another player should give them a chance to learn or accomplish something, not turn them into a resource for the helper. A powerful player who deletes every enemy might clear the objective but remove the beginner's opportunity to practice.
 

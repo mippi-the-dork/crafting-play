@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/dork-model/consistent-world-logic-nurturing-player-engagement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page applies the Deliberate Design, Organic Integration and Reliable Consistency principles of Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to world rules.
+> **Status: Needs Polish.** This page applies the Deliberate Design, Organic Integration and Reliable Consistency principles of Mippi's [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] to world rules.
 
 A player burns a wooden barricade to reach a room. Later, they find another barricade made from the same material, use the same tool and get no reaction. Is this a different kind of wood? Is the tool out of fuel? Did the level designer forget to mark the object as flammable?
 

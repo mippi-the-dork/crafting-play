@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/scarcity-and-resource-management/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to using limits and recovery to shape resource decisions.
+> **Status: Needs Polish.** Working guide to using limits and recovery to shape resource decisions.
 
 Giving the player less ammunition won't automatically make a game tense. They might stop using the interesting weapons, run past encounters or reload a save every time they miss. [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] gives a small example of a resource budget competing with changing threat positions.
 

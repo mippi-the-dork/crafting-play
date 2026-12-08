@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/integration-with-gameplay-enhancing-emotional-engagement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is Crafting Play's applied emotional design guidance. It draws on game design frameworks and research but isn't a list of Freeman's original Emotioneering techniques.
+> **Status: Needs Polish.** This is Crafting Play's applied emotional design guidance. It draws on game design frameworks and research but isn't a list of Freeman's original Emotioneering techniques.
 
 You can make a room look frightening, fill it with disturbing sounds and put a monster at the end of it. But if the player can defeat that monster by holding down a button, the room may turn into an ordinary combat encounter.
 

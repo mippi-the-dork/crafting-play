@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/randomness-uncertainty-and-fairness/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on uncertainty, probability and player perception.
+> **Status: Polished.** Chapter on uncertainty, probability and player perception.
 
 Randomness is one way to create uncertainty. It isn't the only one. A player can be uncertain about an opponent's intentions, an unexplored room, their own execution or the consequences of a story decision even if the game itself uses no random numbers. [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Measurement limits]] helps interpret observed outcomes without confusing small samples with the underlying distribution. In a deterministic puzzle, the player may still be uncertain about how a rule works or which actions to take. See [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation\|reasoning and experimentation]]. [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility\|Seeded generation]] examines how the resulting content can be reproduced and how filtering changes selection probabilities.
 

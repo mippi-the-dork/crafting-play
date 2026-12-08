@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/consistency-across-design-elements-crafting-a-cohesive-emotional-experience/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is Crafting Play's working guide to alignment across game design disciplines.
+> **Status: Needs Polish.** This is Crafting Play's working guide to alignment across game design disciplines.
 
 A game tells the player that ammunition is precious. Then every enemy drops more ammunition than it takes to defeat them. The level looks desperate, the characters talk about scarcity and the player spends most of the encounter shooting without concern for resources.
 

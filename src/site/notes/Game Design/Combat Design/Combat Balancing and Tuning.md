@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/combat-balancing-and-tuning/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to comparing combat tools and tuning them against intended behavior.
+> **Status: Needs Polish.** Working guide to comparing combat tools and tuning them against intended behavior.
 
 A shotgun-like fictional weapon and a long-range beam have different purposes. Balancing them doesn't require that they deal identical damage at every distance. It requires understanding the situations where each is supposed to matter.
 

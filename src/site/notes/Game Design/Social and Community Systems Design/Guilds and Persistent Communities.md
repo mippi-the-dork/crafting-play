@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/guilds-and-persistent-communities/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A persistent group, such as a guild or clan, gives players a place to return even when a particular activity ends. It can support long-term cooperation, teaching and shared goals. It can also make access to the game depend on a group's internal politics.
 

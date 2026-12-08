@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/design-tooling-practice-exercise/","dg-note-properties":{},"title":"Design Tooling Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original atomic data import and validation exercise.
+> **Status: Needs Polish.** Original atomic data import and validation exercise.
 
 ## Workshop Ledger
 

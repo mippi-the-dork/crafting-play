@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/crafting-and-navigating-player-expectations/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is Crafting Play's guide to understanding, establishing and deliberately changing player expectations.
+> **Status: Needs Polish.** This is Crafting Play's guide to understanding, establishing and deliberately changing player expectations.
 
 A player approaches a waist-high obstacle in an action game and presses jump. The character doesn't jump. The player tries again, then looks for another route. [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player interviews]] can help you understand what someone expected before their action.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-progression/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on persistent progress across multiplayer sessions.
+> **Status: Needs Polish.** Working chapter on persistent progress across multiplayer sessions.
 
 Two friends finish the tutorial together. One plays for another 20 hours before the next evening. Now the second player cannot enter the same activity, and enemies suitable for one are no longer suitable for the other.
 

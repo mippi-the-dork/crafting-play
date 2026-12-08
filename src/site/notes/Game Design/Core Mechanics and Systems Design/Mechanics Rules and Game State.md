@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/mechanics-rules-and-game-state/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Working foundation for describing mechanics and state. The definitions here are Crafting Play's operational vocabulary, not a proposed universal definition of game mechanics.
+> **Status: Polished.** Foundation for describing mechanics and state. The definitions here are Crafting Play's operational vocabulary, not a proposed universal definition of game mechanics.
 
 A designer says, "The player can open the door." An engineer asks, "Can they open it while it's locked? While it's moving? While someone else is operating it?" The answers aren't implementation details. They're part of the design. Quest progression is one application of this model. [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest states and dependencies]] uses explicit transitions, optional flags and terminal states. [[Game Design/Combat Design/Damage Health and Survivability\|Damage and survivability]] applies these rules to accepted hits, protection and defeat conditions. [[Game Design/Multiplayer Design/Shared Objectives and Resources\|Shared resources]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] examine cases where these actions can conflict. For puzzles, [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces\|rules and solution spaces]] shows how these state changes define which outcomes are reachable. [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and state communication]] shows how the interface can expose those rules without revealing information the game intentionally hides.
 

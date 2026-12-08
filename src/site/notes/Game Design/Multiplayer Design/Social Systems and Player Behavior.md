@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/social-systems-and-player-behavior/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on group formation, social incentives and relationships over time.
+> **Status: Needs Polish.** Working chapter on group formation, social incentives and relationships over time.
 
 An invitation from a friend changes the reason someone opens a game. They might be there to spend time with that friend, not to gain another level. If the game makes it hard for them to meet, share an activity or leave without hurting each other's progress, its social systems work against that reason to play.
 

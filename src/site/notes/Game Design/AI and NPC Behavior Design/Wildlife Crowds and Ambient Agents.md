@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/wildlife-crowds-and-ambient-agents/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on populating a world with useful behavior at appropriate simulation detail.
+> **Status: Needs Polish.** Working chapter on populating a world with useful behavior at appropriate simulation detail.
 
 A flock of birds flies away when the player approaches. That small reaction can help a space feel inhabited without requiring each bird to have a long-term goal or personality.
 

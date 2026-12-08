@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/reporting-moderation-and-appeals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Reporting gives someone a way to ask the responsible team to review behavior. It isn't a substitute for immediate protection, and a report is an allegation, not proof.
 

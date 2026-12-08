@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotional-pacing-crafting-dynamic-player-experiences/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page is Crafting Play guidance for planning, implementing and testing emotional pacing.
+> **Status: Needs Polish.** This page is Crafting Play guidance for planning, implementing and testing emotional pacing.
 
 A horror encounter that keeps the player under constant threat for forty minutes might stop being frightening well before it ends. That doesn't mean it needs a cutscene or slower enemies. The player may need a recognizable change in the situation, a moment to think, or a new reason to be afraid. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] applies this idea to the arrangement of areas and their transitions.
 

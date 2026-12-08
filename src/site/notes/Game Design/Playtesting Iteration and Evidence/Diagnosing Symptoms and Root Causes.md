@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/diagnosing-symptoms-and-root-causes/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** A practical approach to design diagnosis, not a formal guarantee of finding a single root cause.
+> **Status: Polished.** A practical approach to design diagnosis, not a formal guarantee of finding a single root cause.
 
 A tester dies at the same doorway four times. You could lower enemy damage. That may stop the deaths, but it might also remove the only interesting decision in the room. First find out what causes the failures.
 

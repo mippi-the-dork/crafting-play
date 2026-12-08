@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/exploring-and-identifying-player-motivations-and-goals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
+> **Status: Needs Polish.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
 A player goal is what someone is trying to accomplish. A motivation is why it matters to them.
 

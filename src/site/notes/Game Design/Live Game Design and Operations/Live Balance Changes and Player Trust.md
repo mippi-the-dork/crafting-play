@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/live-balance-changes-and-player-trust/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Players invest time learning a weapon, unlocking a build or developing a strategy. Sometimes those investments need to change for the game to remain healthy. Changing numbers without explaining why can undermine trust.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/player-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on information, communication tools and coordination.
+> **Status: Needs Polish.** Working chapter on information, communication tools and coordination.
 
 A teammate shouts "over there" just as three enemies appear. You know there's danger, but you don't know which target to watch. The problem isn't that people failed to communicate. The game didn't give them a useful shared reference. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] examines ways to convey useful information through alternative channels.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/tool-workflow-testing-and-adoption/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Test whether an authoring improvement actually helps a team.
+> **Status: Needs Polish.** Test whether an authoring improvement actually helps a team.
 
 An editor tool reduces the clicks needed to create an encounter. The first designer tests it on a fresh map and loves it. Another designer tries it on a large existing level and loses the existing encounter overrides.
 

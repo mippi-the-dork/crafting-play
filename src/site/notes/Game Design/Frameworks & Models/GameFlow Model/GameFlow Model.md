@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/gameflow-model/gameflow-model/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** An introduction to Sweetser and Wyeth's GameFlow model with original Crafting Play examples for reviewing prototypes.
+> **Status: Needs Polish.** An introduction to Sweetser and Wyeth's GameFlow model with original Crafting Play examples for reviewing prototypes.
 
 A player understands how to operate your game, finishes the first encounter and never makes a mistake. But they're bored. Another player struggles to learn the controls and leaves before reaching the part that makes the game interesting. Neither problem is solved by adding more enemies.
 

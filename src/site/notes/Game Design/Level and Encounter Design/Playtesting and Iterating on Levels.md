@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/playtesting-and-iterating-on-levels/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** A practical introduction to evaluating and improving playable levels.
+> **Status: Polished.** A practical introduction to evaluating and improving playable levels.
 
 The level designer knows the way through the level. They know which ledges are climbable, where enemies appear and which doors don't open. That knowledge makes them a poor substitute for a player encountering the level for the first time. The [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting section]] expands the methods for observation, participant choice, experimental comparisons and evidence interpretation. [[Game Design/Combat Design/Combat Playtesting\|Combat playtesting]] explores how to distinguish a failure to read a threat from execution or collision problems. The same issue arises when the designer already knows a puzzle solution. See [[Game Design/Puzzle Design/Puzzle Playtesting\|puzzle playtesting]].
 

@@ -4,7 +4,7 @@
 
 # Music - Rhythm
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Music and rhythm games use musical timing, performance, sound or creation as part of interaction. A beat is a recurring pulse. A rhythm is a pattern of events in time, and a note chart is a sequence of cues that maps those events to actions.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/retention-and-healthy-engagement/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Retention tells you whether members of a defined group return. It can't tell you by itself whether they had a good time, felt pressured to return or just opened the game to collect a reward.
 

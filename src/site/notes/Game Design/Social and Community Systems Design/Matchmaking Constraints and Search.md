@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/matchmaking-constraints-and-search/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Matchmaking connects eligible players to appropriate activities. A skill estimate is one input. The service must also handle population, roles, parties, connection and mode preferences.
 

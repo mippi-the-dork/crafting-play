@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/creating-detailed-personas/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working guide to player research and persona development. The example profiles are fictional, not results from a real study.
+> **Status: Needs Polish.** This is a working guide to player research and persona development. The example profiles are fictional, not results from a real study.
 
 A persona is a fictional but evidence-informed representation of a group of people whose needs, goals or circumstances matter to your game. It's not a character from the game, and it isn't just a demographic description or a player archetype with a name attached. [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters\|Recruiting players]] explains how to select participants based on relevant experience and needs.
 

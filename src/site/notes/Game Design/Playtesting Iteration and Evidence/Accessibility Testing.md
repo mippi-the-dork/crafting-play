@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/accessibility-testing/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Introduction to identifying access barriers in game design. It is not a substitute for specialist accessibility review or applicable platform requirements.
+> **Status: Polished.** Introduction to identifying access barriers in game design. It is not a substitute for specialist accessibility review or applicable platform requirements.
 
 A player can't react to a warning they can't perceive. They can't execute a required action if its input demands are incompatible with the way they play. Neither problem tells you whether the intended challenge is interesting. For coordination tools, see [[Game Design/Multiplayer Design/Player Communication\|player communication]] and test with voice disabled as a separate condition. [[Game Design/Puzzle Design/Puzzle Accessibility\|Puzzle accessibility]] examines the specific demands of reading clues, reasoning and manipulating puzzle objects. [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility design]] describes accommodations and where to involve relevant specialists before testing.
 

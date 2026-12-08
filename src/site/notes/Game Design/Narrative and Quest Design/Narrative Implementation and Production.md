@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-implementation-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to the production handoff from narrative intent to playable content.
+> **Status: Needs Polish.** Working guide to the production handoff from narrative intent to playable content.
 
 The narrative designer shouldn't have to rebuild the interaction framework every time a new character needs to speak. And the programmer shouldn't need to infer the quest's intended emotional payoff from a list of variables.
 

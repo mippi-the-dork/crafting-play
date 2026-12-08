@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/reasoning-discovery-and-experimentation/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on how players develop and revise their understanding during puzzles.
+> **Status: Polished.** Chapter on how players develop and revise their understanding during puzzles.
 
 A player notices that a powered object changes its behavior near a metal surface. They move it closer, see a stronger effect and try another surface. Each action gives them information, even if it hasn't brought them closer to the exit.
 

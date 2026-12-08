@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/griefing-prevention-and-player-safety/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on reducing harmful interaction and protecting participation. Specific moderation and safeguarding policies require specialist review.
+> **Status: Needs Polish.** Working chapter on reducing harmful interaction and protecting participation. Specific moderation and safeguarding policies require specialist review.
 
 A player joins a cooperative mission and blocks the only exit. The rest of the team can either wait indefinitely or abandon the mission. The game's shared collision rules give one person control over everyone else's session.
 

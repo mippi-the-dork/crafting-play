@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/chess-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study uses ordinary chess rules and a simplified endgame model. Future expansion can examine tournament incentives and computational analysis in more depth.
+> **Status: Polished.** This case study uses ordinary chess rules and a simplified endgame model. Future expansion can examine tournament incentives and computational analysis in more depth.
 
 # Chess
 

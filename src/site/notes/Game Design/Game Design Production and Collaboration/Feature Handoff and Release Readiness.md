@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/feature-handoff-and-release-readiness/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on moving from accepted design to maintainable shipped behavior.
+> **Status: Needs Polish.** Working chapter on moving from accepted design to maintainable shipped behavior.
 
 A feature is implemented, the designer has moved on, and the next person trying to use it has no idea which parameters are safe to change. The work isn't ready for handoff.
 

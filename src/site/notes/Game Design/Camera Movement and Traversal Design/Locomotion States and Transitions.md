@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/locomotion-states-and-transitions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on defining valid movement states, permissions and interruptions.
+> **Status: Needs Polish.** Working chapter on defining valid movement states, permissions and interruptions.
 
 A player jumps, catches a ledge, presses attack and then gets hit by an enemy. Which system controls their movement at that point? Can they fall? Can they attack again before landing?
 

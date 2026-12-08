@@ -4,7 +4,7 @@
 
 # Adventure
 
-> **Status: Under Review.** This page is a living reference. The categories overlap and the examples are starting points for further study.
+> **Status: Needs Polish.** This page is a living reference. The categories overlap and the examples are starting points for further study.
 
 Adventure games often make progress depend on what the player understands about the world. Finding a clue, talking to someone, exploring a space or working out what an object does can be as meaningful as defeating an enemy. Inventory puzzles are one approach, not a requirement. The adventure label also overlaps with action, survival, narrative and exploration games. [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental storytelling]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]] help make exploration and deduction possible. [[Game Design/Narrative and Quest Design/Quest and Mission Design\|Quest design]] connects investigation and exploration to playable objectives without reducing every discovery to a checklist. [[Game Design/Puzzle Design/Puzzle Clue Design and Information\|Clue design]] and [[Game Design/Puzzle Design/Logic and Deduction Puzzles\|deduction puzzles]] develop the reasoning side of those interactions.
 

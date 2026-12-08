@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/interdependence-and-shared-agency/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Interdependence means the success of one person's action depends on something another person can contribute. It can create coordination without requiring identical roles or constant conversation.
 

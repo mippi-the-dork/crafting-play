@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/player-interaction-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on available actions, signals, mapping and player expectations.
+> **Status: Needs Polish.** Working chapter on available actions, signals, mapping and player expectations.
 
 A door has a large handle. The player walks up and tries to pull it, but the door opens only when a remote switch is activated. The object looks like it supports an action the rules don't allow.
 

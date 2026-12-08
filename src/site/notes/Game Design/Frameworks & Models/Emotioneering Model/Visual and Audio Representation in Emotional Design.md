@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/visual-and-audio-representation-in-emotional-design/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page focuses on how presentation supports emotional design. The proposed workflows and signal examples are Crafting Play guidance.
+> **Status: Needs Polish.** This page focuses on how presentation supports emotional design. The proposed workflows and signal examples are Crafting Play guidance.
 
 A locked door with blood on the handle, a distant sound behind it and a weak flashlight can give a player a reason to hesitate. The same door might just be a navigation problem if the player can't tell whether it can be opened.
 

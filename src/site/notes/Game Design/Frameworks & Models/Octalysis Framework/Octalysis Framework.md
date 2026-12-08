@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/octalysis-framework/octalysis-framework/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page explains Yu-kai Chou's published gamification framework, with Crafting Play applications to game design. The audit prompts are design tools, not psychological measurements.
+> **Status: Needs Polish.** This page explains Yu-kai Chou's published gamification framework, with Crafting Play applications to game design. The audit prompts are design tools, not psychological measurements.
 
 Octalysis is a gamification framework developed by Yu-kai Chou. It looks at eight proposed reasons people engage with an activity, from the satisfaction of learning something to the desire to avoid losing something they value. For group incentives and their unwanted pressures, see [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|social systems]].
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/playtesting-procedural-experiences/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on testing generated outputs, distributions and player experiences.
+> **Status: Needs Polish.** Working chapter on testing generated outputs, distributions and player experiences.
 
 Ten testers complete ten generated missions. No one gets stuck. But all ten missions happen to use the same introductory room because the repair policy keeps replacing invalid results with one familiar layout.
 

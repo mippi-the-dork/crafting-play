@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to evaluating story during play.
+> **Status: Needs Polish.** Working guide to evaluating story during play.
 
 A quest can pass every functional test and still fail as a piece of narrative. The objective completes, the right line plays, and the player has no idea why they were doing any of it.
 

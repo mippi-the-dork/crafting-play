@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/emotional-and-functional-challenge/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on separating the work of performing an action from the work of interpreting a difficult situation.
+> **Status: Polished.** Chapter on separating the work of performing an action from the work of interpreting a difficult situation.
 
 A puzzle asks the player to find a way to open a gate. A story asks whether the player should open that gate at all. You can make either problem harder without changing the other.
 

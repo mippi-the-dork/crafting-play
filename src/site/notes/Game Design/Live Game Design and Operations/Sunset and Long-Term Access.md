@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/sunset-and-long-term-access/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Sunsetting is the planned end of a game's ongoing service or a feature. It may be a business or technical requirement, but players experience it as a change to something they have spent time on and may have purchased.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/teaching-puzzle-mechanics/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on introducing mechanics and transferring knowledge between puzzles.
+> **Status: Polished.** Chapter on introducing mechanics and transferring knowledge between puzzles.
 
 The first room teaches the player that a battery powers one machine. The next room contains three machines and one battery. The interesting question isn't how quickly they remember the first room. It's whether they understand that the battery can be moved and reused. [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience\|Onboarding]] covers the other interactions a player may need to learn before reaching the puzzle.
 

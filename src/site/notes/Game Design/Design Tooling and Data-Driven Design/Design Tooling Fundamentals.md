@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/design-tooling-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Choose tools based on the task a designer needs to perform.
+> **Status: Needs Polish.** Choose tools based on the task a designer needs to perform.
 
 A designer spends two minutes changing an enemy's range and twelve minutes rebuilding the scene to find out whether it worked. Improving the range field won't address the biggest cost. Improving the feedback loop might.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/data-identity-references-and-migration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Keep references stable as content changes.
+> **Status: Needs Polish.** Keep references stable as content changes.
 
 An item called Old Key gets renamed to Brass Key. If the quest points to the display name, the rename may break its objective. If the quest points to a stable identity, changing the text doesn't need to change the relationship.
 

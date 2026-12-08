@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/companion-and-ally-behavior/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on supporting player intentions through allied NPCs.
+> **Status: Needs Polish.** Working chapter on supporting player intentions through allied NPCs.
 
 A companion can be powerful and still feel unhelpful if they keep stepping into the player's sightline, starting fights or reaching a puzzle before the player has worked it out.
 

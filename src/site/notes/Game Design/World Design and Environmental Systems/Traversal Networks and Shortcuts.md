@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/traversal-networks-and-shortcuts/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on designing changing route choices across the world.
+> **Status: Needs Polish.** Working chapter on designing changing route choices across the world.
 
 A shortcut isn't interesting merely because it is shorter. It can reveal a relationship the player didn't understand, reward a newly learned verb or remove friction from a route they've already mastered.
 

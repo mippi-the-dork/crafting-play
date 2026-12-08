@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/core-gameplay-loops-and-progression/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** A foundation for identifying gameplay loops, their scale and their relationship to progression.
+> **Status: Polished.** A foundation for identifying gameplay loops, their scale and their relationship to progression.
 
 If you describe an RPG as "fight, loot, level up, repeat," you've described a broad structure. You haven't yet explained what makes fighting interesting or what players think about while they do it. [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial pacing]] examines how spaces and transitions influence the timing of those activities.
 

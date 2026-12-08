@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/macro-progression-and-world-gating/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on controlling access without undermining exploration.
+> **Status: Needs Polish.** Working chapter on controlling access without undermining exploration.
 
 The player can see the old dam long before finding a way inside. When they repair a power relay, the bridge opens and that familiar landmark becomes a destination.
 

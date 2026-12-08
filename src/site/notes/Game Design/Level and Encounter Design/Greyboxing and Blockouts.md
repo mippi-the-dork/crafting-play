@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/level-and-encounter-design/greyboxing-and-blockouts/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** A practical workflow for early playable level construction.
+> **Status: Polished.** A practical workflow for early playable level construction.
 
 The first playable version of a room should be cheap enough to throw away. If moving a wall means rebuilding finished art, lighting and a cinematic, you'll start protecting the work instead of testing whether the room plays well. [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|Prototype validation]] helps decide which parts of the experience need representative fidelity. Try the [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]] rules as a small exercise in separating combat decisions from real-time geometry before creating a blockout. For spaces built around manipulation and reasoning, see [[Game Design/Puzzle Design/Spatial and Environmental Puzzles\|spatial and environmental puzzles]]. For testing layouts produced by a generator, see [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|procedural authoring tools]].
 

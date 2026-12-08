@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to multiplayer design as a set of interactions between participants.
+> **Status: Needs Polish.** Working introduction to multiplayer design as a set of interactions between participants.
 
 In a single-player platformer, pausing freezes the game. Add three online players. Who gets to pause? Can one player stop the other three from moving? What happens to someone who needs to step away? [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu design]] also needs to reflect whether the game can actually pause while a menu is open.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/narrative-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to narrative design as a playable discipline.
+> **Status: Needs Polish.** Working introduction to narrative design as a playable discipline.
 
 Games can tell stories with dialogue, but dialogue isn't the whole job. The player who breaks into a shelter, uses the last battery to power its radio and sends a message has participated in a story even if no character speaks.
 

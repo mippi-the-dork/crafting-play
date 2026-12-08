@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/design-tooling-and-data-driven-design/designer-facing-tool-ux/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Treat the content author as the user of an editor.
+> **Status: Needs Polish.** Treat the content author as the user of an editor.
 
 A property field for a combat angle accepts degrees but the preview uses radians. The data is technically editable, yet the designer has to mentally translate numbers before trusting the tool.
 

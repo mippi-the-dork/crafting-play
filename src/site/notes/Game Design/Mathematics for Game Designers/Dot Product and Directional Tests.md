@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/dot-product-and-directional-tests/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Use vector alignment to test attacks, sight and movement.
+> **Status: Polished.** Use vector alignment to test attacks, sight and movement.
 
 A guard faces right in a 2D world. Its field of view extends 45 degrees to either side of its forward direction. How can we tell whether a target is within that angle before checking for walls?
 

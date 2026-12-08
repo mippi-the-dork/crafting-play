@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/considerations-in-identifying-core-emotions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
+> **Status: Needs Polish.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
 Choosing an emotional target is part of designing a player experience. Before committing to it, ask whether the game can actually provide the conditions for that experience, and whether the target makes sense for the people playing it.
 

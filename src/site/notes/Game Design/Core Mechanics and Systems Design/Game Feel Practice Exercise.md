@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/game-feel-practice-exercise/","dg-note-properties":{},"title":"Game Feel Practice Exercise"}
 ---
 
-> **Status: Established.** Working chapter with practical examples and test cases.
+> **Status: Polished.** Chapter with practical examples and test cases.
 
 ## Signal Bench
 

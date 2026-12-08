@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/acceleration-deceleration-and-momentum/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on how starting, turning and stopping affect movement feel.
+> **Status: Needs Polish.** Working chapter on how starting, turning and stopping affect movement feel.
 
 Top speed tells you how fast a character can move once they're up to speed. It doesn't tell you how they feel when the player releases the stick or tries to turn before a ledge.
 

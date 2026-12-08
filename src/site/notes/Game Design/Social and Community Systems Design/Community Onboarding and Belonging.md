@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/community-onboarding-and-belonging/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Learning to play a game and learning to participate in its community are different tasks. The tutorial may teach how to swing a sword, but a new player joining a group might not know how loot is shared or whether they can ask questions.
 

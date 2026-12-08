@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/sustainable-live-production/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A live game needs capacity to create, verify, release and support changes. If every release depends on one designer staying awake all night, the cadence is broken. That's a planning problem, not evidence of commitment.
 

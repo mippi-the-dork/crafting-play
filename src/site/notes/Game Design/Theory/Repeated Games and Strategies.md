@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/repeated-games-and-strategies/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This page covers repeated games in mathematical game theory, followed by applications to repeated play, learning and long-term strategy.
+> **Status: Needs Polish.** This page covers repeated games in mathematical game theory, followed by applications to repeated play, learning and long-term strategy.
 
 If you expect to meet the same player tomorrow, a decision that earns you an advantage today may cost you tomorrow. That is a different design problem from simply playing the same level ten times. [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social systems]] considers the relationships and obligations that can form around repeated play.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/procedural-content-design/rules-constraints-and-content-grammars/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on composing content with rules, constraints and generation methods.
+> **Status: Needs Polish.** Working chapter on composing content with rules, constraints and generation methods.
 
 A hallway has a door at each end. A room needs an approach, an encounter and an exit. If every piece can connect to every other piece, there are lots of combinations, but many won't support the intended activity.
 

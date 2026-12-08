@@ -4,7 +4,7 @@
 
 # Massively Multiplayer Online (MMO)
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Massively multiplayer online (MMO) games support large numbers of players interacting within an online service, often with persistent characters, communities, economies or shared world state. There is no universally accepted player-count threshold. A game with a large player base and small separate matches is not automatically an MMO. The [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design section]] covers the underlying player interactions and session rules.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/emotional-journey-mapping/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is Crafting Play's working method for planning and evaluating emotional experiences in games, informed by emotional design research. It isn't a formal set of Freeman's original Emotioneering techniques.
+> **Status: Needs Polish.** This is Crafting Play's working method for planning and evaluating emotional experiences in games, informed by emotional design research. It isn't a formal set of Freeman's original Emotioneering techniques.
 
 A journey map gives the team a way to see how a player's experience might change through a sequence of play. It describes the moments we want to create, what the player is doing and why a particular feeling might arise.
 

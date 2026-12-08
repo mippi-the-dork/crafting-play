@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/workbooks-and-tools/production-and-maintenance/design-health-check-workbook/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review plan and acceptance test for each change.
+> **Status: Needs Polish.** Use these diagnostics to find the next test or decision. Thresholds and sample inputs are illustrative, not universal production standards. Record the build, evidence, target behavior, owner, review plan and acceptance test for each change.
 
 # How to Use This Workbook
 

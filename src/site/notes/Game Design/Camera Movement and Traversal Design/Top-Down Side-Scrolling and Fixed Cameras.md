@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/top-down-side-scrolling-and-fixed-cameras/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on constrained views, screen-relative movement and authored framing.
+> **Status: Needs Polish.** Working chapter on constrained views, screen-relative movement and authored framing.
 
 Giving players a free camera isn't always useful. A puzzle might work because everyone sees the same relationships. A platformer might need an automatic view that leaves room ahead of the character.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-framing-and-composition/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on helping players see the information relevant to their next decision.
+> **Status: Needs Polish.** Working chapter on helping players see the information relevant to their next decision.
 
 A camera can make a game look beautiful and still be wrong for play. The player needs room to anticipate movement, see threats and understand where they are.
 

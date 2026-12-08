@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/landmarks-and-large-scale-navigation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on helping players build and use a mental model of the world.
+> **Status: Needs Polish.** Working chapter on helping players build and use a mental model of the world.
 
 A tall tower can tell the player where they are without asking them to open a map. It can also mislead if the tower looks reachable but every route toward it is blocked without explanation.
 

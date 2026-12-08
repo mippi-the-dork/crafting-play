@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/climbing-mantling-and-vaulting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on crossing obstacles with explicit movement contracts.
+> **Status: Needs Polish.** Working chapter on crossing obstacles with explicit movement contracts.
 
 A ledge grab that works nine times out of ten can make every ledge feel unreliable. The player doesn't know whether they mistimed the input, approached at the wrong angle or encountered an object the game doesn't allow them to climb.
 

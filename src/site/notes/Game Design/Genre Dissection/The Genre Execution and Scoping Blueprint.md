@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-genre-execution-and-scoping-blueprint/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a Crafting Play production planning framework. Its budgets, audit and scorecard are working tools, not universal technical requirements or a substitute for project estimation.
+> **Status: Needs Polish.** This is a Crafting Play production planning framework. Its budgets, audit and scorecard are working tools, not universal technical requirements or a substitute for project estimation.
 
 If you're pitching an online survival game with destructible buildings, you've already committed to more than a set of design ideas. Somebody has to build the destruction, save the world state, handle replication, make the assets and test what happens when players destroy things in an order nobody anticipated. [[Game Design/Procedural Content Design/Authored and Generated Content\|Authored and generated content]] covers the production trade-offs of building and maintaining a generator rather than making every piece by hand.
 

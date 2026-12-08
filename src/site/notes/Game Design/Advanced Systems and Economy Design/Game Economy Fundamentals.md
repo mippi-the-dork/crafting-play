@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/advanced-systems-and-economy-design/game-economy-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to the design of game economies.
+> **Status: Needs Polish.** Working introduction to the design of game economies.
 
 In a survival game, wood might build a shelter, feed a fire or make a weapon. The interesting part isn't the wood itself. It's that using it for one purpose can leave the player without enough for another.
 

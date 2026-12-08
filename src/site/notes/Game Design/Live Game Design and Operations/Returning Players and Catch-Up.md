@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/returning-players-and-catch-up/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A player returning after six months may have good reasons to return but no idea what to do next. Their inventory is unfamiliar, the map has changed and friends might be much further into progression.
 

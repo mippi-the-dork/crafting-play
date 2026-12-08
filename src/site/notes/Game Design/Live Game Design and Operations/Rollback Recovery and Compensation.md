@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/rollback-recovery-and-compensation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 Rolling back a feature normally restores a previous version of rules or configuration. It doesn't automatically restore every account to its previous state.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/events-messages-and-gameplay-ordering/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Define when communication happens and in what order.
+> **Status: Needs Polish.** Define when communication happens and in what order.
 
 A damage event says a hit was resolved. A damage request asks the system to resolve a hit. Mixing the two makes it easy to show damage numbers for a hit that was blocked, or to award rewards twice when two listeners react to the same message.
 

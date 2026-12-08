@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-design-practice-exercise/","dg-note-properties":{},"title":"Multiplayer Design Practice Exercise"}
 ---
 
-> **Status: Under Review.** Original paper exercise for two players. The rule model and example outcomes have been checked, but the exercise still needs tests with human participants.
+> **Status: Needs Polish.** Original paper exercise for two players. The rule model and example outcomes have been checked, but the exercise still needs tests with human participants.
 
 ## Relay Pair
 

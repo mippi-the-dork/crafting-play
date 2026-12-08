@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/game-design-documentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on communicating decisions without turning documentation into a second job.
+> **Status: Needs Polish.** Working chapter on communicating decisions without turning documentation into a second job.
 
 Write a document because somebody needs to understand or act on a decision. A designer explaining a dash to an engineer doesn't need a history of movement mechanics. They need to explain what the dash does, where it's allowed and what happens when its rules collide with other rules.
 

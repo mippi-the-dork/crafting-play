@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/social-and-community-systems-design/social-affordances-and-consent/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A social affordance is an opportunity to interact that people can discover and understand. An emote, invitation, assist prompt or shared object is an affordance. It should be clear what accepting it allows the other player to do.
 

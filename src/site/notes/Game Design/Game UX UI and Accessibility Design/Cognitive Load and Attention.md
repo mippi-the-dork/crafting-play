@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-ux-ui-and-accessibility-design/cognitive-load-and-attention/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working introduction to attention, memory demands and mental effort during play.
+> **Status: Needs Polish.** Working introduction to attention, memory demands and mental effort during play.
 
 The player enters a room, reads a new objective, hears two voice lines, notices an enemy, remembers a crafting recipe and tries to work out which of four tools they should equip. Each task is reasonable. Together they can make it difficult to decide what to do next.
 

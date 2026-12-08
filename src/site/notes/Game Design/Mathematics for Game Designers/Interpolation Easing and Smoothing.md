@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/interpolation-easing-and-smoothing/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Control how values change between known states.
+> **Status: Polished.** Control how values change between known states.
 
 A door moves from 0 to 2 meters along its rail over one second. The halfway position could be 1 meter, but the path through time doesn't have to have constant speed.
 

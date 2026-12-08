@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/case-studies/upcoming-case-studies/world-of-warcraft-game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Historical examples refer to retail Dragonflight at launch and The War Within Season 1. The numerical encounter and trade models are fictional.
+> **Status: Polished.** This case study examines World of Warcraft as a persistent multiplayer RPG, using general dungeon, raid, guild and trade concepts. Historical examples refer to retail Dragonflight at launch and The War Within Season 1. The numerical encounter and trade models are fictional.
 
 # World of Warcraft
 

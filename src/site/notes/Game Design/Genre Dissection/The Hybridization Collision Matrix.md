@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/genre-dissection/the-hybridization-collision-matrix/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This Crafting Play framework is a design review tool. The ratings and patterns are working heuristics, not validated measures of commercial or psychological outcomes.
+> **Status: Needs Polish.** This Crafting Play framework is a design review tool. The ratings and patterns are working heuristics, not validated measures of commercial or psychological outcomes.
 
 A hybrid game isn't just two genres on the same store page. It's two or more sets of rules that have to work together under the player's hands. A combat system might reward moving quickly while a card system asks the player to stop and think. Both can be good on their own. Putting them together doesn't guarantee either one will still work.
 

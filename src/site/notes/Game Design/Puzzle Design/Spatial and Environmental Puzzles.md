@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/spatial-and-environmental-puzzles/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on puzzles that use geometry, movement, objects and environmental state.
+> **Status: Polished.** Chapter on puzzles that use geometry, movement, objects and environmental state.
 
 A gate is visible from a balcony. The switch that operates it is on the floor below, and the player must somehow reach the balcony again before the gate closes. The same rule would be a completely different puzzle if the switch were right next to the gate.
 

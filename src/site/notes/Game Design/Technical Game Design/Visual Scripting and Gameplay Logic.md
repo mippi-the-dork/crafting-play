@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/technical-game-design/visual-scripting-and-gameplay-logic/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Organize designer-authored behavior so it can survive production.
+> **Status: Needs Polish.** Organize designer-authored behavior so it can survive production.
 
 Visual scripting lets you build logic with nodes and connections instead of typing every instruction. It still has execution order, variables, data types and failure states. A hard-to-read graph is no easier to maintain than hard-to-read text code.
 

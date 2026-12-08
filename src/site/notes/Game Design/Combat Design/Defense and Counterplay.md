@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/combat-design/defense-and-counterplay/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working guide to active defense, counterplay and the choices that threats create.
+> **Status: Needs Polish.** Working guide to active defense, counterplay and the choices that threats create.
 
 If an enemy attack can be blocked, dodged or interrupted, the player has several possible responses. But if dodging is always safe, costs nothing and creates the same opening as blocking, the other options may have little practical value. For human opponents, see [[Game Design/Multiplayer Design/Competitive Game Mechanics\|competitive mechanics]] and [[Game Design/Multiplayer Design/Asymmetric Gameplay\|asymmetric gameplay]].
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/movement-tuning-and-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Chapter on measuring response and diagnosing combined 3Cs problems.
+> **Status: Polished.** Chapter on measuring response and diagnosing combined 3Cs problems.
 
 A playtester says the character feels clumsy. That's a useful observation, but it isn't yet a tuning instruction. Ask what the player tried to do, where it happened and what the game actually did.
 

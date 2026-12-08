@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/frameworks-and-models/emotioneering-model/primary-and-secondary-emotions/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
+> **Status: Needs Polish.** This is a working Crafting Play emotional design guide connected to Emotioneering. It isn't a claim that these are Freeman's original techniques.
 
 When you write an emotional objective for a game, it helps to be more specific than "make the player feel something." Fear of an approaching enemy is different from guilt about leaving a friend behind. Both might happen during the same encounter, and they require different design work.
 

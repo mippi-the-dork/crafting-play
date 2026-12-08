@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/live-game-design-and-operations/cohorts-and-player-segmentation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter with practical examples and study activities.
+> **Status: Needs Polish.** Working chapter with practical examples and study activities.
 
 A cohort is a group defined by a shared starting event or period, such as accounts that first played during a week. A segment is a group defined by a condition, such as having completed the tutorial. People can move between segments.
 

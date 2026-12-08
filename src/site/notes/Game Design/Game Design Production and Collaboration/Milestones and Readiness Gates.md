@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/milestones-and-readiness-gates/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on reviewing progress against evidence rather than presentation alone.
+> **Status: Needs Polish.** Working chapter on reviewing progress against evidence rather than presentation alone.
 
 A milestone is a planned point at which the team delivers something or makes a decision. A readiness gate is a decision about whether the work meets the conditions to move forward. They often occur together, but reaching the date isn't the same as meeting the conditions.
 

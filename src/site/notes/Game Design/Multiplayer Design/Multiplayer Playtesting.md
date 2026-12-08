@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/multiplayer-design/multiplayer-playtesting/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on multiplayer test design, group effects and evidence.
+> **Status: Needs Polish.** Working chapter on multiplayer test design, group effects and evidence.
 
 Four experienced friends beat a mission without difficulty. A second group of strangers fails before reaching the first checkpoint. Both are useful results. But if you only tested the first group, you'd have learned very little about onboarding, communication or team formation.
 

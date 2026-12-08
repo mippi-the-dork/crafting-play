@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/puzzle-design/puzzle-design-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Established.** Introduction to the goals, rules and decisions that make a puzzle.
+> **Status: Polished.** Introduction to the goals, rules and decisions that make a puzzle.
 
 A drawer has a four-digit lock. The answer is written on a note right next to it. In isolation, the player is copying information rather than solving a problem. Move the note somewhere unexpected and the task becomes finding it. Give the player several records that together identify the code, and now they have a reasoning problem.
 

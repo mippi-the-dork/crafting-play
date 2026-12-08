@@ -4,7 +4,7 @@
 
 # Racing
 
-> **Status: Under Review.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
+> **Status: Needs Polish.** This is a working genre reference. The categories overlap, and these examples offer starting points for further study.
 
 Racing games place movement, route choice and timing at the center of competition or performance. A race can be against opponents, a clock or the player's own previous attempt. Simulation, arcade handling, combat and vehicle customization are different ways to build on that structure.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/ai-and-npc-behavior-design/ai-and-world-system-integration/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on coordinating agent decisions with shared environmental state, quests and access.
+> **Status: Needs Polish.** Working chapter on coordinating agent decisions with shared environmental state, quests and access.
 
 A pump drains a tunnel. The player can use it, but every NPC still takes the high road. Or worse, an NPC uses the tunnel while it is flooded.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/player-movement-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on movement as a set of choices rather than just a speed value.
+> **Status: Needs Polish.** Working chapter on movement as a set of choices rather than just a speed value.
 
 Movement creates time, distance and opportunity. A player deciding whether to retreat, jump a gap or cross an exposed corridor relies on an expectation of how their character moves.
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/theory/game-theory/","dg-note-properties":{}}
 ---
 
-> **Status: Overview.** This section is a study map for the mathematical field of game theory and how game designers can use it. Some topics below are planned for future development.
+> **Status: Early Development.** This section is a study map for the mathematical field of game theory and how game designers can use it. Some topics below are planned for future development.
 
 Imagine two players choosing whether to attack or defend. Each player's best choice depends on what the other does. Game theory gives us tools for describing those decisions, the outcomes and the incentives behind them. For the design work beyond formal models, see [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design]].
 

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/game-design-production-and-collaboration/development-dependencies-and-risk/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on finding blockers and uncertain assumptions before they turn into missed commitments.
+> **Status: Needs Polish.** Working chapter on finding blockers and uncertain assumptions before they turn into missed commitments.
 
 A level designer can block out a room before the new climbing system is finished. They can't confirm that the room's ledges work until the agreed movement metrics are available. That's a dependency, and it's more useful to describe it than to label the whole room blocked.
 

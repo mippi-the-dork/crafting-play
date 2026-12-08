@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Working chapter on introducing changing conditions without undermining player planning.
+> **Status: Needs Polish.** Working chapter on introducing changing conditions without undermining player planning.
 
 A bridge might be safe during daylight, guarded at night and blocked during a storm. The same place supports different choices depending on when the player arrives.
 
