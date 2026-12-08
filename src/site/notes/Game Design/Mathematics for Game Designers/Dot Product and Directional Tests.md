@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/dot-product-and-directional-tests/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Use vector alignment to test attacks, sight and movement.
+> **Status: Established.** Use vector alignment to test attacks, sight and movement.
 
 A guard faces right in a 2D world. Its field of view extends 45 degrees to either side of its forward direction. How can we tell whether a target is within that angle before checking for walls?
 
@@ -45,7 +45,7 @@ For a half-angle of 45 degrees, cos(45°) is approximately 0.7071. Use the unrou
 
 Total horizontal field of view here is 90 degrees, not 45. Check distance and line of sight separately. A 3D cone can be different from a horizontal field-of-view test because pitch affects the dot product. Specify whether to flatten the vectors onto a plane first.
 
-Decide what happens at zero displacement. If you calculate an angle using inverse cosine, clamp a normalized dot product to [-1, 1] to protect against small floating-point errors. Often the threshold comparison is enough.
+Decide what happens at zero displacement or if the facing vector itself has zero length. Either makes the normalized directional comparison undefined. If you calculate an angle using inverse cosine, clamp a normalized dot product to [-1, 1] to protect against small floating-point errors. Often the threshold comparison is enough.
 
 Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]], [[Game Design/Combat Design/Defense and Counterplay\|defense and counterplay]] and [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vector normalization]] to build a test case.
 
@@ -53,7 +53,7 @@ Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI per
 
 A shield protects a 120-degree horizontal arc centered on the defender's facing. The half-angle is 60 degrees, giving a dot-product threshold of 0.5. Let the defender face (1, 0).
 
-| Displacement to attack origin | Normalized dot | Block eligible? |
+| Attack origin offset | Unit dot | Block? |
 |---|---:|---|
 | (4, 0) | 1 | Yes |
 | (3, 4) | 0.6 | Yes |
@@ -65,6 +65,8 @@ The incoming projectile's velocity can point in the opposite direction from the 
 Decide whether to sample facing at the moment of impact or at the beginning of an attack. A shield can look correct in a static test and still feel broken if you sample the wrong frame during a turn. Try both directions of the same attack in [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]] and log the values in [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
+
+For more on the mathematical definition and projection, see [Chapter 2, section 2.11 of *3D Math Primer for Graphics and Game Development*](https://gamemath.com/book/vectors.html).
 
 ## Use the dot product to measure a component
 

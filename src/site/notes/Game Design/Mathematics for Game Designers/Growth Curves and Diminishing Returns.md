@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/growth-curves-and-diminishing-returns/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Tune how costs and benefits change across progression.
+> **Status: Established.** Tune how costs and benefits change across progression.
 
 A character gains strength by upgrading gear. If each upgrade doubles its damage, balancing later encounters becomes very different from adding 5 damage per level. Neither curve is automatically bad. They support different progression experiences and impose different demands on content.
 
@@ -58,7 +58,7 @@ Graph the curve, check its domain and look at the marginal gain, meaning what th
 
 ## Damage reduction and effective health
 
-Effective health is the amount of incoming damage a character can survive before a particular mitigation rule is applied. For a character with 100 health, damage reduction r between 0 and 1 (excluding 1), and no rounding, bypass or other modifiers, effective health is 100 / (1 - r).
+Effective health is the amount of incoming damage, measured before the mitigation rule is applied, needed to deplete a character's health. For a character with 100 health, damage reduction r between 0 and 1 (excluding 1), and no rounding, bypass or other modifiers, effective health is 100 / (1 - r).
 
 | Damage reduction | Effective health |
 |---:|---:|

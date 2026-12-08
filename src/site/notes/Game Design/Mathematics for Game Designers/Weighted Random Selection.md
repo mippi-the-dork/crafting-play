@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/weighted-random-selection/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Build and inspect weighted loot and encounter tables.
+> **Status: Established.** Build and inspect weighted loot and encounter tables.
 
 A reward table contains wood, ore and a rare crystal. You want the common items to appear more often without writing a separate hard-coded chance for every item combination.
 

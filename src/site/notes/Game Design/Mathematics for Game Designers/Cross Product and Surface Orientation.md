@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/cross-product-and-surface-orientation/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Work with perpendicular vectors and sidedness.
+> **Status: Established.** Work with perpendicular vectors and sidedness.
 
 A character walks along a wall. You need to find a direction along the wall rather than directly into it. A surface normal describes a perpendicular direction from a surface. Cross products can help construct perpendicular directions in 3D.
 
@@ -22,7 +22,7 @@ In a right-handed 2D diagram with +x right and +y up, the scalar ax × by - ay �
 
 For wall movement, projecting a displacement d onto a plane with unit normal n is d - (d · n)n, where the dot-product result scales n. This removes the component into or away from the wall. For d = (3, 4, 0) and n = (1, 0, 0), the result is (0, 4, 0).
 
-See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate conventions]] and [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]]. Try constructing the same vectors in Immersive Linear Algebra's interactive figures.
+See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate conventions]] and [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]]. Try constructing the same vectors in [Chapter 4 of *Immersive Linear Algebra*](https://immersivemath.com/ila/ch04_vectorproduct/ch04.html), which illustrates the cross product and its orientation.
 
 ## Construct a slope-aligned movement basis
 

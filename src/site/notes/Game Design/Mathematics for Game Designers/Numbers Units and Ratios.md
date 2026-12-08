@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/numbers-units-and-ratios/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Get comfortable with the numbers used to describe gameplay.
+> **Status: Established.** Get comfortable with the numbers used to describe gameplay.
 
 A designer changes a character's speed from 400 to 600. How much faster is that? If the numbers mean centimeters per second, the character moves from 4 to 6 meters per second. That's a 50% increase, not 200% and not an increase of 2 meters every frame.
 
@@ -11,13 +11,13 @@ A designer changes a character's speed from 400 to 600. How much faster is that?
 | Quantity | Example |
 |---|---|
 | Count | 3 charges, an integer. |
-| Scalar | 0.8 damage multiplier, a single magnitude. |
+| Scalar | 0.8 damage multiplier, a single numerical value. |
 | Distance | 6 meters. |
 | Rate | 6 meters per second. |
 | Ratio | 3 successes out of 5 attempts = 0.6. |
 | Percentage | 0.6 × 100 = 60%. |
 
-A ratio compares two quantities. A rate compares quantities with different units. Compare values only after converting them to the same units. One meter is 100 centimeters. A duration of 250 milliseconds is 0.25 seconds.
+A ratio compares two quantities. A rate describes a quantity per unit of another quantity, such as distance per second. Compare values only after converting them to the same units. One meter is 100 centimeters. A duration of 250 milliseconds is 0.25 seconds.
 
 A change from a 20% critical chance to 30% is a 10 percentage point increase, or a 50% relative increase. If the baseline is zero, the usual relative change calculation divides by zero and is undefined.
 
@@ -55,13 +55,13 @@ $$
 
 The result is 4 m/s. If a sprint should be 25% faster, multiply by 1.25 to get 5 m/s. Under the same constant-speed assumptions, the sprint takes 12 / 5 = 2.4 seconds. Speed increases 25%, but travel time decreases 20%.
 
-A relative change from an original value $a$ to a new value $b$, with nonzero original value, is
+For the positive baseline values used in these examples, a relative change from an original value $a$ to a new value $b$ is
 
 $$
 \text{relative change}=\frac{b-a}{a}
 $$
 
-Multiply the result by 100 to express it as a percentage. If your baseline is zero, report the absolute change rather than inventing a relative percentage.
+Multiply the result by 100 to express it as a percentage. If your baseline is zero, report the absolute change rather than inventing a relative percentage. Negative baselines can make a relative change misleading, so define how signed changes are reported.
 
 | Change | Old | New | Relative change |
 |---|---:|---:|---:|

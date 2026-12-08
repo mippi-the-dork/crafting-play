@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/mathematics-for-game-designers/rates-time-and-frame-independence/","dg-note-properties":{}}
 ---
 
-> **Status: Under Review.** Express continuous rates and discrete updates without mixing units.
+> **Status: Established.** Express continuous rates and discrete updates without mixing units.
 
 A player regenerates 12 health per second. A naive script adds 12 health every rendered frame. At 30 frames per second that's 360 health per second. At 60 it's 720. The rule is tied to display frequency instead of time.
 
@@ -32,7 +32,7 @@ A turret fires every 0.25 seconds. If the simulation advances by 0.6 seconds and
 
 Use elapsed simulation time and scheduled boundaries instead of counting rendered frames for this kind of rule. A fixed simulation tick is often useful, but you still need an explicit policy for pauses, time scaling, long stalls and accumulation.
 
-Glenn Fiedler's *Fix Your Timestep!* explores simulation stepping further. Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]], [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|smoothing]] to understand why multiplying by dt doesn't solve every simulation problem.
+Glenn Fiedler's [*Fix Your Timestep!*](https://gafferongames.com/post/fix_your_timestep/) explores simulation stepping further, including the separate numerical stability problem. Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]], [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|acceleration and braking]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|smoothing]] to understand why multiplying by dt doesn't solve every simulation problem.
 
 ## Recover from a long update without inventing extra time
 
@@ -42,7 +42,7 @@ If the next update advances time by 0.05 seconds, a third boundary is reached. R
 
 The game still needs a policy if it can't process every overdue event safely. Applying three attacks all at once may be unacceptable in real-time combat. Keeping pending events can create a backlog. Dropping pulses changes effective damage over time. These are different design rules, not interchangeable optimizations.
 
-In a test fixture, compare regular updates against uneven updates with the same total elapsed time. Under a no-drop schedule and exact arithmetic, both should cross the same boundaries. Allow for numerical precision around exact tick times and document which clock advances during pauses. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. Glenn Fiedler's *Fix Your Timestep!* explains why arbitrary time steps are also a simulation stability problem.
+In a test fixture, compare regular updates against uneven updates with the same total elapsed time. Under a no-drop schedule and exact arithmetic, both should cross the same boundaries. Allow for numerical precision around exact tick times and document which clock advances during pauses. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. A schedule that preserves elapsed time still needs an integration step size suitable for the simulation.
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
 
@@ -66,7 +66,7 @@ $$
 
 The floor operation rounds down to an integer. This example assumes no cap has been reached and the recipient remains eligible throughout.
 
-| Update duration (s) | Newly accrued | Whole points applied | Fraction kept |
+| Step (s) | Accrued | Applied | Kept |
 |---:|---:|---:|---:|
 | 0.2 | 1.4 | 1 | 0.4 |
 | 0.1 | 0.7 | 1 | 0.1 |
@@ -77,4 +77,4 @@ The total elapsed time is one second, producing seven points. Rounding away the 
 > [!WARNING] A rate is not a discrete event schedule
 > Multiplying by elapsed time works for this constant rate, but not every rule can be evaluated once per frame. Decide how missed event boundaries, pauses and resource caps affect the accumulator.
 
-Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]] to define the clock. Glenn Fiedler's *Fix Your Timestep!* explains the separate issue of numerical simulation behavior at different step sizes.
+Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]] to define the clock. Check the simulation behavior separately when the step size changes.
