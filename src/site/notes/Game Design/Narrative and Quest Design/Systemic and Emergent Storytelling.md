@@ -30,6 +30,25 @@ The player must be able to connect events. If characters vanish when the power g
 
 Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] when defining how the world communicates changes. Define who knows about an event and how they learned it, rather than assuming every character has access to every recorded fact.
 
+### Preserve the causal facts needed for a later story
+
+Imagine a settlement with a generator that supplies a workshop and a radio. The player redirects power to the radio, which interrupts work at the workshop. An NPC later observes the inactive machinery and comments on the interruption.
+
+The current power allocation establishes which devices operate. It does not necessarily establish who redirected the power or why. If the NPC needs to recognize the player's involvement, the system must retain an appropriate fact or provide a believable way for the NPC to learn it.
+
+| Available evidence | Supported acknowledgment |
+|---|---|
+| Workshop currently unpowered | Work has stopped |
+| Recorded power-transfer event | Power was redirected |
+| Witnessed player interaction | Player caused the transfer, if witness identification is reliable |
+| No information about motive | Do not claim the player's intention as a known fact |
+
+A later power restoration can make the workshop operational again while the earlier interruption remains a historical event. Whether that event needs to persist depends on its narrative and gameplay relevance.
+
+Avoid storing an unlimited history of every simulation update. Identify the consequential facts that later content actually reads and establish their lifetime. A short-lived observation may be enough for an immediate bark, while a promised lasting consequence requires more durable state.
+
+Test the same present condition reached through different causes. An inactive workshop caused by a power transfer and one caused by an unrelated breakdown can look identical. The appropriate response may differ if the character has evidence of the cause. This keeps authored acknowledgments grounded in the actual systemic story rather than treating every state as proof of one predetermined sequence.
+
 ## Mix authored and systemic content
 
 An authored character scene can establish why a place matters. Systemic behavior makes the place react. A subsequent authored acknowledgment can recognize a specific event, provided it checks the relevant condition.

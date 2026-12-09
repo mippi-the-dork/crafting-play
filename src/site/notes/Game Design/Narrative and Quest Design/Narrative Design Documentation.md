@@ -42,6 +42,31 @@ The corresponding [[Game Design/Narrative and Quest Design/Quest Design Practice
 
 A character's private knowledge and a gameplay record aren't automatically equivalent. Document where facts come from and whether characters can reasonably act on them. [[Game Design/Narrative and Quest Design/Branching and Reactive Narratives\|Reactive narrative]] develops this distinction.
 
+### Record the promise made by a consequential choice
+
+A quest specification often identifies which variables change but leaves the later acknowledgment implicit. For a choice that spends a unique resource, document the promise and its delivery as well as the transition.
+
+```markdown
+Choice ID:
+Player-facing option and intended meaning:
+Facts visible before commitment:
+Eligibility and resource cost:
+Accepted state change:
+Immediate acknowledgment:
+Promised later consequences:
+What remains unknown:
+Required fallback or revisit behavior:
+Owners and acceptance cases:
+```
+
+For Last Transmission, the accepted transition records the recipient and consumes the cell. The immediate acknowledgment confirms receipt. It must not imply that a settlement was evacuated or a repair was completed because neither distant outcome exists in the prototype.
+
+If the team later adds a scene showing the repair crew arriving, update the consequence contract. Decide what makes that scene eligible, whether arrival is guaranteed and which earlier choices affect it. Don't silently reinterpret an existing receipt confirmation as proof of a new world outcome.
+
+Use the record when handing the quest from design to writing, UI, audio and engineering. Each discipline needs the same approved meaning, but not necessarily the same technical detail. A localization note may explain why a line uses uncertain language. A QA case may require that the unselected recipient does not receive a message.
+
+Review the record when changing a prerequisite or reward. A small implementation edit can change what an option promises. Stable identifiers help maintain the connection between approved intent, authored content and verification evidence.
+
 ## Maintain the source of truth
 
 Don't maintain conflicting copies of the same dialogue or objective text across spreadsheets, design documents and scripts. Decide which file or tool owns each field. Use references, exports or generated views where possible.

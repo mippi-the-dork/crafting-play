@@ -21,6 +21,24 @@ Narrative design shapes how story information, character actions, game rules and
 
 The situation can be authored. The resulting experience depends on what players do and what the game recognizes. [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Game state]] is part of narrative design because it determines which responses make sense.
 
+### Distinguish an authored event from the player's participation
+
+Imagine a damaged station where a gate closes when the power fails. That event can be delivered through a cinematic, an observed world change or an interaction that the player initiates by redirecting power. The same closure has different implications in each version.
+
+If the closure is authored and unavoidable, the player activity might be finding another route. If the player knowingly causes it, the activity may be choosing which connection to preserve. If it follows an opaque simulation change, the activity may become interpreting a new condition.
+
+| Delivery | Intended player question |
+|---|---|
+| Authored closure | How do I adapt to the changed situation? |
+| Deliberate power transfer | Which service should remain available? |
+| Observed simulation change | What changed, and what can I do about it? |
+
+The distinction is useful before writing the scene. A dramatic performance can communicate the closure, but it cannot create the resource decision if the underlying rules never permit one. Likewise, a fully interactive simulation is unnecessary if the intended experience depends on a carefully timed authored event.
+
+Prototype the same gate with temporary cues and compare what participants believe they influenced. Preserve the relevant feedback and test the playable decision before investing in the final presentation.
+
+Narrative design establishes the relationship between events, player activity and interpretation. Writing develops the expression of those events. Other disciplines help establish the behavior and delivery. The resulting story should be understandable through the experience the game actually provides.
+
 ## Story versus delivery
 
 A story can unfold in a fixed sequence while gameplay allows flexible approaches. A conversation can branch while the broader story remains unchanged. A simulation can produce incidents the team didn't script individually. None is automatically better.

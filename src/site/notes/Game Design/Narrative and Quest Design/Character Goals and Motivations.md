@@ -18,6 +18,24 @@ These are original examples. They aren't a claim that every character needs a co
 
 A character's behavior should make sense within their knowledge and available actions. They don't need to be rational or truthful. If they lie, have a reason and decide what evidence allows the player to recognize the contradiction.
 
+### Distinguish a character's goal from their proposed solution
+
+A station engineer wants to restore access to an elevated platform. They ask the player to repair a powered lift. The lift is one solution to their problem, but the player might instead reopen a maintenance staircase.
+
+If the engineer's actual goal is access, the staircase may satisfy it. If the engineer needs to transport heavy equipment that cannot use the stairs, the lift remains important. The same initial dialogue can describe two very different motivations.
+
+| Situation | Goal is personal access | Goal is equipment transport |
+|---|---|---|
+| Lift repaired | Satisfied | Satisfied |
+| Staircase reopened | Satisfied | Still unresolved |
+| Neither route available | Unresolved | Unresolved |
+
+State the reason for the request before deciding what counts as success. A quest that recognizes only the requested action may ignore an equally valid solution. Conversely, a quest that accepts any new route may contradict the character's needs.
+
+Write a short response for each outcome that explains the relevant distinction without requiring the character to recite the entire rule. Let the player discover whether an alternative is useful through evidence and conversation.
+
+This doesn't require every quest to support alternate solutions. It does require the designer to establish why a proposed solution is necessary when it is the only accepted one. Narrative, quest design and level design should agree on that reason before building the supporting interactions.
+
 ## Connect character goals to systems
 
 A character can change a quest state's conditions, offer information, refuse access or alter a relationship. Decide which of those behaviors the game actually supports.

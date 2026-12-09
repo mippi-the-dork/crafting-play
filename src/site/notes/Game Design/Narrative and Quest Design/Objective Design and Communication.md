@@ -26,6 +26,25 @@ At the point of commitment, the player should recognize the cost, available opti
 
 That doesn't require revealing every outcome. A mystery can withhold the answer while giving the player enough information to investigate. A surprise can be meaningful when the underlying rules remain understandable. See [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] and [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness\|uncertainty]].
 
+### Derive the current task from the remaining requirements
+
+A fictional repair objective requires a component and access to a disabled relay. The player can obtain the component before accepting the objective. The relay can also be restored by another supported world interaction. Treat these as facts rather than requiring every player to follow the same task list.
+
+| Relay restored | Component held | Current objective guidance |
+|---|---|---|
+| No | No | Obtain the component |
+| No | Yes | Reach and restore the relay |
+| Yes | No | Acknowledge restoration |
+| Yes | Yes | Acknowledge restoration |
+
+This example assumes the goal is restoration itself, regardless of who performed it. If the quest requires the player to personally complete the repair, an additional fact is necessary. Do not silently award personal credit based solely on the world condition.
+
+When the player obtains the component, the objective should stop asking them to find it. When the relay is restored through an alternate supported action, the previous guidance should no longer direct them to an unavailable repair. If the game offers a new goal afterward, explain the relationship rather than just moving a marker.
+
+Test every fact combination that can occur, including acceptance after restoration. Verify the objective text, marker, available interaction and actual completion condition together. The journal may derive its presentation from shared state without owning the underlying rules.
+
+A completed task and a completed goal are not always the same thing. This distinction helps avoid sending players through obsolete chores after the situation has already been resolved.
+
 ## Track progress accurately
 
 An objective display, journal, character response, environmental cue or map marker can communicate progression. Choose channels that fit the game and support accessibility.

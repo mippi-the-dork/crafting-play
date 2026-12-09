@@ -36,6 +36,25 @@ An authoring tool may let a writer set dialogue conditions without touching low-
 
 Start by implementing one small quest through the complete workflow. Can someone add an objective, edit a line, test a branch, identify missing content and see the resulting state? If routine edits require a programmer every time, investigate which reusable operations should live in the tools.
 
+### Protect the meaning of a line when its trigger changes
+
+A recorded line says, "The lift is working again." Its original condition is LiftRestored. Later, a designer introduces a second way to reach the upper station by opening a staircase. If the line is moved to a generic AccessRestored condition, the character may claim the lift works when it is still broken.
+
+Use a small dependency review when replacing a condition:
+
+| Fact combination | Eligible acknowledgment |
+|---|---|
+| Lift repaired, stairs closed | Lift restored |
+| Lift broken, stairs open | Stair access restored |
+| Both available | Shared access acknowledgment or specific response |
+| Neither available | No success acknowledgment |
+
+The table concerns supported meaning, not the exact wording of the final script. A broader line such as "We can reach the station now" may serve both successful states if that is all the scene needs to communicate.
+
+Review the actual recorded and localized line, its speaker context, and the conditions under which it can play. A valid condition reference does not establish that the wording remains accurate. Conversely, a useful shared line may prevent unnecessary recording work when the new condition truly has the same narrative meaning.
+
+Give authors a way to preview eligible content from a selected world-state fixture. QA can test the condition combinations without replaying the entire mission. Narrative and writing still need to review the assembled performance for contradictions and character consistency.
+
 ## Plan for editorial changes
 
 Stable line IDs, speaker metadata, conditions and context notes are useful before voice recording and translation. Changing a recorded line may require several departments to do work again. Allow revisions when they're needed, but understand their cost.

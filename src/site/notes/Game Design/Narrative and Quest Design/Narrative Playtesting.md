@@ -34,6 +34,25 @@ Functional QA should cover optional actions in every permitted order, abandonmen
 
 A tester finding a broken state is different from a participant disliking a story outcome. Capture the expected and observed behavior for a defect. For a design concern, capture the intent, observation, competing explanations and proposed follow-up.
 
+### Separate comprehension from preference
+
+Imagine sixteen recorded decisions in a fictional transmission quest. Twelve participants correctly explain that sending consumes the only cell. Of those twelve, nine can distinguish the immediate receipt confirmation from a possible distant outcome. Six of those nine choose the settlement and three choose the repair crew.
+
+| Observation | Count |
+|---|---:|
+| Correct resource understanding | 12 of 16 |
+| Correct consequence understanding among those twelve | 9 of 12 |
+| Settlement selected among those nine | 6 |
+| Crew selected among those nine | 3 |
+
+The first two measurements concern comprehension. The final split concerns preference among participants who understood the tested rules. It would be a mistake to treat selecting the crew as failure merely because most participants selected the settlement.
+
+These fictional counts are not a statistically sufficient sample or a target distribution. They illustrate how to separate distinct questions. Four participants misunderstood the resource constraint, and three of those who understood it misunderstood the consequence. Investigate those issues before drawing conclusions from the choice split.
+
+In an actual study, asking a participant to explain the options before choosing can influence their behavior. Compare an unprompted observation with a separate comprehension fixture. Record whether a participant understood the intended action, whether the game acknowledged it accurately and whether their interpretation changed afterward.
+
+A designer should be able to identify a communication defect without treating a different interpretation or value judgment as a defect in the player.
+
 ## Make a focused revision
 
 If players consistently misunderstand a choice, first check the labels, feedback and timing. Changing all the dialogue, rewards and visuals simultaneously makes it harder to identify what helped.

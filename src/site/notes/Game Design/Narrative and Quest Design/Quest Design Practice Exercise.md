@@ -95,6 +95,26 @@ If they think the repair crew has already fixed the station, the feedback is com
 
 Change one part of the presentation, then test it again. Use [[Game Design/Narrative and Quest Design/Narrative Playtesting\|narrative playtesting]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]] as guides for recording the observations. For the implementation specification, compare [[Game Design/Narrative and Quest Design/Narrative Design Documentation\|narrative documentation]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest state]].
 
+### Exercise: require the fault explanation before contacting the crew
+
+Return to the original Last Transmission model, without the confirmation prompt. Change only the eligibility of Send to crew: the engineer must have been consulted. Sending to the settlement remains available in every Active flag combination, and all other actions retain their original requirements and effects.
+
+The purpose of this variant is to compare optional context with a required prerequisite. The engineer's explanation now provides information necessary for the crew transmission. The baseline exercise does not impose this restriction.
+
+Predict which terminal states disappear. Can the player still complete the objective from every Active state? Can they abandon with the original resource and flags intact?
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> Offered and the four Active combinations are unchanged. The four settlement resolutions remain reachable. Crew resolution now requires the engineer flag, leaving two crew resolutions instead of four. All four Abandoned combinations remain reachable.
+>
+> The total is 15 reachable states instead of 17. The two removed states are crew resolution with neither optional flag and crew resolution with only the manifest flag.
+>
+> Every Active state still permits the settlement transmission. A player who wants the crew option can first consult the engineer, unless that interaction is already complete. Abandonment remains unchanged.
+
+Test attempting to send to the crew before consulting the engineer. The request is rejected, the cell remains available and the recipient is not recorded. After consultation, the same request is valid and spends the cell once.
+
+Write an appropriate explanation for the unavailable option. The player should be able to distinguish a missing prerequisite from a permanently unavailable recipient. Consider whether the designer wants the engineer interaction to be mandatory for that route or merely useful context. Compare the two versions in play rather than assuming a smaller state space makes the quest better.
+
 ## Extend the prototype
 
 Choose one extension after the base version works. Add an explicit confirmation step, a new recipient with different information needs, or an actual time constraint. Update the transition model and tests before writing new content.

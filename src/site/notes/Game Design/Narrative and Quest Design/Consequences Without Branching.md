@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/consequences-without-branching//","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/narrative-and-quest-design/consequences-without-branching/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Working chapter on recognizing player decisions through state, presentation and authored responses without duplicating whole story paths.
@@ -45,6 +45,24 @@ A line thanking the player for opening the shelter should not play when the shel
 
 > [!WARNING] Don't promise consequences you can't preserve
 > A shared ending is fine. Silently discarding a choice the game presented as a lasting commitment is not. If the player was offered an expressive response, a local acknowledgment may be enough. If they were offered a change to the world, preserve that change as long as the promise requires.
+
+### Separate consequence coverage from spoken coverage
+
+Return to the five Harbor Relay ending profiles. Suppose the departure scene can show all three relevant world conditions, but its available voice budget supports only one optional acknowledgment per departure. Choose a fictional priority rule: beacon acknowledgment first, shelter acknowledgment second, pump acknowledgment third. If no optional work was completed, use no optional line.
+
+| Completed optional work | Spoken acknowledgment | Other required presentation |
+|---|---|---|
+| None | None | Default conditions |
+| Pump | Workshop | Dry workshop |
+| Shelter | Shelter | Open shelter |
+| Beacon | Beacon | Lit beacon |
+| Shelter and beacon | Beacon | Open shelter and lit beacon |
+
+The last row is the important test. Prioritizing the beacon line must not close the shelter or erase the fact that it was opened. The underlying consequences remain independent of the line selection.
+
+If the shelter cannot be seen from the departure location, provide another suitable acknowledgment when the player can observe it, such as a persistent record or a later response. A spoken budget is a constraint on delivery, not permission to discard a promised effect.
+
+Test the same five profiles with audio skipped or unavailable. Required information must remain accessible through the project's supported channels. Decide which consequences need explicit confirmation and which are sufficiently evident in play. The scene should recognize what the player did without suggesting additional distant outcomes that the prototype never simulated.
 
 ## Specify the scene contract
 

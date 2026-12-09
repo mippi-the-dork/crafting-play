@@ -14,12 +14,6 @@ A quest state describes where the quest is in its progression. World facts descr
 
 The original [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last Transmission]] exercise uses this small state machine.
 
-```text
-Offered -> Active -> Resolved
-              |
-              +----> Abandoned
-```
-
 | Transition | Condition | Result |
 |---|---|---|
 | Accept | Offered | Active |
@@ -37,6 +31,7 @@ This is the quest status graph from [[Game Design/Narrative and Quest Design/Que
 
 ```mermaid
 stateDiagram-v2
+    direction TB
     [*] --> Offered
     Offered --> Offered: Decline
     Offered --> Active: Accept
@@ -51,6 +46,24 @@ A dependency is a condition that another action or event relies on. If the trans
 Check all conditions before applying the effects of an action. The transmission should consume one cell, store the recipient and resolve the quest as one accepted operation. If multiple requests arrive, only one should succeed.
 
 That guarantee is a design requirement. How an engineer implements it, especially across networked clients or save/load boundaries, belongs to the relevant technical owner. See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]].
+
+### Distinguish a world result from credit for an objective
+
+Consider a fictional region with a relay that can be restored by the player or an allied worker. A quest asks the player to make the crossing available. The world has a persistent Restored fact, while the quest tracks its own progression and any personal contribution required by its design.
+
+If the intended goal is simply to make the crossing available, a restored relay satisfies that goal regardless of who performed the work. If the quest specifically teaches the player how to repair a relay, restoration by the ally may not satisfy its learning requirement.
+
+| World result | Player performed repair | Access goal | Repair training goal |
+|---|---|---|---|
+| Not restored | No | Incomplete | Incomplete |
+| Restored | No | Complete | Incomplete |
+| Restored | Yes | Complete | Complete |
+
+The table describes the conditions, not an automatic decision about rewards. A reward for completing the access objective and a reward for personally performing the repair can have different eligibility rules.
+
+Now consider a duplicate restoration notification after the quest has already resolved. It should not grant another one-time completion reward. A late notification from an obsolete quest instance must not resolve a different instance that happens to reference the same object.
+
+Test the world state before acceptance, the two legitimate restoration sources, repeat notifications and a save restored after completion. The quest can recognize a shared world fact without claiming every action that contributed to it. Establish the distinction explicitly with the quest, world and progression owners.
 
 ## Test order and recovery
 

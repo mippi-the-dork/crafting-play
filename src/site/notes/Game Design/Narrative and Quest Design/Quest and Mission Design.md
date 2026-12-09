@@ -27,6 +27,27 @@ A quest can contain several activities. Establish what the player is trying to a
 
 Use [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|gameplay loops]] to identify repeated activities and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter composition]] to give each situation a useful context. A quest that repeats an interaction can be satisfying if the situation changes what the interaction means.
 
+### Compare a sequence of tasks with a set of completion conditions
+
+A fictional station needs power restored and its exit made available. A component can be obtained from either a supply cabinet or a trader. The player may already possess the component. Repair consumes one component and establishes the restored fact. The objective ends when the player reaches the available exit.
+
+```mermaid
+flowchart TD
+    A[Need component] --> B{Already held?}
+    B -->|Yes| E[Restore station]
+    B -->|No| C[Acquire component]
+    C --> E
+    E --> F[Reach available exit]
+```
+
+The acquisition activity is conditional, not a compulsory scene. The supply cabinet and trader can provide different experiences while sharing the same repair action.
+
+Suppose the designer wants the player to inspect a maintenance record. If the record merely explains the history of the failure, it can be optional context. If it is required to identify the correct repair procedure, that requirement must be reflected in the action contract and communicated before the player attempts the repair.
+
+Test a player arriving with the component, acquiring it through each supported route, and discovering the optional record after restoration. The quest should not demand obsolete tasks simply because they appeared earlier in the authored sequence.
+
+Keep the diagram focused on requirements rather than prescribing every movement or dialogue event. The level designer can establish the locations and route choices, while the quest designer defines the conditions that make the objective complete. This gives the team a way to support flexible play without maintaining a separate script for every arrival order.
+
 ## Required and optional work
 
 Optional objectives can reveal information, change a consequence or provide another approach. Don't call a task optional if it's the only reliable way to finish the quest. If the player can resolve the situation without finding a manifest, the journal should not insist that they still need to find it.

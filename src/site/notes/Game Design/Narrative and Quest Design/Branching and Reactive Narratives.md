@@ -24,6 +24,23 @@ If three independent choices each have two options, there are eight possible com
 
 Use shared scenes when the same situation still applies. Store only facts that matter to later content and recognize the differences that were promised. A recipient-specific response might be enough for a small choice. A decision to destroy a town requires stronger acknowledgment if the game presents it as consequential.
 
+### Count combinations that actually matter to a scene
+
+Imagine a station with three persistent facts: the relay was restored, the courier was helped, and the maintenance record was read. Assume all three facts are independent. There are eight possible profiles. The station entrance scene needs only the relay fact because it determines whether the entrance is powered. The courier conversation needs the helped fact, while the technician's explanation needs the record fact.
+
+| Content | Relevant facts | Distinct input profiles |
+|---|---|---:|
+| Entrance | Relay | 2 |
+| Courier conversation | Helped | 2 |
+| Technician explanation | Record | 2 |
+| Combined state | All three | 8 |
+
+The three content units don't need eight unique versions apiece. Each needs to recognize its own relevant difference. However, if the technician starts explaining a failure that the player already repaired, the relay fact becomes relevant to that conversation too. There are now four combinations to consider for the technician, even if one response can serve several combinations.
+
+Draw the content dependencies before estimating the script budget. List the facts each scene reads, which facts it changes, and which combinations must produce distinguishable responses. Review shared scenes for implicit assumptions about how the player arrived.
+
+The counts describe inputs, not a required number of lines or recording sessions. A single line may work for several states, while one state might require several lines. Use the model to identify the actual differences narrative needs to express rather than treating every possible history as an entirely separate story.
+
 ## Reactivity and priority
 
 A state-driven conversation may have different eligible lines. Define what takes priority when several conditions are true.

@@ -36,6 +36,22 @@ In [[Game Design/Narrative and Quest Design/Quest Design Practice Exercise\|Last
 
 Don't deliver the resource constraint for the first time after the player presses Send. Don't force a long explanation every time they open the radio.
 
+### Budget required information against the next decision
+
+A fictional station approach takes twelve seconds at ordinary walking speed. The engineer's explanation lasts nine seconds, including a required fact delivered in its final two seconds. A player using a faster movement mode reaches the radio after six seconds. The same delivery now overlaps the decision it was meant to prepare.
+
+| Arrival condition | Time available | Explanation finished? |
+|---|---:|---|
+| Ordinary approach | 12 s | Yes |
+| Fast approach | 6 s | No |
+| Player stops to inspect equipment | Variable | Depends on interruption policy |
+
+The required fact is not necessarily the entire explanation. Identify the smallest piece of information the player needs to act, and ensure that it is available at the radio even if the optional background was interrupted. A concise prompt, persistent record or short reminder could support that requirement.
+
+Do not simply pause the player every time a line begins. If movement is part of the intended experience, forced listening may undermine the activity. Conversely, an authored conversation can deliberately require attention when the scene's purpose warrants it.
+
+Test the fast approach, a return after leaving the area, and a player who skips the supported presentation. Verify that the required information remains available without replaying every optional line. Then evaluate the experience separately: a correct information handoff does not establish that the scene has the intended dramatic rhythm.
+
 ## Handle the player's timing
 
 If the player runs ahead of a conversation, decides to explore, saves the game or returns after a break, how do they recover the current situation? An objective log, a short reminder or a persistent environmental cue may be more useful than replaying the entire scene.

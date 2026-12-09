@@ -28,6 +28,27 @@ If the player leaves mid-conversation, decide whether the line resumes, restarts
 
 Barks are short situational lines, such as a guard reacting to a noise. Define their eligibility, repetition and interruption rules. If a bark conflicts with a required objective line, establish a priority.
 
+### Define when a choice stops being available
+
+Imagine a conversation offering to reserve a single workshop slot. The player opens the menu while the slot is available. Before selecting the option, another agent obtains the reservation. The menu was correct when opened, but the underlying condition has changed.
+
+There are several reasonable presentation policies. The option can become unavailable while the menu is open, the selection can be rejected with a clear explanation, or the conversation can hold an explicit temporary reservation. The last approach changes the world rules and may prevent other characters from using the workshop while the player considers the choice.
+
+```mermaid
+flowchart TD
+    A[Display available choice] --> B[Player selects]
+    B --> C{Still eligible?}
+    C -->|Yes| D[Commit and acknowledge]
+    C -->|No| E[Explain changed condition]
+    E --> F[Refresh choices]
+```
+
+Use the diagram for a revalidation policy, not as a universal dialogue implementation. If accepting the choice spends a resource, no spend should occur when eligibility fails.
+
+Test opening the conversation, losing eligibility, selecting the old option and returning later. Include input shortcuts and supported accessibility modes that might activate a choice without moving a visible selection cursor. The important requirement is that the committed action agrees with the current state.
+
+A writer can provide the appropriate changed-condition response. Engineering and UI determine how to update choices and report rejection. The narrative designer establishes what the interaction means and which outcomes are permitted.
+
 ## Write for the actual interface
 
 Short option labels can help players scan choices, but the label should communicate what the character will say or do. A neutral-looking option shouldn't unexpectedly insult someone unless that surprise is intentional and appropriate to the premise.

@@ -31,6 +31,26 @@ A player may know something their character doesn't. The character may know the 
 
 Decide whether knowledge gates depend on an actual game state or on the player's ability to deduce the answer. If the player guesses a code before finding a note, is that valid? If you block the code until the note is read, explain why in the fiction or rules.
 
+### Decide which decisions represent professional competence
+
+Imagine a game where the protagonist is a trained field technician. The player arrives at a familiar radio and discovers that it has stopped transmitting. The character should already understand ordinary operation, but the player may never have used the device before.
+
+Separate what the protagonist knows from what the player is being asked to decide. The interface can communicate the normal operating procedure while leaving diagnosis of the unusual fault to the player. A character who explains every solution before the player can investigate removes the professional judgment the role promised.
+
+| Knowledge or action | Possible responsibility |
+|---|---|
+| Standard operating procedure | Character knowledge made accessible to player |
+| Observe unusual symptoms | Player activity |
+| Choose which plausible fault to investigate | Player judgment |
+| Perform routine mechanical manipulation | Character action, simplified as appropriate |
+| Decide which service to restore first | Player commitment |
+
+This is one possible abstraction for a technician fantasy. A detailed simulation might intentionally make physical operation the primary skill. The important question is which part of the work gives the player the intended experience.
+
+Prototype the same fault with automatic diagnosis and with player-directed diagnosis. Keep the resulting repair capability the same. Observe whether the player feels they are exercising judgment or merely following instructions.
+
+A role can be supported through mechanics, available knowledge and consequences without requiring the player to reproduce every real-world task. Establish which decisions are meaningful before adding additional interaction steps.
+
 ## Role boundaries
 
 A player should be able to form reasonable expectations about what they can express. Don't offer an option labeled "refuse" when the character immediately agrees without acknowledging the decision. If the story requires acceptance, frame the available choice as how they respond emotionally rather than whether they'll proceed.

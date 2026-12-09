@@ -28,6 +28,26 @@ If the game labels the options "settlement" and "crew" without explaining what a
 
 Uncertain outcomes are valid when the uncertainty serves the design. Distinguish incomplete information about the world from incomplete information about the rules.
 
+### Make the cost knowable even when the outcome is uncertain
+
+Imagine two possible uses of a single communications cell. One sends a warning to a settlement. The other sends a fault report to a repair crew. In both cases the game can establish that a message was received, but it doesn't simulate whether the settlement evacuates or the crew arrives.
+
+The player can make an informed commitment without knowing the distant outcome. They need to know that the cell is consumed, that the recipients are mutually exclusive and what each message contains. The uncertainty concerns what happens next, not whether they accidentally spent the resource.
+
+| Information | Needs to be established before commitment? |
+|---|---|
+| Only one cell remains | Yes |
+| Selected recipient | Yes |
+| Sending excludes the other recipient | Yes |
+| Whether distant people act on the message | Not necessarily |
+| Whether the station eventually recovers | Not necessarily |
+
+An interface can communicate these distinctions without revealing a hidden optimal answer. Describe the immediate action accurately and avoid promising a result the game cannot establish.
+
+Test a participant's prediction before commitment in a dedicated comprehension fixture. After the action, ask what they believe has happened and what remains uncertain. Keep that test separate from an unprompted run because asking about consequences can influence the choice itself.
+
+If players disagree about whom to help, that can be entirely appropriate. If they disagree about whether they can send another message because the rules were unclear, investigate the communication. Meaningful ambiguity in values is different from an unintended ambiguity in action availability.
+
 ## Acknowledgment matters
 
 A shared ending doesn't automatically invalidate earlier decisions. A character can remember how the player treated them even if both paths reach the same location. A resource choice can change the journey even when the same quest ends.

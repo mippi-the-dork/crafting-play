@@ -34,6 +34,27 @@ Start with [[Game Design/Narrative and Quest Design/Narrative Design Fundamental
 
 This section builds on the [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]], and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting]] foundations. [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering]] offers ways to think about emotional relationships. [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] help you connect intent, reliable rules and communication. Use those models as tools rather than requirements for every story.
 
+### Trace a choice from its promise to its consequence
+
+Start with a fictional station where one remaining power cell can restore either of two services. The narrative establishes why both services matter. The quest makes the alternatives actionable. The rules enforce the resource limit, and the world communicates what changed.
+
+```mermaid
+flowchart TD
+    A[Establish situation] --> B[Present choice]
+    B --> C[Validate commitment]
+    C --> D[Change game state]
+    D --> E[Deliver consequence]
+    E --> F[Verify interpretation]
+```
+
+Use [[Game Design/Narrative and Quest Design/Character Goals and Motivations|character motivations]] to establish why someone requests the action. Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices|agency]] to establish what the choice promises, then [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest states]] to define the legal transition.
+
+The [[Game Design/Narrative and Quest Design/Dialogue Design|dialogue chapter]] covers how the interaction presents and acknowledges the decision. [[Game Design/Narrative and Quest Design/Objective Design and Communication|Objective Design and Communication]] addresses information that must remain available outside the conversation. [[Game Design/Narrative and Quest Design/Narrative Playtesting|Narrative Playtesting]] helps separate comprehension, interpretation and functional behavior.
+
+Do not assume every story requires a consequential resource decision. This is a study fixture that connects the disciplines around a single shared problem. For a primarily authored story, the same questions can establish which events are fixed, what the player participates in and how their actions are recognized.
+
+The useful result is an agreed experience that survives implementation, not a particular branching structure or volume of dialogue.
+
 ## Study a single story problem across the disciplines
 
 Start with a situation that offers the player a decision. Use a short playable exercise to see how writing, rules, world state and presentation support it.
