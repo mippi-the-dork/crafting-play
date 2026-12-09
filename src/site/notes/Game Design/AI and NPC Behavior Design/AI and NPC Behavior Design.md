@@ -37,6 +37,25 @@ Start with [[Game Design/AI and NPC Behavior Design/Game AI Fundamentals\|game A
 | [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] | Testing agent decisions, execution and player interpretation. |
 | [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|AI and NPC Behavior Practice Exercise]] | Perception, limited knowledge, priority and decision timing. |
 
+### Work backward from the behavior the player needs
+
+Suppose a player enters a courtyard and expects to distract a guard long enough to reach a gate. The guard needs to notice a disturbance, interpret the evidence, select an investigation, reach a legal destination and eventually return to its post. The player needs to understand enough of that sequence to make a decision.
+
+```mermaid
+flowchart TD
+    A[Define intended play] --> B[Define agent role]
+    B --> C[Specify evidence]
+    C --> D[Choose activity]
+    D --> E[Execute and report]
+    E --> F[Observe player response]
+```
+
+Use [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles|agent roles]] to define why the guard exists. Then use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness|perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|knowledge and memory]] to determine which facts it can act on. The [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement|navigation chapter]] covers the difference between choosing a destination and successfully reaching it.
+
+A guard that never investigates might have failed at any of these stages. Start with the first incorrect observable result. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging|debugging]] to capture the evidence and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification|verification]] to distinguish functional defects from problems in the experience.
+
+The goal is not to make every agent sophisticated. It is to provide dependable behavior that supports the intended activity, whether the agent is a major opponent, a companion or a background worker.
+
 ## Connect the study paths
 
 Use [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]] for environmental rules and [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] for the relationship between those rules and agents. [[Game Design/Combat Design/Combat Design\|Combat Design]] focuses on the player's encounter with threats, and [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|narrative design]] covers character motivation and authored story.

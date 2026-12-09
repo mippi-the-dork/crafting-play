@@ -18,6 +18,22 @@ An NPC wants to reach a door but gets stuck beside a chair. Its goal may be corr
 
 A navigation mesh represents areas an agent can traverse, often with polygonal surfaces. A graph can represent paths, regions and special links. Pathfinding algorithms operate on these representations. A* can find a least-cost path under suitable assumptions, including a suitable heuristic and search implementation. It doesn't make a character follow the path or establish that every edge is physically usable.
 
+### Compare route validity with route cost
+
+Use a small navigation graph with a start S and destination T. One route passes through a gate at cost two, followed by a corridor at cost two. A second route goes around a wall at cost seven. A third route requires a climb at cost three, followed by a short walk at cost two. Costs are abstract authored units, not necessarily meters.
+
+| Agent condition | Eligible lowest-cost route |
+|---|---|
+| Gate open, no climb capability | Gate, cost 4 |
+| Gate closed, no climb capability | Around wall, cost 7 |
+| Gate closed, climb permitted | Climb, cost 5 |
+
+The gate route should be excluded when the gate cannot be traversed. Assigning a large finite penalty to an impossible traversal is not equivalent to excluding it: if all other routes disappear, the invalid route might still win.
+
+Now close the gate after the agent has selected the first route. The movement system must respect the actual obstruction even if the decision system has not yet updated its belief. Report the failed route segment and allow a new route request under the agreed policy.
+
+Use this fixture to separate capability failures, world-state changes and cost tuning. If an NPC repeatedly attempts the same closed gate, increasing the cost of walking may not address the cause. Work with engineering to identify which navigation data and action requirements are authoritative.
+
 ## Design for agent capabilities
 
 A small NPC may fit through a passage that a larger one can't. A guard might open doors but not mantle the player's ledges. A companion might need an alternate link to follow the player.

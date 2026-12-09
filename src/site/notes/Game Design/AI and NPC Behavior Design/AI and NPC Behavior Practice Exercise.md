@@ -148,6 +148,36 @@ The important difference appears at tick 4. The baseline guard has exhausted its
 
 There are 14 reachable states in the longer-memory model, compared with 12 in the baseline. Each has ten possible inputs, so checking every reachable state against every input requires 140 and 120 combinations, respectively.
 
+### Exercise: make confirmed memory expire immediately
+
+Return to the original Gatehouse Watch rules. Change priority 2 so confirmed sight produces Chase, X, 0. Every other priority stays unchanged. This deliberately removes continuation after loss of sight, without removing the ability to chase while confirmed sight is present.
+
+Predict the outputs for the following five ticks, starting at Patrol, H, 0.
+
+| Tick | Sight | Sound |
+|---:|---|---|
+| 1 | M | None |
+| 2 | None | R |
+| 3 | None | None |
+| 4 | R | M |
+| 5 | None | None |
+
+> [!EXAMPLE]- Reveal the expected outputs
+>
+> | Tick | Baseline | Zero continuation variant |
+> |---:|---|---|
+> | 1 | Chase, M, 2 | Chase, M, 0 |
+> | 2 | Search, M, 1 | Investigate, R, 1 |
+> | 3 | Search, M, 0 | Investigate, R, 0 |
+> | 4 | Chase, R, 2 | Chase, R, 0 |
+> | 5 | Search, R, 1 | Patrol, H, 0 |
+>
+> Confirmed sight still wins over sound. Search is no longer reachable because Chase never begins with a positive continuation budget. The guard can still investigate a sound and continue that investigation for one tick.
+
+Enumerate all reachable states and their ten possible inputs in the variant. Compare the count and reachable modes with the original model. The point is to identify which behavior becomes impossible, not just whether a particular trace changes.
+
+In a playable test, observe what the player thinks happened when the guard loses sight. Immediate return to routine could appear to be an intentional simple rule or an implausible loss of awareness. Keep that interpretation separate from the correctness of the state model.
+
 ## Turn the decision model into a level test
 
 Greybox a home post, mill and ridge. Make a wall that breaks sight between the two destinations and an alternate route the player can use while hidden. Record the actual sensory events first, then compare the guard's decisions with the written model. Don't treat the paper model's ticks as seconds unless you define that mapping.

@@ -40,6 +40,23 @@ flowchart TD
     E -->|No| B
 ```
 
+### Decide when an action becomes interruptible
+
+Consider a delivery drone carrying a parcel to a station. A new request appears while it is placing the parcel. The delivery effect is committed only at the end of the placement action. The new request has higher priority than ordinary travel, but it is not an emergency.
+
+Compare two policies. One reselects at every decision opportunity and immediately cancels placement when the new request wins. The other allows travel to be interrupted but permits placement to finish once it enters a declared commitment phase. Both can use the same action library and selection architecture.
+
+| Condition | Immediate reselection | Committed placement |
+|---|---|---|
+| New ordinary request during travel | Reselect | Reselect |
+| New ordinary request during placement | Cancel | Finish placement |
+| Forced disable | Cancel | Cancel |
+| Delivery already committed | Preserve result | Preserve result |
+
+The last row protects a completed world effect from being undone by a later choice. Do not require a planner to roll back actual world changes simply because its predicted plan is abandoned.
+
+Test whether repeated higher-priority requests prevent the drone from ever completing a useful activity. If so, decide whether the interruption policy, priority values or request frequency is the problem. Choosing a different AI architecture will not automatically resolve a poorly specified commitment contract.
+
 ## Compare architectures using the same problem
 
 A wounded guard wants to protect a passage, but an approaching enemy may make healing or retreat more useful. The guard can only move, attack, heal and wait. Several architectures could organize those actions.

@@ -21,6 +21,28 @@ Designers need tools that explain the behavior, not just a graph full of nodes.
 
 Record recent events with a useful order or timestamp. A single live value may change before the designer can inspect it. Provide a way to reproduce a situation and compare tuning variants.
 
+### Make a decision capture reproducible
+
+A useful capture should let the team reconstruct the first unexpected choice without requiring someone to reproduce an entire play session. Suppose a guard selects an investigation point even though a higher-priority alert appears to be active. The selected action alone cannot explain why.
+
+Record the values that the decision actually consumed, not merely the current values in the inspector after the choice. Include the evaluation update, relevant evidence identities, eligible candidates, rejection reasons, scores or priorities, chosen action, and the result reported by execution. Include configuration identity when designers compare behavior variants.
+
+```markdown
+Fixture and agent:
+Decision update:
+Evidence available to the agent:
+Current action and commitment:
+Candidate actions:
+Rejected candidates and reasons:
+Selection rule and chosen action:
+Execution request and result:
+Expected behavior:
+```
+
+Use the capture to distinguish a valid decision made from stale information from a decision that violates the intended rules. If the agent correctly selected an unreachable destination because reachability was not considered, changing a priority might conceal the underlying problem. Add a better eligibility requirement or an explicit failure response instead.
+
+Engineering owns the implementation and cost of instrumentation. Design and QA should agree on the questions the evidence needs to answer. Keep verbose traces optional, especially for large crowds, so routine authoring does not require the entire simulation to run with expensive diagnostics enabled.
+
 ## Build safe authoring patterns
 
 Expose meaningful parameters with units, sensible ranges, validation and clear names. Let designers reuse behavior assets or templates without requiring them to know every technical detail. Avoid silent invalid configurations.

@@ -22,6 +22,22 @@ Start with the role and the player-facing behavior, not a specific algorithm.
 
 These rules describe what a guard does. A technical design can choose whether states, a tree or a planner best supports them.
 
+### Define the absence test for a role
+
+Take a simple fictional encounter containing a scout, a protector and a stationary emitter. The scout causes the player to reconsider concealment, the protector changes which target is useful to approach, and the emitter temporarily denies a marked zone.
+
+Remove each role in turn without replacing it with extra health or damage. If removing the scout changes nothing about how the player uses cover, investigate whether the scout's information actually matters. If removing the protector only makes the encounter shorter, the role might be functioning as additional durability rather than a distinct decision.
+
+| Role removed | Intended change to player behavior |
+|---|---|
+| Scout | Concealment and detection management become less important |
+| Protector | Direct access to the protected target becomes easier |
+| Emitter | More positions remain usable |
+
+These are hypotheses to test, not guaranteed results. An encounter might deliberately use two similar agents to sustain pressure or provide redundancy. In that case, describe their shared purpose rather than inventing a different role for each asset.
+
+Use a role's absence test early, before investing in unique animation or complex decision logic. Then reintroduce the role and change one of its capabilities. Determine whether the expected decision returns. This helps a designer explain what the agent contributes and gives the rest of the team a reason for the behaviors being requested.
+
 ## Give different roles different questions
 
 A protector and a pursuer can share movement code but select different targets and positions. A companion may avoid blocking the player's view rather than maximize its own damage. A civilian may seek safety instead of fighting.

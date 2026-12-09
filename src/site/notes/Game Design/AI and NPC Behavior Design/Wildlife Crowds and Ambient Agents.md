@@ -19,6 +19,18 @@ Ambient agents can establish activity, communicate conditions and sometimes crea
 
 Don't give every background actor the same level of simulation as a companion. A decorative crowd can use simpler rules, but if the player interacts with a member, its behavior and the resulting state must remain understandable.
 
+### Preserve a usable route independently of crowd density
+
+Imagine a market passage that is three meters wide. Reserve a continuous 1.2-meter-wide corridor for the player's required movement. Decorative crowd agents may occupy the remaining space if their collision and movement remain outside that corridor. The total remaining width is 1.8 meters, but that number alone cannot establish how many agents fit: the side regions, agent dimensions, movement and local obstacles all matter.
+
+The important constraint is the usable route rather than the population count. A small crowd can block the passage if agents gather at its narrowest point. A larger crowd can remain compatible with movement if its permitted positions preserve clearance.
+
+Create fixtures for ordinary walking, two groups approaching from opposite directions, a player stopping unexpectedly and an agent entering the area during movement. Test what happens when the preferred waiting position is occupied.
+
+If crowd agents are intended to yield, establish when yielding begins, how they select a legal destination and what happens if no destination is available. Requiring every agent to move away from the player can still create congestion at the same exit.
+
+Decorative population may use simplified behavior, but the consequences for a mandatory route remain gameplay concerns. The level designer provides the intended usable envelope, design specifies the interaction policy, and engineering chooses an appropriate navigation and avoidance solution.
+
 ## Use population constraints
 
 Define valid spawn places, movement bounds, density, recovery and despawn conditions. Avoid creating an agent visibly inside the player or removing one in a way that breaks a recent interaction. Agents should not block mandatory routes indefinitely.

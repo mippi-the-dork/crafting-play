@@ -19,6 +19,16 @@ Game AI refers here to the systems that select and execute behavior for non-play
 
 Design behavior as something the player interacts with. What does the agent notice, what does it try to do, what information does it communicate, and how can the player respond?
 
+### Distinguish competent behavior from useful behavior
+
+Imagine a training robot whose job is to teach the player to recognize a warning and relocate before a pulse. The robot can select from several marked zones. An agent that always selects the player's destination at the last possible moment may be very effective at preventing escape, but it cannot teach the intended rule.
+
+Instead, decide when the robot commits to a zone and what information it is allowed to use. In one version it selects a zone, announces it and cannot change that choice before the pulse resolves. In another version it can select a new zone if the player moves during the warning. The second version asks a different question even though the animation and nominal attack strength remain the same.
+
+Build the first version with a simple scripted selection. Once the player-facing decision works, replace the script if the encounter genuinely needs greater variation. Use the same commitment and feedback contract in both implementations.
+
+The sophistication of the selection system is a production decision. The predictability, variety and difficulty of the resulting activity are design decisions. A simple rule can support more interesting play than a complicated system if it creates the right relationship between information, choices and consequences. Evaluate that relationship before requesting additional architecture.
+
 ## Separate the components
 
 A typical decision system receives information, evaluates possible actions, selects one, attempts to execute it and reports the result. These parts may be implemented together or in separate systems.

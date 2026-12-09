@@ -16,6 +16,18 @@ An NPC walks to work every morning, but the player never sees the journey and on
 
 Schedules specify expected activity over time. Needs or goals can modify the schedule. Decide what wins when an NPC is tired but a quest requires their presence.
 
+### Specify which routine effects need to survive absence
+
+Imagine a fictional bakery that prepares three loaves at 07:00, opens at 08:00 and closes at 18:00. The bakery starts with two loaves in stock, and its capacity is four. If preparation completes, stock becomes four and the excess loaf is not stored. The region is unloaded between 06:00 and 09:00.
+
+An unloaded simulation may omit walking, animation and individual workstation interaction. It must still account for the preparation effect if the schedule says it completes. At 09:00 the player should find the same stock and service availability as in an equivalent loaded run, assuming no other changes.
+
+Now introduce a power outage before preparation. If the oven requires power, the scheduled production cannot succeed simply because the region is unloaded. The coarse simulation must evaluate the relevant world condition.
+
+Define which effects are persistent, which are cosmetic and which depend on actual presence or execution. A schedule that advances the clock without processing required effects can produce different quest or economy outcomes depending on where the player happens to stand.
+
+Test loading immediately before preparation, immediately after it and after opening. Verify that preparation is neither skipped nor applied twice. Work with the world simulation and economy owners to decide how missed events are reconciled.
+
 ## Handle absence and missed activities
 
 If the world clock advances while a region is unloaded, the NPC may resume at an appropriate scheduled location instead of replaying every step. Preserve identity, quest state and any consequences that matter. A player returning after dark shouldn't see a character claim to have completed a task that was prevented by an alarm.

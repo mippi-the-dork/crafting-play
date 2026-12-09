@@ -18,6 +18,22 @@ The engine knows the player's location. That doesn't mean a guard should. If the
 
 Store relevant context with a fact, such as its source, observed position, age and confidence. A memory doesn't need to be a full history. Choose the information that affects decisions.
 
+### Distinguish expiration from contradiction
+
+At time zero a guard receives a confirmed observation of a player at the mill. In this independent fixture, that observation remains usable for four seconds, excluding the exact expiration time. At time two the guard receives a sound report from the ridge. The sound is not confirmed sight and remains usable for two seconds.
+
+At time three both records are usable, but they support different conclusions. At time four both expire. Expiration means the records no longer qualify for the current decision, not that the guard has observed the player leaving either place.
+
+Now add a confirmed observation at the ridge at time three. That newer sighting can replace the earlier confirmed location according to the declared observation policy. The earlier sound does not need to be promoted to confirmed evidence merely because a later sighting occurs at the same location.
+
+| Record | Observation time | Expires |
+|---|---:|---:|
+| Mill sighting | 0 s | 4 s |
+| Ridge sound | 2 s | 4 s |
+| New ridge sighting | 3 s | 7 s |
+
+Keep observation time, source, confidence and expiration policy distinct. A delayed message should not receive a new lifetime simply because it arrived late unless that is an intentional communication rule. Test exact expiration boundaries and delayed reports without relying on the player's actual hidden location.
+
 ## Define update and forgetting
 
 A guard may retain a last-known location for a search. If it finds no evidence after a defined interval, it can return to a less alert state. A more recent reliable observation might replace the old one. An unrelated sound should not automatically become a confirmed player position.

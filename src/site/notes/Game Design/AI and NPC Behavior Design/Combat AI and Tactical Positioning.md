@@ -20,6 +20,24 @@ Tactical AI needs to reason about spaces in relation to its role, not just dista
 
 A tactical query evaluates candidate locations against conditions or scores. For example, reject unreachable or occupied cover, then compare distance and protection. A high score shouldn't make an invalid point usable.
 
+### Test how role constraints change a position's value
+
+A fictional arena has three candidate positions. Position A is near the player's objective but provides little protection. B has good protection and leaves the approach route usable. C has excellent protection but would deny the only approach route when occupied by this particular enemy.
+
+Suppose normalized protection and role-fit scores are combined with equal weights. A has values 0.2 and 0.8, B has 0.8 and 0.8, and C has 1 and 1.
+
+| Position | Combined score | Eligible? |
+|---|---:|---|
+| A | 0.5 | Yes |
+| B | 0.8 | Yes |
+| C | 1.0 | No |
+
+If the design requires the objective route to remain usable, C must be excluded before ranking. B wins despite C's greater score. A designer may choose a different constraint in an encounter where denying the route is the intended challenge.
+
+This fixture is about virtual arena selection, not a universal model for tactical intelligence. The role-fit score should reflect the decisions the agent is meant to create. Position scoring alone cannot establish whether a group encounter remains playable.
+
+Test a second enemy entering B while the first is approaching it. Revalidate the reservation and the current position before committing an action. Compare the candidate rejection reasons with the score trace rather than adjusting weights to make an invalid position less attractive.
+
 ## Make tactics play well
 
 Enemies don't have to maximize their chance of winning. Delay, missed opportunities, commitments and readable positioning can give the player meaningful responses. Design limitations deliberately instead of relying on bugs.

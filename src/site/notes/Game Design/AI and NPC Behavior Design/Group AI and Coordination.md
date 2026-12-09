@@ -22,6 +22,23 @@ A squad can coordinate through a central controller, local messages or shared ru
 
 For a simple melee encounter, allow at most two attackers to hold an attack permission at once. Other enemies may reposition or wait. When one finishes, cancels or is defeated, release the permission. The system must not leave a token permanently reserved by an absent agent.
 
+### Separate assignment capacity from individual execution
+
+Imagine a maintenance team with two repair stations and three worker agents. Each station admits one worker. The coordinator can assign workers to available stations, but each worker still needs to reach its destination and satisfy the interaction requirements.
+
+Suppose A is assigned station one and B is assigned station two. C waits. B's route becomes invalid, and the coordinator cancels B's assignment before giving station two to C. A delayed arrival message from B must not invalidate C's assignment.
+
+The coordinator needs an authoritative record of the current assignment and its identity. Individual workers need an explicit result when a request is rejected or revoked. Merely broadcasting a desired destination to all three workers is not sufficient coordination.
+
+| Condition | Expected group result |
+|---|---|
+| Both stations assigned | Third worker chooses permitted fallback |
+| B loses route | B's assignment is canceled or retained under declared policy |
+| C receives released slot | C becomes the new assigned worker |
+| Old B message arrives | C remains assigned |
+
+A worker can be assigned without yet occupying a station. Keep those concepts separate when calculating availability. If the group supports reassignment, test that its old assignments are cleaned up exactly once. Avoid requiring an agent to know every teammate's internal state when a shared capacity record is enough.
+
 ## Handle changes
 
 A leader can be removed, a route can close and two groups can merge. Define what happens to shared information and reservations. Communication should not silently turn a weak report into certainty.

@@ -46,6 +46,23 @@ flowchart TD
     I -->|No| P["Patrol"]
 ```
 
+### Trace the status of a sequence across evaluations
+
+Consider a sequence with three tasks: reserve an interaction slot, travel to its approach point and use the object. Assume a memory sequence that resumes the currently running child instead of restarting successful children on every evaluation. This is an explicit fixture assumption, not a rule shared by all behavior tree implementations.
+
+| Evaluation | Reserve | Travel | Use | Sequence result |
+|---|---|---|---|---|
+| 1 | Success | Running | Not visited | Running |
+| 2 | Not revisited | Running | Not visited | Running |
+| 3 | Not revisited | Success | Running | Running |
+| 4 | Not revisited | Not revisited | Success | Success |
+
+Now interrupt the sequence during evaluation two. Its outstanding travel request must be canceled or made irrelevant to the new behavior. The reservation must be released if no other activity owns it. A later travel callback cannot cause the old sequence to use an object that another agent has reserved.
+
+The sequence's Running status is not proof that useful progress is occurring. Test a travel request that remains blocked and establish a timeout or a meaningful failure condition. A fallback branch needs to handle that result.
+
+A reactive sequence might revisit earlier conditions on subsequent evaluations. That can be useful for detecting changed eligibility, but a reservation task must not create a new claim on every revisit. Check the chosen tree implementation's actual task lifetime and abort semantics with engineering. Describe the intended observable behavior before deciding which node type to use.
+
 ## Build reusable behaviors
 
 A move action can accept a target and travel constraints. A search behavior can accept a remembered location. Shared tasks reduce duplication, but don't hide meaningful differences behind poorly named configuration values.

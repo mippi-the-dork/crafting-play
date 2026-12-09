@@ -18,6 +18,18 @@ A director looks at the current experience and chooses whether to introduce an e
 
 A director can use authored rules, scoring or another selection approach. Don't assume it needs to predict emotions from telemetry. A health value or damage count is only a proxy for part of the experience.
 
+### Distinguish pressure requests from permitted world changes
+
+A fictional encounter director may request a new wave when estimated pressure falls below a threshold. That request does not make every spawn location or moment legal. A protected dialogue sequence, an occupied entry point or an unfinished mandatory interaction may prevent the wave from being introduced.
+
+Suppose pressure is low at three successive evaluations. At the first, the player is in a protected story moment. At the second, the only permitted entry point is occupied. At the third, the story moment is over and an entry is clear. For a policy that retains at most one pending wave request, only one wave can be introduced at the third evaluation.
+
+Without that limit, the director might accumulate three requests and release them together. The resulting spike would contradict its reason for requesting additional pressure in the first place.
+
+Give pending requests a lifetime and reconsider them before execution. Conditions may change while a request waits. If pressure rises naturally before the third evaluation, the original wave may no longer be appropriate.
+
+Test the scheduling rules independently from the pressure estimator. A correct estimate does not guarantee a good encounter if the execution layer violates pacing constraints. Record requested intervention, rejection or deferral reason, and the actual committed world change.
+
 ## Avoid constant intervention
 
 Set constraints on spawn positions, timing and repeated actions. Protect quiet or authored moments. If the director reacts to every difficulty spike by removing threat, players may not learn the intended challenge. If it reacts by always escalating, it may eliminate recovery.

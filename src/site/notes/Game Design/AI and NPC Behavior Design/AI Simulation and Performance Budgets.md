@@ -19,6 +19,25 @@ These are examples, not recommended rates. The appropriate budget depends on pla
 
 Work with engineering to measure costs and select suitable update policies. Design owns which behavior must stay reliable. If a fast player reaches a distant agent before it is fully updated, make sure interaction is ready or a valid fallback exists.
 
+### Compare average demand with burst demand
+
+Use a simplified scheduling fixture with 120 agents. Each requests one query every six simulation updates. If all agents share the same schedule phase, one update receives 120 requests followed by five updates with none. If the requests are evenly distributed across six phases, each update receives 20.
+
+```mermaid
+xychart-beta
+    title "Queries per update"
+    x-axis [1, 2, 3, 4, 5, 6]
+    y-axis "Requests" 0 --> 120
+    line [120, 0, 0, 0, 0, 0]
+    line [20, 20, 20, 20, 20, 20]
+```
+
+Both schedules average 20 requests per update. Their peak request counts differ by a factor of six. The chart compares demand, not measured CPU time. Queries can vary in cost, and threading or shared caches can affect how that demand translates to frame performance.
+
+Staggering routine work can reduce bursts, but some events need an immediate response. A forced disable should not wait several updates merely because a routine decision query is assigned to a later phase. Establish which work can be deferred and what maximum delay is acceptable for the intended behavior.
+
+Test new agents joining, regions becoming active and large numbers of agents changing fidelity simultaneously. Have engineering profile representative builds before treating the query count as a production performance budget.
+
 ## Make fidelity changes safe
 
 An agent that stops simulating while holding a shared reservation can leave another character waiting forever. Release or persist claims according to a defined policy. If a distant event changes a quest, record the result even if no animation played.

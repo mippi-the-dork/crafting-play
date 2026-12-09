@@ -30,6 +30,24 @@ xychart-beta
     bar [0.6, 0.525, 0.225]
 ```
 
+### Define eligibility before comparing utility
+
+Consider an independent example with two activities, Rest and Continue. Let fatigue F range from zero to one. Rest scores F and Continue scores 1 minus F. Assume both are initially eligible and ties retain the current activity.
+
+At fatigue 0.4, Continue scores 0.6 while Rest scores 0.4. At 0.6, Rest scores 0.6 while Continue scores 0.4. The crossover is at 0.5.
+
+Now require a competing activity to exceed the current score by more than 0.2 before switching. If Continue is active, Rest must satisfy F greater than 0.6. If Rest is active, Continue wins only when F is less than 0.4. Exact equality does not switch under this policy.
+
+| Fatigue | Rest score | Continue score |
+|---:|---:|---:|
+| 0.3 | 0.3 | 0.7 |
+| 0.5 | 0.5 | 0.5 |
+| 0.7 | 0.7 | 0.3 |
+
+This creates a range where the current activity persists. It helps prevent frequent switches as fatigue fluctuates near the crossover.
+
+Now remove the only eligible resting place. Rest cannot win merely because fatigue is high. The switching margin applies to eligible activities and should not retain an activity that can no longer legally execute. Define a fallback for the case where neither normal activity is available. Test the score boundaries, invalidation and emergency overrides independently.
+
 ## Avoid unstable choices
 
 Scores that cross back and forth can cause an agent to constantly switch actions. Consider a minimum commitment period, a switching cost or a threshold difference before interrupting. Define an override for urgent changes.

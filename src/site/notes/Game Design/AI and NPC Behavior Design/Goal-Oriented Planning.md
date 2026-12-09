@@ -31,6 +31,23 @@ flowchart TD
     E --> F["Inside: goal reached"]
 ```
 
+### Compare the cost of completing the goal
+
+In an independent abstract workshop fixture, an agent begins without a parcel and wants Delivered to become true. Collect from shelf costs two units and establishes HasParcel. Deliver to station costs three units, requires HasParcel and establishes Delivered. An alternate source, Request parcel, costs four units and also establishes HasParcel. Costs represent authored preferences in this model, not elapsed seconds.
+
+| Plan | Total cost |
+|---|---:|
+| Collect, Deliver | 5 |
+| Request, Deliver | 7 |
+
+When the shelf is available, the first plan has lower cost. If the shelf is empty, exclude Collect and choose the second plan if its requirements pass. If neither source is available, the goal is currently unsatisfied and no valid plan exists.
+
+Now suppose the shelf becomes empty after the first plan is selected. The collection action fails before committing HasParcel. The agent must not proceed to Deliver using the predicted fact. Replan from the actual state and include any resources already spent.
+
+If collection has succeeded before the shelf becomes empty, the agent still has its parcel. Replanning should not require collecting another one simply because the old source is no longer available. Specify which facts persist through replanning.
+
+This is a small deterministic planning problem. More complex planners may use different search strategies, heuristics and state representations. Design should establish action requirements, effects, costs and failure behavior with engineering before treating the predicted plan as a reliable description of the world.
+
 ## Handle the real world changing
 
 A valid plan at selection time may become invalid during execution. If another agent takes the key first, recheck the action requirements and decide whether to replan, wait or choose another goal. Don't assume an intended effect happens merely because the action was selected.

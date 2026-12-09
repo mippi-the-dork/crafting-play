@@ -26,6 +26,18 @@ When a sound occurs during a search, decide whether it overrides the current loc
 
 See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|memory and beliefs]] for the underlying information.
 
+### Budget search activity without revealing hidden information
+
+A fictional guard has six abstract search-time units after losing confirmed sight. It can check the last-known position for two units, a nearby alcove for three units or a second doorway for two units. Each check is performed at most once in this fixture. No new evidence arrives.
+
+If the guard checks the last-known position and the alcove, one unit remains and the doorway check no longer fits. If it checks the last-known position and the doorway, two units remain and the alcove no longer fits. Both sequences are legal but inspect different locations.
+
+The choice can depend on authored priorities, estimated reachability or previous observations. It must not depend on which location secretly contains the player unless the guard has obtained information that justifies that knowledge.
+
+Suppose the alcove becomes inaccessible. Exclude it or report its failed execution according to the agreed rule. Whether a failed check consumes search time is a design choice. If it consumes all remaining time without useful behavior, the player may see the guard repeatedly attempting an impossible action instead of conducting a readable search.
+
+Test the search with the hidden player in different locations while providing identical evidence inputs. The selected sequence should remain identical in a deterministic decision fixture. In a playable level, new observations may legitimately change that sequence. This distinction helps separate knowledge defects from sensing and movement problems.
+
 ## Trace a search through a small encounter
 
 A guard hears a sound at a storage room. It walks there, waits 2 seconds while checking the area, then checks one nearby hiding spot if that spot is reachable. It returns to its routine if no new evidence appears.

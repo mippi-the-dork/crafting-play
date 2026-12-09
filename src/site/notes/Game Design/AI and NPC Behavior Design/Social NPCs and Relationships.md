@@ -17,6 +17,22 @@ A character refuses to trade because the player attacked a member of their group
 
 A number isn't a complete personality. A relationship score can support decisions, but define what actions change it, who knows about those actions and what thresholds mean. A merchant shouldn't gain perfect knowledge of an event in a distant region unless the game establishes that information can travel.
 
+### Separate a relationship threshold from its visible consequence
+
+A fictional merchant uses an authored trust value from zero to ten. They permit ordinary purchases at every value but offer credit only at trust six or higher. A separate availability condition can suspend all transactions during an alarm.
+
+| Trust | World condition | Purchase | Credit |
+|---:|---|---|---|
+| 5 | Ordinary | Allowed | Not allowed |
+| 6 | Ordinary | Allowed | Allowed |
+| 8 | Alarm | Not allowed | Not allowed |
+
+The last result is not a change in the merchant's relationship. The world condition temporarily prevents the service. If the merchant uses the same refusal line for distrust and an emergency closure, the player may incorrectly conclude that they damaged the relationship.
+
+Choose feedback that distinguishes the relevant cause. Not every internal value needs to be displayed numerically. The player does need a reasonable way to understand the consequence and whether a different action can change it.
+
+Now reduce trust from six to five during an already accepted credit transaction. Decide whether the existing agreement remains valid or is canceled. The threshold for accepting a new agreement does not automatically define what happens to an existing one. Record the decision, its narrative justification and the required state change.
+
 ## Communicate consequences
 
 A changed greeting or service refusal can help players understand the social state. Provide appropriate cues and ways to recover if the relationship affects required progression. If reconciliation is impossible, make the decision and consequences clear enough to support the intended experience.

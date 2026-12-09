@@ -12,11 +12,14 @@ That's where much of the craft lies.
 
 One possible loop for an action game is:
 
-```text
-Read situation -> Choose response -> Commit action
-       ^                                   |
-       |                                   v
-Reassess state <- Receive feedback <- Resolve action
+```mermaid
+flowchart TD
+    A[Read situation] --> B[Choose response]
+    B --> C[Commit action]
+    C --> D[Resolve action]
+    D --> E[Receive feedback]
+    E --> F[Reassess state]
+    F --> A
 ```
 
 These steps don't have to occur sequentially. Experienced players often read the next threat while an earlier action is resolving. A turn-based game can separate them more deliberately.

@@ -21,6 +21,24 @@ A smart object is one common name for a world object that exposes useful interac
 
 A reservation claims a shared slot before an agent starts using it. Define when the claim expires or is released. If an agent dies during approach, the slot shouldn't remain occupied forever.
 
+### Separate the slot from the approach
+
+Imagine a workshop with one usable workbench slot and two possible approach points. A worker can enter from either side, but the interaction still has a capacity of one. Two approach points do not create two simultaneous users.
+
+When an NPC selects the bench, check its role, capabilities, slot availability and the ability to reach an acceptable approach. The reservation prevents another agent from committing to the same slot while the first travels. It doesn't establish that the first agent has arrived or that its animation can safely begin.
+
+| Event | Expected ownership |
+|---|---|
+| A reserves slot | A owns reservation |
+| B reaches unoccupied approach | B cannot use reserved slot |
+| A loses its route and cancels | Slot released |
+| B obtains a new claim | B owns reservation |
+| A's old arrival callback occurs | B's claim remains valid |
+
+The last case is particularly important when asynchronous movement completes after cancellation. Treat the reservation identity as part of the action contract. A previous owner cannot release or consume another owner's claim.
+
+Specify whether reservations expire, when they are renewed and how a waiting agent chooses an alternative. A long reservation can keep a useful object unavailable without any character visibly occupying it. Expose the owner, age and current activity in debug views. Design the policy around meaningful use of the space rather than requiring every NPC to wait indefinitely for its preferred object.
+
 ## Reuse interactions without flattening behavior
 
 Different NPCs can use the same workstation for different reasons. Their decision system chooses it, while the object's interaction contract defines what is possible. That lets designers author new locations without adding unique decision branches for every chair or machine.

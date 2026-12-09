@@ -34,6 +34,26 @@ stateDiagram-v2
     Return --> Patrol: Post reached
 ```
 
+### Define the priority of competing transitions
+
+Use a fictional agent with three active states: Patrol, Investigate and Return. It can also become Disabled. Confirmed evidence may enter Investigate. When its evidence expires, it enters Return. Arrival at its post restores Patrol.
+
+```mermaid
+flowchart TD
+    A[Patrol] -->|Evidence| B[Investigate]
+    B -->|Evidence expires| C[Return]
+    C -->|Arrive at post| A
+    C -->|New evidence| B
+```
+
+This diagram shows ordinary active transitions only. Disable is a higher-priority transition from any active state. It is omitted from the graph to keep the ordinary behavior readable.
+
+At one update, the agent arrives at its post and receives new evidence. If the declared priority is Disable, Evidence, Arrival, it enters Investigate rather than Patrol. If disable also occurs on that update, it enters Disabled.
+
+Specify effects for the winning transition. Entering Investigate may start a new movement request. Entering Disabled must cancel active requests and prevent a new investigation from starting. The losing transition must not start an animation or claim a shared object.
+
+Test a state re-entry separately. If a new sound arrives while the agent is already investigating, it might update the destination without performing the entire exit and entry sequence. Alternatively, it might begin a distinct investigation instance. Establish which behavior is intended and how pending events from the old request are invalidated.
+
 ## Keep the state model manageable
 
 If stance, awareness, weapon availability and movement mode are independent, representing every combination as one state can produce a large transition graph. Separate concerns when appropriate, but define conflicting permissions.

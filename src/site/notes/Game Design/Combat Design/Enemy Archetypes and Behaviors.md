@@ -26,10 +26,16 @@ These aren't required enemy categories. An enemy can combine roles. Start with t
 
 A small enemy might idle, acquire a target, approach, wind up, attack, recover and reassess.
 
-```text
-Idle -> Acquire -> Approach -> Wind-up -> Attack -> Recover
-                     ^                                |
-                     +---------- Reassess ------------+
+```mermaid
+flowchart TD
+    A[Idle] --> B[Acquire target]
+    B --> C[Approach]
+    C --> D[Wind-up]
+    D --> E[Attack]
+    E --> F[Recover]
+    F --> G[Reassess]
+    G -->|Target remains valid| C
+    G -->|No target| A
 ```
 
 Not every transition goes through every state. If the player is already within range, Approach may be unnecessary. If the target disappears during wind-up, define whether the attack commits, retargets or cancels. If the enemy is defeated, stop its pending actions unless a post-defeat effect is explicitly part of the design.

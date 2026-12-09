@@ -21,6 +21,22 @@ Perception is the process through which an agent gains information. Awareness is
 
 For a simplified vision cone, check whether a target lies within range and whether the angle between the agent's forward vector and the target direction is within the cone's half-angle. A line-of-sight test is a separate check. The cone alone doesn't see through a wall unless the game explicitly allows it.
 
+### Specify what happens between sensing updates
+
+A fictional guard samples sight every 0.2 seconds. In a discrete test model, samples occur at times 0, 0.2, 0.4 and so on. A target crosses the guard's view between 0.05 and 0.15 seconds. If the system only tests the target at the sample instants, neither surrounding sample observes it.
+
+A second crossing lasts from 0.15 to 0.25 seconds. The sample at 0.2 seconds observes the target if all other sensing requirements pass.
+
+This illustrates a sampling limitation, not a complete model of the engine's perception system. Some implementations use events, accumulated evidence or other detection methods. Define whether brief crossings are intentionally difficult to notice and whether the chosen sampling policy supports that experience.
+
+| Crossing interval | Samples inside interval |
+|---|---|
+| 0.05 to 0.15 s | None |
+| 0.15 to 0.25 s | 0.2 s |
+| 0.15 to 0.45 s | 0.2 and 0.4 s |
+
+Test the same crossing at different offsets relative to the sensing schedule. If one route appears inconsistent, inspect the sample timing before adjusting the cone angle or detection threshold. A larger vision cone does not necessarily solve an observation missed between updates. Separate this question from the later decision about how much evidence is required to enter an alert state.
+
 ## Decide when evidence changes behavior
 
 A brief glimpse might increase suspicion without immediately causing pursuit. Sustained clear visibility might confirm the threat. Use different enter and exit thresholds where useful so a tiny change doesn't cause constant switching.

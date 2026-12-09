@@ -20,6 +20,25 @@ Start with how the ally supports the experience.
 
 A companion needn't follow the player's exact path. The player may climb a ledge while the companion uses a door. Define when the ally can catch up, use another route or relocate out of view. Relocation must respect the fiction, critical state and applicable visibility rules.
 
+### Establish the boundary of delegated agency
+
+Consider a puzzle room where the player can ask a companion to operate one of two switches. The player must first decide which switch is useful. The companion can acknowledge the selected switch, travel to it and report completion. It should not select the correct switch independently if discovering that relationship is the player's intended activity.
+
+Provide a distinct request for a hint if the game supports assistance. A hint might remind the player about the circuit's visible state without performing the solution. A direct order and an optional hint serve different purposes.
+
+| Player request | Companion responsibility |
+|---|---|
+| Follow | Preserve proximity without obstructing the task |
+| Operate selected switch | Attempt the specified interaction |
+| Wait | Maintain the agreed position while legal |
+| Request hint | Reveal only the information permitted by the assistance policy |
+
+Now make the requested switch unreachable. The companion should communicate that it cannot complete the instruction. Automatically selecting the other switch may change the puzzle state without permission and conceal the reason the original command failed.
+
+Decide whether the player can cancel a command after acknowledgment and before commitment. If the switch has already changed the world, cancellation should not reverse that effect unless the interaction explicitly supports reversal.
+
+Test players who want guidance and players who want to solve the room unaided. An ally's success should be measured by how well it supports the intended player activity, not by how often it completes tasks without assistance.
+
 ## Avoid solving play for the player
 
 If a companion is meant to help with puzzles, decide whether they give an optional hint, execute an assigned action or solve part of the problem. Automatic solutions can remove agency when the player wants to discover them.

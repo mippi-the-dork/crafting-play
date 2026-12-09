@@ -20,6 +20,23 @@ The world condition is shared information. The agent's knowledge of it and its a
 
 Avoid giving every agent perfect knowledge of every world change. An agent may discover the blocked route when attempting it. Some shared navigation constraints need to update immediately to prevent invalid movement even if the NPC hasn't learned the cause.
 
+### Treat a world change as a dependency, not a message every agent must obey
+
+Imagine a settlement alarm that closes the market, opens a shelter and temporarily suspends routine trade. Three NPCs receive notification of the alarm: a shopkeeper, a visitor and a guard. Each has a different responsibility. The shopkeeper stops accepting new transactions, the visitor seeks shelter, and the guard continues its assigned duty.
+
+The world state establishes which services and routes are legal. Individual roles determine how each agent responds. If an NPC misses a notification because it was unloaded, it must still respect the actual market state when it becomes active again.
+
+| World condition | Required behavior |
+|---|---|
+| Alarm begins during trade | Follow declared transaction completion policy |
+| Shelter reaches capacity | Choose a legal alternative or waiting activity |
+| Agent activates during alarm | Reconcile with current world state |
+| Alarm ends | Resume eligible routine, without replaying old events |
+
+Decide which world changes persist and which are transient requests. An instruction to play an alert gesture may be obsolete after activation, while a closed market must remain closed. A notification is not a substitute for the authoritative condition.
+
+Build a fixture that advances the alarm state while agents are active and inactive. Check that the results agree about available services, occupancy and mandatory objectives even if the visible movement histories differ. This is a shared design contract with the world and quest systems, not just an NPC behavior task.
+
 ## Handle authored moments
 
 A story scene may require a character to reach a destination or be available for dialogue. Define how it interacts with ongoing behavior. Interruptions may be allowed, deferred or resolved through a fallback. Don't let a quest advance to a state that requires an NPC who has already been permanently removed unless recovery is designed.
