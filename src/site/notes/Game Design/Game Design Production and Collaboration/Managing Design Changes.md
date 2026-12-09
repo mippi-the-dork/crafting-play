@@ -84,3 +84,23 @@ Keep the hold version available for comparison. For the proposed tap version, de
 This is new behavior, not an implementation bug in the original hold version. If the original build incorrectly spends charge when interrupted, fix that as a defect against the existing contract. Don't bundle both outcomes into one untracked rule change.
 
 Review the supported input configurations before approving a production change. Keep the proposed variant separate from the original acceptance matrix until agreement. See [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the original playable variant]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|the ownership example]].
+
+## Separate the value of a change from the cost of introducing it now
+
+A designer wants to increase the minimum width of all traversal gaps to improve readability. The rule is reasonable, but several completed levels already depend on the old dimensions. The decision must account for both the intended improvement and the transition.
+
+| Existing content | Count | Illustrative repair effort |
+|---|---:|---:|
+| Compatible gaps | 18 | No geometry repair |
+| Gaps needing local adjustment | 9 | 0.5 hours each |
+| Gaps requiring route redesign | 3 | 3 hours each |
+
+The estimated repair effort is 13.5 hours before re-verification. A full audit of all 30 gaps at ten minutes each adds five hours, for 18.5 hours total under these assumptions.
+
+The audit may uncover additional dependencies such as enemy placement, camera transitions or navigation. Do not treat this preliminary estimate as a complete production commitment.
+
+Consider applying the revised rule only to future content, migrating all existing content or retaining a documented exception where the original gap is intentional. Each option needs an explicit consistency policy. A player should not encounter apparently equivalent gaps with different rules unless the game communicates the distinction.
+
+Once the change is approved, update the canonical traversal specification and the relevant validation tools. Record which content has been migrated and what still requires verification.
+
+See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs specifications]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|authoring validation]].

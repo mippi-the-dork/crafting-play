@@ -76,3 +76,23 @@ The relay paper model proves route availability under its declared rules. It can
 A vertical slice should cover the representative production work the team needs to assess, not just a polished recording of one successful attempt. It may need to exercise authoring, integration and supported platform requirements as well as the player experience.
 
 Agree what the next review needs to decide before increasing fidelity. Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk#Identify which work can proceed without the final asset\|the dependency example]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the test card]].
+
+## Use contrasting content to test whether a feature is reusable
+
+A team builds a polished encounter in which players distract a guard with a thrown object. The guard follows a carefully arranged route, the environment provides a clear hiding place and the interaction produces an entertaining outcome.
+
+The result supports the design direction for that encounter. It does not establish that the same feature supports the broader stealth game.
+
+Build a second encounter that changes one important context. For example, preserve the distraction rules while introducing two guards with overlapping patrols. Then test a third context with different visibility and escape opportunities.
+
+| Candidate | Question |
+|---|---|
+| First encounter | Is the central interaction enjoyable? |
+| Second encounter | Can multiple agents participate without losing readable behavior? |
+| Third encounter | Can a different layout support the intended decisions? |
+
+The second and third encounters do not need the same visual polish as the first if the current question is systemic behavior and authoring feasibility. They do need enough representative context to make the results meaningful.
+
+If the first encounter relies on a private script that forces the guard to follow the desired route, document that limitation. The script may be an appropriate way to test the fantasy, but another prototype is needed to establish a reusable system.
+
+Agree on which production risks the vertical slice must address. Include representative authoring, performance and supported platform constraints when they are material to the milestone. See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness gates]].

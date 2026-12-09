@@ -73,3 +73,28 @@ For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise
 For example, "On cancellation, no charge is spent and the exit remains unavailable" gives QA an observable result and engineering a rule to implement. "Use this exact blueprint graph" may be useful in a technical implementation note, but it does not explain why cancellation should behave that way.
 
 Keep one approved feature contract and link the other disciplines' implementation guidance to it. When animation needs a longer transition or accessibility needs a different input mode, review the contract rather than silently updating conflicting copies. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation#Copy-ready mechanic contract\|the mechanic contract]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the shared change example]].
+
+## Distinguish requirements, examples and unresolved decisions
+
+A feature specification says that a stunned enemy cannot attack and illustrates a two-second stun with a blue effect. A reader may reasonably interpret all three statements as required behavior. The author might only have intended the duration and effect as examples.
+
+Label the different levels of commitment in the document.
+
+| Type | Example |
+|---|---|
+| Requirement | A stunned enemy cannot initiate an attack |
+| Authored parameter | Stun duration is configurable within the supported range |
+| Illustrative example | A two-second stun is used in the test encounter |
+| Open decision | Whether stun interrupts a committed heavy attack |
+| Implementation note | Use the project's supported action cancellation interface |
+
+A requirement needs an agreed interpretation and relevant acceptance evidence. An example exists to make the requirement understandable. An open decision needs an owner and a way to resolve it, especially when other disciplines must proceed.
+
+If an illustrative duration becomes a balancing target, promote it deliberately into the appropriate tuning specification. Don't let it become a permanent requirement merely because several people copied the number into their work.
+
+When changing a document, check dependent acceptance cases and content guidance. Link to the canonical decision rather than repeating the rule in several documents that can diverge.
+
+> [!TIP] Write examples that reveal the boundary
+> A stun example immediately before, during and after an attack's commitment point is more useful than several examples where the enemy is idle.
+
+Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] to turn settled requirements into testable behavior.

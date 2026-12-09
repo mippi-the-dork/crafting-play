@@ -77,3 +77,25 @@ Engineering owns the reliable transition and event contract. Design owns what th
 Bring a playable fixture to the review. Start with an invalid attempt, a cancelled attempt and a completed attempt. Check the feature as a whole before asking a partner to make something louder, faster or more dramatic. A better completion sound cannot fix a completion event that happens at the wrong moment.
 
 Read [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration#Separate the contact pose from the committed result\|the animation example]]. For another case where the implementation works but the player misreads the result, use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|the feedback example]].
+
+## Separate the information a discipline needs from the solution it owns
+
+A designer needs players to recognize that a heavy attack cannot be interrupted after its commitment point. They request a red flash, a particular sound and a specific animation pose. Those may be useful prototype choices, but they can unnecessarily constrain the specialists who need to communicate the behavior.
+
+Describe the gameplay contract and the communication problem first.
+
+| Requirement | Possible contribution |
+|---|---|
+| Identify when commitment begins | Design establishes the intended decision boundary |
+| Resolve interruption consistently | Engineering and technical design establish supported behavior |
+| Communicate the change in commitment | Animation, VFX, audio and UX propose suitable cues |
+| Make the cue readable during play | The team evaluates representative encounters |
+| Verify supported states and interruptions | QA works from the agreed contract |
+
+The required outcome is that players have sufficient information to make the intended decision. A particular red flash is only mandatory if the team deliberately adopts it as part of that contract.
+
+Give specialists the relevant constraints, including camera distance, timing, competing cues and accessibility requirements. An audio cue that works in isolation may be masked during combat. A readable animation silhouette may communicate the same information without adding another HUD element.
+
+Review the integrated result together. If players cannot distinguish the committed attack from an interruptible one, identify whether the behavior, timing or communication needs to change. Avoid asking every discipline to independently make its contribution louder or more prominent.
+
+Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] when describing the observable outcome.

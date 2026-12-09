@@ -75,3 +75,26 @@ The feature designer remains accountable for the gameplay outcome even when anot
 In a small team, the same person may author the widget and define the rule. Still distinguish the hats. That person can evaluate whether the interface communicates the right information without confusing that with whether the underlying state is correct.
 
 When a proposed change affects multiple features, resolve the decision at the appropriate level. A change to one relay's progress indicator can stay within the feature team. A new rule for all hold interactions may need a wider input and accessibility review. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the shared rule change]].
+
+## Define who resolves a decision that crosses feature boundaries
+
+A combat designer wants sprinting to cancel weapon reloads. A traversal designer wants sprinting to preserve all ordinary movement actions. Both own legitimate parts of the game, and neither can resolve the conflict by modifying their feature alone.
+
+Identify the shared decision rather than treating it as competing departmental preferences. The question is which actions can coexist, which take priority and what players retain after an interruption.
+
+```mermaid
+flowchart TD
+    A["Local proposal"] --> B{"Affects shared contract?"}
+    B -->|No| C["Feature owner decides"]
+    B -->|Yes| D["Review with affected owners"]
+    D --> E["Authorized owner resolves policy"]
+    E --> F["Update shared contract and tests"]
+```
+
+Agree on a decision owner with authority over the combined experience. The combat and traversal owners provide the consequences for their features. Engineering identifies implementation and compatibility constraints, and production helps establish the impact on existing commitments.
+
+If a decision cannot be made immediately, establish a temporary working assumption and its scope. For example, continue testing reload behavior in an isolated combat room without promoting the experimental sprint rule to shared gameplay data.
+
+Record the final decision, its exceptions and the teams affected. Don't require a new leadership meeting for every local animation or tuning adjustment once the shared contract is clear.
+
+See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|managing changes]].

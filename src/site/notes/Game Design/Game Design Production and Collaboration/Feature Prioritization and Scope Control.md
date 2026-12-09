@@ -101,3 +101,26 @@ Compare a feature with the cheapest plausible alternative that preserves its int
 | Keep observation unaided | Lower feature cost, may leave information inaccessible |
 
 Compare the options against the intended experience, not the number of features. Confirm with engineering and UX what the options cost. If a required cue or accessibility feature is involved, preserve the outcome even if its implementation changes. Use [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook#Quick worksheet: turn a symptom into a decision\|the health check]] for changes to an existing build and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]] to record the outcome.
+
+## Evaluate a cut against the complete playable route
+
+A dungeon route requires the player to acquire a tool, learn how to use it, cross an obstacle and reach a reward. The team proposes cutting the introductory encounter because it is less exciting than the final challenge.
+
+The introductory encounter might not be independently essential, but the knowledge it establishes could be.
+
+```mermaid
+flowchart TD
+    A["Acquire tool"] --> B["Learn the interaction"]
+    B --> C["Apply it under pressure"]
+    C --> D["Reach reward"]
+```
+
+If the first encounter is removed, identify where the player will learn the interaction instead. The team might move a safe practice opportunity into the approach to the final challenge or simplify the first application so players can discover the rule without immediate punishment.
+
+Compare complete alternatives, not the estimated savings of deleting an isolated asset. Suppose removing the introduction saves five person-days, but moving the required teaching into the remaining route costs two and re-verification costs one. The net illustrative saving is two person-days, not five.
+
+This calculation doesn't establish whether the redesigned route teaches effectively. Observe unfamiliar players using the remaining experience before accepting that outcome.
+
+Avoid retaining an entire expensive section merely because it contains one important function. Likewise, don't remove the function just because its current implementation is costly.
+
+Record the player-facing consequence of the cut, its replacement if required and who verifies the revised route. See [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design|game UX and accessibility]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]].

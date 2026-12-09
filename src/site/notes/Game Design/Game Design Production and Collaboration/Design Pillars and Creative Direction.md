@@ -73,3 +73,23 @@ A level designer can use the first pillar to reserve a safe observation area. An
 The pillars aren't acceptance tests by themselves. Agree on one test situation where the desired decision can occur, then gather evidence. If the prototype shows that reading the creatures isn't interesting, revisit the pillar rather than treating it as something the team must defend forever.
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control#Protect decisions when cutting scope\|feature prioritization]].
+
+## Resolve conflicts between pillars with a representative decision
+
+A game's pillars include deliberate preparation and uninterrupted exploration. A proposed equipment system requires players to stop at a workbench whenever they change tools. This supports preparation but can disrupt the experience of exploring an unfamiliar space.
+
+Rather than asking which pillar is more important in the abstract, identify the player decision the feature should create. Preparing for a dangerous expedition may deserve commitment. Changing a lantern while walking through a safe room may not.
+
+| Situation | Possible rule | Experience to investigate |
+|---|---|---|
+| Before entering a dangerous region | Commit to a limited tool loadout | Anticipation and preparation |
+| While exploring a safe region | Allow ordinary tool changes | Continuity and discovery |
+| During an active threat | Restrict selected changes | Consequences of preparation |
+
+These rules are hypotheses, not conclusions. Prototype a route where players encounter each situation. Observe whether they anticipate meaningful needs, recognize the limits and feel responsible for their choices. An arbitrary restriction that players cannot predict may undermine both pillars.
+
+A pillar can also have different implications at different scales. A short interruption may strengthen a large expedition decision while repeated interruptions undermine ordinary movement.
+
+Write down which experience the team intends to protect and where the compromise applies. That prevents a local decision about a workbench from silently becoming a rule for every interaction.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]] for resolving disagreements using representative evidence.

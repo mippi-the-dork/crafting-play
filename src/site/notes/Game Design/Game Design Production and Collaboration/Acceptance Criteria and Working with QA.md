@@ -120,3 +120,24 @@ Evidence and follow-up:
 ```
 
 For the relay, a failed attempt should leave the charge and exit state unchanged. A completed attempt should spend the charge once and unlock the exit. Those are separate cases even if both use the same interaction button.
+
+## Select combinations based on the contract's interactions
+
+A feature supports three input methods, two checkpoint states and two door states. Testing all combinations would produce twelve cases if every combination were valid. But some combinations may be impossible under the intended rule, while other important conditions are missing from those dimensions.
+
+Start by defining legal starting states. For Workshop Access, an open door requires that the key has been collected. The key remains owned after opening. Under the exercise's rules, a checkpoint with an open door and no key is not a reachable ordinary state.
+
+| Key owned | Door open | Ordinary checkpoint? |
+|---|---|---|
+| No | No | Yes |
+| Yes | No | Yes |
+| Yes | Yes | Yes |
+| No | Yes | No |
+
+Across three supported input methods, these three valid state combinations produce nine starting-state and input-method combinations. That is a useful coverage model, not a complete test suite. Actions, interruptions and supported loading conditions can introduce more cases.
+
+An invalid saved combination may still deserve a recovery test if corrupted or incompatible saves are within scope. Keep that case separate from ordinary progression so QA knows which contract is being tested.
+
+Avoid reducing the matrix merely by choosing one representative input method if the methods have different interaction behavior. Conversely, don't multiply every cosmetic choice by every gameplay test when there is no relevant dependency.
+
+Discuss the appropriate integration coverage with QA and engineering. See [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|rule fixtures]].

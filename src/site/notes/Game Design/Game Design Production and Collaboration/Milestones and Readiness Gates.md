@@ -47,3 +47,32 @@ Unknown is not a pass or a failure. It tells the team what remains to be investi
 A pre-production review can approve another experiment because the team found a promising direction. A production readiness review may require proof that designers can repeatedly author the intended content with the available tools and budget. Don't require a rough prototype to meet final release standards, but don't use its success to claim those standards are met either.
 
 Record the specific build and evidence behind each decision. If a candidate changes, revisit the affected criteria. Use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]].
+
+## Re-evaluate evidence after a candidate changes
+
+A feature passes its acceptance review on Build A. Before the milestone, a shared input system changes and the team produces Build B. The original evidence remains useful, but it does not automatically establish that the new candidate meets every criterion.
+
+Identify which claims the change could affect.
+
+| Criterion | Build A | Build B after input change |
+|---|---|---|
+| Door restores from checkpoint | Passed | Review dependency; retain evidence only if justified |
+| Interaction works with supported inputs | Passed | Retest required |
+| Locked cue is readable | Passed | Retest if timing or presentation changed |
+| Route remains traversable | Passed | Review affected dependencies |
+
+An evidence state of retest required is different from failed. The team has identified a reason that previous evidence may no longer be sufficient. Don't change it to passed until appropriate evidence exists.
+
+Define the candidate by an identifiable build and relevant data revision. If a test used a local override that isn't present in the candidate, record that difference.
+
+```mermaid
+flowchart TD
+    A["New candidate"] --> B["Identify changed dependencies"]
+    B --> C["Review affected criteria"]
+    C --> D["Collect required evidence"]
+    D --> E{"Gate requirements met?"}
+    E -->|Yes| F["Accept candidate"]
+    E -->|No| G["Resolve or defer decision"]
+```
+
+Not every change requires a complete rerun of every test. The responsible owners should agree on the regression scope based on the actual dependencies and risk. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|release readiness]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].

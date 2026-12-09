@@ -78,3 +78,24 @@ Start the shared build at the same state. Demonstrate one cancelled attempt and 
 | Animation owner needs a different duration | Review the intended commitment rule and presentation |
 
 The meeting ends when a decision or an investigation has an owner and an expected outcome. It does not need to end with a vote on every creative suggestion. Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|the integrated review]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].
+
+## Decide whether disagreement is about goals, evidence or solutions
+
+During a combat review, one designer says an enemy is too difficult and another says the enemy is doing exactly what it should. A discussion about health values can continue indefinitely if the team has not established what each person is evaluating.
+
+Ask each reviewer to describe the observed behavior and the intended experience.
+
+| Disagreement | Example | Useful next step |
+|---|---|---|
+| Goal | Should this be a teaching encounter or a mastery challenge? | Resolve the encounter's purpose |
+| Evidence | Did players recognize the windup before being hit? | Review recordings or gather observations |
+| Interpretation | Was a late dodge caused by cue readability or reaction demands? | Compare plausible explanations |
+| Solution | Reduce damage or increase recovery time? | Test alternatives against the agreed problem |
+
+The appropriate action depends on the disagreement. If the encounter's purpose is unresolved, comparing damage values won't establish the answer. If the goal is clear but the observed behavior is disputed, gather the relevant evidence instead of voting on a diagnosis.
+
+A reviewer can have a useful observation without having the right solution. Record that observation separately so the team can investigate it even if the proposed change is rejected.
+
+End the review with a decision, a defined experiment or an explicit escalation to the person responsible for the unresolved goal. Don't leave five contradictory suggestions in the task list as though all of them were approved changes.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence|playtesting and evidence]].

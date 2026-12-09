@@ -78,3 +78,24 @@ Ask the team to decide what this prototype cannot prove. The bridge test will no
 Once the single encounter works, build a second layout with the same behavior rules. The team can then investigate whether learned knowledge transfers, rather than treating a successful scripted demonstration as proof of the wider concept.
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint\|the genre scoping blueprint]].
+
+## Test whether two concepts compete for the same player attention
+
+A prototype combines deliberate stealth with a real-time resource management mechanic. Players need to watch enemy patrols while periodically maintaining a device. Both mechanics work when tested separately, but their simultaneous demands may leave too little time to make meaningful decisions.
+
+Build three short scenarios using the same objective and environment where practical.
+
+| Scenario | Primary question |
+|---|---|
+| Patrols without device maintenance | Can players read and exploit patrol patterns? |
+| Device maintenance without patrols | Is resource timing understandable and interesting? |
+| Patrols with device maintenance | Do the mechanics create meaningful competing decisions? |
+
+Record what players observe, what they choose to do and whether failures are understandable. A higher failure rate in the combined scenario could be intentional difficulty. It could also mean that one mechanic prevents the player from reading the other. The observations matter more than the count alone.
+
+If the combination fails, try changing when maintenance opportunities occur rather than immediately removing either mechanic. The team may discover a useful rhythm of observation, preparation and execution. If the resource system still contributes little to the intended experience, that is evidence for reconsidering the concept.
+
+> [!TIP] Test the relationship before expanding either system
+> Adding more patrol types and maintenance recipes makes the combined prototype more expensive without necessarily answering whether the mechanics work together.
+
+Define what the next experiment must establish before committing to additional content. See [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction|creative direction]] and [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices|prototype scope]].

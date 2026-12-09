@@ -81,3 +81,31 @@ There are other contexts where the needs change. Try [[Game Design/Combat Design
 The [[Game Design/Technical Game Design/Technical Game Design\|technical game design]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|design tooling]] study paths address the work of putting feature definitions into practice, with shared ownership, debugging, authoring and validation.
 
 For an ongoing service, plan release support alongside content capacity. See [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]] and [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]].
+
+## Follow a feature through changing production commitments
+
+A team wants to introduce a creature that players can distract with thrown objects. Early in development, the question is whether players enjoy manipulating the creature's attention. Later, the team needs to determine whether the mechanic works across the intended encounters, whether designers can author those encounters and whether the game communicates the results reliably.
+
+The underlying player problem remains recognizable, but the decisions the team needs to make change.
+
+```mermaid
+flowchart TD
+    A["Identify player opportunity"] --> B["Test the design question"]
+    B --> C["Agree on supported behavior"]
+    C --> D["Prove integration and authoring"]
+    D --> E["Verify representative content"]
+    E --> F["Accept or revise delivery"]
+```
+
+A successful first prototype doesn't authorize every future use of the mechanic. A production decision needs to account for the environments, creature types and player actions the feature will support. Likewise, a failure to meet a release requirement doesn't necessarily invalidate the mechanic's creative direction.
+
+| Decision | Useful evidence | Relevant owners |
+|---|---|---|
+| Is distraction worth pursuing? | Playable experiment and observation | Design |
+| Can the feature support intended content? | Integrated prototype and dependency review | Design and engineering |
+| Can the team produce the encounters? | Representative authoring exercise | Content owners and production |
+| Is this delivery ready? | Acceptance results and known limitations | Responsible leads and release owners |
+
+These are decision categories, not a prescribed studio hierarchy. Assign authority according to the actual team.
+
+Follow [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production|pre-production]], [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|scoping]], [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|handoff]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness]] using the same feature. Keep a record of which commitments have been made and which questions remain open. The [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access exercise]] provides a small planning model for practicing those distinctions.

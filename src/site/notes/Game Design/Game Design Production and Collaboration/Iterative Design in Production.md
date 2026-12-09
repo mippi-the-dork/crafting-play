@@ -49,3 +49,24 @@ Start with a repeatable route and identify the principal uncertainty. Can player
 The goal isn't to forbid simultaneous changes. Sometimes several changes need to be made together for a coherent experience. Just record that the combined test can't isolate each cause.
 
 Keep experimental tuning separate from approved shared values until the change is accepted. Check representative downstream content before promoting a movement revision. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] to connect the experiment to the production contract.
+
+## Include the turnaround time between a change and useful evidence
+
+A team can adjust an enemy's attack timing in minutes, but the encounter needs a new build before a remote playtest group can access it. The test itself is short. Waiting for integration and reviewing the recordings takes considerably longer.
+
+Suppose one iteration requires 30 minutes of tuning, two hours of build turnaround, 30 minutes of testing and one hour of reviewing the evidence. If these stages must occur sequentially, a full iteration takes four elapsed hours.
+
+Reducing tuning to five minutes saves 25 minutes. Reducing build turnaround to 30 minutes saves 90 minutes. Under the stated assumptions the second improvement has a larger effect on the feedback loop.
+
+| Workflow | Elapsed iteration time |
+|---|---:|
+| Original | 240 min |
+| Faster tuning only | 215 min |
+| Faster build turnaround only | 150 min |
+| Both improvements | 125 min |
+
+Elapsed time is not the same as active person-hours. The build may run unattended while the designer works on another task. Production and engineering need to distinguish waiting that blocks a decision from work that can proceed in parallel.
+
+Track the actual time from a proposed design change to evidence that can inform the next decision. If remote build availability is the limiting factor, a more elaborate tuning interface may not be the best investment.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tooling fundamentals]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]] to identify the most useful workflow improvement.

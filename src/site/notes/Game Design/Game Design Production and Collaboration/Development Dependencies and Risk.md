@@ -74,3 +74,30 @@ For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise
 A dependency is not a staffing estimate. If one person authors the test map and the widgets, work competing for that person may still need to be sequenced. Production and the responsible leads decide the plan.
 
 Don't declare the feature blocked because an asset is missing if a meaningful test can proceed. Don't use that same placeholder result to claim that final readability or polish is ready. See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices#Choose the readiness question before adding polish\|the slice example]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the handoff requirements]].
+
+## Identify float without assuming the team can spend it anywhere
+
+A small feature has an approved contract, two parallel implementation tasks and a final integration test. In this example, the contract takes one day, the core behavior takes four days, the presentation takes two and integration takes one. The two implementation tasks use separate people and both depend on the contract.
+
+| Task | Earliest days | Latest days for Day 6 completion |
+|---|---|---|
+| Contract | 1 | 1 |
+| Core behavior | 2 through 5 | 2 through 5 |
+| Presentation | 2 through 3 | 4 through 5 |
+| Integration | 6 | 6 |
+
+Presentation has two days of scheduling float under these assumptions. It could finish on Day 5 without moving the integration date. A three-day delay would instead cause a Day 7 completion.
+
+```mermaid
+flowchart TD
+    A["Contract: 1 day"] --> B["Core: 4 days"]
+    A --> C["Presentation: 2 days"]
+    B --> D["Integration: 1 day"]
+    C --> D
+```
+
+Float belongs to the schedule and its assumptions. It isn't automatically two extra days of available effort for every discipline. If the presentation owner is also needed on another feature, a resource conflict may change the plan. If presentation is required to review core behavior before integration, the dependency graph is incomplete.
+
+Use float to discuss which delays can be absorbed and which require a new decision. Recalculate it after a meaningful scope or dependency change rather than treating the original schedule as permanent.
+
+See [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access]] for the difference between dependency constraints and shared staffing constraints.

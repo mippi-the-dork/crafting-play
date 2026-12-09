@@ -57,3 +57,24 @@ The priority should have been establishing a repeatable climb interaction and ve
 A designer may sometimes implement a widget, repair a script or help QA reproduce an issue. That can be the right thing to do on a small team. But distinguish temporary help from a permanent responsibility that prevents the designer from evaluating the game.
 
 Keep a small list of unanswered design questions alongside the task list. A task can be complete while its associated question remains unanswered. Ask whether the player can reliably reach, recognize and use the intended mechanic, not simply whether the climbing ticket is closed. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative Design in Production]].
+
+## Protect design evaluation when the task list grows
+
+An encounter designer spends a week placing enemies, repairing navigation, preparing review maps and updating data. Every task is useful, but nobody has played the complete encounter from its intended starting state. The team knows the work is progressing without knowing whether the experience is improving.
+
+Separate the work needed to produce a playable candidate from the work needed to evaluate it. Both need capacity in the plan.
+
+Suppose a designer has 30 available hours for feature work this week. Placement and tuning are estimated at 16 hours, integration support at eight and representative playtesting at six. A new four-hour authoring request arrives.
+
+| Response | Consequence |
+|---|---|
+| Add the request without changing the plan | Four hours of work exceed available capacity |
+| Reduce planned evaluation to two hours | Less evidence about the encounter |
+| Defer four hours of placement | Smaller candidate with the planned evaluation intact |
+| Reassign supported integration work | Preserve design evaluation if another owner has capacity |
+
+The right response depends on the delivery, the importance of the new request and the team's actual staffing. Don't silently assume the playtest is the disposable part because it doesn't produce an asset.
+
+If another discipline repeatedly needs a designer to repair an underlying workflow, investigate that dependency with its owner. A designer may be the right person to help establish the expected behavior without becoming the permanent repair mechanism.
+
+Use [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control|scope control]] to make the trade-off explicit and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]] to preserve a useful evaluation loop.

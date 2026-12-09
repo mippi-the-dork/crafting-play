@@ -80,3 +80,24 @@ Provide the restoration contract, the supported initial states, an example setup
 The example uses separate relay fixtures with their own state. Agree on how player resources are reset between tests rather than assuming they are independent for each relay. If a missing reference silently creates a blocked objective, improve the authoring rule or tooling before asking level design to make dozens more.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks#Preserve a small set of integration fixtures\|the integration fixtures]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the functional checks]]. See [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the full production exercise]] for supported save conditions and the remaining review work.
+
+## Verify that the handoff works without the original author
+
+A technical designer demonstrates a working switch in a test room. The level design team receives the asset and a short document. During the first real placement, the author needs to explain an undocumented prerequisite, repair a reference and manually connect a completion event.
+
+The demonstration proved that the original author could use the feature. It did not yet establish an independent authoring workflow.
+
+Choose a representative second placement and ask another designer to complete it using only the supported assets, guidance and tooling. Observe where they need assistance.
+
+| Observation | Possible improvement |
+|---|---|
+| Cannot locate the supported asset | Improve discovery and naming |
+| Creates an invalid configuration | Improve defaults, constraints or validation |
+| Cannot understand the runtime result | Improve debug information |
+| Requires a private implementation step | Establish a supported workflow or ownership boundary |
+
+Not every question requires a new tool. Clearer documentation or a better default can be enough. Conversely, repeatedly documenting a fragile manual repair may conceal a problem that belongs in the feature or authoring system.
+
+Have the new author test a valid placement, a common variation and a deliberately invalid setup. Record which tasks are supported without assistance and which require specialist involvement. A specialist-owned step is acceptable when it is planned and documented rather than discovered accidentally.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow adoption]] and [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns|reusable gameplay components]].

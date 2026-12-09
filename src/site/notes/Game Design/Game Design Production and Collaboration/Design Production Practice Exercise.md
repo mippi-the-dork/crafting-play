@@ -131,3 +131,42 @@ Now assume a second qualified engineer is available on Day 4 and can complete L 
 This isolates a resource constraint rather than extending a prerequisite chain. It doesn't imply that adding a person to an actual project always saves a day. Coordination, specialist knowledge and shared code can change the estimate.
 
 Write a plan comparing extension, reassignment and deferral. If the diagnostics are necessary to meet the acceptance criteria, don't remove them merely to preserve the date. See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|Development Dependencies and Risk]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and Readiness Gates]].
+
+## Variant: introduce a specialist availability constraint
+
+Return to the original seven-day Workshop Access baseline, without lockpicking or the diagnostics task. All tasks, dependencies and durations remain unchanged. In this variant, the audio specialist is unavailable on Day 4 and is available on Day 5 onward. No other discipline may perform E.
+
+Before examining the schedule, identify whether the level designer, UX designer or engineer can use the missing audio day to preserve the original review date. Remember that G requires both E and F.
+
+> [!EXAMPLE]- Reveal a feasible schedule
+>
+> | Day | Engineering | Audio | QA |
+> |---|---|---|---|
+> | 2 to 3 | B | | |
+> | 4 | F | Unavailable | |
+> | 5 | | E | |
+> | 6 | | | G |
+> | 7 | H | | |
+> | 8 | | | I |
+>
+> Design, level design and UX retain their original baseline schedule. E cannot finish before Day 5, so G cannot begin before Day 6. The remaining G, H and I chain requires three consecutive days at minimum. The earliest feasible review is Day 8. Total effort remains 11 person-days.
+
+Now assume the audio specialist is also unavailable on Day 5. The earliest E completion is Day 6, G starts Day 7 and the earliest review becomes Day 9. Additional engineering availability cannot shorten this chain under the exercise rules.
+
+### Compare the plans
+
+| Audio availability | Earliest review | Effort |
+|---|---:|---:|
+| Day 4 onward | Day 7 | 11 person-days |
+| Day 5 onward | Day 8 | 11 person-days |
+| Day 6 onward | Day 9 | 11 person-days |
+
+Write a decision record for the second scenario. Consider moving the review, securing a qualified replacement under a revised staffing contract or proposing a different scope for a preliminary review. A preliminary review without the required audio evidence is not acceptance of the original feature.
+
+- [ ] Preserve the original prerequisites in each schedule.
+- [ ] Verify that no task uses an unavailable specialist.
+- [ ] Verify that all original tasks are scheduled exactly once.
+- [ ] Distinguish calendar duration from person-days.
+- [ ] State what evidence remains unavailable if the review scope changes.
+
+See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependencies and risk]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness gates]]. The exercise assumes the planned retest succeeds for scheduling purposes only; actual readiness still depends on its result.

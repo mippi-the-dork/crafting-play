@@ -89,3 +89,26 @@ This isn't a rule that every mechanic needs a general system. The estimate exclu
 Ask which content variants are genuinely needed and whether the common behavior can be authored safely. Avoid promising a reusable system when the team hasn't established the range of use cases.
 
 Use [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable Gameplay Components and Patterns]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|Design Tooling Fundamentals]] to assess the authoring opportunity. Work with the appropriate owners to estimate the actual workload.
+
+## Estimate the cost of supporting a feature in multiple contexts
+
+A designer proposes a usable ladder. The first prototype lets the player climb a stationary ladder in an empty room. The feature is expected to support narrow spaces, enemy encounters and checkpoint restoration.
+
+Separate the shared mechanism from the contexts that need additional integration or verification. Suppose the team produces the following fictional estimates.
+
+| Work package | Effort |
+|---|---:|
+| Shared climb behavior | 5 person-days |
+| Three supported context integrations, 2 days each | 6 person-days |
+| Verification of three contexts, 1 day each | 3 person-days |
+| Total | 14 person-days |
+
+A proposal to add two more contexts at the same illustrative rates adds six person-days, bringing the estimate to 20. This assumes the new contexts fit the shared behavior and don't introduce an additional architectural dependency.
+
+A moving ladder, for example, might require different movement ownership and collision behavior. It should not automatically receive the same estimate as a new stationary placement.
+
+The estimates describe effort, not calendar duration. Several disciplines may be able to work concurrently, while shared engineering capacity can limit that concurrency.
+
+List supported contexts as part of the scope. For every proposed addition, ask whether it needs new behavior, new authoring support, new verification or all three. Establish what happens in unsupported situations so other designers do not accidentally rely on them.
+
+Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs production specifications]] when turning the ladder into a supported feature.
