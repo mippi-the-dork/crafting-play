@@ -67,6 +67,27 @@ For this exercise, returning to revision 4 stops new revision 5 matches. Existin
 
 Check saved state as well. A participant who unlocked a reward under revision 5 might return using build A. If A cannot interpret that reward, either provide an approved representation or prevent that incompatible session. Never silently discard the reward.
 
+### Treat saved-state compatibility as a separate release gate
+
+A fictional inventory stores a tool's installed upgrade using a persistent identifier. A new content revision changes the upgrade's displayed name and description. Its identity and gameplay rules remain unchanged.
+
+A saved account containing the old identifier should continue to resolve the same upgrade. Treating a display name as identity could make the equipment appear missing even though its ownership record remains intact.
+
+Now consider a second revision that removes the upgrade's gameplay effect. That is a different change. It requires a policy for existing ownership, migration and any refund or replacement approved for the product.
+
+| Change | Required investigation |
+|---|---|
+| Display name only | Preserve identity and presentation mapping |
+| Numerical effect | Verify affected builds and existing equipment |
+| Removed capability | Define supported replacement or recovery |
+| Changed saved representation | Verify migration and compatible clients |
+
+Disabling new access to a feature does not necessarily undo changes already written to saved accounts. A rollback plan needs to distinguish those operations before the rollout begins.
+
+Test an old saved account in the new build, a newly created account and a supported account that has already encountered the new revision. Where downgrade is permitted, check the resulting state with the older compatible build. Where it is not permitted, make that restriction explicit.
+
+The designer specifies the player-visible meaning of preserved progress and any approved changes to it. Engineering determines the storage and compatibility mechanisms. Do not mark a feature ready solely because a clean account can enter the new activity.
+
 ## Specify the release boundary
 
 ```text

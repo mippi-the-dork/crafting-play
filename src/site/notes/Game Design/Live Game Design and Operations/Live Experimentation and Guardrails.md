@@ -62,6 +62,26 @@ If the predeclared guardrail allows at most a 1-point observed increase in accid
 > [!WARNING] An inconclusive result is not evidence of no effect
 > The primary estimate is uncertain. That does not justify deployment and it does not prove the marker has no benefit. Check data quality, the predeclared decision rule and the safety result.
 
+### Account for who actually receives an assigned version
+
+A fictional experiment assigns sixty eligible accounts to each of two versions of a tutorial. Every account has a complete observation window. In version A, fifty accounts receive the assigned tutorial and twenty-five complete the objective. In version B, forty receive it and twenty-four complete the objective. Assume no other accounts complete the objective during the window.
+
+| Measure | A | B |
+|---|---:|---:|
+| Assigned accounts | 60 | 60 |
+| Accounts exposed | 50 | 40 |
+| Accounts completing | 25 | 24 |
+| Completion per assigned account | 41.7% | 40.0% |
+| Completion per exposed account | 50.0% | 60.0% |
+
+The exposed-account comparison favors B, while the assigned-account comparison does not. The figures answer different questions. Restricting analysis to people who actually receive a version can introduce selection effects if exposure depends on the version or player behavior.
+
+Investigate why the exposure counts differ before interpreting completion. One version may fail to load, appear at a different time or require a different path through the game. The difference might also reflect ordinary variation in a small sample.
+
+Define the primary analysis and exposure checks before the experiment begins. Work with research or analytics specialists on the appropriate causal interpretation. Do not declare a winner by selecting whichever denominator gives the preferred answer after seeing results.
+
+The guardrails still apply if the primary outcome appears favorable. A version that improves completion among exposed players but prevents others from reaching the lesson may not satisfy the original design objective.
+
 ## Experiment planning worksheet
 
 ```text

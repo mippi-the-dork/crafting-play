@@ -44,6 +44,25 @@ Test someone returning after one update and someone returning after several majo
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Restore a useful activity before explaining every change
+
+A fictional returning player has a saved character with a tool that remains supported, an obsolete mission reference and no knowledge of a newly introduced preparation mechanic. The player wants to join a friend for a short expedition.
+
+A comprehensive list of every update since the player's last visit may be accurate but insufficient for that immediate task. Establish which facts need attention before the expedition and which can remain available on demand.
+
+| Saved-state condition | Reentry requirement |
+|---|---|
+| Supported equipped tool | Preserve and explain its current capability |
+| Obsolete mission | Resolve through approved migration or cancellation |
+| New required preparation | Provide a relevant learning opportunity |
+| Optional new activity | Make discoverable without blocking reentry |
+
+Test the journey from loading the old account to accepting and completing an appropriate activity. Include returning players who prefer to explore alone rather than follow a prescribed catch-up route.
+
+A catch-up reward might address a numerical requirement while leaving the player uncertain about the new rules. Temporary access, an introductory activity or a supported alternative route can address different barriers.
+
+Keep permanent ownership and temporary assistance distinct. Do not remove a returning player's old equipment merely to simplify the reentry flow unless an approved migration requires it. The goal is to help players resume useful play while preserving legitimate progress and making changed commitments understandable.
+
 ## Build saved-account fixtures for reentry
 
 Continue the strength 40 versus 70 example. Create three accounts with meaningful differences in their saved state. The aim is to isolate the reasons a player can't rejoin friends, rather than treating every absent player as a new player.

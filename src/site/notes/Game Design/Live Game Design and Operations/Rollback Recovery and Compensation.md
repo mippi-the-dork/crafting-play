@@ -46,6 +46,27 @@ Use stable correction IDs so a recovery operation can be retried without issuing
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Reconcile missing grants independently of excess grants
+
+Consider a fictional event with four verified eligible completions. Each should grant ten credits. The authoritative ledger contains grants of ten, fifteen and ten credits for three distinct completion keys. The fourth completion has no grant.
+
+| Measure | Credits |
+|---|---:|
+| Intended grants | 40 |
+| Existing grants | 35 |
+| Missing grant | 10 |
+| Excess grant already committed | 5 |
+
+The total difference between intended and existing grants is five credits. Granting five to the missing participant would not satisfy their individual entitlement. The aggregate difference combines two distinct problems.
+
+Suppose the approved recovery policy preserves the excess grant and restores the full missing entitlement. After recovery, total granted credits are 45. The remaining excess is five, and the missing participant has received the intended amount.
+
+This is a fictional recovery policy, not a recommendation to retain every erroneous grant. The actual decision depends on the affected economy, ownership history, player commitments and responsible approvals.
+
+Reconcile each completion key before comparing aggregate balances. Test a recovery retry and a delayed ordinary grant request for the repaired key. Neither should create additional ownership under the declared once-only entitlement.
+
+Design establishes the expected rewards and player-visible consequences. Engineering and operations establish the safe reconciliation mechanism, with product and support reviewing the actual recovery policy. A balanced aggregate total is not sufficient evidence that individual entitlements were restored correctly.
+
 ## Trace the recovery ledger
 
 In a separate fictional festival scenario, one credit token is awarded per eligible completed match. The rules here allow crafting, unlike the Harbor Festival daily-grant exercise. During a faulty revision, account A receives two tokens, B receives nothing, and C receives one. A spends both tokens on a legitimate two-token recipe before the incident is contained.

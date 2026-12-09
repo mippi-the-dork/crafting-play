@@ -77,6 +77,25 @@ Multiply by 100 to report a percentage. If the denominator is zero, the rate is 
 
 If a day 7 window is complete with no qualifying returns, zero is valid. If data collection failed, mark the count unavailable and investigate.
 
+### Compare return frequency with a useful stopping point
+
+A fictional activity has five optional encounters. Players can complete an encounter, keep its earned reward and leave. A proposed version instead requires all five encounters to be completed in one visit to receive the same total reward.
+
+The first version supports stopping after any completed encounter. The second makes continuing part of the reward contract. That may serve a deliberately uninterrupted challenge, but it also changes the cost of leaving.
+
+| Question | Evidence to collect |
+|---|---|
+| Did players have a useful place to stop? | Completed milestones at departure |
+| Did they understand the reward contract? | Comprehension before entry |
+| Could they resume later? | Reentry and saved-state tests |
+| Did they want to return? | Voluntary follow-up behavior and reported reasons |
+
+Longer sessions under the second version would not establish that players enjoyed the activity more. Some may continue because leaving forfeits earned work. Conversely, a shorter visit under the first version may reflect a satisfying completion.
+
+Test the versions with participants who have different amounts of time available. Keep the activity and its relevant rewards comparable while examining the stopping policy. Where the design intentionally requires a continuous commitment, communicate its expected duration and consequences before acceptance.
+
+The goal is to provide a reason to return, not to make leaving unnecessarily costly. Measure return behavior alongside evidence about the experience that produced it.
+
 ## Choose a second measure that tests the design intent
 
 An activity designed to give players a satisfying place to stop might reduce repeated check-ins while improving satisfaction. Imagine 30 of 100 participants return the next day under each of two versions. In one version, players describe a desire to try another route. In the other, they describe fear of losing earned progress. The identical rate cannot distinguish those motivations.

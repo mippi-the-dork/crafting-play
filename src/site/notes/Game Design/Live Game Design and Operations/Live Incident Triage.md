@@ -49,6 +49,25 @@ After the incident, turn the missing protection into a test or tool requirement.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Distinguish stopping new exposure from repairing existing state
+
+A fictional festival has two entry points: a mission board and a returning-player shortcut. The team discovers that the current reward revision is granting too much currency. Disabling the mission board prevents new entries through that board, but does not necessarily disable the shortcut or affect activities already accepted.
+
+| Population | Question to resolve |
+|---|---|
+| Not yet participating | Can new exposure be stopped? |
+| Activity accepted | Can the commitment finish under a supported policy? |
+| Reward already granted | Which state changes have committed? |
+| Verified completion without reward | What recovery is authorized? |
+
+A containment decision should identify its actual boundary. If the team chooses to stop all new participation, verify every supported entry point. If accepted missions remain valid, their reward behavior must be understood before allowing them to finish.
+
+Do not treat an absence of new reports as evidence that every affected state is resolved. Some participants may have left before noticing the problem, and existing grants may still require reconciliation.
+
+Maintain a distinction between confirmed impact, suspected impact and the next evidence needed. Design identifies the affected gameplay promises and potential recovery outcomes. Service operations and engineering establish safe containment, while the appropriate product and support owners approve player-facing recovery.
+
+Reopening should depend on agreed verification of the affected rules and entry paths, not simply the time elapsed since containment.
+
 ## Record the decision and the evidence
 
 Use the festival duplicate-reward example. QA reproduces the issue under revision 5. Revision 4 is confirmed to award one item. Support has four reports from revision 5, but the total affected population is not yet known. Engineering confirms a control exists to stop new claims without removing existing ownership.

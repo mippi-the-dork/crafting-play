@@ -43,6 +43,27 @@ All three rates are dimensionless proportions shown as percentages. They describ
 
 Test duplicate events, replays, offline buffering, missing events and delayed data. Don't mistake missing telemetry for zero activity. Read [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics\|Telemetry and Gameplay Analytics]], [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|Defining Success Metrics]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
 
+### Separate a repeated record from a repeated action
+
+A fictional delivery activity generates the following records. Each start has an attempt identity. A completed attempt has a finish event, and its reward has an independent grant key. All records concern eligible accounts within complete observation windows.
+
+| Account | Attempt | Event ID | Event |
+|---|---|---|---|
+| A | 1 | e1 | Start |
+| A | 1 | e2 | Finish |
+| A | 1 | e2 | Finish |
+| A | 2 | e3 | Start |
+| B | 3 | e4 | Start |
+| B | 3 | e5 | Finish |
+
+Assume the two e2 records have identical meaning. Removing that duplicate produces three distinct starts and two distinct finishes. The attempt completion rate is 2/3, or approximately 66.7%. Both starting accounts finish at least once, giving an account completion rate of 100%.
+
+The duplicate finish record does not establish that A finished twice. Likewise, A's second start is a legitimate new attempt and should not be removed simply because A previously completed the activity.
+
+Neither measure proves that any reward was granted. Verify the authoritative grant record for that question. Telemetry can describe the observation of an outcome without itself being the owner of that outcome.
+
+Write the event contract so analysts can distinguish duplicate delivery of a record from repeated gameplay. When records are missing or contradictory, preserve the uncertainty rather than silently assigning a convenient interpretation.
+
 ## Trace attempts and outcomes separately
 
 A client records that a player pressed the delivery claim button. The service receives the request, grants the reward and returns a response. The response never reaches the client, so the player presses again. The second request finds the existing grant.

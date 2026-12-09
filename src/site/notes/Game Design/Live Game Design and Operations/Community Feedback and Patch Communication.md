@@ -43,6 +43,25 @@ See [[Game Design/Live Game Design and Operations/Live Game Design and Operation
 
 Community communication is different from individual reports and investigations. See [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]].
 
+### Explain a change through an observable player outcome
+
+Imagine a patch changes a workshop interaction so that a player can inspect an unavailable machine without committing a resource. The old interaction rejected every request when the machine was locked. The new one allows inspection but retains the original commitment requirements.
+
+A public explanation could describe the new behavior directly: players can now inspect locked machines and see their requirements without spending resources. This is more useful than saying the machine interaction system was improved.
+
+| Part of the change | Evidence to establish |
+|---|---|
+| Inspection now available | Locked machine can display requirements |
+| Spending remains restricted | Ineligible commitment changes nothing |
+| Previous valid actions remain available | Regression fixtures pass |
+| Existing saved state preserved | Old machine and resource records remain valid |
+
+Avoid promising that the change resolves every reported issue involving machines. It addresses one particular interaction. Other complaints may concern unclear requirements, animation, placement or a separate defect.
+
+Use the same examples when briefing support and community teams. If a player still cannot inspect a particular machine, the report can be compared against the declared behavior and relevant build instead of being dismissed because a broad fix was announced.
+
+Write public notes after verifying the released behavior, not merely the proposed design. Communicate important remaining limitations where they affect a player's decision. Patch communication is part of the interaction: it helps people form an accurate expectation of what will happen when they return.
+
 ## Trace a report to a design decision
 
 Imagine twelve reports after a shield-charge update. Nine describe being hit without seeing the warning. Three say the new charge is too easy. During a controlled test, eight of ten participants identify the warning when alone with the boss, but only four do so when two additional enemies are present.

@@ -57,6 +57,24 @@ Test these boundaries using the authoritative game clock rather than relying on 
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Decide which event conditions persist after entry
+
+Imagine a fictional festival activity where a player chooses a delivery route when accepting a mission. One route uses a bridge that closes when the event enters its final phase. The player accepted the bridge route while it was valid, but has not reached the crossing when the phase changes.
+
+There are several supported contracts. The activity might preserve the route for existing missions, require players to use a known alternate path or end the mission under an explicit cancellation policy.
+
+| Policy | Player-facing requirement |
+|---|---|
+| Preserve accepted route | Existing participants can still complete it |
+| Change route during mission | Communicate the change and support a valid alternative |
+| Cancel affected mission | Explain what progress and costs are preserved |
+
+Do not promise a completion grace period if the world conditions during that period make the accepted objective impossible. A valid activity deadline does not guarantee a valid route.
+
+Test a mission accepted just before the phase change, a mission already at the crossing and one accepted after the new phase begins. Include a participant reconnecting during the transition. Record which rule revision or world conditions govern each mission.
+
+The purpose of the event phase should guide the decision. If changing the environment is central to the activity, preserving a static route may remove the intended challenge. If the phase change only schedules new content, disrupting an accepted commitment may add no useful decision.
+
 ## Distinguish activity completion from reward claims
 
 Extend the harbor delivery example with three separate windows. Eligible players can start a delivery from 12:00 until 18:00 UTC, excluding the end. An accepted delivery can finish before 18:05. A verified reward can be claimed before 19:00. These are fictional rules for one event, not a recommendation that all events end at these times.

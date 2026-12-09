@@ -57,6 +57,28 @@ The last operation must be atomic in a real implementation. Checking a key and g
 
 Write a player-facing patch note without promising help to ineligible accounts. Build a config contract and rollback plan using [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]]. Identify which tests can be modeled on paper and which require actual service implementation.
 
+### Exercise: compare recovery policies for the original incident
+
+Return to the original Harbor Festival incident through step eight, after restoring V1 and granting C's day-two reward. The balances are A 45, B 30 and C 30. B has verified completion evidence for day two but no committed grant.
+
+Keep the original eligibility and grant-key rules. Compare two hypothetical recovery policies. The first preserves A's five-credit excess and grants B the missing ten credits. The second also restores B's entitlement but removes exactly five credits from A under a separately approved correction. In this abstract model there are no trades or spending, so A still holds the excess.
+
+> [!EXAMPLE]- Reveal the expected ledger
+>
+> | Policy | A | B | C | Total |
+> |---|---:|---:|---:|---:|
+> | Before recovery | 45 | 30 | 30 | 105 |
+> | Preserve excess, restore missing | 45 | 40 | 30 | 115 |
+> | Correct excess, restore missing | 40 | 40 | 30 | 110 |
+>
+> Both recovery policies restore B's intended entitlement. The second also reconciles total supply with the intended five ten-credit grants. Neither should create another ordinary grant key for A's day-two completion.
+
+For the second policy, define a separate correction identity and record its successful application. Repeating the correction must not remove another five credits. A retry of B's recovered grant must likewise add nothing.
+
+This is a controlled comparison, not approval to remove player-owned currency in a live product. In a more complex economy, previously spent or transferred resources could make the correction unsafe or inappropriate. The responsible teams would need to review the ownership history and the effect on legitimate participants.
+
+Compare the player-facing explanation of each policy. Identify which facts are established by the ledger and which decisions require approval. The original exercise preserves the excess and remains unchanged.
+
 ## Extend Harbor Festival with a lost response
 
 Run a separate scenario from the initial 20/20/20 balances. Keep the intended V1 reward of 10 and the original eligibility rules throughout.

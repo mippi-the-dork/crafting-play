@@ -44,6 +44,25 @@ These are fictional design values, not telemetry. Check actual activity duration
 
 Test someone who starts late, someone who reaches the cap early and someone who claims a reward after the event ends. Coordinate with [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] on the exact cutoff.
 
+### Compare flexible earning with expiring opportunities
+
+A fictional season lasts four weeks and requires 300 points. Players can earn up to 100 points each week. Under a weekly expiration policy, unused opportunities disappear at the end of each week. Under an accumulation policy, each week's unused allowance remains available until season end.
+
+A player earns 50 points in week one, none in week two and 100 in week three. Their current total is 150.
+
+| Policy | Maximum additional points in week four | Highest final total |
+|---|---:|---:|
+| Weekly expiration | 100 | 250 |
+| Accumulated allowance | 250 | 400 |
+
+The accumulated allowance consists of the unused 50 from week one, 100 from week two and the new 100 from week four. This assumes the player can perform enough eligible activities in the final week and that there is no additional cap.
+
+The first policy makes the target unreachable for this player. The second preserves a completion path but could require more activity than the player has time for. A mathematical opportunity is not necessarily a practical opportunity.
+
+Design the earning schedule around the intended commitment. If missing an ordinary week makes completion impossible, the seasonal system creates a strong attendance requirement. Decide whether that is necessary for the experience.
+
+Test irregular participation, returning players and a participant joining near the end. Communicate actual remaining opportunities rather than showing a progress bar that implies an attainable goal when the earning rules no longer permit it.
+
 ## Budget around a normal week, not a perfect week
 
 The four-week example above allows a missed week. Now suppose earning 160 points involves eight deliveries worth 20 points each, at 15 minutes per successful delivery. Completing the season requires 20 deliveries, or five hours of successful activity across the season. That excludes matchmaking, failed attempts and preparation.

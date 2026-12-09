@@ -51,6 +51,27 @@ Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and V
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Validate overlapping windows for the same entitlement
+
+Consider two fictional event configurations. Both award a daily completion token for the same delivery activity. Configuration A is active from hour zero until hour twelve, excluding its end. Configuration B is active from hour ten until hour twenty-four, also excluding its end.
+
+Each window has valid start and end values. Together they overlap for two hours. If both configurations can independently grant the same daily entitlement, a player may receive more than the intended daily allowance.
+
+| Hour | Active configurations |
+|---:|---|
+| 9 | A |
+| 10 | A and B |
+| 11 | A and B |
+| 12 | B |
+
+Decide whether the overlap is intentional. If the two configurations are merely different presentations of the same entitlement, their grant identity should reflect that shared rule. If they represent separate rewards, include both in the approved economic budget.
+
+A draft validator can detect the overlapping intervals and flag the relevant relationship for review. It should not automatically shorten a window without the author's knowledge. The appropriate correction depends on the event's intended schedule and reward policy.
+
+Test exact start and end boundaries and the combined eligible grant total. Include a revised configuration replacing an earlier one while preserving already committed grants.
+
+An authoring tool needs to communicate why a configuration is held, which records are involved and what the designer can change. A field being within its allowed range is only one part of a valid event contract.
+
 ## Build a draft validator
 
 Continue the example of a maximum daily grant of 40 credits. The event runs from hour 0 through hour 24, with the end excluded. Eligible accounts may complete the activity four times. The grant is 10 credits per completion. There is also a two-hour claim period for rewards earned during participation.

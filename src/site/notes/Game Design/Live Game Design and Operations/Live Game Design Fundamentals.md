@@ -26,6 +26,25 @@ Write the intended outcome, affected players, changed rules, persistent state th
 
 Try writing a brief for a week-long challenge in an existing level. Include a way to play the base game without the event. Use [[Game Design/Live Game Design and Operations/Live Event Design\|Live Event Design]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]] to turn that brief into a release plan.
 
+### Connect a proposed update to a decision that needs improvement
+
+Imagine a settlement game where players rarely use the workshop after completing its introductory activity. The team proposes adding a weekly reward for visiting it.
+
+Before choosing that solution, identify what is missing. The workshop might have no useful remaining recipes, its location may be inconvenient, or players might already have more equipment than they need. A visit reward can increase attendance without improving any of those relationships.
+
+| Hypothesis | Small investigation |
+|---|---|
+| Recipes no longer useful | Compare available recipes with current objectives |
+| Workshop difficult to reach | Observe the preparation journey |
+| Equipment surplus | Inspect inventories and actual spending |
+| Players unaware of new recipe | Test recognition and retrieval of information |
+
+Each explanation suggests a different change. A new recipe may restore a useful choice. A clearer prompt may help people discover an existing choice. Moving a service could remove an unnecessary interruption.
+
+Write the proposed outcome in terms of the player's activity, such as choosing a useful preparation before an expedition. Visits can be supporting evidence, but they should not automatically become the objective.
+
+Test a small representative version before scheduling a recurring feature. Review the additional authoring, QA and support requirements. A live update that creates another permanent maintenance obligation needs a reason beyond improving a convenient activity count.
+
 ## Diagnose the problem before scheduling the update
 
 Imagine a cooperative dungeon that loses half its regular players after the third week. The team proposes a new dungeon. That may help if people have exhausted the existing encounters, but it won't fix a queue that takes longer than the amount of time players have available.

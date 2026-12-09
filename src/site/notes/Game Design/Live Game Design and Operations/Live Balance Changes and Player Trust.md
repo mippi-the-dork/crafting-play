@@ -42,6 +42,25 @@ Write a patch hypothesis tied to a specific situation. Test the proposed change 
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Compare the breakpoint the player actually experiences
+
+A fictional weapon deals eight damage per successful hit. An enemy has twenty-four health, and no other modifiers apply. The weapon needs three hits to defeat it. A proposed update reduces damage to seven per hit.
+
+The numerical damage reduction is 12.5%, but the required number of successful hits increases from three to four.
+
+| Damage per hit | Hits required | Total damage at defeat |
+|---:|---:|---:|
+| 8 | 3 | 24 |
+| 7 | 4 | 28 |
+
+Assume the first hit occurs immediately and later hits occur every 0.5 seconds. Under those simplified conditions, the time from the first hit to defeat increases from one second to 1.5 seconds. This is a 50% increase in that interval, not a prediction of complete encounter duration.
+
+The result depends on the target's health, attack schedule and other rules. A small numerical adjustment may have no effect on some targets and change a significant breakpoint on others.
+
+Test representative equipment configurations against the activities players actually use. Include a build that previously relied on the three-hit outcome, another with an appropriate damage modifier and an encounter where the number of required hits does not change.
+
+Communicate the numerical adjustment accurately, along with any intended change to the role of the weapon. Do not promise that every encounter becomes exactly 12.5% harder. The relevant player experience emerges from the interaction between the changed value and the rest of the rules.
+
 ## Preserve a build when changing a rule
 
 A fictional player spent 100 upgrade materials improving a weapon with a 0.2-second attack interval. A proposed change makes that interval 0.25 seconds while leaving its 10 damage per hit unchanged. Ideal sustained damage drops from 50 to 40 per second. That's a 20% reduction before considering reloads, misses or attack startup.

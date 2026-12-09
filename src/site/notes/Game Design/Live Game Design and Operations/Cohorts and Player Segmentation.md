@@ -78,6 +78,24 @@ Change the weights to match the original population, 10% new and 90% experienced
 > [!TIP] Keep actual counts beside adjusted rates
 > A weighted estimate is a model of a population mix. Do not replace observed counts with it. Record which weights were chosen, why, and how much evidence supports each group.
 
+### Define cohort membership before measuring the outcome
+
+A fictional event offers an optional delivery activity. The team wants to compare completion between players who had previously used the delivery mechanic and players encountering it for the first time. Classify participants using their history before their first eligible event exposure.
+
+Suppose twenty previously experienced players and thirty first-time players enter the observation window. Eighteen experienced players and twelve first-time players complete the event. Completion is 90% and 40% respectively. The overall rate is 30/50, or 60%.
+
+Do not move a first-time player into the experienced cohort after they complete the activity. That would use the outcome to change the group being measured. Later attempts may need a different classification, but that is a separate research question.
+
+| Question | Appropriate unit |
+|---|---|
+| First-exposure completion | Account classified before exposure |
+| Improvement over repeated attempts | Ordered attempts within an account |
+| Participation over several events | Account and event occurrence |
+
+The observed difference is not evidence that prior experience alone caused completion. The groups may also differ in available equipment, familiarity with the area or time available to play.
+
+Keep the cohort definition and observation window in the analysis record. Use another controlled test to investigate a plausible design explanation. This makes segmentation a way to locate an experience problem rather than a mechanism for assigning permanent labels to players.
+
 ## Plan the comparison before collecting results
 
 - [ ] Define the question, eligible population and observation window.

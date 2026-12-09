@@ -72,6 +72,35 @@ The established group ends the event with balances of 280, 330, 380, 430 and 980
 
 Total supply across these fifteen accounts begins at 2550. The ordinary four-day net flow is 440 credits. The event adds 300 more, ending at 3290. These are changes in credit supply, not evidence about actual market prices or player behavior.
 
+### Distinguish temporary inflow from a persistent rate change
+
+A fictional economy starts with 200 credits across all eligible accounts. Its ordinary daily sources create 30 credits, and sinks remove 25. A three-day event adds ten credits per day. Assume every planned transaction occurs and there are no other changes.
+
+| End of day | Baseline supply | Event supply |
+|---:|---:|---:|
+| 0 | 200 | 200 |
+| 1 | 205 | 215 |
+| 2 | 210 | 230 |
+| 3 | 215 | 245 |
+| 4 | 220 | 250 |
+| 5 | 225 | 255 |
+
+The event creates thirty additional credits. After it ends, both scenarios return to the same daily net growth of five credits. The difference in supply remains thirty under the stated assumptions.
+
+```mermaid
+xychart-beta
+    x-axis "Day" [0, 1, 2, 3, 4, 5]
+    y-axis "Credits" 200 --> 260
+    line [200, 205, 210, 215, 220, 225]
+    line [200, 215, 230, 245, 250, 255]
+```
+
+The lower line represents the baseline and the upper line represents the event scenario. The graph describes the specified ledger, not a forecast of market prices.
+
+In an actual economy, additional balances could change spending behavior, trade and participation. Those changes may alter future sources and sinks. The simple model intentionally holds them constant to isolate the event's direct effect.
+
+Compare the extra grant with the intended purpose of the event and the likely distribution among players. Do not automatically introduce a new mandatory sink simply because the total supply increased. Investigate whether the change actually damages a meaningful economic decision.
+
 ## Build your own tuning sheet
 
 Use one row per synthetic account. Columns can hold group, starting balance, base source per day, base sink per day, event participation days and extra grant per day. Compute baseline and event balances with separate formulas. Compare medians within each group and inspect the smallest and largest balances.

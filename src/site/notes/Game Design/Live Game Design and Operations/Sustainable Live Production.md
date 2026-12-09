@@ -60,6 +60,25 @@ Consider the tool investment from the earlier example. It saves one design day a
 
 The revised break-even point is six recurrences under these assumptions. A team might still want the tool for reducing mistakes or making otherwise impossible changes. The labor model is one decision input.
 
+### Include interruption capacity in recurring work
+
+A fictional weekly release has six available design person-days and four QA person-days. Ordinary maintenance consumes two design days and one QA day. The release itself requires three design days and two QA days.
+
+| Discipline | Available | Maintenance | Release | Unallocated |
+|---|---:|---:|---:|---:|
+| Design | 6 | 2 | 3 | 1 |
+| QA | 4 | 1 | 2 | 1 |
+
+An incident then requires one additional design day and two QA days. Design can absorb its share within the unallocated capacity. QA exceeds its available capacity by one day.
+
+The total labor demand cannot be resolved simply by comparing combined person-days. A spare day in one discipline is not automatically transferable to another, particularly when verification requires specific expertise or access.
+
+Review which release work can be deferred without invalidating the remaining scope. If a required regression test no longer fits, the release may need to move rather than treating verification as optional. A reduced event must still provide a complete supported experience.
+
+Use actual interruption and maintenance history when planning future capacity. Keep an explicit buffer for uncertain work and review whether recurring releases consistently consume it. These fictional figures illustrate a planning relationship, not a universal staffing ratio.
+
+The sustainable response to repeated overcommitment may be reducing release frequency, reducing simultaneous work or improving authoring and verification tools. Avoid relying on indefinite overtime as a substitute for a feasible production plan.
+
 ## Capacity review checklist
 
 - [ ] Count recurring work that happens after the initial feature ships.

@@ -37,6 +37,28 @@ Read [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Pro
 
 Live communities introduce relationship and safety concerns beyond update cadence. See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
 
+### Connect the release decision to the player experience
+
+A festival delivery activity introduces a new route and a temporary reward. The design is not complete when the route is playable. The team must also establish who can participate, how the activity fits existing progression and what happens to accepted commitments when the event ends.
+
+```mermaid
+flowchart TD
+    A[Identify player need] --> B[Define change and contract]
+    B --> C[Verify content and compatibility]
+    C --> D[Approve release]
+    D --> E[Observe results]
+    E --> F{Recovery needed?}
+    F -->|Yes| G[Contain and reconcile]
+    F -->|No| H[Review and learn]
+    G --> H
+```
+
+Use [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|live design fundamentals]] to establish the purpose of the change. [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|configuration and authoring]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|rollout compatibility]] address the conditions under which the activity may be released.
+
+Plan the evidence with [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|telemetry]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|experimentation]]. If the release creates an unexpected outcome, use [[Game Design/Live Game Design and Operations/Live Incident Triage\|incident triage]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|recovery]] to establish the affected state and approved response.
+
+This is a design study path, not an operational deployment procedure. The teams responsible for service reliability, approvals and recovery must establish their actual production processes. The designer contributes the intended experience, the changed rules, the commitments that must be preserved and evidence of whether the change achieved its purpose.
+
 ## Follow one change from idea to recovery
 
 Use [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Harbor Festival]] as a small example of the work that connects these chapters. Suppose the team wants players to revisit a harbor district that no longer gets much use. Start by observing why players stopped going there. A temporary delivery route only makes sense if navigation, travel and rewards make the trip worth taking.

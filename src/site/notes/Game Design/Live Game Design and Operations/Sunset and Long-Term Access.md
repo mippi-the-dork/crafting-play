@@ -47,6 +47,26 @@ Use [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibi
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 
+### Distinguish preserved content from preserved functionality
+
+Imagine a game whose local installation includes every mission map. Launching a mission still requires an account entitlement, a remotely supplied configuration and a service response that initializes the player's inventory.
+
+```mermaid
+flowchart TD
+    A[Launch game] --> B[Resolve entitlement]
+    B --> C[Load supported configuration]
+    C --> D[Initialize character state]
+    D --> E[Enter local mission]
+```
+
+Keeping the mission assets available does not establish that the player can reach the mission. Each preceding dependency needs an approved supported behavior if the original service will no longer be available.
+
+For a proposed final build, trace one complete player journey, including launch, loading a character, completing an activity, resolving progress and exiting. Identify which steps can be supported locally and which depend on unavailable data or services.
+
+Do not describe a proposed offline mode as available until engineering has established its feasibility and the relevant entitlement and legal requirements have been reviewed. Some features may have to remain unavailable even if a useful subset of the game can be preserved.
+
+Test a representative old account and a supported fresh installation where applicable. State the limitations clearly, including which progression, cooperative activities or records survive. The objective is to establish what players can actually do, rather than treating the presence of content files as proof of long-term access.
+
 ## Dependency worksheet for a final supported build
 
 Before proposing a final playable version, choose one representative player journey. For example, launch the game, select a saved character, enter a solo mission, complete it, receive a reward and leave. Trace each step to the systems it depends on.

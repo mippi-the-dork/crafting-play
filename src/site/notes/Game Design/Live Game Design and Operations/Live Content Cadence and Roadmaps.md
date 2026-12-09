@@ -27,6 +27,29 @@ flowchart TD
     E --> A
 ```
 
+### Separate independent releases from shared dependencies
+
+A fictional team plans two events for consecutive weeks. Both require a revised reward service. Event A also needs new encounter content, while Event B uses an already verified activity with different objectives.
+
+```mermaid
+flowchart TD
+    A[Shared reward change] --> B[Compatibility verification]
+    B --> C[Event A integration]
+    B --> D[Event B integration]
+    C --> E[Event A readiness]
+    D --> F[Event B readiness]
+```
+
+If the shared reward change is not ready, neither event can safely use it. Finishing Event A's encounter content does not remove that dependency.
+
+Give each event a documented fallback. Event B might retain its previously supported reward contract, provided the revised event is still useful and the old contract has been verified. Event A may need to wait for a later window.
+
+A fallback is not simply removing whatever work is unfinished. It must preserve a complete activity with supported progression, feedback and recovery. Review the reduced scope as its own release candidate.
+
+Use the roadmap to identify where several commitments depend on the same uncertain work. Schedule verification and support capacity around those shared dependencies rather than treating each release date as an independent promise.
+
+Production coordinates capacity and dependencies. Design establishes the smallest complete experience that can be released responsibly. Engineering and QA establish whether the supporting change meets its release requirements. A date alone does not demonstrate readiness.
+
 ## Keep options open
 
 A roadmap can show themes and likely windows without guaranteeing an untested feature. Separate approved commitments from proposed ideas. If a feature misses its readiness gate, a smaller tested event may be better than shipping a risky mechanic.
