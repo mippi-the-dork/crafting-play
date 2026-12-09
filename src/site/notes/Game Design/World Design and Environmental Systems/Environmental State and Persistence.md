@@ -20,6 +20,25 @@ State is the information describing what is currently true. Persistence determin
 
 Don't store every visual effect when a shared state can reconstruct it. But don't reset something that carries player value simply because the player moved away. A dropped quest item, a destroyed route and a completed objective may need special handling.
 
+### Distinguish a persistent result from a one-time consequence
+
+Imagine a fictional relay that can be restored once. Restoration opens a passage and grants two supply tokens. The passage must remain open after loading a save, but loading should not grant two additional tokens.
+
+| Event | Relay restored | Supply grant this event |
+|---|---|---:|
+| Accept first restoration | Yes | 2 |
+| Duplicate completion message | Yes | 0 |
+| Reload restored world | Yes | 0 |
+| Reconstruct passage visuals | Yes | 0 |
+
+The restored fact describes a durable condition. The grant is a consequence of the accepted transition into that condition. Reconstructing the condition is not another accepted transition.
+
+If the project supports resetting the relay, specify whether a later restoration earns another reward. An intentional repeatable activity needs a different identity or reward policy from a one-time objective. Do not assume that every transition to the same Boolean value has the same consequences.
+
+Use two relay instances in the test region. Restore A, save and reload, then restore B. A's passage remains available, and each relay contributes its own authorized reward once. Test cancellation before the effect commits as well as a repeated completion after commitment.
+
+Engineering determines how to store and recover the necessary facts. Design specifies what the player retains, which actions can repeat and what outcomes are permitted. QA verifies the supported save boundaries. This separation prevents the persistence specification from becoming an unnecessarily prescriptive storage design.
+
 ## Separate authority from presentation
 
 A single authoritative fact such as PumpActive can drive water level, route eligibility, cues, AI navigation and quest conditions. Engineering decides how that fact is owned and replicated. Designers specify what it means and which dependencies must change together.

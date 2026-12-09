@@ -20,6 +20,27 @@ Streaming is loading and unloading portions of content as needed. Simulation det
 
 The technical owners choose implementation, memory budgets and update strategy. Design specifies the behaviors that must remain consistent. Don't assume unloaded means nonexistent.
 
+### Define readiness in terms of permitted play
+
+A fictional region has finished loading its terrain, but its current gate state, navigation connections and required recovery point have not yet been resolved. Showing the terrain does not mean the region is ready for normal interaction.
+
+```mermaid
+flowchart TD
+    A[Request arrival] --> B[Resolve world facts]
+    B --> C[Prepare required systems]
+    C --> D{Arrival valid?}
+    D -->|Yes| E[Enable normal play]
+    D -->|No| F[Safe fallback]
+```
+
+The diagram describes dependencies, not an engine-specific loading implementation. Some preparation can happen in parallel. A safe fallback might retain the player at the origin, use an agreed temporary arrival area or present a recoverable transition, depending on the project's design.
+
+List the minimum conditions required for a particular arrival. A region that supports a quiet view from a distant overlook may not need every NPC active. A region that permits immediate movement and interaction needs the corresponding collision, access and objective rules ready.
+
+Test a transition while a persistent world change occurs. For example, a destination gate closes after arrival is requested but before control is restored. The final arrival position must still be legal, and the player should receive the current access condition rather than an outdated snapshot.
+
+Coordinate with engineering on actual readiness signals and performance budgets. The designer specifies what the player can safely do and which consequences must be preserved. Avoid relying on a fixed loading delay as proof that all required systems are ready.
+
 ## Coordinate transition readiness
 
 If the player can sprint, fast travel or fly into an area, check whether the arrival path can be prepared in time. Loading gates or presentation transitions may be necessary. Communicate blocked access and offer a valid recovery if arrival cannot complete.

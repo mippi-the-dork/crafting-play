@@ -20,6 +20,32 @@ Pacing at world scale concerns the rhythm between travel, preparation, discovery
 
 These aren't mandatory steps. Some activities should be uninterrupted. Don't fill every stretch of road with a fight just to raise density.
 
+### Compare travel beats by the time they actually occupy
+
+A fictional route contains a 60-meter introductory approach, a 120-meter stretch where the player reads a changing environmental condition, and a final 60-meter approach. Assume continuous unobstructed travel at a constant speed and no stops.
+
+| Segment | At 3 m/s | At 6 m/s |
+|---|---:|---:|
+| Introduction | 20 s | 10 s |
+| Environmental observation | 40 s | 20 s |
+| Final approach | 20 s | 10 s |
+| Total | 80 s | 40 s |
+
+```mermaid
+xychart-beta
+    title "Travel time by segment"
+    x-axis ["Intro", "Observation", "Final"]
+    y-axis "Seconds" 0 --> 40
+    bar [20, 40, 20]
+    bar [10, 20, 10]
+```
+
+The first series represents ordinary travel at 3 m/s and the second represents faster travel at 6 m/s. These are travel-time estimates, not measurements of the player's attention. A player may stop to inspect something or miss the information entirely.
+
+If the observation segment contains a required explanation lasting 25 seconds, the faster journey may reach the next decision before it finishes. You could present the information earlier, make it available at the decision point or allow the player to revisit it. Forcing everyone to travel slowly is only one possible solution.
+
+Test fast traversal, ordinary movement, deliberate exploration and return journeys. Decide which events must complete before a player reaches a destination and which may be skipped. The pacing contract should support the movement capabilities the game actually grants.
+
 ## Account for player choices
 
 If the player travels at twice the expected speed, they'll see less of the approach and may trigger several events quickly. If they explore slowly, a repeated ambient event can become tiresome. Use [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs]] and [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|content distribution]] to reason about those conditions.

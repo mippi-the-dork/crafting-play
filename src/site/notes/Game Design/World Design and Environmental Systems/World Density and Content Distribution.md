@@ -32,6 +32,23 @@ Real travel may be slower because of slopes, turns, encounters or inspection. Us
 
 A quiet route can establish scale and anticipation. A high-density region may provide variety or overload the player. Don't enforce a universal interval between points of interest.
 
+### Measure coverage from the routes players actually use
+
+Imagine a small region with six optional discoveries. Three are visible from the main route, two are visible only from a side path and one can be noticed from either. A player who follows only the main route encounters four opportunities, not six. A player who follows only the side path encounters three.
+
+Counting all six discoveries per region conceals the difference between authored content and experienced content. If the intended activity requires encountering at least one useful discovery on either approach, both paths may work. If the intention is that most players encounter four, the side path needs investigation.
+
+Record coverage by arrival route and by the actual player camera. A discovery may lie within a nominal distance from the path and still be concealed by terrain or by the direction the player naturally faces.
+
+| Measure | Question it answers |
+|---|---|
+| Authored count | How much content was placed? |
+| Exposed opportunities | What could be noticed from this route? |
+| Recognized opportunities | What did the player understand? |
+| Engaged opportunities | What did the player choose to investigate? |
+
+Do not assume that low engagement means the world needs more content. The player may already have a clear destination or may prefer to investigate on the return trip. Compare recognition and voluntary engagement before duplicating the activity across the region. The result can also reveal where existing content would have more value if placed at a different decision point.
+
 ## Budget by repeatable work
 
 Estimate the number of unique spaces, reusable activity patterns, variation and authored moments. A repeated camp can still need individual validation because geometry and arrivals differ. Compare a representative production sample against your assumptions before multiplying it across the world.

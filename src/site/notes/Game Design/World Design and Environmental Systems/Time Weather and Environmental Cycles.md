@@ -19,6 +19,32 @@ Time and weather are useful when their changes affect decisions. A day-night cyc
 
 Define pause, travel, waiting and save behavior. If waiting advances time, can the player wait in a dangerous area? If a mission freezes the clock, what happens to NPC schedules?
 
+### Compare a direct timed route with an always-available alternative
+
+In an independent route fixture, a ferry departs every six abstract minutes and takes two minutes to cross. A walking route takes five minutes from the same origin to the same destination. Arrivals exactly at departure can board. Waiting is safe and has no other cost.
+
+| Arrival time | Wait for ferry | Ferry total | Walking total |
+|---:|---:|---:|---:|
+| 0 | 0 | 2 | 5 |
+| 1 | 5 | 7 | 5 |
+| 3 | 3 | 5 | 5 |
+| 5 | 1 | 3 | 5 |
+
+Neither route is always faster. The clock changes which connection is valuable, even though the geometry and travel speeds remain unchanged.
+
+```mermaid
+xychart-beta
+    title "Journey cost by arrival phase"
+    x-axis [0, 1, 3, 5]
+    y-axis "Minutes" 0 --> 8
+    line [2, 7, 5, 3]
+    line [5, 5, 5, 5]
+```
+
+The first series represents the ferry and the second walking. Values are discrete examples rather than a continuous forecast. A player who arrives just after departure has a different choice from one who arrives just before it.
+
+Give the player enough information to compare the options. A departure countdown can be useful without displaying an entire simulation clock. Test the decision when another activity consumes time before departure. If a missed ferry would make a mandatory objective impossible, provide an explicit alternative or establish that the deadline is part of the challenge.
+
 ## Make changes predictable enough to act on
 
 A player may need to know when a ferry leaves, not the exact temperature. Communicate the conditions relevant to their goal. If a change can block a mandatory route, provide another route, a way to wait or a recovery rule.

@@ -31,6 +31,26 @@ flowchart TD
     D ---|"Shortcut opened"| C
 ```
 
+### Test the loss of a connection rather than the appearance of a map
+
+Use four abstract places: Dock, Square, Mill and Ridge. The initial connections are Dock to Square, Square to Mill and Mill to Ridge. Each connection is bidirectional and costs one unit.
+
+```mermaid
+flowchart TD
+    D[Dock] --- S[Square]
+    S --- M[Mill]
+    M --- R[Ridge]
+    S -.- R
+```
+
+The dotted connection represents a proposed alternative between Square and Ridge, also costing one unit. Without it, closing Square-to-Mill separates both Mill and Ridge from Dock. With the alternative available, the player can travel Dock, Square, Ridge, Mill for three units.
+
+The original shortest route from Dock to Mill costs two. The alternate increases the minimum cost after closure to three but preserves access. If the design needs the closure to create isolation, the new connection may undermine that purpose. If the closure is only meant to encourage adaptation, the alternate can be useful.
+
+Test each connection in isolation and then test the combinations the world can actually produce. A graph that survives any single closure may fail when two environmental conditions overlap. Include directed links where a drop or gate permits movement only one way.
+
+This example is deliberately topological. It doesn't establish that the alternate path fits the environment, that the player recognizes it, or that the journey supports the intended pacing. Those are separate questions for the greybox.
+
 ## Look for consequences
 
 A bottleneck connects otherwise separate parts of the graph. It can focus an encounter or establish a gate, but if it becomes unavailable the player might lose access to everything beyond it. A loop gives players another way around and may create a useful return route. A dead end can reward curiosity, act as a landmark or create a trap. None is inherently good or bad.

@@ -19,6 +19,23 @@ World design is the work of organizing places, routes, activities, progression a
 
 A fictional continent doesn't need every imaginable settlement, river or road. It needs enough of the relationships that support the actual experience. Fictional worldbuilding establishes what the place is and why it exists. World design asks what its geography and rules let the player experience. Work with narrative and art to keep those answers compatible.
 
+### Define the journey before estimating the map size
+
+Imagine a region designed around surveying a damaged industrial basin. The intended activity is to leave a familiar dock, investigate a changing route, make a useful discovery and return with a better understanding of the world. A large map is not required to establish that activity.
+
+Start with the decisions that occur during one expedition. The player needs to select a destination, recognize a condition that changes access, choose whether to wait or reroute, and decide when to return. Place just enough locations to create those decisions. A second expedition can reuse the geography while changing its conditions or the player's knowledge.
+
+| Intended experience | Minimum prototype requirement |
+|---|---|
+| Recognize a familiar region | A stable origin and recognizable references |
+| Plan a journey | At least two relevant route possibilities |
+| Adapt to a world change | A readable condition affecting access |
+| Value a discovery | Information that changes a later choice |
+
+These are requirements for this particular fictional region, not a checklist for every world. A game about uninterrupted travel may need a different structure.
+
+Only expand the region once the small version demonstrates the intended activity. Extra land area creates more opportunities for scenery and travel, but it also creates work in navigation, content placement, environmental transitions and validation. Establish what the extra space contributes before using area as a measure of scope. The world designer should be able to explain the relationship between the intended journey and the proposed geography.
+
 ## Establish the macro structure
 
 Sketch the world as locations and connections before drawing a detailed map. Decide which places are needed for objectives, which provide choices, where players can recover and which routes introduce new abilities. Distinguish a path being physically present from it being usable at that point in progression.

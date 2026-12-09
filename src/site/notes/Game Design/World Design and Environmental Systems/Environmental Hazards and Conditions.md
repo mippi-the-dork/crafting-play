@@ -19,6 +19,21 @@ A rising river can change the route, threaten resources and create a reason to s
 
 A weather effect can be presentation only, or it can alter visibility, friction, NPC behavior and traversal. Don't let the same term refer to different authoritative conditions without documenting them.
 
+### Check the intersection of environmental conditions
+
+A fictional crossing is eight meters long. The character travels at a constant four meters per second under ordinary conditions, and at two meters per second while carrying a heavy object. The crossing is available for three seconds. Ignore acceleration and assume a crossing must finish before the interval ends.
+
+| Character condition | Crossing time | Fits interval? |
+|---|---:|---|
+| Ordinary | 2 s | Yes |
+| Carrying | 4 s | No |
+
+The hazard is unchanged, but the set of useful player actions has changed. If the player must transport an object across this route, the ordinary traversal test is insufficient. The required journey needs a longer window, an alternative route or a different transport mechanic.
+
+Suppose a second environmental condition reduces movement speed by 25%. Under a multiplicative stacking rule, the carrying speed becomes 1.5 m/s and the ideal crossing takes about 5.33 seconds. Test the combination if both conditions can occur together. The individual restrictions may each be reasonable without their intersection being playable.
+
+Record which conditions modify speed, which affect route eligibility and which influence recovery. A designer should not have to infer those relationships from a collection of particle effects or isolated level volumes. The player needs to recognize the relevant condition before committing, especially if leaving the crossing is difficult.
+
 ## Make conditions legible
 
 Give the player enough information to make decisions. A flooded tunnel might have visible water marks and a gate indicator. If weather changes in the background, players need a way to understand whether the condition will clear and what else they can do.

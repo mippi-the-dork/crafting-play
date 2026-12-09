@@ -23,6 +23,18 @@ Not every discovery needs loot. A shortcut, understanding of a hazard or knowled
 
 If every unusual object contains a chest, the player may learn to treat exploration as a checklist. Vary the kinds of questions and outcomes without breaking the game's visual grammar. Sometimes the reward is understanding the place.
 
+### Give a discovered rule a second use
+
+A player finds an abandoned water gauge beside a closed passage. The gauge establishes that low water makes the passage usable. Later they find a different crossing with the same relationship between water level and access.
+
+The first discovery teaches a rule. The second gives the player a chance to apply it without another explicit explanation. If the second passage uses a different water threshold, communicate the distinction rather than assuming a familiar gauge means the exact same result.
+
+Set up three opportunities: an initial safe observation, a nearby application with a visible consequence, and a later application with a changed route choice. The player might skip the initial observation in an open region, so the later mandatory application must also provide enough information to learn the rule.
+
+Measure discovery and transfer separately. A player can remember seeing a gauge without understanding which condition opens the passage. Ask them to predict the route state before attempting it. Then change the water level and observe whether they revise their choice.
+
+A new icon, collectible or currency reward can acknowledge discovery, but it cannot substitute for a useful change in understanding. If learning the rule never changes a subsequent decision, reconsider whether the discovery has the role you intended. It may still have value as atmosphere or narrative, which is a different objective.
+
 ## Respect the return
 
 Players may leave an investigation halfway through. Preserve discovery state appropriately and help them remember what mattered when they return. Avoid punishing a detour with uncommunicated quest failure unless that pressure is explicitly part of the experience.

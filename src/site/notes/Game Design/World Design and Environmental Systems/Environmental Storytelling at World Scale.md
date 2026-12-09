@@ -19,6 +19,22 @@ At world scale, environmental storytelling can be spread across routes and regio
 
 Keep essential information discoverable from more than one route when order is flexible. Optional details can reward connecting clues. If a quest requires understanding a fact, don't put the only explanation where a normal route can bypass it.
 
+### Separate essential knowledge from optional interpretation
+
+Consider a region where a damaged lift connects a settlement to an elevated station. The player must understand that the lift is unavailable before choosing a route. The reason for the damage is an optional discovery assembled from three pieces of evidence.
+
+| Evidence | Information it contributes |
+|---|---|
+| Lift entrance indicator | Current access condition |
+| Station maintenance record | A previous equipment failure |
+| Settlement repair supplies | Evidence of an attempted response |
+
+The indicator is mandatory route information and needs to work without either optional clue. The maintenance record and supplies can be discovered in either order. They may lead a player to infer that the settlement tried to restore the lift, but the designer need not require that interpretation to progress.
+
+After the lift is repaired, update the entrance cue to reflect present access. The maintenance record remains historical evidence. The supplies may remain, be removed or acquire a new purpose according to the authored world change. Decide which visual facts describe the past and which describe current conditions.
+
+Test a player who discovers the settlement first and another who approaches directly from the station. Ask what they believe is currently possible before asking what they think happened. A failure to infer optional history is not automatically a navigation failure. Conversely, a well-understood story does not compensate for a missing access cue.
+
 ## Let player action change the evidence
 
 Repairing the pump might lower water, restore a service and change NPC dialogue. Those changes can reinforce the player's contribution. Don't promise an entire simulated settlement if the available production budget only supports a few visible changes. Choose evidence that matters.

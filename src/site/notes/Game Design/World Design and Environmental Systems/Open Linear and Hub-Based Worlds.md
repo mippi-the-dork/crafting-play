@@ -18,6 +18,23 @@ An open world isn't a requirement for exploration. A narrow route can still cont
 
 Most games combine structures at different scales. The world may contain open regions linked by a linear progression. A hub can contain free exploration. Physical openness doesn't prove that players have many useful choices. If the only rewarding destination is the highlighted quest, the practical route might still be linear.
 
+### Compare structures through the cost of revisiting places
+
+Use four abstract locations: a hub H and destinations A, B and C. Each spoke in a hub layout costs two travel units in either direction. A player visiting all three destinations and returning to H travels twelve units: six spoke crossings.
+
+Now add connections A to B and B to C, each costing one unit. The player can take H, A, B, C, H for six units. The original hub routes still exist. The new layout changes the value of planning a circuit rather than returning after every visit.
+
+| Layout | Example complete circuit cost |
+|---|---:|
+| Hub and spokes | 12 |
+| Hub with cross-connections | 6 |
+
+This calculation assumes every connection is available and the player has no requirement to recover or deposit supplies between destinations. If each visit fills a limited carrying capacity, returning to the hub may remain valuable despite the shorter circuit.
+
+Use the comparison to decide whether repeated returns support the intended loop. A familiar hub can provide orientation, social continuity and recovery. Removing every return journey might undermine those purposes. Conversely, forcing a return through an unchanged corridor after every small activity can add travel without creating a new decision.
+
+Prototype the same activities using both structures before expanding the map. Compare what players plan, which routes they remember and where they want to stop. The cheapest graph route is a useful reference, not a definition of the most enjoyable journey.
+
 ## Match the structure to the promise
 
 If players are meant to master a route and find shortcuts, a compact interconnected space may be a better fit than a vast open map. If they're supposed to plan journeys and discover alternate regions, give them information that makes the decision meaningful. A map with twenty icons won't automatically communicate which places connect or which require preparation.

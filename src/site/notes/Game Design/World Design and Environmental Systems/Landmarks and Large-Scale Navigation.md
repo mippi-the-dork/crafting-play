@@ -18,6 +18,23 @@ A landmark is a recognizable reference point. It becomes useful when the player 
 
 Don't make every landmark a tall object. A noise, a lighting pattern, a coastline or the layout of a familiar plaza can help players recognize a place. Provide alternatives when one sensory cue may be unavailable.
 
+### Separate recognizing a place from choosing a connection
+
+A fictional plaza has a tower visible to the north and two paths that initially head north. One path leads around a canal toward the tower. The other ends at a closed service gate. The tower is an excellent reference for general direction, but it cannot by itself distinguish the useful path.
+
+Give each path a cue that explains its local relationship to the destination. A bridge sign, visible opening or recognizable continuation can establish the usable route. Avoid adding another equally distant tower just because players choose the wrong path.
+
+Test three questions independently. Can the player identify the tower? Can they establish which direction it lies in? Can they select a connection that actually reaches it? Record where the first incorrect answer occurs.
+
+| Observed behavior | Investigation |
+|---|---|
+| Tower not recognized | Silhouette, scale or prior introduction |
+| Direction misunderstood | View coverage and spatial orientation |
+| Correct direction, wrong path | Local connection information |
+| Correct path, unexpected closure | Access condition and alternate route cues |
+
+Repeat the test on the return journey, when the tower may be behind the player. A useful landmark network does not require every reference to remain visible at all times. It supplies enough overlapping information for players to recover their orientation when a reference disappears. This is especially important in layered spaces where the apparent direction of a destination is not the direction of its entrance.
+
 ## Test the view as it actually occurs
 
 A landmark visible in an overhead editor may be obscured by hills at player height. Check it at the decision points, with the actual camera, weather and supported view settings. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|wayfinding]].

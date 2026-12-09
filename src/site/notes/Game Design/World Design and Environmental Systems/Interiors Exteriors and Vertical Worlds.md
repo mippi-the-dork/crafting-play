@@ -19,6 +19,25 @@ The world graph needs to represent vertical and layered relationships as well as
 
 A physical entrance can be a continuous walk, a loading transition or an abstract selection. Each creates different expectations. If a player exits a building through a door they entered, preserve the expected return location and context.
 
+### Treat an exit as a directed connection
+
+Imagine a building with a street entrance and an upper terrace. The street door connects to the ground floor in both directions. Stairs connect the ground floor and terrace. A drop from the terrace leads to a separate courtyard, but the player cannot climb back up from that courtyard.
+
+```mermaid
+flowchart TD
+    S[Street] <--> G[Ground floor]
+    G <--> T[Terrace]
+    T -->|Drop| C[Courtyard]
+```
+
+This is a connection diagram, not an elevation drawing. The arrows describe allowed travel. The courtyard needs a supported exit if the player is expected to continue exploring after the drop.
+
+A two-dimensional map may place the courtyard close to the terrace, but proximity does not establish a legal return route. Use floor identity and connection direction when generating route guidance or choosing a companion's destination.
+
+Test entering from the street, leaving through the terrace, returning to the street by an alternative route, and saving in the courtyard. If no alternative route exists in the actual level, the drop is either an intentional terminal connection or an accessibility problem that needs resolution.
+
+The threshold also has a presentation contract. A player should be able to distinguish a permanent one-way drop from a ledge they can climb. Check the actual camera, available traversal abilities and readable landing area before approving the connection.
+
 ## Keep the space understandable
 
 Use vertical landmarks, floor identifiers and views between layers where possible. A map can show several levels, but labeling them badly may make navigation worse than no map.

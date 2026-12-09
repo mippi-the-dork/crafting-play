@@ -20,6 +20,30 @@ This is the difference between a scripted result and a shared environmental inte
 
 These are design properties, not a requirement to simulate real physics. A game might use a small set of binary states or a numerical model. Choose enough detail to support meaningful decisions.
 
+### Resolve a shared environmental resource as a single budget
+
+Imagine a fictional utility room with a generator supplying four power units. A pump requests three, a warning lamp requests one and a lift requests two. The lamp is mandatory while the pump and lift are optional. In this model, each active device requires its full allocation to operate.
+
+| Active devices | Demand | Valid? |
+|---|---:|---|
+| Lamp and pump | 4 | Yes |
+| Lamp and lift | 3 | Yes |
+| All three | 6 | No |
+
+Suppose the pump is running when the player requests the lift. A reject policy keeps the pump and lamp running and rejects the lift. A priority policy could instead stop the pump and start the lift, preserving the lamp. Neither policy may silently allocate six units from a four-unit supply.
+
+```mermaid
+flowchart TD
+    A[New power request] --> B{Fits budget?}
+    B -->|Yes| C[Commit allocation]
+    B -->|No| D[Apply conflict policy]
+    D --> E[Reject or replace load]
+```
+
+The policy needs to account for downstream effects. If stopping the pump closes a passage, check who is already using it and what the player can observe before confirming the change.
+
+Test two requests arriving together, cancellation before commitment and a generator losing capacity. Record the actual allocation after each accepted transition. The world may contain several device controllers, but they cannot each independently assume that the same remaining power is available.
+
 ## Control chains of effects
 
 Suppose a broken pipe floods a room, disabling a machine and changing a patrol route. Define the event order. If the machine stops providing power, which other devices change? Can the same event repeatedly trigger itself? What happens if two sources affect one object on the same update?

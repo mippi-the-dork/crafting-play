@@ -19,6 +19,18 @@ A point of interest (POI) is a location that offers a meaningful reason to notic
 
 Some locations serve multiple purposes. Others exist as believable background with little interaction. Don't communicate that every building is explorable if most doors are decorative. Provide a consistent way to distinguish relevant opportunities.
 
+### Test the service circuit as a complete activity
+
+A fictional expedition hub contains a dock, supply vendor, route board and departure gate. The intended preparation sequence is to obtain supplies, inspect the current route conditions and depart. Suppose a direct circuit takes 20, 15 and 25 seconds of travel between those locations, ignoring interaction time. It costs 60 seconds in total.
+
+If the route board is instead accessible only by returning to the dock after shopping, add a 20-second return and a 15-second walk from the dock to the board. The new total is 80 seconds: 20 to the vendor, 20 back, 15 to the board and 25 to the gate. That increase is meaningful only in relation to what the return provides.
+
+Perhaps the dock is a social gathering space where players receive updates from returning expeditions. If there is no new information or activity there, the extra traversal might simply delay departure.
+
+Test the circuit when the vendor is unavailable and when a route closes while the player is preparing. The settlement needs to communicate the changed condition and offer the intended recovery options. Evaluate service availability, walking distances and the order of decisions together.
+
+Do not optimize every hub into the shortest possible service corridor. A settlement may deliberately encourage wandering, conversation or familiarity. Establish which journeys should be efficient and which are meant to be activities in their own right.
+
 ## Plan activity and access together
 
 If a settlement is a recovery hub, ensure players can find its relevant services under normal conditions. A town that closes every service at night might create interesting planning, or it might leave returning players waiting without useful choices. Test what actually happens.

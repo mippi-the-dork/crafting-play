@@ -21,6 +21,30 @@ Give the team a shared reference for connections and conditions.
 
 Use stable identifiers for locations and connections so a moved bridge doesn't require renaming every reference. Keep the current state contract linked to quests, AI navigation and world art. This doesn't mean every discipline must edit the same document.
 
+### Keep a shared world change record
+
+Suppose a designer proposes moving a bridge repair control from the ridge to the mill. The change looks small in a level editor, but it alters the route prerequisite, the discovery sequence and the locations from which the player can restore access.
+
+Use a short record to establish the scope before asking every discipline to update its assets.
+
+```markdown
+World change:
+Player-facing reason:
+Affected locations and connections:
+Current and proposed access conditions:
+Required cues at each approach:
+NPC and traversal capabilities:
+Persistent facts and saved-state implications:
+Objective and service dependencies:
+Acceptance fixtures and responsible owners:
+```
+
+The world graph and the approved gate condition should agree. If an old map annotation still implies that the repair happens on the ridge, the new placement may create a navigation problem even when the interaction works correctly.
+
+Review the dependency with level design, narrative and engineering. Art and audio need the updated cue locations, while QA needs both the previous failure case and the new expected routes. The designer should not need to manually reconcile independently authored copies of the same access rule across several documents.
+
+Track candidate changes separately from approved production metrics. A region already in final art may depend on the old approach, so a change that improves a paper graph can carry significant implementation cost. The record helps the team evaluate that cost against the expected improvement to play.
+
 ## Prove the workflow
 
 Build a representative region with actual traversal, environmental changes, NPC interactions and a save or return cycle. Measure what it takes to produce another region using the intended tools. Don't estimate the whole world from one hand-built showcase.

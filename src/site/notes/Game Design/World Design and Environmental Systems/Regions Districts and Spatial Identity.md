@@ -43,6 +43,22 @@ Test whether players can describe the distinguishing rule of each place after vi
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 
+### Establish a region's identity through its recurring decisions
+
+Consider two districts built using the same industrial art kit. The lower district contains intermittent water crossings, while the upper district contains steep routes and exposed observation points. Both use the same character controller and interaction verbs.
+
+In the lower district, the recurring question is when to cross or whether to take the high path. In the upper district, the question is how to choose a descent and maintain orientation. Different geometry, access conditions and information requirements create different activities without requiring entirely new mechanics.
+
+| Design property | Lower district | Upper district |
+|---|---|---|
+| Route constraint | Changing water access | Directed vertical links |
+| Useful information | Water state and alternate route | Destination and descent identity |
+| Recovery opportunity | Safe waiting platform | Recognizable return junction |
+
+Build a short playable sequence in each district before commissioning unique architecture. Ask participants what they are paying attention to and what makes them reconsider a route. If the answers are identical, decide whether the two areas genuinely need distinct gameplay identities or whether their difference is intended to be primarily cultural or visual.
+
+At the border, introduce the new information before the player depends on it. A route that suddenly demands an unfamiliar vertical navigation rule without a readable example can feel inconsistent with the rest of the world. Coordinate that threshold with environment art, lighting and the level designer rather than relying on a district name to communicate the change.
+
 ## Sketch the threshold before building the region
 
 Ridge Walk is a fictional route between a settlement and a hillside survey station. At the settlement the player navigates by destinations and signposts. On the exposed hillside, the player chooses paths based on elevation and visible landmarks.

@@ -20,6 +20,25 @@ Separate these questions before testing.
 
 ==A graph test doesn't establish that the actual level has a usable path.== Follow it with physical traversal, camera, collision and interaction tests.
 
+### Separate reachability from successful navigation
+
+A fictional route test asks participants to reach a station from the dock. There are twenty recorded attempts. In four attempts the player fails to recognize the correct entrance. In three more, the player recognizes the entrance but misunderstands its current access condition. In two more, the player chooses the correct available route but fails a traversal action. The remaining eleven attempts succeed.
+
+| First observed failure | Attempts |
+|---|---:|
+| Entrance recognition | 4 |
+| Access interpretation | 3 |
+| Traversal execution | 2 |
+| No failure | 11 |
+
+The categories are mutually exclusive by the declared observation procedure. They are illustrative event counts, not twenty independent participants. A player making several attempts may carry the same misunderstanding into each one.
+
+An overall success rate of 55% does not establish which part of the world needs adjustment. A wider ledge might help execution but cannot repair an unreadable entrance. A new directional marker might help recognition without explaining why the gate is closed.
+
+First verify that the requested objective is reachable under the intended initial conditions. Then observe recognition, interpretation and execution separately. Record the actual world state alongside the player's explanation, including whether they intentionally chose an optional detour.
+
+Repeat after changing one relevant cue or rule. Keep movement capabilities and objective instructions constant unless those are the variables being investigated. The purpose is to learn which change addresses the observed failure, not merely to produce a higher completion percentage.
+
 ## Observe the player
 
 Ask players to find destinations, return to a familiar region and investigate optional opportunities. Record the following during each task:

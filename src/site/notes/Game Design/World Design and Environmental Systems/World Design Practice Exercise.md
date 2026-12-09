@@ -35,12 +35,13 @@ All movement edges are bidirectional while available. Costs are abstract travel 
 
 The initial map has these connections:
 
-```text
-D --2-- S --2-- M
-        |
-        4
-        |
-        R --2-- G        B
+```mermaid
+flowchart TD
+    D[Dock] ---|2| S[Square]
+    S ---|2| M[Mill]
+    S ---|4| R[Ridge]
+    R ---|2| G[Gatehouse]
+    B[Beacon: initially inaccessible]
 ```
 
 After repair, M and R connect for cost 1. When the pump is active, M and G connect for cost 2 and G and B connect for cost 2. The table is authoritative.
@@ -115,6 +116,24 @@ The last variant requires extra rules for time, waiting, player position when a 
 Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|topology]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|persistence]] and [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|validation]] to prepare the model for a prototype. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise adds a separate NPC decision model inspired by the same basin without changing the route costs.
 
 Build the locations in a greybox if you want to test travel time, hidden routes, landmarks, camera views, player understanding and whether the journey is interesting. The graph only proves the behavior of its defined rules.
+
+### Exercise: increase the cost of repairing the bridge
+
+Return to the original untimed Tidebreak Basin model. Change only the bridge repair action at R from cost 1 to cost 4. The repaired M-to-R connection still costs 1 per crossing. Pump activation, beacon activation and all other movement costs remain unchanged.
+
+Predict the cheapest complete objective with and without a requirement to repair the bridge. Use the same initial state and completion condition. Do not introduce the repeating flood window from the following section.
+
+> [!EXAMPLE]- Reveal the worked result
+>
+> The cheapest ordinary objective still costs 18. Repair is optional, and increasing its cost does not change the baseline route through the Mill and Gatehouse.
+>
+> A cheapest complete journey that also repairs the bridge now costs 23. One route is D, S, M, activate pump, G, B, light beacon, G, R, repair bridge, M, S, D. The original version of this journey costs 20. The additional repair cost is 3.
+>
+> The set of reachable states is unchanged because the action is still available under the same conditions and no deadline exists in this untimed model. The weighted cost of reaching some states changes.
+
+The new repair cost affects more than the objective comparison. Before pump activation, traveling between M and R through S costs 6. Repairing the bridge and immediately using it costs 5, assuming the player is already at R. After pump activation the M-to-G-to-R route costs 4, so repairing for one crossing costs more than using the existing route. Repeated crossings can still justify the investment.
+
+Try explaining the difference without showing the player exact travel units. Which environmental cues would help them understand the benefit of a permanent shortcut? Which future journeys make the repair relevant? Verify the graph result first, then use a playable prototype to determine whether players value that possibility.
 
 ## 6. Add a repeating flood window
 

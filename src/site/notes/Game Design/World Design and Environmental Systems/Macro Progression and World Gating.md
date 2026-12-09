@@ -21,6 +21,26 @@ This is a progression gate. It ties access to a condition rather than merely pla
 
 A soft gate isn't a reliable hard prerequisite. If a skilled player can survive the high-level area, decide whether that should be supported. Don't write a story event that assumes every player took the easier route if the game lets them skip it.
 
+### Find circular prerequisites before building the world
+
+A fictional maintenance region requires a key to enter a workshop. The workshop contains the only tool capable of opening a storage room. The storage room contains the only key to the workshop. All three facts are initially false: the player has no key, no tool and no access to either destination.
+
+```mermaid
+flowchart TD
+    A[Workshop access] --> B[Acquire tool]
+    B --> C[Storage access]
+    C --> D[Acquire key]
+    D --> A
+```
+
+The dependency cycle has no initial entry point. Listing each individual gate as valid does not establish that the complete objective is achievable.
+
+One solution is to place the key somewhere already reachable. Another is to give the workshop a supported alternate entrance that does not require the key. Those solutions create different activities. The first preserves the access sequence, while the second makes discovering another connection useful.
+
+Test the smallest initial state before adding optional objectives. Enumerate what the player can actually acquire, then reevaluate the gates after each acquisition. If the set of reachable facts stops changing before the required objective is available, investigate the missing prerequisite.
+
+A cycle is not inherently wrong. A repeatable production system may intentionally reuse its outputs, provided it has the starting resources needed to begin. The defect here is the absence of a legal starting transition. Use this distinction when reviewing progression dependencies rather than rejecting every cyclic relationship.
+
 ## Check both access and return
 
 Write the gate condition, its cue, who can change it, whether it can close again and what happens if a player is already inside. If a checkpoint can restore the old world state, verify that the character isn't stranded on the wrong side.

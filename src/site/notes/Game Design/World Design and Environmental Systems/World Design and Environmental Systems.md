@@ -34,6 +34,28 @@ Start with [[Game Design/World Design and Environmental Systems/World Design Fun
 | [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World Design Playtesting and Validation]] | Testing connectivity, progression, pacing and player interpretation. |
 | [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] | Route graphs, gates, shortcuts and persistent world state. |
 
+### Follow a world change through the whole design
+
+Use a small example: a repaired pump makes a previously flooded route available. That change affects more than the appearance of the water.
+
+```mermaid
+flowchart TD
+    A[Commit world change] --> B[Resolve access]
+    B --> C[Update affected systems]
+    C --> D[Communicate condition]
+    D --> E[Test complete journey]
+```
+
+This is a design dependency sketch, not an instruction that engineering must execute every update serially.
+
+Use [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions|environmental interactions]] to establish the trigger and its consequences. [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|persistence]] defines which facts survive leaving the area, while [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal networks]] establishes what the newly available route contributes.
+
+A player standing on either approach needs to understand the change. Use [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation|navigation references]] and [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions|hazard communication]] to identify the information required at each decision point. Check whether agents can use the connection with [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement|AI navigation]].
+
+Finally, use [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation|world validation]] to test the objective and return route, not merely the restored pump. Record the resulting shared contract in [[Game Design/World Design and Environmental Systems/World Design Documentation and Production|world documentation]].
+
+This study approach helps you identify dependencies before proposing a new environmental feature. A small state change can produce meaningful play across existing locations without requiring a large amount of new terrain.
+
 ## Connect the study paths
 
 The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]] study path addresses the agents that inhabit the world. Use [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI and world integration]] to coordinate agent behavior with the environmental state. [[Game Design/Level and Encounter Design/Level and Encounter Design\|Level and Encounter Design]] addresses individual spaces, while [[Game Design/Procedural Content Design/Procedural Content Design\|procedural content]] covers generated content. [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]] establishes the player capabilities these routes depend on.

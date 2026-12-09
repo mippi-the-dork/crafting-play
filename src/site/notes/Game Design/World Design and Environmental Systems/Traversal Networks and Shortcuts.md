@@ -19,6 +19,24 @@ The costs need to matter to the actual mechanics. A dangerous route isn't a trad
 
 Record travel time, direction, restrictions, expected entry and exit, alternate routes and connections to the wider graph. Distinguish player access from NPC navigation. A character that can mantle a fence may still have companions that need a gate.
 
+### Measure a shortcut against the remaining journey
+
+A fictional route costs eight travel units in either direction. A shortcut costs five units to unlock and then replaces that crossing with a two-unit connection. Assume the player is at the entrance when deciding whether to unlock it.
+
+For one remaining crossing, unlocking costs seven units instead of eight, saving one. For three crossings, the shortcut costs eleven units in total instead of twenty-four, saving thirteen. The value depends on how many journeys remain.
+
+Now move the unlocking interaction to a side room that adds three travel units to the initial investment. The total investment becomes eight. One crossing now costs ten with the shortcut, so the original route is cheaper. Two crossings cost twelve with the shortcut instead of sixteen without it.
+
+| Remaining crossings | Original route | Shortcut with side-room cost |
+|---:|---:|---:|
+| 1 | 8 | 10 |
+| 2 | 16 | 12 |
+| 3 | 24 | 14 |
+
+The player does not need to know the exact future crossing count to make a meaningful decision. They do need a reasonable indication that the connection is reusable and where it leads.
+
+A shortcut can also reduce danger or make a previously difficult return more reliable. Keep those advantages separate from the travel-cost calculation. Test the new connection after the relevant abilities or world states change. A shortcut that was valuable early in the game may have a different purpose once faster traversal becomes available.
+
 ## Check newly available abilities
 
 If a late-game dash increases jump reach, revisit barriers and shortcut endpoints. Players may reach an objective from above, bypass a door or leave the intended route. Some outcomes may be excellent discoveries. Others may break required states.
