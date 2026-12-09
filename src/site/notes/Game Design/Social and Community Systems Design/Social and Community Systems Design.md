@@ -34,6 +34,27 @@ Read [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive De
 
 For further study, see Robert E. Kraut and Paul Resnick's *Building Successful Online Communities: Evidence-Based Social Design* and the *Digital Thriving Playbook* from the Thriving in Games Group and Joan Ganz Cooney Center.
 
+### Follow a social interaction from invitation through recovery
+
+Imagine a shared repair activity that a player can inspect, join, contribute to and leave. Before implementing persistent groups or recognition systems, establish the relationship between the participants and the boundaries of their commitment.
+
+```mermaid
+flowchart TD
+    A[Expose social opportunity] --> B[Explain commitment]
+    B --> C[Accept or decline]
+    C --> D[Resolve permitted actions]
+    D --> E[Preserve earned outcomes]
+    E --> F[Support departure or recovery]
+```
+
+Use [[Game Design/Social and Community Systems Design/Social Design Fundamentals|social design fundamentals]] and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|consent]] to define the opportunity and agreement. [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency|shared agency]] examines the useful dependencies between participants.
+
+[[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|shared ownership]] establishes which contributions and commitments persist. [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery|conflict recovery]] and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|safety defaults]] address what happens when people disagree or no longer want contact.
+
+Use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing|social playtesting]] to examine both participants' experiences and [[Game Design/Social and Community Systems Design/Community Health Measurement|community health measurement]] to evaluate evidence over time.
+
+The [[Game Design/Social and Community Systems Design/Social Design Practice Exercise|Harbor Crew exercise]] isolates a small shared contribution model. Use it to distinguish permission, contribution and reward before adding a more complex community structure. A social feature should support a useful relationship rather than merely increase the number of interactions recorded.
+
 ## Start with the relationship, not the feature list
 
 Suppose you're designing a small cooperative exploration game. Players often see each other, but everyone is following the same personal waypoint. Adding a guild system won't necessarily give them a reason to work together. First, create a situation where another person offers a meaningful choice.

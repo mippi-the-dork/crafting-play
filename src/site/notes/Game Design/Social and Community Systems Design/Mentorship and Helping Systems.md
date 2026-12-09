@@ -18,6 +18,24 @@ Helping another player should give them a chance to learn or accomplish somethin
 
 Help should be optional on both sides. Make it easy to end the interaction without penalizing the other person. If rewards encourage mentoring, test whether repeatedly creating low-level accounts or staging fake encounters defeats the purpose. Don't tie essential progression to accepting stranger contact.
 
+### Preserve the learner's opportunity to practice
+
+A fictional training encounter requires recognizing a shield opening and selecting a response. A mentor can reveal the opening, explain the rule or complete the attack themselves. All three forms of assistance might help the pair finish the encounter, but they leave different decisions to the learner.
+
+| Help type | Learner's remaining task |
+|---|---|
+| Reveal opening | Interpret cue and choose response |
+| Explain rule | Apply the rule in the current situation |
+| Complete attack | Observe result, no execution required |
+
+The appropriate help depends on what the learner requests. Someone seeking assistance to finish a difficult mission may reasonably prefer direct help. Someone practicing a mechanic needs an opportunity to perform it.
+
+Provide a way to indicate the desired type of assistance before the mentor commits an action that removes the practice opportunity. A mentor should also be able to decline if the requested assistance is not something they want to provide.
+
+Compare the first encounter with a later fixture using the same rule in a different arrangement. Record whether the learner recognizes the relevant cue and chooses a response independently, with the necessary access supports still available.
+
+A completion reward for helping should not become evidence that learning occurred. The completion record and the learning observation serve different purposes. Avoid creating incentives to rush learners through the activity merely to satisfy a mentor's reward condition.
+
 ## Observe learning
 
 Ask the learner to attempt a similar task without assistance afterward. Did they learn the rule, or did someone simply do the work? Avoid judging the mentor only by completion speed.

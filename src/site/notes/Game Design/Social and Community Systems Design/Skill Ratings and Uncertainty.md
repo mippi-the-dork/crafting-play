@@ -108,6 +108,27 @@ The standard deviation describes spread, not a prediction interval or a guarante
 
 This is an illustration of uncertainty about a binary outcome probability, not a model of general player skill or the TrueSkill algorithm.
 
+### Compare probability calibration with match selection
+
+A fictional rating model makes predictions for eight matches. In four matches it assigns the same reference side a win probability of 0.75. That side wins three. In the other four matches it assigns a probability of 0.25. That side wins one. Assume there are no draws in this fixture.
+
+| Predicted probability | Matches | Reference side wins | Observed frequency |
+|---:|---:|---:|---:|
+| 0.75 | 4 | 3 | 0.75 |
+| 0.25 | 4 | 1 | 0.25 |
+
+The predicted and observed frequencies agree in these two small groups. That does not establish that the model is well calibrated across the entire population, nor does it establish that these matches were enjoyable. The sample is deliberately small.
+
+For a binary outcome y and predicted probability p, the Brier score for one prediction is the squared difference between p and y. A perfect prediction has zero error.
+
+$
+B=\frac{1}{N}\sum_{i=1}^{N}(p_i-y_i)^2
+$
+
+In this fixture, six outcomes agree with the more probable result and two do not. The average score is 0.1875. Predicting 0.5 for every match would produce 0.25. Lower values are better under this scoring rule.
+
+Compare the model on held-out matches and inspect calibration within relevant cohorts. Do not select a production rating model from eight synthetic results. A model can predict unequal contests accurately while a matchmaking policy still needs to decide whether those contests should occur. Prediction quality and experience suitability are separate design questions.
+
 ## Evaluate the experience as well as the estimate
 
 Check the predicted win rates against held-out matches, separated by relevant modes and groups. Look for changes in performance after a break, new players with highly uncertain estimates, and cases where equal skill estimates do not lead to suitable matches.

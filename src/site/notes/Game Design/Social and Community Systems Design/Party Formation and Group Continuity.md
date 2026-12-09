@@ -72,6 +72,27 @@ In the first trace, everyone confirms proposal 1. D leaves while the matching se
 
 A delayed match offer for proposal 1 arrives after cancellation. It must not start an activity. Match offers and ready confirmations need to carry the identities of the intended group and proposal. Engineering defines the authoritative checks and race handling.
 
+### Preserve the group while changing the activity
+
+A fictional party of four finishes a cooperative expedition. Two members want to repeat it, one wants to inspect their rewards and one wants to leave. The party has a persistent membership record, but the completed expedition and the next search are separate activities.
+
+```mermaid
+flowchart TD
+    A[Expedition complete] --> B[Return to party]
+    B --> C[Propose next activity]
+    C --> D{Required agreement received?}
+    D -->|Yes| E[Begin new search]
+    D -->|No| F[Remain in party]
+```
+
+Leaving the completed expedition does not have to dissolve the party. Remaining in the party does not have to accept the next mission. Those are distinct commitments.
+
+Specify whether the next proposal waits for every member, supports a smaller participating subset or requires a different group structure. If a participant is inspecting rewards, do not interpret their silence as agreement unless the session contract explicitly establishes that behavior.
+
+Test an automatic return from the results screen, a member declining the next proposal and a delayed search result belonging to the previous activity. The next session must not accidentally inherit outdated confirmations.
+
+The design should make it convenient for friends to continue playing without trapping someone in a sequence of automatic commitments. A party is a relationship container, not blanket authorization for every activity its organizer selects.
+
 ## Prepare a party transition fixture
 
 ```text

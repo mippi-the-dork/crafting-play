@@ -70,6 +70,26 @@ The receipt lets A know the concern was accepted, not that B was found responsib
 
 A review may establish a policy violation, determine that the evidence does not support one, or require more information. The designers do not define sanctions alone. Safety, privacy and moderation specialists own decisions about evidence requirements, authorized access, retention and review policy. Do not specify a universal retention duration or appeal entitlement without their guidance.
 
+### Separate receipt of a report from a finding
+
+A player submits a report about unwanted contact after an expedition. The interface confirms that the report was received. That acknowledgment does not establish that a violation occurred or that a particular enforcement action will follow.
+
+| Stage | What the interface can establish |
+|---|---|
+| Draft | Report has not been submitted |
+| Pending submission | Receipt not yet confirmed |
+| Received | Report recorded for the declared process |
+| Reviewed | Review completed, subject to disclosure policy |
+| Appeal submitted | A separate review request has been received |
+
+The labels and allowed disclosures depend on the actual moderation service. A game should not promise a particular investigation result from the submission screen or reveal private evidence about another participant.
+
+Give the reporting player access to supported protective controls independently of the review timeline. Blocking contact or leaving an unwanted session should not require a finding first. Likewise, a person appealing an enforcement decision should receive a clear description of the available process without being encouraged to contact the reporter.
+
+Test a failed submission, a repeated submission after a delayed acknowledgment and a return to the reporting history. Distinguish the authoritative receipt from the local animation that acknowledges input.
+
+Design owns the player-facing clarity and supported protective actions. Moderation, trust and safety, legal and service owners determine review, retention, disclosure and appeal policies. Verify those policies with the responsible team rather than inventing a universal response schedule.
+
 ## Review the experience from both sides
 
 - [ ] The reporter can obtain protection without waiting for review.

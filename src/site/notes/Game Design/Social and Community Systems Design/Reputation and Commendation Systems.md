@@ -28,6 +28,24 @@ See [[Game Design/Social and Community Systems Design/Community Health Measureme
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 
+### Distinguish recognition frequency from opportunity
+
+A fictional group activity lets each participant optionally thank one teammate after completion. Player A receives twelve thanks across forty eligible sender opportunities. Player B receives six across ten. Player C has no eligible opportunities yet.
+
+| Player | Thanks | Eligible opportunities | Observed rate |
+|---|---:|---:|---:|
+| A | 12 | 40 | 30% |
+| B | 6 | 10 | 60% |
+| C | 0 | 0 | Not defined |
+
+C's rate is not zero percent because no opportunity has been observed. B's higher observed rate does not establish that B is a better teammate. The sample is smaller, and group familiarity, role visibility and willingness to use the feature may differ.
+
+A player who performs useful background work may receive fewer visible thanks than someone whose contribution is immediately obvious. Improving the visibility of meaningful work may be more appropriate than adjusting the commendation score.
+
+Keep optional appreciation useful without turning it into an automatic qualification for access to ordinary play. If a system uses recognition for an additional purpose, establish the evidence that supports that use, the uncertainty and the recovery options.
+
+Test the feature with strangers and established groups. Examine how many eligible opportunities actually produce a commendation and whether participants understand what the categories mean. Avoid using the absence of recognition as a finding of misconduct.
+
 ## Keep appreciation separate from access
 
 Suppose a post-match screen offers three optional thanks categories: good coordination, useful guidance and enjoyable play. Each eligible recipient can receive at most one thanks per sender per match. The system doesn't expose who declined to vote.

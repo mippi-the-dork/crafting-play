@@ -49,6 +49,24 @@ When a replay or marker becomes obsolete, hiding it may be less confusing than s
 
 Test a contribution, logout, completion by someone else and a later claim. Try duplicate submissions and a privacy change before the interaction is shown. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] to specify what persists.
 
+### Separate the time of contribution from the time of recognition
+
+A fictional harbor project requires twelve units of timber. A contributes four before leaving, B contributes five later, and C supplies the final three. The project completes while A is offline. Each accepted unit remains recorded, and the project grants one personal completion token to every contributor.
+
+| Event | Timber total | Contributors | Completion tokens |
+|---|---:|---|---:|
+| A contributes four | 4 | A | 0 |
+| B contributes five | 9 | A, B | 0 |
+| C contributes three | 12 | A, B, C | 3 |
+
+This is a declared reward policy for the fixture. It does not require all asynchronous activities to reward contributors equally. The important point is that a contribution's value does not depend on the contributor watching the final animation.
+
+When A returns, show the completed project, the contribution that was recorded and the token already granted or available to claim under the approved policy. Do not treat displaying the completion message as another completion transaction.
+
+Consider an alternate rule where contributions are consumed immediately but completion requires a later claim. That raises questions about expiry, missed claims and entitlement persistence. Decide whether the additional obligation serves any useful purpose before making the player return at a particular time.
+
+Test the project with participants returning in different orders, including a participant who never sees the original completion event. The shared result and individual credit should remain understandable without requiring synchronized attendance.
+
 ## Design a gift that can outlive a session
 
 In this fictional game, A can offer B one spare plank. The service reserves the plank while the offer is pending. B has 24 hours to accept, provided both accounts remain eligible and contact is permitted. No item is owned by B until acceptance commits. A can cancel before acceptance, and expiration returns the reservation to A.

@@ -43,6 +43,26 @@ Don't force players to disclose their experience level publicly to access basic 
 
 Test the lobby twice with new players. First, let them rely on labels alone. Then include concrete expectations and a practice activity. Compare whether they pick a suitable group and can explain how to leave. See [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]] and [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]].
 
+### Let a newcomer inspect the commitment before joining
+
+Imagine a player entering a harbor where three groups are recruiting for repair activities. All three offer useful participation, but their expected duration and coordination differ. A newcomer wants to help for a short period without using voice chat.
+
+| Preview property | Why it matters |
+|---|---|
+| Expected activity | Understand what the group is doing |
+| Approximate duration | Decide whether enough time is available |
+| Communication requirements | Identify a compatible way to participate |
+| Contribution and reward rules | Understand what the player is agreeing to |
+| Departure policy | Know how to leave without an unexpected loss |
+
+A preview does not need to expose private member information. It should communicate the relevant activity contract, supported by actual group settings or declared expectations.
+
+Test a player who declines every listed group. They should retain ordinary access to supported solo activities and be able to inspect another group later. A successful onboarding flow does not require the player to join immediately.
+
+Observe the first group activity after acceptance. Does the experience match its preview? If a room labeled learning expects expert execution, the problem may be a mismatch between the advertised commitment and actual behavior. Changing the label alone may not solve it.
+
+Use a separate follow-up task to discover whether the newcomer can find another suitable activity independently. Distinguish understanding the available options from feeling personally welcome in the group. Both matter, but they require different evidence.
+
 ## Follow a voluntary first group activity
 
 Imagine a small harbor repair game. Players can enter a practice dock alone or join a group repairing a bridge. The repair lobby previews the expected activity, communication options, reward ownership and exit policy. No voice or public experience declaration is required.

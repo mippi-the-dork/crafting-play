@@ -50,6 +50,23 @@ Interdependence can be optional, too. A solo repair might take a different route
 
 Watch each participant separately. If only one can explain what happened, the other may have been following orders rather than making useful decisions.
 
+### Identify the smallest useful dependency
+
+Imagine two players crossing a flooded workshop. One can temporarily redirect power to a lift. The other can move a cargo crate through the crossing. In the first design, the power operator must remain at the control for the entire thirty-second crossing. Their only available action is maintaining the switch.
+
+In a second design, operating the switch creates a ten-second crossing window. The operator can then inspect another route or prepare the next power transfer. The cargo carrier still depends on the operator's timing, but the operator has an additional useful decision.
+
+| Design | Dependency | Operator's remaining opportunity |
+|---|---|---|
+| Continuous hold | Carrier requires sustained operation | None during hold |
+| Timed window | Carrier requires a coordinated opening | Prepare another supported activity |
+
+This comparison does not prove the timed version is better. Sustained operation could itself involve managing pressure or responding to changing conditions. A timed window might introduce unwanted execution demands if the cargo carrier cannot anticipate its duration.
+
+Identify which part of the dependency creates the intended relationship. Preserve that part while examining waiting, recovery and redundant obligations. Test both roles, including a partner who needs additional time or chooses to stop helping.
+
+Interdependence is useful when the other person's activity matters to a decision. It becomes less useful when one person merely waits for permission to resume playing. Give the dependency a purpose that both participants can understand.
+
 ## Recognize distinct contributions to a shared result
 
 Two players may both help the ferry depart while pursuing different useful tasks. If the shared result is recorded but neither person's contribution is visible, they may not understand how they helped. A team result doesn't require individual ranking. Show the actions and effects that matter to the role. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] to investigate whether players understand their own and others' influence. The Harbor Relay example is single-player, so a shared version would need explicit rules for simultaneous spending and ownership.

@@ -51,6 +51,26 @@ Do not make a generic interact button accept a surprising shared action by defau
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] to specify the interaction and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] to check what happens when permission changes between clients.
 
+### Define exactly what acceptance authorizes
+
+A fictional cooperative traversal interaction offers a boost onto a particular platform. The recipient accepts an offer from A for that destination. Before the action begins, A changes the proposed destination to another platform.
+
+The original acceptance applied to the original destination. It is not authorization for the changed action. Require a new offer or another explicit agreement if the changed destination alters the meaning of the interaction.
+
+| Event | Authorization |
+|---|---|
+| Inspect original offer | None |
+| Accept original offer | Original action only |
+| Change destination before commitment | Original permission no longer applies to changed action |
+| Decline revised offer | No revised action permitted |
+| Block or withdraw before commitment | Cancel according to declared policy |
+
+After an action has committed, recovery may be different from withdrawal before commitment. If the recipient is already standing on the original platform, revocation cannot necessarily undo their movement. Design a safe way to regain independent control and leave the activity.
+
+Test the recipient's view at each boundary. They should know who offered the interaction, what it will do and how to decline without losing access to unrelated play. A sender's expectation that help would be welcome is not the same as the recipient's acceptance.
+
+Engineering owns enforcement of the permission and transaction boundaries. Design establishes the scope of agreement, the visible commitment and the recovery experience. Keep those meanings consistent across every supported way to request the interaction.
+
 ## Trace competing offers
 
 Continue the shared traversal boost example. A and C both offer to boost B. An offer is identified by the sender, recipient and unique offer ID. It expires ten seconds after creation. Accepting an offer reserves that action for B and cancels any competing boost offers. The reserved action can be revoked before commitment.

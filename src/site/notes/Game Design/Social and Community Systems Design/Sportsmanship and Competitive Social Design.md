@@ -43,6 +43,25 @@ You can't repair every incentive by adding another score. Sometimes a clearer sh
 
 Playtest the same scenario with different feedback presentations while keeping the actual rules fixed. Observe which roles people choose next and ask what they thought their teammates contributed. See [[Game Design/Multiplayer Design/Competitive Game Mechanics\|Competitive Game Mechanics]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
 
+### Make the post-match interaction optional and understandable
+
+Imagine a team contest that ends with a shared objective score. The results screen offers a short summary of each player's useful contributions and an optional opportunity to thank a teammate. Participants can leave immediately or inspect additional details.
+
+| Results element | Purpose |
+|---|---|
+| Official score | Establish contest outcome |
+| Contribution summary | Explain relevant actions |
+| Optional thanks | Express appreciation |
+| Leave control | End participation without another obligation |
+
+A player who does not send thanks should not be treated as having judged their teammates negatively. An appreciation feature is not a required vote on whether everyone behaved appropriately.
+
+Consider a defender whose work prevented interruptions but produced few visible eliminations. Their contribution summary can describe the supported defensive actions without pretending to calculate the player's entire value to the team. Avoid public labels that encourage teammates to assign blame based on an incomplete metric.
+
+Test a close loss, a decisive win and a match where a participant leaves before inspecting the results. Observe whether the summary helps people understand the contest rather than shifting attention toward criticizing particular teammates.
+
+Protective communication controls and reporting should remain available where supported. The design can encourage respectful interaction without requiring a handshake, praise or further contact from someone who wants to disengage. Competitive closure should establish the result and offer a useful next step, not create a new social obligation.
+
 ## Compare contributions during the same escort encounter
 
 Build a 60-second section of an escort map. The payload advances at one meter per second while an uncontested teammate occupies its radius. The opposing team has a short approach route and a longer flank. Four players on the escorting team can take different jobs. Keep scoring, map layout and combat rules unchanged when you compare feedback presentations.

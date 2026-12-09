@@ -29,6 +29,26 @@ Read [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playt
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 
+### Verify the recovery task, not just the protective button
+
+A fictional player receives an unwanted invitation while preparing equipment. They decline the invitation, block further contact from that sender and return to their preparation task.
+
+A narrow functional test checks whether the decline and block controls report success. A broader interaction test also checks whether the original equipment selection remains intact, the player can resume navigation and no new direct invitation from the blocked pair can interrupt the task.
+
+| Test stage | Evidence |
+|---|---|
+| Preparation interrupted | Original task state recorded |
+| Invitation declined | No shared action authorized |
+| Block applied | Current contact policy updated |
+| Preparation resumed | Useful selection and navigation restored |
+| Subsequent permitted gameplay | Unrelated activity remains available |
+
+Run the fixture with supported input methods and presentation settings. Include a delayed invitation that was already in transit before the block. It should not become an authorized interaction solely because an older request existed.
+
+Use controlled test accounts and agreed safety procedures. Do not expose participants to actual abusive strangers simply to reproduce a known failure. A simulated unwanted contact can establish the interaction contract while a separate voluntary study examines whether the controls are discoverable.
+
+Record the affected person's ability to resume the intended activity, not only the sender's rejection message. A protective feature can function technically while leaving the recipient with unnecessary recovery work. That distinction is important when deciding what to improve.
+
 ## Build a test around a specific promise
 
 Take the promise that declining a help offer doesn't interrupt normal gameplay. A friendly internal test may confirm the decline button closes a popup. But a sender could issue another offer while the recipient is engaged in a movement action, or a pending offer could reappear after reconnect.

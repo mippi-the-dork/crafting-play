@@ -56,6 +56,23 @@ Read [[Game Design/Multiplayer Design/Matchmaking and Skill Differences\|Matchma
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 
+### Distinguish eligibility from the choice among eligible matches
+
+A fictional queue has two eligible opponents for a waiting player. Candidate A differs by twenty rating points and has an estimated connection delay of eighty milliseconds. Candidate B differs by fifty points and has a delay of forty milliseconds. The hard limits are a rating difference of seventy-five and a connection estimate of one hundred milliseconds.
+
+Both candidates pass the same eligibility contract. If the search ranks primarily by skill difference, A is preferred. If it ranks primarily by connection estimate, B is preferred.
+
+| Candidate | Skill difference | Estimated connection delay | Eligible |
+|---|---:|---:|---|
+| A | 20 | 80 ms | Yes |
+| B | 50 | 40 ms | Yes |
+
+Neither ranking establishes the actual quality of the eventual match. A production service might also account for party composition, uncertainty and waiting time. The example isolates a policy decision after filtering.
+
+Specify how ties are resolved and when a waiting player becomes eligible for a wider search. Do not describe a preference as a hard constraint if it can be relaxed. Conversely, an excellent preference score should not compensate for violating a mandatory participation or connection rule.
+
+Inspect the candidate set and the selected match separately during testing. A search can produce many eligible candidates while consistently favoring one type of experience. Evaluate the resulting distribution rather than assuming a valid match is automatically a suitable one.
+
 ## Evaluate more than one candidate
 
 Suppose a solo player with rating 1000 has already waited 30 seconds under the example search schedule. The permitted difference is 75 and the hard connection limit is 100 ms. Three available candidates satisfy the same mode and version rules.

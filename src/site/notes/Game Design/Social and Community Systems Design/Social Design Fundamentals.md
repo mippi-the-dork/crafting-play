@@ -27,6 +27,25 @@ Use [[Game Design/Social and Community Systems Design/Social Affordances and Con
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 
+### Treat participation as a choice, not just proximity
+
+Imagine a public workshop where players can repair a shared bridge, inspect equipment or pass through to another area. These three activities coexist in the same space. A player standing near the bridge may be interested in helping, waiting for a friend or simply moving through the workshop.
+
+| Observable event | What it establishes |
+|---|---|
+| Enter workshop | Presence in the space |
+| Inspect bridge objective | Interest in available information |
+| Accept a repair invitation | Agreement to the declared activity |
+| Submit repair contribution | Participation recorded by the rules |
+
+Presence alone does not establish consent to a shared interaction. Inspection does not have to create membership or an obligation to contribute.
+
+Design a way to move from observation into participation deliberately. The player can understand the activity, discover what is expected and choose whether to take part. Also provide an understandable way to stop participating without erasing unrelated progress.
+
+Prototype this sequence before adding persistent community features. Observe people who want to help, people who prefer solitary play and people who are unsure what the activity requires. Can all three use the workshop without being forced into the same relationship?
+
+A social system is useful when it supports the intended relationships. Counting how many people enter a space is not enough to establish that those relationships occurred or that participants welcomed them.
+
 ## Map the needs of everyone involved
 
 Imagine a player who wants help opening a chest, a nearby player who wants to help and a third player who is simply passing through. All three encounter the same object, but have different goals.

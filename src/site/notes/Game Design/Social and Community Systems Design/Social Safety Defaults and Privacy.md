@@ -58,6 +58,25 @@ Suppose a fictional game defines mute as a local communication restriction and b
 
 The game must also account for the platform's own controls and restrictions. Qualified privacy, accessibility, safeguarding and platform specialists need to review the actual policy before release. Do not assume a feature that works on one platform has the same behavior elsewhere.
 
+### Evaluate information visibility independently of interaction permission
+
+Imagine a cooperative game where a player can join a public activity without sharing their private party status. Other players may see their character in the public area, but cannot inspect their private group membership or issue direct invitations unless the current contact policy permits it.
+
+| Requested information or action | Example policy |
+|---|---|
+| Observe character in shared public area | Permitted |
+| Inspect private party membership | Not permitted |
+| Send direct invitation | Requires applicable contact permission |
+| Join an independently available public activity | Evaluated by activity rules |
+
+These are separate permissions. Hiding a player from a private contact list does not necessarily require removing their character from an otherwise permitted public match. Conversely, seeing a character does not establish permission to inspect private information.
+
+Test profile views, search results, recent-player lists and party invitations against the same approved policy. Avoid disclosing restricted information indirectly through a detailed rejection message. A generic unavailable result may be more appropriate when explaining the exact reason would reveal another person's private settings.
+
+Give the player an understandable explanation of what the privacy setting controls before they change it. Verify the resulting behavior after reconnecting and across supported entry points.
+
+The appropriate default depends on the game, intended audience and applicable requirements. Product, privacy, legal and trust-and-safety specialists must review the real policy. The example is a design fixture for separating visibility, contact and participation rather than a claim about legal compliance.
+
 ## Check contact policy changes at commitment
 
 A sends B a boost offer. B blocks A before accepting. A's outdated screen still shows the offer as pending. The server or other authoritative owner must reject a delayed acceptance or start request. B should not be moved.

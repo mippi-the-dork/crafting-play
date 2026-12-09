@@ -53,6 +53,30 @@ The finite reward model does not prove the consent interaction or server concurr
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 
+### Exercise: wait for all three contributions
+
+Return to Harbor Crew with all three players eligible and present. Change only the completion threshold from two distinct contributors to three. Each accepted contributor still receives one personal token when the activity closes. Help remains optional and cannot submit a contribution for someone else.
+
+Use one contribution opportunity for each player in a fixed order. Each player independently has the abstract choice to attempt a contribution or skip it. Enumerate the eight request patterns. These are possible histories, not predictions of what players will choose.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> With the original two-contributor threshold, four of the eight patterns complete the activity: any of the three patterns containing exactly two attempts, and the pattern containing three attempts.
+>
+> With the three-contributor threshold, only the pattern containing three attempts completes. Two accepted contributions leave the activity open, with no completion tokens granted yet.
+>
+> If everyone attempts in any of the six possible account orders, all three receive tokens in the new variant. Under the original rules, only the first two receive tokens.
+
+| Property | Original | Variant |
+|---|---:|---:|
+| Completion threshold | 2 | 3 |
+| Completing attempt-or-skip patterns | 4 of 8 | 1 of 8 |
+| Tokens granted on completion | 2 | 3 |
+
+Now extend the existing departure fixture. A contributes and leaves, B contributes, and C remains available but has not contributed. A's accepted contribution persists. The new threshold can still be reached if C chooses to contribute. If C leaves first, the remaining eligible opportunities may be insufficient under the current rules.
+
+Do not solve that problem by forcing help or participation. Decide whether the activity can remain open, support a replacement participant under a new contract or end through an explicit recovery policy. Compare the experience with the original threshold, especially the relationship between recognizing everyone's contribution and depending on everyone's participation.
+
 ## Change the helping incentive deliberately
 
 In Harbor Crew, a participant who helps another player doesn't automatically gain a contribution token. That can feel unfair even if the ledger is correct. Compare the existing contribution rule with a fictional alternative where the helper receives recognition separate from the completion reward. Define what counts as accepted help, whether the recipient can revoke permission, and how repeat offers are prevented from farming recognition.

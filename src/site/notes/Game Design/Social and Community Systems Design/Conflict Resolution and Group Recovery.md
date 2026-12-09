@@ -66,6 +66,25 @@ Each rule changes the experience. Majority of votes cast can keep play moving, w
 
 For this prototype, choose the three-of-four rule. The timer ends without a decision, the kit remains and the group can reconsider at the next checkpoint. If one player leaves, cancel the pending vote and explicitly recompute eligibility before another vote. Do not silently convert it into the majority-of-votes rule.
 
+### Resolve a group decision without overriding individual boundaries
+
+A fictional four-person expedition permits an optional detour if at least three current members explicitly approve. Abstentions do not count as approval. The default is to continue along the original route.
+
+| Responses from four members | Decision |
+|---|---|
+| Three approve, one declines | Detour approved |
+| Two approve, one declines, one abstains | Original route |
+| Two approve, two abstain | Original route |
+| Four approve | Detour approved |
+
+The decision rule applies to the team's route. It does not establish permission to move another participant's character, transfer their personal property or override their communication settings.
+
+If someone leaves while voting, the original proposal is no longer a decision among the same four participants. One reasonable policy is to cancel and create a new proposal using the current membership. State the new threshold explicitly rather than allowing old responses to silently satisfy a different agreement.
+
+Test an expired proposal, a tied decision and a member leaving before resolution. Distinguish the outcome of the shared vote from each participant's ability to decline unrelated personal interactions or leave the group.
+
+A group decision can be legitimate even when not everyone prefers it. The social design problem is establishing the scope of that decision and preserving an appropriate recovery path for people who no longer wish to participate.
+
 ## Test decision and safety separately
 
 - [ ] A tied vote preserves the agreed fallback.

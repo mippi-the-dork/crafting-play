@@ -45,6 +45,24 @@ Two fictional cohorts report 12 and 24 harmful interactions across 600 and 1,200
 
 If one cohort mostly plays long matches and another short matches, a per-match denominator may mask differences in exposure duration. Compare player-hours if appropriate, with explicit definitions. A normalized report rate is not the probability of harm because some incidents are never reported and one incident can create multiple reports. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]].
 
+### Distinguish affected people from reported incidents
+
+A fictional service records one hundred eligible participants during a test period. Ten submit at least one report. Four of those ten submit three reports each, and the other six submit one each. The total is eighteen reports.
+
+| Measure | Count |
+|---|---:|
+| Eligible participants | 100 |
+| Distinct reporting participants | 10 |
+| Reports submitted | 18 |
+
+Ten percent of participants reported at least once. The service received eighteen reports per hundred eligible participants. These are different measures. Neither proves that eighteen distinct harmful incidents occurred or that ten percent of participants experienced harm.
+
+Several reports might concern the same incident. Some participants may report several unrelated encounters, and other affected people may not report at all. A reporting interface change can also alter the count without an equivalent change in underlying behavior.
+
+Pair these measures with the relevant exposure, report handling, voluntary survey evidence and departure data. Define whether the unit is an account, session, participant exposure or incident before comparing periods. Use consistent observation windows and explain changes in reporting access.
+
+Collect only information needed for the research purpose and agreed review process. Do not identify people publicly through small cohort breakdowns. The objective is to understand barriers to safe participation, not to convert every social interaction into a public performance metric.
+
 ## Don't lose the players who leave early
 
 Suppose a team measures reports per completed player-match exposure. Players leaving before the match ends are excluded from that denominator. If unwanted contact is causing early departures, those encounters are exactly the ones you need to investigate.

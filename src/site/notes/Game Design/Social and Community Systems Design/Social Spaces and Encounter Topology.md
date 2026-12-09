@@ -53,6 +53,26 @@ Compare a forced central route with an optional side route. Use identical object
 
 Use [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] for route readability and [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] for joining behavior.
 
+### Measure the cost of declining a social activity
+
+Imagine a hub with an entrance, a mission board and an optional group workshop. In the first layout, reaching the board requires passing through the workshop. In the second, a separate corridor reaches the board directly.
+
+```mermaid
+flowchart TD
+    A[Hub entrance] --> B[Shared junction]
+    B --> C[Mission board]
+    B --> D[Optional workshop]
+    D --> C
+```
+
+Assign abstract walking costs of two units from the entrance to the junction, three from the junction to the board, two from the junction to the workshop and four from the workshop to the board. The direct route costs five units. The workshop route costs eight.
+
+If the direct connection is removed, every trip to the board costs at least eight units and passes through the workshop. Restoring it gives people a way to decline the social opportunity without preventing others from using it.
+
+The difference of three units is not inherently excessive. The design question is whether the extra travel and contact are part of the intended experience or an unnecessary condition of accessing an ordinary service.
+
+Test the hub with people seeking interaction and people trying to reach a specific service quickly. Observe whether players recognize the optional activity, whether they can approach it deliberately and whether leaving it is straightforward. A crowded workshop may indicate unavoidable traffic rather than successful social participation.
+
 ## Compare the same services in two layouts
 
 Set up two greyboxes using the same mission board and workbench. In the first, the group activity occupies the only path between arrival and the services. In the second, a player can reach the board without entering the activity. Both layouts let someone approach the activity from the arrival area.

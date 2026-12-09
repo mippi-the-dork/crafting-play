@@ -52,6 +52,25 @@ This example treats confirmation as approval, not reservation. A different imple
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|Versioned Data and Import Workflows]] for revision conflicts and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] for the ownership transitions. Check the final inventory after each failed or repeated request, not only whether the trade UI closed.
 
+### Separate a reserved item from a transferred item
+
+Imagine A offers B two spare gears. A has five gears before creating the offer. The service reserves two while the offer remains pending. The reservation prevents A from spending those two elsewhere but does not yet transfer ownership to B.
+
+| Event | A owns | A reserved | A available | B receives |
+|---|---:|---:|---:|---:|
+| Before offer | 5 | 0 | 5 | 0 |
+| Offer pending | 5 | 2 | 3 | 0 |
+| Offer cancelled | 5 | 0 | 5 | 0 |
+| Alternative: offer accepted and committed | 3 | 0 | 3 | 2 |
+
+The last row is an alternative to cancellation, starting from the pending state. Total gear ownership stays at five across both participants throughout this fixture. No new gears are created by the offer.
+
+Decide whether the recipient can decline without the sender's approval and what happens when either participant's eligibility changes before commitment. An expired reservation should release only the items associated with that offer.
+
+Show the difference between owned, reserved and available quantities. If the player sees five gears and cannot spend four, they need an understandable explanation. Likewise, the recipient should not see two gears as spendable before the transfer commits.
+
+Test acceptance, cancellation, expiry and a repeated acknowledgment. The design contract specifies ownership and available quantities. Engineering determines how the service protects the atomic transfer and reservation lifetime. QA should inspect the resulting inventory records rather than trusting the presentation alone.
+
 ## Test the transaction, not just the offer screen
 
 Use two saved accounts in a test environment. A owns one lens and no gears. B owns three gears and no lenses. For revision 2, A offers the lens for one gear. A successful commit leaves A with zero lenses and one gear, and B with one lens and two gears. Total ownership stays at one lens and three gears. There is no change to either inventory while the offer is being reviewed.

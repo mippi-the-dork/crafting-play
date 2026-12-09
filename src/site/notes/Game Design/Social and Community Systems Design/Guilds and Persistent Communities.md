@@ -20,6 +20,25 @@ These are example roles, not a requirement. Give each the minimum power it needs
 
 The group needs rules for shared property, succession when leaders leave, inactive membership, voluntary exit and removal. A person leaving a guild should know which belongings are personal and which belong to the group. Make material changes visible to affected members.
 
+### Separate membership changes from existing commitments
+
+A fictional guild uses a communal workshop. A member reserves two shared components for an approved repair. Before the repair commits, their membership ends. The workshop has not consumed the components yet.
+
+Specify what happens to the reservation, the member's personal inventory and any work already completed. In this fixture, membership is required to maintain a reservation. Departure releases the two components to the communal pool. Previously committed repairs remain intact and personal property stays with its owner.
+
+| Property | On departure |
+|---|---|
+| Future workshop permissions | Revoked |
+| Pending shared reservation | Released |
+| Completed repair | Preserved |
+| Personal items | Retained by owner |
+
+A different guild contract might allow a departing player to finish a committed job. That requires an explicit exception and a clear boundary. It should not amount to indefinitely retaining authority over shared resources.
+
+Test voluntary departure, removal by an authorized organizer and an interrupted membership update. Include an old workshop request arriving after the departure. The current permission state must govern new commitments.
+
+These rules need to be understood before players donate or reserve valuable items. The guild's persistence should not depend on every contributor remaining a member forever. Establish the difference between a contribution to a community and a temporary commitment of personal property.
+
 ## Contribution without obligation
 
 Offer several useful ways to contribute. A builder, mentor and occasional participant can all help a community without being ranked against one another by hours played. Consider flexible schedules and avoid creating obligations that punish teammates for someone taking a break.
