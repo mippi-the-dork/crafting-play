@@ -11,6 +11,6 @@ module.exports = function playLabPlugin(md) {
     }
     // Only registered IDs and titles can enter this HTML.
     return '<section class="cp-lab" data-play-lab="' + id + '" aria-label="' + labs[id] +
-      '"><p class="cp-lab-title">' + labs[id] + '</p><p class="cp-lab-fallback">Interactive tool requires JavaScript. Use the written example in this section to explore the same rules.</p></section>\n';
+      '"><p class="cp-lab-title">' + labs[id] + '</p><p class="cp-lab-fallback">If the interactive tool does not load, use the written example in this section to explore the same rules.</p></section>\n';
   };
 };

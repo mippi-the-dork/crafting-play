@@ -248,6 +248,7 @@
     body.insertBefore(legend,view);
     function updateBoard(allowed){
       for(const [a,b] of Object.entries(move)){
+        if(!Object.hasOwn(marks,a))continue;
         const current=String(state.p)===a;
         b.disabled=!allowed.includes(a);
         b.dataset.current=String(current);
@@ -279,6 +280,6 @@
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;
     const scratch=document.createElement("div");
     try {renderers[id](scratch,id);root.replaceChildren(...scratch.childNodes);root.dataset.ready="true";}
-    catch(error){console.error("Unable to initialize play lab",id,error);}
+    catch(error){root.dataset.ready="false";root.dataset.error="initialization";const fallback=root.querySelector(".cp-lab-fallback");if(fallback)fallback.textContent="This interactive tool could not start. Try refreshing the page, or use the written example below.";console.error("Unable to initialize play lab",id,error);}
   }
 })();

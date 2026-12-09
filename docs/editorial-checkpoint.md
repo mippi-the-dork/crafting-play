@@ -78,3 +78,7 @@ Browser run 48420617765 successfully installed Chromium and executed 99 page/vie
 ## Revision 63.62
 
 Previous browser workflow 48425393468 passed. Replace movement-button lists in Switchyard Nine and Relay Annex with responsive native-button schematics, showing position, legal moves, gate state, seals, relay/salvage and route costs. Preserve model rules and accessible button names. Hide Switchyard solution enumeration until requested. Run known winning sequences at every audit viewport and check board/current-location state. Syntax checked; browser and visual verification for this revision pending. No maturity changes.
+
+## Revision 63.62.1
+
+Fix puzzle board initialization regression: updateBoard iterated movement and special-action buttons, but only movement buttons have marker elements. Accessing marks.toggle / marks.activate caused an exception during reset, leaving the fallback visible. Skip non-board controls in updateBoard; existing draw still updates their eligibility. Make fallback wording neutral and report initialization failures explicitly. Prior browser run 48427422552 failed with 12 reported issues; fix requires new browser run. No gameplay model changes.
