@@ -81,3 +81,23 @@ Final outcome:
 Transfer prediction:
 Next test:
 ```
+
+## Record the hypothesis behind repeated attempts
+
+A player turns a dial several times before solving a puzzle. The final action trace shows six attempts. That count does not establish whether they were guessing randomly, systematically eliminating candidates or adjusting an already correct understanding.
+
+Use an observation record that distinguishes the action from the evidence it produces.
+
+| Attempt | Observed action | Result | Player account if available |
+|---|---|---|---|
+| 1 | Set dial to 2 | Receiver inactive | Expected matching symbol |
+| 2 | Set dial to 3 | Receiver inactive | Testing adjacent value |
+| 3 | Set dial to 4 | Receiver active | Believes number is offset by two |
+
+This is invented illustrative data. The account is not inferred from the action trace. In a real session, it might be obtained through a neutral question or retrospective review.
+
+A later transfer puzzle can test whether the player applies the proposed offset rule to a different symbol. If they succeed, that provides additional evidence of learning. If they fail, the first solution may have depended on a narrower interpretation.
+
+Avoid interrupting every experiment with a question. Doing so may change the reasoning experience. Decide beforehand which observations require an immediate prediction and which can be discussed afterward.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|interviews]] to keep behavior, reported reasoning and designer interpretation separate.

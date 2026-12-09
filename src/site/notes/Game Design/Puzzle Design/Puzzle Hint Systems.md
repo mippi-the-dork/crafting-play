@@ -65,6 +65,30 @@ If the player moves from E back to D instead, only four actions remain. They can
 
 For the unlimited baseline, the same detour doesn't prevent completion. Include the active rule variant and remaining actions when deciding which hint applies. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Check the remaining action budget at a decision|the budget example]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery]].
 
+
+## Distinguish a shortest-route hint from a reasoning hint
+
+In Switchyard Nine, a solver can calculate the minimum remaining action count from the player's current state. It can also identify which legal actions lead to states with one fewer required action.
+
+That information is useful for an optional solution guide. It does not necessarily reveal which relationship the player has failed to understand.
+
+```mermaid
+flowchart TD
+    A["Inspect current puzzle state"] --> B{"Can a goal still be reached?"}
+    B -->|No| C["Explain recovery or restart"]
+    B -->|Yes| D["Identify missing understanding"]
+    D --> E["Offer relevant rule or clue"]
+    E --> F["Provide next action only if requested"]
+```
+
+The missing understanding may not be identifiable from state alone. A player standing at a switch could be planning, exploring, confused by the mode indicator or deliberately attempting a longer route. The hint system should avoid pretending it knows the player's thoughts.
+
+Provide a ladder that begins with relevant information and escalates to explicit assistance if the player requests it. If the player has already collected the southern seal, a hint about how to obtain that seal is unnecessary.
+
+When an action budget exists, verify that any recommended next action leaves a winning continuation. In unlimited mode, an optimal route is not the only legitimate route.
+
+Record the hint level and the state in which it was offered. See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|remaining-action distances]] and [[Game Design/Puzzle Design/Puzzle Playtesting|assistance records]].
+
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).

@@ -97,3 +97,25 @@ Two qualifying intervals separated by a load below the threshold don't add toget
 Count the crate and each eligible weight once. Two contact notifications from the same weight must not turn its contribution from four into eight. Use an identity-based test fixture, not just a total-load fixture. A real implementation may need to account for partial support, settling behavior and discrete simulation updates. This paper test doesn't specify a physics solver or establish frame-rate independence.
 
 See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|reset behavior]] and [[Game Design/Puzzle Design/Puzzle Accessibility|equivalent feedback]] for communicating the interruption and latch.
+
+## Establish a tolerance around the intended physical result
+
+A puzzle requires a beam to align with a receiver. The ideal angle is 30 degrees. Requiring exactly that floating-point value can make an apparently correct arrangement fail, especially when the player adjusts the reflector with continuous controls.
+
+Suppose the fictional rule accepts angular error of at most two degrees around the target. For this limited angle range, the accepted interval is 28 through 32 degrees inclusive.
+
+| Reflector angle | Absolute error | Accepted? |
+|---:|---:|---|
+| 27.9° | 2.1° | No |
+| 28° | 2° | Yes |
+| 30° | 0° | Yes |
+| 32° | 2° | Yes |
+| 32.1° | 2.1° | No |
+
+The tolerance should correspond to the intended precision challenge and the information the player receives. A snapping control might deliberately make exact alignment easy. A free rotation control may require a wider acceptance region or more informative feedback.
+
+The example assumes angles near 30 degrees. A general angular comparison needs to account for wrapping: 359 degrees and 1 degree are two degrees apart along the shortest circular direction, not 358.
+
+If the receiver must remain aligned for a duration, define what happens when the beam briefly leaves the accepted region. A continuous hold, an accumulating timer and a latched completion are different contracts.
+
+Test boundary values and representative control increments. Don't use the paper tolerance as proof of physics or floating-point behavior in the engine. See [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles|angles]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing]].

@@ -100,6 +100,28 @@ Check the current location, both seal identities, the current mode and each cond
 
 The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Verify the state model|canonical state model]] is the baseline. An optional route preview that computes an efficient solution is a different form of assistance, not a replacement for perceiving the current state.
 
+
+## Preserve the relationship between a clue and its location
+
+A spatial puzzle uses a sound that grows louder near the correct receiver. An alternative visual indicator communicates that the signal is strong or weak. If the indicator is placed in a fixed HUD location, it may convey intensity but omit which receiver produced it.
+
+Identify the information necessary for the intended reasoning.
+
+| Information | Audio presentation | Possible visual equivalent |
+|---|---|---|
+| Signal present | Audible tone | Visible signal icon |
+| Relative strength | Tone intensity | Labeled strength indicator |
+| Source location | Directional audio | Associated source marker |
+| Multiple signals | Distinct sound identities | Distinct labeled markers |
+
+The visual equivalent is a design proposal, not a requirement to add a particular HUD. A world-space marker or accessible inspection interface might be more appropriate for the game.
+
+Test several receivers simultaneously, including a case where two have equal strength. Ensure that the alternative does not merge distinct signals into one ambiguous value. Conversely, avoid revealing an exact solution if the original challenge is to compare signals and an equivalent comparison is possible.
+
+Work with players who use the relevant accommodation. A functional test can establish that an indicator is present and associated with the correct source, but cannot establish the complete accessible experience.
+
+See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing|accessibility testing]] and [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]].
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input), and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).

@@ -45,6 +45,28 @@ The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise\|Puzzle Design P
 
 This approach is useful even when the final puzzles are all handcrafted. Generating several arrangements can expose interesting problems for the designer to refine. Use [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] to choose which parts of the problem can vary, and [[Game Design/Puzzle Design/Teaching Puzzle Mechanics\|Teaching Puzzle Mechanics]] to preserve the learning order.
 
+
+## Design the realization before choosing the puzzle's size
+
+A puzzle asks the player to redirect power from one machine to another. The intended realization is that power can be transferred rather than generated. Adding a larger room, more switches or a longer route does not necessarily strengthen that realization.
+
+Start with a situation where the player can observe a powered machine and an unpowered machine. Establish a reason to change the allocation, then provide a way to inspect the consequences. The first useful prototype may need only two machines and one transferable power source.
+
+```mermaid
+flowchart TD
+    A["Intended realization"] --> B["Rules and observable evidence"]
+    B --> C["Small playable problem"]
+    C --> D["Verify possible solutions"]
+    D --> E["Observe player reasoning"]
+    E --> F["Revise the problem"]
+```
+
+Once the relationship is understood, a later puzzle could require the player to power a machine temporarily, use its output and then move the power elsewhere. That variation asks the player to apply the rule in a different way rather than merely repeat a longer sequence.
+
+Use [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|solution spaces]] to establish feasibility, [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] to establish what the player can know and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]] to investigate what they actually understand.
+
+The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine exercise]] provides a bounded example of these relationships. Its state graph can be verified before any art or movement controller is built. That verification establishes the possible outcomes, not the quality of the reasoning experience.
+
 ## Further reading
 
 - Scott Kim, *The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*, GDC (2003).

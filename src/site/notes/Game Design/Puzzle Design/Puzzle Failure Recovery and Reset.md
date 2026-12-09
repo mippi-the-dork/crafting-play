@@ -101,3 +101,24 @@ Use the pressure platform's 0.5-second hold as a paper fixture. Suppose the desi
 This ordering is an example contract, not a requirement for every engine. Once completion has been committed, the result can't be quietly cancelled by resetting presentation. If the team chooses completion before reset instead, the middle case needs a different expected result.
 
 Coordinate with engineering and QA on atomic state changes and persistence, and with UX on the visible feedback. See [[Game Design/Puzzle Design/Systemic and Physics-Based Puzzles#Accept different methods when the required result holds|the platform rules]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic validation]].
+
+## Compare a local undo with a complete restart
+
+A puzzle contains two independent preparations followed by a final commitment. The player completes both preparations correctly but makes an incorrect final placement.
+
+A complete restart removes all preparation. A local undo restores the state immediately before that placement. The appropriate policy depends on whether retaining earlier decisions would undermine the intended challenge.
+
+| Fact | Local undo | Complete restart |
+|---|---|---|
+| Earlier valid placements | Retained | Restored to starting state |
+| Last placement | Reverted | Reverted |
+| Resources spent by last placement | Restored under the undo contract | Restored to starting values |
+| Player knowledge | Retained | Retained |
+
+The table assumes an undo that reverses the complete last operation, not just its visible object movement. If that operation changed a timer, triggered another device or collected a persistent reward, those effects need explicit handling.
+
+Suppose the two preparations take 30 seconds each and the final experiment takes five seconds. Three unsuccessful final experiments require 15 seconds of execution if each can be undone immediately. Repeating both preparations before each of the three experiments requires 195 seconds. Both totals exclude undo animation and any final successful attempt.
+
+The difference is useful when the earlier work no longer contributes to reasoning. It may be less appropriate when the challenge is committing to an entire plan without revision.
+
+See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation|productive failure]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent state]].

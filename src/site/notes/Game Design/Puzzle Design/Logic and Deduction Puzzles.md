@@ -97,3 +97,23 @@ Use the revised three-container puzzle. Instead of giving every clue at the star
 If you exchange the final clue for the original clue that the key isn't on the left, the number remains two. Decide whether that clue is a useful confirmation or an unnecessary distraction. If it is the only remaining clue, the lock needs to accept both arrangements or the puzzle needs more evidence.
 
 Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information#Check whether the clues eliminate the alternatives|clue sufficiency]] to trace the information available before each commitment. Don't confuse the number of candidates with measured player difficulty.
+
+## Distinguish a unique answer from a forced next deduction
+
+Three switches each have a binary setting. Exactly one must be on, and switch A must be off. The valid assignments are now B alone on or C alone on. A third clue says B and C differ.
+
+That third clue is true of both remaining assignments. It does not establish which switch should be on.
+
+| Candidate | Exactly one on | A off | B differs from C |
+|---|---|---|---|
+| A only | Yes | No | No |
+| B only | Yes | Yes | Yes |
+| C only | Yes | Yes | Yes |
+
+Replace the third clue with B is off and only C remains. The clue set now determines a unique answer under the stated rules.
+
+However, a unique answer doesn't guarantee that the intended deduction sequence is available at every step. A larger logic puzzle might require comparing several clues before any individual value is forced. The designer needs to decide whether that kind of inference belongs at the current difficulty level.
+
+When reviewing a puzzle, enumerate candidates consistent with the information available at each stage. A fact is forced if it has the same value in every remaining candidate. A clue that removes no candidates can still confirm a player's reasoning or establish a useful interpretation, but it should not be mistaken for additional logical constraint.
+
+See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue sufficiency]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing|sequencing]].

@@ -91,6 +91,28 @@ Make a small transfer test near the final puzzle. A spare socket powers a gate w
 
 If a player cannot discover the second socket, investigate the layout before concluding that they can't combine the rules. If they predict the first gate will remain open, investigate the feedback or the prior lesson. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|predictions before action]] to distinguish the two cases.
 
+
+## Compare planning demands with execution length
+
+Two puzzles use the same movement rules. The first has one corridor requiring twelve moves. The second has a six-move solution, but at a junction the player must choose which of two resources to preserve for a later gate.
+
+The longer puzzle requires more actions, but the shorter puzzle may require more planning. That distinction matters when arranging a difficulty progression.
+
+| Dimension | Corridor puzzle | Resource puzzle |
+|---|---|---|
+| Minimum movement actions | 12 | 6 |
+| Relevant route choices | None | At least one |
+| Need to anticipate later state | Low | Potentially important |
+| Cost of a wrong commitment | Depends on reset | Depends on resource recovery |
+
+These descriptions are hypotheses about the authored demands, not measured difficulty ratings.
+
+When introducing a new rule, consider reducing unrelated execution work so the player can concentrate on its consequences. Later puzzles can combine previously understood rules without necessarily increasing the number of moves.
+
+A mastery challenge may deliberately limit action count. In that case, a shortest-path model helps establish the lower bound, but it doesn't tell you how readily players recognize that route.
+
+Ask players to explain their plan at a useful decision point. Compare their understanding with the number of actions they actually take. See [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine]] and [[Game Design/Puzzle Design/Teaching Puzzle Mechanics|teaching mechanics]].
+
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).

@@ -73,3 +73,25 @@ A fictional puzzle has a limited number of actions remaining. One action can res
 | Both routes blocked | Reset (if permitted) | No, without reset |
 
 Test the legal choices after each modeled resolution. If you record only successful paths, you won't discover that a plausible random outcome removed all progress opportunities. If probabilities matter, enumerate them where practical and distinguish completion probability from reachability. See [[Game Design/Theory/Case Studies/Upcoming Case Studies/Candy Crush Saga - Game Theory|the Candy Crush Saga case study]] for an illustrative calculation.
+
+## Measure the distance to a goal from each state
+
+A puzzle can have a reachable goal while offering several routes that differ greatly in their remaining cost. A single shortest solution from the initial state doesn't tell the designer what happens after the player makes a mistake.
+
+For a finite deterministic puzzle with unit-cost actions, construct its directed state graph. Begin a breadth-first search at all reachable completed states and follow the reversed edges. The recorded distance is the minimum number of additional actions needed to reach a goal from each state.
+
+```mermaid
+flowchart TD
+    A["Enumerate reachable states"] --> B["Record legal directed transitions"]
+    B --> C["Reverse transitions"]
+    C --> D["Search from all goals"]
+    D --> E["Minimum remaining actions"]
+```
+
+A state without a recorded distance cannot reach a goal under the modeled rules. If the puzzle has an action budget, compare the remaining budget with the recorded minimum. The graph must contain any other state facts that affect legal actions or completion.
+
+For a small example, A can reach B or C in one action. B can reach the goal in one action. C must return to A before it can reach the goal. The distances are two from A, one from B and three from C. With two actions remaining at A, choosing C is legal but removes the possibility of winning within the budget.
+
+This is a useful distinction for designing recovery, hints and optional mastery conditions. It doesn't establish whether a player knows the optimal route. If actions have different costs, use an appropriate weighted search instead of treating every transition equally.
+
+Apply the method to [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine]] and compare the result with [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph reachability]].

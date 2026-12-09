@@ -56,6 +56,29 @@ If a real controller needs more time than the assumed turn or acceleration, the 
 
 Use [[Game Design/Level and Encounter Design/Level Design Documentation|level design documentation]] to record the geometry, timer start, arrival condition and tests. The numbers above are a simplified paper fixture, not a tested movement profile.
 
+
+## Verify visibility and physical access separately
+
+A player must place a reflective object so that a beam reaches a receiver. From the entrance the receiver is visible, but the only valid placement position is behind a low wall. The player's camera can see the position from one angle even though the character cannot reach it while carrying the reflector.
+
+Distinguish several spatial relationships.
+
+| Relationship | Required evidence |
+|---|---|
+| Receiver visibility | The player can discover the target |
+| Placement visibility | The player can identify a plausible object position |
+| Character access | The controller can reach the position |
+| Object clearance | The carried object fits along the route |
+| Beam connection | The actual beam rule accepts the arrangement |
+
+A designer can verify the beam geometry on paper and still produce an impossible playable puzzle because the carrying mechanic changes collision or movement permissions.
+
+Build a small fixture with representative character and object bounds. Test the intended route in both directions, including any required rotation at a corner. If the object can be dropped or thrown, specify whether those alternatives are supported and whether they preserve the intended reasoning.
+
+A visible placement preview should not imply that the object can reach the location unless that guarantee is part of its contract. Decide whether the puzzle is about finding a valid alignment, physically transporting the object or both.
+
+See [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] and [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions|interaction contracts]].
+
 ## Further reading
 
 - Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).

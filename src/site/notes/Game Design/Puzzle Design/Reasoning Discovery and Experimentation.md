@@ -67,3 +67,26 @@ When reviewing a puzzle trace, record how long the player had a view of the rele
 Use the prediction cases in [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] to investigate an explanation without assuming that every moment spent outside an input is wasted.
 
 Reference: Guardiola, Emmanuel. [*The Gameplay Loop: a Player Activity Model for Game Design and Analysis*](https://doi.org/10.1145/3001773.3001791). ACE, 2016, Methodology for a Gameplay Loop.
+
+## Design an experiment that changes one relevant fact
+
+A puzzle contains a door and two switches. The player suspects that both switches must be on. Another plausible explanation is that only the second switch matters.
+
+Starting with both switches off, turning both on and seeing the door open does not distinguish the explanations. Both predict that result.
+
+| A | B | Both required | Only B required |
+|---|---|---|---|
+| Off | Off | Closed | Closed |
+| On | Off | Closed | Closed |
+| Off | On | Closed | Open |
+| On | On | Open | Open |
+
+The third row provides a discriminating experiment. It is useful because the competing explanations predict different outcomes.
+
+Make that experiment possible without requiring the player to reset a large amount of unrelated progress. If switch states cannot be inspected or the door closes too quickly to observe, the player may have to guess despite the underlying rule being deterministic.
+
+This does not mean every puzzle should expose an explicit truth table. The designer can use the table to ensure that the available interactions let players investigate the rule. The actual presentation can remain spatial, physical or narrative.
+
+Record the player's prediction before the experiment and their interpretation afterward. A correct action alone does not reveal whether they understood the rule.
+
+See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|competing explanations]] and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].

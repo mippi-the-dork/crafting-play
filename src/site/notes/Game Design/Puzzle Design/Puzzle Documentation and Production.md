@@ -88,3 +88,25 @@ Open dependency and owner:
 ```
 
 Link the [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Rules|canonical rules]] rather than maintaining separate copies in the level document, UI specification and QA sheet. When a rule changes, the fixtures and the player-facing information need to change together.
+
+## Keep a verification fixture when a shared component changes
+
+A puzzle uses a pressure plate that stays active while sufficient weight is present. Engineering replaces the interaction component with a more reusable version. The puzzle's geometry and authored settings remain unchanged.
+
+The replacement can still change the result if its weight threshold, overlap detection or release behavior differs.
+
+| Fixture | Expected evidence |
+|---|---|
+| Weight below threshold | Plate remains inactive |
+| Weight at threshold | Plate activates if the boundary is inclusive |
+| Weight removed | Plate releases under the continuous rule |
+| Two distinct weights | Contributions combine according to the contract |
+| Save and restore | Relevant plate and object facts are restored consistently |
+
+Specify the actual threshold in the maintained feature contract. The puzzle document should identify which supported behavior it depends on and which authored objects exercise it.
+
+When the component changes, identify every puzzle using the affected contract. Run the small fixtures first, then verify representative complete puzzles. A successful component test does not establish that each authored room remains solvable.
+
+Keep the intended realization in the puzzle sheet alongside the acceptance cases. If a proposed fix changes a continuous plate into a permanent latch, that may resolve a defect while invalidating the reasoning challenge.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]].

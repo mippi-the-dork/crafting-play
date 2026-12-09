@@ -60,6 +60,29 @@ Test recognition of the switch, a predicted gate change and the persistence of t
 
 Use [[Game Design/Puzzle Design/Puzzle Design Practice Exercise#Generate a small family of valid layouts|the verified variants]] and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].
 
+
+## Teach a persistent consequence with a reversible demonstration
+
+A switch temporarily opens a gate while it is held down. A second switch permanently unlocks another gate. If both gates initially open when activated, a player might reasonably believe the switches follow the same rule.
+
+Create a small teaching sequence that lets the player release each switch and observe the different result.
+
+| Action | Temporary gate | Persistent gate |
+|---|---|---|
+| Activate | Open | Open |
+| Release | Closed | Open |
+| Return later | Closed | Open |
+
+The important teaching moment is release, not activation. A demonstration that ends as soon as the gate opens cannot distinguish the two rules.
+
+Give the switches distinct, consistent signifiers so players can apply their knowledge before committing in a later puzzle. Let them inspect the gate after release without losing access to the teaching area.
+
+In a transfer puzzle, change the layout and require the player to reuse a movable power source or leave a temporary switch occupied. Ask for a prediction before the action if the test procedure allows it without giving away the answer.
+
+If the player correctly predicts persistence but cannot operate the switch, investigate the interaction separately.
+
+See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design|teaching through space]].
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).

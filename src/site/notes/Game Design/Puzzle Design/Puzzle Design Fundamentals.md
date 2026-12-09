@@ -59,6 +59,26 @@ Give the player the chance to observe whether A stays latched after removing the
 
 Next, try [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine]], where a collected seal persists across a mode change.
 
+
+## Separate a necessary realization from an incidental sequence
+
+A player needs to open a gate by placing a battery in a socket. The gate remains open after the battery is removed. The player can then reuse the battery at another gate. The intended realization is that opening a gate permanently differs from continuously powering it.
+
+A solution might involve visiting the first gate, returning to the socket and walking to the second gate. Those movements are necessary in the current layout, but they are not necessarily the reasoning challenge.
+
+| Element | Design function |
+|---|---|
+| Gate stays open | Establish a persistent consequence |
+| Battery can be removed | Make reuse possible |
+| Second socket needs power | Give reuse a purpose |
+| Return corridor | Provide access to the battery |
+
+If a player explains the reuse rule and then spends a minute walking through an empty corridor, the remaining work may be execution rather than reasoning. Shortening the corridor could improve the puzzle without reducing its conceptual challenge.
+
+Conversely, if the player must decide whether to retrieve the battery before a route closes, the spatial sequence now contributes to the problem. Do not remove it merely because it contains travel.
+
+Watch for the moment when the player predicts a consequence correctly. Then inspect what remains between that realization and completion. Use [[Game Design/Puzzle Design/Spatial and Environmental Puzzles|spatial puzzles]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing|difficulty and sequencing]] to decide which remaining demands belong in the intended experience.
+
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).

@@ -146,3 +146,38 @@ Pick a layout, draw it on paper and hide the table of shortest solutions from th
 This is a small example of Highly Designed Proceduralism. The designer defines the core problem and selects what can vary. The generator has a bounded family of layouts and an explicit validation contract. It doesn't need to invent new puzzle rules each time.
 
 See [[Game Design/Procedural Content Design/Generation Validation and Repair\|Generation Validation and Repair]], [[Game Design/Procedural Content Design/Designer Intent and Creative Control\|Designer Intent and Creative Control]] and [[Game Design/Puzzle Design/Puzzle Playtesting\|Puzzle Playtesting]].
+
+## Variant: evaluate recovery margins for bounded attempts
+
+Return to baseline Switchyard Nine, with the switch at E and the original gates and seal positions. Add an action limit of 10, 11 or 12. As in the existing nine-action variant, rejected requests do not consume actions and a completed run ends immediately.
+
+Count every ordered legal action sequence that completes at or before each limit. Do not expand completed states. Unlike a count of states, this count includes different histories that reach the same state.
+
+| Limit | Completing exactly at limit | Completing at or before limit | Circle-mode completions at or before limit |
+|---:|---:|---:|---:|
+| 9 | 4 | 4 | 0 |
+| 10 | 0 | 4 | 0 |
+| 11 | 108 | 112 | 0 |
+| 12 | 32 | 144 | 32 |
+
+The original nine-action minimum remains unchanged. A larger budget admits additional successful histories, including backtracking and, at twelve actions, a completion in Circle mode. This is a measure of the modeled solution space, not an estimate of success probability or human difficulty.
+
+### Inspect the remaining margin
+
+Follow A, D, G, H, E. The player has spent four actions, collected the southern seal and remains in Circle mode. The shortest remaining completion requires five actions.
+
+Now move from E to D. This is legal, but the shortest remaining route from that new state requires six actions. The detour therefore costs two actions relative to the original optimal completion: one to leave E and one to return.
+
+| Total action limit | Remaining after moving to D | Can still complete? |
+|---:|---:|---|
+| 9 | 4 | No |
+| 10 | 5 | No |
+| 11 | 6 | Yes |
+| 12 | 7 | Yes |
+
+> [!TIP] Define what mastery means
+> A nine-action limit tests whether the player can execute a shortest sequence. An eleven-action limit allows this particular mistake to be corrected. Neither establishes the amount of reasoning a player needs.
+
+Use a reverse search from completed states to calculate minimum remaining actions. Then enumerate bounded histories independently to check the completion counts. Verify the original four shortest sequences before using the modified budget.
+
+See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|remaining-action distances]], [[Game Design/Puzzle Design/Puzzle Hint Systems|budget-aware hints]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery design]].

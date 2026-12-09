@@ -86,6 +86,29 @@ Change the layout to C, A, B, keeping the statements and labels. Now the key cou
 
 Before building a complicated narrative around the clues, write the set of candidates remaining after each piece of evidence. This checks logical sufficiency, not whether players will discover or correctly interpret the records. See [[Game Design/Puzzle Design/Logic and Deduction Puzzles|Logic and Deduction Puzzles]] for more reasoning examples.
 
+
+## Check whether evidence is available from the player's actual route
+
+A combination lock requires two facts: a workshop number and an inspection day. The number appears on a machine and the day appears on a notice. A player can reach the lock without visiting the notice.
+
+Both clues exist in the level, but their existence doesn't establish that the player can discover them before commitment.
+
+| Route | Workshop number available? | Inspection day available? |
+|---|---|---|
+| Main corridor | Yes | Yes |
+| Maintenance shortcut | Yes | No |
+| Return from lock | Yes | Yes, if return remains possible |
+
+If returning is allowed, the shortcut may create a legitimate information-gathering problem. If the lock allows only one attempt and the route closes behind the player, the missing clue can make failure unavoidable for that approach.
+
+Distinguish information that is physically present from information that remains accessible in the current state. A clue might be obscured after a mechanism moves, or its value might change when power is restored.
+
+Document when each clue becomes available, whether it persists and which commitment requires it. If the game expects the player to retain a clue across a transition, consider whether the journal or another supported interface should preserve it.
+
+Test the clue path separately from the solution itself. A tester who already knows the answer may never reveal that an essential piece of information was inaccessible.
+
+Use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|route analysis]] and [[Game Design/Puzzle Design/Puzzle Accessibility|accessible information]] to inspect alternate approaches.
+
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
