@@ -209,10 +209,10 @@ body.markdown-preview-view main.content .cp-lab {
         margin-bottom: 0.85rem;
     }
     .cp-lab-control { display: block; min-width: 0; }
-    .cp-lab-control-head { display: flex; justify-content: space-between; gap: 0.5em; font-size: .9em; }
+    .cp-lab-control-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25em 0.5em; font-size: .9em; }
     .cp-lab-readout { font-variant-numeric: tabular-nums; white-space: nowrap; }
     input[type="range"] { display: block; width: 100%; margin: .45rem 0 0; accent-color: var(--interactive-accent, var(--text-accent)); }
-    select { margin-left: .5em; font-weight: 400; }
+    select { margin-left: .5em; font-weight: 400; max-width: 100%; }
     .cp-lab-check { display: flex; gap: .6em; align-items: center; font-size: .9em; }
     .cp-lab-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: .65rem 0; }
     button { max-width: 100%; white-space: normal; min-height: 34px; cursor: pointer; font-weight: 400; }

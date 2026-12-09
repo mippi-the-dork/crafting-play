@@ -24,7 +24,9 @@
 <script src="https://cdn.jsdelivr.net/npm/pixi.js@7.4.2/dist/pixi.min.js"></script>
 
 <script type="module">
-    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    // Avoid loading Mermaid on pages with no diagrams.
+    if (document.querySelector('pre.mermaid')) {
+    const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
 
     const dark = document.body.classList.contains('theme-dark');
     const probe = document.createElement('span');
@@ -124,6 +126,7 @@
         if (width > 0) svg.style.minWidth = Math.ceil(width * 0.86) + 'px';
     });
     window.dispatchEvent(new Event('cp-diagrams-rendered'));
+    }
 </script>
 
 {%include "components/calloutScript.njk"%}

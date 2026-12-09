@@ -1,0 +1,79 @@
+/* Browser smoke audit of the built site. Playwright installed separately in CI. */
+"use strict";
+const fs=require("node:fs"),path=require("node:path"),http=require("node:http");
+const {chromium}=require("playwright");
+const {parse}=require("node-html-parser");
+const {labs}=require("../src/site/scripts/play-lab-models");
+const root=path.resolve("dist");
+function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>{const p=path.join(dir,e.name);return e.isDirectory()?walk(p):e.isFile()?[p]:[];});}
+const files=walk(root),relative=p=>path.relative(root,p).split(path.sep).join("/");
+const mime={".html":"text/html; charset=utf-8",".js":"text/javascript",".mjs":"text/javascript",".css":"text/css",".svg":"image/svg+xml",".json":"application/json",".csv":"text/csv",".xlsx":"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",".png":"image/png",".woff2":"font/woff2"};
+const server=http.createServer((req,res)=>{try{let p=path.resolve(root,"."+decodeURIComponent(new URL(req.url,"http://localhost").pathname));if(p!==root&&!p.startsWith(root+path.sep)){res.writeHead(403).end();return;}if(fs.existsSync(p)&&fs.statSync(p).isDirectory())p=path.join(p,"index.html");if(!fs.existsSync(p)){res.writeHead(404).end();return;}res.setHeader("Content-Type",mime[path.extname(p)]||"application/octet-stream");fs.createReadStream(p).pipe(res);}catch{res.writeHead(400).end();}});
+const report={viewports:[390,768,1440],labs:[],pages:[],downloads:[],issues:[],caveats:["Chromium smoke checks, not full accessibility, cross-browser, visual design, or spreadsheet formula verification.","Mermaid depends on the site's external CDN; failures are recorded separately from model errors.","Only pages containing Play Labs plus a deterministic sample of diagram/math pages are opened."]};
+function issue(kind,detail){report.issues.push({kind,...detail});}
+(async()=>{
+ let browser;
+ try{
+ await new Promise(resolve=>server.listen(0,"127.0.0.1",resolve));
+ const origin="http://127.0.0.1:"+server.address().port;
+ const candidates=files.filter(p=>p.endsWith(".html")).map(p=>{const html=fs.readFileSync(p,"utf8"),doc=parse(html);return {url:"/"+relative(p),ids:doc.querySelectorAll("section[data-play-lab]").map(e=>e.getAttribute("data-play-lab")),diagram:doc.querySelectorAll("pre.mermaid").length,math:doc.querySelectorAll("mjx-container").length};});
+ const selected=new Map();
+ for(const p of candidates.filter(p=>p.ids.length))selected.set(p.url,p);
+ for(const predicate of [p=>p.diagram>0,p=>p.math>0])for(const p of candidates.filter(predicate).sort((a,b)=>a.url.localeCompare(b.url)).filter((_,i)=>i%Math.max(1,Math.floor(candidates.filter(predicate).length/8))===0).slice(0,8))selected.set(p.url,p);
+ const seen=new Set();
+ browser=await chromium.launch({headless:true});
+ for(const width of report.viewports){
+ const context=await browser.newContext({viewport:{width,height:900},reducedMotion:"reduce"});
+ for(const entry of selected.values()){
+ const page=await context.newPage();let errors=[];
+ page.on("pageerror",e=>errors.push(e.message));
+ page.on("console",m=>{if(m.type()==="error"&&/Unable to initialize play lab/i.test(m.text()))errors.push(m.text());});
+ try{
+ await page.goto(origin+entry.url,{waitUntil:"domcontentloaded",timeout:30000});
+ if(entry.ids.length)await page.waitForFunction(()=>[...document.querySelectorAll("[data-play-lab]")].every(e=>e.dataset.ready==="true"),{},{timeout:10000}).catch(()=>{});
+ if(entry.diagram)await page.waitForFunction(()=>[...document.querySelectorAll("pre.mermaid")].every(e=>e.querySelector("svg")),{},{timeout:12000}).catch(()=>{});
+ const metrics=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,diagrams:document.querySelectorAll("pre.mermaid > svg").length,diagramErrors:[...document.querySelectorAll("pre.mermaid")].filter(e=>e.querySelector(".error-icon,.error-text")).length,math:document.querySelectorAll("mjx-container").length,mathErrors:document.querySelectorAll("mjx-merror").length}));
+ report.pages.push({url:entry.url,width,...metrics,expectedDiagrams:entry.diagram,expectedMath:entry.math});
+ if(metrics.overflow)issue("document-overflow",{url:entry.url,width});
+ if(metrics.diagrams!==entry.diagram||metrics.diagramErrors)issue("diagram-render",{url:entry.url,width,expected:entry.diagram,actual:metrics.diagrams,errors:metrics.diagramErrors});
+ if(metrics.math!==entry.math||metrics.mathErrors)issue("math-render",{url:entry.url,width,expected:entry.math,actual:metrics.math,errors:metrics.mathErrors});
+ const roots=page.locator("section[data-play-lab]");
+ for(let i=0;i<await roots.count();i++){
+ const lab=roots.nth(i),id=await lab.getAttribute("data-play-lab");
+ seen.add(id);
+ let ready=await lab.getAttribute("data-ready")==="true";
+ let reset=false,rangeCount=0,unlabelled=0,overflow=false,changed=0;
+ if(ready){
+ const controls=lab.locator("input,select,button");
+ unlabelled=await controls.evaluateAll(es=>es.filter(e=>!(e.getAttribute("aria-label")||e.labels?.length||e.textContent.trim())).length);
+ overflow=await lab.evaluate(e=>e.scrollWidth>e.clientWidth+2);
+ const output=lab.locator(".cp-lab-output"),initial=await output.innerText();
+ const ranges=lab.locator("input[type=range]");rangeCount=await ranges.count();
+ for(let j=0;j<rangeCount;j++){
+ const input=ranges.nth(j);
+ for(const edge of ["Home","End"]){await input.focus();await input.press(edge);const value=await output.innerText();if(value!==initial)changed++;if(/\b(?:NaN|Infinity|undefined)\b/.test(value)&&!/Undefined/.test(value))issue("nonfinite-output",{id,width,value});}
+ }
+ const resetButton=lab.getByRole("button",{name:"Reset",exact:true});
+ if(await resetButton.count()===1){await resetButton.click();reset=(await output.innerText())===initial;}
+ if(!rangeCount&&id==="clue-sufficiency"){const check=lab.locator("input[type=checkbox]").last();await check.check();if((await output.innerText()).includes("Unique answer"))changed++;await resetButton.click();reset=(await output.innerText())===initial;}
+ if(width===1440&&id==="switchyard-nine"){for(const name of ["Go to D","Go to G","Go to H","Go to E","Toggle mode","Go to F","Go to C","Go to F","Go to I"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
+ if(width===1440&&id==="relay-annex"){for(const name of ["Go to Junction","Go to Hall","Go to Store","Collect salvage","Go to Hall","Go to Relay","Activate relay","Go to Exit"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
+ }
+ report.labs.push({url:entry.url,width,id,ready,rangeCount,changed,reset,unlabelled,overflow});
+ if(!ready||!reset||unlabelled||overflow)issue("lab-smoke",{url:entry.url,width,id,ready,reset,unlabelled,overflow});
+ }
+ }catch(e){issue("page-test",{url:entry.url,width,error:e.message.slice(0,500)});}
+ for(const error of errors)issue("javascript",{url:entry.url,width,error});
+ await page.close();
+ }
+ await context.close();
+ }
+ for(const id of Object.keys(labs))if(!seen.has(id))issue("unvisited-lab",{id});
+ for(const p of files.filter(p=>/^downloads\/.*\.(csv|xlsx)$/i.test(relative(p)))){
+ const url="/"+relative(p),r=await fetch(origin+url),data=Buffer.from(await r.arrayBuffer()),matches=data.equals(fs.readFileSync(p));
+ const valid=r.ok&&matches&&data.length>0&&(!p.endsWith(".xlsx")||data.subarray(0,2).toString()==="PK");
+ report.downloads.push({url,status:r.status,bytes:data.length,valid});if(!valid)issue("download",{url});
+ }
+ }catch(e){issue("audit-infrastructure",{error:e.message});}
+ finally{if(browser)await browser.close();server.close();fs.writeFileSync("browser-audit.json",JSON.stringify(report,null,2)+"\n");console.log(JSON.stringify({pages:report.pages.length,labs:report.labs.length,downloads:report.downloads.length,issues:report.issues.length}));if(report.issues.length)process.exitCode=1;}
+})();
