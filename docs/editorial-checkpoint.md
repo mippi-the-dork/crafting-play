@@ -74,3 +74,7 @@ Run 48419964531 passed the existing tests, build and source/rendered audit execu
 ## Revision 63.61
 
 Browser run 48420617765 successfully installed Chromium and executed 99 page/viewport checks, 63 lab instances and 12 download checks. All 26 reported issues were incomplete Mermaid rendering across ten distinct pages. No lab, math, download, or document overflow issues were reported. Inspected all ten source pages; no obvious shared source syntax defect established. Replace shared mermaid.run call with individually awaited render calls, preserving source on failure, recording block states and explicit completion. Audit waits for completion (up to 30 seconds) and reports per-block status and error details. This is a renderer isolation and diagnostic improvement, not a proven resolution of all 26 issues. No public educational content or maturity changes.
+
+## Revision 63.62
+
+Previous browser workflow 48425393468 passed. Replace movement-button lists in Switchyard Nine and Relay Annex with responsive native-button schematics, showing position, legal moves, gate state, seals, relay/salvage and route costs. Preserve model rules and accessible button names. Hide Switchyard solution enumeration until requested. Run known winning sequences at every audit viewport and check board/current-location state. Syntax checked; browser and visual verification for this revision pending. No maturity changes.

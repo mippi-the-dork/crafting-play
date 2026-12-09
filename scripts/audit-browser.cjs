@@ -57,9 +57,10 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  const resetButton=lab.getByRole("button",{name:"Reset",exact:true});
  if(await resetButton.count()===1){await resetButton.click();reset=(await output.innerText())===initial;}
  if(!rangeCount&&id==="clue-sufficiency"){const check=lab.locator("input[type=checkbox]").last();await check.check();if((await output.innerText()).includes("Unique answer"))changed++;await resetButton.click();reset=(await output.innerText())===initial;}
- if(width===1440&&id==="switchyard-nine"){for(const name of ["Go to D","Go to G","Go to H","Go to E","Toggle mode","Go to F","Go to C","Go to F","Go to I"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
- if(width===1440&&id==="relay-annex"){for(const name of ["Go to Junction","Go to Hall","Go to Store","Collect salvage","Go to Hall","Go to Relay","Activate relay","Go to Exit"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
+ if(id==="switchyard-nine"){for(const name of ["Go to D","Go to G","Go to H","Go to E","Toggle mode","Go to F","Go to C","Go to F","Go to I"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
+ if(id==="relay-annex"){for(const name of ["Go to Junction","Go to Hall","Go to Store","Collect salvage","Go to Hall","Go to Relay","Activate relay","Go to Exit"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
  }
+ if(ready&&["switchyard-nine","relay-annex"].includes(id)){const board=lab.locator(".cp-puzzle-board");if(await board.count()!==1||await board.locator("[aria-current=location]").count()!==1)issue("puzzle-board-state",{id,width});}
  report.labs.push({url:entry.url,width,id,ready,rangeCount,changed,reset,unlabelled,overflow});
  if(!ready||!reset||unlabelled||overflow||(rangeCount>0&&changed===0))issue("lab-smoke",{url:entry.url,width,id,ready,reset,unlabelled,overflow});
  }

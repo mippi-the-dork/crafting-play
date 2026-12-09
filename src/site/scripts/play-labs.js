@@ -224,14 +224,49 @@
     let state,history=[],message="";
     const view=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions"),status=el("p",body,"","cp-lab-result");status.setAttribute("role","status");
     const names=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),String.fromCharCode(65+i)])): {E:"Entry",J:"Junction",Y:"Yard",H:"Hall",R:"Relay",S:"Store",X:"Exit"};
-    const move={};Object.entries(names).forEach(([a,n])=>move[a]=button(actions,"Go to "+n,()=>step(a)));
+    // Native buttons on a responsive schematic preserve keyboard and touch input.
+    const board=el("div",body,undefined,"cp-puzzle-board");
+    board.setAttribute("role","group");board.setAttribute("aria-label",puzzle?"Switchyard Nine board":"Relay Annex map");
+    body.insertBefore(board,view);
+    const positions=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),[16+34*(i%3),16+34*Math.floor(i/3)]])):{E:[50,8],J:[50,24],Y:[20,43],H:[80,43],R:[50,69],S:[80,69],X:[50,92]};
+    const edges=puzzle?[[0,1],[0,3],[1,2],[1,4],[2,5],[3,4],[3,6],[4,5],[4,7],[5,8],[6,7],[7,8]].map(([a,b])=>[String(a),String(b)]):[["E","J","1T"],["J","Y","1T"],["J","H","2T"],["Y","R","2T / 3E"],["H","R","2T / 1E"],["H","S","1T"],["R","X","1T / 1E"]];
+    const map=svgEl("svg",board,{viewBox:"0 0 100 100","aria-hidden":"true",class:"cp-puzzle-links"});
+    const lines=edges.map(([a,b,cost])=>{
+      const [x1,y1]=positions[a],[x2,y2]=positions[b];
+      const gate=puzzle?(a==="2"||b==="2"?"triangle":a==="6"||b==="6"?"circle":""):a==="R"&&b==="X"?"exit":"";
+      const line=svgEl("line",map,{x1,y1,x2,y2,class:"cp-puzzle-edge","data-gate":gate});
+      if(cost){const t=svgEl("text",map,{x:(x1+x2)/2+(x1===x2?3:0),y:(y1+y2)/2-2,"text-anchor":x1===x2?"start":"middle",class:"cp-puzzle-cost"});t.textContent=cost;}
+      return {line,gate};
+    });
+    const move={},marks={};
+    Object.entries(names).forEach(([a,n])=>{
+      const b=move[a]=button(board,n,()=>step(a));b.className="cp-puzzle-node";b.dataset.node=a;b.setAttribute("aria-label","Go to "+n);
+      b.style.left=positions[a][0]+"%";b.style.top=positions[a][1]+"%";
+      marks[a]=el("span",b,"","cp-puzzle-marker");marks[a].setAttribute("aria-hidden","true");
+    });
+    const legend=el("p",body,puzzle?"Solid routes are open. Dashed routes require the matching mode. C and G hold seals; E switches mode; I is the exit.":"T = time, E = energy. Select a reachable location; activate the relay before exiting.","cp-lab-legend");
+    body.insertBefore(legend,view);
+    function updateBoard(allowed){
+      for(const [a,b] of Object.entries(move)){
+        const current=String(state.p)===a;
+        b.disabled=!allowed.includes(a);
+        b.dataset.current=String(current);
+        if(current)b.setAttribute("aria-current","location");else b.removeAttribute("aria-current");
+        let mark="";
+        if(puzzle){if(a==="2")mark=state.seals&1?"Seal ✓":"△ Seal";if(a==="6")mark=state.seals&2?"Seal ✓":"○ Seal";if(a==="4")mark="Switch";if(a==="8")mark="Exit";if(a==="0")mark="Start";}
+        else{if(a==="R")mark=state.active?"Active":"Inactive";if(a==="S")mark=state.salvage?"Collected":"Salvage";}
+        marks[a].textContent=mark;
+        b.setAttribute("aria-label","Go to "+names[a]);
+      }
+      lines.forEach(({line,gate})=>{line.dataset.closed=String(gate==="triangle"&&state.mode!==1||gate==="circle"&&state.mode!==0||gate==="exit"&&!state.active);});
+    }
     const extras=puzzle?["toggle"]:["activate","collect"];extras.forEach(a=>move[a]=button(actions,a==="toggle"?"Toggle mode":a==="activate"?"Activate relay":"Collect salvage",()=>step(a)));
     const analysis=el("label",opts,undefined,"cp-lab-check"),show=el("input",analysis);show.type="checkbox";el("span",analysis,"Show solution analysis");show.addEventListener("change",draw);
     function reset(){state=puzzle?start():start(Number(select.value));history=[names[state.p]];message="Choose an action.";draw();}
     function done(){return puzzle?(M.switchGoal(state)||(Number(select.value)>0&&state.actions>=Number(select.value))):state.p==="X";}
     function step(a){if(done())return;const next=act(state,a);if(next===state){message="Action rejected.";draw();return;}state=next;history.push(names[a]||a);message="Action accepted.";draw();}
-    function draw(){view.replaceChildren();const allowed=done()?[]:legal(state);Object.entries(move).forEach(([a,b])=>b.disabled=!allowed.includes(a));
-      if(puzzle){const r=M.switchRemaining(state),limit=Number(select.value);rows(view,[["Cell",names[state.p]],["Mode",state.mode?"Triangle":"Circle"],["Northern seal",state.seals&1?"Collected":"Not collected"],["Southern seal",state.seals&2?"Collected":"Not collected"],["Actions",state.actions+(limit?" / "+limit:"")]]);result(view,M.switchGoal(state)?"Completed.":done()?"Action limit reached.":"Attempt in progress.");if(show.checked)rows(view,[["Minimum remaining actions",r===null?"No solution":r],["Winning continuation",r!==null&&(!limit||r<=limit-state.actions)?"Exists":"None within budget"]]);}
+    function draw(){view.replaceChildren();const allowed=done()?[]:legal(state);Object.entries(move).forEach(([a,b])=>b.disabled=!allowed.includes(a));updateBoard(allowed);
+      if(puzzle){const limit=Number(select.value);rows(view,[["Cell",names[state.p]],["Mode",state.mode?"Triangle":"Circle"],["Northern seal",state.seals&1?"Collected":"Not collected"],["Southern seal",state.seals&2?"Collected":"Not collected"],["Actions",state.actions+(limit?" / "+limit:"")]]);result(view,M.switchGoal(state)?"Completed.":done()?"Action limit reached.":"Attempt in progress.");if(show.checked){const r=M.switchRemaining(state);rows(view,[["Minimum remaining actions",r===null?"No solution":r],["Winning continuation",r!==null&&(!limit||r<=limit-state.actions)?"Exists":"None within budget"]]);}}
       else{rows(view,[["Location",names[state.p]],["Time",state.time],["Energy",state.energy],["Relay",state.active?"Active":"Inactive"],["Salvage",state.salvage?"Collected":"Not collected"]]);result(view,state.p==="X"?"Completed.":allowed.length?"Attempt in progress.":"No legal actions remain; restart to try another route.");if(show.checked){const r=M.annexWins(state);rows(view,[["Winning continuations",r.wins],["With salvage",r.salvageWins]]);}}
       el("p",view,history.join(" → "),"cp-lab-legend");status.textContent=message;
     }

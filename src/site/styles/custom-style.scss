@@ -247,3 +247,28 @@ body.markdown-preview-view main.content .cp-lab {
         button { min-height: 44px; }
     }
 }
+
+/* Responsive, directly interactive puzzle schematics. */
+body.markdown-preview-view main.content .cp-lab .cp-puzzle-board {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    aspect-ratio: 1;
+    margin: 1rem auto;
+    .cp-puzzle-links { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .cp-puzzle-edge { stroke: var(--text-muted); stroke-width: .65; }
+    .cp-puzzle-edge[data-closed="true"] { stroke-dasharray: 2 1.5; opacity: .55; }
+    .cp-puzzle-cost { fill: var(--text-normal); font-size: 3.2px; paint-order: stroke; stroke: var(--background-primary); stroke-width: 1px; stroke-linejoin: round; }
+    .cp-puzzle-node {
+        position: absolute; transform: translate(-50%, -50%);
+        width: 27%; min-height: 44px; padding: .3rem .1rem;
+        background: var(--background-secondary); color: var(--text-normal);
+        border: 1px solid var(--background-modifier-border);
+        border-radius: var(--radius-s, 4px); font-size: .8em;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+    }
+    .cp-puzzle-node:not(:disabled) { border-color: var(--text-accent); }
+    .cp-puzzle-node:disabled { opacity: 1; color: var(--text-muted); }
+    .cp-puzzle-node[data-current="true"] { border: 2px solid var(--text-accent); color: var(--text-normal); }
+    .cp-puzzle-marker { font-size: .85em; }
+}
