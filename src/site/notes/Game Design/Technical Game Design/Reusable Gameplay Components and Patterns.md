@@ -60,3 +60,24 @@ Robert Nystrom's *Game Programming Patterns*, particularly the Component chapter
 See [[Game Design/Combat Design/Damage Health and Survivability\|damage rules]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|authoring validation]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Make combinations part of the authoring contract
+
+A shared interaction component supports a prompt, a power requirement and a timed activation. Designers can combine it with a door or a healing station. The door needs an access result; the station needs a resource transfer. A shared activation mechanism doesn't imply a shared gameplay outcome.
+
+Describe the stable behavior and the supported points of variation.
+
+| Shared behavior | Authored variation |
+|---|---|
+| Recognize a valid interaction request | Target-specific prerequisite |
+| Start and cancel a timed activation | Duration and interruption policy |
+| Report activation completion | Feature-specific operation |
+| Publish the confirmed result | Appropriate feedback and presentation |
+
+When a new object needs a new outcome, ask whether the existing completion contract can support it. If the shared component starts accumulating special checks for doors, healing stations, crafting stations and every future object, the team may have placed their responsibilities in the wrong location.
+
+Avoid exposing a setting for every possible implementation detail. A designer needs to select a meaningful interruption policy, not necessarily choose an internal scheduling mechanism.
+
+Build a small representative authoring scene with two supported objects and one deliberately invalid configuration. Verify that tuning the first object does not alter the second, and that an invalid prerequisite is detected before play where possible. The scene becomes a reference for new users of the component.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|authoring validation]] and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|feature hardening]] before distributing the component across content.

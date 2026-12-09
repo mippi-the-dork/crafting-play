@@ -61,3 +61,30 @@ Staggering shifts when each NPC receives new information. If a guard's reaction 
 Use [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI budgets]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing boundaries]] to define a representative stress fixture. Ask engineering to profile actual work instead of using decision counts as a substitute for measurement.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Measure the cost of making a decision late
+
+A stealth sensor evaluates awareness at a regular interval. Engineering proposes reducing the update rate to help a crowded encounter. The designer needs to know whether that changes how far a player can move before the sensor reacts.
+
+Assume a player moves at a constant 6 meters per second across a detection boundary. The sensor samples periodically and detects the player at the first eligible sample. Ignore processing time, occlusion and acceleration for this simplified model.
+
+| Sensor rate | Sample interval | Maximum additional travel from sampling delay |
+|---:|---:|---:|
+| 60 Hz | 0.0167 s | 0.10 m |
+| 20 Hz | 0.05 s | 0.30 m |
+| 10 Hz | 0.10 s | 0.60 m |
+| 5 Hz | 0.20 s | 1.20 m |
+
+The bound is speed multiplied by the sample interval. Actual delay depends on when the player crosses relative to the sample schedule. A stall, additional processing or different movement can change the observed result.
+
+```mermaid
+xychart-beta
+    title "Additional travel bound"
+    x-axis "Sensor rate (Hz)" [60,20,10,5]
+    y-axis "Meters" 0 --> 1.2
+    bar [0.1,0.3,0.6,1.2]
+```
+
+If the encounter requires reaction within 0.30 meters under these assumptions, the 20 Hz schedule sits at the theoretical bound and leaves no allowance for other delays. Test the actual behavior before accepting it. The calculation doesn't establish CPU savings, and it doesn't mean all sensors need the same schedule.
+
+See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets|AI simulation budgets]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]].

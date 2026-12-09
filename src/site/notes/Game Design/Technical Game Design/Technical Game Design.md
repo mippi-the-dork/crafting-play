@@ -70,3 +70,19 @@ Build a rough prototype. If it doesn't feel right, change the design and test ag
 ## Step through a gameplay contract
 
 Use [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: step through restoration\|the relay restoration model]] to test valid, rejected and cancelled requests. The tool separates a request from the committed result and exposes repeated attempts. It does not simulate networking or real input timing. Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] to turn that rule into implementation requirements.
+
+## Follow the same feature through three kinds of evidence
+
+A powered lift can work perfectly in an isolated test room and still fail as a feature in the actual game. A designer might have verified that the lift feels responsive, but not that it works when the player enters from an unusual direction, loads a saved game or leaves halfway through the ride.
+
+Separate the evidence rather than treating every successful test as proof of the same thing.
+
+| Evidence | Question it answers | What it doesn't establish |
+|---|---|---|
+| Playable feel test | Is calling and riding the lift enjoyable and understandable? | That every level can use it safely |
+| Rule fixture | Do accepted requests, interruptions and arrival produce the specified state? | That the camera and animation feel good |
+| Integrated encounter | Can a player use the lift in representative content? | That every unsupported configuration is detected |
+
+When an integrated encounter fails, identify which of these questions needs another investigation. If the lift arrives correctly but the player doesn't realize they can leave, the problem may be feedback rather than state resolution. If the lift appears to arrive but collision still blocks the exit, inspect the contract between arrival and access.
+
+Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior|Debugging Gameplay Behavior]] to isolate that difference and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|Technical Prototyping and Feature Hardening]] to decide when the feature is ready for wider authoring. Keep the original feel test available. A reliability improvement that changes the experience needs another design evaluation.

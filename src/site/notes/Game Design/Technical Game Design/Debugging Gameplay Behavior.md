@@ -81,3 +81,24 @@ Try producing the same case on demand by cancelling and immediately restarting a
 See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|operation identity]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|regression coverage]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Use a controlled substitution to isolate a dependency
+
+An enemy appears to ignore a stun. The stun icon appears, but the enemy continues attacking. Several systems could be involved: hit resolution, status effects, action cancellation, AI decisions and animation.
+
+Start by establishing the intended rule. For this example, stun cancels the active attack and prevents a new attack until expiry. Record the confirmed status result and attack state before deciding where to investigate.
+
+| Observation | Next investigation |
+|---|---|
+| Stun was rejected | Eligibility and immunity |
+| Stun committed; attack remains active | Cancellation contract |
+| Attack cancelled; new attack starts immediately | Action eligibility |
+| No active attack; animation keeps playing | Presentation and animation transition |
+
+Use a controlled test that applies a known valid stun directly through the supported gameplay interface, without needing the original projectile. If the problem persists, the projectile may not be necessary to reproduce it. If it disappears, compare the original request and the substituted request, including timing and target identity.
+
+A successful substitution narrows the investigation; it doesn't prove that an entire subsystem is correct. The direct request might bypass a meaningful interaction or use different timing. Keep the original encounter as a regression case.
+
+Record the first incorrect gameplay fact and the conditions that produce it. Avoid adding a second cancellation rule in the animation graph simply because that is where the symptom is visible.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]].

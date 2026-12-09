@@ -108,3 +108,32 @@ Start and Recharge are rejected while busy, but the countdown completes as norma
 This is a test of the rule model, not proof of reliable file storage. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|persistent state]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Variant: distinguish command rejection from tick completion
+
+Keep the original one-command rules. Add an observation record for each tick containing the chosen command, whether it was accepted, charge spent and whether an unlock event was emitted. Wait is always an accepted no-op in this variant; other commands after unlocking are rejected. Recharge at maximum charge is accepted but changes nothing. No observation changes the underlying state rules.
+
+| Starting state | Command | Accepted? | Charge spent | Unlock event? | Ending state |
+|---|---|---|---:|---|---|
+| (2, 0, false) | Recharge | Yes | 0 | No | (2, 0, false) |
+| (2, 0, false) | Start | Yes | 1 | No | (1, 1, false) |
+| (1, 1, false) | Start | No | 0 | Yes | (1, 0, true) |
+| (1, 1, false) | Cancel | Yes | 0 | No | (1, 0, false) |
+| (1, 0, true) | Wait | Yes | 0 | No | (1, 0, true) |
+
+A rejected Start can occur on the same tick as a successful unlock. The interaction prompt can communicate that a new operation was rejected while the door's feedback responds to completion of the previous one.
+
+```mermaid
+flowchart TD
+    A["Resolve command"] --> B["Record command outcome"]
+    B --> C["Advance countdown"]
+    C --> D["Record unlock if newly completed"]
+    D --> E["Publish state and observations"]
+```
+
+Enumerate the seven reachable states and four commands. Across the resulting 28 cases, exactly six emit an unlock event and exactly two spend charge. Verify that no case does both: a successful Start leaves one tick remaining, and completion occurs later. Loading an unlocked state must not recreate the historical event.
+
+> [!EXAMPLE]- Challenge: find every completion case
+> The two reachable charging states have zero or one charge and one tick remaining. Start, Recharge and Wait advance the countdown in each. Cancel does not. That gives six completion cases.
+
+The observation record is an educational fixture, not a prescription for an event bus or a real-time engine. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging gameplay behavior]].

@@ -65,3 +65,25 @@ Try this in a test graph. Start an action, cancel it before the wait finishes, a
 See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|feature contracts]] and [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|operation traces]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Separate validation from execution
+
+A designer builds a graph that checks whether a player can activate a healing station. The graph is called from the interaction prompt and the actual interaction. If checking eligibility also spends a resource, merely looking at the station may change the game.
+
+Give the two responsibilities separate entry points. An eligibility query should report the current answer without committing the healing operation. The execution path must still validate the current state, because the player could spend their last resource after the prompt was displayed.
+
+```mermaid
+flowchart TD
+    P["Prompt requests eligibility"] --> Q["Read current state"]
+    Q --> R["Display availability"]
+    I["Player interacts"] --> V["Validate again"]
+    V --> C{"Accepted?"}
+    C -->|Yes| X["Commit operation"]
+    C -->|No| F["Return reason"]
+```
+
+Suppose activation costs one battery and restores 20 health up to a maximum of 100. A player at 90 health with one battery can preview the prompt repeatedly without spending anything. If activation succeeds, they have zero batteries and 100 health. If another action consumes that battery first, execution must reject the request instead.
+
+The graph may share its validation logic, but the query is not a reservation or a promise that execution will succeed. Define whether full-health players are eligible before implementing that condition.
+
+Test repeated prompt refreshes, successful activation and a resource change between query and execution. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

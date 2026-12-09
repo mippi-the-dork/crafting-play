@@ -50,3 +50,22 @@ Ask which parts need to be shared before implementing a one-off. A quick test ca
 See [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening\|prototype hardening]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|authoring UX]] for the transition from experiment to feature.
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Specify behavior without accidentally specifying architecture
+
+Consider a dodge that grants protection for part of its duration. The combat designer wants the player to commit to a risky move, time it against an attack and recover afterward. A technical designer can turn that intent into a measurable contract without deciding how every character must store or evaluate protection.
+
+Suppose the authored reference timing is 0.60 seconds, with protection active from 0.10 seconds inclusive to 0.30 seconds exclusive. Those are fictional tuning values, not recommended defaults.
+
+| Time since dodge began | Protected? |
+|---:|---|
+| 0.09 s | No |
+| 0.10 s | Yes |
+| 0.29 s | Yes |
+| 0.30 s | No |
+
+This defines a 0.20-second protection interval. It does not decide whether the engine uses a gameplay ability, an animation notification, an action state or another supported implementation. That decision needs to account for simulation timing, interruption and the existing architecture.
+
+The gameplay designer owns the intended risk and feel; technical design can establish the fixture, expose the relevant parameters and test the implementation. Engineering owns architectural decisions that affect shared runtime guarantees. Animation and audio help communicate the timing. Actual ownership varies by team, so agree on it explicitly.
+
+If an animator changes the clip length, decide whether the gameplay interval stays fixed or scales with playback. Neither should happen accidentally. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing boundaries]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

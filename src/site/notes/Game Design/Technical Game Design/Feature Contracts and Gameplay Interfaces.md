@@ -113,3 +113,23 @@ Use the relay from [[Game Design/Learning Game Design/Cross-Discipline Design Pr
 The interface should allow a consumer to read current state even if it missed an earlier event. A relay that was already restored when the HUD was created should still display Restored. The one-time completion sound is different from the persistent restored state and should not replay merely because the HUD was rebuilt.
 
 Engineering chooses the interface and how it prevents a duplicate commit. The feature designer defines the behavior another system can rely on. A level author uses the approved contract instead of changing a private flag when an animation ends. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles#Keep a single source for the gameplay fact\|state ownership]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|the acceptance cases]].
+
+## Define what a caller may assume after partial success
+
+A crafting station requests four units of ore from an inventory. The station needs all four to start a recipe. An ordinary pickup, on the other hand, may accept as many units as fit. Sharing one inventory API doesn't mean these two features should share the same acceptance policy.
+
+Suppose the player owns three ore and the station owns none.
+
+| Contract | Inventory afterward | Station afterward | Recipe started? |
+|---|---:|---:|---|
+| All-or-nothing transfer of 4 | 3 | 0 | No |
+| Partial transfer, up to 4 | 0 | 3 | No |
+
+Both preserve the original three units. Only the second leaves material at the station, which creates additional questions about retrieval, cancellation and ownership if the station is destroyed. The difference is a design decision, not merely an implementation detail.
+
+Document whether rejection guarantees no committed change, whether partial acceptance is supported and how the caller learns the amount actually moved. A result such as "failed" is insufficient if some ore was already transferred.
+
+> [!WARNING] Don't compensate blindly
+> If a recipe start fails after a partial transfer, returning the originally requested four units would create an extra unit. Reconcile against the confirmed transfer instead.
+
+Test an empty inventory, exactly four units, three units and five units. For each, compare the total across both owners and the recipe state. If the recipe consumes ore upon starting, account for that consumption separately. Work with engineering on atomicity when multiple persistent owners must change together. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent state]].

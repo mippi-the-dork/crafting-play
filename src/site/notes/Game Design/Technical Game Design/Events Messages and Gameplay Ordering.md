@@ -67,3 +67,21 @@ flowchart TD
     F --> P["Feedback reacts"]
 ```
 
+## Bound the work produced by a chain of reactions
+
+A combat effect reflects damage back to its source. If both combatants have reflection, an ordinary hit might trigger a reflected hit, which triggers another reflected hit. The individual effect can be correct while their combination produces an unbounded chain.
+
+Decide whether reflected damage qualifies for additional reflection. For a fictional contract, use a 10-point original hit, 50% reflection, no rounding for this example, and a rule that reflected damage cannot itself reflect.
+
+| Resolution | Damage | Can produce reflection? |
+|---|---:|---|
+| Original hit on B | 10 | Yes |
+| Reflected hit on A | 5 | No |
+
+The chain ends after two resolved hits, for 15 total damage across the two characters. Without the eligibility rule, additional values of 2.5, 1.25 and so on are possible in this simplified model. A real implementation might round, cap or stop for other reasons, but none of those incidental details should define the intended interaction.
+
+Specify the origin and classification of secondary effects so listeners can make the correct decision. An origin identifier can help trace the complete chain. Engineering can determine how that information travels through the runtime.
+
+Test both characters reflecting, only the recipient reflecting and neither reflecting. Also test a reflected hit that defeats its recipient. Death notifications still need to follow the committed health result.
+
+See [[Game Design/Combat Design/Damage Health and Survivability|damage resolution]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|result contracts]].

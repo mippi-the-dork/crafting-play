@@ -77,3 +77,23 @@ Track which parts of the prototype are temporary. If an engineer replaces the in
 See [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Keep a reference fixture while replacing the implementation
+
+The team prototypes a pushable crate using a designer-authored movement graph. It feels good in a puzzle room, but the graph doesn't fit the project's shared movement architecture. Engineering replaces it.
+
+A useful reference is not simply a copy of the original graph. Capture the behaviors that made the prototype work, including measurable values where they matter and representative play conditions.
+
+| Reference case | Evidence to preserve |
+|---|---|
+| Start pushing | Input conditions, movement onset and feedback |
+| Stop pushing | Release behavior and stopping distance |
+| Push against a wall | Blocked movement and player response |
+| Resume after interruption | State, eligibility and control recovery |
+| Complete the original puzzle | Intended decisions and solution feasibility |
+
+Distinguish a strict rule from a feel target. A crate that must never pass through a locked wall has a strict behavioral constraint. The time it takes to accelerate may instead have an acceptable tuning range established through playtesting. Don't turn incidental prototype values into permanent requirements.
+
+Run the same reference cases against the replacement, then test new integration risks. If the new movement is smoother but changes the puzzle's timing, evaluate the design rather than declaring the change correct merely because the architecture is cleaner.
+
+Keep the fixture accessible to designers and QA. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].

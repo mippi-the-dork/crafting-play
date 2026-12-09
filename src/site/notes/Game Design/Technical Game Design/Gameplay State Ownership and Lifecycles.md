@@ -87,3 +87,31 @@ The gameplay state owner should expose the committed fact. Other components may 
 When loading a settled saved state, rebuild the presentation from the restored gameplay state. Do not trigger a second gameplay reward just because the presentation is being reconstructed. The design requirement is consistent behavior. Engineering determines how to persist the relevant state and protect its ownership.
 
 See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Agree on the committed result\|the event contract]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence#Build the world from the saved gameplay fact\|the world persistence example]].
+
+## Decide whether a fact belongs to an instance or a definition
+
+A level contains two doors created from the same reusable door definition. Both require a red key and have a two-second opening duration. The player opens Door A while Door B stays closed.
+
+The definition supplies the default requirements and timing. Each placed door owns or is associated with its own current gameplay state. Changing Door A's state must not change Door B merely because both reference the same definition.
+
+| Fact | Appropriate scope in this example |
+|---|---|
+| Default opening duration | Shared definition |
+| Current opening progress | Door instance |
+| Red key ownership | Player inventory |
+| Whether the door should remain open after loading | Persistent record associated with the placed door |
+| Position of the decorative indicator | Presentation derived from the instance |
+
+If the designer wants a level-wide security override, model that as an explicit shared fact. Both doors can evaluate it while preserving their individual opening states. Don't silently turn every door's local state into a global variable.
+
+```mermaid
+flowchart TD
+    D["Shared door definition"] --> A["Door A instance"]
+    D --> B["Door B instance"]
+    A --> OA["Open"]
+    B --> OB["Closed"]
+```
+
+Test two instances with identical definitions and different states. Save and restore them, then change only one. Verify that the shared definition hasn't been mutated. This fixture also reveals bugs that are invisible when testing one object in an empty room.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|Data-Driven Gameplay Definitions]] for the authoring distinction and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save behavior]] for stable instance identity.

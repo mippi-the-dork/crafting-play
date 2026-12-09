@@ -75,3 +75,21 @@ For the study path, see [[Game Design/Technical Game Design/Technical Game Desig
 
 Live reward recovery needs a stable claim identity across revisions. See [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and try [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Live Game Design Practice Exercise]].
 
+## Define the consistency boundary for a compound operation
+
+A player uses a key to open a permanent gate. Before the operation, the player owns one key and the gate is closed. After successful completion, the key is consumed and the gate is open.
+
+| Restored key count | Restored gate state | Interpretation |
+|---:|---|---|
+| 1 | Closed | Before operation |
+| 0 | Open | After operation |
+| 0 | Closed | Key lost without access |
+| 1 | Open | Access granted without consumption |
+
+For this fictional contract, only the first two combinations are valid snapshots of that operation. Writing the inventory and gate independently may expose an inconsistent intermediate combination if the process is interrupted. The design requirement is that recovery preserves one of the valid outcomes. The storage and transaction strategy belongs to engineering.
+
+Decide whether the operation can legitimately be interrupted before completion. If a player can cancel the gate animation but the key has already been consumed, specify what happens to the key and access state. That intermediate gameplay state might be valid, but it must be modeled explicitly rather than appearing as an accidental save inconsistency.
+
+Test loading before the action, after the committed result and at each supported save boundary during the action. Where interruption of storage is in scope, work with engineering and QA to test recovery from an incomplete write.
+
+This model does not prescribe database transactions or a particular save format. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery and compensation]] for related distinctions between an aggregate result and individual entitlements.

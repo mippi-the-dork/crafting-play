@@ -81,3 +81,32 @@ For a resource generator, batching may work if no other action depends on interm
 See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rate accumulation]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|resolution ordering]].
 
 For the study path, see [[Game Design/Technical Game Design/Technical Game Design\|Technical Game Design]].
+
+## Separate an input buffer from an action's eligibility
+
+An attack is recovering until simulation tick 12. The player requests another attack at tick 9. Rather than rejecting the input immediately, the game may retain it briefly and evaluate it when recovery ends.
+
+For this example, an input submitted at tick t remains valid through tick t + 3, inclusive. Evaluate the buffered input at tick 12 after recovery ends. Assume all other eligibility conditions are satisfied.
+
+| Input tick | Last valid tick | Can start at tick 12? |
+|---:|---:|---|
+| 8 | 11 | No |
+| 9 | 12 | Yes |
+| 10 | 13 | Yes |
+| 11 | 14 | Yes |
+
+At 60 simulation ticks per second, three ticks correspond to 0.05 seconds. The inclusive boundary is a deliberate rule; it isn't an argument for a particular simulation rate or buffer duration.
+
+```mermaid
+flowchart TD
+    A["Receive input"] --> B["Retain request until expiry"]
+    B --> C{"Action eligible?"}
+    C -->|Yes| D{"Still valid?"}
+    D -->|Yes| E["Consume and start"]
+    D -->|No| F["Discard"]
+    C -->|No| G["Check again while valid"]
+```
+
+Define whether a newer input replaces the buffered one, whether a stun clears it and which clock controls expiry during pause or slow motion. Otherwise the same buffer can cause surprising actions after a cutscene or interruption.
+
+Test the final valid tick and the first expired tick. Then evaluate the actual feel under realistic input conditions. The fixture verifies the rule, not whether the chosen buffer feels good. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].
