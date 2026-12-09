@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-assistance-and-player-control/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on balancing automatic camera behavior with deliberate player input.
+> **Status: Polished.** Chapter on balancing automatic camera behavior with deliberate player input.
 
 A player rotates the camera to look at a landmark, and the game turns it back toward the path. That automatic behavior may have been intended to help navigation. In this situation it makes exploration harder.
 
@@ -80,3 +80,19 @@ Think of assistance as a request with an owner and a reason. A follow camera wan
 Suppose you try a grace window of 0.6 s and a recenter speed of 90 degrees/s. Returning from a 45-degree yaw error takes a further 0.5 s at constant rate, so the earliest alignment under those assumptions is 1.1 s after manual input stops. Test whether that conflicts with the next decision. These are not universal settings.
 
 Log the winner of the authority decision, desired angle and actual angle. A camera that seems to ignore input might actually be following an authored volume with the wrong priority. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] to settle when priorities change. When an observer supplies a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], explicitly decide whether the player can steer the observer's gaze at all.
+
+## Specify a recenter interruption trace
+
+Suppose manual look ends at time 0, with the camera 45 degrees away from its desired heading. The character moves continuously. Retain the 0.6 s grace interval and constant 90 degrees/s recentering speed from the example above. At 0.8 s the player resumes manual look, then stops again at 1.0 s, leaving a new heading error of 30 degrees.
+
+| Time | Expected owner or result |
+|---:|---|
+| 0 to 0.6 s | Preserve manual orientation. |
+| 0.6 to 0.8 s | Follow owns yaw; closes 18 degrees. |
+| 0.8 to 1.0 s | Manual look owns yaw. |
+| 1.0 to 1.6 s | New grace interval; preserve new orientation. |
+| About 1.93 s | Alignment reached if target stays still. |
+
+This model treats the manual takeover as immediate, cancels the old recenter request and starts a fresh grace period on release. It doesn't account for acceleration, frame quantization, collision or a moving target. Verify that the old blend can't continue to alter orientation when the player is in control.
+
+Test opposite-direction input, a target crossing behind the character and a stop during recentering. Decide whether alignment stops if the character stops moving. If the player can explicitly recenter while stationary, define that as a separate request. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|mode handoffs]].

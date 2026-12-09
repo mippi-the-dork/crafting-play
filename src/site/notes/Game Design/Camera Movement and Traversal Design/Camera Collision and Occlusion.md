@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-collision-and-occlusion/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on maintaining useful visibility around geometry and other subjects.
+> **Status: Polished.** Chapter on maintaining useful visibility around geometry and other subjects.
 
 The character fits through a doorway, but the camera doesn't. When the player tries to turn, the view snaps into the character's back and hides the exit.
 
@@ -68,3 +68,22 @@ For a hypothetical return speed of 4 m/s with an unobstructed path, recovering t
 Use hysteresis when a boundary flickers. That means the rule for leaving a state differs from the rule for entering it. For example, safety retraction happens immediately but optional outward recovery waits for stable clearance. Don't delay an inward correction to achieve a smooth transition.
 
 Test the camera against thin posts, foliage, low ceilings and other characters. A collision sweep around the camera origin doesn't guarantee that the near clipping plane avoids every visible surface. Keep collision legality, target visibility and unintended information exposure as separate tests. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|composition]].
+
+## Test retraction independently from extension
+
+In the following paper model, the desired rig length is 3 m. The collision query provides a maximum legal length for the current rig path, already accounting for clearance. The camera retracts immediately when necessary. It extends by at most 0.4 m per update, and only when clearance has been continuous for two successive updates. Use a 0.1 s update interval.
+
+| Update | Legal length | Resolved length |
+|---:|---:|---:|
+| Start | 1 m | 1 m |
+| 1 | 3 m | 1 m |
+| 2 | 3 m | 1.4 m |
+| 3 | 1.2 m | 1.2 m |
+| 4 | 3 m | 1.2 m |
+| 5 | 3 m | 1.6 m |
+
+A retraction resets the clearance count. For this particular fixture, full 3 m clearance is required to count an update toward extension. A game could permit extension to a partial legal distance instead. Specify the policy explicitly.
+
+This is a scalar length test along a fixed path. It doesn't establish that a rotating rig or the swept recovery path is collision-free. If no valid pose exists, use the fallback policy rather than hiding the problem inside the interpolation.
+
+In the debug capture, show the requested rig, legal length, resolved pose and visibility tests separately. A visible camera position isn't proof that an enemy, exit or landing is readable. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|framing checks]] to test that second requirement.

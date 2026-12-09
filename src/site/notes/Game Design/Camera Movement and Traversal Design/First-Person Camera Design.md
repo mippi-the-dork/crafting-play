@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/first-person-camera-design/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on first-person viewing, aiming and perception.
+> **Status: Polished.** Chapter on first-person viewing, aiming and perception.
 
 A first-person camera usually puts the viewpoint close to the character's eyes. The player gets a direct view of the world but has less information about their own body, feet and nearby surroundings.
 
@@ -57,3 +57,22 @@ If aiming uses a ray through the center of the view followed by a shot from the 
 Mouse displacement and stick deflection are different signals. A mouse reports movement over an interval, while a held stick commonly requests angular velocity. Don't multiply a mouse delta that's already accumulated for the frame by the frame duration again. A stick commanding 120 degrees per second at full deflection takes 0.75 s for a 90-degree turn, ignoring acceleration and limits.
 
 Check sensitivity across target refresh rates, FOV settings and supported aim modes. Keep the pitch limits and camera offsets clear in the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|contract]]. If considering an alternative view through another character, see [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person camera design]] rather than treating it as a first-person offset.
+
+## Check the intent ray against the action path
+
+Imagine a first-person aiming system with the camera at (0, 0), looking along the positive y-axis. The muzzle is offset by 0.4 m to the right, at (0.4, 0). The intended hit point is (0, 8), in meters. Treat the shot as a straight line for this example.
+
+At a distance of 2 m forward, the camera's ray is still at x = 0. The muzzle-to-target line is at x = 0.3 m. A pillar occupying x = 0.25 to 0.35 m at that distance blocks the shot without blocking the aim ray.
+
+| Test | Expected under this rule |
+|---|---|
+| No pillar | Aim and shot reach the target. |
+| Pillar across shot path only | Shot hits pillar; obstruction cue appears. |
+| Pillar across view ray | Aim query selects the nearer obstruction. |
+
+The example ignores projectile radius, gravity and travel time. A projectile game may require a different solution for the intended target. Work with the engineer on the actual hit and obstruction queries; design the feedback for the mismatch.
+
+> [!tip]
+> Don't move the crosshair to hide a collision problem without deciding what it means to the player. Aiming at one point and firing toward another can be a deliberate rule, but the player needs a way to learn it.
+
+See [[Game Design/Combat Design/Ranged Combat Design|ranged combat]] for the difference between the intended aim point and the resolved attack.

@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/top-down-side-scrolling-and-fixed-cameras/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on constrained views, screen-relative movement and authored framing.
+> **Status: Polished.** Chapter on constrained views, screen-relative movement and authored framing.
 
 Giving players a free camera isn't always useful. A puzzle might work because everyone sees the same relationships. A platformer might need an automatic view that leaves room ahead of the character.
 
@@ -26,7 +26,7 @@ Instead of following every tiny motion, a side-scrolling camera can allow the ch
 
 A camera can also place more of the view in the direction of intended movement. If it switches immediately whenever the player taps the other direction, the view may jerk back and forth. Use a rule that reflects meaningful movement direction, intentional inspection or a short delay.
 
-Don't assume that centering the character is always the right framing. Test ascent, descent, reverse movement and enemies approaching from behind. Itay Keren's *Scroll Back: The Theory and Practice of Cameras in Side-Scrollers* (2015) discusses examples of camera windows, forward focus and other techniques tailored to gameplay.
+Don't assume that centering the character is always the right framing. Test ascent, descent, reverse movement and enemies approaching from behind. Itay Keren's [*Scroll Back: The Theory and Practice of Cameras in Side-Scrollers*](https://media.gdcvault.com/gdc2015/presentations/Keren_Itay_ScrollBack.pdf) (2015) discusses examples of camera windows, forward focus and other techniques tailored to gameplay.
 
 ## Manage changes in view
 
@@ -51,3 +51,21 @@ Now test a falling character. If the camera always keeps them centered verticall
 | Fixed room cut | Held directional input follows the documented rule. |
 
 For top-down views, a tall foreground wall can hide a player standing behind it even when both remain inside the camera's bounds. Test selective fading or an outline against the information the rules permit. A fixed camera is still an external camera, unless it specifically represents another subject's viewpoint as in [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person perspective]].
+
+## Work through a camera window
+
+In an orthographic side-view prototype, the camera shows a 20 m horizontal span. The window extends from 35% to 65% of the screen. With the camera initially centered at world x = 0, the window corresponds to x = -3 m through +3 m. It moves only enough to restore the character to a window edge.
+
+| Character world x | Camera center x | Character screen x |
+|---:|---:|---:|
+| 0 m | 0 m | 50% |
+| 2 m | 0 m | 60% |
+| 5 m | 2 m | 65% |
+| 0 m | 2 m | 40% |
+| -3 m | 0 m | 35% |
+
+These are successive positions, not independent samples. The camera remembers its previous position. The example has no smoothing or world boundaries; either can affect the result.
+
+For a shared-screen camera, consider the horizontal distance between two players as well as the rendered size of each player. If the camera must show both with 2 m of margin on each side, a 12 m separation requires a visible width of at least 16 m. Once the maximum permitted width is reached, decide whether to restrict separation, split the view or change the activity's rules. Don't quietly let one player disappear.
+
+Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|composition]] for the information requirement and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control|camera assistance]] for transition rules.

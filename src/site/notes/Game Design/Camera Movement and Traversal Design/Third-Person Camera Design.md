@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/third-person-camera-design/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on follow, orbit, shoulder and target-aware cameras.
+> **Status: Polished.** Chapter on follow, orbit, shoulder and target-aware cameras.
 
 A third-person camera lets the player see the character and nearby space. That can make movement and combat easier to read, but it introduces another moving object that needs to fit into the world.
 
@@ -58,4 +58,18 @@ That last case can become a [[Game Design/Camera Movement and Traversal Design/S
 
 Build a corner with a narrow entry, a target just beyond the corner and a wall behind the player. Compare two shoulder offsets with the same FOV and input sensitivity. Enter from both sides, strafe against the near wall and switch shoulders while tracking the target.
 
-Use the same path at walking and sprinting speed. A 0.2 s pure follow delay at 6 m/s would leave a 1.2 m gap along a straight path. A smoothed follow rig isn't generally a pure delay, so measure the actual lag during turns and starts instead of assuming this equation describes it. Epic Games' *Camera Components* documentation describes spring arm retraction and lag as separate tools. They need separate tuning and a policy for [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|obstruction]].
+Use the same path at walking and sprinting speed. A 0.2 s pure follow delay at 6 m/s would leave a 1.2 m gap along a straight path. A smoothed follow rig isn't generally a pure delay, so measure the actual lag during turns and starts instead of assuming this equation describes it. Epic Games' [*Camera Components* documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-components?application_version=4.27) (Unreal Engine 4.27) describes spring arm retraction and lag as separate tools. They need separate tuning and a policy for [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|obstruction]].
+
+## Choose what a shoulder swap preserves
+
+Suppose an external camera is 0.5 m to the right of its centered position. It looks straight forward. A target lies 10 m ahead of the centered position. To center the target, the camera needs to turn about 2.86 degrees left from that straight orientation. After switching to a 0.5 m left offset, it needs to turn about 2.86 degrees right. These are ideal horizontal angles on a plane with no obstruction.
+
+| Policy during swap | Consequence |
+|---|---|
+| Preserve world aim point | Adjust the view direction toward the existing point. |
+| Preserve view rotation | The center ray shifts sideways by 1 m. |
+| Preserve target identity | Track the target if still valid; define target-loss behavior. |
+
+None of these policies guarantees that a projectile has a clear muzzle path. A shoulder swap can also be blocked by geometry. Test the swap while standing at each side of a door, aiming at a moving target, and retracting the camera. Verify that a refused swap doesn't silently move the reticle or change the active shoulder.
+
+See [[Game Design/Camera Movement and Traversal Design/First-Person Camera Design|first-person aim alignment]] and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control|camera priorities]].

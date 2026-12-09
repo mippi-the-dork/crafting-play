@@ -18,7 +18,7 @@ That's the kind of relationship we're referring to here as second-person perspec
 
 A camera looking at the front of your character is still third-person if the camera is an independent external rig. If you take control of the guard and see through their eyes, that's first-person play as the guard. Second-person narration, where a story addresses you as "you," is another concept entirely.
 
-A recognizable example to study is the mission *The Target* in Ubisoft Reflections' *Driver: San Francisco* (2011), where the player's car is viewed from the pursuing vehicle. Look at how the relationship between the two vehicles changes what the player can see and how they judge the road. The term second-person is an interpretation of that arrangement, not a claim that the developers classified the game under that label. Brendan Keogh discusses this split between the viewed body and the controlled body in *A Sum of Parts: Watching You Play* (2012).
+A recognizable example to study is the mission *The Target* in Ubisoft Reflections' *Driver: San Francisco* (2011), where the player's car is viewed from the pursuing vehicle. Look at how the relationship between the two vehicles changes what the player can see and how they judge the road. The term second-person is an interpretation of that arrangement, not a claim that the developers classified the game under that label. Brendan Keogh discusses this split between the viewed body and the controlled body in [*A Sum of Parts: Watching You Play*](https://gameranx.com/features/id/7972/article/a-sum-of-parts-watching-you-play/) (2012), a firsthand critical account of the sequence, not developer documentation.
 
 ## Why make the split?
 
@@ -75,3 +75,19 @@ Capture requested direction, robot velocity, observer heading, visibility and th
 Keep the option to use a stable external view or another accessible alternative where the mechanic permits it. Unexpected observer motion can be uncomfortable, so test the presentation with [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]] and don't require people to continue if they feel unwell.
 
 For a related paper exercise, try the observer-basis variant of [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]]. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs interaction modes]] to plan entry, exit and restoring control when the observer is lost.
+
+## Test a turn without changing character facing
+
+Use north as the positive y-axis and east as the positive x-axis. The observer begins looking north, then turns clockwise through 90 degrees while the player holds full forward. A character-relative controller keeps the original character facing north. An observer-relative controller changes its requested world direction as the observer turns.
+
+| Observer heading | Character-relative forward | Observer-relative forward |
+|---:|---|---|
+| 0 degrees | North | North |
+| 45 degrees | North | Northeast |
+| 90 degrees | North | East |
+
+At 4 m/s, the observer-relative request at 45 degrees has two components of about 2.83 m/s. Total requested speed is still 4 m/s. The actual motion depends on the controller's acceleration and collisions.
+
+A third possible mapping locks the world direction when the player first presses forward and updates it only after neutral input. Test release and renewed input as separate events rather than assuming the camera cut resets every input.
+
+If the observer disappears, define the replacement view, the controlled subject and the input basis together. If it is impossible to offer a useful view without revealing hidden information, give the player a defined way to stop or exit the activity. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs specifications]] to document that contract.

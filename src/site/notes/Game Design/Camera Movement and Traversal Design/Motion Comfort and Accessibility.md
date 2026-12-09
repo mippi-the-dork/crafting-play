@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/motion-comfort-and-accessibility/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on reducing avoidable barriers in movement, camera behavior and controls.
+> **Status: Polished.** Chapter on reducing avoidable barriers in movement, camera behavior and controls.
 
 Some players can enjoy a fast game but can't play for long when the camera shakes, swings or moves with every step. Others can track the scene but struggle with the precise stick motions required to keep the camera and character pointed in useful directions.
 
@@ -64,3 +64,21 @@ Check how the options interact. A wide FOV may improve peripheral awareness whil
 For [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer-driven views]], separate the observer's essential orientation from decorative head motion. Consider a stable alternate camera or reduced observer motion mode if the mechanic can support it. In a test session let participants choose settings before movement begins and stop without penalty. Don't use discomfort as a difficulty measurement.
 
 Work with [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] to plan sessions and preserve participant choice.
+
+## Test the information that survives a settings change
+
+Imagine a melee prototype where a successful guard break produces a camera shake, a distinct enemy stagger pose and an optional sound. The shake is presentation only. The same attack, stagger duration and recovery permissions apply regardless of presentation settings.
+
+| Configuration | What to verify |
+|---|---|
+| Shake on, audio on | Guard break and recovery can be recognized. |
+| Shake off, audio on | Stagger remains visible; sound remains available. |
+| Shake off, audio off | Stagger or another visible cue is still readable. |
+| Reduced automatic motion | Cue remains available in the resulting view. |
+
+Don't interpret this list as proof of accessibility for every player. A player who cannot rely on the visible cue needs another usable method. Test cue recognition with the intended audience and available access options. Record whether the person could recognize the state before needing to act, rather than only whether the settings toggle worked.
+
+> [!tip]
+> Let players change a motion setting before the first scene that needs it. Verify the selected setting after respawn, camera transitions, pause, loading a save and a new session. A setting that works only in the menu preview hasn't been fully tested.
+
+Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|the shared 3Cs contract]] to identify which presentation effects may change without altering the action's authoritative rules.

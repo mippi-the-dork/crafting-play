@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/camera-framing-and-composition/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on helping players see the information relevant to their next decision.
+> **Status: Polished.** Chapter on helping players see the information relevant to their next decision.
 
 A camera can make a game look beautiful and still be wrong for play. The player needs room to anticipate movement, see threats and understand where they are.
 
@@ -54,3 +54,18 @@ For a side-scroller prototype, try keeping the character between 25% and 45% of 
 Keep the character's visible size as another variable. Zooming out to show every enemy may reduce each attack tell to a handful of pixels. Record the actual image at the smallest supported output size and compare recognition with the intended audience.
 
 In a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], the observer's behavior becomes part of composition. If the observed character moves out of frame, the answer may be a change to observer behavior rather than a new camera offset.
+
+## Budget distance for the next decision
+
+Return to the straight-path example. Assume a flat unobstructed route, instantaneous response to the brake command, constant movement speed before braking and constant braking magnitude of 10 m/s². Give the player a trial decision interval of 0.5 s between first seeing a recognizable cue and issuing that brake command.
+
+| Approach speed | Distance before braking | Braking distance | Minimum cue distance |
+|---:|---:|---:|---:|
+| 4 m/s | 2 m | 0.8 m | 2.8 m |
+| 6 m/s | 3 m | 1.8 m | 4.8 m |
+
+Add the two distances when estimating the earliest required reveal. A cue visible 4 m ahead meets the first condition but not the second under these assumptions. The 0.5 s interval is a prototype test condition, not a measured human reaction time or an accessibility standard.
+
+If the camera can't reveal a hazard early enough, consider geometry, look-ahead, advance audio or another readable cue, or a lower approach speed. Increasing visibility without maintaining recognizable detail doesn't solve the problem.
+
+See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|braking estimates]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]] to check the actual controller.
