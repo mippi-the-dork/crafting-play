@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/traversal-mechanics-and-abilities/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on traversal as a system of capabilities and route choices.
+> **Status: Polished.** Chapter on traversal as a system of capabilities and route choices.
 
 Traversal is more than getting the player from one location to another. It can be the game itself. Grappling, swimming, climbing, flying, sliding and dashing change which routes are possible, how long they take and what the player risks along the way.
 
@@ -41,3 +41,22 @@ Use a small route graph before building the new ability everywhere. Imagine a co
 Test traversal combinations with an explicit ability budget. Suppose a dash adds 3 m of direct horizontal displacement to a 4 m ideal jump without changing airtime or horizontal speed. Under those simplified assumptions the range becomes 7 m. If the dash instead replaces existing velocity for part of the flight, that addition isn't valid. Measure each combination.
 
 Check ability cooldown, charge consumption and reset triggers when landing on moving or temporary surfaces. A reset on any contact could allow infinite chaining off a wall if you only meant grounded landings. Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state contracts]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|route networks]] to examine the content impact.
+
+## Track ability charges along a route
+
+A movement budget can make two geometrically reachable routes play differently. Imagine a character that can dash once before touching approved ground. In this paper example, the dash crosses one marked connection. A wall grip is not approved ground, and only standing on the balcony restores the charge.
+
+```mermaid
+%%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
+flowchart TD
+    A["Start: 1 charge"] -->|"Dash"| B["Wall grip: 0"]
+    B -->|"Climb"| C["Balcony: refill"]
+    C -->|"Dash"| D["Roof"]
+    B -.->|"Needs charge"| D
+```
+
+The route from the grip directly to the roof is not currently legal, even though the roof is within geometric dash range. A climb to the balcony restores the charge and opens the second dash. If any wall contact also refills it, the direct grip-to-roof path becomes legal and the balcony is no longer required.
+
+Test the route as location plus charge, not location alone. If a failed dash consumes its charge, include a recovery route or explicitly accept the risk of failure. Test the reset event on moving platforms, temporary surfaces and interrupted landings. [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|Graphs Paths and Reachability]] describes why state matters when evaluating reachability.
+
+A useful traversal spec identifies the legal route and the combinations that create new ones. A geometry-only test cannot establish whether the intended resource restriction survived.

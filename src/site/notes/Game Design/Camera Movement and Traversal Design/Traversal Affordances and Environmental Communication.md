@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/traversal-affordances-and-environmental-communication/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on helping players predict how surfaces and routes can be used.
+> **Status: Polished.** Chapter on helping players predict how surfaces and routes can be used.
 
 When a player sees a waist-high wall, they may expect to climb over it. The wall's appearance suggests an action. If the game refuses every attempt without explaining why, the player learns to probe the environment rather than trust what it communicates.
 
@@ -47,4 +47,20 @@ Use actual attempts afterward. A player may correctly identify a climbable ledge
 
 Make a shared rule sheet for art and level design. A rough stone material might indicate climbable rock only when paired with suitable geometry. If the intended rule is that all rocks of that material are climbable, dressing a blocked route with it creates an exception players must memorize. Change the art or communicate the restriction.
 
-The distinction between possible actions and their perceptible cues is explored in Don Norman's [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/). Apply it alongside the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement envelope]] rather than treating a painted mark as eligibility itself.
+The distinction between possible actions and their perceptible cues is explored in Don Norman's [*The Design of Everyday Things*](https://jnd.org/books/the-design-of-everyday-things-revised-and-expanded-edition/). Norman also discusses action possibilities and perceptible cues in his publicly available essay [*Affordances and Design*](https://jnd.org/affordances-and-design/). Apply these ideas alongside the [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement envelope]] rather than treating a painted mark as eligibility itself.
+
+## Test a restriction without changing the visual language
+
+Consider two ledges with matching handholds. One has clear space above it; the other has an overhang that prevents the game's normal standing mantle. If the character can grab both but cannot mantle the second, the handholds haven't necessarily lied about climbing. The problem is whether the player can understand the difference between grabbing and completing the climb.
+
+A matching test fixture can separate the cues:
+
+| Fixture | Grab | Stand on top |
+|---|---|---|
+| Clear ledge | Yes | Yes |
+| Low overhang | Yes | No |
+| Decorative ledge without grip | No | No |
+
+Ask players what they expect to happen at each ledge. Record the prediction before the attempt, the actual eligibility result and what they thought caused a refusal. If they understand that the overhang blocks standing but don't see it before committing, review the approach view rather than changing the handhold design.
+
+Don't treat one correct attempt as proof that the rule was learned. Change the environment dressing and approach direction while keeping the same eligibility conditions. Test equivalent cues without relying on color alone. See [[Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting|climb and mantle contracts]].

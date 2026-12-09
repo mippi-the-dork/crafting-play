@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/3cs-interaction-modes/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on coordinating the 3Cs when gameplay changes interaction modes.
+> **Status: Polished.** Chapter on coordinating the 3Cs when gameplay changes interaction modes.
 
 The normal movement controller may be excellent, but the character stops obeying it when aiming, climbing or interacting. That's often where 3Cs problems become visible. The game changes what a player can do, what they can see and what their input means at the same time.
 
@@ -132,3 +132,22 @@ Use one record for each supported transition. Fill in the outgoing and incoming 
 ```
 
 Run the same record against a normal exit and a forced interruption. If either case changes the rules, record the difference rather than adding an exception that only exists in code.
+
+## Resolve late events from a mode that already ended
+
+Imagine the mantle animation sends a completion event after a hit has canceled it. If that event restores the exploration camera regardless of the current mode, it could override the recovery camera or even a newly accepted mantle.
+
+For this example, give each accepted mantle a distinct action identity. Completion applies only to the still-active action. A forced interruption invalidates that identity before choosing the next movement state and camera policy.
+
+| Event | Expected result |
+|---|---|
+| Accept mantle A | A owns traversal motion. |
+| Hit cancels A | Recovery owns motion; A is no longer active. |
+| Completion for A arrives | Ignore it. |
+| Recover, accept mantle B | B owns traversal motion. |
+| Another completion for A arrives | B remains active. |
+| Completion for B arrives | Resolve B's valid exit. |
+
+The identity is a way to describe the rule, not a required implementation. The important requirement is that an old callback cannot change a newer action's rules. Have engineering help establish which events can arrive late and expose the active action and mode in the test capture.
+
+Check the corresponding movement transitions in [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|Locomotion States and Transitions]] and define how pending input is treated using [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics|input buffering]].

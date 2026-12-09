@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/climbing-mantling-and-vaulting/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on crossing obstacles with explicit movement contracts.
+> **Status: Polished.** Chapter on crossing obstacles with explicit movement contracts.
 
 A ledge grab that works nine times out of ten can make every ledge feel unreliable. The player doesn't know whether they mistimed the input, approached at the wrong angle or encountered an object the game doesn't allow them to climb.
 
@@ -55,3 +55,20 @@ flowchart TD
 Test the destination as well as the path. A mantle can be legal to reach but impossible to finish because an overhang prevents standing or an actor occupies the landing. Decide whether a crouched finish is supported, or require standing clearance before accepting the input.
 
 With a moving ledge, determine whether the target position remains fixed in world space or follows the obstacle. Check animation contact, body clearance and camera framing throughout the motion. Don't promise every height just because the animation can stretch to reach it. Use [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|metrics]] to define the validated envelope.
+
+## Test eligibility before selection
+
+Suppose your mantle prototype accepts ledges between 0.6 and 1.4 m above the character's feet, inclusive, and requires 1.8 m of standing clearance at the destination. Both a clear swept path and a valid approach are mandatory. These are example measurements, not universal character metrics.
+
+| Candidate | Height | Clearance | Path clear |
+|---|---:|---:|---|
+| A | 1.4 m | 1.8 m | Yes |
+| B | 1.2 m | 1.7 m | Yes |
+| C | 0.59 m | 2.0 m | Yes |
+| D | 1.0 m | 2.0 m | No |
+
+Assume all candidates pass approach requirements. Only A is eligible. A ranking rule that prefers the closest candidate must not select an illegal one before evaluating those conditions. Test just below and above each threshold as well as the exact boundary.
+
+Now suppose A becomes blocked after the action starts. The game must decide whether to stop at the last legal position, return to a still-valid hanging pose or enter an explicitly defined recovery. Don't teleport to B as an accidental side effect of rerunning the ranking algorithm. Retargeting during traversal needs its own allowed conditions and readable motion.
+
+Keep the fixture for future collision and animation revisions. When a character changes size, rerun these cases and the [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|movement transition]] and camera tests before changing the approved ledge range.

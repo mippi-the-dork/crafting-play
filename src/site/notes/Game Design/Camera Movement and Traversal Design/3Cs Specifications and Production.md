@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/3cs-specifications-and-production/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on documenting, owning and maintaining the 3Cs as a shared design contract.
+> **Status: Polished.** Chapter on documenting, owning and maintaining the 3Cs as a shared design contract.
 
 If the gameplay designer changes jump speed, who tells the level designer? If a camera designer changes how the view rotates, who checks that the input mapping remains predictable?
 
@@ -97,3 +97,18 @@ This is a reference for [[Game Design/Camera Movement and Traversal Design/Secon
 Store the accepted parameters in the data that actually drives the controller, with this page documenting meaning, units and dependencies. Don't ask the level designer to copy values manually into three unrelated spreadsheets.
 
 Review changes with the people whose work depends on the old behavior. If an artist needs a different camera pivot to improve a shot, test what that does to aim, occlusion and authored visibility before approval. Keep the old build or data version available so QA can reproduce a regression. A decision is only ready for content production once its affected cases have an owner and the open risks are recorded.
+
+## Distinguish an approved metric from a tuning target
+
+Suppose a platforming game has approved a 1.0 m stopping envelope at 4 m/s, measured from the controller's response to release to the first stationary update. A new sprint tuning proposes 6 m/s without changing the old 10 m/s² braking magnitude. The ideal stopping distance goes from 0.8 m to 1.8 m. To stop from 6 m/s within 1.0 m under constant braking, the braking magnitude would need to be at least 18 m/s².
+
+That doesn't establish the new tuning as approved. The stronger braking might undermine the weight the designer wants, and the extra speed still changes approach timing. There are several possible decisions:
+
+- Keep the existing approved sprint metrics.
+- Change braking and test the feel and stopping envelope again.
+- Change the envelope and review affected content before approving it.
+
+Record a single current approved value or range, a separate candidate, the affected fixtures, and the outcome of regression testing. If the new proposal fails, don't silently replace the approved reference. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting|movement tuning]] for comparing changes with the same starting conditions.
+
+> [!tip]
+> A level designer needs to know the dependable movement envelope, not every experimental slider value. Keep the experimental profile available to gameplay design and QA, but make the approved profile easy to identify in the tools.

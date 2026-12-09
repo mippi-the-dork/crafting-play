@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/jump-design-and-trajectories/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on choosing jump height, timing, reach and landing behavior.
+> **Status: Polished.** Chapter on choosing jump height, timing, reach and landing behavior.
 
 A jump has several jobs. It needs to move the character, feel responsive, show a readable trajectory and give the player enough information to judge where they'll land.
 
@@ -63,7 +63,7 @@ But a jump that is physically capable of crossing a gap isn't automatically reli
 
 Use a measured launch and landing envelope for the actual collision shape. Include standing jumps, running jumps, different approach angles, low ceilings, slopes and moving platforms. Check what happens when a player jumps against a wall or reaches a platform just short of the top.
 
-See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving mechanics]] for input timing and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for translating a jump into playable geometry. Kyle Pittman's *Math for Game Programmers: Building A Better Jump* (GDC, 2016) is further reading on designer-facing jump parameters and variations.
+See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving mechanics]] for input timing and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for translating a jump into playable geometry. Kyle Pittman's [*Math for Game Programmers: Building A Better Jump*](https://media.gdcvault.com/gdc2016/Presentations/Pittman_Kyle_BuildingBetterJump.pdf) (GDC, 2016) is further reading on designer-facing jump parameters and variations.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
@@ -80,4 +80,20 @@ For an ideal jump beginning at height 0 with upward speed 5 m/s and downward acc
 
 This assumes no earlier collision or landing on other geometry. You can't use the same maximum gap number for both elevations.
 
-Vary jump release time to test short hops separately from full jumps. Kyle Pittman's *Math for Game Programmers: Building A Better Jump* (GDC 2016) discusses designer-defined trajectories and changing ascent or descent behavior. Treat the model as a starting point, then measure actual collision and movement. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]].
+Vary jump release time to test short hops separately from full jumps. Pittman's presentation discusses designer-defined trajectories and changing ascent or descent behavior. Treat the model as a starting point, then measure actual collision and movement. See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard]].
+
+## Calculate a usable landing interval
+
+For the raised landing example above, assume an ideal point character with no air steering. The landing surface begins 2.8 m from takeoff and ends at 3.6 m. Reserve 0.2 m at either edge as a design margin for this prototype. The desired descending contact position is therefore between 3.0 and 3.4 m.
+
+At the descending crossing time of 0.8 s, divide each distance by that time. The ideal launch speed interval is 3.75 to 4.25 m/s.
+
+| Constant horizontal speed | Position at descending crossing | Result |
+|---:|---:|---|
+| 3.5 m/s | 2.8 m | Outside margin |
+| 4.0 m/s | 3.2 m | Inside margin |
+| 4.5 m/s | 3.6 m | Outside margin |
+
+This is a point-trajectory design exercise, not a collision acceptance test. The actual character's collision dimensions, approach, edge contact, landing detection and braking after contact determine whether a landing is usable. If the target is above the apex there is no crossing at all; if it's at the apex, the crossing has zero vertical speed and may not count as a valid descending landing.
+
+Try moving the platform farther away without changing its width. The ideal interval shifts to higher speeds, but its width remains the same at the same crossing time. This helps distinguish a jump that demands a faster approach from one that demands more precise speed control.

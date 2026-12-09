@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/player-movement-fundamentals/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on movement as a set of choices rather than just a speed value.
+> **Status: Polished.** Chapter on movement as a set of choices rather than just a speed value.
 
 Movement creates time, distance and opportunity. A player deciding whether to retreat, jump a gap or cross an exposed corridor relies on an expectation of how their character moves.
 
@@ -49,3 +49,24 @@ A movement request can be rejected without being lost. For instance, movement in
 For a moving platform, suppose it travels east at 2 m/s and the character runs east relative to it at 3 m/s. Their world speed is 5 m/s while those velocities stay constant. If the jump inherits all platform velocity, the initial horizontal world speed is also 5 m/s. If it inherits none, the initial value is 3 m/s. Those are two example rules, not automatic engine behavior. The same platform can become a moving launch pad under one rule and a simple transport under another.
 
 Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] and [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|jump trajectories]] to explore the consequences.
+
+## Decide what full input means
+
+A keyboard player holds forward and right. If each axis independently requests 4 m/s, the resulting diagonal speed is about 5.66 m/s. If the design calls for a maximum planar speed of 4 m/s in any direction, clamp the length of the input vector to 1 before multiplying it by speed. Don't normalize every nonzero analog input, or a slight stick movement will command full speed.
+
+| Input (right, forward) | Requested speed after clamp |
+|---|---:|
+| (0, 0) | 0 m/s |
+| (0, 0.5) | 2 m/s |
+| (1, 0) | 4 m/s |
+| (1, 1) | 4 m/s |
+
+This assumes a linear input response after any dead zone and a horizontal movement plane. The actual displacement may be smaller because of acceleration and collision. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play|control design]] for input shaping and reference frames.
+
+## Separate speed, facing and travel direction
+
+In an exploration game, facing might follow travel. In an aiming mode, facing might follow the target instead. A character can move sideways at 3 m/s while looking forward. Don't reduce movement to a single speed value and a single rotation if strafing matters.
+
+Build a lane with a right-angle turn, a steep ramp and a moving platform. Repeat the same full input from rest and at maximum speed. Record requested velocity, achieved velocity, facing, support and collision. Then repeat with a half-strength stick input. If the difference is unclear, check both the input curve and the acceleration policy before changing level dimensions.
+
+For a 30-degree ramp, traveling 4 m along the ramp covers about 3.46 m horizontally and gains 2 m vertically. A controller that instead maintains 4 m of horizontal displacement gains about 2.31 m and travels about 4.62 m along the ramp. Both are legitimate design choices. Specify which distance is meant when a level designer asks how far the player can travel in a second.

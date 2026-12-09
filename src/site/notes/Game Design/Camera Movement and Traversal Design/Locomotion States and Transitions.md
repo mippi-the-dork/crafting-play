@@ -2,7 +2,7 @@
 {"dg-publish":true,"permalink":"/game-design/camera-movement-and-traversal-design/locomotion-states-and-transitions/","dg-note-properties":{}}
 ---
 
-> **Status: Needs Polish.** Working chapter on defining valid movement states, permissions and interruptions.
+> **Status: Polished.** Chapter on defining valid movement states, permissions and interruptions.
 
 A player jumps, catches a ledge, presses attack and then gets hit by an enemy. Which system controls their movement at that point? Can they fall? Can they attack again before landing?
 
@@ -63,3 +63,23 @@ This is a design decomposition, not an instruction to implement four state machi
 Suppose a mantle completes on the same update a knockback is received. If the knockback wins, invalidate the mantle completion request, resolve the character's physical support and evaluate the next legal movement state. Don't restore grounded control simply because the old mantle expected a grounded destination.
 
 Use a state trace with the reason for each transition. If the character is stuck, identify which exit condition never became true. Include targets disappearing, blocked destinations and pause or reset. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] for the corresponding camera and control restoration rules.
+
+## Test the losing transition too
+
+Consider a simplified controller with Grounded, Airborne, Mantling and Recovering states. A normal mantle completion requires a valid destination and support. A forced hit takes precedence over completion. Recovery ends only after its restriction has cleared; the current support then determines whether normal motion resumes on the ground or in the air.
+
+| Active state | Events or conditions | Next state |
+|---|---|---|
+| Mantling | Completion, valid destination, no hit | Grounded |
+| Mantling | Completion and forced hit | Recovering |
+| Mantling | Blocked destination, no hit, no valid support | Airborne |
+| Recovering | Restriction ends, ground support | Grounded |
+| Recovering | Restriction ends, no support | Airborne |
+| Recovering | Restriction still active | Recovering |
+
+For the blocked destination case in this example, the character must be returned to a collision-safe position with no valid support before ordinary airborne motion resumes. If there is no safe airborne position, the game needs a separate recovery policy.
+
+Define effects as well as destinations. The accepted transition out of Mantling releases its motion authority, invalidates pending completion events and updates the camera and controls. A rejected transition must not do any of these things. Test completion followed by a duplicate completion, a hit on the same update and a delayed completion after recovery. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|3Cs mode handoffs]] for the corresponding action identity example.
+
+> [!warning]
+> Don't use the animation's nominal end time as the only way out of a gameplay state. A canceled or replaced animation may never deliver its expected event. Specify the normal exit, interruption and fallback with the implementation owners.
