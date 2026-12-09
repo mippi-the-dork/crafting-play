@@ -135,3 +135,7 @@ The linear curve loses five damage per meter throughout the interval. The quadra
 The quadratic curve therefore makes close positioning more valuable in this example. Whether that creates interesting decisions depends on enemy behavior, mobility, health breakpoints and the alternatives available to the player.
 
 Inspect actual hit thresholds after choosing a curve. See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome models]].
+
+```play-lab
+damage-falloff
+```

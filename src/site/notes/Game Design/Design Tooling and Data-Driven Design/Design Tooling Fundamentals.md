@@ -78,3 +78,7 @@ If only twelve variants are useful, generating 48 creates work rather than savin
 > A tool should make it easier to create the content the game needs. Generating more content is not automatically a production improvement.
 
 Agree on the intended authoring frequency, the range of valid variation and who owns the tool after its first release. See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow testing]] to measure whether those estimates hold during actual work.
+
+```play-lab
+tooling-investment
+```

@@ -104,3 +104,7 @@ The perpendicular projection of P onto the segment is Q, four meters from A and 
 Clamping is what turns the infinite line into a finite segment. If the rail has zero length, avoid division by zero and treat it as the point A under this model.
 
 This is a geometric proximity test, not a complete attachment rule. A rail mechanic may also require compatible movement direction, clear space or a valid entry state. Use [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests|directional tests]] and [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests|intersection tests]] to specify those additional conditions.
+
+```play-lab
+vector-projection
+```

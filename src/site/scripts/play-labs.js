@@ -192,7 +192,53 @@
       return "Linear "+fmt(2*v.linear,4)+" meters; smoothstep "+fmt(2*v.smoothstep,4)+" meters.";
     });
   }
-  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation};
+
+  function newLabs(root,id) {
+    const defs={
+      "vector-projection":[[["Player X",-2,8,.1,4," m"],["Player Y",0,5,.1,3," m"]],(out,[x,y])=>{
+        const r=M.projection(x,y),s=svgEl("svg",out,{viewBox:"0 0 272 170",role:"img","aria-label":"Player and projected point on rail",class:"cp-lab-plot"}),X=v=>60+v*23,Y=v=>145-v*23;
+        svgEl("line",s,{x1:X(0),y1:Y(0),x2:X(6),y2:Y(0),stroke:"currentColor","stroke-width":5});
+        svgEl("line",s,{x1:X(x),y1:Y(y),x2:X(r.q),y2:Y(0),stroke:"var(--text-accent)","stroke-dasharray":"4 3"});
+        [[x,y,"P"],[r.q,0,"Q"]].forEach(([a,b,l])=>{svgEl("circle",s,{cx:X(a),cy:Y(b),r:5,fill:"var(--text-accent)"});svgEl("text",s,{x:X(a),y:Y(b)-9,fill:"currentColor","text-anchor":"middle"}).textContent=l;});
+        rows(out,[["Closest point","("+fmt(r.q)+", 0)"],["Distance",fmt(r.distance)+" m"]]);return "Distance "+fmt(r.distance)+" meters."; }],
+      "damage-falloff":[[["Distance",0,8,.1,4," m"]],(out,[d])=>{const r=M.falloff(d),xs=Array.from({length:81},(_,i)=>i/10);plot(out,"Damage by distance",[xs.map(x=>[x,M.falloff(x).linear]),xs.map(x=>[x,M.falloff(x).quadratic])],8,40,[d,r.linear]);el("p",out,"Solid: linear. Dashed: quadratic.","cp-lab-legend");rows(out,[["Linear damage",fmt(r.linear)],["Quadratic damage",fmt(r.quadratic)],["Hits for 100 health, linear",r.linear?Math.ceil(100/r.linear):"Impossible"],["Hits for 100 health, quadratic",r.quadratic?Math.ceil(100/r.quadratic):"Impossible"]]);return "Linear "+fmt(r.linear)+", quadratic "+fmt(r.quadratic);}],
+      "half-life":[[["Half-life",.1,1.5,.05,.5," s"],["Elapsed time",0,3,.05,1," s"]],(out,[h,t])=>{const e=M.halfLife(t,h);plot(out,"Remaining error in meters by seconds",[Array.from({length:61},(_,i)=>[i/20,M.halfLife(i/20,h)])],3,10,[t,e]);rows(out,[["Remaining error",fmt(e,3)+" m"],["Distance covered",fmt(10-e,3)+" m"]]);return "Remaining error "+fmt(e,3)+" meters."; }],
+      "movement-approach":[[["Target speed",2,12,.5,6," m/s"],["Acceleration",1,12,.5,4," m/s²"],["Approach",0,20,.5,3," m"]],(out,[v,a,d])=>{const r=M.approach(v,a,d);bar(out,"Available distance",fmt(d)+" m",d/Math.max(d,r.required));bar(out,"Required distance",fmt(r.required)+" m",r.required/Math.max(d,r.required));rows(out,[["Entry speed",fmt(r.speed)+" m/s"],["Target supported",d>=r.required?"Yes":"No"]]);return "Entry speed "+fmt(r.speed)+" meters per second."; }],
+      "tooling-investment":[[["Useful variants",1,100,1,48,""],["Setup effort",0,12,.5,4," h"],["Manual authoring",1,30,1,8," min"],["Verification",0,15,1,3," min"]],(out,[n,s,m,v])=>{const r=M.investment(n,s,m,v),max=Math.max(r.manual,r.tool,1);bar(out,"Manual",fmt(r.manual/60)+" h",r.manual/max);bar(out,"Tool-assisted",fmt(r.tool/60)+" h",r.tool/max);rows(out,[["Break-even quantity",r.breakEven],["Net minutes saved",r.manual-r.tool]]);return "Net minutes saved "+(r.manual-r.tool);}],
+      "reward-thresholds":[[["Starting currency",0,8,1,2,""]],(out,[s])=>{const r=M.threshold(s);bar(out,"Guaranteed +6",fmt(r.guaranteed*100)+"%",r.guaranteed);bar(out,"Equal chance +0 or +12",fmt(r.variable*100)+"%",r.variable);result(out,"Both expected rewards equal six. Target: eight currency.");return "Guaranteed "+r.guaranteed*100+" percent; variable "+r.variable*100+" percent."; }],
+      "reinforcing-feedback":[[["Stock-dependent income",0,25,1,10,"%"]],(out,[rate])=>{const data=M.reinforcing(rate),fixed=M.reinforcing(0);plot(out,"Resource stock by turn",[data,fixed],8,Math.max(50,data.at(-1)[1]));el("p",out,"Solid: stock-dependent. Dashed: constant income.","cp-lab-legend");rows(out,[["Stock-dependent final stock",fmt(data.at(-1)[1])],["Constant final stock",50]]);return "Final stock "+fmt(data.at(-1)[1]);}],
+      "signal-bench":[[["Press tick",0,8,1,2,""],["Buffer lifetime",0,3,3,3," ticks"],["Confirmation delay",0,2,2,2," ticks"],["Window opening",4,5,1,5,""]],(out,[p,b,d,o])=>{const r=M.signalBench(p,b,d,o);rows(out,[["Legal window",o+" through 6"],["Request expiry",p+b],["Accepted tick",r?r.accepted:"None"],["Confirmed tick",r?r.confirmed:"None"],["Acceptance delay",r?(r.accepted-p)*20+" ms":"Not applicable"],["Confirmation delay from press",r?(r.confirmed-p)*20+" ms":"Not applicable"]]);return r?"Accepted at "+r.accepted+", confirmed at "+r.confirmed:"Request rejected."; }],
+      "missing-outcomes":[[["Recorded completions",0,20,1,12,""],["Missing outcomes",0,20,1,3,""]],(out,[c,m])=>{if(c+m>20){result(out,"Invalid counts: completions plus missing outcomes cannot exceed 20 starts. Adjust either input.");return "Invalid counts."; }const r=M.missingOutcomes(c,m);rows(out,[["Known non-completions",20-c-m],["Documented completion",fmt(r.lower*100)+"%"],["Complete-case rate",r.completeCase===null?"Undefined":fmt(r.completeCase*100,1)+"%"],["Possible completion fraction",fmt(r.lower*100)+"% to "+fmt(r.upper*100)+"%"]]);result(out,"These are bounds for this group, not a confidence interval.");return "Possible completion "+fmt(r.lower*100)+" to "+fmt(r.upper*100)+" percent."; }]
+    };
+    if(defs[id])return numerical(root,id,...defs[id]);
+    const body=header(root,id);
+    if(id==="clue-sufficiency"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const inputs=["A is off","B and C differ","B is off"].map((label,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=i<2;el("span",l,label);c.addEventListener("change",draw);return c;});
+      function draw(){const r=M.clues(...inputs.map(c=>c.checked));out.replaceChildren();rows(out,[["Valid assignments",r.map(x=>x+" only on").join(", ")||"None"],["Count",r.length]]);result(out,r.length===1?"Unique answer.":"The answer is not unique.");}
+      button(body,"Reset",()=>{inputs.forEach((c,i)=>c.checked=i<2);draw();});draw();return;
+    }
+    const puzzle=id==="switchyard-nine",start=puzzle?M.switchStart:M.annexStart,act=puzzle?M.switchAction:M.annexAction,legal=puzzle?M.switchActions:M.annexActions;
+    const opts=el("div",body,undefined,"cp-lab-controls"),label=el("label",opts,puzzle?"Action limit ":"Starting time ","cp-lab-control"),select=el("select",label);
+    const values=puzzle?[0,8,9,10,11,12]:[5,6,7,8,9,10];values.forEach(v=>{const o=el("option",select,v===0?"Unlimited":String(v));o.value=v;});select.value=puzzle?"0":"10";
+    let state,history=[],message="";
+    const view=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions"),status=el("p",body,"","cp-lab-result");status.setAttribute("role","status");
+    const names=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),String.fromCharCode(65+i)])): {E:"Entry",J:"Junction",Y:"Yard",H:"Hall",R:"Relay",S:"Store",X:"Exit"};
+    const move={};Object.entries(names).forEach(([a,n])=>move[a]=button(actions,"Go to "+n,()=>step(a)));
+    const extras=puzzle?["toggle"]:["activate","collect"];extras.forEach(a=>move[a]=button(actions,a==="toggle"?"Toggle mode":a==="activate"?"Activate relay":"Collect salvage",()=>step(a)));
+    const analysis=el("label",opts,undefined,"cp-lab-check"),show=el("input",analysis);show.type="checkbox";el("span",analysis,"Show solution analysis");show.addEventListener("change",draw);
+    function reset(){state=puzzle?start():start(Number(select.value));history=[names[state.p]];message="Choose an action.";draw();}
+    function done(){return puzzle?(M.switchGoal(state)||(Number(select.value)>0&&state.actions>=Number(select.value))):state.p==="X";}
+    function step(a){if(done())return;const next=act(state,a);if(next===state){message="Action rejected.";draw();return;}state=next;history.push(names[a]||a);message="Action accepted.";draw();}
+    function draw(){view.replaceChildren();const allowed=done()?[]:legal(state);Object.entries(move).forEach(([a,b])=>b.disabled=!allowed.includes(a));
+      if(puzzle){const r=M.switchRemaining(state),limit=Number(select.value);rows(view,[["Cell",names[state.p]],["Mode",state.mode?"Triangle":"Circle"],["Northern seal",state.seals&1?"Collected":"Not collected"],["Southern seal",state.seals&2?"Collected":"Not collected"],["Actions",state.actions+(limit?" / "+limit:"")]]);result(view,M.switchGoal(state)?"Completed.":done()?"Action limit reached.":"Attempt in progress.");if(show.checked)rows(view,[["Minimum remaining actions",r===null?"No solution":r],["Winning continuation",r!==null&&(!limit||r<=limit-state.actions)?"Exists":"None within budget"]]);}
+      else{rows(view,[["Location",names[state.p]],["Time",state.time],["Energy",state.energy],["Relay",state.active?"Active":"Inactive"],["Salvage",state.salvage?"Collected":"Not collected"]]);const r=M.annexWins(state);result(view,state.p==="X"?"Completed.":r.wins?"Attempt in progress.":"No winning continuation; restart to try another route.");if(show.checked)rows(view,[["Winning continuations",r.wins],["With salvage",r.salvageWins]]);}
+      el("p",view,history.join(" → "),"cp-lab-legend");status.textContent=message;
+    }
+    select.addEventListener("change",reset);button(body,"Reset",reset);reset();
+  }
+
+  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs};
   for(const root of document.querySelectorAll("section[data-play-lab]")) {
     const id=root.dataset.playLab;
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;

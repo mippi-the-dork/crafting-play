@@ -144,3 +144,7 @@ Two successive half-second updates produce the same result as one full-second up
 Exponential smoothing approaches the target without mathematically reaching it in finite time. If the camera needs a definite arrival event, specify a tolerance or use a different transition contract. A zero half-life also needs separate handling.
 
 See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|frame independence]].
+
+```play-lab
+half-life
+```

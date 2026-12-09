@@ -38,6 +38,14 @@ Use symbols as well as labels to distinguish the two modes. All gate conditions 
 
 Try the puzzle before reading the worked routes.
 
+Choose a cell using the movement buttons. The selected action limit resets the attempt. Solution analysis is optional.
+
+```play-lab
+switchyard-nine
+```
+
+
+
 ## Worked routes (spoilers)
 
 > [!EXAMPLE]- Reveal two shortest routes

@@ -34,3 +34,7 @@ No chapter status or public content was changed. The original tracking documents
 ## Revision 63.51
 
 Baseline: 527019c9a92782fd9b9af779d4af9090c2392a5c. CI run 48402538436 passed, including the build, tests and audit; Vercel succeeded. The complete audit reported 336 Mermaid blocks, one possible ASCII block, zero missing qualified wiki targets or download targets, zero unknown or unused lab IDs, and zero unclosed fences. Status labels: 314 Needs Polish, 112 Polished, 20 In Development, 4 Early Development, one unrecognized. The sole detected ASCII block duplicated an existing Relay Annex diagram; consolidate into one labeled vertical Mermaid diagram. Add five compact spatial SVG illustrations to the mathematics notes, where coordinate geometry is more appropriate than a flowchart. No status changes. Browser rendering and the new revision CI are not yet verified. Source audit does not prove all links or diagrams render correctly.
+
+## Revision 63.52
+
+Extend the existing Play Lab registry from nine to 21 tools. Add ten numerical and reasoning models plus playable Switchyard Nine and Relay Annex exercises. Preserve the written rules and JavaScript-free examples. Add model regression tests and retain existing registration tests. Solution analysis is optional for the playable exercises. Model assertions executed against the staged JavaScript; CI and actual browser interaction require separate verification. No maturity changes.

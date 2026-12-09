@@ -92,3 +92,18 @@ describe("Growth, motion and directional models",()=>{
   it.each([[45,45,5,6,true],[50,45,5,6,false],[-45,45,6,6,true],[0,45,7,6,false],[0,45,0,6,false],[180,90,3,6,false]])("angle %s half %s distance %s range %s",(a,h,d,r,e)=>expect(M.directional(a,h,d,r).eligible).toBe(e));
   it.each([[0,0],[.25,.15625],[.5,.5],[.75,.84375],[1,1]])("smoothstep at %s",(t,y)=>expect(M.interpolate(t)).toEqual({linear:t,smoothstep:y}));
 });
+
+describe("Expanded educational models",()=>{
+  it.each([[-2,0,0,2],[4,3,4,3],[8,1,6,Math.sqrt(5)]])("projects %s,%s",(x,y,q,d)=>{expect(M.projection(x,y).q).toBe(q);expect(M.projection(x,y).distance).toBeCloseTo(d);});
+  it.each([[0,40,40],[2,30,22.5],[4,20,10],[6,10,2.5],[8,0,0]])("falloff at %s",(d,a,b)=>expect(M.falloff(d)).toEqual({linear:a,quadratic:b}));
+  it("half-life and approach",()=>{expect(M.halfLife(1,.5)).toBe(2.5);expect(M.approach(6,4,3)).toEqual({required:4.5,speed:Math.sqrt(24)});});
+  it("clue redundancy",()=>{expect(M.clues(true,false,false)).toEqual(["B","C"]);expect(M.clues(true,true,false)).toEqual(["B","C"]);expect(M.clues(true,true,true)).toEqual(["C"]);});
+  it("break-even",()=>{expect(M.investment(30,4,8,3)).toEqual({manual:330,tool:330,breakEven:30});});
+  it.each([[0,0,.5],[2,1,.5],[8,1,1]])("reward threshold %s",(s,g,v)=>expect(M.threshold(s)).toEqual({guaranteed:g,variable:v}));
+  it("reinforcing stock",()=>{expect(M.reinforcing(0).at(-1)[1]).toBe(50);expect(M.reinforcing(10,4).at(-1)[1]).toBeCloseTo(37.846);});
+  it("enumerates timing windows",()=>{for(const opening of [4,5])for(const buffer of [0,3])for(const delay of [0,2])for(let p=0;p<=8;p++){const r=M.signalBench(p,buffer,delay,opening);const expected=p>=opening-buffer&&p<=6;expect(Boolean(r)).toBe(expected);if(r)expect(r.confirmed-r.accepted).toBe(delay);}});
+  it("handles missing observations",()=>{const r=M.missingOutcomes(12,3);expect(r.lower).toBe(.6);expect(r.upper).toBe(.75);expect(r.completeCase).toBeCloseTo(12/17);expect(M.missingOutcomes(0,20).completeCase).toBeNull();expect(()=>M.missingOutcomes(12,9)).toThrow();});
+  it("switchyard original route and detour",()=>{let s=M.switchStart();expect(M.switchRemaining(s)).toBe(9);expect(M.switchAction(s,"2")).toBe(s);for(const a of ["3","6","7","4"])s=M.switchAction(s,a);expect(M.switchRemaining(s)).toBe(5);expect(M.switchRemaining(M.switchAction(s,"3"))).toBe(6);for(const a of ["toggle","5","2","5","8"])s=M.switchAction(s,a);expect(M.switchGoal(s)).toBe(true);expect(s.actions).toBe(9);expect(M.switchActions(s)).toEqual([]);});
+  it.each([[5,0,0],[6,1,0],[7,2,0],[8,4,0],[9,7,0],[10,13,1]])("annex budget %s",(t,w,s)=>expect(M.annexWins(M.annexStart(t))).toEqual({wins:w,salvageWins:s}));
+  it("annex exact cost salvage route",()=>{let s=M.annexStart();expect(M.annexAction(s,"X")).toBe(s);for(const a of ["J","H","S","collect","H","R","activate","X"])s=M.annexAction(s,a);expect(s).toEqual({p:"X",time:0,energy:3,active:true,salvage:true});expect(M.annexActions(s)).toEqual([]);});
+});

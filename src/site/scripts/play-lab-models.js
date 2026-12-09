@@ -14,7 +14,19 @@
     "diminishing-returns": "Diminishing returns",
     "stopping-distance": "Stopping distance",
     "directional-test": "Directional test",
-    "interpolation": "Interpolation"
+    "interpolation": "Interpolation",
+    "vector-projection": "Vector projection",
+    "damage-falloff": "Damage falloff",
+    "half-life": "Exponential smoothing",
+    "movement-approach": "Movement approach",
+    "clue-sufficiency": "Clue sufficiency",
+    "tooling-investment": "Tooling investment",
+    "reward-thresholds": "Reward thresholds",
+    "reinforcing-feedback": "Reinforcing feedback",
+    "signal-bench": "Signal Bench",
+    "missing-outcomes": "Missing playtest outcomes",
+    "switchyard-nine": "Switchyard Nine",
+    "relay-annex": "Relay Annex"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -113,5 +125,28 @@
     return { dot, threshold, angular:distance > 0 && dot >= threshold-1e-12, inRange:distance > 0 && distance <= range, eligible:distance > 0 && distance <= range && dot >= threshold-1e-12 };
   }
   function interpolate(t) { return { linear:t, smoothstep:t*t*(3-2*t) }; }
-  return Object.freeze({ labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+
+  function projection(x,y) { const q=Math.max(0,Math.min(6,x));return {q,distance:Math.hypot(x-q,y)}; }
+  function falloff(d) {const f=Math.max(0,Math.min(1,1-d/8));return {linear:40*f,quadratic:40*f*f};}
+  function halfLife(t,h) {return 10*2**(-t/h);}
+  function approach(v,a,d) {return {required:v*v/(2*a),speed:Math.min(v,Math.sqrt(2*a*d))};}
+  function clues(a,b,c) {return ["A","B","C"].filter(x=>(!a||x!=="A")&&(!b||x!=="A")&&(!c||x!=="B"));}
+  function investment(n,setup,manual,verify) {return {manual:n*(manual+verify),tool:setup*60+n*verify,breakEven:Math.ceil(setup*60/manual)};}
+  function threshold(s) {return {guaranteed:Number(s+6>=8),variable:(Number(s>=8)+Number(s+12>=8))/2};}
+  function reinforcing(rate,n=8) {let stock=10;return Array.from({length:n+1},(_,i)=>{if(i)stock+=5+stock*rate/100;return [i,stock];});}
+  function signalBench(press,buffer,delay,opening) {const t=Math.max(press,opening);return t<=6&&t<=press+buffer?{accepted:t,confirmed:t+delay}:null;}
+  function missingOutcomes(completed,missing,total=20) {if(completed<0||missing<0||completed+missing>total||total<=0)throw new RangeError("Invalid counts");return {known:total-missing,lower:completed/total,upper:(completed+missing)/total,completeCase:total===missing?null:completed/(total-missing)};}
+  const gridEdges=[[1,3],[0,2,4],[1,5],[0,4,6],[1,3,5,7],[2,4,8],[3,7],[4,6,8],[5,7]];
+  function switchStart(){return {p:0,mode:0,seals:0,actions:0};}
+  function switchGoal(s){return s.p===8&&s.seals===3;}
+  function switchActions(s){if(switchGoal(s))return [];return gridEdges[s.p].filter(q=>!((s.p===2||q===2)&&s.mode!==1)&&!((s.p===6||q===6)&&s.mode!==0)).map(String).concat(s.p===4?["toggle"]:[]);}
+  function switchAction(s,a){if(!switchActions(s).includes(a))return s;if(a==="toggle")return {...s,mode:1-s.mode,actions:s.actions+1};const p=Number(a);return {...s,p,seals:s.seals|(p===2?1:p===6?2:0),actions:s.actions+1};}
+  function switchRemaining(s){const key=x=>[x.p,x.mode,x.seals].join(":");const queue=[[s,0]],seen=new Set([key(s)]);for(let i=0;i<queue.length;i++){const [x,d]=queue[i];if(switchGoal(x))return d;for(const a of switchActions(x)){const y=switchAction(x,a),k=key(y);if(!seen.has(k)){seen.add(k);queue.push([y,d+1]);}}}return null;}
+  const annexEdges=[["E","J",1,0],["J","Y",1,0],["Y","R",2,3],["J","H",2,0],["H","R",2,1],["H","S",1,0]];
+  function annexStart(time=10){return {p:"E",time,energy:5,active:false,salvage:false};}
+  function annexActions(s){if(s.p==="X")return [];let out=annexEdges.flatMap(([a,b,t,e])=>s.time>=t&&s.energy>=e?(s.p===a?[b]:s.p===b?[a]:[]):[]);if(s.p==="R"&&s.time>=1){if(!s.active)out.push("activate");if(s.active&&s.energy>=1)out.push("X");}if(s.p==="S"&&!s.salvage&&s.time>=1)out.push("collect");return out;}
+  function annexAction(s,a){if(!annexActions(s).includes(a))return s;if(a==="activate")return {...s,time:s.time-1,active:true};if(a==="collect")return {...s,time:s.time-1,salvage:true};if(a==="X")return {...s,p:a,time:s.time-1,energy:s.energy-1};const edge=annexEdges.find(([x,y])=>(x===s.p&&y===a)||(y===s.p&&x===a));return {...s,p:a,time:s.time-edge[2],energy:s.energy-edge[3]};}
+  function annexWins(s){if(s.p==="X")return {wins:1,salvageWins:Number(s.salvage)};let wins=0,salvageWins=0;for(const a of annexActions(s)){const r=annexWins(annexAction(s,a));wins+=r.wins;salvageWins+=r.salvageWins;}return {wins,salvageWins};}
+
+  return Object.freeze({ projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

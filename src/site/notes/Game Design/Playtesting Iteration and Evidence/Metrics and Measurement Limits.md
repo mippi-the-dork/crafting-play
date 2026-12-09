@@ -117,6 +117,10 @@ Investigate why outcomes are missing. If a particular device loses records when 
 
 Report the count of missing outcomes alongside the summary. If comparing two candidates, ask whether the decision would change under plausible assumptions about missing results. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|the practice exercise]] and [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|telemetry]].
 
+```play-lab
+missing-outcomes
+```
+
 ## Further reading
 
 - NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), [Confidence intervals for proportions](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm) and exploratory data analysis.

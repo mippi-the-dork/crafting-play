@@ -45,6 +45,13 @@ Choose a legal action and pay its full costs before changing state. If you can't
 
 ## Verify the routes
 
+Try the paper rules in the interactive model. Changing the starting time resets the attempt. Enable solution analysis to inspect remaining successful histories.
+
+```play-lab
+relay-annex
+```
+
+
 Remaining resources are listed as (time, energy).
 
 | Route | Resources left | Salvage | Result |

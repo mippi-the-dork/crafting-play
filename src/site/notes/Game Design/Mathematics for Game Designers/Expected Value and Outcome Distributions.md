@@ -147,3 +147,7 @@ The expected reward alone does not establish the preferred decision. A utility f
 This is a useful way to inspect economic decisions. A random reward may be appealing when the player needs a large outcome, while a guaranteed smaller reward may be preferable near a threshold.
 
 The example ignores future earning opportunities, time costs and player preferences. Include those if they are important to the actual decision. See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]].
+
+```play-lab
+reward-thresholds
+```

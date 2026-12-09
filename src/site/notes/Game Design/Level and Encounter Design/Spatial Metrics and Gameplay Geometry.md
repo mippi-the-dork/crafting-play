@@ -121,6 +121,10 @@ Test approaches from rest, from ordinary walking speed and after a turn. If the 
 
 See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration|kinematics]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]].
 
+```play-lab
+movement-approach
+```
+
 ## Further reading
 
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and [modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular).

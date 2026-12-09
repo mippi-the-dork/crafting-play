@@ -139,6 +139,10 @@ Compare this with the original window. Buffering still extends eligibility three
 
 The existing spreadsheet can model the changed window by adjusting its input parameters. The count of accepted press times is not an observed success probability. Actual players may distribute their presses differently when the cue timing changes. Test that behavior in the playable version.
 
+```play-lab
+signal-bench
+```
+
 ## Premade spreadsheet
 
 [Create your own copy of the Signal Bench spreadsheet](https://docs.google.com/spreadsheets/d/1USTdfPid9qjbhpSXHH-5lp5UG1W_IG7wAb-8aFT5hts/copy).

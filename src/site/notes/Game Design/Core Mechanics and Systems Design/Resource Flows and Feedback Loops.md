@@ -157,6 +157,10 @@ If the designer wants investment to create momentum, this relationship might be 
 
 See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns|growth curves]].
 
+```play-lab
+reinforcing-feedback
+```
+
 ## Further reading
 
 - Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).

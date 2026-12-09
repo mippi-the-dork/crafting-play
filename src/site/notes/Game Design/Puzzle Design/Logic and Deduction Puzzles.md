@@ -117,3 +117,7 @@ However, a unique answer doesn't guarantee that the intended deduction sequence 
 When reviewing a puzzle, enumerate candidates consistent with the information available at each stage. A fact is forced if it has the same value in every remaining candidate. A clue that removes no candidates can still confirm a player's reasoning or establish a useful interpretation, but it should not be mistaken for additional logical constraint.
 
 See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue sufficiency]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing|sequencing]].
+
+```play-lab
+clue-sufficiency
+```
