@@ -95,6 +95,28 @@ Distinguish the number of reports, number of distinct reported incidents, number
 
 See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It#A report isn't a finding|the example of false flags]] for a separate measurement problem involving the rate of actual violations.
 
+
+## Separate incomplete outcomes from known failures
+
+Suppose 20 players start a tutorial. Twelve complete it within the defined session limit, five have recorded non-completions and three have no usable final outcome because of a recording failure.
+
+The complete-case completion fraction is 12 out of 17, approximately 70.6%. The documented completion fraction relative to all starts is 12 out of 20, or 60%. Neither establishes what happened to the three missing participants.
+
+If the missing participants could each have completed or not completed, the actual completion fraction for this particular group lies between 60% and 75%.
+
+| Assumption about missing outcomes | Completions | Fraction of all starts |
+|---|---:|---:|
+| None completed | 12 | 60% |
+| One completed | 13 | 65% |
+| Two completed | 14 | 70% |
+| All completed | 15 | 75% |
+
+This is a missing-outcome bound, not a confidence interval or an estimate of the wider player population. It assumes the recorded outcomes are correct and that all 20 starts belong to the defined group.
+
+Investigate why outcomes are missing. If a particular device loses records when the tutorial crashes, missingness may itself point to a problem. Don't automatically assume complete records represent everyone who started.
+
+Report the count of missing outcomes alongside the summary. If comparing two candidates, ask whether the decision would change under plausible assumptions about missing results. See [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|the practice exercise]] and [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|telemetry]].
+
 ## Further reading
 
 - NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), [Confidence intervals for proportions](https://itl.nist.gov/div898/handbook/prc/section2/prc241.htm) and exploratory data analysis.
@@ -103,4 +125,3 @@ See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It#A repo
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.
 
 Return-rate comparisons need an explicit eligible cohort and complete observation windows. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
-

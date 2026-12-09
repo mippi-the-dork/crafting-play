@@ -88,6 +88,28 @@ Use a card per decision, even if several cards share the same test map. A protot
 
 If the test breaks because the prototype's rules are wrong, repair the fixture and rerun rather than scoring that session as a failed concept. Record discarded sessions and why. For a full concept decision, use [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook#Quick worksheet: make a concept testable\|the concept worksheet]]. For a working example of collecting evidence, see [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Define the record\|the playtesting exercise record]].
 
+
+## Identify the part of the experience the prototype substitutes
+
+A paper prototype of a stealth encounter represents guards as tokens and movement as discrete turns. It can help a designer examine route choices and the consequences of spending limited resources. It does not reproduce real-time attention, camera control or the feel of avoiding a moving guard.
+
+Write down which behaviors the prototype represents directly and which are substituted.
+
+| Experience element | Paper representation | Remaining question |
+|---|---|---|
+| Route availability | Connected locations | Can players discover those routes in a 3D space? |
+| Threat timing | Guard advances each turn | Can players read and react to continuous motion? |
+| Resource cost | Integer tokens | Is the cost communicated during real-time play? |
+| Concealment | Authored safe locations | Do actual visibility and collision support the intended behavior? |
+
+A player choosing a risky route in the paper model demonstrates something about that model. It does not automatically demonstrate that the same choice will be appealing in a playable level.
+
+Preserve the useful findings when increasing fidelity. If the real-time prototype changes the route geometry and the resource rules at the same time, it becomes harder to know why the decision changed.
+
+Choose the next prototype based on the most important unresolved relationship. If route decisions are promising but visibility is uncertain, a simple greybox with representative camera and guard behavior may be more useful than adding final art.
+
+See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices|prototypes and vertical slices]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise|the paper study]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).

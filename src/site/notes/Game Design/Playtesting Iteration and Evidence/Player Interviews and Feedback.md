@@ -77,6 +77,28 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Suppo
 
 When a player says a decision didn't matter, ask what they expected to influence and what changed. Avoid telling them which ending was intended to be better. Their account might reveal a missing action or an effect that was present but not communicated. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|the agency review]] to pair that account with a check of the actual state.
 
+
+## Investigate a contradiction between what a player says and does
+
+A player describes a puzzle as easy, but the observer recorded several unsuccessful attempts and a long pause before the solution. It is tempting to decide that the interview is unreliable or that the observed behavior proves the puzzle is difficult.
+
+The two records may describe different aspects of the experience. A player might find a puzzle easy to understand but slow to execute. They might enjoy experimentation and not consider incorrect attempts failures. They might also be comparing it with a much harder puzzle they played previously.
+
+Ask about a specific moment rather than challenging the player's assessment.
+
+| Neutral prompt | What it helps investigate |
+|---|---|
+| What were you trying to achieve here? | The goal behind the action |
+| What did you expect that switch to do? | The player's prediction |
+| What made you try another approach? | Their interpretation of the result |
+| What did you mean when you called it easy? | The meaning of the rating |
+
+Avoid asking whether the player was frustrated when you haven't established that they were. A suggested emotion can shape the response.
+
+Record the observed sequence, the participant's account and your interpretation as separate fields. You may discover that the long pause was caused by the player planning a solution rather than being lost.
+
+A contradiction can be a useful finding even when you cannot resolve it within the session. Choose a follow-up that tests the alternative explanations. See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research hypotheses]].
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

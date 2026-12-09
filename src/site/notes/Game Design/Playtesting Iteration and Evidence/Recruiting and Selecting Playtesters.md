@@ -73,6 +73,26 @@ Groups not represented:
 
 Ask only for details that affect the study. A question about which input methods someone uses is more useful here than a broad demographic profile.
 
+
+## Keep recruitment balance separate from assignment balance
+
+A team wants to compare two versions of a traversal tutorial. It recruits twelve participants: six who regularly play similar action games and six who rarely do. The intended comparison is between tutorial presentations, not between prior experience levels.
+
+Suppose all six experienced participants receive A and all six less experienced participants receive B. Even with equal group sizes, any difference could reflect prior experience rather than the tutorial.
+
+| Assignment plan | A experienced / less experienced | B experienced / less experienced |
+|---|---|---|
+| Confounded | 6 / 0 | 0 / 6 |
+| Balanced within experience groups | 3 / 3 | 3 / 3 |
+
+For the second plan, assign participants to versions within each experience group using a predetermined random procedure. This is an example of blocked assignment. It helps prevent the particular imbalance you chose to control, but it doesn't guarantee balance on every relevant characteristic.
+
+Don't invent increasingly narrow recruitment categories until every participant belongs to a unique group. With a small exploratory study, record important differences and make appropriately limited claims.
+
+Prior exposure to the specific mechanic may matter more than general genre familiarity. Define what counts as prior exposure before recruiting. If you discover that someone has already played the tutorial, apply the planned handling rule and report it.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] for assignment choices and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] for interpreting small samples.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

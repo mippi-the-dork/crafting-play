@@ -98,6 +98,36 @@ A player repeatedly operates an inactive console. They might think it controls t
 
 Use a small situation in which two plausible explanations would predict different results. Observe what the player expects before making the change. If they know exactly what should happen but the input isn't accepted, inspect the system before changing the lesson. The [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop example]] introduces this kind of test.
 
+
+## Use a contrasting case to distinguish two plausible causes
+
+Players regularly miss a jump between two platforms. One explanation is that the jump distance is too demanding. Another is that the landing platform is hard to distinguish from the background. Increasing jump distance and highlighting the platform simultaneously may improve success without revealing which problem mattered.
+
+Create contrasting conditions while preserving the relevant traversal rules.
+
+| Condition | What changes |
+|---|---|
+| Baseline | Original platform and jump |
+| Readability candidate | Landing platform is easier to distinguish |
+| Tuning candidate | Jump is more forgiving |
+| Combined candidate | Both changes |
+
+Record where players aim, when they initiate the jump and whether they reach the intended platform. A player who jumps toward the wrong surface presents a different problem from one who aims correctly but consistently falls short.
+
+```mermaid
+flowchart TD
+    A["Observed missed jump"] --> B{"Intended landing identified?"}
+    B -->|Unclear| C["Investigate readability"]
+    B -->|Yes| D["Inspect execution and constraints"]
+    C --> E["Test contrasting candidate"]
+    D --> E
+    E --> F["Review behavior and outcome"]
+```
+
+The diagram organizes an investigation, not an automatic diagnosis. Aiming can be affected by control mappings, camera behavior and other variables. The two causes may also interact: a readable platform can help a player time the jump.
+
+Keep the original scenario available and check whether the candidate improves the intended decision without making unrelated traversal problems worse. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting|movement tuning]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

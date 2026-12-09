@@ -73,6 +73,34 @@ Teaching version A can change the starting knowledge of a player who later sees 
 
 The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Relay Workshop transfer test]] provides matched examples for investigating the same rule in a changed context. Matching the rule alone doesn't guarantee equal difficulty. Check layout, cues and the number of plausible actions as well.
 
+
+## Compare pooled results with results inside relevant groups
+
+A team compares two tutorial versions using a fictional dataset. Version A is disproportionately tested with experienced players, while Version B is disproportionately tested with newcomers.
+
+| Prior experience | A successes / starts | B successes / starts |
+|---|---:|---:|
+| Experienced | 18 / 20 | 5 / 5 |
+| Newcomers | 1 / 5 | 8 / 20 |
+| Combined | 19 / 25 | 13 / 25 |
+
+Inside both groups, B has a higher observed success rate: 100% versus 90% for experienced players and 40% versus 20% for newcomers. Combined, A appears higher at 76% versus 52%.
+
+```mermaid
+xychart-beta
+    title "Observed success by experience"
+    x-axis ["Experienced","Newcomers","Combined"]
+    y-axis "Percent" 0 --> 100
+    bar [90,20,76]
+    line [100,40,52]
+```
+
+Bars represent A and the line represents B; the connected marks are discrete group summaries, not a continuous relationship. The reversal is caused by the different group composition in this invented example. It illustrates why pooling data without checking relevant differences can be misleading.
+
+The small subgroup counts do not establish that B is truly better. Nor does adjusting for prior experience eliminate every possible confound. Use a suitable assignment procedure before testing, report subgroup sizes and avoid selecting groups after seeing results merely to obtain a preferred conclusion.
+
+See [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters|recruitment and assignment]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
 ## Further reading
 
 - NIST/SEMATECH, [*e-Handbook of Statistical Methods*](https://www.nist.gov/publications/handbook-151-nistsematech-e-handbook-statistical-methods), [Choosing an experimental design](https://itl.nist.gov/div898/handbook/pri/section3/pri3.htm).
@@ -82,4 +110,3 @@ The [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 During full production, changes can affect the work of several departments. [[Game Design/Game Design Production and Collaboration/Iterative Design in Production\|Iterative design in production]] describes ways to contain experiments and retest shared behavior.
 
 A controlled test with live players also needs an exposure plan and a safety stop. See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
-

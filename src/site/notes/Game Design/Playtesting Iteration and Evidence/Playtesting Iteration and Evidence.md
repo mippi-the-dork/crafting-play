@@ -70,6 +70,30 @@ If a new mechanic requires players to understand a relationship, measure that se
 
 If a player describes a choice as meaningless, don't add another choice until you understand why. [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] connects the intended action, system response and player interpretation. It includes a small comparison that changes the visibility of consequences without changing the rules.
 
+
+## Follow a finding from observation to a verified change
+
+A player reaches a locked gate, tries it twice, then walks back through the level. The team could describe this as a navigation problem, an unclear objective, a missing key or an interaction failure. The observation itself doesn't distinguish those explanations.
+
+```mermaid
+flowchart TD
+    A["Record the behavior"] --> B["Identify plausible explanations"]
+    B --> C["Choose a discriminating test"]
+    C --> D["Evaluate a candidate change"]
+    D --> E["Check the original problem"]
+    E --> F["Check new consequences"]
+```
+
+Start with the sequence. Did the player know the gate was locked? Did they understand how to acquire the key? Did the game correctly recognize the interaction? A technical trace may rule out an implementation failure without revealing why the player went in the wrong direction.
+
+Once you have a plausible explanation, change something that tests it. A clearer locked-state cue might help players distinguish a missing requirement from a broken interaction. Moving the key closer to the gate might improve completion while leaving the misunderstanding intact.
+
+Record the original problem and the evidence needed to judge the candidate. If more players reach the gate but fewer understand the key requirement, investigate the trade-off rather than declaring the change successful from completion alone.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|diagnosis]] to investigate the first failure. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|prioritization]] to choose and evaluate the next change.
+
+A finding isn't closed merely because the team implemented a response. Close it when the relevant evidence supports the decision or when the responsible owner explicitly accepts a remaining limitation.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).

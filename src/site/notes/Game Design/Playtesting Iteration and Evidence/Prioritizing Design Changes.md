@@ -81,6 +81,27 @@ Example: a missing creature response cue blocks informed decisions. A reproducib
 
 Don't prioritize by adding unrelated numbers into a single score. Explain what the priority would change and what other work must move. Use [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control#Copy-ready feature trade-off card\|the feature trade-off card]] if the change affects committed scope.
 
+
+## Decide whether the next investment should be a fix or an investigation
+
+A playtest produces three findings. One player becomes permanently stuck after loading a checkpoint. Several players hesitate before opening an optional chest. Another player describes a combat encounter as unfair.
+
+The checkpoint failure is reproducible and violates an agreed rule. The chest behavior is observable, but its significance is uncertain. The combat complaint is meaningful feedback, but the underlying cause has not been established.
+
+| Finding | Useful next investment |
+|---|---|
+| Reproducible progression blocker | Correct the defect and verify recovery |
+| Optional chest hesitation | Determine whether it interferes with the intended decision |
+| Unfair combat experience | Inspect the relevant encounter and competing explanations |
+
+Avoid treating investigation as an indefinite delay. Give it a specific question, an owner and an expected decision. For example, compare the player's account with the attack cue and damage trace before choosing between a readability change and a tuning change.
+
+A low-cost reversible experiment can be appropriate even when confidence is limited. A change to shared movement rules affecting dozens of levels needs stronger justification and a plan for checking dependent content.
+
+Consider the cost of being wrong as well as the cost of the work. If a proposed fix removes an interesting decision, improving a completion metric may be a poor trade.
+
+Record whether the team is approving a production change, authorizing an experiment or accepting a limitation. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes|managing changes]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research hypotheses]].
+
 ## Further reading
 
 - Pejman Mirza-Babaei, [*Reporting user research findings to the development team*](https://academic.oup.com/book/26677/chapter-abstract/195460088) (2018), in *Games User Research*.

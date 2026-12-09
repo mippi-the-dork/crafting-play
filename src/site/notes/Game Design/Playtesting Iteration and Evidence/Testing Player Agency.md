@@ -92,6 +92,28 @@ Next design change and test:
 
 If the game already supports the desired action but the player couldn't discover it, investigate readability. If it doesn't support the action, decide whether adding it serves the design. Not every requested action needs to exist. A limited role can be intentional and meaningful when its limits are understood.
 
+
+## Test whether a consequence changes the next available decision
+
+A narrative encounter allows a player to help a merchant or ignore their request. Helping changes a relationship value, and the game announces that the merchant appreciates the action. The team wants to know whether the decision contributes to agency in the intended experience.
+
+Check what the changed value actually influences. It might unlock a discount, change dialogue or alter a later opportunity. A relationship number that changes but is never consulted by another system may not produce the consequence the designer expects.
+
+| Evidence | Question |
+|---|---|
+| Both choices are legal | Can the player make the intended choice? |
+| Relationship changes | Does the system record a consequence? |
+| Later offer changes | Does that consequence affect a subsequent opportunity? |
+| Player associates offer with earlier choice | Is the relationship communicated? |
+
+A consequence does not need to create an entirely separate storyline. It can change the available information, the price of a resource or the way another character responds.
+
+Test the two choices from equivalent starting states, then compare the later situation. Keep unrelated progression constant where possible. In a player test, ask what they believe their earlier action influenced without revealing the intended answer.
+
+A player may value a role-playing choice even when it has no mechanical advantage. Establish whether expression, systemic consequence or both are part of the design intent before judging the result.
+
+See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|player interviews]].
+
 ## Further reading
 
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://doi.org/10.26503/dl.v2007i1.325). DiGRA, 2007.

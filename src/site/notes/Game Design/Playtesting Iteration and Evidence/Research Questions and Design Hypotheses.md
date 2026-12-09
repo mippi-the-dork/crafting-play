@@ -114,6 +114,30 @@ These are possible decisions for the fictional lure example, not automatic diagn
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record a prediction without leading the player\|prediction recording]] to avoid giving away the rule when asking what the creature will do.
 
+
+## Define what would count against your preferred explanation
+
+A designer believes that players miss a weak point because its visual effect is too subtle. Increasing its brightness is a plausible candidate change, but the team should identify observations that would make that explanation less convincing.
+
+Suppose players are asked to describe what they noticed before attacking a creature. Some identify the glowing weak point accurately yet still choose another target. Others attack the weak point without being able to explain its purpose.
+
+| Possible explanation | Prediction in a targeted test |
+|---|---|
+| Weak point is hard to see | A clearer cue improves recognition |
+| Weak point is visible but its function is unclear | Recognition improves without an equivalent improvement in target selection |
+| Players understand it but prefer another tactic | Players explain the trade-off and deliberately choose another target |
+
+These predictions are not mutually exclusive. Different players may encounter different problems, and changing a cue can influence several parts of the experience.
+
+Record the evidence that would make you reconsider the proposed explanation before running the test. If the team only records observations that support the preferred change, almost any outcome can be presented as confirmation.
+
+Keep the claim narrow enough to evaluate. Improving recognition in a controlled encounter does not establish that the weak-point system is enjoyable across the game.
+
+> [!TIP] Write the competing prediction
+> Before a review, ask another designer to propose a different explanation for the same observed behavior. Define one observation that would help distinguish the two.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|diagnosis]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]] to select a useful follow-up.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

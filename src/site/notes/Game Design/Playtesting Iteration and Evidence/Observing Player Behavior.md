@@ -118,6 +118,28 @@ Two observers watch the same lure attempt. One writes that the creature moved af
 
 When observers disagree, check the recording or event trace if available. Don't resolve uncertainty by choosing the most confident explanation. Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses#Write a testable prediction\|the prediction card]] to distinguish alternatives.
 
+
+## Record opportunities, not just actions
+
+A designer wants to know whether players use a dodge to avoid a particular attack. An observer records five dodges during a session. That count alone doesn't reveal whether the player recognized the attack, whether the dodge was available or whether the movement was intended to avoid it.
+
+Define an eligible opportunity before evaluating the response. In a fictional encounter, an opportunity begins when the attack becomes readable and the player is in its threatened region. Record whether the dodge is available separately.
+
+| Attack | Player threatened? | Dodge available? | Observed response |
+|---|---|---|---|
+| 1 | Yes | Yes | Dodge before impact |
+| 2 | Yes | No | Move away |
+| 3 | No | Yes | Continue attacking |
+| 4 | Yes | Yes | No avoidance action |
+
+There are three threatened opportunities, two with dodge available and one observed dodge within those two. Reporting one dodge from four attacks would mix situations that do not present the same decision.
+
+The absence of a dodge doesn't necessarily indicate a failure. Moving out of range may be a deliberate response. A player may also accept the hit to finish an attack. Record the alternatives available and the result.
+
+If determining whether the player saw a cue requires an interview, don't fill that field from the observer's guess. Keep visible behavior separate from the player's account and the inferred explanation.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agency]] to evaluate available actions and [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|event contracts]] if instrumenting eligible opportunities.
+
 ## Further reading
 
 - Mirweis Sangin, [*Observing the player experience: The art and craft of observing and documenting Games User Research*](https://academic.oup.com/book/26677/chapter-abstract/195456889) (2018), in *Games User Research*.

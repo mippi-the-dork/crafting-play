@@ -89,3 +89,23 @@ Next test:
 ```
 
 A single player can reveal a design problem worth investigating. They don't establish the proportion of your audience who will have that problem. Judge the strength of the evidence against the decision you're trying to make.
+
+## Check whether a player understands an exception to a rule
+
+A game teaches that a powered door can be opened with a keycard. A later door has an additional security requirement. The designer wants players to understand both the general rule and the exception rather than merely memorize which objects can be used.
+
+Create three small situations with clear information about the relevant requirements.
+
+| Situation | Keycard | Security clearance | Expected result |
+|---|---|---|---|
+| Ordinary door | Yes | No | Opens |
+| Secure door | Yes | No | Remains locked |
+| Secure door | Yes | Yes | Opens |
+
+Ask for a prediction before the action, then record the player's explanation after the result. A player who predicts all three correctly may have understood the distinction, or may have learned a superficial visual pattern. Introduce a new secure door with different presentation but equivalent communicated requirements to investigate transfer.
+
+Keep the exception legible. If the secure door looks and behaves like the ordinary door until the interaction fails, an incorrect prediction may be a reasonable interpretation of the available information rather than a failure to learn.
+
+Do not teach the answer through the assessment question itself. Ask what the player expects to happen and why. If the moderator points out the clearance indicator, record the assistance.
+
+The test should help establish whether the player can use the rule in an unfamiliar situation, not whether they can repeat its wording. See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]].

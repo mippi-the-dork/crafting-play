@@ -131,3 +131,33 @@ For a follow-up, run the same process in a playable blockout. Test whether playe
 Save the test brief, both versions, consent and recording procedure, anonymized or appropriately de-identified notes, observations, result table and decision record. Do not include private participant information in a public portfolio. If you lack real participants, analyze the synthetic dataset and label your work as a practice analysis rather than a conducted study.
 
 Use [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to reflect on what your procedure could not establish and what you would change in another round.
+
+## Variant: compare understanding and success without treating them as equivalent
+
+Use the original twelve synthetic participant records above. Preserve the original definitions, including the distinction between independent and assisted wins. Construct a cross-tabulation for each version using initial correct understanding and independent win as separate fields.
+
+Before revealing the results, identify whether every participant who correctly explained the route costs and activation requirement also won independently. Then identify whether any participant won independently despite an incorrect initial explanation.
+
+> [!EXAMPLE]- Reveal the cross-tabulation
+>
+> | Version | Correct, independent win | Correct, other outcome | Incorrect, independent win | Incorrect, other outcome |
+> |---|---:|---:|---:|---:|
+> | A | 2 | 0 | 1 | 3 |
+> | B | 5 | 0 | 0 | 1 |
+> | Combined | 7 | 0 | 1 | 4 |
+>
+> All seven correct-understanding records correspond to independent wins in this invented dataset. One of the five incorrect-understanding records also corresponds to an independent win.
+
+The combined table describes an association within twelve fictional rows. It does not show that understanding caused success, and it does not establish that comprehension is necessary or sufficient for success in the actual game. The two versions differ in presentation, and other participant characteristics are not recorded.
+
+Inspect P02, who wins independently despite an incorrect explanation. The participant might have corrected their mental model while playing, guessed a successful route or understood part of the rule but failed the full comprehension score. The dataset does not distinguish these possibilities.
+
+### Plan a follow-up
+
+- [ ] Identify the initial misunderstanding without supplying the correct answer.
+- [ ] Record predictions at a later decision opportunity using the same neutral procedure.
+- [ ] Separate changes in understanding from assistance and successful execution.
+- [ ] Preserve the original outcome categories and report incomplete observations.
+- [ ] Test transfer to a new layout with the same underlying rule.
+
+The follow-up would require new observations; do not invent them to resolve the synthetic example. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to interpret the resulting evidence.

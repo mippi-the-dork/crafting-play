@@ -62,6 +62,28 @@ The [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Mo
 
 For example, a reviewer might say the first encounter is too easy. Test whether new players can explain their choices, whether experienced players have a reason to change strategy and whether either group wants another encounter. Those are separate observations. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] for making the test specific.
 
+
+## Choose the unit of observation before running a test
+
+A combat encounter permits several attempts. One player succeeds immediately, another succeeds after four tries and a third stops after two unsuccessful attempts. The team asks what percentage of players defeated the encounter.
+
+There are three participants, seven attempts and two successful attempts. Two of three participants succeeded at least once, while two of seven attempts succeeded. Both summaries are mathematically valid, but they answer different questions.
+
+| Unit | Observation |
+|---|---|
+| Participant | Did this person eventually succeed within the test? |
+| Attempt | Did this particular attempt succeed? |
+| Decision opportunity | Did the player respond to an eligible attack cue? |
+| Session | Did the participant stop, reach the limit or complete the task? |
+
+A player who retries frequently contributes more attempt records than a player who succeeds immediately. Treating every attempt as an independent participant would give those players additional influence over the result.
+
+Decide which unit matches the design question. For onboarding, first-attempt behavior may matter more than eventual mastery. For a demanding encounter, improvement across attempts might be the intended experience.
+
+Keep identifiers that connect attempts to their participants without collecting unnecessary personal information. Record why an observation ended and whether help was provided. A timeout is not automatically a defeat.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to choose a denominator and [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics|telemetry]] to preserve the relationship between sessions, attempts and decisions.
+
 ## Further reading
 
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).

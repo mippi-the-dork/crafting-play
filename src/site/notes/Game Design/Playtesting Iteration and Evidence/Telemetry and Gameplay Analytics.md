@@ -66,10 +66,40 @@ Analytics can identify patterns to investigate. It should be paired with [[Game 
 
 Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise\|the playtesting exercise]]. Record the same six event types on paper for a sample session. Calculate how many sessions reach each stage. Try adding a duplicate event and a missing end event. Decide how your event contract should handle both before interpreting the results.
 
+
+## Reconstruct ordered attempts before counting funnel progress
+
+An interaction emits a request, an acceptance and a completion. A player cancels one attempt, then starts another. Events from the two attempts can arrive at the analysis service in a different order from the order in which gameplay resolved them.
+
+| Arrival order | Attempt ID | Event | Gameplay sequence |
+|---:|---|---|---:|
+| 1 | 41 | Request | 1 |
+| 2 | 42 | Request | 4 |
+| 3 | 41 | Cancel | 3 |
+| 4 | 42 | Complete | 6 |
+| 5 | 41 | Accept | 2 |
+| 6 | 42 | Accept | 5 |
+
+The gameplay sequence shows attempt 41 was accepted and cancelled, while attempt 42 was accepted and completed. Counting completion without associating it with the correct request could attribute success to the cancelled attempt.
+
+```mermaid
+flowchart TD
+    A["Collect event records"] --> B["Deduplicate by event identity"]
+    B --> C["Group by attempt identity"]
+    C --> D["Apply supported ordering rule"]
+    D --> E["Classify outcome or uncertainty"]
+    E --> F["Calculate defined measure"]
+```
+
+Define the ordering guarantees that the runtime and collection pipeline actually provide. A sequence number may have meaning only within an authority or session. Do not sort unrelated records by arbitrary timestamps and claim a global causal order.
+
+For this fixture, two requests become two accepted attempts, one cancellation and one completion. Remove the second attempt's completion record and repeat the analysis. Its outcome should now be unknown unless a separate authoritative record establishes it.
+
+See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]] and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry|live telemetry]].
+
 ## Further reading
 
 - Anders Drachen and Shawn Connor, [*Game Analytics for Games User Research*](https://academic.oup.com/book/26677/chapter-abstract/195460224) (2018), in *Games User Research*.
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 
 In a released game, version and observation-window differences can distort a measure. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
-

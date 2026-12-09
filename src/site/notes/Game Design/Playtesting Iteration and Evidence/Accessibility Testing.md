@@ -75,6 +75,28 @@ Check the actual build rather than only reading the UI mockup. QA can reproduce 
 
 Record the barrier, setting, task and consequence. An unreadable mandatory action deserves attention even if few participants encounter it. See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations#Keep the gameplay meaning available without sound\|the cues example]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].
 
+
+## Test whether an accommodation preserves the intended information
+
+An encounter warns of an attack from outside the camera's view using a directional sound. The game supports a visual alternative. A test confirms that the visual indicator appears, but that alone doesn't establish that it communicates the required information.
+
+Identify what the player needs to know to make the decision. In this example, they need to recognize an incoming threat, distinguish its direction and have a useful opportunity to respond.
+
+| Test condition | Evidence to examine |
+|---|---|
+| Audio available | Threat recognition and direction interpretation |
+| Audio unavailable, visual alternative enabled | Equivalent actionable information |
+| Multiple simultaneous warnings | Whether indicators remain distinguishable |
+| Camera or HUD configuration changes | Whether the alternative remains visible and usable |
+
+Work with players who use the relevant accommodation where possible. Don't assume that simulating a disability establishes the experience of people who live with it. A functional check with audio muted can identify missing information, but it is not a substitute for evaluating the supported experience with relevant participants.
+
+The visual alternative need not copy the sound's presentation. It needs to preserve the information required for the intended decision. If it provides additional information, evaluate whether that affects the game's intended challenge rather than removing necessary access.
+
+Record access barriers separately from ordinary mistakes. Protect participant privacy and avoid asking for medical information that is unnecessary for the research question.
+
+See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessibility design]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]].
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) (living developer guidance).
