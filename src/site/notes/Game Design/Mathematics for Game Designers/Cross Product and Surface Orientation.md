@@ -67,3 +67,29 @@ A wall normal points along +x and the requested displacement is (2, 3, 1). What 
 > The normal is (1, 0, 0), and the dot product is 2. Remove (2, 0, 0) from the request, leaving (0, 3, 1). This is the projected displacement, not a unit direction.
 
 A slope or changing gravity direction can expose problems that never appear on flat ground. Test the sign convention and degenerate cases against [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|movement]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]].
+
+## Measure the area represented by two directions
+
+In a right-handed three-dimensional coordinate system, the magnitude of a cross product gives the area of the parallelogram spanned by two vectors.
+
+$$
+\lVert a\times b\rVert=\lVert a\rVert\lVert b\rVert\sin\theta
+$$
+
+A level designer defines a triangular traversal surface with points A=(0,0,0), B=(4,0,0) and C=(0,3,0), in meters. The two edge vectors are (4,0,0) and (0,3,0). Their cross product is (0,0,12), and the triangle occupies half that parallelogram's area.
+
+$$
+\text{Area}=\tfrac12\lVert(B-A)\times(C-A)\rVert=6\ \mathrm{m}^2
+$$
+
+Reversing B and C changes the normal's sign but not the area. If all three points lie on a line, the area is zero and a unit surface normal cannot be obtained from this cross product.
+
+| Triangle | Area | Normal from the stated order |
+|---|---:|---|
+| A, B, C | 6 m² | +z |
+| A, C, B | 6 m² | -z |
+| A, B, (2,0,0) | 0 m² | Undefined |
+
+This can help with surface sampling and procedural placement. Choosing triangles uniformly by index is not the same as choosing locations uniformly by area when the triangles have different sizes. A uniform-area sampler would select triangles with weights proportional to area and then sample uniformly within the selected triangle.
+
+See [[Game Design/Mathematics for Game Designers/Weighted Random Selection|weighted selection]] and [[Game Design/Procedural Content Design/Procedural Content Design|procedural content design]].

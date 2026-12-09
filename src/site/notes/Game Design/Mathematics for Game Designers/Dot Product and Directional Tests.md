@@ -108,3 +108,29 @@ The angular comparison uses the unrounded values and a small numerical tolerance
 ```play-lab
 directional-test
 ```
+
+## Distinguish alignment from closing speed
+
+Two characters face each other, but that alone does not establish whether they are getting closer. A character might move backward while facing a target.
+
+Let $n$ be the unit direction from character A to character B. Let their velocities be $v_A$ and $v_B$, expressed in the same world frame. The instantaneous rate of change of their separation, when their positions are distinct, is:
+
+$$
+\dot r=(v_B-v_A)\cdot n
+$$
+
+Suppose A is at (0,0), B is at (10,0), and A moves east at 4 m/s.
+
+| B velocity | Separation rate | Interpretation |
+|---|---:|---|
+| (0,0) | -4 m/s | Closing |
+| (2,0) | -2 m/s | Closing more slowly |
+| (4,0) | 0 m/s | No instantaneous radial change |
+| (6,0) | 2 m/s | Separating |
+| (0,3) | -4 m/s | Closing at this instant |
+
+The final case is useful: sideways movement does not contribute to the instantaneous radial component, but it can change the direction between the characters over time.
+
+A designer could use closing speed to investigate melee approach behavior, camera framing or a pursuit warning. A threshold based solely on facing direction would answer a different question.
+
+At coincident positions the unit direction is undefined. Define a separate handling rule rather than normalizing a zero vector. See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance|vectors]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement|AI movement]].

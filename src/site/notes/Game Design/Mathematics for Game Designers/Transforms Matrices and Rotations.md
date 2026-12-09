@@ -82,3 +82,39 @@ Try scaling the local point (1, 1) by (2, 1) and rotating it by 90 degrees. With
 > Some references and engine APIs use row vectors and others use column vectors. Check multiplication order before copying a formula. The same physical transformation may be written differently.
 
 Try transforming the socket to world space and back, then rotate the platform to another angle. Fletcher Dunn and Ian Parberry discuss those conventions in [*3D Math Primer for Graphics and Game Development*](https://gamemath.com/book/), chapters 4 through 6. The book uses row-vector notation in its matrix examples, while this chapter uses column vectors. See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for related use cases.
+
+## Transform a direction without translating it
+
+A turret is mounted at world position (10,4). Its local forward direction is (1,0), and its orientation is a 90-degree counterclockwise rotation in a right-handed 2D plane.
+
+Using column vectors, the homogeneous transform is:
+
+$$
+M=\begin{bmatrix}0&-1&10\\1&0&4\\0&0&1\end{bmatrix}
+$$
+
+A position uses a final homogeneous component of 1, while a direction uses 0.
+
+$$
+M\begin{bmatrix}2\\0\\1\end{bmatrix}
+=\begin{bmatrix}10\\6\\1\end{bmatrix}
+$$
+
+$$
+M\begin{bmatrix}1\\0\\0\end{bmatrix}
+=\begin{bmatrix}0\\1\\0\end{bmatrix}
+$$
+
+The local position (2,0) becomes the world position (10,6). The forward direction becomes (0,1), not (10,5).
+
+| Input | World result |
+|---|---|
+| Local origin (0,0) | Position (10,4) |
+| Local socket (2,0) | Position (10,6) |
+| Local forward (1,0) | Direction (0,1) |
+
+Confusing the two operations can produce a direction that changes when an actor is moved even though its orientation stays fixed. This can affect interaction cones, projectile aiming and camera-relative controls.
+
+The example uses a rigid transform with no scale. Nonuniform scale introduces additional considerations, especially when transforming surface normals. Use the engine's appropriate position, direction and normal operations rather than treating them as interchangeable.
+
+See [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames|reference frames]] and [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests|directional tests]].

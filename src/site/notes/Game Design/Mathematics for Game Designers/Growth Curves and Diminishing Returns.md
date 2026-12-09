@@ -122,3 +122,28 @@ This is an ideal model without rounding, caps, other mitigation or healing. Read
 ```play-lab
 diminishing-returns
 ```
+
+## Compare marginal gain per unit of investment
+
+A game offers successive inventory upgrades. Their capacity gains decline while their prices increase. A designer wants to examine how the value of the next purchase changes.
+
+| Upgrade | Price | Extra slots | Slots per 100 currency |
+|---:|---:|---:|---:|
+| 1 | 100 | 8 | 8 |
+| 2 | 150 | 6 | 4 |
+| 3 | 200 | 4 | 2 |
+| 4 | 250 | 2 | 0.8 |
+
+The ratio of additional benefit to additional cost describes marginal efficiency for this particular statistic.
+
+$$
+\text{Marginal efficiency}=\frac{\Delta B}{\Delta C}
+$$
+
+A player who owns all four upgrades has spent 700 currency for 20 additional slots. Their average efficiency is approximately 2.857 slots per 100 currency. That average does not describe the value of the fourth upgrade, which provides only 0.8 slots per 100 currency.
+
+Diminishing marginal efficiency can occur even when the benefit per purchase stays constant, if prices grow. Conversely, decreasing benefits might be accompanied by lower costs.
+
+The calculation doesn't establish whether the later upgrade is undesirable. Two extra slots might allow a particular equipment combination or eliminate an important inventory constraint. Discrete thresholds can make a small numerical benefit valuable.
+
+Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios|ratios]] to compare the investments. Inspect the player decisions at each threshold rather than evaluating the curve only by its visual shape.

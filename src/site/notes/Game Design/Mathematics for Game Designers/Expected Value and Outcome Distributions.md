@@ -120,3 +120,30 @@ $$
 This calculation values the reading under a specific action policy and objective. It doesn't account for survey time, a player who likes mining anyway or a deposit that another player can take while they wait. Test whether the information is accurate enough to act on and arrives while the choice is still available.
 
 For a strategic example where hidden information concerns an opponent rather than a deposit, see [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Importance#Make a decision with incomplete information|incomplete information]].
+
+## Compare expected reward with the chance of meeting a requirement
+
+A player needs eight resource units to buy an upgrade. They can choose between two one-time reward opportunities.
+
+Option A always provides six units. Option B provides zero units half the time and twelve units half the time.
+
+$$
+E[A]=6,\qquad E[B]=0.5(0)+0.5(12)=6
+$$
+
+Both options have the same expected reward. Their usefulness depends on the player's existing resources and the objective.
+
+| Starting resources | Chance A reaches eight | Chance B reaches eight |
+|---:|---:|---:|
+| 0 | 0% | 50% |
+| 2 | 100% | 50% |
+| 7 | 100% | 50% |
+| 8 | 100% | 100% |
+
+For a player starting with zero resources, the variable option is the only one that can immediately meet the threshold. For a player starting with two, the guaranteed option always meets it.
+
+The expected reward alone does not establish the preferred decision. A utility function that values meeting the threshold can assign different values to the same rewards depending on the player's current state.
+
+This is a useful way to inspect economic decisions. A random reward may be appealing when the player needs a large outcome, while a guaranteed smaller reward may be preferable near a threshold.
+
+The example ignores future earning opportunities, time costs and player preferences. Include those if they are important to the actual decision. See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]].

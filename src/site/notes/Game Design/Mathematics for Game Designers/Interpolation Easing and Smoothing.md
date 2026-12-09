@@ -106,3 +106,41 @@ The graph describes position over elapsed fraction. It does not simulate collisi
 ```play-lab
 interpolation
 ```
+
+## Express smoothing in terms of a half-life
+
+A camera follows a fixed target using exponential smoothing. Rather than choosing an interpolation fraction per frame, the designer specifies how long it takes to remove half of the remaining position error.
+
+For a positive half-life $h$ and elapsed time $\Delta t$, the interpolation fraction is:
+
+$$
+\alpha=1-2^{-\Delta t/h}
+$$
+
+$$
+x_{new}=x+(target-x)\alpha
+$$
+
+Suppose the target is ten meters away and the half-life is 0.5 seconds. With no target movement or collision, the remaining error behaves as follows.
+
+| Elapsed time | Remaining error | Distance covered |
+|---:|---:|---:|
+| 0 s | 10 m | 0 m |
+| 0.5 s | 5 m | 5 m |
+| 1 s | 2.5 m | 7.5 m |
+| 1.5 s | 1.25 m | 8.75 m |
+| 2 s | 0.625 m | 9.375 m |
+
+```mermaid
+xychart-beta
+    title "Remaining camera error"
+    x-axis "Seconds" [0,0.5,1,1.5,2]
+    y-axis "Meters" 0 --> 10
+    line [10,5,2.5,1.25,0.625]
+```
+
+Two successive half-second updates produce the same result as one full-second update for this fixed target, apart from numerical precision. A moving target sampled at different times can still produce different trajectories.
+
+Exponential smoothing approaches the target without mathematically reaching it in finite time. If the camera needs a definite arrival event, specify a tolerance or use a different transition contract. A zero half-life also needs separate handling.
+
+See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|frame independence]].

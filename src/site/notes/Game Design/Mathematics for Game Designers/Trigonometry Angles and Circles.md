@@ -79,3 +79,33 @@ Place six evenly spaced markers on a circle of radius 2 meters, starting at angl
 > The angle is 60 degrees. Its coordinates are (2 × cos 60°, 2 × sin 60°), or approximately (1, 1.732).
 
 The question is about placement in a fictional game, not actual projectile mechanics. Use [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|camera geometry]] to connect the calculations to visual and gameplay decisions.
+
+## Convert angular motion into travel distance
+
+A moving hazard follows a circular path of radius 3 meters. It completes one revolution every six seconds at constant angular speed. A designer wants to estimate how quickly the hazard moves past a stationary obstacle.
+
+Use radians for the angular relationship.
+
+$$
+\omega=\frac{2\pi}{T},\qquad s=r\theta,\qquad v=r\omega
+$$
+
+The angular speed is $\pi/3$ radians per second, or 60 degrees per second. The linear speed along the circle is $\pi$ meters per second, approximately 3.142 m/s.
+
+| Elapsed time | Angle traveled | Arc distance |
+|---:|---:|---:|
+| 1 s | 60° | pi m |
+| 1.5 s | 90° | 1.5 pi m |
+| 3 s | 180° | 3 pi m |
+| 6 s | 360° | 6 pi m |
+
+The straight-line displacement after half a revolution is six meters, not the approximately 9.425 meters traveled along the arc. Choose the measure that answers the question. An encounter designer investigating movement speed needs the arc distance; an interaction-radius check needs the straight-line distance between positions.
+
+If the radius doubles while the period stays fixed, tangential speed doubles. To preserve the original tangential speed, double the period.
+
+> [!EXAMPLE]- Practice problem
+> A hazard travels around a circle with radius 2 meters at 4 m/s. How long is one revolution?
+>
+> The circumference is 4 pi meters. Dividing by 4 m/s gives pi seconds.
+
+See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration|kinematics]] for the distinction between speed and changing velocity.

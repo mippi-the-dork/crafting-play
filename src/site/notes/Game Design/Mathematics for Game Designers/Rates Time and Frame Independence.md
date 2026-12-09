@@ -78,3 +78,30 @@ The total elapsed time is one second, producing seven points. Rounding away the 
 > Multiplying by elapsed time works for this constant rate, but not every rule can be evaluated once per frame. Decide how missed event boundaries, pauses and resource caps affect the accumulator.
 
 Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|timing contracts]] to define the clock. Check the simulation behavior separately when the step size changes.
+
+## Preserve event phase when changing a repeating interval
+
+A turret fires every two seconds. One second has elapsed since the last shot when a status effect changes its interval to one second. What should happen to the current timer?
+
+There are several legitimate rules. The designer needs to choose which one serves the experience.
+
+| Policy | Time until next shot |
+|---|---:|
+| Preserve elapsed fraction | 0.5 s |
+| Restart timer at new interval | 1 s |
+| Preserve absolute remaining time | 1 s |
+| Re-evaluate elapsed time against new interval | 0 s |
+
+The first policy preserves the timer's 50% progress. With elapsed time $e$, old interval $T_o$ and new interval $T_n$, the new remaining duration is:
+
+$$
+R=T_n\left(1-\frac{e}{T_o}\right)
+$$
+
+This expression assumes the original timer is in progress, with a positive interval and elapsed time between zero and the old interval.
+
+If the effect instead changes the interval to four seconds, preserving fraction gives two seconds remaining, restarting gives four and preserving absolute remaining time gives one. Re-evaluating elapsed time against the new interval gives three seconds.
+
+The examples intentionally keep these policies separate. The fact that two policies produce the same answer in one case doesn't mean they are equivalent.
+
+Define what occurs when an interval changes exactly on a scheduled event boundary. Test whether a timer can emit two events or lose one during the transition. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation timing]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].

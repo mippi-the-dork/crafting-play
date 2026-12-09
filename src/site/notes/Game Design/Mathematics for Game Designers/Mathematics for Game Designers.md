@@ -109,6 +109,30 @@ Use these small tools to inspect a result while changing its inputs. Each exampl
 
 Predict the result before moving a control. If it surprises you, compare the result to the written equations or rules.
 
+
+## Work backward from an experience, then check the assumptions
+
+A designer wants a patrol encounter to give players enough time to cross an exposed corridor. Mathematics can help establish whether the proposed movement speeds, distances and detection intervals even allow that opportunity. It cannot establish whether the player notices the opportunity or finds the decision interesting.
+
+Start with a small model. A corridor is 12 meters long and the player moves at a constant 4 meters per second. Crossing takes three seconds. A patrol that leaves the corridor exposed for only two seconds cannot provide an uninterrupted crossing under these assumptions.
+
+The next design decision might be to shorten the corridor, increase movement speed, create a hiding place or change the patrol timing. Each changes a different aspect of the experience.
+
+```mermaid
+flowchart TD
+    A["Describe the intended decision"] --> B["Identify relevant quantities"]
+    B --> C["State assumptions and units"]
+    C --> D["Calculate a prediction"]
+    D --> E["Compare with the playable game"]
+    E --> F["Revise model or design"]
+```
+
+Before adopting a formula, check a typical case, a boundary case and a case where an assumption fails. The corridor model assumes instantaneous acceleration, constant speed and no collision. A real character may take longer to cross.
+
+Use [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration|kinematics]] to refine movement timing, [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|reachability]] to evaluate alternate routes and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|prototype validation]] to test whether players actually recognize the opportunity.
+
+A model is useful when it helps you make a decision or discover a constraint. You do not need to mathematically describe every aspect of the game before you can start designing it.
+
 ## Further reading
 
 - Fletcher Dunn and Ian Parberry, *3D Math Primer for Graphics and Game Development*, second edition. The authors also make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.

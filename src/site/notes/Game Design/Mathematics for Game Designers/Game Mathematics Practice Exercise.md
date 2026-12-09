@@ -134,3 +134,37 @@ The expected number of accepted shots is 2(0.51) + 3(0.49) = 2.49. With continuo
 If a target becomes ineligible and shots are skipped, the distribution of accepted shots isn't necessarily the distribution of elapsed time. Return to the obstruction and timing exercise to define that schedule separately.
 
 See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|combat breakpoints]] for how the model informs designer decisions.
+
+## Variant: evaluate a fixed firing schedule with intermittent eligibility
+
+Return to the original Relay Turret damage rules and 24-health target. Keep the independent ticket draws and 0.5-second schedule, with no shot at time zero. In this variant, the target is eligible only on scheduled shots 2, 4 and 5. It remains alive and stationary between accepted shots unless defeated. Stop the run immediately at defeat.
+
+| Scheduled shot | Elapsed time | Eligible? |
+|---:|---:|---|
+| 1 | 0.5 s | No |
+| 2 | 1.0 s | Yes |
+| 3 | 1.5 s | No |
+| 4 | 2.0 s | Yes |
+| 5 | 2.5 s | Yes |
+
+No random ticket is drawn for a skipped shot. The first accepted shot cannot defeat the target, and the second accepted shot defeats it with probability 0.36. The remaining runs end on the third accepted shot.
+
+> [!EXAMPLE]- Reveal the expected elapsed time
+> Defeat occurs at 2.0 seconds with probability 0.36, or at 2.5 seconds with probability 0.64.
+>
+> $E[t]=0.36(2.0)+0.64(2.5)=2.32$ seconds.
+>
+> Expected accepted shots remain 2.64, but expected elapsed time increases from 1.32 to 2.32 seconds.
+
+Now change eligibility so the first three scheduled shots are accepted. The original distribution and 1.32-second expected time return.
+
+### Verify the schedule and distribution
+
+- [ ] Enumerate the ten possible first tickets and ten possible second tickets.
+- [ ] For each surviving two-shot sequence, enumerate the ten third tickets.
+- [ ] Weight each terminal sequence by its actual probability, rather than giving two-shot and three-shot sequences equal weight.
+- [ ] Check that terminal probabilities sum to one.
+- [ ] Verify that skipped events never consume a ticket.
+- [ ] Compare expected accepted shots and elapsed time separately.
+
+This model assumes a fixed eligibility schedule independent of the damage outcomes until defeat. If a high-damage shot causes a target to move behind cover, the schedule can depend on previous random outcomes and needs a different state model. See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome distributions]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation timing]].

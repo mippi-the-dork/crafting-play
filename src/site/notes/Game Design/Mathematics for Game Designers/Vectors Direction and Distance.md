@@ -73,3 +73,30 @@ A robot at (1, 1) needs to travel toward (1, 5) at 3 m/s. What displacement shou
 > The displacement to the target is (0, 4), giving direction (0, 1). Travel distance is 3 × 0.5 = 1.5 meters, so the requested displacement is (0, 1.5). The new position is (1, 2.5).
 
 See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|controls]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI movement]] for why direction and speed need separate handling. Fletcher Dunn and Ian Parberry's *3D Math Primer for Graphics and Game Development*, chapter 2, covers vector operations in more detail.
+
+## Find the closest point on a finite path segment
+
+A designer needs to determine whether a player is close enough to a straight rail to attach to it. Measuring distance to the rail's origin is insufficient because the player might be close to its far end.
+
+Let the rail start at $A=(0,0)$ and end at $B=(6,0)$, with positions measured in meters. The player's position is $P=(4,3)$.
+
+$$
+d=B-A,\qquad
+t=\operatorname{clamp}\left(\frac{(P-A)\cdot d}{d\cdot d},0,1\right)
+$$
+
+$$
+Q=A+td
+$$
+
+The parameter before clamping is 24/36, or two thirds. The closest point is $Q=(4,0)$, so the player is three meters from the rail.
+
+| Player position | Closest rail point | Distance |
+|---|---|---:|
+| (4, 3) | (4, 0) | 3 m |
+| (-2, 0) | (0, 0) | 2 m |
+| (8, 1) | (6, 0) | sqrt(5) m |
+
+Clamping is what turns the infinite line into a finite segment. If the rail has zero length, avoid division by zero and treat it as the point A under this model.
+
+This is a geometric proximity test, not a complete attachment rule. A rail mechanic may also require compatible movement direction, clear space or a valid entry state. Use [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests|directional tests]] and [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests|intersection tests]] to specify those additional conditions.

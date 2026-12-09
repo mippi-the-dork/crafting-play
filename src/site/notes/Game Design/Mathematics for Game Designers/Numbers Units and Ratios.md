@@ -79,3 +79,34 @@ A repair station charges 240 credits. A discount reduces the price by 15%, then 
 > 240 × 0.85 × 1.10 = 224.4 credits. If credits must be integers, define whether the game rounds the intermediate result, the final result or both.
 
 See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals\|game economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|rates]] for applications of these conventions.
+
+## Compare relative changes against different baselines
+
+A combat designer increases a weapon's damage from 40 to 50, then considers reversing that change. Increasing by 25% and subsequently decreasing by 25% does not return the original value.
+
+$$
+50=40(1+0.25)
+$$
+
+$$
+50(1-0.25)=37.5
+$$
+
+The original increase uses 40 as its reference value. The proposed decrease uses 50. To return to 40, the required decrease is 10 divided by 50, or 20%.
+
+| Starting damage | Operation | Result |
+|---:|---|---:|
+| 40 | Increase by 25% | 50 |
+| 50 | Decrease by 25% | 37.5 |
+| 50 | Decrease by 20% | 40 |
+
+In general, reversing a positive multiplier $m$ requires multiplication by $1/m$. For a 50% increase, the inverse multiplier is $1/1.5$, approximately 0.6667.
+
+The distinction matters when evaluating patches and temporary modifiers. A tool that attempts to undo a multiplicative buff by subtracting the same percentage can gradually change the base value. Retain the original authored value and resolve active modifiers under an explicit rule instead.
+
+> [!EXAMPLE]- Practice problem
+> Movement speed increases from 6 to 9 m/s. What percentage decrease returns it to 6 m/s?
+>
+> The increase is 50%, but the reversal is a decrease of 3/9, or approximately 33.33%.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]] and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust|live balance changes]].

@@ -100,3 +100,27 @@ The sample demonstrates variation in finite draws. It is not a guarantee of rewa
 ```play-lab
 weighted-rewards
 ```
+
+## Combine selection stages before interpreting final reward chances
+
+A reward system first selects a category, then selects an item within that category. The equipment category has weight 3 and the materials category has weight 7. Inside equipment, a sword has weight 1 and a shield has weight 2.
+
+The sword's final probability is the probability of choosing equipment multiplied by its conditional probability within that category.
+
+$$
+P(\text{sword})=\frac3{10}\frac1{3}=\frac1{10}
+$$
+
+| Final outcome | Probability |
+|---|---:|
+| Sword | 10% |
+| Shield | 20% |
+| Any material | 70% |
+
+Now double the sword's weight to 2 while leaving both category weights unchanged. The sword and shield each receive half of the equipment category, so their final chances become 15% each. The materials category remains at 70%.
+
+A designer editing an item's weight should be able to inspect both its local chance and its final chance. Otherwise a 50% chance shown inside a rare category may be mistaken for a 50% chance across the entire reward system.
+
+If a selected category has no eligible items, decide whether the system rejects the reward request, substitutes a fallback or resamples categories. Each policy can change the final distribution. Do not simply multiply the original category weights after eligibility has changed.
+
+Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|conditional probability]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|reward design]].

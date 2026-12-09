@@ -92,3 +92,35 @@ If the guarantee moves from attempt four to attempt three, what probability mass
 > The first two attempts must fail, giving 0.75 × 0.75 = 0.5625, or 56.25%. The guarantee changes the third roll rather than creating an extra roll.
 
 Track when the counter resets. A player who succeeds early shouldn't carry previous failures forward unless that's an intentional rule. See [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] to investigate the effects on progression.
+
+## Calculate the chance of repeated outcomes without replacement
+
+A shuffled reward bag contains three useful rewards and seven ordinary rewards. The player draws two tickets without replacement, and the bag is not refilled between those draws.
+
+The chance of two ordinary rewards is:
+
+$$
+P(\text{both ordinary})=\frac7{10}\frac6{9}=\frac7{15}
+$$
+
+The chance of at least one useful reward is therefore:
+
+$$
+1-\frac7{15}=\frac8{15}\approx53.33\%
+$$
+
+With independent draws and replacement, the corresponding chance is $1-0.7^2=0.51$, or 51%.
+
+| Number of useful rewards | Without replacement | With replacement |
+|---:|---:|---:|
+| 0 | 46.67% | 49% |
+| 1 | 46.67% | 42% |
+| 2 | 6.67% | 9% |
+
+The exact probabilities in the first column sum to one; the displayed rounded values may sum to 100.01%.
+
+Without replacement, the first draw changes the composition of the bag and therefore the next probability. Drawing a useful reward reduces the chance of another useful reward immediately afterward.
+
+This can produce different reward pacing despite the same expected number of useful rewards over two draws: 0.6 in both models.
+
+Specify when the bag is refilled, whether different players share it and whether its state survives loading. Those are gameplay rules, not mathematical details. See [[Game Design/Mathematics for Game Designers/Weighted Random Selection|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome distributions]].

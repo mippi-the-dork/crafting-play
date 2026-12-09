@@ -75,3 +75,28 @@ If the camera cuts to an opposite viewpoint while forward stays held, compare im
 > An immediate camera-relative rule reverses the requested world direction. Retaining the old basis preserves the direction until the next fresh input. Neither changes actual velocity instantly unless the movement controller permits it.
 
 See [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person camera]] and [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] for cases where the active camera and input basis should be considered separately.
+
+## Measure velocity relative to a moving platform
+
+A character stands on a conveyor moving east at 3 m/s. The character walks west relative to the conveyor at 2 m/s. In this simplified translating reference frame, the character moves east relative to the world at 1 m/s.
+
+Let east be positive. All velocities use the same axes and units.
+
+$$
+v_{world}=v_{platform}+v_{relative}
+$$
+
+| Platform velocity | Relative walking velocity | World velocity |
+|---:|---:|---:|
+| 3 | 0 | 3 |
+| 3 | -2 | 1 |
+| 3 | -3 | 0 |
+| 3 | -5 | -2 |
+
+The character's movement animation may use relative walking speed while a world-space navigation check uses world velocity. Feeding the world velocity directly into both systems could make a stationary character appear to walk while being carried.
+
+This relationship applies to a purely translating frame. A rotating platform can also contribute velocity depending on the character's position relative to its rotation axis. Do not treat every point on a rotating platform as having identical world velocity.
+
+Test standing still, walking with the platform, walking against it and leaving the platform. The last case requires a separate design rule: whether and how the character retains inherited velocity after detaching.
+
+Use [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance|vectors]] to extend the example into multiple axes and [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|momentum]] to examine the gameplay implications.

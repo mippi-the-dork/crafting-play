@@ -94,3 +94,27 @@ Your fictional character travels at 8 m/s and must stop within 2 meters once bra
 > Rearranging the distance equation gives braking magnitude 64 / 4 = 16 m/s². The character takes 0.5 seconds to stop. Measure the actual controller instead of assuming it'll match this estimate.
 
 Use [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level integration]] for the production implications.
+
+## Include reaction time when estimating stopping distance
+
+A vehicle moves at 12 m/s. After a warning appears, there is a delay of 0.25 seconds before braking begins. Once braking starts, the vehicle decelerates at a constant magnitude of 6 m/s² until it stops.
+
+The distance traveled during the delay is $v\tau$. The braking distance is $v^2/(2a)$.
+
+$$
+d_{total}=v\tau+\frac{v^2}{2a}
+$$
+
+For the stated values, the reaction distance is three meters and the braking distance is twelve meters. Total stopping distance is fifteen meters, and the total elapsed time is 2.25 seconds.
+
+| Initial speed | Delay distance | Braking distance | Total |
+|---:|---:|---:|---:|
+| 6 m/s | 1.5 m | 3 m | 4.5 m |
+| 12 m/s | 3 m | 12 m | 15 m |
+| 18 m/s | 4.5 m | 27 m | 31.5 m |
+
+The braking portion grows quadratically with speed under this model. Doubling the speed quadruples the braking distance, even though the delay distance only doubles.
+
+This helps establish preliminary spacing for racing hazards, moving platforms and traversal warnings. It is not a claim about real-world driver reaction times. The fictional delay could represent input buffering, animation commitment or a designer-authored response delay.
+
+Test the actual movement controller, including slopes, collision, acceleration changes and any speed-dependent braking rules. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs|curves]].

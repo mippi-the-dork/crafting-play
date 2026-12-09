@@ -96,3 +96,42 @@ Change the outer radius to 10 meters while keeping the inner radius at 2 meters 
 > The falloff spans 8 meters. A distance of 6 is halfway through that falloff, so damage is 20. The new slope is -5 damage per meter rather than -10 damage per meter.
 
 This change makes the attack deal more damage across much of its old range. If you wanted to expand the radius without changing the slope, you would need another control or a different rule. See [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]].
+
+## Inspect the slope of a curve where the player makes a decision
+
+A weapon's damage falls with distance. Two candidate curves both deal 40 damage at zero meters and zero damage at eight meters. Their endpoints match, but their behavior in between differs.
+
+For distances $d$ between zero and eight, define:
+
+$$
+D_A(d)=40(1-d/8)
+$$
+
+$$
+D_B(d)=40(1-d/8)^2
+$$
+
+Clamp the normalized factor to the interval from zero to one before evaluating either curve outside the authored range.
+
+| Distance | Linear damage A | Quadratic damage B |
+|---:|---:|---:|
+| 0 m | 40 | 40 |
+| 2 m | 30 | 22.5 |
+| 4 m | 20 | 10 |
+| 6 m | 10 | 2.5 |
+| 8 m | 0 | 0 |
+
+```mermaid
+xychart-beta
+    title "Damage over distance"
+    x-axis "Meters" [0,2,4,6,8]
+    y-axis "Damage" 0 --> 40
+    line [40,30,20,10,0]
+    line [40,22.5,10,2.5,0]
+```
+
+The linear curve loses five damage per meter throughout the interval. The quadratic curve loses damage more rapidly near the origin and more slowly near its outer boundary. Its derivative within the interval is $-10(1-d/8)$ damage per meter.
+
+The quadratic curve therefore makes close positioning more valuable in this example. Whether that creates interesting decisions depends on enemy behavior, mobility, health breakpoints and the alternatives available to the player.
+
+Inspect actual hit thresholds after choosing a curve. See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome models]].

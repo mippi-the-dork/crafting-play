@@ -88,3 +88,34 @@ If the lift route is supposed to lead to the exit, the first choice is a softloc
 > A character's current costume may be irrelevant to route access, while a consumed key changes the available edges.
 
 Amit Patel's [*Introduction to the A\* Algorithm*](https://www.redblobgames.com/pathfinding/a-star/introduction.html) illustrates choosing a graph representation and searching it. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] for applying reachability testing to authored content.
+
+## Keep the cost of a route separate from its number of edges
+
+A player can move from Entry to Exit along two directed routes. One route has two edges, each costing four energy. The other has three edges, each costing two energy.
+
+```mermaid
+flowchart TD
+    E["Entry"] -->|4| A["A"]
+    A -->|4| X["Exit"]
+    E -->|2| B["B"]
+    B -->|2| C["C"]
+    C -->|2| X
+```
+
+| Route | Edges | Energy cost |
+|---|---:|---:|
+| Entry, A, Exit | 2 | 8 |
+| Entry, B, C, Exit | 3 | 6 |
+
+A breadth-first search over this graph finds a route with the fewest edges, not necessarily the least energy cost. With nonnegative edge costs, a weighted shortest-path search such as Dijkstra's algorithm can find the least-cost route.
+
+If the player starts with seven energy and has no replenishment, only the three-edge route is affordable. A designer testing whether the exit is reachable needs to include resource constraints, not just connectivity.
+
+If an edge restores energy or consumes a key, the search may need to distinguish states with the same location but different remaining resources. A single scalar path cost is not automatically sufficient for every gameplay rule.
+
+> [!EXAMPLE]- Practice problem
+> Change the cost of B to C from two to five. Which route costs less?
+>
+> The three-edge route costs nine, while the two-edge route still costs eight. Neither is affordable with seven energy.
+
+See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]].

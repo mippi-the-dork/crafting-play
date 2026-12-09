@@ -72,3 +72,31 @@ The example includes boundary contact for both rules. Write the convention in th
 > Show origins, bounds and contact points in a development build. The rendered mesh may not match the collision or interaction volume.
 
 See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|spatial combat]] and [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character collision]].
+
+## Distinguish broad-phase bounds from actual contact
+
+An area effect is represented by a circle of radius 2 meters centered at the origin. A cheap preliminary filter uses the axis-aligned square from -2 to 2 along each axis.
+
+A point at (1.9,1.9) passes the square test. Its squared distance from the origin is 7.22, which exceeds the circle's squared radius of 4. It is not inside the circular effect.
+
+| Point | Square filter | Circle test |
+|---|---|---|
+| (0,0) | Pass | Pass |
+| (2,0) | Pass | Pass |
+| (1.9,1.9) | Pass | Fail |
+| (2.1,0) | Fail | Fail |
+
+The square is a conservative filter for this particular circle: every point inside the circle is also inside the square. The reverse is not true. Boundary contact is included in both tests.
+
+```mermaid
+flowchart TD
+    A["Candidate point"] --> B{"Inside bounding square?"}
+    B -->|No| X["Reject"]
+    B -->|Yes| C{"Squared distance at most radius squared?"}
+    C -->|No| X
+    C -->|Yes| D["Geometric contact"]
+```
+
+The first stage can reduce the work required by more detailed checks, but the example does not establish an actual performance improvement. That depends on the runtime implementation and candidate distribution.
+
+In a debug view, distinguish preliminary candidates from confirmed overlaps. Showing every broad-phase candidate as a hit makes the tool misleading. See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|spatial combat]].
