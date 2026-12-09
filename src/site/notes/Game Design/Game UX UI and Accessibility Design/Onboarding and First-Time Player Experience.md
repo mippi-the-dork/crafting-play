@@ -88,6 +88,26 @@ Test with newcomers and people familiar with the genre. Offer useful assistance 
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|the game UX practice exercise]].
 
+### Separate prompted success from independent transfer
+
+A fictional onboarding lesson asks the player to redirect power from a lamp to a lift. During the first activity, a prompt identifies the correct switch. During a second activity, another device needs power, but its layout differs. The second task preserves the same underlying power rule without identifying the switch.
+
+Imagine twelve participants complete the guided activity. Nine independently solve the second task, two solve it after a reminder about the power rule, and one does not complete it.
+
+| Result in second task | Count |
+|---|---:|
+| Independent solution | 9 |
+| Solution after reminder | 2 |
+| No solution | 1 |
+
+Independent transfer is 9/12, or 75%. Total completion with the available assistance is 11/12, or approximately 91.7%. These fictional figures answer different questions and are not production acceptance targets.
+
+Investigate the reason for each assisted result. A participant may understand the power relationship but fail to identify the new switch. Another may know which switch is available but misunderstand why the original device loses power. The appropriate revision differs.
+
+Keep accessibility supports available in both tasks. Removing a required access aid is not a valid way to measure independent understanding. Remove only the guidance whose purpose was to teach the decision being evaluated.
+
+The goal is to learn whether the player can apply the rule in another useful situation, not whether they can remember the exact sequence of buttons from the tutorial.
+
 ## Test whether prompts can be removed
 
 A prompt that highlights the correct button can help a new player get started, but a sequence of prompts may be doing all the planning for them. Give the player a small unprompted decision after a guided action. Keep necessary accessibility cues available. Removing a control label isn't the same as removing the answer to a problem.

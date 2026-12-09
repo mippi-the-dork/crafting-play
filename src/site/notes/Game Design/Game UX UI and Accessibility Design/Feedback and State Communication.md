@@ -44,6 +44,25 @@ Test failure and interruption states, not just successful interactions. Does the
 
 See [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|Mastering Clear Action Feedback]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]], [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] and [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]].
 
+### Keep event feedback and persistent state distinct
+
+A fictional relay consumes one charge when restoration commits. A short animation acknowledges the completed action, while the restored relay remains powered afterward. The player may be looking away when the animation occurs.
+
+| Information | Delivery purpose |
+|---|---|
+| Request accepted | Acknowledge that work began |
+| Restoration committed | Communicate the completed change |
+| Relay currently powered | Provide inspectable world state |
+| Charge remaining | Support the next resource decision |
+
+A brief completion cue is useful at the moment of transition. It cannot be the only way to discover the current state later. Conversely, a persistent powered indicator does not necessarily communicate who performed the restoration or whether a new request was accepted.
+
+Test a participant who sees the entire interaction and another who returns after it has completed. Both should be able to determine whether the relay is powered. Only the first necessarily witnesses the completion event. A returning player may need a different acknowledgment from someone who just performed the work.
+
+For a networked version, distinguish pending feedback from the confirmed world result. Replaying a missed animation should not repeat the associated resource spend or reward. The presentation consumes the event and reads the state rather than owning the transaction.
+
+Build a feedback specification around these meanings before choosing animation, audio and UI treatments. That gives each discipline room to develop appropriate presentation while preserving one consistent explanation of what happened.
+
 ## Design feedback by meaning and channel
 
 A success cue needs to be recognizable in the middle of real play. Start with its meaning, then give each available channel a job.

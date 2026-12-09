@@ -24,6 +24,27 @@ Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman (2008) examine g
 
 These categories overlap. A good diagnosis often requires design and engineering to look at the same interaction rather than handing the problem off based on the first complaint.
 
+### Trace a player's intention through the actual interaction
+
+Imagine a player who intends to repair a disabled gate. They know which gate needs work and possess the required part. They approach it, press Interact and receive no change.
+
+```mermaid
+flowchart TD
+    A[Recognize goal] --> B[Identify target]
+    B --> C[Choose action]
+    C --> D[Issue request]
+    D --> E[Resolve rule]
+    E --> F[Interpret result]
+```
+
+Several different failures produce the same observation. The interaction might have targeted a nearby object. The input could be mapped to a different action in the current context. The gate might reject the request because another requirement is missing. The repair might succeed without a recognizable change.
+
+Record what the player believed they were targeting, the requested action, the resolved target and the resulting state. Compare those records with what the interface communicated. Do not start by increasing interaction range or changing the repair cost unless the evidence identifies one of those rules as the problem.
+
+The diagram is a diagnostic structure, not a required implementation pipeline. Some stages occur together, and players can reconsider their intention while interacting. The useful distinction is between difficulty choosing an action and difficulty expressing or interpreting it.
+
+A deliberate gameplay challenge can survive a clearer interaction. For example, the decision about whether to spend the last repair part remains meaningful even when the target and cost are communicated reliably. The designer should preserve that decision rather than treating every source of friction as equally valuable.
+
 ## Design the experience, then test its use
 
 Describe what the player should be able to accomplish, what information is available, and which difficulty is intentional. Build the smallest prototype that exposes those demands. If a player struggles, watch where the interaction breaks before changing the mechanic.

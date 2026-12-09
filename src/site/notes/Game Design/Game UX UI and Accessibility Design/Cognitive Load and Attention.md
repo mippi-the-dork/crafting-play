@@ -22,6 +22,23 @@ Removing every demand would remove much of the game. A strategy game asks player
 
 For example, if players need to compare ammunition, range and target protection, let them find those facts without remembering which submenu contains each one. The comparison remains a decision.
 
+### Measure information demand at the actual decision
+
+Consider a fictional encounter where a hazard becomes identifiable 900 milliseconds before contact. The player needs to recognize its direction and choose a response. A separate optional mission notice appears during the same interval.
+
+A designer tests two versions. In the first, the notice appears 300 milliseconds before contact and stays visible until after the hazard resolves. In the second, the notice is deferred until the immediate decision has ended. The hazard rules, cue onset and response options remain identical.
+
+| Version | Hazard information available | Optional notice competes during decision |
+|---|---|---|
+| Concurrent | 900 ms before contact | Yes |
+| Deferred | 900 ms before contact | No |
+
+The timing figures describe the opportunity, not a prediction of human reaction time. A participant could notice both messages, ignore the optional notice or fail to recognize the hazard for an unrelated reason.
+
+Record the first cue noticed, the response attempted and whether the optional information can be retrieved afterward. An improvement in avoidance accompanied by a loss of important mission information may simply have moved the problem elsewhere.
+
+Do not infer that all concurrent information is undesirable. A strategy game may require the player to compare several changing conditions at once. Separate information that contributes to the intended decision from information that merely arrives at the same time. Test the change within the real activity rather than measuring readability on a still image alone.
+
 ## Test during realistic play
 
 Information that is readable in a static mockup may be missed during camera motion, dialogue or combat. Test the experience with the competing tasks present. Observe which signals players attend to, which ones they miss and whether they can recover after an interruption.

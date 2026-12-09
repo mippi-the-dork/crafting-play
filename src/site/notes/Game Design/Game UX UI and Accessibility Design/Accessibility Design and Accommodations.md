@@ -47,6 +47,25 @@ Imagine a lock puzzle where the player has to identify one of three pressure lev
 
 The alternatives should communicate the same information that is otherwise available to the player. Don't assume that adding a sound covers all visual barriers, or changing color covers all hearing barriers.
 
+### Preserve the decision while changing the demand
+
+A fictional machine has two operating modes. The player must choose the mode appropriate to the current load, then commit to an uninterrupted two-second operation. The original control requires holding a button throughout those two seconds. An alternative uses one press to start and a second press to cancel.
+
+Both versions can preserve the decision about which mode to use and when to commit. They differ in the physical demand placed on the player.
+
+| Requirement | Hold control | Start and cancel control |
+|---|---|---|
+| Select operating mode | Required | Required |
+| Maintain action for two seconds | Required | Required |
+| Sustain physical button pressure | Required | Not required |
+| Cancel before commitment | Release | Press cancel |
+
+In both cases, the action should remain subject to the same gameplay interruption rules. If a machine becomes unavailable during the operation, the alternative input should not silently bypass that condition.
+
+Identify what the game is intended to test before changing the interaction. If maintaining physical input is itself the intended skill, the design may need a different accommodation. If it merely represents commitment, the alternative can preserve the underlying challenge without the same physical demand.
+
+Test the complete task with the accommodation enabled, including initiation, interruption, rejection and repeated use. Include a player switching the setting during a pending action. Decide whether that change cancels the action or takes effect at a safe boundary. A paper comparison establishes intended equivalence, not actual accessibility or compatibility with a particular assistive device.
+
 ## Test combinations of accommodations
 
 A player enables enlarged text and uses digital-only navigation. A menu may work with enlarged text when using a mouse, and work with digital navigation at its original size. The combination might clip the focused control outside the visible scroll region.

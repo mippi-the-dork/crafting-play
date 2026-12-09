@@ -20,6 +20,33 @@ A slip is often an execution error when a person's goal is correct. A mistake in
 
 Don't add a confirmation to every interaction. Players can become accustomed to accepting dialogs automatically. Put safeguards where they prevent meaningful losses. For reversible actions, undo may be more useful than asking for permission each time.
 
+### Make undo a defined action rather than a promise
+
+A fictional equipment bench lets the player replace a tool immediately. The previous tool remains in storage, and no resource is consumed. The interface offers Undo until another equipment change occurs or the bench closes.
+
+```mermaid
+flowchart TD
+    A[Equip new tool] --> B[Record previous tool]
+    B --> C{Undo still eligible?}
+    C -->|Yes| D[Restore previous tool]
+    C -->|No| E[Explain unavailable undo]
+```
+
+Now imagine that the previous tool can be sold while the bench remains open. Undo cannot restore an item the player no longer owns unless the game explicitly supports reversing the sale as well. Recheck the relevant ownership condition before presenting or accepting Undo.
+
+| Event | Expected undo behavior |
+|---|---|
+| Equipment changed once | Restore prior owned tool |
+| Another equipment change | Replace previous undo record |
+| Prior tool sold | Reject restoration without changing equipment |
+| Bench closed | Clear this temporary undo opportunity |
+
+These are proposed rules for this fixture, not a universal undo policy. A production game might maintain a deeper history or support an explicit inventory transaction reversal.
+
+The interface needs to distinguish correcting a selection, reversing a committed action and recovering from an unavailable reversal. Show the affected item and the current result. Do not silently substitute a different tool because the original is missing.
+
+Test the normal undo, an expired undo and an undo rejected by a changed condition. Design determines the permissible recovery. Engineering and UX establish how the recorded action, eligibility and feedback are implemented consistently.
+
 ## Help players recover
 
 An error message should explain the relevant condition and a useful next step where one exists. "Action failed" tells the player less than "Requires two batteries. You have one." Don't disclose information that the game intentionally hides or cannot verify, though.

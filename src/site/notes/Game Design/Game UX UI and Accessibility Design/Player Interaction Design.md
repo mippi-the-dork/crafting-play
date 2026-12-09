@@ -40,6 +40,24 @@ A held action needs a clear contract as well. Show progress when that progress m
 
 Consider the range of input and attention needs when deciding how the player confirms the target. A small reticle can help in a precision game but may be a poor default for reading a crowded inventory or a room full of interactive props. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|interaction range and ownership]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]].
 
+### Stabilize selection without concealing a better target
+
+A fictional interaction system assigns each eligible target a score from zero to one. Higher scores represent a better match for the player's aim and distance. The selected target is retained until a different eligible target exceeds its score by more than 0.10.
+
+| Current target score | Challenger score | Result |
+|---:|---:|---|
+| 0.60 | 0.65 | Retain |
+| 0.60 | 0.70 | Retain |
+| 0.60 | 0.75 | Switch |
+
+This is a selection hysteresis rule. It can reduce rapid switching when candidates have similar scores. The threshold is deliberately illustrative, and equality retains the current target in this fixture.
+
+Eligibility takes priority over retention. If the selected target becomes unavailable, the system must not preserve it just because the score difference is small. Choose another eligible candidate using the declared policy or clear selection when none remains.
+
+A retention threshold can also make deliberate target changes feel unresponsive. Test slowly moving the aim between adjacent objects, quickly pointing at another object and interacting while the original candidate becomes unavailable. If a supported explicit target-selection action exists, define whether it overrides automatic retention.
+
+The highlight, prompt and committed target should agree under the chosen interaction policy. The score is a design representation of target preference, not evidence that the player actually intended the selected object. Observe selection corrections in play before tuning the threshold.
+
 ## Define the targeting contract for crowded spaces
 
 A shelf contains a battery, a switch and a cabinet door. The player points toward the switch, but the nearest-object rule selects the battery instead. Moving slightly closer makes the highlight flicker between both.

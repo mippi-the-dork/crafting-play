@@ -48,6 +48,26 @@ Test larger text and longer localized labels. If a compact layout can't fit them
 
 Read [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for the wider design-system philosophy and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] for access requirements.
 
+### Compare simultaneous information with information available on demand
+
+Imagine an equipment selection screen where the player must compare reach, energy cost and compatibility with the upcoming mission. Each item also has a biography, cosmetic description and historical acquisition record.
+
+The three comparison properties need to be visible together when the player evaluates alternatives. The background information can remain available through details if it does not affect the current decision. Hiding one of the comparison properties behind a separate screen may make a visually simpler layout less useful.
+
+| Information | Relevant to immediate comparison? |
+|---|---|
+| Reach | Yes |
+| Energy cost | Yes |
+| Mission compatibility | Yes |
+| Biography | Not in this fixture |
+| Acquisition history | Not in this fixture |
+
+This classification depends on the activity. A game where the provenance of an item establishes its value may require acquisition history in the primary comparison.
+
+Test a player choosing between two tools that differ in all three relevant properties. Observe whether they can identify the trade-off without relying on memory from several screens. Then test the same arrangement with larger text, longer localized labels and supported digital navigation.
+
+A compact presentation is not automatically a low-demand presentation. Moving information elsewhere can increase navigation and memory work. Aim to make the relevant relationship clear at the point of use, while leaving optional detail retrievable.
+
 ## Test priority when multiple notices arrive
 
 Consider a game that can display a threat warning, a missed interaction, a resource change and a cosmetic unlock in the same second. Giving all four the largest text and strongest animation leaves no clear hierarchy. Classify each notice by the action it requires and the cost of delaying it.

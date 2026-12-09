@@ -43,6 +43,24 @@ A HUD can change what it emphasizes without hiding required information. During 
 
 These aren't universal defaults. Define the game's actual information requirements and make sure changes in context don't create unpredictable layout movement.
 
+### Preserve information through a change in display priority
+
+Imagine a HUD that shows current protection, a charge warning and an optional objective notification. The charge warning receives immediate priority because it supports a time-sensitive response. The optional objective is stored in the journal and may be displayed after the immediate threat passes.
+
+| Event | Immediate presentation | Persistent information |
+|---|---|---|
+| Optional objective arrives | Brief acknowledgment if space permits | Objective recorded |
+| Charge begins | Prioritize threat cue | Objective retained |
+| Charge ends | Restore ordinary HUD emphasis | Objective retrievable |
+
+Deferring a notification is not the same as discarding it. The player should still be able to discover the objective without waiting for the original notification to recur.
+
+Define what happens if a second threat begins before the deferred message is shown. A queue of large notifications can become an interruption of its own. The design might summarize several updates, show a quiet indicator or rely on a retrievable record rather than replaying every message.
+
+Test the sequence with several objective updates and repeated encounters. Include the player opening the journal during the deferred period. If they have already inspected the objective, decide whether its original notification still needs to appear.
+
+This is a priority contract for presentation, not a change to the underlying gameplay events. Coordinate it with UI, audio and gameplay teams so that reducing visual competition does not accidentally suppress required information in every channel.
+
 ## Resolve overlap without losing meaning
 
 Imagine three off-screen threats from roughly the same direction. Three arrows stacked at one edge may conceal each other. You could group them, display a count or prioritize the most urgent, provided the player can still understand the relevant danger.

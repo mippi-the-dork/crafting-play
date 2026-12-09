@@ -48,6 +48,25 @@ Restore focus by stable item identity when the item still exists. If not, use a 
 | No items remain | Focus a meaningful empty-state action |
 | Confirmation closes | Restore the invoking control or a safe valid alternative |
 
+### Make the active modal own navigation
+
+Consider a tool list with a confirmation dialog containing Cancel and Apply. While the dialog is open, the list remains visible behind it. The player moves focus between the confirmation choices and presses Back.
+
+The list must not also interpret those navigation inputs. Otherwise the item behind the confirmation may change without the player's knowledge, and Apply could affect a different item from the one named in the dialog.
+
+| Input while confirmation is open | Intended effect |
+|---|---|
+| Next | Move within dialog choices |
+| Previous | Move within dialog choices |
+| Back | Cancel and restore appropriate context |
+| Activate | Perform focused dialog action |
+
+The pending target should remain identifiable throughout the interaction. If the item becomes unavailable, the confirmation needs an appropriate rejection or refresh policy. Do not silently redirect the purchase or equipment change to another item.
+
+Test keyboard, controller and pointer navigation together where supported. Include switching input methods while the dialog is open, clicking outside it and closing it after the underlying list changes. Specify whether those actions dismiss the dialog or leave it active.
+
+For a nested dialog, restore focus to a meaningful control in the previous context rather than assuming a fixed index still identifies the same thing. The interaction contract must support returning to the task, not merely closing the topmost screen.
+
 ## Separate focus from choice
 
 Moving a cursor onto equipment shouldn't equip it unless your design deliberately uses preview-on-focus and distinguishes that from commitment. A controller user moving through a list and a pointer user hovering over rows need consistent information, even if their navigation differs.

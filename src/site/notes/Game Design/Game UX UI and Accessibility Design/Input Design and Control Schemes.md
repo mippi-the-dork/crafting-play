@@ -34,6 +34,33 @@ Consider dead zones, sensitivity and inversion when analog input is involved. A 
 
 Work with input engineering and accessibility specialists on implementation and hardware support. See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]], [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]], [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]].
 
+### Define how held actions behave when a context changes
+
+Imagine a character running while the player holds a movement modifier. The player opens a menu, releases the modifier and returns to gameplay. If the gameplay action only listens for releases while its own context is active, it may incorrectly remain engaged.
+
+```mermaid
+flowchart TD
+    A[Gameplay action held] --> B[Enter menu context]
+    B --> C[Release physical input]
+    C --> D[Return to gameplay]
+    D --> E[Resolve current action state]
+```
+
+The diagram identifies a sequence that needs an explicit contract. It does not require a particular engine input implementation.
+
+For this fixture, entering the menu cancels the active movement modifier. Returning to gameplay does not resume it automatically. The player must make a new supported input request. Another game might restore a held action from the current physical input state, provided doing so is deliberate and consistent.
+
+| Case | Expected under cancellation policy |
+|---|---|
+| Release while menu open | Remain inactive on return |
+| Continue holding through menu | Remain inactive until new request |
+| Change binding in menu | Do not retain obsolete action state |
+| Device disconnects during hold | Clear or recover under declared policy |
+
+Test the same transitions with toggle and hold alternatives. A persistent toggle can have a different intended lifetime from a physical hold, so do not assume identical reset behavior is appropriate.
+
+Design establishes which actions survive context changes and how the player can recognize their current state. Engineering establishes reliable input tracking and context handling across the supported devices.
+
 ## Test input during context changes
 
 Actions and physical bindings are separate, but the mapping needs a clear lifecycle. Imagine the player holds sprint, opens a radial menu, then releases sprint while the menu is open. Returning to gameplay shouldn't leave the sprint logically held because the release was routed to a different context.

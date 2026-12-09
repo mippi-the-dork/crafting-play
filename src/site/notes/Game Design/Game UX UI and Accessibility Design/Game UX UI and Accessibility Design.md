@@ -29,6 +29,27 @@ Game UX is about how people experience the entire game, not just the screens the
 | [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] | Observe whether players can use the game as intended. |
 | [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Game UX Design Practice Exercise]] | Prototype and test an original equipment interaction flow. |
 
+### Follow a task across presentation, rules and recovery
+
+Start with a player who wants to equip a tool that will let them cross a flooded passage. They must identify the relevant capability, find the tool, understand whether it is available, equip it and recognize the resulting change.
+
+```mermaid
+flowchart TD
+    A[Establish player goal] --> B[Expose relevant information]
+    B --> C[Support intended action]
+    C --> D[Resolve gameplay rules]
+    D --> E[Communicate outcome]
+    E --> F[Support recovery]
+```
+
+Use [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games|information architecture]] to determine where the tool and its requirements are found. [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|menu navigation]] and [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes|input design]] establish how the player expresses the choice.
+
+[[Game Design/Game UX UI and Accessibility Design/Player Interaction Design|interaction design]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback]] help connect the action to its actual result. [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|error recovery]] identifies what happens when the player changes their mind or the action is rejected.
+
+Review the complete task using [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessibility]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing|usability testing]]. A readable menu alone does not establish that a player can complete the expedition.
+
+The [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise|Equipment Bench exercise]] isolates a small part of this relationship. Use it to test focus, inspection and commitment before adding production presentation. Then examine how the interaction fits the surrounding game.
+
 ## Work across disciplines
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity model]] takes design-system ideas beyond the UI into rules, geometry, sensory cues and production practices. This section works alongside it rather than replacing it. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] helps assess meaningful interactions and reliability, while [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] covers how to investigate player problems.

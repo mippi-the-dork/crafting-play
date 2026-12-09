@@ -86,6 +86,26 @@ Ask a player to equip B, inspect C and return to the previous equipment. Observe
 
 Use [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation\|Menu Design and Navigation]], [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes\|Input Design and Control Schemes]], [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery\|Error Prevention and Recovery]] and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] to plan the next iteration.
 
+### Exercise: restore focus to the equipped item
+
+Return to the original Equipment Bench model, including Confirm and its Cancel default. Change only the Back action from Detail: instead of returning to List with the inspected item focused, return with the equipped item focused.
+
+Predict what happens when the player inspects locked tool C and presses Back while A remains equipped. The new policy returns to A rather than C. Equipment has not changed.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> The original model still has six List configurations, six Detail configurations, four Confirm configurations and two Closed configurations. All remain reachable because the player can navigate to every listed item.
+>
+> The total remains 18 states and 72 state/event pairs. The six possible Detail Back transitions now return to the equipped item, but only four differ from the original because two already inspect the equipped item.
+>
+> The original five-input path to equip B is unchanged. Inspecting C and returning changes focus behavior without changing availability, equipment or the confirmation rule.
+
+Compare a player inspecting several tools in succession with a player returning to their currently equipped item after an unsuccessful search. The first may benefit from remembering the inspected item. The second may prefer returning to their active equipment. Test both tasks rather than assuming one restoration policy is universally appropriate.
+
+This example demonstrates why state count is not sufficient to characterize an interaction. Two models can have identical reachable configurations and different transitions between them. The transition difference can materially affect repeated navigation even though no gameplay rule or screen was added.
+
+Use the original and variant as separate paper fixtures. Do not change the Confirm default or list navigation boundaries during this comparison.
+
 ## Add a recovery trace to the exercise
 
 Take an interaction from the existing exercise and assume the user accidentally chooses the wrong target. Record whether the action is reversible, what changed, what the player can still do and what feedback identifies the affected target.

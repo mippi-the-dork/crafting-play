@@ -45,6 +45,24 @@ Both completion figures are accurate, but they answer different questions. Repor
 
 Decide in advance what counts as task completion, what counts as a hint and how to record partial success. Don't instruct a participant to click the right button and then describe the result as independent discovery.
 
+### Distinguish successful completion from avoidable detours
+
+Consider a fictional equipment task with an efficient route of five input events. Three participants complete it using five, seven and eleven events respectively. Their additional actions include inspecting equipment, returning from an unrelated menu and correcting a mistaken selection.
+
+| Participant | Inputs | Excess over shortest route |
+|---|---:|---:|
+| A | 5 | 0 |
+| B | 7 | 2 |
+| C | 11 | 6 |
+
+The average is 23/3, or approximately 7.67 inputs. That number does not explain whether the extra inputs were useful. A player comparing two legitimate equipment options may be making an intended decision rather than encountering a navigation problem.
+
+Classify additional actions by their purpose. Distinguish voluntary inspection, recovery from misunderstanding and repeated work caused by lost context. Record which information the player was seeking at each detour.
+
+Test the same task with a returning player who already knows which item to equip. A faster route may be more important for that participant than for someone deliberately exploring the available options. Use shortest-path calculations to establish a reference, not a universal target for every player.
+
+The designer should investigate unnecessary interaction costs without removing the useful comparisons that support the decision. Repeat the test after a focused change and check that the original decision remains available.
+
 ## Watch the route, not just the final screen
 
 Two players might take the same time to equip a tool. One spends that time comparing meaningful differences. The other repeatedly opens the wrong screen and eventually guesses correctly. Timing alone doesn't distinguish them.

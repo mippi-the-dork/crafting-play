@@ -42,6 +42,25 @@ Separate the oxygen rule from its representation. The same authoritative value c
 | Audio cue | Can the meaning be conveyed without conflicting with other sounds? |
 | Optional text | Can it communicate the important state without clutter? |
 
+### Separate the source of a fact from its presentation
+
+Imagine a suit that tracks remaining oxygen. The character can inspect a wrist gauge, and the game can optionally display the same quantity as a screen overlay. Both presentations read the same oxygen state.
+
+The original activity makes inspecting the gauge a deliberate choice. The player can check it while stationary, but raising the wrist obscures part of the view. An alternative overlay makes the amount available without that camera obstruction.
+
+| Property | Wrist gauge | Screen overlay |
+|---|---|---|
+| Oxygen consumption rule | Unchanged | Unchanged |
+| Information source | Suit state | Suit state |
+| View obstruction during inspection | Possible | Not required |
+| Persistent visibility | Depends on pose | Depends on display policy |
+
+The alternate representation does not need its own oxygen balance. If the two displays disagree, the player cannot establish which value to trust.
+
+Decide whether the cost of checking is part of the intended resource-management experience. If uncertainty is important, an overlay might expose only the same information available during a supported inspection rather than providing continuous access. If the inspection pose is an unnecessary barrier, persistent presentation may be more appropriate.
+
+Test the gauge during traversal, camera changes and poor visibility. Test the overlay with other essential HUD information present. Both versions should preserve the relevant meaning of depletion, recovery and critical remaining supply. Neither a fictional presentation nor a conventional overlay guarantees that the information is readable in use.
+
 ## Test the presentation while the camera moves
 
 A device attached to the character may become obscured by animation, field of view or lighting. An objective marker in world space can overlap enemies or disappear behind geometry. These problems don't automatically mean the concept is wrong, but they need a recovery or alternative.

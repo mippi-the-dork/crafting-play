@@ -47,6 +47,30 @@ A tool card contains a name, equipment status and action. Several screens use th
 
 Describe how these states are communicated with text, visual cues and accessibility labels. The UI art team can choose presentation details within the agreed design language. Engineering connects the component to the actual state, and QA verifies the transitions.
 
+### Specify a reusable interaction component by its contract
+
+Imagine several screens that use an equipment card. The card shows the item name, its availability, its equipped status and an available action. Different screens may arrange the card differently, but the meaning of its states should remain consistent.
+
+```text
+Component purpose:
+Authoritative data read:
+Supported presentation states:
+Available actions by state:
+Focus and activation behavior:
+Pending and rejected request feedback:
+Accessibility and localization requirements:
+Context-specific overrides:
+Acceptance fixtures:
+```
+
+An item can be both inspected and equipped. It may also be locked and inspectable. Do not force these independent properties into a single visual state if doing so makes important combinations impossible to express.
+
+For example, a Locked card can support opening details without allowing Equip. An Equipped card can show ownership and still allow inspection. A pending equipment request might temporarily disable another commit without hiding the current equipment.
+
+Review the same component in inventory, preparation and reward preview screens. Identify which differences belong to the surrounding task and which would create contradictory interaction meaning.
+
+A reusable component is not merely a shared graphic. It needs agreed data, actions and feedback so that teams can author new content without repeatedly deciding the meaning of fundamental states. UX and design own the interaction requirements, UI art owns the visual language, and engineering establishes the reusable implementation.
+
 ## Establish when a new component is justified
 
 If ten menus need the same kind of selection, a reusable component can reduce repeated work and inconsistent behavior. But a component that tries to handle every possible interaction may become difficult to author and maintain.

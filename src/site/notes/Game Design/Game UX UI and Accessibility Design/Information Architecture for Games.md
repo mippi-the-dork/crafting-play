@@ -45,6 +45,23 @@ A player choosing a weapon for an expedition needs to know its range, ammunition
 
 Use progressive disclosure, meaning information is available in layers as a person needs more detail. This doesn't mean hiding costs, incompatibility or other facts that could change a decision.
 
+### Compare the cost of retrieving information repeatedly
+
+A fictional preparation menu contains three tools. A player wants to inspect each tool's requirements before choosing one. In the first design, returning from details restores the inspected item as the list focus. In the second, returning always resets focus to the first item.
+
+Assume a non-wrapping list, one Next input between adjacent items, and one Activate and one Back input per inspection. Start on the first item and inspect all three in order, returning after each.
+
+| Navigation policy | Next inputs | Activate and Back inputs | Total |
+|---|---:|---:|---:|
+| Restore inspected item | 2 | 6 | 8 |
+| Reset to first item | 3 | 6 | 9 |
+
+The extra input in this small example is not necessarily consequential. In a larger list, repeated resets can make inspection considerably more expensive. If the player inspects every item in a list of n items in order, restoring focus requires n minus one Next inputs. Resetting requires the sum from zero through n minus one, assuming every inspection begins from the first item.
+
+For ten items, that is nine versus 45 navigation inputs, in addition to the twenty inputs for opening and closing details.
+
+The calculation isolates navigation cost and does not predict task duration. Pointer selection, filtering and shortcuts can change the comparison. The design question is whether the player must reconstruct their previous context when they return to a familiar task.
+
 ## Follow the returning path
 
 Suppose a player filters inventory by tools, opens item details and checks a training requirement. They press Back. Retaining the filter, scroll position and meaningful focus avoids making them repeat the search.
