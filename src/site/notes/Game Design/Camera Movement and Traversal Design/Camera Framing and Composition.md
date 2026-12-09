@@ -22,6 +22,20 @@ For a simplified straight path, suppose a hazard is first visible 4 m ahead and 
 
 Work backward from the decision the camera needs to support. A visible object isn't necessarily a recognized target. Test scale, contrast and movement in the actual scene.
 
+### Decide what must remain readable when the image gets crowded
+
+Imagine a combat arena where a close attacker, an approaching hazard and an optional reward all compete for camera space. The first two require an imminent response. The reward can wait. Trying to place all three in the same composition may reduce the attacker's silhouette so far that the player cannot distinguish the attack.
+
+Create a framing requirement per activity. Specify the relevant subject, the information the player must extract, when it must become available and what alternate cue can carry that information when the subject is obscured.
+
+| Subject | Required information |
+|---|---|
+| Attacker | Direction and type of imminent attack |
+| Hazard | Boundary of unsafe space |
+| Reward | Location, when safe to inspect |
+
+Don't use screen coverage alone as evidence that information is readable. Two attack poses might be individually visible but indistinguishable at the displayed scale. Capture the scene at the smallest supported display size and ask players to identify the next action before they execute it. Compare recognition and response, rather than grading only the final outcome.
+
 ## Framing can change with context
 
 A camera might need different framing during aiming, sprinting or entering a narrow passage. Specify transitions and what happens if multiple requests compete. If the camera moves for cinematic composition while the player still has movement control, test whether the player's intended direction remains understandable.

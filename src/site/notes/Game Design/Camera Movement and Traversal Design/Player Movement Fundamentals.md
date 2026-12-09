@@ -63,6 +63,22 @@ A keyboard player holds forward and right. If each axis independently requests 4
 
 This assumes a linear input response after any dead zone and a horizontal movement plane. The actual displacement may be smaller because of acceleration and collision. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play|control design]] for input shaping and reference frames.
 
+### Test motion relative to the supporting surface
+
+A character stands on a platform traveling east at 2 m/s. Their controller requests 3 m/s east relative to the platform. If support motion is added once, the resulting world velocity is 5 m/s east. If the player requests 3 m/s west relative to the platform, world velocity is 1 m/s west.
+
+| Relative request | World velocity |
+|---|---|
+| Stationary | 2 m/s east |
+| 3 m/s east | 5 m/s east |
+| 3 m/s west | 1 m/s west |
+
+This is a translational example on a flat platform. A rotating platform introduces a position-dependent contribution. Don't treat the platform's center velocity as the velocity of every point on it.
+
+When the character jumps, specify whether support velocity is inherited, discarded or otherwise modified. For the eastward case, inheriting the full support velocity produces 5 m/s east at launch, while discarding it produces 3 m/s east. With a one-second ideal flight and no horizontal acceleration, these produce horizontal distances of 5 and 3 m. The landing target and its motion still need to be evaluated separately.
+
+Use the same platform in the movement gym for standing, walking, jumping, losing support and landing. Check that the character doesn't receive support motion twice on the update where they leave the platform. A moving platform can make an otherwise correct jump or stop feel inconsistent if the reference frame is unclear.
+
 ## Separate speed, facing and travel direction
 
 In an exploration game, facing might follow travel. In an aiming mode, facing might follow the target instead. A character can move sideways at 3 m/s while looking forward. Don't reduce movement to a single speed value and a single rotation if strafing matters.

@@ -38,6 +38,21 @@ Walk through narrow passages, close walls, large enemies, moving platforms and r
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
+### Define target retention separately from acquisition
+
+Suppose a lock-on mode acquires targets within 10 m and 35 degrees of the view center. Once acquired, a target can remain locked up to 12 m and 50 degrees, provided it remains valid under the game's visibility rule. These are fictional inclusive thresholds. The wider retention region avoids switching lock state whenever a target moves slightly across the acquisition boundary.
+
+| Target distance and angle | Acquire? | Retain existing lock? |
+|---|---|---|
+| 9 m, 30 degrees | Yes | Yes |
+| 11 m, 30 degrees | No | Yes |
+| 10 m, 45 degrees | No | Yes |
+| 12.1 m, 20 degrees | No | No |
+
+Target validity is a separate condition. A destroyed or no longer permitted target must not remain locked just because it satisfies the geometric limits. Specify whether temporary occlusion is tolerated and for how long, whether the camera can follow a target behind the player, and how manual cancellation wins over automatic acquisition.
+
+Test two targets crossing in screen space while the player strafes. Target identity should not silently change merely because the other target is closer. If automatic switching is intended, give it an explicit rule and a readable cue.
+
 ## Keep aim, facing and travel separate
 
 The avatar may face the reticle, travel sideways and be viewed from an offset behind a shoulder. Those are three different directions. If an animation or camera recentering rule changes one of them, don't assume the other two should follow.

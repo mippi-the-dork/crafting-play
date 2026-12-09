@@ -41,6 +41,14 @@ flowchart TD
     G -->|No| E
 ```
 
+### Define what a buffered request is allowed to cross
+
+Imagine a jump requested during landing recovery. The buffer remains valid for three ticks after submission, inclusive. The player presses at tick 10, and normal jumping becomes available at tick 13. Under this fixture, execute once on tick 13. If jumping instead becomes legal at tick 14, the request has expired.
+
+Now introduce a mode change at tick 12. The player enters an interaction where the same physical button confirms an object selection. Do not reinterpret the queued jump as a confirm request. A buffer belongs to an intended action and an agreed context, not just a button.
+
+There are cases where retaining the jump across the mode change is desirable. For example, a short landing animation may use a different context while still accepting the next jump. Specify the allowed handoff explicitly rather than clearing all buffers or preserving all of them. Test the old action becoming legal after the new activity ends. A request invalidated on entry must not reappear when the previous context returns.
+
 ## Preserve deliberate commitment
 
 A precision platformer might use forgiving jump timing while still demanding accurate routes. A combat game might buffer attacks but intentionally refuse a dodge during part of a committed swing. The key is defining the action's rules and helping the player understand when their request was accepted.

@@ -18,6 +18,14 @@ Root motion is displacement extracted from animation, often from the skeleton's 
 
 Motion warping adjusts authored motion to meet a specific target within a defined window. For example, a vault animation designed around a particular rail can be adapted to another eligible rail. It doesn't make every rail vaultable. Validate the target, path, distance, height and final pose with the movement and collision rules. Epic Games' *Motion Warping in Unreal Engine* illustrates an engine implementation of this approach.
 
+### Handle an authored displacement that cannot finish
+
+Suppose a vault animation supplies a planned displacement of 1.5 m. At the point where an obstacle blocks the remaining path, the character has moved only 0.9 m. The remaining 0.6 m is unfulfilled authored motion, not an obligation to move the character through the obstruction.
+
+Define what happens to the action's gameplay result. For a fixture that requires reaching a safe destination before completion, a blocked vault cannot commit success. If the destination is still reachable through an alternate legal motion, that alternative needs its own rule. Otherwise select a recovery that agrees with the actual position and support.
+
+Ask animation for a suitable interrupted pose and engineering for the resolved path and rejection reason. Design determines whether the interruption costs a resource, whether the player can retry and what feedback explains the outcome. Avoid asking the animation team to conceal an invalid gameplay position with a more attractive pose.
+
 ## Agree on gameplay landmarks
 
 Imagine a committed shove. These times are fictional, intended to start a conversation between design, animation and engineering.

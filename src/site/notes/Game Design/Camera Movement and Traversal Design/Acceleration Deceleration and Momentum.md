@@ -37,6 +37,21 @@ xychart-beta
     bar [0.2, 0.8, 1.8]
 ```
 
+### Compare stopping policies at low speed
+
+A constant braking magnitude and a proportional damping rule can both slow a character, but they produce different stopping behavior. Constant braking reduces speed by the same amount per second until zero. Proportional damping reduces speed by a fraction of its current value over a given interval.
+
+For a fictional damping controller that halves speed every 0.2 s, a character starting at 4 m/s reaches 2, 1 and 0.5 m/s after 0.2, 0.4 and 0.6 s respectively. Under ideal continuous exponential damping, speed approaches zero without reaching it in finite time. A practical controller might use a declared stop threshold and clamp to zero.
+
+| Time | Constant brake at 10 m/s² | Half-life 0.2 s |
+|---:|---:|---:|
+| 0 s | 4 m/s | 4 m/s |
+| 0.2 s | 2 m/s | 2 m/s |
+| 0.4 s | 0 m/s | 1 m/s |
+| 0.6 s | 0 m/s | 0.5 m/s |
+
+These controllers agree at one sample but not throughout the stop. If the player needs to balance near a ledge, the remaining low-speed motion may matter more than the initial deceleration. Test distance and time until the actual stop condition, including the final clamp.
+
 ## Choose how turns work
 
 A character could immediately change the direction of velocity when input changes, preserve some sideways momentum or depend on character facing and steering. Test a full reversal separately from a 90-degree turn. A player may feel in control when running in a straight line but slide past every doorway.

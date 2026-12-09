@@ -29,6 +29,21 @@ Camera shake might be purely visual or it might move the actual aim direction. I
 
 If a camera effect communicates a hazard, provide another readable cue when that effect is disabled. Preserve the rule and the information while allowing different ways to perceive it. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|feedback and state communication]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|accessibility design]].
 
+### Verify settings at the point where they affect the experience
+
+Create a small fixture containing a sprint, a landing, a camera handoff and a scripted reveal. List which optional visual motions each event can introduce. Test with the player's settings already selected before the fixture begins, then repeat after loading a saved session.
+
+| Event | Condition to check |
+|---|---|
+| Sprint | Reduced bob remains reduced during acceleration and steady movement |
+| Landing | Reduced impact motion doesn't remove essential contact feedback |
+| Camera handoff | New mode inherits the selected comfort policy |
+| Scripted reveal | A supported alternate view or skip still communicates required information |
+
+A settings menu can report the correct value while the active camera uses a different configuration. Capture the resolved effect and the active mode, not only the saved setting. Include combinations of settings when they modify the same motion.
+
+Don't use this fixture to rank people by tolerance. Participants should be free to stop, choose their own settings and describe what was difficult without repeating an uncomfortable sequence. The fixture verifies intended behavior and helps identify questions for accessibility specialists. It doesn't establish that the game is comfortable for everyone.
+
 ## Test the settings as part of the game
 
 Use scenes with repeated movement, rapid direction changes, obstacles and transitions between camera modes. Check that settings persist, don't get overridden by a cinematic or respawn and don't make important cues unavailable. Don't ask players to continue a test if they experience discomfort. Offer breaks, clear stop options and ways to give feedback without continuing the activity.

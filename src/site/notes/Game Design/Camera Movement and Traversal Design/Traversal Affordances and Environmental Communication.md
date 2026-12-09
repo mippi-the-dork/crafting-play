@@ -20,6 +20,14 @@ An affordance is an available action in the relationship between the player and 
 
 You don't need colored paint on every usable surface. Use consistent silhouettes, materials, geometry, animation, audio or prompts that fit the game. Avoid relying solely on color to distinguish a usable route from an unusable one.
 
+### Teach a restriction without teaching the wrong rule
+
+Imagine a ledge that is ordinarily climbable but temporarily blocked by a moving gate. If the ledge is marked with the established climb cue, removing that cue entirely while the gate is closed can teach the player that the material is not climbable. Instead, communicate the difference between a known capability and a temporarily unavailable destination.
+
+Set up a safe demonstration with three cases: a clear ledge, an identical ledge behind a visible gate and a decorative surface without the climbing cue. Ask players which surfaces support climbing in principle and which they can use right now. Record the two answers separately.
+
+After the gate opens, check whether players recognize the change without needing to attempt every surface again. If they understand the visual grammar but miss the changing gate state, investigate state communication rather than redesigning every climbing cue. The goal is a rule the player can transfer to new spaces.
+
 ## Teach the grammar in the level
 
 Introduce a traversal verb in a safe space. Give the player a clear example of what works, then vary the situation enough that they can recognize the underlying rule. If the next level introduces a new surface that looks like the old one but behaves differently, communicate the change.

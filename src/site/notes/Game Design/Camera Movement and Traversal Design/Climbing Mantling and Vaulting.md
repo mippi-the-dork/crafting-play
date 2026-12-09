@@ -29,6 +29,14 @@ Choose a readable visual language for climbable surfaces. If every identical-loo
 
 If a game has contextual traversal on the jump button, define which action wins when a jump, mantle and vault are all eligible. A useful system may pick the most relevant action from input direction and geometry, but the criteria need to stay predictable. See [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]].
 
+### Keep eligibility valid during the action
+
+A moving platform may be a valid mantle destination when the player requests the action but become obstructed before the body arrives. Decide which conditions are checked at acceptance and which must remain true until completion. For example, a destination may move within an allowed range while the path and final standing volume remain clear.
+
+Use three variants of the same fixture. The first destination stays valid. The second moves but remains reachable under the agreed motion policy. The third moves behind an obstruction. Only the first two may complete under this example's rule, and the second requires a legal updated path rather than a teleport.
+
+Don't use a completion animation as evidence that the destination remained valid. Capture the selected target, its transform at acceptance, actual body position, updated clearance result and chosen recovery. If the action cannot complete, give the player a readable reason and restore a legal state. Work with animation and engineering to determine which adjustments are safe during the authored motion.
+
 ## Test transitions
 
 Build fixtures just below, at and above each supported obstacle height. Try angled approaches and partial analog input, movement away from a ledge, interruption by combat, cue timing and a blocked landing area. Test camera framing while the character changes posture and height. When the action completes, the player should understand whether normal movement is available again.

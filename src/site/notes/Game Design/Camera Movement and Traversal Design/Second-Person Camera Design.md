@@ -64,6 +64,14 @@ The camera target is now a separate actor with its own position, orientation and
 
 In multiplayer, consider information permissions before rendering another character's view. An alternate camera must not gain access to hidden information by accident. Work through [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|occlusion]] and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera authority]] with the same care as the movement rules.
 
+### Decide what the player can infer when sight is lost
+
+In the warehouse example, imagine the robot moving at 2 m/s along a marked straight lane. The worker loses sight of it behind a pillar for 1.5 s. If movement continues at that speed, with no collision or steering change, the robot travels 3 m while hidden. If it may stop against an obstacle, that estimate is no longer proof of its position.
+
+Compare three policies for the same activity. The robot could stop when sight is lost, continue responding to input with a permitted nonvisual cue, or allow blind movement without a position cue. The first restricts the route, the second preserves more control while communicating some state, and the third asks the player to reason with uncertainty.
+
+Choose which policy belongs to the intended challenge. Test whether players know they still control the robot and whether a lost view is interpreted as a deliberate rule or as a camera failure. If observer loss is reversible, define how the view is recovered without revealing information the player isn't meant to possess.
+
 ## Prototype the smallest useful case
 
 Greybox a room with two pillars, a door, a movable robot and a separate observer. Use the same robot controller across three versions. First-person looks through the robot. Third-person observes it from an external rig. Second-person looks from the worker's eyes.

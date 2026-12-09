@@ -28,6 +28,16 @@ A camera can also place more of the view in the direction of intended movement. 
 
 Don't assume that centering the character is always the right framing. Test ascent, descent, reverse movement and enemies approaching from behind. Itay Keren's [*Scroll Back: The Theory and Practice of Cameras in Side-Scrollers*](https://media.gdcvault.com/gdc2015/presentations/Keren_Itay_ScrollBack.pdf) (2015) discusses examples of camera windows, forward focus and other techniques tailored to gameplay.
 
+### Compare look-ahead and visible travel space
+
+Return to an orthographic side view with a 20 m visible horizontal span. A character moving right at 5 m/s sees 10 m ahead when centered. Place the character at 30% of screen width instead and the forward span becomes 14 m. In the absence of occlusion, the additional 4 m provides 0.8 s of travel time at that speed.
+
+That gain costs rearward visibility. The centered view shows 10 m behind, while the forward-biased view shows only 6 m. If threats approach from behind, that trade-off may be unacceptable.
+
+Use a test route with a landing ahead and a pursuer behind. Compare centered framing and forward bias without changing the movement controller. Then ask the player to reverse deliberately. Specify whether the view changes bias immediately, waits for sustained travel or provides manual inspection. Avoid confusing a brief correction with a commitment to reverse direction.
+
+This example measures ideal coverage, not hazard recognition. Geometry and visual scale may reduce the amount of useful information even when the nominal span is unchanged.
+
 ## Manage changes in view
 
 In a game with fixed camera rooms, walking across a boundary might trigger a cut to the next view. If the input is screen-relative, establish whether a held direction keeps its old world meaning until the player releases it. A cut shouldn't unexpectedly redirect the character into danger.

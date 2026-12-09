@@ -23,6 +23,14 @@ For free movement on level ground, let the camera's horizontal forward vector be
 
 If the camera can point straight down, projecting its forward vector onto the ground may produce a vector with no usable length. Choose a stable fallback basis, such as camera yaw or the last valid orientation. Games with custom gravity need a defined local up direction and movement plane.
 
+### Calibrate direction and magnitude independently
+
+Use a test where a player must walk along a narrow beam, stop at a marker and turn toward an adjacent platform. Set maximum requested speed to 4 m/s. After dead-zone processing, use a stick vector of (0.3, 0.4). Its length is 0.5, so a linear response requests 2 m/s while a squared response requests 1 m/s. Both retain the direction (0.6, 0.8). With world-aligned axes, the linear request has components (1.2, 1.6) m/s and the squared request has components (0.6, 0.8) m/s.
+
+Changing the curve shouldn't rotate the requested direction. Changing the reference frame should rotate the request without changing its intended magnitude. For example, rotate the basis clockwise 90 degrees, mapping old right to negative forward and old forward to right. The linear request becomes (1.6, -1.2) m/s and its magnitude is still 2 m/s. This is a test of the request, not a prediction of achieved velocity.
+
+Test the same task with both curves. If players overshoot at low deflection, check whether the output curve gives them enough control near center. If they steer in the wrong direction, investigate the basis or the physical mapping instead. A smaller sensitivity value can disguise a direction problem without solving it.
+
 ## Shape the response
 
 | Control property | What it changes |

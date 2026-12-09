@@ -41,6 +41,14 @@ $$
 
 Use the same distance unit for $d$ and $W$. The distance must be positive and the horizontal field of view must be between 0 and 180 degrees, excluding both ends. Convert degrees if your math function expects radians. This does not describe the visible width on angled ground or through obstacles.
 
+### Compare zoom with moving the camera
+
+A perspective camera looking at a 2 m tall subject on a perpendicular plane 5 m away with a vertical field of view of 60 degrees sees a plane height of approximately 5.77 m. The subject fills about 34.6% of image height. Move the camera to 10 m and keep the field of view fixed: the subject occupies about 17.3%. Alternatively, stay at 5 m and widen the vertical FOV until the visible height doubles. The new FOV is about 98.2 degrees.
+
+The two wider compositions agree about the size of that one subject, but they don't show the same spatial relationships. An object at a different depth changes apparent size differently when the viewpoint moves. A camera placed farther back may also encounter a wall or reveal foreground objects that were previously behind the viewpoint.
+
+Compare the two approaches with a character, a nearby column and a distant exit. Keep the character's projected size matched while testing the player's ability to judge distance and approach. Record which cue is lost rather than selecting a camera purely because the composition looks good in a screenshot.
+
 ## Define player and system authority
 
 A camera can be player-controlled, authored, automatic or a combination. Decide which source controls orientation and position under each condition. If the player turns the camera to inspect a door, an automatic recentering system shouldn't immediately defeat that intention. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assistance]].

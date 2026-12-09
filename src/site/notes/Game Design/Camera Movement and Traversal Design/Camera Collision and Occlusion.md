@@ -41,6 +41,22 @@ A line to the character's chest might be clear while the feet and landing surfac
 
 When the camera moves inward to avoid collision, returning to full distance instantly can produce distracting motion. A slower return may help, but smoothing must not carry the camera through an obstacle or leave an important obstruction unresolved. Define the constraints before tuning the smoothing.
 
+### Specify what visibility means for the current action
+
+A wall can block the lower half of a character without making exploration impossible. The same obstruction during a precision jump may hide the only useful landing cue. Define visibility in relation to the task rather than requiring every point of the character to be visible at all times.
+
+Use three candidate camera poses in a fictional jump fixture. Each has been checked for physical clearance. Pose A shows the character's torso but hides the landing edge. Pose B shows the torso and landing edge. Pose C shows both and also reveals an enemy behind an opaque wall that is intended to conceal it.
+
+| Pose | Result |
+|---|---|
+| A | Legal position, inadequate landing information |
+| B | Legal and useful |
+| C | Useful framing, violates information rule |
+
+Choose B under this fixture's rules. If B becomes unavailable, a fallback could use an alternate permitted angle or a landing cue. Do not automatically choose C because it has a higher visibility score. A forbidden information exposure is a constraint, not a small penalty that can be outweighed by composition.
+
+Have engineering expose the candidate rejection reasons. QA can then distinguish a collision failure, a readability failure and an information-permission failure even when all three cause the same visible camera snap.
+
 ## Test awkward spaces
 
 Test tight corners, wall-hugging, overhead beams, stairs, moving doors, narrow tunnels, large characters and cameras on both shoulders. Include entering and backing out. Test what happens when the camera starts invalid after a respawn or teleport.

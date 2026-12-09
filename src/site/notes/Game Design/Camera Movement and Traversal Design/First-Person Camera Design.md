@@ -27,6 +27,14 @@ Give players references for landing, stairs, low doorways and interaction distan
 
 A camera tightly attached to an animated head may inherit every small rotation and vertical movement. That can make it difficult to aim or uncomfortable to play. Separate the intended gameplay view from optional presentation motion where appropriate. Define which components can be reduced independently.
 
+### Make posture changes agree with clearance
+
+Consider a controller with a standing collision height of 1.8 m and a crouched height of 1.1 m. In this simplified fixture, the ceiling is 1.4 m above a flat floor. Crouching is legal but standing is not. Releasing the crouch input under that ceiling must not restore the standing collision shape or imply that the body is fully upright.
+
+Choose whether the stand request is remembered until clearance returns or requires a fresh press. Both policies can work, but they produce different expectations. For a remembered request, test the ceiling moving away, a second crouch request before clearance returns and a forced posture change. The camera height should agree with the resolved posture, not blindly follow the physical button.
+
+The camera may interpolate to its new height while the gameplay shape changes immediately. If so, inspect the view during the transition. An eye position that passes through the ceiling can reveal hidden space even though the collision shape is legal. Keep body clearance, viewpoint legality and visible posture as separate requirements.
+
 ## Field of view and sensitivity
 
 A wider FOV may reveal more surroundings but reduce apparent object size and change perceived motion. A narrower one may help focus but hide nearby threats. Specify the FOV axis and supported aspect ratios rather than relying on an unexplained number.

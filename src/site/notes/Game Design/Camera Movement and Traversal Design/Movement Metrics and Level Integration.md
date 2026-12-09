@@ -28,6 +28,14 @@ An envelope is the range of reachable outcomes under stated conditions. A succes
 
 The same goes for the camera. A room that technically allows the character to move may not provide the view needed to perform the action. Test readability at the speeds and directions people actually use.
 
+### Treat tolerance as part of the approved metric
+
+A corridor with a 1.4 m opening and a 0.8 m wide collision shape has 0.3 m of clearance on each side when the character is centered. If the design reserves 0.1 m on each side as an additional margin, the allowed lateral displacement from center is 0.2 m in either direction. This ideal calculation assumes parallel walls and no change in body width or orientation.
+
+Use offsets of 0, 0.2 and 0.21 m as separate fixture cases. With inclusive boundaries, the first two meet the margin and the third does not, even though the third may still physically fit.
+
+This distinction is useful in level production. Minimum collision fit answers whether the body can pass. The approved usable envelope answers whether the opening supports the intended approach without requiring more precision than planned. Record both. Check turns, slopes and camera clearance separately because the straight opening calculation cannot establish those conditions.
+
 ## Build a metrics gym
 
 Make reusable fixtures with labels or measured dimensions. Don't require a full level to reproduce each problem.

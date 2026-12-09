@@ -23,6 +23,28 @@ Keep tuning values in an authoritative reference rather than copying them into m
 
 Mode transitions need a shared specification too. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs interaction modes]] for an example tying character permissions, camera authority and controls together.
 
+### Identify what must remain invariant during tuning
+
+A tuning change can preserve a player's intended capability while changing how the capability feels. Write down both the metric you intend to change and the behavior that must survive it. Otherwise a successful change in one test gym can silently break an entire level.
+
+For example, a sprint speed increase should preserve the ability to stop within an approved 1 m braking distance. Under ideal constant braking, moving from 4 to 6 m/s increases the required braking magnitude from 8 to 18 m/s² if that distance remains fixed. If the controller has a response delay, the braking allowance becomes smaller. Compare measured behavior to the approved envelope rather than treating the equation as a guarantee.
+
+Use this short record when a metric is shared across disciplines:
+
+```markdown
+Metric:
+Current approved value and test fixture:
+Proposed value:
+Player-facing reason:
+Behavior that must remain valid:
+Dependent geometry and actions:
+Affected camera and input policies:
+Required measurements:
+Owners and approval:
+```
+
+Record the candidate separately until it passes the agreed tests. A level designer should be able to distinguish a planned experiment from a new production standard. Give the team a clear route for reporting existing content that cannot meet the proposed envelope.
+
 ## Example change record
 
 A team wants to increase sprint speed from 4 to 6 m/s to make travel between encounters less tedious.

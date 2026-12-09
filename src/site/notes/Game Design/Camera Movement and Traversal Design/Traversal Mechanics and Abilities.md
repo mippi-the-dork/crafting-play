@@ -32,6 +32,14 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|World gating]] uses traversal capabilities as access conditions. Check unintended bypasses in the route graph as well as actual geometry.
 
+### Test the return route separately from the entry route
+
+A dash crosses a gap in one direction and consumes the player's only available charge. The destination is a ledge that does not restore the charge. If the return gap also requires a dash, the player can reach the ledge but cannot return under those rules. A geometric connection is not necessarily a reversible gameplay connection.
+
+Design the destination with the intended consequence in mind. An optional one-way drop could lead to a checkpoint or an alternate exit. A reversible exploration route needs a legal way back, such as a recharge surface or a different traversal action.
+
+Record location and remaining ability charges together when testing reachability. If a route contains a consumable resource, include it in the state being evaluated. Don't count arriving at a destination as success if the objective still requires returning with an item. Test the complete objective and the recovery path, including what happens when an ability is interrupted before arrival.
+
 ## Track the routes an ability creates
 
 A new movement verb changes more than the controller. It creates connections between parts of the level. A single dash might open an optional shortcut, bypass a locked gate and allow players to retreat from a fight in ways the encounter wasn't designed for.

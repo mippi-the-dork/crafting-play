@@ -40,6 +40,23 @@ Consider a single-player exploration game with free movement, aiming, mantling a
 
 Define exactly which input means cancel during a mantle. If cancel is permitted only during its approach phase, say so. When the character is in the air after cancellation, normal grounded motion isn't automatically available.
 
+### Resolve a conflict before applying any side effects
+
+Suppose a character is exploring with a free camera. On one simulation update, the player requests a mantle and an enemy hit arrives. The candidate ledge is valid, but the forced hit has priority. The mantle should never acquire motion authority or consume an action resource if acceptance hasn't committed.
+
+```mermaid
+flowchart TD
+    A[Collect requests] --> B{Forced hit?}
+    B -->|Yes| C[Enter recovery]
+    B -->|No| D{Mantle valid?}
+    D -->|Yes| E[Commit mantle]
+    D -->|No| F[Remain exploring]
+```
+
+The diagram describes arbitration for these two requests only. It doesn't specify the entire controller. If a mantle has already committed on an earlier update, the hit interrupts an active action instead. That distinction matters when a charge has already been spent or an interaction has already changed the world.
+
+Ask QA to capture the initial mode, requests, winning event, resource change, camera authority and final control context. Verify that the losing request didn't briefly start a camera blend or trigger a completion cue. A correct final character state can still conceal an incorrect intermediate effect.
+
 ## Establish how the mode changes
 
 For this example:

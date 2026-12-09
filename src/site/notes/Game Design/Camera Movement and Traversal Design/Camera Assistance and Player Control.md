@@ -65,6 +65,16 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation and smoothing]] covers the difference between timed transitions and target-following behavior.
 
+### Account for a moving target in a follow model
+
+A camera position follows a target along one axis with an exponential half-life of 0.2 s. In the ideal continuous model, the rate constant is ln(2) / 0.2, approximately 3.466 per second. When the target moves at a constant 4 m/s and the camera has settled into steady following, the position lag is speed divided by the rate constant, approximately 1.15 m.
+
+The half-life describes the decay of an offset when the target stops moving. It doesn't mean a moving target will be reached after several half-lives. The camera continues to trail while the target continues moving.
+
+For an unobstructed target at rest, splitting a 0.2 s update into two 0.1 s intervals should leave the same remaining offset under the ideal exponential rule. Starting at 8 m, both update schedules leave 4 m. Test the actual implementation separately with moving targets, collision corrections and abrupt direction changes.
+
+A follow rig may use a different interpolation method, acceleration limits or prediction. Compare the measured position error and the player's ability to see the next decision before changing the half-life. Don't use the steady-state estimate as an exact model of every camera.
+
 ## Make assistance yield and recover
 
 Think of assistance as a request with an owner and a reason. A follow camera wants to align with travel. Lock-on wants to track a threat. The player wants to inspect a ledge. Collision demands a legal position. These requests don't all deserve the same priority on every axis.

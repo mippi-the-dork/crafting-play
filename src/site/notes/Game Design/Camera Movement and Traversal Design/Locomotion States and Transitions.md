@@ -20,6 +20,22 @@ Locomotion states help answer these questions. A state is a meaningful condition
 
 This is a possible state design, not a complete controller. Define priority when conditions happen together. If a mantle command arrives on the same update as a hit, does the hit interrupt it before it starts or after? Which state is entered if a mantle fails and there is no ground under the character?
 
+### Separate a movement permission from a speed modifier
+
+Consider a fictional grounded controller with an ordinary maximum speed of 4 m/s and a sprint speed of 6 m/s. A mud volume multiplies the permitted speed by 0.5. Aiming prohibits sprint and limits maximum speed to 2 m/s before environmental modifiers.
+
+| Activity | Dry ground | Mud |
+|---|---:|---:|
+| Ordinary movement | 4 m/s | 2 m/s |
+| Sprint | 6 m/s | 3 m/s |
+| Aim | 2 m/s | 1 m/s |
+
+In this example, aim wins over sprint permission, and mud affects the speed permitted by the surviving activity. Entering aim while sprinting in mud changes the requested cap from 3 to 1 m/s. It doesn't necessarily change achieved velocity immediately. The acceleration and braking contract determines how the body reaches the new cap.
+
+Now leave the mud while remaining in aim. The cap becomes 2 m/s, not 6. Release aim while sprint is still held. Decide whether the held sprint request can resume or needs a fresh press. For this fixture, require a fresh press after aim. This prevents a previously suppressed activity from starting unexpectedly.
+
+Check each combination before adding an authored animation for it. The number of poses doesn't need to equal the number of gameplay combinations. Use the active permissions and resolved movement as the basis for animation selection.
+
 ## Avoid unnecessary state explosion
 
 Sprinting, aiming and being slowed by mud may be independent properties rather than mutually exclusive locomotion states. Separate the base movement mode from modifiers where their rules permit it. Otherwise you end up with states like sprinting-aiming-slowed-grounded and have to specify every combination.

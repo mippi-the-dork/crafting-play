@@ -149,6 +149,19 @@ Use these isolated cases. All unmentioned earlier ticks contain no events and no
 
 Treat each case as fresh. If airborne requests can be buffered in other states, add the relevant clearing rules before shipping them. These windows are example values, not recommended settings for every game.
 
+### Additional independent fixture: stop before a boundary
+
+Keep this separate from the original jump calculation. Place a character on a flat unobstructed lane moving at 4 m/s. The player issues a stop request with 1.2 m of usable floor remaining. The controller delays braking for 0.1 s, then applies constant braking of 10 m/s². Ignore collision dimensions because the floor budget already accounts for them.
+
+Calculate the distance traveled before braking, the braking distance and the total distance after the request. Does the character meet the boundary if equality is allowed? Repeat with 6 m/s while keeping everything else constant. Decide whether you would first change the controller, the camera preview or the geometry, and explain which problem that change addresses.
+
+> [!example]- Worked answer
+> At 4 m/s, the delay consumes 0.4 m and braking consumes 0.8 m. Total distance is 1.2 m, exactly at the permitted boundary. At 6 m/s, the delay consumes 0.6 m and braking consumes 1.8 m. Total distance is 2.4 m, exceeding the budget by 1.2 m.
+>
+> If the request occurs at the same position, earlier camera visibility alone does not change these distances. It may help the player request braking sooner. Stronger braking or shorter controller delay changes the post-request distance. More floor changes the available budget. Choose the intervention that matches the diagnosed failure.
+
+Repeat the fixture in your playable prototype using recorded input request time, velocity samples and actual stop position. Compare the ideal answer with the measured behavior before using it as a level-production metric.
+
 ## 5. Compare results and prepare the prototype
 
 Record which C changed, which rules remained constant and what your test measured.

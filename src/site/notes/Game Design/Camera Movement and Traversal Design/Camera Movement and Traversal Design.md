@@ -49,6 +49,14 @@ Develop each alongside the others. A character's reach and braking distance affe
 | [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Camera Movement and Traversal Practice Exercise]] | How character motion, camera framing and controls affect the same traversal task. |
 | [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] | Coordinate the handoff between character behavior, camera authority and controls. |
 
+### Build the study around a playable question
+
+Start with a task such as approaching a doorway, clearing a small gap and stopping on the far side. Choose a version of the task where each of the three Cs can fail independently. A narrow landing tests the movement envelope, a concealed landing tests the view and a change of camera orientation tests the meaning of input.
+
+Study the relevant foundation before adding more features. First establish what the body can do. Then check that the player can recognize the available action and request it reliably. Introduce a new camera mode or ability only after the baseline is understood. This avoids using a complicated level to diagnose three unknown systems at once.
+
+Keep the same fixture available as the character, camera and controls evolve. The goal isn't to preserve an old implementation. It's to preserve a repeatable way to determine whether a proposed change still supports the intended activity.
+
 ## Apply what you've learned
 
 The [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Switchback Yard exercise]] uses ideal motion, an explicit camera interval, reference-frame changes and a tick-based input fixture to isolate the three parts of the design. Follow it with a prototype using your actual character and target platform.

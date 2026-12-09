@@ -23,6 +23,21 @@ Start with verbs and conditions. A verb is an action the player can take. Walk, 
 
 Body dimensions and the rendered model don't always match the actual collision bounds. Keep gameplay reach, collision, animations and cues in agreement at the places that matter. A humanoid's arm may visibly reach a lever while the interaction test requires them to be closer. That's a player-facing inconsistency worth investigating.
 
+### Specify a capability envelope rather than a single number
+
+Imagine two playable explorers sharing the same levels. Explorer A has a collision radius of 0.35 m and B has a radius of 0.55 m. In a simplified straight passage between parallel walls, require 0.05 m of clearance on either side of the collision shape. A requires at least 0.80 m of width and B requires at least 1.20 m. A 1 m passage is legal for A but not B under this contract. These dimensions don't account for turns, other obstacles or a larger swept shape during an animation.
+
+Don't automatically widen every opening. The difference might be a useful character capability if the level provides a meaningful alternative. If both characters are meant to use the critical route, however, either the geometry or the capability contract has to change.
+
+| Fixture | Expected interpretation |
+|---|---|
+| Common doorway | Both explorers can enter. |
+| Narrow optional opening | Only A fits, with a readable reason. |
+| Shared interaction beyond opening | Each explorer has a supported route to it. |
+| Character switch near opening | The newly active body must have a legal position. |
+
+A character selection feature needs to account for these differences during level production, not just during balance. Give the level team the approved collision envelope and give animation the required contact landmarks. Test whether players can recognize the difference from the characters' silhouettes and environmental cues.
+
 ## Which part is in charge of motion?
 
 Animation can follow simulated movement, or a system can take motion from an animation and apply it to the character. The latter is often called root motion when a character uses movement extracted from an animated root. See [Epic Games' root motion documentation](https://dev.epicgames.com/documentation/unreal-engine/root-motion-in-unreal-engine) for one engine's implementation. Some games mix these methods. For example, walking can respond continuously to movement input while a mantle uses an authored motion with a specific start and end.

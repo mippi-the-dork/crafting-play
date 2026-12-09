@@ -67,6 +67,20 @@ See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgi
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
+### Compare two early-release policies
+
+Use a separate ideal point-motion example with a launch speed of 5 m/s upward and downward acceleration of 10 m/s². Holding jump produces a maximum height of 1.25 m. At 0.2 s after launch, height is 0.8 m and upward speed is 3 m/s.
+
+If releasing jump immediately caps upward speed at 1 m/s, the remaining ascent adds 0.05 m, producing an apex of 0.85 m at 0.3 s. If release instead doubles downward acceleration to 20 m/s² without changing the current velocity, the remaining ascent adds 0.225 m, producing an apex of 1.025 m at 0.35 s.
+
+| Policy | Apex height |
+|---|---:|
+| Hold | 1.25 m |
+| Cap upward velocity | 0.85 m |
+| Increase downward acceleration | 1.025 m |
+
+The release policies aren't interchangeable. They differ in the immediate velocity change, time to apex and subsequent trajectory. Specify whether the higher gravity persists after the apex and whether the release rule applies only during ascent. Test releases before, at and after the apex and include collision with a low ceiling.
+
 ## Design landing windows, not just maximum range
 
 If the goal is a jump over a gap, the useful answer is a range of safe takeoff speeds and positions. A jump that lands beyond the far edge of a narrow platform has also failed.

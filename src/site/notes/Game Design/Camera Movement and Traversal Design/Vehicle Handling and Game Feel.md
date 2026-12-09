@@ -57,6 +57,14 @@ The same steering geometry demands much more acceleration at higher speed. If a 
 
 A speed-sensitive steering curve can make small inputs more usable at high speed. A digital steering input might need a rate-limited response rather than instantly requesting full angle. Decide how braking and steering affect each other before trying to solve handling solely with stronger camera effects.
 
+### Tune recovery as an activity
+
+A player who enters a slide needs to understand which inputs will help them regain the intended path. Decide whether the vehicle automatically reduces slip, responds to countersteering or requires a distinct recovery action. These choices can produce very different levels of commitment even if the cars have the same top speed.
+
+Use a simplified fixture where heading is east while travel is 30 degrees north of east. An assistance system reducing the heading-to-travel error by 15 degrees per second would take two seconds to align if the travel direction remains fixed and no other requests intervene. In an actual controller, steering, traction and travel direction may change throughout that interval.
+
+Test recovery with and without deliberate steering input. If automatic correction continues while the player is trying to turn into a different route, the assistance may solve the wrong problem. Record the intended heading, actual heading, velocity direction and active assistance state. Keep the chase camera policy constant during the first comparison.
+
 ## Make a handling gym
 
 Build a straight braking lane, a constant-radius turn, a slalom, a tight hairpin, an off-camber section and a surface change. Add one route where a collision or missed turn is recoverable. Track speed at turn-in, path deviation, recovery time and missed gates. Ask players how they intended to approach each turn, because a faster lap isn't automatically a better handling experience.

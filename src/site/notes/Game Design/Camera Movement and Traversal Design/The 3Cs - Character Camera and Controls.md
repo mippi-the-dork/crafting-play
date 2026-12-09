@@ -60,6 +60,21 @@ flowchart TD
     J --> P
 ```
 
+### Diagnose the gap between a request and a result
+
+Use a simple door approach as a shared example. The player sees a handle, presses interact and expects the character to open the door. Four different failures can produce the same apparent outcome: the view hides the handle, the input maps to a different action, the character cannot reach the interaction volume or the door rejects an otherwise valid request.
+
+The three Cs explain much of the interaction but not every world rule. Don't automatically assign an interaction failure to the controller if the door is locked. Capture what the player could perceive, what request was generated, what action was accepted and what result was committed.
+
+| Observation | Evidence to collect |
+|---|---|
+| No handle visible | Camera pose and obstruction |
+| Wrong request | Active input context and mapped action |
+| Action out of range | Character position and eligibility |
+| Locked door | World state and rejection reason |
+
+This distinction helps a lead assign the work to the right discipline. It also prevents a team from tuning camera distance, input sensitivity and interaction radius simultaneously just to make a single door work. Establish the expected behavior first, then identify the part of the contract that failed.
+
 ## Establish a 3Cs baseline early
 
 Make a rough playable build that contains the basic character, camera and control mapping. It doesn't need final art, but the collision, view and response need to be representative enough to answer your questions. A character that plays well only in an empty space hasn't been tested against the game you're making.

@@ -41,6 +41,14 @@ If input release is followed by 0.1 s of unchanged travel before braking starts,
 
 The figures assume no slope, external force or speed change during the delay. Use the actual velocity trace for a controller with nonlinear braking. A player may prefer the slower stop if weight and momentum are intended. Check the meaningful margin in [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|the movement metrics chapter]] before changing the shared value.
 
+### Distinguish repeatability from learning
+
+In a fictional comparison, a player completes the first three attempts at a slalom in 12, 10 and 8 seconds with controller A. They then complete three attempts with controller B in 8, 7 and 7 seconds. The improvement may reflect a better controller, familiarity with the course or both.
+
+Use matched fixtures and alternate which controller participants encounter first. Record trial order, prior experience, missed gates and correction inputs along with completion time. Give each participant the same opportunity to learn the rules before collecting the comparison.
+
+If a test is intended to diagnose a specific movement failure, an exact repeated input trace can help isolate the controller. Human playtesting is still needed to determine whether the change improves the experience. The two methods answer different questions. Don't use a successful automated traversal as proof that the player understands the camera or enjoys the motion.
+
 ## Check the combined conditions
 
 A fixture test is useful but insufficient for the whole game. Test rapid movement under combat pressure, slow inspection, cramped spaces, transitions, low visibility and interactions near boundaries. Include the supported camera settings and control modes.
