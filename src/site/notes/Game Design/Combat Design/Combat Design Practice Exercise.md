@@ -167,6 +167,19 @@ Both worked routes still win, now ending with two player integrity. The stronger
 
 An alternative change is making Guard cost zero stamina. It produces 160 winning histories under the original damage schedule. That may open more defensive options, but Guard still spends an action and can delay the objective.
 
+### Predict the effect of changing resolution order
+
+Return to the original Clearance Drill, not the later movement-reward variant. Keep the initial state, threat schedule, actions and resource costs unchanged. Change one rule: after applying the player's action, always resolve the scheduled pulse if it matches the player's current band and they did not Guard, even when the target reaches zero. If both drones reach zero on the same beat, record Defeat in this variant. Otherwise record Win if the target reaches zero. Keep Timeout at beat six for surviving active drills.
+
+Before enumerating routes, inspect this independent fixture immediately before beat four: player integrity 2, target integrity 2, stamina 1, no bolts, Near. Strike is legal and reduces the target to zero. Beat four schedules a two-damage Near pulse.
+
+> [!example]- Worked answer
+> In the original drill, Strike wins immediately and the pulse is skipped. Player integrity remains 2. In the variant, the pulse still resolves, both integrity values reach zero, and the declared tie policy records Defeat. The same action and damage values produce a different terminal outcome.
+
+Now enumerate the variant's histories from the actual original starting state. Do not assume the independent fixture above is reachable from that start. Compare the results with the original counts. Identify which winning routes become defeats and whether any winning routes remain. This teaches why resolution order is a design rule rather than a minor implementation detail.
+
+A useful follow-up is to give players the variant before they attempt it. If they expect the final attack to suppress retaliation because they learned the original rule, investigate how the changed policy is communicated. Do not present an unfamiliar rule as evidence of poor combat skill.
+
 ## Run a small playtest
 
 Hand a participant the starting state, schedule, action table and resolution rules. Don't show the worked routes until after their attempt. Ask them to verbalize their plan before a few decisions, or observe without interruption and ask about their reasoning afterward.

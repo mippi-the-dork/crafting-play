@@ -36,6 +36,26 @@ Not every transition goes through every state. If the player is already within r
 
 A behavior tree, state machine or utility selection system may implement the decisions. Design should specify what the enemy is trying to accomplish, what information it has, and how it behaves when conditions change. Programming and technical design can choose the most appropriate implementation.
 
+### Give the role a fallback when its preferred action fails
+
+Imagine a fictional protector drone that normally occupies a position between the player and another enemy. It can request a protective stance only when its protected target is valid and the required position is reachable.
+
+If the target is disabled, the protector should not continue requesting a stance around an actor that no longer exists. If the position is blocked, the drone may seek another legal position. If none is available, choose a fallback activity that still makes sense for its role.
+
+```mermaid
+flowchart TD
+    A[Reassess role] --> B{Target valid?}
+    B -->|No| C[Fallback role]
+    B -->|Yes| D{Position reachable?}
+    D -->|Yes| E[Protect]
+    D -->|No| F[Seek alternate]
+    F -->|None available| C
+```
+
+This is an illustrative decision structure, not a required AI implementation. Establish the condition for reassessment and the limits on retries. A protector that spends every update attempting an impossible route creates little meaningful pressure, even if its attack data is correct.
+
+Test the role alone, with its intended partner, after the partner is removed, and in a room where the preferred position cannot be reached. Record the active role, its current goal and the reason a candidate action was rejected. The design question is what useful decision this enemy continues to create, not which behavior tree node is running.
+
 ## Set the enemy's knowledge
 
 If a guard loses sight of the player, does it know exactly where the player went? The answer depends on the intended challenge. A believable search may use the last known position, while an abstract arena enemy may always know its target.

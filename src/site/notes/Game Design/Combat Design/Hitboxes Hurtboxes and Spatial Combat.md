@@ -42,6 +42,21 @@ A center-distance check would produce a different result. A three-dimensional sw
 
 The attacker may move during an attack. If a fast weapon passes through a target between discrete collision samples, work with engineering on an appropriate detection method. A swept test is one way to consider movement between samples. It isn't a complete solution to every collision or network timing problem.
 
+### Separate candidate regions from target identity
+
+Consider a fictional sweep with an effect of three integrity damage and a limit of one accepted hit per target per action. Target A has two overlapping hurt regions and target B has one. Both are valid and unobstructed. Three candidate contacts are reported during the active interval, but the expected result is six total damage: three to A and three to B.
+
+A different attack could have a single shared contact budget for the entire action. Under that rule only one target receives the effect. Specify which target wins when contacts are simultaneous, rather than relying on the order in which a collision query happens to return them.
+
+| Contact policy | A damage | B damage |
+|---|---:|---:|
+| One per target | 3 | 3 |
+| One total, A selected first | 3 | 0 |
+
+For the second policy, establish a stable selection rule, such as a declared target priority followed by a stable tie-break. If A is ineligible, decide whether B may receive the effect. Rejected candidates should not consume a budget unless the rules intentionally say so.
+
+Ask engineering to expose the candidate contact list and accepted effect list separately. If a target takes six damage instead of three, the designer can identify a contact-budget defect without changing the attack's damage or shape. Test contact order permutations, repeated overlaps and a target destroyed during resolution.
+
 ## Control movement and facing
 
 If an attack tracks a moving target, specify how long it tracks, how far it can rotate and when it commits to a direction. An enemy that can rotate its entire attack at the last moment may invalidate the player's earlier positioning decision.

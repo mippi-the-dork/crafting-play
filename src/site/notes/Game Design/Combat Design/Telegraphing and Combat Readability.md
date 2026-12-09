@@ -26,6 +26,22 @@ A cue that's obvious in a test room can disappear behind several characters or e
 
 Give the most important information enough visual and audio priority. Redundant cues are useful when they communicate the same state through different channels. Don't rely on color alone or assume everyone can hear a particular sound. Microsoft's Xbox Accessibility Guidelines 103 and 107 discuss multiple cue channels and input access. Test with the people who actually need those options.
 
+### Budget time from the identifying cue
+
+A fictional attack begins at 0 ms and contacts at 600 ms. Its first motion is visible at 0 ms, but the attack type can only be distinguished at 280 ms. A defensive action requires 180 ms between acceptance and protection. The latest acceptance time is 420 ms if simultaneous protection is resolved before contact. The time from the identifying cue to that deadline is 140 ms.
+
+If the controller adds a fixed 50 ms delay between a valid request and acceptance, the latest request moves to 370 ms and the available interval shrinks to 90 ms. These are design model values, not measured reaction times or recommended accessibility thresholds.
+
+```text
+0 ms       280       370 420       600
+Start      Identify  Request       Contact
+                         Accept
+```
+
+The request and acceptance landmarks describe the latest legal times in this fixture. The player may act earlier. If contact wins ties, the exact 420 ms acceptance boundary is no longer valid.
+
+Test players who know the attack and those seeing it for the first time. If the first motion provides only a generic warning, don't count the entire windup as time available to choose the correct defense. If another cue identifies the attack earlier, measure when that cue becomes useful. Separate the time to identify, decide, request and execute rather than assigning every failure to slow reactions.
+
 ## Handle misleading threats carefully
 
 A feint can be a good combat mechanic if the player can learn its relationship to the real attack. An enemy that repeatedly breaks established rules without information makes the player's experience less reliable. Define whether a telegraph can be cancelled, whether the danger area can rotate and when the target locks.

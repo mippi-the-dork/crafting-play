@@ -42,6 +42,22 @@ For 100 health and 24 damage, five accepted hits are needed. With 25 damage, fou
 
 Don't multiply hits by attack duration without checking when the first and last hits occur. Time to defeat depends on actual hit timing, movement, downtime, accuracy and transitions.
 
+### Distinguish expected damage from a guaranteed result
+
+A training target begins with 10 integrity. Compare two fictional effects with the same expected damage of five. The first always removes five. The second removes zero or ten with equal probability, using independent draws on each accepted action.
+
+| Measure | Fixed effect | Random effect |
+|---|---:|---:|
+| Expected raw damage per action | 5 | 5 |
+| Defeat on first action | 0% | 50% |
+| Defeat within two actions | 100% | 75% |
+
+In the random case the target survives both attempts only if both results are zero, which occurs with probability 0.25. Equal expected damage does not imply equal consistency, equal probability of surviving a deadline or equal opportunity to react. The fixed effect requires exactly two accepted actions. The random effect has a one-in-two chance of ending the encounter immediately.
+
+For this independent random fixture the expected number of attempts until the ten-damage result is two. That still doesn't make the experiences equivalent. The random tool can require many attempts, while the fixed tool cannot exceed two under the given assumptions.
+
+Use an outcome distribution when comparing tools in an encounter with limited openings or scarce charges. Decide whether variability gives players a useful decision or simply changes their chance of completing a task without any way to respond. Keep raw requested damage separate from applied damage when the target has less integrity remaining.
+
 ## Health is a budget, not just a bar
 
 More health can give players room to learn. It can also prolong a solved encounter. If damage is unavoidable, increasing healing might let a player continue without making the situation any more interesting.

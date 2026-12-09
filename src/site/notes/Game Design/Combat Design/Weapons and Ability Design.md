@@ -27,6 +27,22 @@ Cooldown is the interval before an action can be used again under specified rule
 
 Define whether the player may equip multiple tools, stack effects or use two abilities at the same time. Use [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|build design]] for loadout constraints and combinations.
 
+### Price an ability in lost opportunities as well as resources
+
+A fictional drone can equip either a reusable pulse or a stronger charge-based effect. The pulse removes two integrity whenever the target is eligible. The charged effect removes five, consumes one charge and begins a recharge lasting three full beats after use. Both actions consume one beat. The drone starts with one charge. Recharge becomes available at the start of the fourth beat after expenditure, so using it on beat one permits another use on beat five.
+
+Consider five beats of continuous vulnerability. Pulse every beat removes ten integrity. Charged effect on beats one and five, with pulses on the other three beats, removes sixteen. If the charged effect instead occupies an exclusive tool slot and no pulse is available, its five-beat output is ten. The equipment rule changes the comparison.
+
+The charged effect also has an opportunity cost. Spending the charge on a weak target may leave the player without it when a more valuable target becomes eligible on the next beat. Compare scenarios with the same initial loadout and declared threat schedule, rather than assuming every charge will be spent as soon as possible.
+
+| Design question | Fixture |
+|---|---|
+| Does the tool have a useful role? | Compare a short opening and a sustained opening. |
+| Is the restriction meaningful? | Introduce a later target while recharge is active. |
+| Are alternatives available? | Test exclusive equipment and shared-kit variants separately. |
+
+Avoid treating nominal cooldown as the entire cost. Slot use, action time, target eligibility and the information needed to plan a later use can all matter.
+
 ## Compare trade-offs under the same conditions
 
 Imagine a fictional action deals 12 damage and has a complete two-second cycle. Another deals 20 damage in a four-second cycle. Their idealized sustained damage rates are 6 and 5 per second respectively. But in a short opening, the latter might land the larger hit if its active moment fits. During a fight requiring frequent movement, the shorter cycle might provide more flexibility.

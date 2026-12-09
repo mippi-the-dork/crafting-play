@@ -29,6 +29,23 @@ A short pause may accentuate impact, but it can also affect subsequent inputs an
 
 Feedback must match the actual event. A blocked hit should not look and sound identical to a full damaging hit if the distinction matters to the player. Don't apply the same heavy camera shake to every small contact and expect important moments to stand out.
 
+### Communicate the outcome without relying on intensity alone
+
+A fictional pulse can produce four distinct outcomes: ordinary damage, blocked contact, immune contact and a miss. Giving every outcome a large flash and loud impact may make the action seem powerful while making the result difficult to understand. The player needs to know whether the effect changed the target's state and whether they should repeat the same action.
+
+| Outcome | Information to preserve |
+|---|---|
+| Damage | A valid effect changed integrity. |
+| Block | Contact occurred but protection reduced or prevented the effect. |
+| Immune | The selected effect could not affect this target under the current rule. |
+| Miss | No eligible contact occurred. |
+
+Establish a recognizable feedback vocabulary before adding variation. Different sound, pose and effect combinations can communicate each outcome. Don't make color alone carry an important distinction. Check the selected cues with optional camera motion reduced, audio disabled where relevant, and effects reduced.
+
+In a controlled comparison, replay the same accepted event with different presentation configurations. If the player misidentifies a blocked hit as damage, inspect the cue and the state display rather than increasing damage. If the player understands the effect but describes it as weak, investigate timing and impact presentation without changing the action's rules.
+
+A single fixture cannot prove accessibility. Work with the audio, VFX, animation and accessibility owners to establish equivalent information channels for the intended audience.
+
 ## Preserve control and access
 
 Some players are sensitive to camera motion, flashes, dense effects or sharp changes in audio. Consider adjustable camera shake, impact effects and cue channels. Test whether the options preserve information about damage, attacks and state changes. See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing\|accessibility testing]] and [[Game Design/Combat Design/Telegraphing and Combat Readability\|combat readability]].

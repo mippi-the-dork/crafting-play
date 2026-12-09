@@ -60,6 +60,25 @@ The order isn't a rigid production schedule. Use it to locate the question you h
 
 For a concrete example, Mihir Sheth's GDC 2019 talk about *God of War* examines the redesign of combat in conjunction with a change in perspective. Kurt Loudy's *Embracing Push Forward Combat in 'DOOM'* (GDC 2018) is useful for studying how systems can support an aggressive combat identity. Compare the design objectives rather than copying either game's numbers.
 
+### Follow a single combat problem across disciplines
+
+Imagine a fictional training arena where the player repeatedly loses integrity while attempting a charged action. The action is not necessarily too weak. The warning might be unreadable, the required position might be unavailable, or the action's commitment might exceed the opening.
+
+Use the following sequence to diagnose the interaction rather than tuning every attribute together.
+
+```mermaid
+flowchart TD
+    A[Define objective] --> B[Identify decision]
+    B --> C[Check threat cue]
+    C --> D[Check legal response]
+    D --> E[Check timing and contact]
+    E --> F[Check result and feedback]
+```
+
+Begin with [[Game Design/Combat Design/Combat Design Fundamentals|combat fundamentals]] and [[Game Design/Combat Design/Combat Loops and Decision Making|decision opportunities]]. If the player recognizes the threat but has no useful legal action, inspect [[Game Design/Combat Design/Defense and Counterplay|counterplay]] and [[Game Design/Combat Design/Enemy Group Composition|combined pressure]]. If the response is legal but doesn't resolve as expected, compare [[Game Design/Combat Design/Attack Timing and Commitment|timing]] with [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|spatial contact]].
+
+Use [[Game Design/Combat Design/Combat Playtesting|combat playtesting]] to distinguish observed behavior from the team's interpretation. Then record the approved change in [[Game Design/Combat Design/Combat Documentation and Production|the combat contract]]. The sequence is a diagnostic approach, not a mandatory production pipeline. Several disciplines may need to investigate together when the problem crosses their responsibilities.
+
 ## Inspect timing before tuning
 
 Use [[Game Design/Combat Design/Attack Timing and Commitment#Interactive exercise: inspect an attack window\|the interactive attack window]] to compare windup, active and recovery boundaries, then compare [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests#Interactive exercise: test angle and range\|the directional test]] to see how one spatial condition changes eligibility. Neither model establishes whether combat feels fair or satisfying. Test the combined behavior in a representative encounter.

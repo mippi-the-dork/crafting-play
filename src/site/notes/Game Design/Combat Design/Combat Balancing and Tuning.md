@@ -36,6 +36,30 @@ Damage, stun duration, range and resource costs often create breakpoints. If an 
 
 Investigate effects on other systems. Faster fights may consume fewer healing resources, change progression income and reduce the time other enemies have to act. A change to combat is sometimes a change to the [[Game Design/Advanced Systems and Economy Design/Advanced Systems and Economy Design\|economy]] or [[Game Design/Combat Design/Combat Encounter Pacing\|encounter pacing]].
 
+### Compare performance across opening lengths
+
+Two fictional tools have the same sustained damage rate of 20 integrity per second. Tool A resolves four damage at 0.1 s and repeats every 0.2 s. Tool B resolves ten damage at 0.4 s and repeats every 0.5 s. Assume immediate repetition when available, no misses, enough resources and an opening beginning when the action is accepted. Contacts at the exact end of an opening are excluded.
+
+| Opening length | A damage | B damage |
+|---:|---:|---:|
+| 0.3 s | 4 | 0 |
+| 0.5 s | 8 | 10 |
+| 0.7 s | 12 | 10 |
+| 1.0 s | 20 | 20 |
+
+The values cross rather than forming a simple ranking. At 0.3 s, A contacts once because the second contact at 0.3 s is excluded. At 0.5 s, A contacts at 0.1 and 0.3 s while B contacts at 0.4 s. A small change in vulnerability duration can reverse the preferred tool.
+
+```mermaid
+xychart-beta
+    title "Damage by opening length"
+    x-axis ["0.3 s", "0.5 s", "0.7 s", "1.0 s"]
+    y-axis "Integrity damage" 0 --> 20
+    line [4, 8, 12, 20]
+    line [0, 10, 10, 20]
+```
+
+The first series represents A and the second B. Lines connect sampled cases for comparison, not continuous damage between contacts. When tuning a kit, test the distribution of openings the actual encounters provide. Comparing sustained output alone may conceal the role of startup and contact timing. Keep the target's health high enough that defeat does not truncate the measurement.
+
 ## Build a tuning matrix
 
 | Test condition | What to compare |

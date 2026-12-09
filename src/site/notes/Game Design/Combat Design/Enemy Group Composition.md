@@ -27,6 +27,22 @@ One design tool is an attack permission budget. An enemy must acquire permission
 
 Define the scope of the permission, timeout and release conditions. A defeated or interrupted enemy must not keep blocking other enemies' actions. Test what enemies do when permission is unavailable so they don't look broken.
 
+### Count available responses after pressure is combined
+
+Use an abstract arena with three connected zones, Left, Center and Right. Movement changes to an adjacent zone and takes one beat. A player may also remain in place. Each threat announces the zone it will affect at the end of the current beat.
+
+A threat in Center can be escaped by moving Left or Right from Center. A threat in Right can be avoided by remaining in Center or moving Left. Together, they leave only Left as a safe choice from Center. From Right, neither staying nor moving to Center is safe under the same two-threat pattern.
+
+| Start zone | Safe end zones under Center and Right pressure |
+|---|---|
+| Left | Left |
+| Center | Left |
+| Right | None |
+
+This assumes no alternative defensive action and no movement across two zones in one beat. If the group is intended to leave a safe immediate response from every legal starting position, the composition fails. If the group deliberately tests advance positioning, the player needs information before entering Right.
+
+A pressure budget should account for the responses threats remove, not merely how many enemies can attack. Two attacks can be individually fair and still eliminate every permitted response together. Try staggering their active intervals while keeping both enemy roles. Test the same positions again to find which decision opportunities return.
+
 ## Design the group, not three isolated agents
 
 Individual enemy behavior may be valid while the combined result isn't. Consider pursuit, line-of-fire obstruction, audio overlap, path access and how enemies react to the player defeating another threat.

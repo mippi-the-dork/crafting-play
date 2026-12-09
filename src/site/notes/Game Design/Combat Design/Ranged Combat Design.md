@@ -27,6 +27,16 @@ That isn't the same as input-to-hit time. Startup, spawning, impact detection an
 
 Range, line of sight and line of fire are separate constraints. A target may be visible but obstructed by a barrier relative to the action's origin. A third-person camera can see around a corner that the character's weapon can't shoot through. Communicate the actual result.
 
+### Compare pressure patterns using abstract projectile lanes
+
+Use a side-view arcade fixture with three horizontal lanes and a drone occupying exactly one lane. A warning identifies the lane that a fictional pulse will cross on the next beat. The player can move to an adjacent lane or remain still. Movement resolves before the pulse. There is no damage outside the announced lane.
+
+Begin in the middle lane. A pulse through the left lane can be avoided by remaining still or moving right. A pulse through the middle lane requires a move. Now add a second simultaneous pulse through the right lane. The only safe response is to move left.
+
+Change the starting state to the right lane under the same middle-and-right threat. There is no safe reachable lane within one action. This is a property of the combined pattern and movement contract, not the nominal number of projectiles. The designer could stagger the pulses, allow a different defensive response or intentionally require earlier positioning, provided that requirement is readable.
+
+Use the fixture to evaluate each allowed starting lane. If every position must have a safe immediate response, the pattern fails that requirement. If the design instead asks players to anticipate the next wave, communicate the schedule early enough for that earlier decision. Keep the analysis in the game's abstract lane model before testing the actual collision shapes and timing.
+
 ## Give accuracy and restraint a purpose
 
 Aiming, spread, recoil presentation, movement restrictions, firing cadence, ammunition and reload rules can shape the rhythm of an exchange. Decide which parts ask for precision and which parts ask for a strategic choice.

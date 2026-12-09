@@ -34,6 +34,23 @@ These are hypothetical thresholds for a boss with 100 starting health. Specify w
 
 Define transition safety, pending attacks, checkpoint behavior and whether the boss can be damaged during transitions. A cinematic should not leave an invisible attack resolving unless that is intended and clearly delivered.
 
+### Preserve the purpose of a phase transition
+
+Consider a fictional arena boss whose second phase opens a new traversal route. The transition is triggered when integrity first falls to 60 or below. The route is essential because the next phase asks the player to reach a control station on the far side of the arena.
+
+A large hit that crosses several integrity thresholds may skip a phase under some designs. That is acceptable only if the dependencies of the next active phase are satisfied. If the route remains closed because the skipped phase owned the opening event, the player can reach a mechanically invalid encounter.
+
+Separate the encounter's phase from persistent world changes. In this example, opening the route is a required consequence of crossing the first threshold, even if the boss immediately advances to a later phase. Decide whether an intermediate performance must play or can be omitted. The required route change is not optional.
+
+| Starting condition | Test |
+|---|---|
+| Just above threshold | Ordinary transition opens route. |
+| Large accepted hit | Skipped presentation doesn't omit required world changes. |
+| Interrupted transition | Next phase cannot require a route that is still unavailable. |
+| Checkpoint restored | Route state agrees with active phase. |
+
+Give each phase a clear entry contract: required arena state, valid targets, active threats, player permissions and available recovery routes. On exit, invalidate pending phase-specific events that must no longer resolve. The design is complete when the transition supports play, not when the animation finishes.
+
 ## Work from prototypes
 
 Itay Keren's *Boss Up* talk and Ramon Huiskamp's talk about prototyping boss encounters in *Sackboy: A Big Adventure* are useful ways to study the discipline. Try examining what the encounter asks players to do and how it evolves, not just its spectacle.

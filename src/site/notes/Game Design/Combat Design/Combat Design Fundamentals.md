@@ -27,6 +27,21 @@ Combat design defines the intended behavior of player actions, weapons, abilitie
 
 These responsibilities overlap, but their questions are different. An animator shouldn't have to guess when an attack becomes dangerous. A designer shouldn't have to rewrite collision code every time an attack's timing changes. See [[Game Design/Combat Design/Combat Documentation and Production\|combat production]] for the handoff.
 
+### Define success before defining damage
+
+Suppose the repair drone prototype has a malfunctioning gate controller and a hostile emitter. The player wins by opening the gate, not necessarily by destroying the emitter. Give the first prototype three possible activities: move to a safe control panel, disable the emitter temporarily, or spend a limited protection charge to operate under pressure.
+
+These options need consequences that support the intended fantasy. If the emitter can be destroyed from the entrance without cost, and nothing else happens until the player approaches, the supposedly improvisational encounter may reduce to a single safe routine. If the panel can never be reached without consuming a charge, resource management becomes a mandatory payment rather than a choice.
+
+| Prototype question | Evidence |
+|---|---|
+| Is the objective understood? | Player can identify what ends the encounter. |
+| Do the tools have distinct jobs? | Different situations produce different useful actions. |
+| Is the risk readable? | Player can explain what might happen before committing. |
+| Does the encounter allow recovery? | A mistake changes the situation without automatically ending every attempt. |
+
+Start with the objective, then decide which opponent behaviors make it interesting. Combat is not required to be a damage race. This also helps distinguish content needed for the encounter from features that merely make the kit larger.
+
 ## Prototype the smallest meaningful fight
 
 Start with one player action, one threat and one response. Give the enemy enough behavior to make the response matter. If the only way to win is to mash the attack button, decide whether that's the intended experience or whether something is missing.

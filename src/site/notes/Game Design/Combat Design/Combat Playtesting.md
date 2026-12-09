@@ -36,6 +36,22 @@ Microsoft's Xbox Accessibility Guidelines discuss input methods, alternate cue c
 
 A player may understand exactly what to do but be unable to execute it within the available time. Another may have the required motor skill but not understand a cue. These require different investigations.
 
+### Record the point where the intended response fails
+
+An encounter test produces twenty eligible threat presentations. For this fictional observation set, the tester identifies the threat on sixteen occasions. On twelve of those occasions they choose a permitted response. On nine of those twelve occasions they execute it successfully. Define identification, choice and success before collecting data. Use the same criteria for every presentation.
+
+| Stage | Observed count | Conditional proportion |
+|---|---:|---:|
+| Recognize threat | 16 of 20 | 80% |
+| Choose valid response after recognition | 12 of 16 | 75% |
+| Succeed after valid choice | 9 of 12 | 75% |
+
+Nine successes out of twenty presentations is 45% overall. That alone doesn't identify the cause of failure. Four presentations were not recognized. Four recognized presentations did not lead to a valid choice. Three valid choices failed during execution. The categories are mutually exclusive under the declared observation procedure.
+
+These are event counts, not independent participant counts. Repeated events from one player may reflect the same misunderstanding. Do not treat the twenty events as twenty independent people or infer population-level confidence from this example.
+
+Use the stage where failure occurs to choose the next investigation. A clearer warning may help recognition. A better explanation of the rules may help response selection. A change to the input or timing window may help execution. Lower damage might make mistakes less costly without improving any of these stages.
+
 ## Change one thing you can learn from
 
 If players identify the correct threat but frequently respond late, compare cue timing or response availability before changing damage. If the same threat goes unnoticed, investigate visual priority, sound and camera coverage first.

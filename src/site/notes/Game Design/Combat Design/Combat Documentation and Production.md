@@ -39,6 +39,30 @@ The numerical timings match the example in [[Game Design/Combat Design/Attack Ti
 
 On a small team, one person may perform several of these jobs. Agree on who owns the shared rule and what other teams need to know.
 
+### Specify the result of an action as a contract
+
+An action definition is not complete just because it has a damage value, animation reference and cooldown. Consider a fictional drone pulse that spends a charge when the action is accepted, contacts after 200 ms, and allows movement again after 500 ms. The intended rule is that an interruption before contact prevents the effect but does not refund the charge.
+
+Use a copy-ready record to communicate the behavior before deciding how to implement it:
+
+```markdown
+Action and intended role:
+Eligible initial states:
+Required resource and spend landmark:
+Contact interval and effect:
+Target eligibility and contact budget:
+Movement and facing permissions:
+Accepted cancels and forced interruptions:
+Refund policy:
+Normal and interrupted exit:
+Required feedback:
+Dependent systems and acceptance fixtures:
+```
+
+Write test cases that distinguish a rejected request from an interrupted accepted action. A request without a charge should not begin the pulse or consume anything. A valid pulse interrupted at 199 ms spends its charge but applies no effect. A valid pulse that resolves at 200 ms and is interrupted later retains its committed result. Decide the priority when contact and interruption occur at exactly 200 ms rather than leaving the answer to implementation order.
+
+The animator needs the intended landmarks and visual recovery requirements. Engineering needs the state and event rules. QA needs the observable results and boundaries. Design needs to ensure those rules create the intended decision. Maintain one approved definition and reference it from the other disciplines' materials.
+
 ## Keep the data usable
 
 Reusable action definitions should share common properties. A design change to startup should not require manually editing unrelated copies in animation graphs, design spreadsheets and testing lists.

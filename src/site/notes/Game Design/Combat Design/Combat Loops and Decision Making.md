@@ -37,6 +37,16 @@ Initiative here means the practical ability to make the opponent respond, not ne
 
 A game may intentionally favor aggression, patient defense or changing between the two. Compare the time a player spends initiating actions with time spent responding. If the game promises proactive combat but the safest strategy is to wait for enemies to exhaust themselves, inspect the rewards and recovery rules.
 
+### Check whether an opening changes the next choice
+
+Consider a separate three-exchange paper fixture. A drone begins with two energy points and faces a target with six integrity. Each exchange permits one action. Pulse costs one energy and removes two integrity. Charge restores one energy to a maximum of two. A third action, Overload, costs both energy points and removes four integrity. There is no retaliation in this model and the target must reach zero by the end of exchange three.
+
+Pulse, Pulse, Charge leaves two integrity and fails. Overload, Charge, Pulse wins. Pulse, Charge, Overload also wins. Overload, Charge, Charge leaves two integrity and fails. These routes differ because spending and restoring energy changes which actions are legal at the next exchange.
+
+Now add a new constraint: the target accepts no Overload effect during exchange one. Keep all other rules. The first winning route disappears, while Pulse, Charge, Overload still works. The interesting change is not the number of buttons. It is the relationship between action availability, target state and the remaining decision budget.
+
+Use this kind of small model before adding real-time input. Ask whether a player can infer the value of charging now, and whether the target's changing eligibility is communicated before they spend energy. Then test the same relationship with the timing and pressure of the playable encounter.
+
 ## Separate repeated play from repetition
 
 A consistent pattern helps players learn. It becomes uninteresting if every situation asks the same question and has the same obvious answer. Try a threat that changes the value of the player's current favorite move without invalidating that move everywhere.

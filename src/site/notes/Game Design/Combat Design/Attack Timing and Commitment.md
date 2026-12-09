@@ -49,6 +49,21 @@ Input buffering stores an otherwise early request for a short period so it can e
 
 Define priority when input, hit reactions and cancellation requests arrive together. A player shouldn't be charged twice for a buffered action or execute a stale request long after the situation has changed.
 
+### Calculate the usable opening, not just attack duration
+
+A fictional training target becomes vulnerable at 400 ms and remains vulnerable until just before 900 ms. The player can start an action at 450 ms. Compare two attacks, each with a single instantaneous contact and no interruption.
+
+| Action | Startup | Contact | Total cycle |
+|---|---:|---:|---:|
+| Quick | 150 ms | 600 ms | 300 ms |
+| Heavy | 450 ms | 900 ms | 700 ms |
+
+Quick reaches the target during the opening. Heavy reaches the exact end boundary and fails under this half-open rule. If the target is invulnerable after 900 ms, increasing Heavy's damage does not solve its problem. Starting earlier, changing its startup or extending the opening would change the available decision.
+
+Quick becomes ready again at 750 ms. Starting a second Quick immediately produces contact at 900 ms, also too late. This fixture has room for one Quick hit, not two, even though the opening lasts longer than Quick's complete cycle.
+
+Test the same rules with contact at 899, 900 and 901 ms. If a designer intends the ending boundary to be inclusive instead, document it and update the acceptance cases together. Keep vulnerability and action phases on compatible clocks.
+
 ## Test timing in play
 
 The visual swing, collision window and resource cost need to agree. If timing feels wrong, measure input to action start, animation phase and accepted collision events separately. Use [[Game Design/Combat Design/Combat Game Feel\|combat game feel]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|collision]] before changing the animation's speed.

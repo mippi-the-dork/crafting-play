@@ -33,6 +33,21 @@ In [[Game Design/Combat Design/Combat Design Practice Exercise\|Clearance Drill]
 
 A player who guards every beat may survive but fail to defeat the target before the limit. That's a deliberate pressure in the exercise, not a universal design prescription. Both survival and objective completion may matter.
 
+### Compare responses by their resulting state
+
+Imagine a fictional threat that resolves once at the end of a beat. The player begins with two stamina and occupies an unsafe band. Guard costs one stamina and leaves the player in that band. Relocate costs the action opportunity and moves to a safe band without spending stamina. Both prevent damage in this fixture.
+
+The following beat provides an opening at the original band. A follow-up attack costs one stamina and requires that position. Guard preserves the position and leaves exactly one stamina for the attack. Relocate preserves both stamina points but requires another move to return. If the opening lasts only one beat, relocation gives up the attack opportunity.
+
+| Defense | Position after defense | Remaining stamina |
+|---|---|---:|
+| Guard | Original band | 1 |
+| Relocate | Safe band | 2 |
+
+This does not make Guard universally better. If the next threat instead requires leaving the original band, or if the player starts with no stamina, relocation becomes valuable. Compare defense options in a sequence rather than grading them only by whether they prevented the current hit.
+
+Specify whether Guard prevents all consequences or only integrity loss. A guarded pulse could still push the drone into another band if displacement is an intended rule. That would invalidate the follow-up described here and should be treated as a different fixture.
+
 ## Design losses that teach
 
 When a player fails to counter a threat, they need enough information to identify whether their response was unavailable, too early, too late, improperly directed or ineffective against that type of attack.

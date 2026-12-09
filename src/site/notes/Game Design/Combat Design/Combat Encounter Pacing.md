@@ -27,6 +27,29 @@ A hypothetical encounter could begin with one threat, introduce a second that en
 
 Avoid assuming that every player reaches the next moment at the same time. Consider triggers based on state rather than a fixed timeline when they make the encounter more reliable. A wave that spawns at ten seconds may overlap with the previous wave for a struggling player, yet leave an experienced player waiting.
 
+### Measure openings by the action they support
+
+Two fictional encounter schedules each contain six safe seconds within a twelve-second interval. Schedule A provides one uninterrupted six-second opening. Schedule B provides three two-second openings separated by danger. Assume the player can begin a recovery action only while safe and that the entire action must finish before danger resumes. A successful recovery takes three seconds, with no persistent progress from interrupted attempts.
+
+| Schedule | Total safe time | Longest opening | Recovery possible? |
+|---|---:|---:|---|
+| A | 6 s | 6 s | Yes |
+| B | 6 s | 2 s | No |
+
+The safe time is identical but its usefulness differs. Even a two-second opening may permit a quick attack, relocation or a moment to interpret a new cue. The three-second recovery has no legal window in B.
+
+```mermaid
+xychart-beta
+    title "Continuous safe time per opening"
+    x-axis ["A1", "B1", "B2", "B3"]
+    y-axis "Seconds" 0 --> 6
+    bar [6, 2, 2, 2]
+```
+
+A1 belongs to schedule A and the other three samples belong to schedule B. This chart compares opening lengths, not their chronological positions. If your game requires recovery, test the longest usable interval as well as total downtime. If recovery can be interrupted and resumed, specify whether progress persists and what that changes about the player's choices.
+
+The same method applies to reading a new enemy, completing an interaction and moving to a safe position. Avoid calling an interval a rest period solely because no new enemy spawns during it.
+
 ## Build and release pressure
 
 An opening isn't necessarily a pause in the action. It can be a moment when an enemy commits to something and the player has enough freedom to act. Recovery can be a safe position, a short period of low pressure, a replenishment opportunity or access to a new route.

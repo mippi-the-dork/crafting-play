@@ -42,6 +42,19 @@ If a hit guarantees the next attack, test how long the target loses control and 
 
 A faster attack isn't always more responsive. A clear, immediate start and predictable commitment can make a slower attack feel intentional. See [[Game Design/Combat Design/Attack Timing and Commitment\|attack phases]] and [[Game Design/Combat Design/Combat Game Feel\|combat feel]].
 
+### Prototype a choice between a short string and a committed finish
+
+Use a fictional close-range action that contacts after 150 ms and permits a follow-up at 250 ms. After that contact, the player can choose a short follow-up that contacts 100 ms after acceptance and returns control after 200 ms, or a committed finish that contacts after 300 ms and returns control after 500 ms. The short action deals two integrity damage and the finish deals five. Both start at the earliest follow-up time in this fixture.
+
+| Follow-up | Contact from original start | Ready again |
+|---|---:|---:|
+| Short | 350 ms | 450 ms |
+| Finish | 550 ms | 750 ms |
+
+Suppose the target becomes unavailable at 600 ms and a new threat requires the player to begin defending at 500 ms. Both follow-ups can contact the original target, but only the short one leaves the player ready in time to defend without a cancel. If the new threat is absent, the finish becomes more attractive.
+
+Use this comparison to decide what the branching string contributes. If the finish can always cancel into defense at no cost, its longer commitment may stop mattering. If the short option never has a useful advantage, it may only add another animation to the kit. Test the same actions after a miss, a blocked contact and a successful hit. Decide whether each outcome grants the follow-up permission.
+
 ## Exercise
 
 Prototype three close-range actions against an enemy with two attack patterns. Give one action a shorter commitment and another greater reward at a cost. Test whether different openings encourage different choices. Add a second enemy only after the one-on-one interaction is readable.
