@@ -78,3 +78,23 @@ The camera needs to present the turn or obstacle in time for the intended decisi
 Compare the same route with a heading-follow view and a velocity-follow view. Log heading, velocity direction, steering request and camera orientation. In a pursuit sequence using [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|another vehicle's viewpoint]], keep throttle and steering attached to the intended vehicle, and test what happens when the observer falls behind or passes it.
 
 See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|framing]] and [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|momentum]] for the other parts of the vehicle contract.
+
+## Allocate grip between turning and braking
+
+A fictional arcade controller has a shared planar acceleration budget of 8 m/s². For this example, lateral acceleration and longitudinal braking are perpendicular components of a single vector, whose magnitude must not exceed that budget.
+
+Suppose the car is traveling at 6 m/s along a 6 m radius turn. Following that path requires 6 m/s² of lateral acceleration. The maximum remaining braking magnitude is the square root of (8² - 6²), or about 5.29 m/s².
+
+| Requested braking | Combined demand | Within budget? |
+|---|---:|---|
+| 0 m/s² | 6 m/s² | Yes |
+| 4 m/s² | 7.21 m/s² | Yes |
+| 6 m/s² | 8.49 m/s² | No |
+
+These are instantaneous demands at the initial speed. As the car slows, the turning demand changes. Don't use the initial remaining braking value as a constant throughout the maneuver without explicitly defining that approximation.
+
+When the player requests more than the budget permits, decide what the controller prioritizes. A braking-first policy could reduce lateral acceleration, making the vehicle run wide. A steering-first policy could reduce braking, preserving the turn but extending the stop. A proportional policy could reduce both components.
+
+In a handling gym, repeat the same entry speed, curve and brake request with each policy. Record path error, speed and requested versus achieved acceleration. The choice depends on the intended driving experience, not on which policy looks most physically realistic.
+
+This simplified circular budget doesn't model individual tires, suspension, weight transfer or real vehicle safety. Use it to reason about the game's rules and communicate the intended behavior to engineering.

@@ -88,6 +88,26 @@ Try stopping without changing facing, then turning without stopping fully. On a 
 
 Keep a separate test for analog releases, digital reversals and movement on slopes. Work with [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation]] on readable anticipation and foot contact, and [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|playtesting]] on whether the overshoot supports the intended challenge.
 
+## Separate response delay from braking
+
+A character moving at 6 m/s receives a stop request. In this paper model, the controller continues at the same speed for 0.15 s before applying a constant braking magnitude of 10 m/s². The delay represents the controller's response after the request, not the player's reaction time.
+
+| Distance component | Result |
+|---|---:|
+| Travel before braking | 0.9 m |
+| Travel while braking | 1.8 m |
+| Total after request | 2.7 m |
+| Time after request | 0.75 s |
+
+If the player has 2.5 m of usable floor remaining when they issue the request, the character overshoots by 0.2 m. Doubling braking magnitude reduces the braking portion to 0.9 m, but the initial 0.9 m remains. Reducing the delay instead changes the distance traveled before braking without changing the braking curve.
+
+For a 2 m stopping budget with the original delay, only 1.1 m remains for braking. The ideal required braking magnitude is 36 / (2 × 1.1), or about 16.36 m/s². If the delay alone consumes the entire budget, increasing braking can't make a positive starting speed stop within the remaining distance.
+
+> [!tip]
+> Measure from the moment the request enters the gameplay system, the moment velocity begins changing, and the moment the body stops. A single total time doesn't tell you which part of the controller needs work.
+
+Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] to account for the separate time the player needs to recognize a hazard and decide to act. The floor budget here already excludes body clearance and any desired edge margin.
+
 ## Interactive exercise: tune stopping distance
 
 Adjust starting speed and braking magnitude. The graph shows ideal stopping distance for the selected braking value. The selected point corresponds to the current speed.

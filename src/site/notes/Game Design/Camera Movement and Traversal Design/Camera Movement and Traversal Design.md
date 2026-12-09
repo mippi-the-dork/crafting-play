@@ -92,3 +92,19 @@ Before tuning a controller, try [[Game Design/Camera Movement and Traversal Desi
 [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal networks]] extends movement capabilities to connections between regions, and [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|world design]] covers their role in progression.
 
 The [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|mathematics study path]] covers [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]].
+
+## Diagnose the failed action before tuning it
+
+Suppose players repeatedly miss a turn toward a ledge. Before making the character slower or widening the ledge, find which part of the interaction failed.
+
+| Observation | Start investigating |
+|---|---|
+| Player didn't see the turn in time | [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|Camera framing]] |
+| Player steered correctly but the body overshot | [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|Braking and momentum]] |
+| Held input changed direction after a camera cut | [[Game Design/Camera Movement and Traversal Design/Control Design for Play|Control reference frames]] |
+| Body stopped but the pose implied continued motion | [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration|Animation integration]] |
+| Player correctly predicted the action but the surface rejected it | [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication|Traversal affordances]] |
+
+These are starting points, not diagnoses. Capture the visible cue, input request, actual movement and resolved action together. Change one part of the contract at a time when possible. If a camera change solves the problem without affecting movement, don't retune acceleration just because the symptom was a missed jump.
+
+Once the basic action works, test the same contract across different geometry, speed modifiers and interruptions. Use the [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting|movement tuning]] chapter to plan that comparison and the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|shared specification]] to record the agreed result.

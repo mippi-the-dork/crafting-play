@@ -96,3 +96,29 @@ For [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise
 Animation owns the poses, transitions and expressive detail. Engineering and animation agree on synchronization with the authoritative gameplay state. Design evaluates timing, cancellation and how the actions feel. The animator should not have to guess whether changing an animation length also changes the cost of a mechanic.
 
 See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|the integration review]] and [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness#Test feedback without changing the rule\|the feedback test]].
+
+## Decide which clock owns each landmark
+
+Return to the shove above. Suppose the clip is authored at normal playback speed, and the contact pose occurs 200 ms into it. A constant 1.25 playback multiplier moves that pose to 160 ms of elapsed gameplay time.
+
+| Landmark | Normal playback | 1.25 playback |
+|---|---:|---:|
+| Step | 120 ms | 96 ms |
+| Contact pose | 200 ms | 160 ms |
+| Follow-through | 280 ms | 224 ms |
+| Movement available if clip-timed | 400 ms | 320 ms |
+
+These times assume a uniform rate from the start with no pause or blend delay. If the gameplay contract instead fixes contact at 200 ms and movement availability at 400 ms, speeding up the entire clip without adjusting synchronization separates what the player sees from what the rules allow. Decide whether this is a gameplay speed modifier or a presentation change before choosing the animation response.
+
+For a fixed-time variant, let cancellation win if it arrives at the same time as contact. Test these requests independently against a valid target:
+
+| Event | Expected committed contacts |
+|---|---:|
+| Cancel at 199 ms | 0 |
+| Cancel at 200 ms | 0 |
+| Cancel at 201 ms | 1 |
+| Duplicate contact event after commit | 1 |
+
+The boundary priority is an example policy, not a requirement for every action. A late animation event from a canceled shove must not apply contact to a subsequent shove. Validate the active action identity and its eligibility, not merely the name of the animation event.
+
+Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|interaction modes]] to specify what happens to movement and camera control when a shove is interrupted.
