@@ -14,7 +14,8 @@
         "build": "npm-run-all get-theme --parallel build:*",
         "test": "vitest run --exclude \"src/plugins/!(dg-*)/**\"",
         "audit:content": "node scripts/audit-content.cjs",
-        "audit:links": "node scripts/audit-rendered-links.cjs"
+        "audit:links": "node scripts/audit-rendered-links.cjs",
+        "audit:maturity": "node scripts/maturity-register.cjs"
     },
     "keywords": [],
     "author": "",

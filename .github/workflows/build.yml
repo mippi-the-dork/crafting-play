@@ -19,6 +19,13 @@ jobs:
         with:
           name: content-audit
           path: content-audit.json
+      - run: npm run audit:maturity
+      - uses: actions/upload-artifact@v4
+        with:
+          name: maturity-register
+          path: |
+            maturity-register.csv
+            maturity-register.json
       - run: npm test
       - run: npm run build
       - run: node scripts/audit-rendered-links.cjs > rendered-link-audit.json

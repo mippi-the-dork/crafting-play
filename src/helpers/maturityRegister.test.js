@@ -1,0 +1,15 @@
+import { describe, it, expect } from "vitest";
+import { createHash } from "node:crypto";
+import maturity from "../../scripts/maturity-register.cjs";
+const { assess, criteria }=maturity;
+const source="> **Status: Polished.**\n\n## Example\n";
+const sha256=createHash("sha256").update(source).digest("hex");
+const checks=Object.fromEntries(criteria.map(k=>[k,"Pass"]));
+const evidence=Object.fromEntries(criteria.map(k=>[k,"Reviewed specific evidence for "+k]));
+describe("Maturity review policy",()=>{
+ it("does not promote a legacy label",()=>expect(assess(source).proposed).toBe("In Progress"));
+ it("requires evidence and a reviewer",()=>{expect(assess(source,{sha256,checks}).proposed).toBe("In Progress");expect(assess(source,{sha256,checks,evidence,reviewer:"Editor"}).proposed).toBe("Published");});
+ it("invalidates stale reviews",()=>expect(assess(source+"Changed",{sha256,checks,evidence,reviewer:"Editor"}).reviewState).toBe("Re-review required"));
+ it("does not promote a failed criterion",()=>expect(assess(source,{sha256,checks:{...checks,accuracy:"Fail"},evidence,reviewer:"Editor"}).proposed).toBe("In Progress"));
+ it("retains an explicit draft assessment",()=>expect(assess(source,{sha256,stage:"Draft"}).proposed).toBe("Draft"));
+});

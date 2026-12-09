@@ -58,3 +58,7 @@ Review the primary framework prose and older headings, and clarify the boundarie
 ## Revision 63.57
 
 Previous CI run 48418129486 passed. Targeted reference review: confirm GIMS authors and link the original publication; add GameFlow follow-up research; clarify the Schell third-edition publisher listing; link PXI publication and project records. Record access and attribution policy in docs/reference-review.md. Full reference inventory, external link health, game-specific claims, and full-text verification remain outstanding. No status changes.
+
+## Revision 63.58
+
+Previous CI run 48418627564 passed. Establish repository-native maturity register and ten-criterion publication policy. All 451 notes enter the review queue without changing public labels. The generated CSV and JSON record legacy status, proposed stage, review state, criterion results and source fingerprint; manual evidence is stored separately. No individual review is asserted or automatic promotion performed. Existing canonical register and filters remain unrecovered. Added policy regression tests and CI artifact generation. First full register execution and individual assessment remain pending.
