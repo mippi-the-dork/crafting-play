@@ -817,6 +817,11 @@ The original MDA paper uses the designer and player perspectives to describe the
 
 [^mda-perspectives]: Hunicke, LeBlanc and Zubek (2004), [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/), section "MDA in Detail", p. 2 of the paper (the diagram comparing the designer and player perspectives).
 
+## Apply this lens to a production problem
+
+Trace a change to a rule through interacting systems and investigate the resulting behavior and experience. Start with [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence#Change the shared rule rather than scripting an exception\|Change the shared rule rather than scripting an exception]] in [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic Design and Emergence]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## References
 
 - Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI.

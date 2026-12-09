@@ -81,6 +81,8 @@ The meeting ends when a decision or an investigation has an owner and an expecte
 
 ## Decide whether disagreement is about goals, evidence or solutions
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]]. Use the model's review questions to identify the specific decision that needs revisiting. The framework is a way to frame the question, not a substitute for testing the feature.
+
 During a combat review, one designer says an enemy is too difficult and another says the enemy is doing exactly what it should. A discussion about health values can continue indefinitely if the team has not established what each person is evaluating.
 
 Ask each reviewer to describe the observed behavior and the intended experience.

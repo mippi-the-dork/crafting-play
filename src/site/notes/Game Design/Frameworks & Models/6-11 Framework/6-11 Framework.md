@@ -562,6 +562,11 @@ Motivation hypothesis
 
 The [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] provides a complementary way to trace the rules and resulting play. Use the 6-11 vocabulary to investigate why that play might be valuable or emotionally meaningful.
 
+## Apply this lens to a production problem
+
+Distinguish the emotion a challenge is intended to evoke from the functional demands used to create it. Start with [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge#Preserve the emotional question while changing the execution demand\|Preserve the emotional question while changing the execution demand]] in [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891). A K Peters.

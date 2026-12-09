@@ -76,6 +76,8 @@ Learn the production side as well. A change to the story can introduce new anima
 
 ## Keep the meaning of a choice when story paths meet
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/Emotioneering Model/Emotioneering Model\|Emotioneering Model]]. Connect emotional objectives and character relationships to the actions and consequences available in a playable quest. The framework is a way to frame the question, not a substitute for testing the feature.
+
 Use [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] when a quest has one required endpoint but decisions change the journey or world state. The Harbor Relay example separates durable facts, the shared scene and acknowledgment. It pairs with [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for evaluating whether the player understood their contribution.
 
 ## Further reading

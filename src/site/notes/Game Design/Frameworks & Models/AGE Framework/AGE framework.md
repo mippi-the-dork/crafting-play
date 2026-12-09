@@ -384,6 +384,11 @@ Greybox both routes using the same movement and interaction contract. Record the
 
 [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA]] helps investigate how the rules combine to produce route preferences. AGE is especially useful here when you need to specify the verbs and the activity before tuning them. See [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions\|designing player actions]] and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the traversal practice exercise]].
 
+## Apply this lens to a production problem
+
+Trace a player action into a repeated activity before evaluating the experience it produces. Start with [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression#Use a loop trace to find where the activity breaks down\|Use a loop trace to find where the activity breaks down]] in [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Dillon, Roberto (2010). [*On the Way to Fun: An Emotion-Based Approach to Successful Game Design*](https://www.routledge.com/On-the-Way-to-Fun-An-Emotion-Based-Approach-to-Successful-Game-Design/Dillon/p/book/9781138427891).

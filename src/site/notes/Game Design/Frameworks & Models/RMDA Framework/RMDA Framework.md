@@ -280,6 +280,11 @@ Two people may use the word "feedback" to refer to completely different problems
 
 For actual changes, use the [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|shared rule change example]]. This exercise applies the framework to review communication. It isn't a new category in the published ontology.
 
+## Apply this lens to a production problem
+
+Use consistent descriptions of mechanics and anticipated dynamics in a maintained feature specification. Start with [[Game Design/Game Design Production and Collaboration/Game Design Documentation#A usable feature spec\|A usable feature spec]] in [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|Game Design Documentation]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Junior, Rogério, and Frutuoso Silva (2021). [*Redefining the MDA Framework: The Pursuit of a Game Design Ontology*](https://doi.org/10.3390/info12100395). Information, 12(10), 395. Sections 3 and 4 cover the taxonomy and its application.

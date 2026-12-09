@@ -288,6 +288,11 @@ The player in A may have felt greater autonomy than the player in B. A clear, wi
 
 Use [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|player interviews]] to understand the reasons behind a choice and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics#Separate the feeling from the source\|separate the feeling from the source]] to distinguish those reports from observable outcomes.
 
+## Apply this lens to a production problem
+
+Distinguish the availability of a meaningful choice from a player's experience of autonomy. Start with [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency#Separate the three questions\|Separate the three questions]] in [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further reading
 
 - Ryan, Richard M., C. Scott Rigby and Andrew K. Przybylski. [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8). Motivation and Emotion, 2006.

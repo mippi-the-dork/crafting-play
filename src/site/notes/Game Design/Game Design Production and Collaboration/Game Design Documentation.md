@@ -22,6 +22,8 @@ A game design document (GDD) may be a collection of linked pages rather than one
 
 ## A usable feature spec
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]]. Use consistent descriptions of mechanics and anticipated dynamics in a maintained feature specification. The framework is a way to frame the question, not a substitute for testing the feature.
+
 For a dash mechanic, include the player purpose, availability, input, activation conditions, duration, motion, collision, interruptions, recovery, feedback, tuning and acceptance criteria. If an interaction with ladders hasn't been decided, mark it open and assign a decision owner. Don't let silence become a rule.
 
 A good spec separates required behavior from suggested implementation. "Dash stops before blocking geometry" establishes a behavior. "Use this particular physics query" is an implementation proposal unless the technical owner agrees it's a requirement.

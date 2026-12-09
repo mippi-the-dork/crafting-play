@@ -72,6 +72,8 @@ Ask which responsibility the player prioritized and what they believed would hap
 
 ## Preserve the emotional question while changing the execution demand
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]]. Distinguish the emotion a challenge is intended to evoke from the functional demands used to create it. The framework is a way to frame the question, not a substitute for testing the feature.
+
 A game asks the player to decide which of two damaged machines to repair before a facility loses power. One machine supports a familiar character; the other protects a larger group of strangers. The designer intends the choice to create uncertainty about responsibility.
 
 Suppose the repair also requires a demanding timed input sequence. A player may fail to execute the chosen repair despite making a deliberate decision.

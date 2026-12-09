@@ -822,6 +822,11 @@ Don't infer an emotional response from the length of the decision alone. A long 
 
 A follow-up test might examine whether the relationship changes the player's decision when helping carries a known cost. Preserve the possibility that some players value efficiency and others value the relationship. You are investigating whether the design gives them a meaningful emotional opportunity, not requiring a particular response.
 
+## Apply this lens to a production problem
+
+Connect emotional objectives and character relationships to the actions and consequences available in a playable quest. Start with [[Game Design/Narrative and Quest Design/Narrative and Quest Design#Keep the meaning of a choice when story paths meet\|Keep the meaning of a choice when story paths meet]] in [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Freeman, David E. (2003, copyright 2004). [*Creating Emotion in Games: The Craft and Art of Emotioneering*](https://www.peachpit.com/store/creating-emotion-in-games-the-craft-and-art-of-emotioneering-9781592730070). New Riders. See Chapter 2.15 for emotional complexity, and consult the full book for Freeman's other named techniques and examples involving character depth and role identification.

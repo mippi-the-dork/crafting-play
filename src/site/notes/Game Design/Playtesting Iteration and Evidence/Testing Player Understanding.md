@@ -22,6 +22,8 @@ These observations are not scores on a universal knowledge scale. Look for agree
 
 ## Exercise: Relay Workshop transfer test
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]]. Separate completing an activity from demonstrating the intended understanding in a new situation. The framework is a way to frame the question, not a substitute for testing the feature.
+
 Read the rules in [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Relay Workshop]] first if you're facilitating the exercise. Keep the answer key out of the participant's view. A learner can use the tables independently to practice making predictions, but won't be a useful first-time playtest participant afterward.
 
 Record what the player has been shown. Use the same control and feedback rules throughout. Reset the board to the listed state for each case.

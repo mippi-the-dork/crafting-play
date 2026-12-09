@@ -13,7 +13,8 @@
         "get-theme": "node src/site/get-theme.js",
         "build": "npm-run-all get-theme --parallel build:*",
         "test": "vitest run --exclude \"src/plugins/!(dg-*)/**\"",
-        "audit:content": "node scripts/audit-content.cjs"
+        "audit:content": "node scripts/audit-content.cjs",
+        "audit:links": "node scripts/audit-rendered-links.cjs"
     },
     "keywords": [],
     "author": "",

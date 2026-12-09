@@ -239,6 +239,11 @@ Don't assume every discrepancy is a conflict. A route can look dangerous and sti
 
 Use [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] to examine the player's interpretation and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] to establish reusable cues. Schell's four elements give you a way to notice the dependency before assigning work. The [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|cross-discipline practice exercise]] is a good way to rehearse this kind of review.
 
+## Apply this lens to a production problem
+
+Use a representative playable slice to inspect whether mechanics, story, aesthetics and technology support each other. Start with [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices#Choose the readiness question before adding polish\|Choose the readiness question before adding polish]] in [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further reading
 
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition, chapter The Game Consists of Elements, especially the four basic elements and Elemental Tetrad discussion. Chapter 5, pp. 51-53, Figure 5.3 and Lens 9.

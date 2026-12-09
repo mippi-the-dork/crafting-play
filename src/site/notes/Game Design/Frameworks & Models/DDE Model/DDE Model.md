@@ -342,6 +342,11 @@ The first use of a mechanic and its twentieth use are different parts of the des
 
 Keep the underlying interaction consistent across these tests. A tutorial that solves the choice may make the first result look better without improving the later experience. Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Copy-ready observation record\|the observation record]] to compare outcomes at each stage.
 
+## Apply this lens to a production problem
+
+Trace a feature across disciplines, then review the experience that results rather than evaluating each deliverable in isolation. Start with [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|Review a feature where every part works alone]] in [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|Cross-Disciplinary Collaboration]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Walk, Wolfgang, Daniel Görlich and Mark Barrett (2017). [*Design, Dynamics, Experience (DDE): An Advancement of the MDA Framework for Game Design*](https://link.springer.com/chapter/10.1007/978-3-319-53088-8_3). In Oliver Korn and Newton Lee (eds.), *Game Dynamics*, pp. 27-45. Springer.

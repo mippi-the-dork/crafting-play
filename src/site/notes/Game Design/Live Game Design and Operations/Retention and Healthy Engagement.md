@@ -98,6 +98,8 @@ The goal is to provide a reason to return, not to make leaving unnecessarily cos
 
 ## Choose a second measure that tests the design intent
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]]. Investigate whether an incentive supports the reasons players want to return or adds unwanted pressure. The framework is a way to frame the question, not a substitute for testing the feature.
+
 An activity designed to give players a satisfying place to stop might reduce repeated check-ins while improving satisfaction. Imagine 30 of 100 participants return the next day under each of two versions. In one version, players describe a desire to try another route. In the other, they describe fear of losing earned progress. The identical rate cannot distinguish those motivations.
 
 Ask what happened when people stopped, whether rewards are durable, and whether their next session begins with interesting choices. When surveying, record who responded. People who no longer play may be less reachable.

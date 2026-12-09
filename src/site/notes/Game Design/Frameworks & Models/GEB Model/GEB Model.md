@@ -839,6 +839,11 @@ Decide with the educator which condition matches the learning objective. A hint 
 
 Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] when comparing assistance policies. Keep the underlying capacity rules stable so you know which change you're evaluating. These tasks are Crafting Play examples, separate from the formal GEB rubric.
 
+## Apply this lens to a production problem
+
+Separate completing an activity from demonstrating the intended understanding in a new situation. Start with [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding#Exercise: Relay Workshop transfer test\|Exercise: Relay Workshop transfer test]] in [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Martinez, Kim, María Isabel Menéndez-Menéndez, and Andres Bustillo (2022). [*A New Measure for Serious Games Evaluation: Gaming Educational Balanced (GEB) Model*](https://doi.org/10.3390/app122211757). Applied Sciences, 12(22), 11757. For the formal scores, consult Table 1 and the supplementary rubric.

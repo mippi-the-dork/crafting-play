@@ -10,6 +10,8 @@ Agency is not something we can calculate by counting buttons. First determine wh
 
 ## Separate the three questions
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]]. Distinguish the availability of a meaningful choice from a player's experience of autonomy. The framework is a way to frame the question, not a substitute for testing the feature.
+
 | Question | Possible evidence |
 | --- | --- |
 | Could the player act on their intent? | They recognized an available option that served the goal they describe. |

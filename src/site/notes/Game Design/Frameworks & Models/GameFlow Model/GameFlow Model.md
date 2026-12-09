@@ -77,6 +77,11 @@ During the rescue encounter, suppose three testers stop at the bridge. Stopping 
 
 Test the changes separately. If both are introduced at once, successful navigation won't tell us which information was missing. Record whether the player hesitates, what they inspect and what they say they expect to happen. Neither a faster choice nor a shorter session is by itself evidence of greater enjoyment.
 
+## Apply this lens to a production problem
+
+Turn an enjoyment-review criterion into a question that can be investigated with a playable build. Start with [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals#Use GameFlow to choose a specific test\|Use GameFlow to choose a specific test]] in [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further reading
 
 - Sweetser, Penelope and Peta Wyeth. *GameFlow: A Model for Evaluating Player Enjoyment in Games*. ACM Computers in Entertainment, Vol. 3, No. 3, 2005, Article 3A, sections 3-5.

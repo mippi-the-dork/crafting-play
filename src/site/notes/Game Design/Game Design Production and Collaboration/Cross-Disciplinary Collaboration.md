@@ -61,6 +61,8 @@ Don't make the designer responsible for each department's implementation. Give e
 
 ## Review a feature where every part works alone
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]]. Trace a feature across disciplines, then review the experience that results rather than evaluating each deliverable in isolation. The framework is a way to frame the question, not a substitute for testing the feature.
+
 In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], imagine a first integrated build where the relay light switches green when the interaction starts. The animation ends at 1.2 seconds, the gate opens when the sound finishes, and the UI charge counter changes only after the player takes a step. All of those parts may have passed their isolated checks, but the feature tells four different stories about the same result.
 
 Before adjusting individual assets, agree on the player-facing moments:

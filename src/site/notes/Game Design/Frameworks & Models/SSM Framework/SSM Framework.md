@@ -313,6 +313,11 @@ During Floodline Rescue, a player might think that restoring the lift also power
 
 If the player's prediction contradicts the rule, test a more local power indicator without altering the resource cost. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Communicate an attempt separately from success\|feedback states]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior#Record a prediction without leading the player\|record a prediction]].
 
+## Apply this lens to a production problem
+
+Compare the actual game state, its presentation and the rule the player believes applies. Start with [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models#Teach which information is relevant before asking for a prediction\|Teach which information is relevant before asking for a prediction]] in [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models\|Player Learning and Mental Models]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.

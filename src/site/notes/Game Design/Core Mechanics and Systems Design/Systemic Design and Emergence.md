@@ -77,6 +77,8 @@ If one system recognizes a repaired pump and another recognizes an open shelter,
 
 ## Change the shared rule rather than scripting an exception
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]]. Trace a change to a rule through interacting systems and investigate the resulting behavior and experience. The framework is a way to frame the question, not a substitute for testing the feature.
+
 Use the [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models#Worked example: Relay Workshop|Relay Workshop]] capacity of four. Treat the one-unit machine as an alarm, the two-unit machine as a pump and the three-unit machine as a motor. Start with the pump active and turn on the motor.
 
 Compare two explicit allocation contracts:

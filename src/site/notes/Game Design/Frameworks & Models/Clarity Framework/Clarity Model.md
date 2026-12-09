@@ -798,6 +798,11 @@ Use a second door with the same power rule. A shared solution should make the st
 
 Success is not simply that more players open the door. Look for an accurate explanation of why it was unavailable, an appropriate attempt to restore power and recognition of the changed state afterward. If players understand the rule but cannot find the power source, investigate navigation as a separate issue.
 
+## Apply this lens to a production problem
+
+Translate a shared information contract into observable feedback and test whether its meaning transfers between features. Start with [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Show the evidence behind a rejected action\|Show the evidence behind a rejected action]] in [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further Reading
 
 - Clarity Design System team (originally VMware). [*Clarity Design System*](https://clarity.design/documentation/) documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.

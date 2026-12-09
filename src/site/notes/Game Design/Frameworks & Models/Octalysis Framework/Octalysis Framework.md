@@ -272,6 +272,11 @@ In a fictional rescue encounter, players receive a commendation for getting a su
 
 Include the behavior that would make you remove the incentive in your test plan. That gives the design team a decision rule instead of a list of desirable motivations.
 
+## Apply this lens to a production problem
+
+Investigate whether an incentive supports the reasons players want to return or adds unwanted pressure. Start with [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement#Choose a second measure that tests the design intent\|Choose a second measure that tests the design intent]] in [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+
+
 ## Further reading
 
 - Chou, Yu-kai. *Actionable Gamification: Beyond Points, Badges, and Leaderboards*. 2015.

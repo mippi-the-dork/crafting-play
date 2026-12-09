@@ -58,6 +58,8 @@ Choose a mechanic. Write one functional test, one usability question and one exp
 
 ## Use GameFlow to choose a specific test
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]]. Turn an enjoyment-review criterion into a question that can be investigated with a playable build. The framework is a way to frame the question, not a substitute for testing the feature.
+
 The [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]] includes areas that overlap with ordinary usability reviews, such as feedback and clear goals, but it also addresses challenge, skills, concentration, control, involvement and social interaction. Its original evaluation used expert reviews of two strategy games. If a reviewer flags a problem, use that finding to choose a test rather than recording the review as a player enjoyment result.
 
 For example, a reviewer might say the first encounter is too easy. Test whether new players can explain their choices, whether experienced players have a reason to change strategy and whether either group wants another encounter. Those are separate observations. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] for making the test specific.

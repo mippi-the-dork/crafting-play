@@ -119,6 +119,8 @@ If a tester interprets the cue incorrectly, ask what they thought happened befor
 
 ## Show the evidence behind a rejected action
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]]. Translate a shared information contract into observable feedback and test whether its meaning transfers between features. The framework is a way to frame the question, not a substitute for testing the feature.
+
 For a shared-load generator, distinguish which machine is currently active, how much capacity remains and how much the attempted machine requires. A generic rejection means the action didn't happen. It doesn't help the player distinguish an overloaded generator from a broken switch.
 
 If the design depends on discovering the exact reason, preserve the evidence through the attempt, and provide a safe way to repeat it. The [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|rejection feedback comparison]] separates whether useful information is available from the cost of trying again.

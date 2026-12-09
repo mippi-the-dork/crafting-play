@@ -64,6 +64,8 @@ Write the unanswered questions and decide which must be resolved before expandin
 
 ## Choose the readiness question before adding polish
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]]. Use a representative playable slice to inspect whether mechanics, story, aesthetics and technology support each other. The framework is a way to frame the question, not a substitute for testing the feature.
+
 The relay paper model proves route availability under its declared rules. It cannot establish whether a player recognizes the Workshop in a real space, or whether an interaction feels responsive. In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Production variant: take Signal Crossing into a playable build\|the Signal Crossing production variant]], a playable rule fixture can answer some of those questions before the team makes final assets.
 
 | Question | Useful evidence |

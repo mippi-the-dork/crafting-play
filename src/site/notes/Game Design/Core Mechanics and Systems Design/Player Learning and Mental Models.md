@@ -81,6 +81,8 @@ Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 
 ## Teach which information is relevant before asking for a prediction
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]]. Compare the actual game state, its presentation and the rule the player believes applies. The framework is a way to frame the question, not a substitute for testing the feature.
+
 A game introduces three types of switches. Their shape indicates which circuit they control, while their color indicates whether power is currently available. A player may initially assume that matching colors identify connected objects.
 
 The problem is not simply a lack of information. The player has constructed a plausible rule from the available presentation.

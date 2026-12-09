@@ -119,6 +119,8 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Use a loop trace to find where the activity breaks down
 
+For a related analytical lens, see [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]]. Trace a player action into a repeated activity before evaluating the experience it produces. The framework is a way to frame the question, not a substitute for testing the feature.
+
 Suppose two fictional repair sessions each last ten minutes. In both, the player has two minutes of field activity. The remaining time is distributed differently.
 
 | Activity | Trace A | Trace B |
