@@ -72,3 +72,31 @@ For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Desi
 
 Runtime data changes need release controls and compatibility checks. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility\|Feature Rollouts and Compatibility]].
 
+## Distinguish an omitted override from an explicit zero
+
+An attack definition has a default stamina cost of 12. A child definition can inherit that cost or override it. A designer creating a free training attack explicitly enters zero.
+
+| Base cost | Child override | Resolved cost |
+|---:|---|---:|
+| 12 | Not specified | 12 |
+| 12 | 0 | 0 |
+| 12 | 5 | 5 |
+| 15 | Not specified | 15 |
+| 15 | 0 | 0 |
+
+An importer that treats zero as missing would turn the free training attack into a paid action. An editor that writes inherited values as explicit overrides may prevent future changes to the base from reaching the child. Both can produce valid numbers while violating the authoring contract.
+
+Define the meaning of absence separately from the domain of valid values. If an empty cell means inherit in the spreadsheet, the import format needs to retain that distinction. The editor should offer an explicit reset-to-inherited operation rather than relying on a magic number.
+
+```mermaid
+flowchart TD
+    A["Resolve child field"] --> B{"Override present?"}
+    B -->|Yes| C["Validate authored value"]
+    B -->|No| D["Resolve base value"]
+    C --> E["Use resolved value"]
+    D --> E
+```
+
+Test the two child definitions before and after changing the base. Save, export and reimport them. Check both the resolved value and whether the override exists. A test that compares only the resolved cost at one moment cannot distinguish a copied value from a live inheritance relationship.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|designer-facing editing]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

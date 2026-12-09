@@ -74,3 +74,24 @@ Unreal Engine's *Using the Gameplay Debugger* documentation shows how teams can 
 See [[Game Design/Technical Game Design/Debugging Gameplay Behavior\|first divergence]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|simulation timing]] to establish which state to capture.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Display why a value was resolved, not just its final number
+
+A designer expects an enemy to move at 6 meters per second, but the runtime inspector reports 3.6. The character could be using a different definition, a local override or an active status effect. A final number alone doesn't distinguish those possibilities.
+
+For this fictional movement model, the base speed is 6 m/s, a placed encounter override sets it to 5 m/s, a slow multiplies it by 0.8 and a terrain effect multiplies it by 0.9.
+
+| Resolution step | Value |
+|---|---:|
+| Definition | 6 m/s |
+| Encounter override | 5 m/s |
+| Slow | 4 m/s |
+| Terrain | 3.6 m/s |
+
+The inspector should show the source and ordering of the applied values, including their active lifetime where relevant. If a modifier is rejected or inactive, distinguish that from a modifier whose numerical contribution happens to be zero.
+
+Select the actual runtime instance, not merely the asset in the content browser. Show its definition identity and relevant data revision so two otherwise identical actors can be compared. If the tool reconstructs the calculation from current inputs instead of recording the original resolution, label it as a reconstruction.
+
+A captured result from before a status expired may legitimately differ from a current calculation. Display the simulation tick or another relevant ordering marker to keep comparisons meaningful.
+
+Test removal of each modifier independently and compare the displayed chain with the authoritative gameplay result. A debug view must not apply the modifiers again just to display them. See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging gameplay behavior]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|definition resolution]].

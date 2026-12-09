@@ -57,3 +57,24 @@ Before requesting development, make a small example using current tools. Show th
 See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|feature scoping]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|debug visualization]] for two different ways to make that request concrete.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Estimate how much variation actually needs authoring
+
+A team plans twelve enemy variants across four encounter types. Someone requests a generator that creates all 48 combinations. Before agreeing, determine whether the combinations have meaningful differences and whether all of them belong in the game.
+
+Suppose each valid variant takes eight minutes to author and three minutes to verify manually. The proposed generator takes four hours to build and support for the initial batch. Generated variants still take three minutes each to verify.
+
+| Valid variants needed | Manual authoring and checks | Generator plus checks |
+|---:|---:|---:|
+| 12 | 132 min | 276 min |
+| 30 | 330 min | 330 min |
+| 48 | 528 min | 384 min |
+
+Under these assumptions the initial investment breaks even at 30 variants. The generator saves eight minutes per valid variant but doesn't remove verification. This estimate excludes ongoing maintenance, author training and the cost of correcting generated mistakes.
+
+If only twelve variants are useful, generating 48 creates work rather than saving it. On the other hand, a validator that detects a serious authoring mistake may be worth building even if it saves little time.
+
+> [!TIP] Count useful content, not output volume
+> A tool should make it easier to create the content the game needs. Generating more content is not automatically a production improvement.
+
+Agree on the intended authoring frequency, the range of valid variation and who owns the tool after its first release. See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow testing]] to measure whether those estimates hold during actual work.

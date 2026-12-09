@@ -110,3 +110,40 @@ Define two actions: Preview and Apply. Preview produces the complete candidate, 
 Use [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows\|versioned imports]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|preview and recovery]].
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Variant: apply an explicit patch to Workshop Ledger
+
+Start a new run with the original table at revision 1 and schema 1. Retain the original validation rules and revision check. This variant adds a patch mode alongside the original full replacement mode.
+
+A patch contains a set of operations with distinct target IDs. Upsert provides a complete row and either adds or replaces that row. Delete provides an existing ID and removes it. Unknown deletes and repeated operation IDs are rejected. An empty patch is valid and, for this exercise, increments the revision when committed just like an accepted replacement.
+
+Build the complete proposed table from a copy of accepted data. Apply all distinct operations to that copy, then validate the entire candidate, including unchanged records. Reject the whole patch on any error or stale revision. Operation order does not affect the candidate because targets are distinct.
+
+Each case below starts from the original revision 1.
+
+| Patch | Expected result |
+|---|---|
+| Upsert coil, 30, lamp | Accept |
+| Delete lamp | Reject: coil references lamp |
+| Delete beacon | Accept |
+| Delete coil and beacon | Accept |
+| Delete lamp; upsert coil, 25, empty prerequisite | Accept |
+| Upsert lamp, 10, beacon | Reject: cycle |
+| Upsert new, 0, lamp | Accept |
+| Delete missing | Reject |
+| Delete coil and upsert coil, 30, lamp | Reject: duplicate target |
+| Empty patch | Accept |
+
+### Verify the authoring contract
+
+- [ ] Accepted patches advance the revision exactly once.
+- [ ] Rejected patches preserve every row and the revision.
+- [ ] Unmentioned rows remain unchanged on success.
+- [ ] Reference validation includes rows that weren't edited.
+- [ ] Reordering distinct operations doesn't change the result.
+- [ ] A stale patch cannot overwrite newer work.
+
+> [!EXAMPLE]- Challenge: deletion and repair in one batch
+> Delete lamp while replacing coil's prerequisite with an empty value. The final table is valid even though deleting lamp on its own would be rejected. Both operations must be committed together.
+
+This extension deliberately validates the final candidate instead of requiring every intermediate operation to produce a valid table. A real importer needs additional rules for permissions, storage and external references. See [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|import contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].

@@ -95,3 +95,26 @@ Integration coverage still needed:
 
 > [!NOTE] A fixture is not the whole game
 > A room that proves a relay's spending rule does not prove that players can find the relay in the finished level. Keep the rule test and a representative route test.
+
+## Test independent invariants as well as expected examples
+
+A resource transfer moves units from a source inventory into a destination with limited capacity. The design allows partial acceptance. Example tests with known answers are useful, but several different starting conditions should also obey the same general rules.
+
+For a valid request of q units, source quantity s and destination free capacity f, the accepted quantity is the minimum of q, s and f. All three are nonnegative integers in this model. The source loses exactly the accepted quantity, and the destination gains it.
+
+| Source | Free capacity | Requested | Accepted |
+|---:|---:|---:|---:|
+| 8 | 3 | 5 | 3 |
+| 2 | 9 | 5 | 2 |
+| 8 | 9 | 5 | 5 |
+| 8 | 0 | 5 | 0 |
+| 0 | 9 | 5 | 0 |
+
+Enumerate values from zero through five for each input. This produces 216 combinations. For each, verify that acceptance is bounded by the request, source and free capacity; neither inventory violates its limits; and total quantity is conserved. Use the explicit examples to anchor the intended behavior rather than relying on conservation alone. A system that always moves zero would conserve quantity but still be incorrect.
+
+A fixture can check a relationship across many cases without requiring the designer to manually write each expected state. It remains a model of a particular contract, not proof of runtime behavior.
+
+> [!TIP] Keep a failing input
+> If a generated case exposes a bug, record the exact input and starting state. Add it to the permanent regression suite so future changes don't depend on rediscovering it.
+
+See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] for the distinction between all-or-nothing and partial transfers.

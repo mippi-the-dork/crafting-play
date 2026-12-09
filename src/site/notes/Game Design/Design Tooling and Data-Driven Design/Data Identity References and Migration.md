@@ -76,3 +76,23 @@ A migration from schema 2 to schema 3 should handle an older record once. If the
 Create fixtures with zero and several medkits, a quest that requests the old item and a save that already uses the new IDs. Check the output and reload it. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save migration]] and [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks\|resource sources and sinks]] for economic consequences.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Preserve identity when content is duplicated or forked
+
+A designer duplicates a reward definition to create a harder encounter's reward. The original has an identifier that is referenced by a quest and a persistent claim record. A duplicate initially contains the same presentation and reward values, but it represents a separate entitlement.
+
+| Operation | Identity behavior in this example |
+|---|---|
+| Rename original reward | Retain original ID |
+| Move it to another folder | Retain original ID |
+| Duplicate for a new entitlement | Allocate a new ID |
+| Replace with equivalent content | Preserve or explicitly redirect identity |
+| Retire the entitlement | Apply the documented retirement policy |
+
+Copying a display name is harmless if names aren't used as identity. Copying the stable ID into two authoritative definitions makes it ambiguous which reward a saved claim represents. Conversely, generating a new ID every time an asset is renamed can make a legitimate claim appear unclaimed.
+
+Define what the duplicate operation does to outgoing references. A copied reward may deliberately share its currency definition, but a copied quest chain may need internal references remapped to newly allocated quest IDs. A blanket rule that replaces every reference can be just as destructive as retaining them all.
+
+Test duplication of a single record and a connected group. Compare the new IDs, internal references, external references and the original records. Reopen a saved claim associated with the original reward and verify that it still resolves there. The correct behavior depends on whether the new content represents a new entitlement.
+
+See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent gameplay state]] and [[Game Design/Design Tooling and Data-Driven Design/Versioned Data and Import Workflows|versioned imports]].

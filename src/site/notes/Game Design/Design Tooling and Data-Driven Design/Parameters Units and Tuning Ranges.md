@@ -135,3 +135,36 @@ Zero cooldown passes the numeric constraint, but the action still needs a define
 > Remove the cooldown from the first row. The result should change to Check. Enter zero instead and it should change to Pass. A missing value and an explicitly authored zero are different data states.
 
 If your project needs stricter constraints, write them next to the parameter definition before changing the formula. For example, if a particular action must have a strictly positive cooldown, replace `C2>=0` with `C2>0` for that action's validation rule.
+
+## Offer controls that match the useful scale of a parameter
+
+A designer tunes the lifetime of short-lived effects from 0.1 seconds through 10 seconds. Equal steps on a linear slider devote most of its travel to the longer durations. The difference between 0.1 and 0.2 seconds may matter considerably more than the difference between 9.1 and 9.2 seconds.
+
+A logarithmic mapping is one possible control for strictly positive values. If normalized slider position is x between zero and one, the mapped duration is:
+
+$$
+t = t_{min}(t_{max}/t_{min})^x
+$$
+
+For the range above:
+
+| Slider position | Linear duration | Logarithmic duration |
+|---:|---:|---:|
+| 0% | 0.10 s | 0.10 s |
+| 25% | 2.575 s | 0.316 s |
+| 50% | 5.05 s | 1.00 s |
+| 75% | 7.525 s | 3.162 s |
+| 100% | 10.00 s | 10.00 s |
+
+```mermaid
+xychart-beta
+    title "Duration control mapping"
+    x-axis ["0%","25%","50%","75%","100%"]
+    y-axis "Seconds" 0 --> 10
+    line [0.1,2.575,5.05,7.525,10]
+    line [0.1,0.316,1,3.162,10]
+```
+
+The first line is linear and the second is logarithmic. The underlying authored value is still a duration in seconds. Give the designer a numeric field for precise entry. If zero has a special meaning such as disabling an effect, provide a separate explicit choice; a logarithmic mapping cannot include zero.
+
+Choose the mapping based on actual tuning tasks. A narrow interval with meaningful equal increments may work better with a linear control. Test the control with the people who tune the feature. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|editor UX]].

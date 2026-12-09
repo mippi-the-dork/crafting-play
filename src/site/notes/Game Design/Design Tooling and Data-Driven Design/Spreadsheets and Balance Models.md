@@ -73,3 +73,27 @@ Bars are A and the line is B. The health values are discrete test cases, not eve
 Create a health column and calculate hits using a ceiling function supported by your spreadsheet, then multiply by interval. Test health at and immediately above each damage multiple. See [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|piecewise rules]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|combat tuning]].
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Keep intermediate rounding visible in a progression model
+
+A designer models an upgrade price that grows by 15 percent at each level. The game uses integer currency, so rounding needs an explicit contract. Rounding each previous price before calculating the next can produce a different progression from calculating directly from the original unrounded base.
+
+Use a base price of 10 and round positive values to the nearest integer, with halves rounded up.
+
+| Upgrade index | Round each step | Round from base |
+|---:|---:|---:|
+| 0 | 10 | 10 |
+| 1 | 12 | 12 |
+| 2 | 14 | 13 |
+| 3 | 16 | 15 |
+| 4 | 18 | 17 |
+| 5 | 21 | 20 |
+| Total | 91 | 87 |
+
+In a spreadsheet, put indices zero through five in A2:A7. Set B2 to 10 and use `=ROUND(B2*1.15,0)` in B3, filling downward. In C2 use `=ROUND(10*1.15^A2,0)` and fill downward. Sum the two columns independently. When implementing the game, verify its rounding convention and numeric representation at exact half values rather than assuming the spreadsheet behaves identically.
+
+The four-unit difference is small in this example, but it changes the cumulative currency required for the full sequence. The important question is which progression the design intends and whether every authoring and runtime path agrees.
+
+Keep raw calculations visible in a supporting column if the displayed sheet rounds numbers for readability. Display formatting doesn't necessarily change the underlying value used by another formula.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource sinks]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]].

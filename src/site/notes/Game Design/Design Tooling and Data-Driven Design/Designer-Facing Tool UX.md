@@ -75,3 +75,21 @@ Test a canceled drag, an invalid typed value, a multi-selection with different o
 See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization\|preview accuracy]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|tuning controls]].
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Make bulk editing operations explicit
+
+Three selected enemies have different movement speeds. A designer wants to make the entire group ten percent faster without eliminating their differences. An editor that shows a mixed value and accepts only an absolute replacement cannot express that intent in one operation.
+
+| Original speed | Set to 6 m/s | Add 1 m/s | Multiply by 1.1 |
+|---:|---:|---:|---:|
+| 3 | 6 | 4 | 3.3 |
+| 5 | 6 | 6 | 5.5 |
+| 8 | 6 | 9 | 8.8 |
+
+Each operation has a useful purpose. Absolute replacement makes the group uniform. Addition preserves absolute differences. Multiplication preserves ratios for positive values. The tool should communicate which operation is being performed before committing it.
+
+Suppose the supported maximum is 8.5 m/s. Multiplying the third speed by 1.1 exceeds that limit. Decide whether the whole edit is rejected, the affected item is excluded or the value is clamped under an explicit policy. Silent clamping makes the authored ratio different from what the designer requested.
+
+Show the selected count, proposed changes and any failures. Keep the original values available for undo. If the selection includes inherited values, clarify whether the operation changes their base or creates local overrides.
+
+Test mixed selection, a single item, an invalid result and an undo that restores both the numbers and their inheritance state. Keyboard and mouse workflows should produce the same committed operation. See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|tuning ranges]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|validation rules]].

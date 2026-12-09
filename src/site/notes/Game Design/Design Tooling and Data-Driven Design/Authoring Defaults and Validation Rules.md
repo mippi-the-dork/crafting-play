@@ -67,3 +67,25 @@ Track acknowledged warnings against the rule and relevant data revision if your 
 Use [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|measured runtime limits]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition\|encounter design]] to decide which rules belong in a validator and which need review.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Validate the dependencies affected by a change
+
+A designer edits a weapon definition from a range of 20 meters to 12 meters. The new value is inside the allowed tuning range. Several enemies use that weapon, however, and one encounter expects the enemy to threaten a platform 16 meters away.
+
+The definition passes its local numeric rule but may no longer satisfy a dependent encounter contract. That doesn't make the new weapon range inherently invalid.
+
+| Validation scope | Example check |
+|---|---|
+| Field | Range is a finite positive number |
+| Record | Preferred distance does not exceed usable range |
+| Reference | Enemy refers to an existing weapon |
+| Dependent content | Required encounter target is within the authored threat range |
+
+A tool can evaluate affected dependents using a reference graph. If the graph contains a weapon, three enemies that use it and five encounters that place those enemies, inspect the reachable dependents instead of checking only the changed weapon. Deduplicate encounters reached through several enemies.
+
+> [!WARNING] A warning is not proof of a broken encounter
+> Actual reachability may depend on movement, collision and AI behavior. A static check can identify a suspicious relationship without establishing how the finished encounter plays.
+
+Test a change to an unrelated weapon as a negative case. Its edit shouldn't create warnings for encounters that don't reference it. Test a shared dependency used in more than one place and ensure the report identifies each affected encounter once. If reference indexing is incomplete, report that limitation rather than claiming a clean result.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration|stable references]] to maintain the dependency information and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] to cover the supported checks.

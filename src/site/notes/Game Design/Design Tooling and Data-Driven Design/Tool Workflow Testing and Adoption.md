@@ -55,3 +55,24 @@ Keep the team involved in adoption. A small pilot group can report problems befo
 Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|observational research]] and [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|editor UX]] for designing the pilot.
 
 For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]].
+
+## Measure whether the tool transfers work to someone else
+
+A level designer uses a new encounter authoring tool. The setup becomes faster, but an engineer now needs to repair generated references and a QA tester needs to identify which generated variants are actually valid. Measuring only designer time hides those costs.
+
+Consider a fictional batch of ten comparable encounters.
+
+| Work | Previous workflow | New workflow |
+|---|---:|---:|
+| Designer authoring | 180 min | 90 min |
+| Engineering support | 10 min | 60 min |
+| QA verification and repair retests | 50 min | 100 min |
+| Total | 240 min | 250 min |
+
+Designer time fell by 90 minutes, but total work increased by ten minutes. This does not automatically mean the tool should be discarded. Designer availability may be the binding constraint, and early support costs may decline after onboarding. The team needs to distinguish those possibilities instead of presenting a single time saving as the complete result.
+
+Measure comparable output quality and record which work is recurring versus a one-time introduction cost. If engineering support is required for every batch, treat that as part of the workflow. If it is a fix to an importer that will benefit later batches, measure again after the fix.
+
+Track blocked tasks as well as completed tasks. A tool that is fast on supported content but cannot handle a necessary encounter may force the team to maintain two workflows indefinitely.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tool investment estimates]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|production scoping]] when deciding whether to extend, simplify or retire the tool.

@@ -67,3 +67,24 @@ flowchart TD
 Try this with a feature in your own prototype. Record the time it takes to place and tune one encounter, including the test and any repairs. Change the workflow, then repeat with comparable content.
 
 Work from [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals\|tooling fundamentals]] to [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]]. The aim is to preserve the designer's ability to experiment while reducing avoidable maintenance.
+
+## Follow a balance change from the sheet to the playable game
+
+A designer changes the cooldown of an enemy attack. The spreadsheet shows the desired result, the importer accepts the row and the editor displays the new value. Yet the enemy in the encounter still uses the old cooldown. Each step can appear successful without the full workflow producing the intended behavior.
+
+```mermaid
+flowchart TD
+    A["Design target and model"] --> B["Authored definition"]
+    B --> C["Validated import"]
+    C --> D["Resolved runtime data"]
+    D --> E["Representative playtest"]
+    E --> F["Revise target or workflow"]
+```
+
+Establish what each step proves. A spreadsheet checks the mathematical model. A validator checks whether data follows the supported contract. A runtime inspector shows what the particular enemy actually received. A playtest determines whether that behavior creates the intended experience. None replaces the others.
+
+For example, a placed enemy might have an override that survives changes to its base definition. The import isn't necessarily broken. The tool needs to communicate that override and let the designer decide whether to retain it.
+
+Work through [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models|the balance model]], [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|the definition contract]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|runtime inspection]] as one workflow. Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|Workshop Ledger]] to test the authoring side before connecting a more complicated feature.
+
+A good tooling investment shortens this complete loop, not just the time needed to type a value. If a faster importer makes it harder to identify the value actually used by a character, the designer may spend more time testing and repairing content than before.

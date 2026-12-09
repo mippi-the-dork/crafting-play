@@ -70,3 +70,29 @@ For the study path, see [[Game Design/Design Tooling and Data-Driven Design/Desi
 
 A published data revision can affect persistent player state. See [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]].
 
+## Distinguish a full replacement from a patch before applying a change
+
+A designer exports a table of items, filters it to the two items they want to rebalance and saves the result. If the importer assumes that the file is a complete authoritative table, every omitted item may be interpreted as deleted.
+
+Suppose accepted data contains lamp at 10, coil at 25 and beacon at 50. The candidate contains only coil at 30.
+
+| Import contract | Result if other constraints allow it |
+|---|---|
+| Full replacement | Only coil at 30 remains |
+| Upsert patch | Lamp 10, coil 30, beacon 50 |
+| Update-only patch | Same result here; unknown IDs would be rejected |
+
+For the Workshop Ledger prerequisite chain, the full replacement would actually fail because coil still references lamp. That is a useful additional protection, but a table with no such dependency could lose its omitted records under the replacement contract.
+
+A patch needs an explicit deletion operation if it supports deletion. An absent record cannot simultaneously mean leave unchanged and remove. The file format or import workflow should identify the mode clearly, and the preview should display added, changed and removed IDs before the designer confirms it.
+
+```mermaid
+flowchart TD
+    A["Candidate and import mode"] --> B["Construct complete proposed state"]
+    B --> C["Validate proposed state"]
+    C --> D{"Valid and current?"}
+    D -->|Yes| E["Commit accepted state"]
+    D -->|No| F["Preserve prior state"]
+```
+
+Validate the final combined table, not just the changed rows. A patch that deletes lamp can invalidate an unchanged coil. Test unknown IDs, explicit deletion, an empty patch and an empty replacement separately. See [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Practice Exercise|the Workshop Ledger exercise]] for a controlled extension.
