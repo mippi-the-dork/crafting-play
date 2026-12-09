@@ -99,11 +99,11 @@ Suppose players repeatedly miss a turn toward a ledge. Before making the charact
 
 | Observation | Start investigating |
 |---|---|
-| Player didn't see the turn in time | [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|Camera framing]] |
-| Player steered correctly but the body overshot | [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|Braking and momentum]] |
-| Held input changed direction after a camera cut | [[Game Design/Camera Movement and Traversal Design/Control Design for Play|Control reference frames]] |
-| Body stopped but the pose implied continued motion | [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration|Animation integration]] |
-| Player correctly predicted the action but the surface rejected it | [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication|Traversal affordances]] |
+| Player didn't see the turn in time | [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] |
+| Player steered correctly but the body overshot | [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Braking and momentum]] |
+| Held input changed direction after a camera cut | [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control reference frames]] |
+| Body stopped but the pose implied continued motion | [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation integration]] |
+| Player correctly predicted the action but the surface rejected it | [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|Traversal affordances]] |
 
 These are starting points, not diagnoses. Capture the visible cue, input request, actual movement and resolved action together. Change one part of the contract at a time when possible. If a camera change solves the problem without affecting movement, don't retune acceleration just because the symptom was a missed jump.
 
