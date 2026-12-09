@@ -60,6 +60,30 @@ Passing these questions reduces risk. It doesn't mean the art pass can't change 
 
 In the [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|Relay Annex exercise]], try the direct route through the yard and the covered path around it. Make a rough layout of both, then build two versions of the yard with different approach positions. Keep travel costs and objective rules unchanged. Record why the player chooses one route over another. Don't polish either version until you have an answer worth keeping.
 
+
+## Preserve the variables that make a spatial comparison useful
+
+A designer wants to know whether increasing the width of a combat room helps players move around a slow enemy. The first candidate widens the room, relocates its entrance, removes two pillars and changes the enemy's starting position. Players survive more frequently, but the result is difficult to interpret.
+
+Establish a baseline and separate the candidate changes.
+
+| Candidate | Geometry change | Primary question |
+|---|---|---|
+| A | Original room | What limits movement now? |
+| B | Wider room, same pillars and enemy start | Does extra lateral space help? |
+| C | Original width, different pillar positions | Do the obstacles restrict useful routes? |
+| D | Combined changes | Does the proposed final arrangement work? |
+
+Keep the controller, enemy behavior, starting resources and test objective consistent where practical. Widening a room can still alter distances to walls and the time needed to reach cover. Record those consequences rather than claiming width is the only experiential difference.
+
+Use temporary collision that represents the intended clearances. A pillar that looks solid but lacks collision can produce movement observations that will not survive production. Conversely, a temporary collision volume larger than the intended object can make an otherwise useful route appear impractical.
+
+Save each playable candidate separately or maintain a reliable way to restore its geometry. Label recordings with the candidate and tuning configuration.
+
+A controlled comparison is not a requirement for every blockout change. Sometimes the fastest useful approach is to test a coherent redesign. Just distinguish that evaluation from a test that isolates a particular cause.
+
+See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]].
+
 ## Further reading
 
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [layout](https://book.leveldesignbook.com/process/layout) and [blockout](https://book.leveldesignbook.com/process/blockout) chapters.

@@ -85,6 +85,29 @@ Use [[Game Design/Game Design Production and Collaboration/Managing Design Chang
 
 Write a one-page brief and draw the layout of one room. Include three functional requirements and five acceptance tests. Give it to someone else to build a blockout. Where their version differs from yours, determine whether it breaks the intended behavior or simply represents a valid alternative.
 
+
+## Document the spatial contract without freezing the blockout
+
+A level designer needs a room where players can observe a hazard, choose one of two approaches and reach a required interaction. The exact wall positions are still being explored. A specification that mandates every dimension too early can make ordinary iteration unnecessarily expensive.
+
+Record the requirements that other disciplines and dependent content need to rely on, and distinguish them from current implementation choices.
+
+| Category | Example |
+|---|---|
+| Player-facing requirement | Both routes can be discovered before committing |
+| Shared metric | The approved controller can pass through required openings |
+| Current blockout choice | Observation balcony is on the north side |
+| Open question | Whether the balcony provides adequate camera framing |
+| Acceptance fixture | Approach the junction using each supported entrance |
+
+When the balcony moves, the designer may not need approval for a new creative direction. But if the move removes the observation opportunity or changes a required route, the affected contract needs review.
+
+Include an annotated overhead layout for connections and an approach view for visibility. Neither needs final art. Attach the relevant movement configuration or link to its maintained specification rather than duplicating every controller value.
+
+Record the limits of the evidence. A successful navigation test does not establish that AI, animation, collision and accessibility all work in the space.
+
+Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation|documentation]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|feature handoff]] to establish which decisions need to remain stable for other authors.
+
 ## Further reading
 
 - Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).

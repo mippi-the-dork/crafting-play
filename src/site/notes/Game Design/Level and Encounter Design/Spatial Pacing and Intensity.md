@@ -73,6 +73,28 @@ These numbers describe an authored schedule with fixed durations, not measured p
 
 Record a playthrough of a small level. Mark activity changes, pauses, damage, retries and navigation errors against time. Compare those events with the planned beat table. Where did the player spend longer than expected? Was that time spent making interesting decisions or recovering from a problem? Choose one change that affects the transition between two beats.
 
+
+## Account for overlapping demands at an encounter transition
+
+A player completes a combat room and enters a traversal section. The combat encounter stops spawning enemies, but an existing enemy continues pursuing the player into the next area. The pacing plan describes the traversal section as a recovery beat. The actual player may experience both demands simultaneously.
+
+Record the active requirements rather than assigning one intensity value to each room.
+
+| Interval | Combat demand | Navigation demand | Recovery opportunity |
+|---|---|---|---|
+| Final combat exchange | High | Low | Limited |
+| Exit while pursued | Active | Increasing | Limited |
+| Safe traversal section | None | Moderate | Depends on traversal |
+| Sheltered landing | None | Low | Available |
+
+The table represents a proposed encounter sequence, not measured player emotion. The important question is whether the second activity begins before the previous demand ends.
+
+If the intended experience is a clean transition, consider a pursuit boundary, an encounter resolution condition or a safe place where the player can choose to stop. If overlapping pressure is intentional, ensure the player has already learned the traversal mechanic under less demanding conditions.
+
+Inspect the fastest and slowest legitimate exits from the combat room. A player who leaves early may carry more threats into the next section than one who clears every enemy. Check checkpoint recovery as well, because restarting mid-transition might produce a different set of active demands.
+
+Use [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|world pacing]] to evaluate transitions at the appropriate scale.
+
 ## Further reading
 
 - Michael Booth, [*The AI Systems of Left 4 Dead*](https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (AIIDE 2009).

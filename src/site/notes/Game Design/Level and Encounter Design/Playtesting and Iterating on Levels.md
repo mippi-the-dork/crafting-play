@@ -73,6 +73,29 @@ Test the [[Game Design/Level and Encounter Design/Level Design Practice Exercise
 
 Use the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check]] to record the decision and [[Game Design/Workbooks & Tools/Post-Mortem/Design Autopsy Workbook\|Design Autopsy]] to capture what the team learned.
 
+
+## Record where a route choice becomes a route error
+
+A designer observes that players frequently enter an optional storage room instead of approaching the objective. The route trace shows a detour, but the designer does not yet know whether the player intended to explore or believed the storage room was required.
+
+Separate the observed route from the intended destination and the information available at the junction.
+
+| Record | Example |
+|---|---|
+| Starting context | First approach to the junction |
+| Observed path | Entered storage room |
+| Player account | Expected to find the required relay |
+| Information noticed | Saw the storage icon, missed the relay sign |
+| Outcome | Returned after finding optional salvage |
+
+The same movement sequence could be desirable exploration if the player knowingly chose to collect salvage. A heatmap or route count alone does not distinguish these cases.
+
+Choose a follow-up that investigates the missing information. Move the relay cue into the playable camera's approach, or clarify the distinction between required and optional destinations while leaving the reward and geometry unchanged. Observe unfamiliar players to avoid confusing learned navigation with improved communication.
+
+For return trips, record whether players recognize a destination from the opposite direction. A landmark that works from the entrance may be hidden behind a wall when the player returns.
+
+Do not optimize every path toward the shortest completion time. Exploration and hesitation can be desirable when they reflect meaningful choices. See [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|diagnosis]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).

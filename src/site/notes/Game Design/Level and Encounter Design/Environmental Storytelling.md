@@ -65,6 +65,30 @@ See [[Game Design/Narrative and Quest Design/Consequences Without Branching|Cons
 
 Build a simple room and communicate one event through the arrangement of objects rather than a note or dialogue. Ask someone what they think happened, and which pieces of evidence led them there. Now change the room's layout or state to communicate a different event with the same objects. If their interpretation stays the same, determine which relationship between objects needs to change.
 
+
+## Separate evidence of a past event from evidence of current danger
+
+A workshop contains damaged equipment, overturned furniture and a broken security door. The designer wants players to infer that a creature escaped earlier. The same arrangement might also suggest that the creature is still nearby.
+
+Decide whether that uncertainty is part of the intended experience. If the room is meant to be a safe recovery space, cues that imply an immediate attack may cause players to move cautiously even when no threat exists.
+
+| Environmental element | Possible interpretation |
+|---|---|
+| Old damage and settled debris | Evidence of an earlier event |
+| Fresh movement or changing shadows | Something may be present now |
+| Active warning system | Current danger or an unresolved alarm |
+| Clear view into an empty enclosure | The creature is no longer inside |
+
+No object has a universal interpretation. The surrounding context, established visual language and previous encounters shape what players infer.
+
+Build two versions of the same room. Keep the evidence of the escape consistent, but change the evidence of ongoing activity. Ask players what they think happened, what they expect to happen next and which details influenced those expectations.
+
+If the narrative requires ambiguity, avoid explaining every detail. If an inference is necessary for a gameplay decision, verify that players have sufficient information before acting on it.
+
+Coordinate persistent environmental changes with the world-state owners. A warning that remains active after the hazard is removed might be deliberate if the system is damaged, but it should not silently contradict a required gameplay cue.
+
+See [[Game Design/Narrative and Quest Design/Narrative and Quest Design|narrative design]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental persistence]].
+
 ## Further reading
 
 - Henry Jenkins, [*Game Design as Narrative Architecture*](https://web.mit.edu/~21fms/People/henry3/games%26narrative.html) (2004), in *First Person: New Media as Story, Performance, and Game*.

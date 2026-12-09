@@ -135,3 +135,42 @@ The route table is a rule model, not a mandate that every route have the same le
 | Exit blocked | No false completion or invisible passage |
 
 Compare the measured travel time to the paper cost table. If they disagree, decide whether the paper model or the physical space needs revision. Do not quietly change a movement metric just to make one room fit. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]].
+
+## Variant: shorten the time budget without changing the routes
+
+Return to the original Relay Annex graph, costs and objective rules. Change only starting time from ten to eight units. Energy remains five. Salvage remains optional and the exit still requires an active relay.
+
+Before enumerating the routes, predict which of the original direct approaches remain viable and whether collecting salvage is still possible.
+
+> [!EXAMPLE]- Reveal the direct route comparison
+>
+> | Route | Time spent | Energy spent | Result with eight time |
+> |---|---:|---:|---|
+> | E, J, Y, R, Activate, X | 6 | 4 | Win, two time left |
+> | E, J, H, R, Activate, X | 7 | 2 | Win, one time left |
+> | E, J, H, S, Collect, H, R, Activate, X | 10 | 2 | Cannot win with salvage |
+>
+> Both direct approaches remain available. The cheapest winning route that collects salvage requires ten time, so the optional achievement is now impossible, not merely more demanding.
+
+### Compare several budgets
+
+Enumerate legal successful action sequences, including travel in either direction where permitted. Stop each sequence at the exit. Do not count rejected requests, voluntary stops or repeat activation and collection as additional paths. Every accepted action spends positive time, so this enumeration is finite.
+
+| Starting time | Ordered winning sequences | Winning sequences with salvage |
+|---:|---:|---:|
+| 5 | 0 | 0 |
+| 6 | 1 | 0 |
+| 7 | 2 | 0 |
+| 8 | 4 | 0 |
+| 9 | 7 | 0 |
+| 10 | 13 | 1 |
+
+The counts include backtracking that remains affordable. They are counts of ordered action sequences, not distinct visual routes or probabilities of player behavior.
+
+### Evaluate the design consequence
+
+If the intended experience includes choosing whether to pursue the optional achievement, the eight-time variant removes that choice from every winning playthrough. Making the store more visible cannot restore feasibility. The designer needs to revisit the budget, the detour cost or the topology if that choice is important.
+
+Test the original and revised budget separately. Verify that exact-cost exits remain legal and that an inactive relay cannot permit exit. In a playable version, investigate whether players can recognize the reduced margin before committing to the detour.
+
+See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|optional exploration]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-based reachability]].

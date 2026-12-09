@@ -80,6 +80,28 @@ If players act on information in the first layout but rush in the second, that m
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|environmental communication]]. Use [[Game Design/Level and Encounter Design/Level Design Practice Exercise\|the level design practice exercise]] to test changes in geometry without changing the underlying rules.
 
+
+## Distinguish a place to make a decision from a place to execute it
+
+A player approaches a courtyard with two exits. The left exit is guarded, while the right exit requires a longer climb. The designer intends the player to compare these options before choosing an approach.
+
+In one layout, both exits are visible from a sheltered balcony. In another, the player drops directly into the courtyard and encounters the guard before seeing the climbing route. The graph of connected locations can be identical while the available decision changes.
+
+| Spatial function | Question to ask |
+|---|---|
+| Observation position | Can the player gather relevant information? |
+| Commitment boundary | When does choosing a route expose the player to its cost? |
+| Execution space | Can the character perform the intended action? |
+| Recovery position | Can the player reconsider after an unsuccessful approach? |
+
+These functions do not necessarily require four separate rooms. A corner, doorway or change in elevation can provide an observation position within the same space as an encounter.
+
+Build two small blockouts with identical enemies, movement parameters and objectives. Move only the entrance and the position where the player first sees the alternate exit. Record what players notice before committing and whether their chosen approach changes. The test is about the conditions for a decision, not whether every player selects the same route.
+
+If the intended experience is a sudden ambush, withholding information may be deliberate. The important distinction is whether the layout is producing the kind of decision the designer intended.
+
+See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]] for evaluating the available information and alternatives.
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

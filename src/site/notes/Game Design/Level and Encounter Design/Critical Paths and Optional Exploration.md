@@ -96,6 +96,35 @@ Test every reachable combination of fuse availability and gate state, including 
 
 See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management\|Scarcity and Resource Management]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] for the wider effect of optional resource commitments.
 
+
+## Evaluate whether a shortcut remains useful on the return trip
+
+A level has a long passage connecting a hub to a workshop. A shortcut is initially locked and can be opened from the workshop side. The designer intends exploration to create a persistent improvement to the player's travel options.
+
+Suppose the long route costs six time units in either direction. Opening the shortcut costs two time units, and crossing it costs one. The player begins at the hub and reaches the workshop by the long route.
+
+```mermaid
+flowchart TD
+    H["Hub"] -->|6| W["Workshop"]
+    W -->|6| H
+    W -->|Unlock, cost 2| U["Shortcut available"]
+    U -->|1| H
+```
+
+| Subsequent trips between destinations | Continue using long route | Open and use shortcut |
+|---:|---:|---:|
+| 1 | 6 | 3 |
+| 2 | 12 | 4 |
+| 3 | 18 | 5 |
+
+The shortcut column includes the one-time opening cost. After unlocking, assume it is bidirectional and persists for all subsequent trips. The model excludes the initial six-unit trip, which both choices share.
+
+The numerical saving is useful only if the player has a reason to travel between those destinations again. A shortcut opened immediately before the level ends may still provide narrative satisfaction or support optional exploration, but it will not create repeated travel savings in that playthrough.
+
+Evaluate the shortcut from both directions after unlocking. Check whether the player recognizes the changed route and can use it with the relevant movement abilities. If the shortcut state survives a checkpoint reload, test that restoration separately.
+
+See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal networks]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph reachability]].
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

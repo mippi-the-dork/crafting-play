@@ -99,6 +99,28 @@ Observed actions indicating understanding:
 
 Reuse the card for each mandatory mechanic. A correct route through the first room is weaker evidence than a successful prediction in a different arrangement.
 
+
+## Vary the geometry while preserving the rule being taught
+
+A player learns that a movable crate can hold down a pressure plate. The first room contains a crate immediately beside a plate. If the next room repeats that arrangement with different decoration, the player may succeed by copying the previous action without understanding the relationship.
+
+Create a short sequence that changes the spatial problem while preserving the underlying mechanic.
+
+| Room | Arrangement | Knowledge being exercised |
+|---|---|---|
+| Introduction | Crate next to plate | The plate responds to sustained weight |
+| Application | Crate across the room | The object can be moved into position |
+| Contrast | Plate near an immovable heavy object | Apparent weight alone does not create a usable solution |
+| Transfer | Crate must be moved around an obstacle | The same rule applies in a new arrangement |
+
+The contrast assumes that the immovable object does not currently overlap the plate. Communicate which objects are movable through the game's supported affordances. Otherwise the test may be measuring object recognition rather than understanding of the pressure plate.
+
+Give the player a chance to inspect the result of moving the crate onto and off the plate. If the door remains open after the crate is removed, that is a different gameplay rule and needs to be communicated accordingly.
+
+Record predictions and attempts in the transfer room. A player who asks why the crate cannot be moved may have understood the mechanism while misunderstanding the interaction affordance.
+
+See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]].
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).

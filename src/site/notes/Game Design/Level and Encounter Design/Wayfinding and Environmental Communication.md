@@ -80,6 +80,31 @@ See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 
 The [wayfinding chapter of The Level Design Book](https://book.leveldesignbook.com/process/blockout/wayfinding) discusses navigation cues and landmarks. Apply those techniques to the player's actual approach rather than judging a junction only from an overhead layout.
 
+
+## Check whether the cue arrives before a commitment boundary
+
+An environment contains a junction leading to a sheltered path and an exposed crossing. A sign near the crossing explains the hazard, but the player cannot read it until they have entered the threatened area. The information is accurate yet arrives too late to support the intended choice.
+
+Distinguish three positions: the first place the cue becomes visible, the place where its meaning can reasonably be understood and the point where changing direction becomes costly or impossible.
+
+```mermaid
+flowchart TD
+    A["Approach"] --> B["Cue becomes visible"]
+    B --> C["Player can interpret cue"]
+    C --> D["Route commitment"]
+    D --> E["Consequence"]
+```
+
+The diagram shows the desired order for an informed choice. A deliberately surprising encounter may use a different order.
+
+Suppose a player moves at a constant 4 m/s and a sign becomes readable three meters before the commitment boundary. The ideal travel time between those points is 0.75 seconds. Moving the readable position to eight meters away increases that time to two seconds. This is available travel time, not a universal estimate of how long players need to understand a sign.
+
+Test the approach at different supported speeds, camera angles and from the return direction. If players can stop safely, the available interpretation time may not be limited to the moving interval.
+
+Do not assume that a cue seen in the editor viewport is visible in the playable camera. Record when participants appear to notice it, what they believe it means and whether they can still act on it.
+
+See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|player observation]].
+
 ## Further reading
 
 - Kevin Lynch, [*The Image of the City*](https://mitpress.mit.edu/9780262620017/the-image-of-the-city/) (1960), chapter III.

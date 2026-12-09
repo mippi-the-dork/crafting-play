@@ -48,6 +48,28 @@ If you've already built a prototype, start with the chapter closest to the probl
 
 The [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK Model]] provide useful ways of checking whether the space follows the game's shared language and supports its intended experience. The [[Game Design/Genre Dissection/Genre Dissection\|genre section]] helps you identify what a particular audience expects to do in a level. None of those tools prescribes a particular layout.
 
+
+## Establish the relationship between space and the player's capabilities
+
+A room is not a challenge by itself. Its dimensions, connections and objects become meaningful in relation to the character, camera, controls and the systems operating inside it. A six-meter crossing might be trivial for a fast character, demanding for a slow character or impossible for one who cannot cross an intervening obstacle.
+
+Consider a room where a player must move between two sheltered positions while a scanner sweeps across the exposed floor. The level designer needs to understand the scanner's timing, the player's acceleration, where its warning becomes visible and whether the player can stop or reverse direction.
+
+```mermaid
+flowchart TD
+    A["Intended player decision"] --> B["Character and camera capabilities"]
+    B --> C["Geometry and encounter rules"]
+    C --> D["Playable blockout"]
+    D --> E["Observe decisions and execution"]
+    E --> F["Revise the relevant relationship"]
+```
+
+The room may work when approached from one direction but fail when approached from another. A player returning through the room might see the warning too late, even though the scanner behaves consistently. Establish which approaches the level supports before choosing the test cases.
+
+Start with [[Game Design/Level and Encounter Design/Level Design Fundamentals|level design fundamentals]], then use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] to establish plausible dimensions. [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]] addresses the pressures operating within the space, while [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels|level playtesting]] helps determine which relationship needs changing.
+
+The [[Game Design/Level and Encounter Design/Level Design Practice Exercise|Relay Annex exercise]] provides a deliberately simplified route model. Use it to practice reasoning about route feasibility before adding continuous movement, visibility and encounter timing. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs contract]] connects those spatial requirements to the wider production team.
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

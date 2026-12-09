@@ -95,6 +95,32 @@ Fixture and tuning version:
 
 The relevant opening is the space available to the collision shape, not necessarily the dimensions of the rendered door mesh. Record the angle of approach if a narrow clear path is possible only under ideal alignment.
 
+
+## Estimate the distance needed to reach a movement target
+
+A designer builds a corridor leading to a timed traversal challenge. The challenge assumes the player can enter at their maximum running speed, but the approach is too short for the controller to reach it.
+
+For an ideal character starting from rest with constant acceleration of 4 m/s², the time and distance needed to reach a target speed v are:
+
+$$
+t=\frac{v}{a},\qquad d=\frac{v^2}{2a}
+$$
+
+| Target speed | Time to reach it | Approach distance |
+|---:|---:|---:|
+| 2 m/s | 0.5 s | 0.5 m |
+| 4 m/s | 1 s | 2 m |
+| 6 m/s | 1.5 s | 4.5 m |
+| 8 m/s | 2 s | 8 m |
+
+An approach that is only three meters long cannot produce the assumed 6 m/s entry speed under this model. The ideal entry speed from rest is the square root of 24, approximately 4.90 m/s.
+
+This does not mean every corridor needs a longer approach. The intended challenge may be about accelerating from a constrained position. But a level designer should not build an encounter around a movement capability that the space prevents the player from using.
+
+Test approaches from rest, from ordinary walking speed and after a turn. If the real controller uses acceleration curves, directional limits or ground-dependent friction, measure it rather than assuming constant acceleration. Consider the camera's ability to reveal the challenge during that approach as well.
+
+See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration|kinematics]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]].
+
 ## Further reading
 
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and [modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular).

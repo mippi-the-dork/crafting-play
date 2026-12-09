@@ -70,6 +70,28 @@ These are discrete paper rules, not a recommendation for a real scanner's timing
 
 Build one encounter and play it several times. Remove a threat, then add a wall or reposition a resource to create a similar movement decision. Compare the two versions. Did the new geometry change behavior in the way you predicted? Was the original threat actually needed? If a player solves the situation in another legitimate way, test that approach too.
 
+
+## Inspect how much of the arena is useful at the same moment
+
+An encounter combines a ranged threat that pressures open ground with a melee threat that pursues players behind cover. Both enemy roles encourage movement. The geometry and timing determine whether their combination creates a useful decision or removes every reasonable response.
+
+Consider a simplified arena with three cover positions and two paths between each pair. At a particular moment, one path is exposed to ranged fire and another is occupied by the pursuing enemy.
+
+| Position or route | Question |
+|---|---|
+| Current cover | Can the player remain here without indefinite safety? |
+| Alternate cover | Is it reachable before the threat arrives? |
+| Exposed path | Is its danger readable before commitment? |
+| Occupied path | Can the player pass, interrupt or redirect the threat? |
+
+Counting cover objects is not enough. Two positions that are individually safe may be separated by a route the player cannot survive crossing. A third position may become useful only after the player changes the enemy's behavior.
+
+Test the encounter at several representative threat configurations rather than only its initial setup. Observe whether players have a meaningful response when pressures overlap. If an apparently impossible configuration exists, determine whether the player can reasonably prevent it through earlier choices or whether it occurs without useful warning.
+
+The objective is not to guarantee safety at every instant. A demanding encounter can intentionally punish poor positioning. Establish how the player could have anticipated or avoided the situation and whether that expectation matches what the game has taught.
+
+See [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning|tactical positioning]] and [[Game Design/Combat Design/Defense and Counterplay|counterplay]].
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
