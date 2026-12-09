@@ -86,3 +86,26 @@ The player doesn't see the mechanic specification. They form an explanation from
 ## Design room for player expression
 
 When two players complete the same objective in different ways, investigate what those approaches let them express. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] includes a small allocation exercise that separates a shared objective from personal priorities. [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] shows how to compare the player's intent with the actual result.
+
+## Identify the decision a combination of mechanics creates
+
+A player can carry a lantern, extinguish it and throw it. Each action can be useful in isolation. The design opportunity comes from the relationships between visibility, fuel, enemy awareness and the player's ability to retrieve the lantern.
+
+Start with a specific situation: a dark passage guarded by a creature that investigates light. The player needs to see a route, but illumination also changes the creature's behavior.
+
+```mermaid
+flowchart TD
+    A["Player needs to navigate"] --> B["Choose how to use light"]
+    B --> C["Visibility and creature response"]
+    C --> D["New information and resource state"]
+    D --> E["Next navigation decision"]
+    E --> B
+```
+
+The lantern is not interesting simply because it has three actions. Carrying it must offer a different opportunity from throwing it, and extinguishing it needs a consequence that matters. If throwing always reveals the entire route and distracts the creature indefinitely, the other actions may become unnecessary in this situation.
+
+Build the smallest room where these relationships can be experienced. First establish the rules for illumination and investigation, then introduce fuel or retrieval only if the experience needs another constraint. Observe whether players reconsider their approach after the creature responds.
+
+Use [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State|rules and state]] to describe the actual consequences, [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] to inspect the alternatives and [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence|systemic composition]] to test their interactions.
+
+The objective isn't to maximize the number of possible interactions. It's to create situations where a player has a reason to consider the interactions available to them.

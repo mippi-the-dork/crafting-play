@@ -139,6 +139,27 @@ For a sound lure, define placement eligibility, range, eligible creatures, what 
 
 These cases establish behavior, not whether the player feels like a capable field specialist. Use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation#Copy-ready prototype test card\|the prototype test card]] to investigate that question. If a case fails, use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]] before tuning.
 
+
+## Include examples that distinguish competing interpretations
+
+A shield specification says that it absorbs damage until its durability is exhausted. One implementation absorbs the entire hit that breaks the shield. Another absorbs only its remaining durability and passes excess damage to health. Both might be considered consistent with the original sentence.
+
+Suppose the approved rule is that excess damage passes through. Begin with 100 health and a shield with 12 durability.
+
+| Incoming damage | Shield afterward | Health afterward |
+|---:|---:|---:|
+| 8 | 4 | 100 |
+| 12 | 0 | 100 |
+| 20 | 0 | 92 |
+
+Each row starts from the original state. The third row distinguishes the approved rule from the alternative that absorbs the full breaking hit. A suite containing only the first two rows could pass under either interpretation.
+
+Also define the effect of a zero-damage request, the order of shield and other mitigation, and whether the shield-break event occurs once on the transition to zero. Include only the conditions supported by the actual feature.
+
+A useful acceptance example should fail when the implementation follows a plausible but incorrect interpretation. Don't merely demonstrate behavior on inputs where every possible implementation produces the same result.
+
+Ask QA and engineering to review the ambiguous wording before establishing a large fixture library. See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures]].
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997), in *Handbook of Human-Computer Interaction*, second edition.

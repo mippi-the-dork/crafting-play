@@ -116,6 +116,38 @@ Build a screen with three cache buttons, recharge and exit. Display the current 
 
 Write the acceptance tests before building. Include the case where an action uses the last unit of energy, recharge at maximum capacity, attempting the same cache twice and exiting with exactly six salvage. Follow [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|the specification chapter]] to document the rules. The first milestone is a reliable simulation of the paper version, not a finished presentation.
 
+
+## Variant: introduce a reward for preserving energy
+
+Return to the original Signal Station rules, including the original exposed cache cost of three energy. Preserve the win requirement of at least six salvage and a legal exit. This variant changes scoring only: a winning route scores its salvage plus twice its remaining energy. Losing routes do not qualify for a score.
+
+Enumerate the original ten winning sequences and group them by ending state.
+
+> [!EXAMPLE]- Reveal the scoring comparison
+>
+> | Route family | Ordered winning sequences | Final E, T, S | Score |
+> |---|---:|---|---:|
+> | A and C, then Exit | 2 | 1, 0, 6 | 8 |
+> | B and C, then Exit | 2 | 0, 1, 7 | 7 |
+> | B, C and Recharge, recharge first | 2 | 0, 0, 7 | 7 |
+> | B, C and Recharge, recharge after a cache | 4 | 2, 0, 7 | 11 |
+>
+> Recharging first wastes the recovery because energy starts at its maximum. Recharging after either cache restores two energy. The same actions produce different final reserves depending on their order.
+
+The scoring variant does not change the set of winning sequences. It changes the relative value of their outcomes.
+
+Try a second scoring rule, salvage plus three times remaining time. The B and C route without recharge now scores ten, compared with six for A and C and seven for any B, C and Recharge route.
+
+### Verify the variant
+
+- [ ] Enumerate legal sequences under the original rules.
+- [ ] Stop at Exit and exclude losing outcomes.
+- [ ] Compare the ending resources against the route families.
+- [ ] Confirm that changing scoring does not modify eligibility.
+- [ ] Identify the highest-scoring sequences under both policies.
+
+Ask which behavior each scoring rule encourages before running a player test. A player may ignore score entirely if their goal is simply to survive. See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops|resource flows]].
+
 ## Reading alongside the exercise
 
 - [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]]

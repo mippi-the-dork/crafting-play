@@ -109,6 +109,36 @@ The second case matters because cancellation and eligibility occur on the same t
 
 This is an extension to the paper rules, not part of the spreadsheet below. Don't assume the sheet simulates an event it has no input for.
 
+
+## Variant: change the legal window without changing the buffer
+
+Return to the original Signal Bench rules, without the cancellation extension. Keep the 20 ms tick, the nine possible press ticks from zero through eight and all four original variants. Move the legal window from ticks 4 through 6 to ticks 5 through 6 inclusive.
+
+The action now has two legal press ticks rather than three. A buffered early request can still reach the new opening boundary if its expiry is at least tick 5.
+
+> [!EXAMPLE]- Reveal the accepted press times
+>
+> | Variant | Accepted press ticks | Count |
+> |---|---|---:|
+> | A | 5, 6 | 2 |
+> | B | 2, 3, 4, 5, 6 | 5 |
+> | C | 5, 6 | 2 |
+> | D | 2, 3, 4, 5, 6 | 5 |
+>
+> In D, a press on tick 2 accepts on tick 5 and confirms on tick 7. The elapsed simulation times from the press are 60 ms and 100 ms respectively.
+
+Compare this with the original window. Buffering still extends eligibility three ticks earlier than the opening, while presentation delay leaves the accepted set unchanged.
+
+### Verify the model
+
+- [ ] Enumerate all nine press ticks for each variant.
+- [ ] Verify that a press on tick 1 expires before the new opening.
+- [ ] Verify that a press on tick 2 is accepted on its expiry boundary in B and D.
+- [ ] Verify that a press on tick 6 is accepted in every variant.
+- [ ] Verify that a press on tick 7 never succeeds.
+
+The existing spreadsheet can model the changed window by adjusting its input parameters. The count of accepted press times is not an observed success probability. Actual players may distribute their presses differently when the cue timing changes. Test that behavior in the playable version.
+
 ## Premade spreadsheet
 
 [Create your own copy of the Signal Bench spreadsheet](https://docs.google.com/spreadsheets/d/1USTdfPid9qjbhpSXHH-5lp5UG1W_IG7wAb-8aFT5hts/copy).

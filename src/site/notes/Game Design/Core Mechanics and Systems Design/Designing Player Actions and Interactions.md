@@ -143,6 +143,31 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 A maintenance role may need a way to release a commitment as well as make one. If every input spends a work token irreversibly, choosing to wait or inspect might be meaningful actions too. Don't add a cancel interaction that promises recovery after commitment if the rule forbids it. See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] for a small fixed-budget example and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for testing whether players understand their available influence.
 
+
+## Specify what changes between preview and commitment
+
+A player aims a placement tool at the ground. The preview indicates that an object can be placed there. Before the player commits, a moving obstacle enters that space.
+
+The preview represents a candidate action evaluated against the information available at that moment. It does not necessarily reserve the space.
+
+| Moment | Expected behavior |
+|---|---|
+| Candidate selected | Show the proposed location and eligibility |
+| Candidate becomes blocked | Update the preview when the supported evaluation runs |
+| Player requests placement | Recheck relevant conditions |
+| Placement succeeds | Commit the object and its resource cost |
+| Placement is rejected | Preserve resources and explain the failure |
+
+A game could deliberately reserve the space when the preview begins, but that would be a different interaction contract with its own rules for cancellation and expiry.
+
+Decide whether an invalidated placement should remain selected so the player can correct it. Automatically clearing the tool might be appropriate for a completed action but frustrating after a rejected request.
+
+Test a stationary valid target, a target that becomes blocked before commitment and a resource that is spent elsewhere while the preview remains visible. Verify that the action does not charge the player when the contract rejects placement.
+
+The visual preview and runtime check may use different approximations. Document any supported difference instead of presenting a prediction as a guaranteed outcome.
+
+See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|state communication]].
+
 ## Further reading
 
 - Miguel Sicart, [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008).

@@ -145,6 +145,31 @@ Both show confirmation at 80 ms. In A, the state-to-confirmation interval is 60 
 
 When you run this test, also record rejected requests and input events that never arrived. An average calculated only from accepted presses excludes the very failures that may make the action feel unreliable. Use the [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] model to separate those cases.
 
+
+## Compare feedback that communicates intention with feedback that communicates impact
+
+A melee attack begins when the player presses a button, but its damaging contact occurs later. A strong response at the beginning of the action can make the weapon feel responsive. A strong response at contact can communicate weight and consequence. These are not necessarily the same response.
+
+Consider a fictional attack accepted immediately at simulation time zero, contacting at 180 ms and recovering at 420 ms.
+
+| Event | Appropriate information to communicate |
+|---|---|
+| Action accepted | The character has begun the intended attack |
+| Windup | The attack is preparing to make contact |
+| Confirmed hit | A target was struck |
+| Confirmed miss | The swing occurred without a successful hit |
+| Recovery ends | The relevant next actions become available |
+
+An impact sound at acceptance would make a missed attack communicate a false result. Delaying every visible response until contact would conceal the accepted action for 180 ms.
+
+Test the same attack with different acknowledgment and impact feedback while preserving the actual contact and recovery rules. A player might prefer stronger feedback without needing faster damage resolution.
+
+When tuning animation, VFX and audio, agree on the gameplay events those disciplines are communicating. Don't assume that changing a clip's length should change the accepted attack window.
+
+Record input, acceptance, contact and presentation separately in a development build. The values above are illustrative simulation timings, not universal responsiveness targets.
+
+See [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration|animation integration]].
+
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (publisher edition copyright 2009).

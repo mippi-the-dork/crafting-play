@@ -78,6 +78,29 @@ This is a small example of transfer, applying knowledge in a changed situation. 
 
 Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] for a test plan that distinguishes a correct guess from learned knowledge. [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] looks at how to make a failed attempt useful without making it expensive.
 
+
+## Teach which information is relevant before asking for a prediction
+
+A game introduces three types of switches. Their shape indicates which circuit they control, while their color indicates whether power is currently available. A player may initially assume that matching colors identify connected objects.
+
+The problem is not simply a lack of information. The player has constructed a plausible rule from the available presentation.
+
+Create a sequence where shape and color first agree, then deliberately differ.
+
+| Situation | Shape relationship | Color relationship | Correct connection |
+|---|---|---|---|
+| First example | Matches | Matches | Connected |
+| Contrast A | Matches | Different | Connected |
+| Contrast B | Different | Matches | Not connected |
+
+The first example cannot distinguish the intended shape-based rule from the alternative color-based rule. The contrasting examples can reveal the difference. Communicate power state through more than color alone where it is required information.
+
+Ask the player to predict which circuit a new switch controls before using it. Record the explanation without correcting it immediately. Then let the player inspect the actual connection and evaluate whether their next prediction changes.
+
+Avoid treating every incorrect prediction as a failure of attention. If the game previously supported the alternative interpretation, it may need a more informative example.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]] and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation|productive failure]].
+
 ## Further reading
 
 - Howell, Peter, Brett Stevens and Mark Eyles. [*Disrupting the Player's Schematised Knowledge of Game Components*](https://doi.org/10.26503/dl.v2014i1.636). DiGRA, 2014, pp. 9-13.

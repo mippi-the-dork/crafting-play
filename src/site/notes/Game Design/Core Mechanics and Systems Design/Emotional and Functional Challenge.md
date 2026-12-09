@@ -69,6 +69,27 @@ For version C, choose a specific information change for the test, such as confir
 
 Ask which responsibility the player prioritized and what they believed would happen to those remaining. A designer can't infer an emotional response just from who boarded. See [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|player interviews]] for ways to ask without suggesting a preferred answer.
 
+
+## Preserve the emotional question while changing the execution demand
+
+A game asks the player to decide which of two damaged machines to repair before a facility loses power. One machine supports a familiar character; the other protects a larger group of strangers. The designer intends the choice to create uncertainty about responsibility.
+
+Suppose the repair also requires a demanding timed input sequence. A player may fail to execute the chosen repair despite making a deliberate decision.
+
+| Source of difficulty | Evidence to investigate |
+|---|---|
+| Choosing whom to help | The player's reasoning and interpretation of consequences |
+| Performing the repair | Execution errors and timing demands |
+| Understanding the result | Whether the game communicates which repair succeeded |
+
+An accommodation that simplifies the input sequence can preserve the emotional decision if it leaves the choice and its consequences intact. That doesn't mean all functional challenges are incidental. The intended experience might deliberately involve acting under pressure, in which case the team should investigate how to support that experience across access needs.
+
+Build a test condition where the repair execution is reliable and compare it with the timed version. Ask players what they believed they were deciding, rather than grading their choice as morally correct or incorrect.
+
+A player who expresses little emotion may still have engaged with the decision. Don't infer the intensity or nature of an emotional response solely from the selected outcome.
+
+See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessibility design]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|player interviews]].
+
 ## Further reading
 
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/). CHI PLAY, 2015, Discussion and Future Work.

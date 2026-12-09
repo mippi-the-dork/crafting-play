@@ -91,6 +91,33 @@ In the priority variant, a motor request sheds the pump only if needed to fit th
 
 With the same inputs, the shared rule changes which parts of the environment remain useful. You don't need a separate mission script for each combination. But if a mission requires the pump to stay active, the priority variant needs a test for that dependency. Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|gameplay state ownership]] to keep the mission and the power system in agreement.
 
+
+## Test whether two effects commute
+
+A character has 50 health and a maximum of 100. Two effects occur in the same resolution window: heal 40 health, and take 70 damage. The game clamps healing to maximum health and treats reaching zero as immediate defeat.
+
+If healing resolves first, health rises to 90, then falls to 20. If damage resolves first, health reaches zero and the character is defeated. Under this contract the subsequent heal does not revive them.
+
+| Order | Intermediate health | Final result |
+|---|---:|---|
+| Heal then damage | 90 | Alive at 20 |
+| Damage then heal | 0 | Defeated |
+
+Operations commute when changing their order leaves the result unchanged. These effects do not commute under the stated rules.
+
+A different contract might aggregate both effects before evaluating defeat, producing 20 health from the net change. That is a legitimate alternative but not equivalent to either general sequential policy when caps and other effects are involved.
+
+```mermaid
+flowchart TD
+    A["Effects enter resolution window"] --> B["Apply defined ordering or aggregation"]
+    B --> C["Evaluate limits and defeat"]
+    C --> D["Publish committed outcomes"]
+```
+
+Specify the behavior when shared rules interact, not merely the behavior of each effect alone. Test near maximum health, near zero health and with a healing effect that is explicitly permitted to revive a defeated character if that feature exists.
+
+Don't rely on incidental callback order to resolve an important gameplay consequence. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic validation]].
+
 ## Further reading
 
 - Jesper Juul, [*The Open and the Closed: Games of Emergence and Games of Progression*](https://jesperjuul.net/text/openandtheclosed.html) (2002), Computer Games and Digital Cultures conference proceedings.

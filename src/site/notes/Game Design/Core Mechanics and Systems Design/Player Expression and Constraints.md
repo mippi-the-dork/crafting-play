@@ -67,6 +67,28 @@ Then try five tokens. All tasks are affordable. Observe whether the original dec
 > [!EXAMPLE]- Worked answer
 > The optional tasks cost four tokens together. With the mandatory radio cost of one, all tasks require five tokens. With three starting tokens, no player can repair the pump and complete either one-token optional task. Increasing the starting amount to four allows those combinations, but not all three optional tasks together. The arithmetic establishes feasibility, not whether a person prefers any of the choices.
 
+
+## Preserve differences in approach without requiring different objectives
+
+Two players are asked to transport a fragile object across a hazardous room. Both need to deliver it intact. One prefers to disable hazards before moving; another prefers to carry the object through short safe intervals.
+
+A shared objective can support different expressions of risk tolerance, planning and mechanical confidence. The difference lies in how the player achieves it.
+
+| Design element | Preparation approach | Timing approach |
+|---|---|---|
+| Available action | Disable a hazard | Move during its inactive interval |
+| Commitment | Spend time and limited tools | Commit to movement timing |
+| Consequence | Safer route afterward | Preserve tools for later |
+| Evidence | Hazard remains disabled | Object passes without damage |
+
+If disabling hazards is always free, instantaneous and permanent, the timing approach may have little functional purpose. Some players might still choose it for self-imposed challenge, but the system provides less support for the intended trade-off.
+
+If the goal is expression rather than competitive balance, approaches don't need identical completion times or resource outcomes. They need enough support that the player can intentionally pursue the kind of experience they value.
+
+Test whether players recognize both approaches before committing. Ask whether their choice reflects a preference, a misunderstanding or the belief that one option is mandatory.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|agency testing]] to separate intended expression from actual consequences and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]] to inspect the constraints.
+
 ## Further reading
 
 - Jerrett, Adam, Peter Howell and Neil Dansey. [*Creating Meaningful Games through Values-Driven Design Principles*](https://doi.org/10.26503/dl.v2020i1.1158). DiGRA, 2020, Consolidated Design Principles.

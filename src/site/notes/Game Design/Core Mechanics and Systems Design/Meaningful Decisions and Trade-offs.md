@@ -128,6 +128,29 @@ Both win. The baseline has no bonus for spare reserves or extra salvage. If you 
 
 The scoring rule and the eligibility rule are different changes. Test which routes remain available before asking players whether an option feels worth taking. This is a paper comparison, not evidence of player preferences.
 
+
+## Examine dominance across a range of situations
+
+A game offers two tools for opening a blocked passage. The cutter consumes two energy and takes four seconds. The charge consumes four energy and takes one second. Both open the same supported passage.
+
+| Situation | Cutter | Charge |
+|---|---|---|
+| 3 energy, 5 seconds available | Feasible | Infeasible |
+| 5 energy, 2 seconds available | Infeasible | Feasible |
+| 5 energy, 5 seconds available | Feasible | Feasible |
+
+When both are feasible, neither dominates the other on energy and time alone. One preserves energy and the other preserves time. The player's priorities determine which is preferable.
+
+Now suppose an upgrade makes the charge consume one energy while retaining its one-second duration. Under the stated model, it uses less of both resources and produces the same outcome. It dominates the cutter whenever the cutter is feasible, unless another relevant constraint changes.
+
+That might be intentional if the charge replaces an obsolete tool. It is more concerning if the designer expects both tools to remain useful at the same progression stage.
+
+Inspect the situations players actually encounter. Two theoretically distinct tools may still produce one repeated choice if time is never scarce or energy is always plentiful. Conversely, an apparently inefficient tool may be valuable when another resource becomes limiting.
+
+Don't invent a drawback merely to make a balance table symmetrical. Establish what role the tool should serve and whether the game's encounters create a reason to use it.
+
+See [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics|balancing]] and [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints|expression and constraints]].
+
 ## Further reading
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).

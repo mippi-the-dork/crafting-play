@@ -103,6 +103,32 @@ Pick a familiar interaction, such as reloading a weapon, watering a plant or mov
 
 Try it with a friend using paper tokens. Ask them to perform actions you didn't anticipate. If you're answering the same question repeatedly, write the rule down instead of relying on your own judgment as the referee.
 
+
+## Separate simultaneous facts from mutually exclusive states
+
+A character can be airborne, carrying an object and temporarily protected from damage. These facts can coexist. Modeling each as a mutually exclusive state would force the designer to create additional combined states such as AirborneCarryingProtected.
+
+Consider three independent Boolean facts.
+
+| Fact | Possible values |
+|---|---|
+| Ground contact | Grounded or airborne |
+| Object possession | Empty-handed or carrying |
+| Damage protection | Vulnerable or protected |
+
+If all combinations are supported, there are eight combinations of these facts. This does not require eight separate implementations of movement.
+
+By contrast, a weapon's loaded and reloading states might be mutually exclusive under its particular contract. Choose a representation that reflects the actual relationship rather than assuming all gameplay facts belong in one state machine.
+
+Define the restrictions between facts explicitly. If carrying a heavy object prevents jumping, determine whether that restricts the jump request, changes the object's possession state or makes certain world situations invalid. A player might still fall from a ledge while carrying it, so airborne and carrying could remain a legal combination.
+
+Test transitions that change only one fact. Losing damage protection should not automatically release the carried object unless the design explicitly requires that consequence.
+
+> [!TIP] Distinguish a prohibited action from an impossible state
+> A rule that prevents jumping while carrying doesn't necessarily prevent a character from becoming airborne through another cause.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|locomotion states]] for implementation and movement-specific considerations.
+
 ## Further reading
 
 - Miguel Sicart, [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008), Game Studies 8(2).

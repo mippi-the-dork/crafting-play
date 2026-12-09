@@ -133,6 +133,27 @@ The field activity occupies 20% of both sessions, but the apparent bottleneck is
 
 Use a trace of actual player actions and record where they intended to stop. Treat time spent thinking or exploring as an activity, not automatically as waste. Don't remove a decision just to increase completions per hour.
 
+
+## Check whether progression changes the activity or only its output
+
+A gathering loop asks players to identify a resource, reach it, extract it and return it to a workshop. An upgrade doubles the amount collected per visit. Another upgrade reveals previously hidden deposits on the map.
+
+Both could improve progression, but they affect different parts of the repeated experience.
+
+| Upgrade | Immediate effect | Question to investigate |
+|---|---|---|
+| Double extraction yield | More resources per successful visit | Does the player need fewer repetitions? |
+| Reveal hidden deposits | More information before choosing a destination | Does planning become more interesting or unnecessary? |
+| Allow extraction while moving | Change execution and exposure to danger | Does a new traversal strategy become possible? |
+
+Suppose each ordinary trip yields four resources and the next goal costs 24. With no other sources or costs, six successful trips are required. Doubling the yield reduces this to three trips. This arithmetic describes the number of required repetitions, not the enjoyment of the loop.
+
+If the activity remains identical, faster progression may be a welcome reward but may not provide enough variety across the intended playtime. If the new information eliminates every meaningful route decision, the upgrade might weaken a central part of the experience.
+
+Trace the loop before and after the upgrade. Identify which player decisions disappear, which become easier and which new ones become available.
+
+Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] and [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] to separate the experience from the reward schedule.
+
 ## Further reading
 
 - Emmanuel Guardiola, [*The Gameplay Loop: A Player Activity Model for Game Design and Analysis*](https://doi.org/10.1145/3001773.3001791) (2016), ACE conference proceedings.

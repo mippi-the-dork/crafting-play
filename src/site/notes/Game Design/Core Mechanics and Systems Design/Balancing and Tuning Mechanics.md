@@ -103,6 +103,30 @@ Reducing its reward to one means B with C no longer reaches six salvage. A with 
 
 These counts describe the legal paper model, not how often a player chooses each route. The cost change retains a choice between cache pairs. The reward change removes it. Which serves your design goal? Use the [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise#Run a tuning experiment|tuning experiment]] to test the routes before asking players about their decisions.
 
+
+## Compare effectiveness across the actual opportunity distribution
+
+Two fictional weapons have different damage depending on the target's distance. Weapon A deals 30 damage in the near band and 10 in the far band. Weapon B deals 20 in both bands.
+
+| Near-band share of opportunities | Expected A damage | Expected B damage |
+|---:|---:|---:|
+| 20% | 14 | 20 |
+| 50% | 20 | 20 |
+| 80% | 26 | 20 |
+
+The weapons have equal expected damage when near and far opportunities are equally common. That doesn't establish equal effectiveness in the actual game.
+
+A level with mostly distant engagements favors B under this simple model. A close-quarters encounter favors A. Players might also deliberately alter their positioning based on their weapon, so the opportunity distribution is not necessarily independent of their choice.
+
+Before tuning damage, inspect the environments, enemy behavior and movement options that create those opportunities. A weapon might perform poorly because its intended range is rarely available rather than because its numbers are too low.
+
+Use representative scenarios instead of averaging all theoretical situations equally. Keep the assumptions visible: the example uses damage per opportunity and ignores fire rate, accuracy, target health and other effects.
+
+> [!TIP] Check behavior after a tuning change
+> Increasing close-range damage may encourage players to move closer, changing the distribution that informed the original calculation.
+
+See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

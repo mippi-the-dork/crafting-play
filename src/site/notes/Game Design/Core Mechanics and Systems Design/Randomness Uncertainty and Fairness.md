@@ -90,6 +90,28 @@ The bag reset is part of the rule. If the player can restart an encounter, speci
 
 Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability and random events]] to check the difference between conditional odds and long-run averages. Test the information you provide about the bag separately from the distribution itself.
 
+
+## Compare random outcomes before and after the player commits
+
+A player chooses between a safe supply route and a hazardous shortcut. The shortcut costs two resources to attempt and has a 50% chance of yielding six resources; otherwise it yields none. The safe route yields one resource at no resource cost.
+
+If the shortcut's outcome is revealed only after commitment, its expected net change is one resource. The safe route also provides one resource, but without the risk of losing the two-resource entry cost.
+
+Now consider a version where the shortcut's reward is revealed before the choice and the player can always select the safe route instead. A player maximizing immediate resources chooses the shortcut when its reward is six and the safe route when it is zero.
+
+| Revealed reward | Best immediate net change |
+|---|---:|
+| Six, probability 0.5 | +4 |
+| Zero, probability 0.5 | +1 |
+
+Expected net change under this policy is 2.5 resources. This is not the same decision as taking an unrevealed shortcut, even though the underlying reward distribution is unchanged.
+
+Information timing can change both the value of an option and the type of uncertainty the player experiences. Revealing the result after commitment creates a risk-management question. Revealing it beforehand creates a choice based on known circumstances.
+
+The example assumes the player can afford the entry cost and that information is free. If scouting consumes time or resources, account for that separately.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|expected value]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]].
+
 ## Further reading
 
 - Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013).

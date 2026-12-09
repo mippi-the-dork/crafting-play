@@ -118,6 +118,45 @@ The two deliveries offer ten cells but add nine. One is lost at the capacity bou
 
 If the delivery and repair are requested together at seven cells, the order matters. Delivery then repair ends at five. Repair then delivery ends at eight. Decide which update policy the design needs instead of relying on a clamp to resolve the sequence. Use [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State#Resolve conflicting requests against the same state|conflicting requests]] to capture the ordering and communicate it to engineering.
 
+
+## Distinguish reinforcing feedback from an ordinary accumulation
+
+A resource counter increases by five units each turn. The counter grows, but its current value does not affect the next turn's income. That is accumulation, not necessarily reinforcing feedback.
+
+Compare it with a fictional system where income is five plus one tenth of the current stock. Start both systems at ten units, allow fractional resources and apply income once per turn.
+
+| Turn | Constant income stock | Stock-dependent income |
+|---:|---:|---:|
+| 0 | 10 | 10 |
+| 1 | 15 | 16 |
+| 2 | 20 | 22.6 |
+| 3 | 25 | 29.86 |
+| 4 | 30 | 37.846 |
+
+```mermaid
+xychart-beta
+    title "Resource stock over turns"
+    x-axis [0,1,2,3,4]
+    y-axis "Resource" 0 --> 40
+    line [10,15,20,25,30]
+    line [10,16,22.6,29.86,37.846]
+```
+
+The first line represents constant income. The second represents income that depends on the stock. More stock produces more income, which increases the next stock further.
+
+```mermaid
+flowchart TD
+    A["Larger stock"] --> B["Higher income"]
+    B --> C["More resource added"]
+    C --> A
+```
+
+The reinforcing relationship is the important distinction, not the fact that the line slopes upward.
+
+If the designer wants investment to create momentum, this relationship might be useful. If players who gain an early advantage become impossible to catch, investigate the effect of upkeep, limits or alternative opportunities. Don't assume that every reinforcing loop must be eliminated.
+
+See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns|growth curves]].
+
 ## Further reading
 
 - Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).

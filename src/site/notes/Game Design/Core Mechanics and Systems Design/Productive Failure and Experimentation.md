@@ -65,6 +65,28 @@ Record the reset and any additional actions as recovery cost, not as wrong answe
 
 A useful test compares the lesson learned, the cost of recovering and whether the next situation can be handled without help.
 
+
+## Compare the cost of retrying with the information gained
+
+A player attempts to redirect a beam through a rotating mirror. They fail and need another attempt. One version resets the mirror immediately; another requires the player to walk back through an already solved corridor before trying again.
+
+Suppose observing and testing a new mirror orientation takes ten seconds. Resetting locally adds two seconds, while returning through the corridor adds 35 seconds.
+
+| Five unsuccessful attempts and resets | Total elapsed time |
+|---|---:|
+| Local reset | 60 seconds |
+| Corridor return | 225 seconds |
+
+This simplified model includes a reset after the fifth attempt and excludes the final successful attempt. The longer route adds 165 seconds without necessarily providing new information.
+
+That doesn't make all travel after failure undesirable. A retreat can create tension, alter resources or allow the player to reconsider a broader strategy. The question is whether the repeated work serves the intended experience.
+
+Observe whether players change their hypothesis on each attempt or simply repeat the same action. A cheap reset may encourage experimentation, but it cannot teach the rule if the result remains ambiguous.
+
+If failure is intended to be costly, establish which knowledge or progress remains available after the reset. A player who understands why they failed should have a way to apply that knowledge.
+
+See [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|puzzle recovery]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]].
+
 ## Further reading
 
 - Gauthier, Andrea and Jodie Jenkinson. [*Designing productively negative experiences with serious game mechanics: Qualitative analysis of game-play and game design in a randomized trial*](https://discovery.ucl.ac.uk/id/eprint/10076986/). Computers & Education, 127, 2018, pp. 66-89.
