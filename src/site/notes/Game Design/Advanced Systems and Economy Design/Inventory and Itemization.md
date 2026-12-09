@@ -34,6 +34,24 @@ A weapon that reloads quickly and one that hits harder can support different sit
 
 Show the effects that matter to a choice. If comparing armor, explain which attacks it protects against, whether movement changes and what the player gives up by replacing the existing item. See [[Game Design/Advanced Systems and Economy Design/Character Builds and Specialization\|build design]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]].
 
+### Distinguish item count from usable capacity
+
+A fictional inventory has four slots and allows stacks of up to five identical consumables. It currently contains two stacks of the same material, with three and four units, plus two different tools occupying one slot each. All four slots are occupied.
+
+If the stacking policy permits consolidation, the seven material units can be represented as stacks of five and two. That still requires two slots. No new tool can fit, but another three units of that material can fit across the existing stacks.
+
+| Incoming item | Quantity | Fits without removing an item? |
+|---|---:|---|
+| Existing material | 3 | Yes |
+| Existing material | 4 | No, if full quantity required |
+| New tool | 1 | No |
+
+The answer depends on the item identity and stacking rules, not simply the number of empty slots. If partial pickup is supported, the four-unit request may accept three and leave one at its source. If pickup is atomic, reject it in full.
+
+Specify which properties prevent stacking. Two items may share an appearance but differ in durability, ownership or quest restrictions. Merging them could discard a gameplay fact that matters later.
+
+Test pickup, transfer and crafting output with partially filled stacks. Include an item that cannot merge despite a similar presentation. A capacity indicator should communicate the actual limitation at the relevant decision rather than treating every full-looking inventory as unable to receive anything.
+
 ## Design the whole item lifecycle
 
 Acquisition, storage, equip, use, repair, upgrade, trade, discard and recovery are separate operations. Decide which are allowed. Define ownership for multiplayer, handling for full storage and whether equipment can be destroyed while assigned to an active loadout.

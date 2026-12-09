@@ -30,6 +30,28 @@ Start with [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Sy
 | [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation\|Economy Modeling and Simulation]] | Build a ledger, spreadsheet and repeatable model. |
 | [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise\|Economy Design Practice Exercise]] | Work through an original production and trade example. |
 
+### Trace the economy from a decision to a measurable result
+
+Start with a workshop where the player can spend material on immediate delivery, reserve it for a required repair kit or invest in future production. Before tuning prices, establish which decisions the economy should create and which resources make those decisions mutually exclusive.
+
+```mermaid
+flowchart TD
+    A[Define player activity] --> B[Identify scarce resources]
+    B --> C[Specify transactions]
+    C --> D[Model outcomes]
+    D --> E[Test player decisions]
+    E --> F[Revise rules]
+    F --> C
+```
+
+Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] to define the boundary of the model. [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|sources and sinks]] establishes where resources enter and leave it, while [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|scarcity]] addresses competing uses and recovery.
+
+Then compare actual alternatives with [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]]. A useful model must account for timing, capacity, legal actions and the objective. It should not assume every resource can be converted into another at a constant rate.
+
+Use [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience|resilience]] to review transaction invariants before expanding the content library. A mathematically valid model and a correctly implemented transaction are necessary, but neither proves the economy creates enjoyable decisions.
+
+The [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise|Foundry Dispatch exercise]] provides a small shared fixture for these questions. Treat it as a study project, not a prescribed economy architecture.
+
 ## Pick the right scale
 
 A puzzle may need a model of three consumable items. A strategy game may need a model of connected production chains. A shared online world may need a population model, trade data and a coordinated plan for changing the live economy.

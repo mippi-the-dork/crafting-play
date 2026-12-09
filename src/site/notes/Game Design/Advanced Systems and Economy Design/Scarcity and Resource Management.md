@@ -24,6 +24,25 @@ Imagine a player has six energy units. A door uses two, a defensive ability uses
 
 A stock cap and a generation rate aren't interchangeable. A cap changes how much can be saved. A rate changes how quickly it can be replaced.
 
+### Preserve the resources needed to continue
+
+A fictional expedition begins with seven supply units. Reaching the next station costs three units and returning from it costs two. An optional observation task at the station costs three additional units. There are no other sources or routes.
+
+The outbound journey is legal and leaves four units. The observation task is also individually legal, but accepting it leaves one unit and makes the required return impossible. The player can afford the immediate action without being able to afford the complete objective.
+
+| Activity | Remaining supply |
+|---|---:|
+| Start | 7 |
+| Reach station | 4 |
+| Optional observation | 1 |
+| Required return | Unavailable |
+
+A reserve of two units would preserve the return option. The game could communicate that reserve, provide a reliable resupply route, prevent the optional spend or deliberately allow failure with an agreed recovery consequence. Those policies produce different experiences.
+
+Do not automatically prohibit every decision that can lead to failure. Scarcity can support planning precisely because spending has consequences. The important requirement is that the consequences agree with the intended challenge and that the player has a reasonable way to understand them.
+
+Test the entire expedition from each reachable balance rather than only checking individual transaction eligibility. A legal purchase and a recoverable game state are different properties.
+
 ## Avoid recovery traps
 
 A player fails an encounter, spends most of their consumables and enters the next attempt weaker. If the costs of repeated failure increase while their ability to recover decreases, the game may enter a state where a player can't reasonably continue.

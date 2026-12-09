@@ -47,6 +47,24 @@ A source affects where players spend their time. If a repetitive activity consis
 
 A comparison needs a definition of time, success and failure. A 30 gold quest that takes three minutes returns 10 gold per minute in that successful run. A five-minute activity paying 60 returns 12 per minute. Neither figure includes travel or unsuccessful attempts.
 
+### Separate gross spending from net removal
+
+A fictional shared economy begins with 100 tokens across two players. Player A has 70 and player B has 30. A purchases a crafted item from B for 20 tokens, with a transaction fee of two tokens deducted from the amount B receives. The item changes ownership, A ends with 50 tokens and B ends with 48.
+
+The total supply is now 98, not 80. Eighteen tokens were transferred and two were removed.
+
+| Ledger entry | A | B | Shared supply change |
+|---|---:|---:|---:|
+| Purchase payment | -20 | +18 | -2 |
+| Quest grant to A | +10 | 0 | +10 |
+| Final balance | 60 | 48 | +8 overall |
+
+The final supply is 108. A report that labels the entire purchase price as a sink would overstate removal and obscure the actual rate of creation.
+
+Choose the accounting boundary before classifying a transaction. A payment to another player is an expense from the buyer's perspective, but it is a transfer within the shared population. A payment to an NPC outside that boundary may remove currency, depending on the rules.
+
+Test a refund as a separate transaction. If the two-token fee is retained, the refund cannot restore both accounts to their original balances without some additional source. Document the intended fee policy and reconcile the resulting ledger.
+
 ## Make sinks serve the game
 
 | Sink | Possible purpose | Risk |

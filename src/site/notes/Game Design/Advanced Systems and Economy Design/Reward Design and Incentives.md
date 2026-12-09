@@ -23,6 +23,23 @@ Start with the intended behavior. Is the player learning to use a tool, explorin
 
 The reward doesn't have to be a possession. A route opens, a character trusts the player or a mechanic becomes easier because the player learned it. Those changes can be more meaningful than an extra number.
 
+### Account for the complete activity when comparing rewards
+
+A fictional survey pays twelve credits and requires three minutes of field work plus one minute of return travel. A delivery pays eighteen credits and requires five minutes of work plus one minute of return travel. Both activities are repeatable and have no other costs or failures in this simplified model.
+
+| Activity | Reward | Complete cycle | Credits per minute |
+|---|---:|---:|---:|
+| Survey | 12 | 4 min | 3 |
+| Delivery | 18 | 6 min | 3 |
+
+The delivery has the larger displayed reward but not the larger rate. If the player can chain surveys without returning, the cycle becomes three minutes and its rate increases to four credits per minute. The change comes from the activity structure rather than the reward value.
+
+Rates are useful for detecting unintended incentives. They are not a complete definition of value. Players may prefer a longer activity because it is enjoyable, offers useful information or creates a different kind of challenge.
+
+Test the actual repeatable loop, including preparation, recovery, travel and any resource expenses. Compare the result with the nominal reward shown in the interface. If one activity becomes the obvious way to earn every progression resource, decide whether that is intentional before adjusting its payout.
+
+The designer's goal is not necessarily equal reward rates. It is a reward relationship that supports the intended activities without unintentionally making an unrelated routine the dominant way to progress.
+
 ## Consider the activity itself
 
 A reward can draw attention to an activity, but that doesn't establish that the activity is enjoyable. [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]] gives us a way to ask whether play supports competence, autonomy and relatedness. A player who feels compelled to repeat an unwanted activity for its payout may have a very different experience from someone who chooses it because they enjoy getting better.

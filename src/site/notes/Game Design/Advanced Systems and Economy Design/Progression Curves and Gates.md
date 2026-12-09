@@ -46,6 +46,24 @@ xychart-beta
     line [0, 100, 250, 450, 700]
 ```
 
+### Compare progression requirements with the activities that earn them
+
+Consider three successive unlocks at cumulative experience totals of 100, 250 and 450. A fictional player earns 50 experience per completed activity, retains all experience and starts at zero. The unlocks occur after two, five and nine activities. The intervals between unlocks are two, three and four activities.
+
+Now introduce an alternate activity worth 75 experience. If a player completes only that activity, the unlocks occur after two, four and six completions. The unused experience carries forward in both cases.
+
+| Cumulative requirement | At 50 per activity | At 75 per activity |
+|---:|---:|---:|
+| 100 | 2 | 2 |
+| 250 | 5 | 4 |
+| 450 | 9 | 6 |
+
+The threshold curve is unchanged, but the experienced progression rate differs. If the activities take different amounts of time, completion count is not sufficient to compare them either.
+
+A progression gate may be intended to give players practice with a particular mechanic. Awarding equivalent experience for an unrelated activity can undermine that intention if experience is the only requirement. An explicit capability or demonstrated task may be more appropriate.
+
+Test the earned progression from several supported activity mixes, including a player who explores optional content first. Identify whether the gate is measuring investment, participation or actual capability. These are different design goals.
+
 ## Place gates where they serve the experience
 
 A gate is a condition that restricts access. It can be a resource payment, demonstrated ability, completed quest or world state. A resource gate can pace acquisition, but it doesn't demonstrate mastery unless the way to earn the resource actually requires that mastery.

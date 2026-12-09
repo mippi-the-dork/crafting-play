@@ -62,6 +62,25 @@ For a small deterministic model, enumerate all valid actions from each state. St
 
 For a random model, identify the distribution, sampling method and seed if reproducibility matters. Compare many runs and inspect tails as well as averages. An expected outcome doesn't guarantee that specific players can progress.
 
+### Measure unmet demand separately from actual spending
+
+An independent four-round ledger starts with two credits. Each round adds three credits before a planned spend of five. Partial spending is permitted, and unmet demand is recorded rather than carried forward. The player cannot spend more than the available balance.
+
+| Round | Available | Planned spend | Actual spend | Unmet | End balance |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 5 | 5 | 5 | 0 | 0 |
+| 2 | 3 | 5 | 3 | 2 | 0 |
+| 3 | 3 | 5 | 3 | 2 | 0 |
+| 4 | 3 | 5 | 3 | 2 | 0 |
+
+Total planned spending is 20, actual spending is 14 and unmet demand is six. Starting balance plus total income is also 14, so the ledger reconciles with a final balance of zero.
+
+An ending balance of zero alone does not establish whether the player obtained everything they intended. This model needs the unmet-demand column to distinguish spending all available resources from satisfying the planned activity.
+
+For an indivisible purchase, partial fulfillment may be inappropriate. If the same five-credit purchase must succeed in full or be rejected, retain the balance when a request cannot be satisfied. That produces a different trace and may allow a later purchase after saving.
+
+In the spreadsheet, keep planned demand, actual transaction amounts and rejection reasons separate. Compare each row with an independently calculated example before extending the model to many player profiles. These are alternative transaction contracts, not interchangeable formulas.
+
 ## Test the model before trusting it
 
 Check conservation, invalid actions, boundary values and a few manually calculated rows. Change a single parameter and confirm the dependency updates. Compare simulated results against implementation logs once a prototype exists.

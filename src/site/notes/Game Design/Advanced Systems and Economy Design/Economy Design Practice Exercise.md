@@ -134,6 +134,26 @@ The direct delivery and early investment sequences above become invalid in the f
 
 Notice what this reveals. The reduced income hasn't made the contract impossible, but it has narrowed viable approaches in this short horizon. Decide whether that is useful pressure or a reduction in strategic variety.
 
+### Exercise: increase the required credit balance
+
+Return to the original eight-round Foundry Dispatch rules. Change only the contract's minimum credits from 16 to 24. One stored repair kit is still required. Keep the original income, extractor bonus, action costs and round limit.
+
+Predict whether the contract is still achievable and whether installing the extractor remains useful within the new requirement. Compare the three existing example strategies before enumerating the full model.
+
+> [!EXAMPLE]- Reveal a feasible route
+>
+> The original direct-delivery sequence D D D D W C D D ends with two scrap, 24 credits and one kit. It still meets the contract.
+>
+> The early-investment example ends with 16 credits and the kit-production example ends with 21. Neither of those particular histories meets the new requirement.
+>
+> This does not establish whether other investment or kit-production histories can succeed. Enumerate the legal histories to answer that broader question.
+
+Keep the contract test separate from the state transition model. Since the new threshold is evaluated only at the end, the set of reachable states and valid histories is unchanged. The subset classified as successful may shrink.
+
+Compare the end states that meet the new contract. Record whether the extractor is installed, how many credits remain above the threshold and how much scrap is unused. The objective does not reward excess scrap, so a large inventory alone does not establish that a strategy is valuable.
+
+In a playtest, ask whether the stricter requirement creates useful planning or makes the available alternatives feel unnecessarily narrow. Do not treat the number of legal winning histories as a prediction of player success rates.
+
 ## Test with a player
 
 Hand someone the state sheet and the action table with no worked solution. Ask them to play one run and note their plan before each action. Record which costs they notice, which choices they misunderstand and why they buy or ignore the extractor.

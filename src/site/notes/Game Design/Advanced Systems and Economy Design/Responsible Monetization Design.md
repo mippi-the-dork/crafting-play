@@ -32,6 +32,26 @@ Avoid pressure based on fear of loss, misleading scarcity or social shame. Favor
 
 Use appropriate spending safeguards, parental controls and consent systems with platform, legal and trust-and-safety owners. Requirements vary by region, age group and product. They need current review before release.
 
+### Test whether a player can leave without making a purchase
+
+A fictional game offers a direct-purchase cosmetic after a completed activity. The intended interaction is optional: the player can inspect the item, decline the offer or purchase it after reviewing the price and terms. Declining must preserve ordinary access to the next activity.
+
+| Test condition | Expected behavior |
+|---|---|
+| Open offer | Item, price and terms understandable |
+| Decline | Return to ordinary play |
+| Cancel confirmation | No payment or entitlement change |
+| Payment rejected | Explain result without granting or charging twice |
+| Purchase succeeds | Confirm the purchased entitlement |
+
+A player should not need to complete a purchase flow merely to discover how to leave it. Check that the exit action is recognizable, works with supported input methods and does not repeatedly reopen the same offer during normal navigation.
+
+Measure purchase comprehension and successful dismissal as separate usability questions. A higher conversion rate is not evidence that the interface became clearer if players misunderstand the transaction or struggle to decline.
+
+Where the offer uses a premium currency, communicate the amount and relevant real-money implications before commitment. Do not assume the player remembers the acquisition price of that currency.
+
+This fixture is a design and usability review, not a determination of legal compliance. Product, legal, platform and payment owners must verify the actual requirements applicable to the released game.
+
 ## Evaluate more than revenue
 
 | Question | Evidence to examine |

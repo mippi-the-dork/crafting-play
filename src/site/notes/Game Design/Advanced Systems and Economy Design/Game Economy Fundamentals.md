@@ -35,6 +35,24 @@ Make a small inventory of the resources in your prototype.
 
 A cost only produces an interesting decision when something worthwhile competes with it. If the only possible use of wood is a mandatory repair, the resource mostly controls when the player can progress. That can be useful, but it's different from giving them a strategic choice.
 
+### Identify the resource that actually limits the activity
+
+Imagine a workshop with twelve material units, eight credits and three remaining action opportunities. A delivery costs three material and one action, and earns four credits. A repair kit costs four material and one action. The player needs one kit and at least sixteen credits before departure.
+
+Two deliveries and one craft meet the objective, spending ten material and all three actions. Two material remain unused. Increasing the available material to twenty does not permit another delivery because the action budget is exhausted.
+
+| Resource | Starting amount | Used by successful plan |
+|---|---:|---:|
+| Material | 12 | 10 |
+| Action opportunities | 3 | 3 |
+| Credits | 8 | 0 spent, 8 earned |
+
+The economy contains several constraints even if only one is represented as currency. A resource can accumulate because another constraint prevents its use. Adding a material sink might make the unused stock smaller without improving the player's decision.
+
+Test the same plan with one additional action, then with fewer materials. Observe which alternatives become possible. This helps distinguish the resource that currently limits the activity from one that may become important later.
+
+The purpose of an economy model is to explain the relationship between available actions, costs and outcomes. Start with the actual decision budget rather than assuming every high balance represents excessive income.
+
 ## Connect time scales
 
 A player can be comfortable inside every individual encounter and still have a poor campaign experience. They may earn more healing items than they ever use, then enter the final mission with enough to ignore its intended tension.

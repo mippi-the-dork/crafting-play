@@ -24,14 +24,35 @@ In [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exe
 
 ## Map the chain
 
-```text
-Raw material -> refined component -> assembled item
-       Tool access + action time at each applicable step
+```mermaid
+flowchart TD
+    A[Raw material] -->|Refine| B[Refined component]
+    B -->|Assemble| C[Assembled item]
 ```
+
+Each applicable step has its own tool access and action-time requirements.
 
 If a component needs two ore and an item needs three components, it takes six ore to make one item under those rules. If one processing action makes two components from three ore, a player making one item from no components needs two batches, consuming six ore and leaving one component. Unit and batch size change the answer.
 
 Shared ingredients create competing demand. A furnace that can process either metal or glass encourages planning if both outputs matter and its throughput is limited.
+
+### Account for inventory capacity before committing a recipe
+
+A fictional recipe consumes three ore and produces two ingots. Ore and ingots each occupy one storage position per item, and all positions share a capacity of six. The player begins with four ore and two unrelated items.
+
+The inventory is initially full. The recipe removes three positions and needs two for output, leaving five occupied positions after completion. It is legal if input consumption and output placement are evaluated as one transaction.
+
+| Starting inventory | Recipe result | Final occupied positions |
+|---|---|---:|
+| Four ore, two other items | Consume three ore, add two ingots | 5 |
+| Two ore, four other items | Reject, insufficient ore | 6 |
+| Three ore, three other items | Consume three ore, add two ingots | 5 |
+
+Now change the recipe to produce four ingots. The first starting state would require seven positions after completion. Under an all-or-nothing storage policy, reject the craft without consuming ore. A game that supports output buffering or dropping overflow needs a different explicit rule.
+
+The order of operations matters for the experience. Checking whether two empty positions exist before accounting for the consumed inputs incorrectly rejects the original recipe. Removing inputs before discovering that output cannot be placed can destroy player value.
+
+Test capacity, requirements and interruption using the complete transaction. The designer specifies the allowed outcome and the feedback when it fails. Engineering establishes how the implementation commits the changes safely. The crafting interface should communicate the real limiting condition rather than simply reporting that the inventory is full.
 
 ## Make complexity earn its place
 

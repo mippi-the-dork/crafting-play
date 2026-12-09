@@ -41,6 +41,24 @@ The first rule adds percentages of base capacity. The second multiplies the curr
 
 Check breakpoints. A cooldown that changes from 3.1 to 2.9 seconds may fit an extra action in a six-second encounter window depending on the actual activation timing. Measure that interaction instead of comparing raw percentages.
 
+### Compare the upgrade's effect with the remaining opportunities
+
+A fictional tool completes an interaction in ten seconds. An upgrade reduces that time to six seconds and requires twenty seconds to install. Assume installation occurs before the next interaction, all subsequent interactions are identical and there are no other costs.
+
+| Remaining interactions | Without upgrade | With installation |
+|---:|---:|---:|
+| 3 | 30 s | 38 s |
+| 5 | 50 s | 50 s |
+| 8 | 80 s | 68 s |
+
+The upgrade breaks even after five interactions and provides a net time saving after six. A player buying it shortly before the end may not recover the installation cost. That can be acceptable if the upgrade has another useful purpose or if the remaining horizon is deliberately uncertain.
+
+Now suppose the interaction is limited by an eight-second recovery period that starts when the previous interaction completes. Both versions still save four seconds of interaction time per use, but their complete repeatable cycles are eighteen and fourteen seconds. If instead the recovery starts at interaction acceptance and imposes a minimum eight-second cycle, the upgraded tool cannot repeat every six seconds.
+
+Specify what the numerical change actually modifies and how other rules constrain its benefit. Test the upgraded action in the complete loop rather than extrapolating from its isolated duration.
+
+An upgrade preview can explain the immediate capability without promising a particular campaign-wide payback. The designer should model that payback using the activities the player is likely to encounter.
+
 ## Decide what commitment means
 
 Can the player undo the upgrade? Can they move it between items? What happens when the underlying item is destroyed or replaced? A reversible purchase supports experimentation, while an irreversible investment needs particularly clear information.

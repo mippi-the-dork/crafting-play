@@ -36,6 +36,25 @@ Following both exchanges creates two A from the initial ten without any other co
 
 Check rounding and transaction fees. Each trade must be evaluated using the actual quantities the implementation accepts. A nominal exchange rate may hide a different effective rate at small quantities.
 
+### Compare the quoted rate with the amount received
+
+Consider an abstract exchange from tokens A to tokens B. Each transaction grants the integer part of 1.5 times the A input, then subtracts a fixed fee of one B. Transactions with nonpositive output are rejected without spending input.
+
+| Input A | Gross output B | Net output B |
+|---:|---:|---:|
+| 1 | 1 | 0, rejected |
+| 2 | 3 | 2 |
+| 3 | 4 | 3 |
+| 6 | 9 | 8 |
+
+Exchanging six A in one transaction produces eight B. Exchanging the same amount as three transactions of two A produces six B. The nominal rate is unchanged, but the fixed fee and rounding produce different effective rates.
+
+If this difference is intentional, it may create a reason to accumulate currency before exchanging it. If the interface encourages small exchanges without explaining the fee, players may lose value in a way they could not reasonably anticipate.
+
+Display the actual input, output and applicable fee before commitment. Test exact boundaries, rejected quantities and the permitted maximum transaction size. A bulk-exchange control should not imply that repeated small transactions and one large transaction are interchangeable unless the rules establish that equivalence.
+
+For a multi-currency economy, measure the net result rather than multiplying displayed nominal rates alone. Fees and integer rounding can change the behavior of a conversion chain, particularly at small quantities. Keep the calculation in the game's declared units and avoid assuming fractional items exist when the inventory supports only whole units.
+
 ## Prices aren't always fixed
 
 An NPC price can be set by the designer. A market price can depend on supply, demand, available substitutes and which players can trade. A high asking price isn't evidence that an item actually sold for that amount.

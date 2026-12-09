@@ -32,6 +32,24 @@ An ability that restores one energy per hit and an ability that hits several ene
 
 Test build performance across encounter types, player skill and progression stages. A build that excels in one boss fight might struggle in a long traversal section. If every encounter tests the same strength, specialization becomes a disguised ranking.
 
+### Compare builds across a set of activities
+
+Imagine three field-specialist loadouts with equal equipment budgets. One emphasizes carrying supplies, one emphasizes crossing difficult terrain and one offers a balance of both. In a fictional test gym, measure the time required to deliver a fixed parcel and to reach a survey point. Assume every loadout can complete both tasks.
+
+| Build | Delivery time | Survey time |
+|---|---:|---:|
+| Carrier | 20 s | 40 s |
+| Climber | 40 s | 20 s |
+| Generalist | 28 s | 28 s |
+
+For one delivery and one survey, the generalist takes 56 seconds, compared with 60 for either specialist. For three deliveries and one survey, the carrier takes 100 seconds, the climber 140 and the generalist 112. For one delivery and three surveys, the climber takes 100 seconds.
+
+No build is universally fastest across these activity mixes. This assumes time is the only measured cost and ignores switching, risk and player preference. It illustrates why an isolated equipment comparison can be misleading.
+
+Record which activities the actual campaign supplies and how often players can change equipment. If specialization is permanent, a player needs enough information about the future demands to make the intended commitment. If equipment can be changed freely before every task, the decision may instead become selecting the appropriate tool for each situation.
+
+A build can also express a preferred play style without being the fastest. Evaluate its intended contribution alongside efficiency, and check whether the game gives that contribution a meaningful place.
+
 ## Support learning and change
 
 Players often choose a talent before understanding the system that uses it. Consider previewing abilities, offering practice situations or allowing reasonably accessible respecialization. Expensive permanent choices can discourage curiosity, especially when a misleading description makes a poor choice irreversible.

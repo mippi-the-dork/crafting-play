@@ -41,6 +41,23 @@ The basket price rose by 20%. A balance of 120 coins buys two baseline baskets b
 
 This tiny example is not a market-wide inflation measure. A real index needs a representative basket, comparable items and clear weighting. Trade volume, missing listings and changes in quality matter.
 
+### Distinguish aggregate growth from purchasing power
+
+A fictional population contains four accounts with balances of 10, 10, 20 and 360 coins. The total balance is 400 and the mean is 100. The median is 15. One account holds 90% of the total supply.
+
+Suppose a required tool costs 20 coins. Only two of the four accounts can afford it, despite the mean balance being five times its price. If the price rises to 30 while balances remain unchanged, only one account can afford it.
+
+| Tool price | Accounts able to afford |
+|---:|---:|
+| 20 | 2 of 4 |
+| 30 | 1 of 4 |
+
+The example is deliberately small and is not evidence about any live economy. It illustrates why total supply, average balance and affordability answer different questions.
+
+A designer could introduce a high-cost optional sink that appeals to players with large reserves without increasing the cost of a basic progression requirement. That may reduce some reserves, but it does not guarantee that prices or player behavior will change as intended. Observe actual participation and spending.
+
+Compare cohorts by progression and account age. Record the share able to afford relevant goods, the time required to earn them and whether their acquisition is mandatory. Avoid treating a large total balance as sufficient proof of inflation. Price changes, trade volume, available goods and purchasing behavior need their own evidence.
+
 ## Don't balance around an average player
 
 A hundred players may hold 1,000 gold each on average even if most have very little and a few hold enormous reserves. Inspect distributions, median and percentiles. Compare accounts of similar age and progression. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
