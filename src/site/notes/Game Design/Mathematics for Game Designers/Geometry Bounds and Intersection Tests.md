@@ -79,6 +79,10 @@ An area effect is represented by a circle of radius 2 meters centered at the ori
 
 A point at (1.9,1.9) passes the square test. Its squared distance from the origin is 7.22, which exceeds the circle's squared radius of 4. It is not inside the circular effect.
 
+![ The point (1.9, 1.9) is inside the bounding square but outside the circular effect. ](/img/crafting-play/circle-broad-phase.svg)
+
+The point (1.9, 1.9) is inside the bounding square but outside the circular effect.
+
 | Point | Square filter | Circle test |
 |---|---|---|
 | (0,0) | Pass | Pass |

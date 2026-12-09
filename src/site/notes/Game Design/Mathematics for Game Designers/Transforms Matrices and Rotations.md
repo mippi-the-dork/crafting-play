@@ -107,6 +107,10 @@ $$
 
 The local position (2,0) becomes the world position (10,6). The forward direction becomes (0,1), not (10,5).
 
+![ Rotation changes the forward direction; translation moves the origin and socket but does not add to the direction vector. ](/img/crafting-play/position-direction-transform.svg)
+
+Rotation changes the forward direction; translation moves the origin and socket but does not add to the direction vector.
+
 | Input | World result |
 |---|---|
 | Local origin (0,0) | Position (10,4) |

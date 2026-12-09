@@ -91,6 +91,10 @@ $$
 
 The parameter before clamping is 24/36, or two thirds. The closest point is $Q=(4,0)$, so the player is three meters from the rail.
 
+![ The perpendicular projection of P onto the segment is Q, four meters from A and three meters from P. ](/img/crafting-play/segment-projection.svg)
+
+The perpendicular projection of P onto the segment is Q, four meters from A and three meters from P.
+
 | Player position | Closest rail point | Distance |
 |---|---|---:|
 | (4, 3) | (4, 0) | 3 m |

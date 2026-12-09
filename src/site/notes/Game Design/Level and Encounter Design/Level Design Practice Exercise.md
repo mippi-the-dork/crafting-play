@@ -14,17 +14,18 @@ The intended experience is choosing a route based on time, energy and the option
 
 ## Paper layout
 
-```text
-         Y
-       /   \
-E --- J     R ---> X
-       \   /
-         H
-         |
-         S
+```mermaid
+flowchart TD
+    E["E: Entry"] --- J["J: Junction"]
+    J --- Y["Y: Yard"]
+    J --- H["H: Service hall"]
+    Y --- R["R: Relay"]
+    H --- R
+    H --- S["S: Store"]
+    R -->|Active relay| X["X: Exit"]
 ```
 
-The spatial drawing is schematic. The table defines the actual graph: E connects to J, J to Y and H, Y and H to R, H to S, and R to X. All connections are bidirectional except R to X, which ends the game. No other connections exist.
+The diagram is schematic, not a scale drawing. The table defines the actual graph: E connects to J, J to Y and H, Y and H to R, H to S, and R to X. All connections are bidirectional except R to X, which ends the game. No other connections exist.
 
 Start at E with 10 time units, 5 energy units, relay inactive and salvage uncollected. The maximum energy is 5. Travel costs apply in either direction where permitted.
 
@@ -41,19 +42,6 @@ Start at E with 10 time units, 5 energy units, relay inactive and salvage uncoll
 At R, activating the relay costs one time unit and no energy. It can only happen once and remains active when you leave. At S, collecting the optional salvage costs one time unit and no energy. It can only happen once. The exit is available only after relay activation. Entering X wins and ends play. Salvage is a separate optional achievement, not a win requirement.
 
 Choose a legal action and pay its full costs before changing state. If you can't pay, nothing changes. You may end an action with zero time or energy. If no sequence of legal actions can reach the exit, you lose even if other actions are still legal. For a paper session, stop at that point if it can be established, or when the player chooses to give up or cannot perform another legal action. Record voluntary stops separately from known losses. All rules and costs are public.
-
-The graph represents the same seven places and legal connections as the paper layout. It is not a scale drawing. Time and energy costs remain in the table.
-
-```mermaid
-flowchart TD
-    E["Entry"] --- J["Junction"]
-    J --- Y["Yard"]
-    J --- H["Service hall"]
-    Y --- R["Relay"]
-    H --- R
-    H --- S["Store"]
-    R -->|Active relay| X["Exit"]
-```
 
 ## Verify the routes
 

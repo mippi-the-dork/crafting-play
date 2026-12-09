@@ -82,7 +82,11 @@ $$
 \text{Area}=\tfrac12\lVert(B-A)\times(C-A)\rVert=6\ \mathrm{m}^2
 $$
 
-Reversing B and C changes the normal's sign but not the area. If all three points lie on a line, the area is zero and a unit surface normal cannot be obtained from this cross product.
+Reversing B and C changes the normal's sign but not the area.
+
+![ The triangle covers half of the 4 by 3 meter parallelogram. Its normal points out of the page for the stated vertex order. ](/img/crafting-play/triangle-area.svg)
+
+The triangle covers half of the 4 by 3 meter parallelogram. Its normal points out of the page for the stated vertex order. If all three points lie on a line, the area is zero and a unit surface normal cannot be obtained from this cross product.
 
 | Triangle | Area | Normal from the stated order |
 |---|---:|---|

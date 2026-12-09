@@ -99,7 +99,11 @@ The angular speed is $\pi/3$ radians per second, or 60 degrees per second. The l
 | 3 s | 180° | 3 pi m |
 | 6 s | 360° | 6 pi m |
 
-The straight-line displacement after half a revolution is six meters, not the approximately 9.425 meters traveled along the arc. Choose the measure that answers the question. An encounter designer investigating movement speed needs the arc distance; an interaction-radius check needs the straight-line distance between positions.
+The straight-line displacement after half a revolution is six meters, not the approximately 9.425 meters traveled along the arc.
+
+![ After half a revolution, distance traveled along the arc is 3π meters, while displacement magnitude is 6 meters. ](/img/crafting-play/arc-displacement.svg)
+
+After half a revolution, distance traveled along the arc is 3π meters, while displacement magnitude is 6 meters. Choose the measure that answers the question. An encounter designer investigating movement speed needs the arc distance; an interaction-radius check needs the straight-line distance between positions.
 
 If the radius doubles while the period stays fixed, tangential speed doubles. To preserve the original tangential speed, double the period.
 
