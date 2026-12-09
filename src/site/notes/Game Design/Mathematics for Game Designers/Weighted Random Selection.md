@@ -124,3 +124,13 @@ A designer editing an item's weight should be able to inspect both its local cha
 If a selected category has no eligible items, decide whether the system rejects the reward request, substitutes a fallback or resamples categories. Each policy can change the final distribution. Do not simply multiply the original category weights after eligibility has changed.
 
 Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|conditional probability]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|reward design]].
+
+## Reusable worksheet: Probability and rewards
+
+[Download the probability and rewards worksheet (CSV)](/downloads/probability-rewards.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Nonnegative weights with positive total; one independent draw. Fractions between zero and one represent probabilities.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

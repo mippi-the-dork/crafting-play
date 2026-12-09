@@ -38,3 +38,7 @@ Baseline: 527019c9a92782fd9b9af779d4af9090c2392a5c. CI run 48402538436 passed, i
 ## Revision 63.52
 
 Extend the existing Play Lab registry from nine to 21 tools. Add ten numerical and reasoning models plus playable Switchyard Nine and Relay Annex exercises. Preserve the written rules and JavaScript-free examples. Add model regression tests and retain existing registration tests. Solution analysis is optional for the playable exercises. Model assertions executed against the staged JavaScript; CI and actual browser interaction require separate verification. No maturity changes.
+
+## Revision 63.53
+
+Add eight standalone formula-based CSV worksheets and link each to its relevant chapter and the spreadsheet model collection. Preserve all four existing XLSX downloads and Google Sheets links. A formatted eight-sheet XLSX companion was generated and checked separately in the chat runtime; the connector does not accept the generated file reference for GitHub binary uploads, so it is not part of this repository revision. The CSVs contain input guards where appropriate and default verification fixtures. Existing workbook formula audits, spreadsheet-application import tests, and production dependency/specialist scheduling and full puzzle state-enumeration worksheets remain outstanding. No maturity changes.

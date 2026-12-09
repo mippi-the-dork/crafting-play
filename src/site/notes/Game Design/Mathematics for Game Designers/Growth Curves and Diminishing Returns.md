@@ -147,3 +147,13 @@ Diminishing marginal efficiency can occur even when the benefit per purchase sta
 The calculation doesn't establish whether the later upgrade is undesirable. Two extra slots might allow a particular equipment combination or eliminate an important inventory constraint. Discrete thresholds can make a small numerical benefit valuable.
 
 Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios|ratios]] to compare the investments. Inspect the player decisions at each threshold rather than evaluating the curve only by its visual shape.
+
+## Reusable worksheet: Progression modeling
+
+[Download the progression modeling worksheet (CSV)](/downloads/progression-modeling.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Price rounds from original base; compare marginal gain in fraction units.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

@@ -97,3 +97,20 @@ The four-unit difference is small in this example, but it changes the cumulative
 Keep raw calculations visible in a supporting column if the displayed sheet rounds numbers for readability. Display formatting doesn't necessarily change the underlying value used by another formula.
 
 See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource sinks]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]].
+
+## Downloadable model collection
+
+Use these small formula-based CSV worksheets as starting points for your own design models. They are intentionally separate so you can import only the model you need. Preserve row positions because formulas refer to fixed input cells. CSV does not retain workbook formatting or validation.
+
+| Worksheet | Default verification fixture |
+|---|---|
+| [Combat balancing](/downloads/combat-balancing.csv) | 48 DPS, four hits, one second |
+| [Movement metrics](/downloads/movement-metrics.csv) | 4.5 m approach; 4.899 m/s entry speed |
+| [Probability and rewards](/downloads/probability-rewards.csv) | 30% / 70%; expected value 3.6 |
+| [Progression modeling](/downloads/progression-modeling.csv) | Price 20; benefit 50% |
+| [Playtest outcomes](/downloads/playtest-analysis.csv) | 60% documented, 70.6% complete-case, 75% upper bound |
+| [Feature capacity](/downloads/feature-capacity.csv) | 136 hours net capacity and effort |
+| [Tooling investment](/downloads/tooling-investment.csv) | 30 variants to break even; 144 minutes saved |
+| [Puzzle recovery margin](/downloads/puzzle-recovery.csv) | Six actions remain, zero recovery margin |
+
+The original four downloadable XLSX workbooks and the existing Google Sheets exercises remain available through their current chapters. Validate any model against your own gameplay rules before using it to make production decisions.

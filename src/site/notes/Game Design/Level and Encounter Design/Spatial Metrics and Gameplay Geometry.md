@@ -130,3 +130,13 @@ movement-approach
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and [modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular).
 - Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
+
+## Reusable worksheet: Movement metrics
+
+[Download the movement metrics worksheet (CSV)](/downloads/movement-metrics.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Constant acceleration from rest; stopping begins at achieved entry speed.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

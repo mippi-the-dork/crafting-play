@@ -95,3 +95,13 @@ For a small example, A can reach B or C in one action. B can reach the goal in o
 This is a useful distinction for designing recovery, hints and optional mastery conditions. It doesn't establish whether a player knows the optimal route. If actions have different costs, use an appropriate weighted search instead of treating every transition equally.
 
 Apply the method to [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine]] and compare the result with [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph reachability]].
+
+## Reusable worksheet: Puzzle recovery margin
+
+[Download the puzzle recovery margin worksheet (CSV)](/downloads/puzzle-recovery.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Use a verified shortest-path distance from the current state. This sheet does not enumerate states.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

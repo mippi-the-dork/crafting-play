@@ -117,3 +117,13 @@ Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Outcome distributions]] distinguishes expected damage from the number of attempts required to defeat a target. [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Balance models]] help keep the assumptions visible.
+
+## Reusable worksheet: Combat balancing
+
+[Download the combat balancing worksheet (CSV)](/downloads/combat-balancing.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Positive damage, interval and health; first shot at one full interval; no misses or reloads.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

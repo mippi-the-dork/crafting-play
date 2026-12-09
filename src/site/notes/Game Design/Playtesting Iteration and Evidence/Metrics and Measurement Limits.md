@@ -129,3 +129,13 @@ missing-outcomes
 [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|Expected value and distributions]] explains why averages don't capture every meaningful outcome. Keep modeled expectations distinct from observed samples.
 
 Return-rate comparisons need an explicit eligible cohort and complete observation windows. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
+
+## Reusable worksheet: Playtest outcomes
+
+[Download the playtest outcomes worksheet (CSV)](/downloads/playtest-analysis.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Fractions are not confidence intervals. Unknown outcomes are distinct from observed failures.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

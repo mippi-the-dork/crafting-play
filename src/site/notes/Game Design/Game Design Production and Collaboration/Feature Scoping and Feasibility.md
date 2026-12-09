@@ -112,3 +112,13 @@ The estimates describe effort, not calendar duration. Several disciplines may be
 List supported contexts as part of the scope. For every proposed addition, ask whether it needs new behavior, new authoring support, new verification or all three. Establish what happens in unsupported situations so other designers do not accidentally rely on them.
 
 Use [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs production specifications]] when turning the ladder into a supported feature.
+
+## Reusable worksheet: Feature capacity
+
+[Download the feature capacity worksheet (CSV)](/downloads/feature-capacity.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Use nonnegative hours; aggregate capacity is not a schedule. Check dependencies and each specialist separately.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

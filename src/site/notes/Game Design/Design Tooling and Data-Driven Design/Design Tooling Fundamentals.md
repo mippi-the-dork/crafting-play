@@ -82,3 +82,13 @@ Agree on the intended authoring frequency, the range of valid variation and who 
 ```play-lab
 tooling-investment
 ```
+
+## Reusable worksheet: Tooling investment
+
+[Download the tooling investment worksheet (CSV)](/downloads/tooling-investment.csv).
+
+Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
+
+Nonnegative inputs and positive manual authoring cost; verification remains in both approaches.
+
+Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
