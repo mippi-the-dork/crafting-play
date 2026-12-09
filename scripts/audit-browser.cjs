@@ -1,7 +1,7 @@
 /* Browser smoke audit of the built site. Playwright installed separately in CI. */
 "use strict";
 const fs=require("node:fs"),path=require("node:path"),http=require("node:http");
-const {chromium}=require("playwright");
+
 const {parse}=require("node-html-parser");
 const {labs}=require("../src/site/scripts/play-lab-models");
 const root=path.resolve("dist");
@@ -21,6 +21,7 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  for(const p of candidates.filter(p=>p.ids.length))selected.set(p.url,p);
  for(const predicate of [p=>p.diagram>0,p=>p.math>0])for(const p of candidates.filter(predicate).sort((a,b)=>a.url.localeCompare(b.url)).filter((_,i)=>i%Math.max(1,Math.floor(candidates.filter(predicate).length/8))===0).slice(0,8))selected.set(p.url,p);
  const seen=new Set();
+ const {chromium}=require("playwright");
  browser=await chromium.launch({headless:true});
  for(const width of report.viewports){
  const context=await browser.newContext({viewport:{width,height:900},reducedMotion:"reduce"});
@@ -60,7 +61,7 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  if(width===1440&&id==="relay-annex"){for(const name of ["Go to Junction","Go to Hall","Go to Store","Collect salvage","Go to Hall","Go to Relay","Activate relay","Go to Exit"])await lab.getByRole("button",{name,exact:true}).click();if(!(await output.innerText()).includes("Completed."))issue("puzzle-completion",{id});await resetButton.click();}
  }
  report.labs.push({url:entry.url,width,id,ready,rangeCount,changed,reset,unlabelled,overflow});
- if(!ready||!reset||unlabelled||overflow)issue("lab-smoke",{url:entry.url,width,id,ready,reset,unlabelled,overflow});
+ if(!ready||!reset||unlabelled||overflow||(rangeCount>0&&changed===0))issue("lab-smoke",{url:entry.url,width,id,ready,reset,unlabelled,overflow});
  }
  }catch(e){issue("page-test",{url:entry.url,width,error:e.message.slice(0,500)});}
  for(const error of errors)issue("javascript",{url:entry.url,width,error});
@@ -75,5 +76,5 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  report.downloads.push({url,status:r.status,bytes:data.length,valid});if(!valid)issue("download",{url});
  }
  }catch(e){issue("audit-infrastructure",{error:e.message});}
- finally{if(browser)await browser.close();server.close();fs.writeFileSync("browser-audit.json",JSON.stringify(report,null,2)+"\n");console.log(JSON.stringify({pages:report.pages.length,labs:report.labs.length,downloads:report.downloads.length,issues:report.issues.length}));if(report.issues.length)process.exitCode=1;}
+ finally{if(browser)await browser.close().catch(e=>issue("browser-close",{error:e.message}));server.close();fs.writeFileSync("browser-audit.json",JSON.stringify(report,null,2)+"\n");console.log(JSON.stringify({pages:report.pages.length,labs:report.labs.length,downloads:report.downloads.length,issues:report.issues.length}));if(report.issues.length)process.exitCode=1;}
 })();
