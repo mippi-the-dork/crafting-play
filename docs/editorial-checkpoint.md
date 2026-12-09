@@ -1,0 +1,32 @@
+# Crafting Play editorial checkpoint
+
+## Revision 63.50
+
+Baseline commit: 692ba99392dca72514c67aa8980ff7896a1f60e0 (63.49).
+
+This is a newly established repository-side record, not a recovered copy of the earlier canonical checkpoint or maturity register.
+
+### Inventory
+
+- 451 Markdown notes in src/site/notes; no notes deleted or added by this pass.
+- 346 chapters expanded across revisions 63.31–63.49, approximately 87,261 additional words (carried forward from prior revision reports, not independently recounted).
+- 48 framework/model pages, 25 genre pages, 20 theory pages, 5 learning pages, 4 workbook/tool pages and 3 other pages outside that expansion count.
+- Nine registered play labs; four XLSX files in src/site/downloads.
+- No checkpoint, maturity or register filenames found in the baseline tree.
+
+### Source review
+
+Read 59 pages: all 48 framework/model pages, all five learning pages, all four workbook/tool pages, Welcome and Author Notes. A targeted scan found 54 Needs Polish, three Early Development, one In Development and one without a matching bold Status label. No missing explicit qualified wiki targets or candidate fenced ASCII diagrams were found by that limited scan. Two play-lab uses appeared in the learning pages. These results do not establish full site coverage or publication maturity.
+
+### Changes
+
+- Add a read-only source inventory command: npm run audit:content. For clean JSON use node scripts/audit-content.cjs.
+- Align GitHub CI with the declared Node 22 engine; use npm ci; generate and upload the inventory; run existing tests and build the site.
+- Keep audit results diagnostic rather than blocking publication on legacy content findings.
+- Keep this checkpoint outside the published notes folder.
+
+### Next work
+
+Review the generated inventory before converting diagrams or fixing links. Verify heading fragments, short wiki targets, rendered diagrams, responsive widths, downloads and external references separately. Extend the existing play-lab system rather than creating another one. Audit actual workbook formulas and reconcile the prior canonical maturity register before changing classifications. Assess individual pages against publication criteria, not size alone.
+
+No chapter status or public content was changed. The original tracking documents have not been recovered. CI execution, complete source scan results and browser verification must be confirmed separately.

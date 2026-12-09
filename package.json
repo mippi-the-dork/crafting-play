@@ -12,7 +12,8 @@
         "build:sass": "sass src/site/styles:dist/styles --style compressed",
         "get-theme": "node src/site/get-theme.js",
         "build": "npm-run-all get-theme --parallel build:*",
-        "test": "vitest run --exclude \"src/plugins/!(dg-*)/**\""
+        "test": "vitest run --exclude \"src/plugins/!(dg-*)/**\"",
+        "audit:content": "node scripts/audit-content.cjs"
     },
     "keywords": [],
     "author": "",
