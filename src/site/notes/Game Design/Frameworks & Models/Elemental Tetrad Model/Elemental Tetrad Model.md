@@ -6,7 +6,7 @@
 
 A perfectly tuned combat system can still feel terrible if the animation hides when an attack becomes dangerous. A beautifully lit level can be impossible to navigate. A great story can ask players to behave in a way the reward system actively discourages.
 
-Jesse Schell's Elemental Tetrad gives you four ways to look at these problems. In [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), Schell describes mechanics, story, aesthetics and technology as interdependent elements of a game. None automatically gets priority over the others. His diamond diagram arranges the elements by how visible they tend to be to the player, not by importance or by the order in which a team should build them.
+Jesse Schell's Elemental Tetrad gives you four ways to look at these problems. In [*The Art of Game Design: A Book of Lenses*, third edition (publisher information)](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), Schell describes mechanics, story, aesthetics and technology as interdependent elements of a game. None automatically gets priority over the others. His diamond diagram arranges the elements by how visible they tend to be to the player, not by importance or by the order in which a team should build them.
 
 ## The four elements
 

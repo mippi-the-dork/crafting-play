@@ -572,7 +572,7 @@ Distinguish the emotion a challenge is intended to evoke from the functional dem
 - Dillon, Roberto (2011). [*The 6-11 Framework: A New Approach to Video Game Analysis and Design*](https://researchonline.jcu.edu.au/24659/). GAMEON Asia 2011, 25-29.
 - Dillon, Roberto (2020). *Analyzing Games with the AGE and 6-11 Frameworks*. In *The Digital Gaming Handbook*, 3-17. CRC Press.
 - Teoh, Ai Ni, Divjyot Kaur, Roberto Dillon and Dayana Hristova (2020). *Developing Gaming Instinctual Motivation Scale (GIMS): Item Development and Pre-Testing*. In *Game User Experience and Player-Centered Design*, 163-182. Springer.
-- Teoh, Ai Ni, Roberto Dillon and Divjyot Kaur (2023). *The Validation and Psychometric Properties of the Gaming Instinctual Motivation Scale*. European Journal of Investigation in Health, Psychology and Education, 13(9), 1895-1908.
+- Teoh, Ai Ni, Roberto Dillon and Divjyot Kaur (2023). [*The Validation and Psychometric Properties of the Gaming Instinctual Motivation Scale*](https://doi.org/10.3390/ejihpe13090137). European Journal of Investigation in Health, Psychology and Education, 13(9), 1895-1908.
 
 Selected game references for the examples:
 

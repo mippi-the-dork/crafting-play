@@ -83,6 +83,7 @@ Turn an enjoyment-review criterion into a question that can be investigated with
 
 ## Further reading
 
+- Sweetser, Penelope, Daniel Johnson, Peta Wyeth, Aiman Anwar, Yan Meng and Anne Ozdowska (2017). [*GameFlow in Different Game Genres and Platforms*](https://doi.org/10.1145/3034780). A follow-up investigation across additional genres and platforms, not a universal numerical measure of enjoyment.
 - Sweetser, Penelope and Peta Wyeth. *GameFlow: A Model for Evaluating Player Enjoyment in Games*. ACM Computers in Entertainment, Vol. 3, No. 3, 2005, Article 3A, sections 3-5.
 
 [^gameflow]: Sweetser and Wyeth (2005), [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253), Computers in Entertainment 3(3), Section 4. The original evaluation was a review of two games, not a controlled test of a universal enjoyment score.
