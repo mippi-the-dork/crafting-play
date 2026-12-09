@@ -89,7 +89,7 @@ $$
 Q=A+td
 $$
 
-The parameter before clamping is 24/36, or two thirds. The closest point is $Q=(4,0)$, so the player is three meters from the rail.
+The parameter before clamping is 24/36, or two thirds. Here $t$ is a dimensionless segment fraction, not time; the numerator and denominator both have squared-distance units. The closest point is $Q=(4,0)$, so the player is three meters from the rail.
 
 ![ The perpendicular projection of P onto the segment is Q, four meters from A and three meters from P. ](/img/crafting-play/segment-projection.svg)
 
@@ -99,7 +99,7 @@ The perpendicular projection of P onto the segment is Q, four meters from A and 
 |---|---|---:|
 | (4, 3) | (4, 0) | 3 m |
 | (-2, 0) | (0, 0) | 2 m |
-| (8, 1) | (6, 0) | sqrt(5) m |
+| (8, 1) | (6, 0) | $\sqrt{5}$ m |
 
 Clamping is what turns the infinite line into a finite segment. If the rail has zero length, avoid division by zero and treat it as the point A under this model.
 

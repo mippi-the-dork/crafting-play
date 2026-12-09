@@ -98,7 +98,7 @@ $$
 R=T_n\left(1-\frac{e}{T_o}\right)
 $$
 
-This expression assumes the original timer is in progress, with a positive interval and elapsed time between zero and the old interval.
+This expression assumes both intervals are strictly positive and elapsed time is between zero and the old interval. At the old interval boundary, resolve the scheduled event according to the defined ordering rule before applying a new interval. A zero interval is not a finite repeating timer.
 
 If the effect instead changes the interval to four seconds, preserving fraction gives two seconds remaining, restarting gives four and preserving absolute remaining time gives one. Re-evaluating elapsed time against the new interval gives three seconds.
 

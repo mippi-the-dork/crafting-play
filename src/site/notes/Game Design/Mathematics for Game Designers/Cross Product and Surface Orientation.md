@@ -14,7 +14,7 @@ For a and b, the cross product a × b is perpendicular to both. Its magnitude is
 | (0, 1, 0) × (1, 0, 0) | (0, 0, -1) |
 | (1, 0, 0) × (2, 0, 0) | (0, 0, 0) |
 
-Swapping the operands reverses the resulting vector. Parallel or antiparallel vectors return zero, so there's no unique perpendicular direction to normalize from this operation. Check the engine's orientation conventions before using the sign as a gameplay rule.
+Swapping the operands reverses the resulting vector. Parallel or antiparallel vectors, or a zero operand, return zero, so there's no unique perpendicular direction to normalize from this operation. Check the engine's orientation conventions before using the sign as a gameplay rule.
 
 ## 2D side test
 
@@ -38,7 +38,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 ## Construct a direction perpendicular to a surface
 
-The cross product takes two 3D vectors and creates a vector perpendicular to both if they aren't parallel. In the convention used here,
+The cross product takes two 3D vectors and creates a vector perpendicular to both when they are linearly independent. If either vector is zero, or the vectors are parallel or antiparallel, the result is zero and cannot define a direction. In the convention used here,
 
 $$
 \mathbf{a}\times\mathbf{b}=

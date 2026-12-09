@@ -130,9 +130,9 @@ xychart-beta
     line [40,22.5,10,2.5,0]
 ```
 
-The linear curve loses five damage per meter throughout the interval. The quadratic curve loses damage more rapidly near the origin and more slowly near its outer boundary. Its derivative within the interval is $-10(1-d/8)$ damage per meter.
+The linear curve loses five damage per meter throughout the interval. The quadratic curve loses damage more rapidly near the origin and more slowly near its outer boundary. Its derivative in the interior of the interval is $-10(1-d/8)$ damage per meter. The clamped extension has zero slope outside the authored range, and the slope at a boundary may be undefined.
 
-The quadratic curve therefore makes close positioning more valuable in this example. Whether that creates interesting decisions depends on enemy behavior, mobility, health breakpoints and the alternatives available to the player.
+The quadratic curve therefore penalizes moving away from point-blank range more strongly near the origin. At the far boundary, its local slope is shallower than the linear curve's, even though its damage is lower throughout the interior. Whether that creates interesting decisions depends on enemy behavior, mobility, health breakpoints and the alternatives available to the player.
 
 Inspect actual hit thresholds after choosing a curve. See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome models]].
 

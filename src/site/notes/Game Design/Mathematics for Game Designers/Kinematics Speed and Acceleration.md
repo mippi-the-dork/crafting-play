@@ -102,7 +102,7 @@ A vehicle moves at 12 m/s. After a warning appears, there is a delay of 0.25 sec
 The distance traveled during the delay is $v\tau$. The braking distance is $v^2/(2a)$.
 
 $$
-d_{total}=v\tau+\frac{v^2}{2a}
+d_{\text{total}}=v\tau+\frac{v^2}{2a}
 $$
 
 For the stated values, the reaction distance is three meters and the braking distance is twelve meters. Total stopping distance is fifteen meters, and the total elapsed time is 2.25 seconds.
@@ -113,7 +113,7 @@ For the stated values, the reaction distance is three meters and the braking dis
 | 12 m/s | 3 m | 12 m | 15 m |
 | 18 m/s | 4.5 m | 27 m | 31.5 m |
 
-The braking portion grows quadratically with speed under this model. Doubling the speed quadruples the braking distance, even though the delay distance only doubles.
+Here $v$ is nonnegative initial speed, $\tau$ is nonnegative delay in seconds, and $a$ is a strictly positive braking magnitude, not signed acceleration. The braking portion grows quadratically with speed under this model. Doubling the speed quadruples the braking distance, even though the delay distance only doubles.
 
 This helps establish preliminary spacing for racing hazards, moving platforms and traversal warnings. It is not a claim about real-world driver reaction times. The fictional delay could represent input buffering, animation commitment or a designer-authored response delay.
 

@@ -117,7 +117,7 @@ With independent draws and replacement, the corresponding chance is $1-0.7^2=0.5
 | 1 | 46.67% | 42% |
 | 2 | 6.67% | 9% |
 
-The exact probabilities in the first column sum to one; the displayed rounded values may sum to 100.01%.
+The exact probabilities in the first column are $7/15$, $7/15$ and $1/15$. They sum to one; the displayed rounded values sum to 100.01%.
 
 Without replacement, the first draw changes the composition of the bag and therefore the next probability. Drawing a useful reward reduces the chance of another useful reward immediately afterward.
 

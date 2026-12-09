@@ -117,9 +117,9 @@
     }
     return rows;
   }
-  function benefit(investment,half) { return 100*investment/(investment+half); }
-  function effectiveHealth(investment,half,health=100) { return health*(1+investment/half); }
-  function stopping(speed,brake) { return { time:speed/brake,distance:speed*speed/(2*brake) }; }
+  function benefit(investment,half) { if(![investment,half].every(Number.isFinite)||investment<0||half<=0)throw new RangeError("Invalid benefit parameters.");return 100*investment/(investment+half); }
+  function effectiveHealth(investment,half,health=100) { if(![investment,half,health].every(Number.isFinite)||investment<0||half<=0||health<0)throw new RangeError("Invalid effective health parameters.");return health*(1+investment/half); }
+  function stopping(speed,brake) { if(![speed,brake].every(Number.isFinite)||speed<0||brake<=0)throw new RangeError("Invalid braking parameters.");return { time:speed/brake,distance:speed*speed/(2*brake) }; }
   function directional(angle,half,distance,range) {
     const dot = Math.cos(angle*Math.PI/180), threshold = Math.cos(half*Math.PI/180);
     return { dot, threshold, angular:distance > 0 && dot >= threshold-1e-12, inRange:distance > 0 && distance <= range, eligible:distance > 0 && distance <= range && dot >= threshold-1e-12 };
@@ -128,14 +128,14 @@
 
   function projection(x,y) { const q=Math.max(0,Math.min(6,x));return {q,distance:Math.hypot(x-q,y)}; }
   function falloff(d) {const f=Math.max(0,Math.min(1,1-d/8));return {linear:40*f,quadratic:40*f*f};}
-  function halfLife(t,h) {return 10*2**(-t/h);}
-  function approach(v,a,d) {return {required:v*v/(2*a),speed:Math.min(v,Math.sqrt(2*a*d))};}
+  function halfLife(t,h) {if(!Number.isFinite(t)||t<0||!Number.isFinite(h)||h<=0)throw new RangeError("Expected nonnegative elapsed time and positive half-life.");return 10*2**(-t/h);}
+  function approach(v,a,d) {if(![v,a,d].every(Number.isFinite)||v<0||a<=0||d<0)throw new RangeError("Invalid movement parameters.");return {required:v*v/(2*a),speed:Math.min(v,Math.sqrt(2*a*d))};}
   function clues(a,b,c) {return ["A","B","C"].filter(x=>(!a||x!=="A")&&(!b||x!=="A")&&(!c||x!=="B"));}
-  function investment(n,setup,manual,verify) {return {manual:n*(manual+verify),tool:setup*60+n*verify,breakEven:Math.ceil(setup*60/manual)};}
+  function investment(n,setup,manual,verify) {if(!Number.isSafeInteger(n)||n<0||![setup,manual,verify].every(v=>Number.isFinite(v)&&v>=0))throw new RangeError("Invalid authoring inputs.");return {manual:n*(manual+verify),tool:setup*60+n*verify,breakEven:manual===0?(setup===0?0:null):Math.ceil(setup*60/manual)};}
   function threshold(s) {return {guaranteed:Number(s+6>=8),variable:(Number(s>=8)+Number(s+12>=8))/2};}
   function reinforcing(rate,n=8) {let stock=10;return Array.from({length:n+1},(_,i)=>{if(i)stock+=5+stock*rate/100;return [i,stock];});}
   function signalBench(press,buffer,delay,opening) {const t=Math.max(press,opening);return t<=6&&t<=press+buffer?{accepted:t,confirmed:t+delay}:null;}
-  function missingOutcomes(completed,missing,total=20) {if(completed<0||missing<0||completed+missing>total||total<=0)throw new RangeError("Invalid counts");return {known:total-missing,lower:completed/total,upper:(completed+missing)/total,completeCase:total===missing?null:completed/(total-missing)};}
+  function missingOutcomes(completed,missing,total=20) {if(![completed,missing,total].every(Number.isSafeInteger)||completed<0||missing<0||completed+missing>total||total<=0)throw new RangeError("Invalid counts");return {known:total-missing,lower:completed/total,upper:(completed+missing)/total,completeCase:total===missing?null:completed/(total-missing)};}
   const gridEdges=[[1,3],[0,2,4],[1,5],[0,4,6],[1,3,5,7],[2,4,8],[3,7],[4,6,8],[5,7]];
   function switchStart(){return {p:0,mode:0,seals:0,actions:0};}
   function switchGoal(s){return s.p===8&&s.seals===3;}

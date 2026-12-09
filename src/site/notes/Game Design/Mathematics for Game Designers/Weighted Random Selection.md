@@ -105,7 +105,7 @@ weighted-rewards
 
 A reward system first selects a category, then selects an item within that category. The equipment category has weight 3 and the materials category has weight 7. Inside equipment, a sword has weight 1 and a shield has weight 2.
 
-The sword's final probability is the probability of choosing equipment multiplied by its conditional probability within that category.
+The sword's final probability is the probability of choosing equipment multiplied by its conditional probability within that category. The equipment category must have at least one eligible item with positive weight for this conditional probability to be defined.
 
 $$
 P(\text{sword})=\frac3{10}\frac1{3}=\frac1{10}

@@ -154,6 +154,6 @@ Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|
 
 Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
 
-Price rounds from original base; compare marginal gain in fraction units.
+Price rounds from original base; compare marginal gain in fraction units. The displayed percentage-point benefit in the chapter is 100 times the worksheet's benefit fraction. For example, a fraction of 0.5 means 50 percentage points of benefit. The next-ten-unit gain of approximately 0.04545 means about 4.545 percentage points.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.

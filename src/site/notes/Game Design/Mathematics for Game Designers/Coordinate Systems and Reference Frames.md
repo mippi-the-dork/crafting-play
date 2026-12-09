@@ -83,10 +83,10 @@ A character stands on a conveyor moving east at 3 m/s. The character walks west 
 Let east be positive. All velocities use the same axes and units.
 
 $$
-v_{world}=v_{platform}+v_{relative}
+v_{\text{world}}=v_{\text{platform}}+v_{\text{relative}}
 $$
 
-| Platform velocity | Relative walking velocity | World velocity |
+| Platform velocity (m/s) | Relative walking velocity (m/s) | World velocity (m/s) |
 |---:|---:|---:|
 | 3 | 0 | 3 |
 | 3 | -2 | 1 |

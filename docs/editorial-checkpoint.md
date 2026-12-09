@@ -42,3 +42,7 @@ Extend the existing Play Lab registry from nine to 21 tools. Add ten numerical a
 ## Revision 63.53
 
 Add eight standalone formula-based CSV worksheets and link each to its relevant chapter and the spreadsheet model collection. Preserve all four existing XLSX downloads and Google Sheets links. A formatted eight-sheet XLSX companion was generated and checked separately in the chat runtime; the connector does not accept the generated file reference for GitHub binary uploads, so it is not part of this repository revision. The CSVs contain input guards where appropriate and default verification fixtures. Existing workbook formula audits, spreadsheet-application import tests, and production dependency/specialist scheduling and full puzzle state-enumeration worksheets remain outstanding. No maturity changes.
+
+## Revision 63.54
+
+Previous CI run 48412130819 succeeded. Targeted mathematical source audit and consistency pass: clarify units, domains, clamping, exact probability fractions, starting resources, and elapsed-time interpretations in the mathematics chapters. Add domain checks to the shared models and regression tests; guard feature capacity, tooling investment and puzzle recovery CSV calculations against invalid inputs. Executed 1329 direct model/independent calculation assertions. CSV formula execution in Excel, actual MathJax/Mermaid rendering, and exhaustive audit of every mathematical example outside the mathematics study path remain outstanding. No maturity changes. The original four XLSX files remain unchanged.

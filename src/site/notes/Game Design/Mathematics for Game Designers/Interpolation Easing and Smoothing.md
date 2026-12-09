@@ -118,7 +118,7 @@ $$
 $$
 
 $$
-x_{new}=x+(target-x)\alpha
+x_{\text{new}}=x+(x_{\text{target}}-x)\alpha
 $$
 
 Suppose the target is ten meters away and the half-life is 0.5 seconds. With no target movement or collision, the remaining error behaves as follows.
@@ -141,7 +141,7 @@ xychart-beta
 
 Two successive half-second updates produce the same result as one full-second update for this fixed target, apart from numerical precision. A moving target sampled at different times can still produce different trajectories.
 
-Exponential smoothing approaches the target without mathematically reaching it in finite time. If the camera needs a definite arrival event, specify a tolerance or use a different transition contract. A zero half-life also needs separate handling.
+Exponential smoothing approaches the target without mathematically reaching it in finite time. If the camera needs a definite arrival event, specify a tolerance or use a different transition contract. A zero half-life is outside this equation's domain. The Play Lab requires a strictly positive half-life and nonnegative elapsed time. If your game supports instant snapping, define it as a separate rule rather than dividing by zero.
 
 See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|frame independence]].
 

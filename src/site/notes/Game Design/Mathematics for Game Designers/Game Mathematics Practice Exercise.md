@@ -19,7 +19,7 @@ For each target, calculate the displacement and length. Check the distance and t
 | (3, 0) | 3 | Yes |
 | (3, 4) | 5 | No, outside angle |
 | (4, 3) | 5 | Yes |
-| (1, 1) | sqrt(2) | Yes, angular boundary |
+| (1, 1) | $\sqrt{2}$ | Yes, angular boundary |
 | (-2, 0) | 2 | No, behind |
 | (6, 0) | 6 | No, outside range |
 | (0, 0) | 0 | No, special case |
@@ -115,7 +115,7 @@ E[t]&=0.04(1)+0.448(1.5)\\
 \end{aligned}
 $$
 
-The result is 1.736 simulation seconds. The original model averaged 1.32 seconds, so an average-damage shortcut would miss the exact effect of the discrete hit thresholds.
+The result is 1.736 simulation seconds. This is the expected elapsed time across repeated runs, not a possible individual defeat time. The original model averaged 1.32 seconds, so an average-damage shortcut would miss the exact effect of the discrete hit thresholds.
 
 ## Variant: change the damage weight
 
@@ -137,7 +137,7 @@ See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Dist
 
 ## Variant: evaluate a fixed firing schedule with intermittent eligibility
 
-Return to the original Relay Turret damage rules and 24-health target. Keep the independent ticket draws and 0.5-second schedule, with no shot at time zero. In this variant, the target is eligible only on scheduled shots 2, 4 and 5. It remains alive and stationary between accepted shots unless defeated. Stop the run immediately at defeat.
+Return to the original Relay Turret damage rules and 24-health target. Keep the independent ticket draws and 0.5-second schedule, with no shot at time zero. In this variant, the target is eligible only on scheduled shots 2, 4 and 5. Assume no healing, damage from other sources or movement between accepted shots. Stop the run immediately at defeat.
 
 | Scheduled shot | Elapsed time | Eligible? |
 |---:|---:|---|

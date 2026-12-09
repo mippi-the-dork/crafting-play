@@ -107,3 +107,12 @@ describe("Expanded educational models",()=>{
   it.each([[5,0,0],[6,1,0],[7,2,0],[8,4,0],[9,7,0],[10,13,1]])("annex budget %s",(t,w,s)=>expect(M.annexWins(M.annexStart(t))).toEqual({wins:w,salvageWins:s}));
   it("annex exact cost salvage route",()=>{let s=M.annexStart();expect(M.annexAction(s,"X")).toBe(s);for(const a of ["J","H","S","collect","H","R","activate","X"])s=M.annexAction(s,a);expect(s).toEqual({p:"X",time:0,energy:3,active:true,salvage:true});expect(M.annexActions(s)).toEqual([]);});
 });
+
+describe("Mathematical domains and boundaries",()=>{
+  it.each([[0,0],[-1,1],[1,-1],[NaN,1],[1,Infinity]])("rejects undefined smoothing %s %s",(t,h)=>expect(()=>M.halfLife(t,h)).toThrow());
+  it.each([[0,1,0],[6,4,0],[6,4,4.5],[6,4,8]])("checks movement limits %s %s %s",(v,a,d)=>{const r=M.approach(v,a,d);expect(r.speed).toBeCloseTo(Math.min(v,Math.sqrt(2*a*d)));});
+  it("rejects invalid movement and braking",()=>{for(const p of [[6,0,3],[-1,4,3],[6,4,-1],[Infinity,4,3]])expect(()=>M.approach(...p)).toThrow();expect(()=>M.stopping(4,0)).toThrow();expect(M.stopping(0,4)).toEqual({time:0,distance:0});});
+  it("rejects invalid saturation domains",()=>{expect(()=>M.benefit(0,0)).toThrow();expect(()=>M.effectiveHealth(100,0)).toThrow();expect(M.benefit(0,50)).toBe(0);});
+  it("handles zero savings without dividing by zero",()=>{expect(M.investment(10,4,0,3).breakEven).toBeNull();expect(M.investment(10,0,0,3).breakEven).toBe(0);expect(()=>M.investment(1.5,4,8,3)).toThrow();});
+  it("rejects noninteger or nonfinite observation counts",()=>{for(const p of [[1.5,2,20],[1,NaN,20],[1,2,Infinity],[1,2,0]])expect(()=>M.missingOutcomes(...p)).toThrow();});
+});

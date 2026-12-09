@@ -94,12 +94,12 @@ The angular speed is $\pi/3$ radians per second, or 60 degrees per second. The l
 
 | Elapsed time | Angle traveled | Arc distance |
 |---:|---:|---:|
-| 1 s | 60° | pi m |
-| 1.5 s | 90° | 1.5 pi m |
-| 3 s | 180° | 3 pi m |
-| 6 s | 360° | 6 pi m |
+| 1 s | 60° | $\pi$ m |
+| 1.5 s | 90° | $1.5\pi$ m |
+| 3 s | 180° | $3\pi$ m |
+| 6 s | 360° | $6\pi$ m |
 
-The straight-line displacement after half a revolution is six meters, not the approximately 9.425 meters traveled along the arc.
+The magnitude of the straight-line displacement after half a revolution is six meters, not the approximately 9.425 meters traveled along the arc.
 
 ![ After half a revolution, distance traveled along the arc is 3π meters, while displacement magnitude is 6 meters. ](/img/crafting-play/arc-displacement.svg)
 
