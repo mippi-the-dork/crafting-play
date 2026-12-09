@@ -118,7 +118,23 @@
         }
     });
 
-    await mermaid.run({ querySelector: 'pre.mermaid' });
+    // Render each block independently. Preserve readable source on failure.
+    const diagrams = [...document.querySelectorAll('pre.mermaid')];
+    for (const [index, block] of diagrams.entries()) {
+        block.dataset.cpDiagramState = 'pending';
+        const source = block.textContent;
+        try {
+            const rendered = await mermaid.render('cp-diagram-' + index, source);
+            block.innerHTML = rendered.svg;
+            if (rendered.bindFunctions) rendered.bindFunctions(block);
+            block.dataset.cpDiagramState = 'rendered';
+        } catch (error) {
+            block.textContent = source;
+            block.dataset.cpDiagramState = 'failed';
+            console.error('Crafting Play diagram failed', index, error);
+        }
+    }
+    document.documentElement.dataset.cpDiagramsComplete = 'true';
     // Preserve readable labels at narrow widths. Wide diagrams can scroll
     // locally instead of shrinking the text until it becomes illegible.
     document.querySelectorAll('pre.mermaid > svg').forEach(svg => {

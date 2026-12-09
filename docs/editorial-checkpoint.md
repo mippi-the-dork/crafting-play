@@ -70,3 +70,7 @@ Previous CI run 48419311892 passed and Vercel deployed. Add Chromium smoke audit
 ## Revision 63.60
 
 Run 48419964531 passed the existing tests, build and source/rendered audit execution; Vercel succeeded. Browser setup failed at npm install with an internal edgesOut error, before Chromium or any smoke checks ran. Move Playwright installation into an independent temporary npm project and resolve it through NODE_PATH. Keep the production dependency tree untouched. Missing browser report now fails artifact upload; browser module loading is inside the report-producing try block. Flag numerical labs whose outputs never change during boundary interaction. No public content or maturity changes. New browser results remain pending; no browser defects are asserted from the failed setup.
+
+## Revision 63.61
+
+Browser run 48420617765 successfully installed Chromium and executed 99 page/viewport checks, 63 lab instances and 12 download checks. All 26 reported issues were incomplete Mermaid rendering across ten distinct pages. No lab, math, download, or document overflow issues were reported. Inspected all ten source pages; no obvious shared source syntax defect established. Replace shared mermaid.run call with individually awaited render calls, preserving source on failure, recording block states and explicit completion. Audit waits for completion (up to 30 seconds) and reports per-block status and error details. This is a renderer isolation and diagnostic improvement, not a proven resolution of all 26 issues. No public educational content or maturity changes.

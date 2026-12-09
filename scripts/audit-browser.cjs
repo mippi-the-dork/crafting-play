@@ -28,15 +28,15 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  for(const entry of selected.values()){
  const page=await context.newPage();let errors=[];
  page.on("pageerror",e=>errors.push(e.message));
- page.on("console",m=>{if(m.type()==="error"&&/Unable to initialize play lab/i.test(m.text()))errors.push(m.text());});
+ page.on("console",m=>{if(m.type()==="error"&&/Unable to initialize play lab|Crafting Play diagram failed/i.test(m.text()))errors.push(m.text());});
  try{
  await page.goto(origin+entry.url,{waitUntil:"domcontentloaded",timeout:30000});
  if(entry.ids.length)await page.waitForFunction(()=>[...document.querySelectorAll("[data-play-lab]")].every(e=>e.dataset.ready==="true"),{},{timeout:10000}).catch(()=>{});
- if(entry.diagram)await page.waitForFunction(()=>[...document.querySelectorAll("pre.mermaid")].every(e=>e.querySelector("svg")),{},{timeout:12000}).catch(()=>{});
- const metrics=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,diagrams:document.querySelectorAll("pre.mermaid > svg").length,diagramErrors:[...document.querySelectorAll("pre.mermaid")].filter(e=>e.querySelector(".error-icon,.error-text")).length,math:document.querySelectorAll("mjx-container").length,mathErrors:document.querySelectorAll("mjx-merror").length}));
+ if(entry.diagram)await page.waitForFunction(()=>document.documentElement.dataset.cpDiagramsComplete==="true",{},{timeout:30000}).catch(()=>{});
+ const metrics=await page.evaluate(()=>({overflow:document.documentElement.scrollWidth>innerWidth+2,diagrams:document.querySelectorAll("pre.mermaid > svg").length,diagramErrors:[...document.querySelectorAll("pre.mermaid")].filter(e=>e.dataset.cpDiagramState==="failed"||e.querySelector(".error-icon,.error-text")).length,diagramStates:[...document.querySelectorAll("pre.mermaid")].map((e,index)=>({index,state:e.dataset.cpDiagramState||"unstarted",svg:!!e.querySelector("svg"),source:e.querySelector("svg")?undefined:e.textContent.slice(0,500)})),math:document.querySelectorAll("mjx-container").length,mathErrors:document.querySelectorAll("mjx-merror").length}));
  report.pages.push({url:entry.url,width,...metrics,expectedDiagrams:entry.diagram,expectedMath:entry.math});
  if(metrics.overflow)issue("document-overflow",{url:entry.url,width});
- if(metrics.diagrams!==entry.diagram||metrics.diagramErrors)issue("diagram-render",{url:entry.url,width,expected:entry.diagram,actual:metrics.diagrams,errors:metrics.diagramErrors});
+ if(metrics.diagrams!==entry.diagram||metrics.diagramErrors)issue("diagram-render",{url:entry.url,width,expected:entry.diagram,actual:metrics.diagrams,errors:metrics.diagramErrors,states:metrics.diagramStates});
  if(metrics.math!==entry.math||metrics.mathErrors)issue("math-render",{url:entry.url,width,expected:entry.math,actual:metrics.math,errors:metrics.mathErrors});
  const roots=page.locator("section[data-play-lab]");
  for(let i=0;i<await roots.count();i++){
