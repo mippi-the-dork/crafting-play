@@ -12,6 +12,8 @@ Start with [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotio
 
 ## Choosing evidence
 
+Choose the audience and question before selecting a measure. [[Game Design/Frameworks & Models/Emotioneering Model/Creating Detailed Personas\|Personas]] can help describe relevant circumstances, but the fictional profile is not a participant or a measurement.
+
 | Evidence | What it tells you | What it doesn't tell you |
 | --- | --- | --- |
 | Player report | How participants describe their experience or rate a defined aspect of it. | Every feeling they had during play, or a perfectly accurate account of why. |

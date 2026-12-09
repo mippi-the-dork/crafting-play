@@ -386,8 +386,7 @@ Greybox both routes using the same movement and interaction contract. Record the
 
 ## Apply this lens to a production problem
 
-Trace a player action into a repeated activity before evaluating the experience it produces. Start with [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression#Use a loop trace to find where the activity breaks down\|Use a loop trace to find where the activity breaks down]] in [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression\|Core Gameplay Loops and Progression]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Trace a player action into a repeated activity before evaluating the experience it produces. Try [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression#Use a loop trace to find where the activity breaks down\|Use a loop trace to find where the activity breaks down]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

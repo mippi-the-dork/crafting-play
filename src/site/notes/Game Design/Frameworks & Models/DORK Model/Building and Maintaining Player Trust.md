@@ -12,6 +12,8 @@ Player trust is a player's willingness to rely on the game's rules, signals, com
 
 ## The social contract
 
+Use this chapter to investigate expectations that have been established over time. A single unreadable interaction may instead need the [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|action feedback review]].
+
 In Crafting Play, the social contract is a useful way to discuss the explicit and implicit expectations between a game, its creators and its players. It's not a literal agreement that players sign by starting the game, or a separate pillar of DORK.
 
 Some expectations come from the game's promises and design. Others come from prior knowledge, genre conventions, other players or the player's own assumptions.

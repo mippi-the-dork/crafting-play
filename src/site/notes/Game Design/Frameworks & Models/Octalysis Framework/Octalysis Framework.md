@@ -274,8 +274,7 @@ Include the behavior that would make you remove the incentive in your test plan.
 
 ## Apply this lens to a production problem
 
-Investigate whether an incentive supports the reasons players want to return or adds unwanted pressure. Start with [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement#Choose a second measure that tests the design intent\|Choose a second measure that tests the design intent]] in [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Investigate whether an incentive supports the reasons players want to return or adds unwanted pressure. Try [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement#Choose a second measure that tests the design intent\|Choose a second measure that tests the design intent]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further reading
 

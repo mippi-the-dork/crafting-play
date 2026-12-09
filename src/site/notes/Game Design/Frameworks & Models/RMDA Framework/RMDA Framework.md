@@ -282,8 +282,7 @@ For actual changes, use the [[Game Design/Game Design Production and Collaborati
 
 ## Apply this lens to a production problem
 
-Use consistent descriptions of mechanics and anticipated dynamics in a maintained feature specification. Start with [[Game Design/Game Design Production and Collaboration/Game Design Documentation#A usable feature spec\|A usable feature spec]] in [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|Game Design Documentation]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Use consistent descriptions of mechanics and anticipated dynamics in a maintained feature specification. Try [[Game Design/Game Design Production and Collaboration/Game Design Documentation#A usable feature spec\|A usable feature spec]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

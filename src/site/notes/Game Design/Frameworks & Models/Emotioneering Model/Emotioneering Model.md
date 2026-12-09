@@ -824,8 +824,7 @@ A follow-up test might examine whether the relationship changes the player's dec
 
 ## Apply this lens to a production problem
 
-Connect emotional objectives and character relationships to the actions and consequences available in a playable quest. Start with [[Game Design/Narrative and Quest Design/Narrative and Quest Design#Keep the meaning of a choice when story paths meet\|Keep the meaning of a choice when story paths meet]] in [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|Narrative and Quest Design]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Connect emotional objectives and character relationships to the actions and consequences available in a playable quest. Try [[Game Design/Narrative and Quest Design/Narrative and Quest Design#Keep the meaning of a choice when story paths meet\|Keep the meaning of a choice when story paths meet]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

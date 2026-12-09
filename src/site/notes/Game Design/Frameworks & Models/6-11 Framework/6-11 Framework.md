@@ -564,8 +564,7 @@ The [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework
 
 ## Apply this lens to a production problem
 
-Distinguish the emotion a challenge is intended to evoke from the functional demands used to create it. Start with [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge#Preserve the emotional question while changing the execution demand\|Preserve the emotional question while changing the execution demand]] in [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Distinguish the emotion a challenge is intended to evoke from the functional demands used to create it. Try [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge#Preserve the emotional question while changing the execution demand\|Preserve the emotional question while changing the execution demand]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

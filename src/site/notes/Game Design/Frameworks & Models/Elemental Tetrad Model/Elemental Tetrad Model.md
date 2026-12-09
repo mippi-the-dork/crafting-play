@@ -241,8 +241,7 @@ Use [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM]] to exam
 
 ## Apply this lens to a production problem
 
-Use a representative playable slice to inspect whether mechanics, story, aesthetics and technology support each other. Start with [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices#Choose the readiness question before adding polish\|Choose the readiness question before adding polish]] in [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Use a representative playable slice to inspect whether mechanics, story, aesthetics and technology support each other. Try [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices#Choose the readiness question before adding polish\|Choose the readiness question before adding polish]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further reading
 

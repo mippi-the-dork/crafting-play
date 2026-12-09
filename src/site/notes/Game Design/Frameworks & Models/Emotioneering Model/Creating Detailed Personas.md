@@ -12,6 +12,8 @@ John Pruitt and Jonathan Grudin discuss personas as a way to bring qualitative a
 
 ## Building a persona
 
+Use a persona to describe whose circumstances matter to a design decision. Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] to decide what evidence would support the intended experience. Neither replaces recruiting actual participants.
+
 ### Research and data collection
 
 Start by identifying the decisions you need to make. Are you trying to understand why players skip optional combat, whether they follow a story or how they learn the controls?

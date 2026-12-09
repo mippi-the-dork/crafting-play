@@ -12,6 +12,8 @@ Feedback is information the game communicates about a change, action, result or 
 
 ## Different jobs for feedback
 
+Use this chapter when the same information must remain understandable across several features. For the timing and result of one action, start with [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|action feedback]].
+
 | Purpose | Example |
 | --- | --- |
 | Confirm an action | A lever moves and produces a mechanical sound when operated. |

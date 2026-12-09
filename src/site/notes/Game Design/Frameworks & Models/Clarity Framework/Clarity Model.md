@@ -800,8 +800,7 @@ Success is not simply that more players open the door. Look for an accurate expl
 
 ## Apply this lens to a production problem
 
-Translate a shared information contract into observable feedback and test whether its meaning transfers between features. Start with [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Show the evidence behind a rejected action\|Show the evidence behind a rejected action]] in [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Translate a shared information contract into observable feedback and test whether its meaning transfers between features. Try [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Show the evidence behind a rejected action\|Show the evidence behind a rejected action]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

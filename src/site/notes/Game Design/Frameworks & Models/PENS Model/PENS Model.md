@@ -290,8 +290,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedb
 
 ## Apply this lens to a production problem
 
-Distinguish the availability of a meaningful choice from a player's experience of autonomy. Start with [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency#Separate the three questions\|Separate the three questions]] in [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Distinguish the availability of a meaningful choice from a player's experience of autonomy. Try [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency#Separate the three questions\|Separate the three questions]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further reading
 

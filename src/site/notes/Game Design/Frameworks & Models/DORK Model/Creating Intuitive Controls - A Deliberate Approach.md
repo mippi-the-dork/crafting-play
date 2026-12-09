@@ -28,6 +28,8 @@ Use [[Game Design/Frameworks & Models/Emotioneering Model/Crafting and Navigatin
 
 ## Map actions before mapping buttons
 
+Start here when the game selects the wrong action or the mapping is difficult to learn. If the action is correct but its result is unclear, use [[Game Design/Frameworks & Models/DORK Model/Mastering Clear Action Feedback\|action feedback]] instead.
+
 Write down what the player can do independently of the device. An action is the game-level request, such as jump, interact or attack. A binding is the physical input assigned to that action.
 
 | Action | Example controller binding | Example keyboard/mouse binding | Design consideration |

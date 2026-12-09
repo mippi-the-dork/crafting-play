@@ -344,8 +344,7 @@ Keep the underlying interaction consistent across these tests. A tutorial that s
 
 ## Apply this lens to a production problem
 
-Trace a feature across disciplines, then review the experience that results rather than evaluating each deliverable in isolation. Start with [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|Review a feature where every part works alone]] in [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|Cross-Disciplinary Collaboration]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Trace a feature across disciplines, then review the experience that results rather than evaluating each deliverable in isolation. Try [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration#Review a feature where every part works alone\|Review a feature where every part works alone]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

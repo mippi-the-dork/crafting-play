@@ -769,4 +769,4 @@ Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]
 
 ## Apply this lens to a production problem
 
-Use the model's review questions to identify the specific decision that needs revisiting. Start with [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Decide whether disagreement is about goals, evidence or solutions\|Decide whether disagreement is about goals, evidence or solutions]] in [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback\|Design Reviews and Feedback]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
+Use the model's review questions to identify the specific decision that needs revisiting. Try [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Decide whether disagreement is about goals, evidence or solutions\|Decide whether disagreement is about goals, evidence or solutions]] for a practical example. Test the result rather than assuming the model predicts it.

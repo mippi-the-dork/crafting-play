@@ -819,8 +819,7 @@ The original MDA paper uses the designer and player perspectives to describe the
 
 ## Apply this lens to a production problem
 
-Trace a change to a rule through interacting systems and investigate the resulting behavior and experience. Start with [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence#Change the shared rule rather than scripting an exception\|Change the shared rule rather than scripting an exception]] in [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence\|Systemic Design and Emergence]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Trace a change to a rule through interacting systems and investigate the resulting behavior and experience. Try [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence#Change the shared rule rather than scripting an exception\|Change the shared rule rather than scripting an exception]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## References
 

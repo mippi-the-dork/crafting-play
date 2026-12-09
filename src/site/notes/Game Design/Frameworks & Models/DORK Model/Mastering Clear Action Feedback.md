@@ -14,6 +14,8 @@ This isn't just a matter of making every action feel immediate. Some actions hav
 
 ## Trace the action from input to outcome
 
+This chapter follows a single action from request to consequence. For the shared language used across different features, see [[Game Design/Frameworks & Models/DORK Model/Crafting Clarity - The Art of Clear Feedback Mechanisms\|feedback mechanisms]]. For input conflicts, see [[Game Design/Frameworks & Models/DORK Model/Creating Intuitive Controls - A Deliberate Approach\|intuitive controls]].
+
 | Stage | Question | Example for a charged attack |
 | --- | --- | --- |
 | Request | Did the game receive a relevant input? | Player holds the attack button. |

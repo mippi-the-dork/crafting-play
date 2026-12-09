@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-agency//","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/playtesting-iteration-and-evidence/testing-player-agency/","dg-note-properties":{}}
 ---
 
 > **Status: Polished.** Chapter on testing whether a game supports the player's intentions and makes the effects of their decisions understandable.

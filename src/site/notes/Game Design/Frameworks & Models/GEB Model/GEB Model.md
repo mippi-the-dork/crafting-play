@@ -841,8 +841,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Con
 
 ## Apply this lens to a production problem
 
-Separate completing an activity from demonstrating the intended understanding in a new situation. Start with [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding#Exercise: Relay Workshop transfer test\|Exercise: Relay Workshop transfer test]] in [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Separate completing an activity from demonstrating the intended understanding in a new situation. Try [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding#Exercise: Relay Workshop transfer test\|Exercise: Relay Workshop transfer test]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further Reading
 

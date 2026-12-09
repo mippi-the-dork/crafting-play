@@ -79,8 +79,7 @@ Test the changes separately. If both are introduced at once, successful navigati
 
 ## Apply this lens to a production problem
 
-Turn an enjoyment-review criterion into a question that can be investigated with a playable build. Start with [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals#Use GameFlow to choose a specific test\|Use GameFlow to choose a specific test]] in [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]]. This is a Crafting Play application of the model, not an additional claim about its original scope. Record the question and what the playable evidence actually supports.
-
+Turn an enjoyment-review criterion into a question that can be investigated with a playable build. Try [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals#Use GameFlow to choose a specific test\|Use GameFlow to choose a specific test]] for a practical example. Test the result rather than assuming the model predicts it.
 
 ## Further reading
 

@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-expression-and-constraints//","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/game-design/core-mechanics-and-systems-design/player-expression-and-constraints/","dg-note-properties":{}}
 ---
 
 > **Status: Polished.** Chapter on allowing players to express intentions through rules, actions and constraints.
