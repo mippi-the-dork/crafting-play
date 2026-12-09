@@ -134,6 +134,24 @@ Notice round 3. The Courier spends one battery before the Operator charges. Unde
 
 There are 18 winning histories with rejected requests allowed, including 8 where every request is accepted. Three terminal states meet the win condition. Compared with the original 54 and 26, simply reversing the order changes which requests can succeed. It doesn't establish that one version is more fun.
 
+### Exercise: reduce the cargo capacity
+
+Return to the original four-round Relay Pair model with Operator-first resolution. Change only the maximum stored cargo from two units to one. Gather is still accepted at capacity and adds nothing in that case. All other starting values, action rules and the win condition remain unchanged.
+
+Predict whether the two original successful plans still work. Both alternate Gather and Deliver, so neither needs to store two cargo units at once. Trace each plan to verify the prediction before enumerating every request history.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> Both original plans still win and finish with battery two, cargo zero, delivered two and calibration active.
+>
+> A winning history must contain at least two Gather and two Deliver requests from the Courier. With only four rounds, both deliveries must succeed and neither gather can be wasted. The reduced capacity eliminates the possibility of gathering twice before delivering twice.
+>
+> Under the original Operator-first model, this removes some winning histories without making the objective impossible. Enumerate the full state space to distinguish the effect on valid request histories from the effect on successful outcomes.
+
+Try the Courier-first successful plan from the preceding section without changing its requests. Its second Gather no longer adds a cargo unit, so the last Deliver cannot succeed. Do not infer that the entire Courier-first variant is impossible from this single failed plan. Enumerate that combination of rules separately if you want to investigate it.
+
+This variant is useful for examining the relationship between buffering and coordination. A larger storage capacity can let participants prepare ahead of an action dependency. A smaller capacity can require tighter alternation. Compare the effect on communication and planning in an actual two-player session, not just the number of winning histories.
+
 ## Add a timeout as a separate variant
 
 Return to the original Operator-first rule. Suppose each role can lock one request for the active round. Accept the first valid lock resolved strictly before the authoritative deadline for each role. A valid lock here means a recognized request for the current session, round and role, not a guarantee that the action can succeed when resolved. At the deadline, substitute Wait for each missing lock. Once the round resolves, reject old requests using the session, round and role identifiers. This changes the original paper game's waiting policy.

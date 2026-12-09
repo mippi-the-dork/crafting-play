@@ -37,6 +37,25 @@ For live seasons, consider which progress persists and how players rejoin friend
 
 Persistent group roles and appreciation signals should not become mandatory progression gates. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]] and [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems\|Reputation and Commendation Systems]].
 
+### Separate temporary capability from permanent entitlement
+
+A fictional expedition requires a climbing tool. Player A owns it permanently, but Player B has not unlocked it. The session grants B temporary access so both can use the same route. The tool has identical movement capabilities while available.
+
+| Event | Permanent ownership for B | Session access for B |
+|---|---|---|
+| Before joining | No | No |
+| Join eligible expedition | No | Yes |
+| Leave expedition | No | No |
+| Earn permanent unlock later | Yes | Independent of temporary grant |
+
+Temporary access solves a participation requirement without necessarily advancing the player's personal progression. Define whether temporary equipment can earn mastery progress, contribute to unlock requirements or be used outside the supported activity. Those are separate decisions.
+
+If the player leaves while using the tool, remove temporary access at a boundary that preserves a legal position. Revoking the capability in the middle of a required climb could create a recovery problem. Rejoining the same expedition should restore whatever session entitlement is still valid without duplicating permanent rewards.
+
+Test a veteran joining a new player's session, a new player joining an advanced session and a player earning the permanent unlock while temporary access is active. The final entitlement must remain consistent regardless of the order of these events.
+
+The design question is which progression differences should matter during shared play. Don't assume that normalizing every capability is the only inclusive solution. Alternate roles, supported routes and temporary equipment may preserve useful differences while allowing friends to participate together.
+
 ## Build different paths into the same session
 
 A two-player adventure requires a grappling tool to reach a cliff route. A veteran owns the tool. Their friend hasn't unlocked it yet. You could stop the friend from joining, let them borrow the tool while in the session, or give the team a slower route that needs no grapple.

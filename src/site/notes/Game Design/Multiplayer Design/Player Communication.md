@@ -45,6 +45,25 @@ A player pings a doorway. The group needs to know whether they want to move thro
 
 Give the messages recognizable shapes, text or appropriately distinct sounds. Don't rely only on differences in color. Provide controls for repeated pings and optional contact. If a player mutes a teammate's nonessential messages, make sure important game-authored objective information remains available independently.
 
+### Give a shared signal an explicit lifetime
+
+A player marks a crossing as unavailable after observing its closed gate. The marker is intended to communicate a current access condition, not permanently label the crossing as dangerous. Suppose the marker expires after six seconds unless refreshed, while the actual gate may change independently.
+
+At time zero the marker appears. At time four the gate opens. If the marker has not been refreshed or removed, it can be stale for the next two seconds. Its expiration does not establish that the route is now open. It only removes the previous message.
+
+| Event | Meaning |
+|---|---|
+| Marker placed | A participant reported a condition |
+| Gate opens | Actual access changes |
+| Marker expires | The report is no longer displayed |
+| New observation | A participant may report current access |
+
+If the interface can access the authoritative gate state, a different signal could explicitly represent that state. Do not present a participant's observation as live authoritative information unless the system supports that relationship.
+
+Test several reports concerning the same location. Decide whether newer observations replace older ones, whether conflicting intentions can coexist and how the recipient identifies the sender. A marker that requests movement serves a different purpose from one that reports a hazard.
+
+Keep required coordination accessible without demanding spoken conversation. Test whether participants can distinguish a report, a request and an acknowledgment using the supported input and presentation methods. The usefulness of a signal depends on what the other player can reasonably do with it.
+
 ## Decide which information actually needs conversation
 
 A cooperative repair mechanic requires two players to act within one second. If both can see that their counterpart is ready, the mechanic can rely on the shared timing decision instead of forcing someone to count aloud. If the game is about describing different information, automatic sharing could remove the challenge.

@@ -38,6 +38,25 @@ A simple first specification might establish:
 
 See [[Game Design/Multiplayer Design/Multiplayer Session Design\|session design]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|network-aware design]] for the last two.
 
+### Identify which actions actually depend on another player
+
+Imagine two technicians collecting supplies in the same workshop. Each can collect one crate and return it to a station. If the crates, routes and rewards are entirely independent, both can complete their activity without considering the other.
+
+Now introduce a shared lift that can carry only one crate at a time. Their routes remain independent until they reach the lift. They must then decide who uses it first, whether to wait or whether to use an alternate route.
+
+| Version | Relationship between participants |
+|---|---|
+| Independent routes and rewards | Parallel activity |
+| Shared lift capacity | Competing access to a shared resource |
+| One player operates lift for the other | Functional cooperation |
+| Either player can operate an alternate route | Optional assistance |
+
+Each version can be appropriate for a different experience. The shared lift does not automatically make the game cooperative. It can create competition, negotiation, inconvenience or mutual assistance depending on the remaining rules.
+
+Prototype the access decision with paper tokens and a simple timing model. Record whether each participant has an alternative when the lift is occupied. Then decide whether the interaction should encourage coordination, impose a dependency or simply preserve convenient shared use.
+
+Adding more players increases the number of possible interactions, but it does not guarantee meaningful interaction. The design responsibility is to define the relationships that serve the activity and ensure the participants can understand them.
+
 ## Design the interaction, not just the shared space
 
 If two players shoot separate targets and never need to consider one another, it may be a perfectly valid parallel experience. Don't call it interdependent cooperation just because both are present.

@@ -28,6 +28,25 @@ Don't assume players will naturally teach one another the social expectations. S
 
 For a more detailed look at how people form and maintain relationships, read [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]].
 
+### Compare a shared goal with an individual attendance requirement
+
+Imagine a six-member community project. Each participant may contribute at most one task per day. The project runs for five days and requires twenty completed tasks. Contributions persist and no particular person is required to participate every day.
+
+The maximum possible contribution is thirty tasks. If two members cannot participate at all, the remaining four can still reach twenty by contributing each day. If three cannot participate, the maximum falls to fifteen.
+
+| Active members for all five days | Maximum contributions | Goal feasible? |
+|---:|---:|---|
+| 6 | 30 | Yes |
+| 5 | 25 | Yes |
+| 4 | 20 | Yes |
+| 3 | 15 | No |
+
+This is different from requiring every member to complete every daily task. The shared total permits some scheduling flexibility, although a group with only four participating members has no margin for another missed contribution.
+
+Consider whether that residual pressure serves the intended experience. A purely optional community activity may benefit from flexible timing, smaller milestones or a target adjusted to the supported participation model. Avoid using public absence indicators to pressure individuals into contributing.
+
+Test the experience for a member returning after a break and for a group with irregular schedules. Observe whether participants can understand their contribution and whether the system encourages voluntary cooperation or unwanted obligations. A completed group objective does not establish that the social experience was healthy.
+
 ## Look at what a reward asks from the whole group
 
 Imagine a community project where six members each need to contribute one task every day. If one member misses a day, the entire group loses its bonus. The design creates an incentive to pressure that member even if they were simply busy.

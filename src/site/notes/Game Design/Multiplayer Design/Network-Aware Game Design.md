@@ -33,6 +33,25 @@ Consider a 100 ms timing window. Its practical difficulty depends on frame rate,
 
 Don't solve a disagreement about intended rules by asking engineering to make the network faster.
 
+### Distinguish visible readiness from accepted readiness
+
+A fictional two-player repair requires both participants to be ready. A's local interface shows a ready state immediately after input. The authoritative result arrives later. B may select Start while A's readiness request is still pending.
+
+Define the difference between a local request, an accepted readiness state and an accepted start. For this fixture, Start succeeds only when both readiness states have been accepted by the authority.
+
+| Event | Authoritative state | Permitted result |
+|---|---|---|
+| A requests ready locally | A not yet ready | Show pending feedback |
+| B requests start | A still not ready | Reject or defer under declared policy |
+| A's readiness is accepted | Both ready, assuming B already accepted | Start becomes eligible |
+| Start is accepted | Activity begun | Do not repeat start on duplicate acknowledgment |
+
+A responsive interface need not pretend that a requested state is already shared. It can acknowledge the input locally and distinguish pending status from confirmation. The particular visual treatment depends on the pace and importance of the interaction.
+
+Test a rejected readiness request, delayed confirmation, a participant withdrawing readiness and a disconnect during start. Decide whether a pending start automatically retries or requires another deliberate input. Automatically committing after conditions change may surprise a player who no longer intends to begin.
+
+Work with engineering to establish the authoritative transition and correction behavior. Design should specify what the player can reasonably infer from the interface and which commitments are legal. A local animation or indicator is not a substitute for that contract.
+
 ## Test state changes under stress
 
 Include duplicate requests, delayed requests, disconnects during a reward grant, two players using the same object and a correction after a locally predicted action. Check both views against the authoritative result. Discuss timing budgets, recovery behavior and failure feedback with engineering and QA.

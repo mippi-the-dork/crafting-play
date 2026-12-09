@@ -23,6 +23,25 @@ For a first paper test, keep the rules constant and change who has what informat
 
 In an online test, record session identifiers and appropriate timing or state events. A pair of scores doesn't reveal which player learned a mechanic or whether a late connection affected the result. Use evidence from both screens, with consent and appropriate privacy controls.
 
+### Measure an interaction from both ends
+
+A fictional assistance mechanic lets one player request help and another accept. In twenty test opportunities, sixteen requests are recognized by the intended helper, twelve of those receive a timely response, and nine of those responses produce the intended result.
+
+| First unresolved stage | Opportunities |
+|---|---:|
+| Request not recognized | 4 |
+| Recognized, no timely response | 4 |
+| Timely response, unsuccessful result | 3 |
+| Successful assistance | 9 |
+
+The conditional success rates are 16/20, 12/16 and 9/12, or 80%, 75% and 75%. The complete interaction succeeds in 45% of opportunities. These are fictional event counts, not independent participant measurements or a recommended acceptance threshold.
+
+Inspect the requester's view alongside the helper's view. A player may have understood a request but chosen a more important activity. A timely response may have been rejected because the target was no longer eligible. The stage counts identify where to investigate, not why a participant behaved in a particular way.
+
+Run a controlled fixture where the target remains eligible and the helper is asked to respond. Compare it with ordinary play where helping is a voluntary choice. This helps distinguish a functional timing defect from an understandable decision not to assist.
+
+Record the shared event identity, both participants' observations, the accepted action and the final result. A single observer watching the requester may otherwise attribute a failed interaction to the helper when the underlying condition changed before the response was accepted.
+
 ## Measure contribution without assuming motive
 
 Track objective actions, assistance, decision opportunities, idle time and failures to coordinate where they match the research question. Avoid turning every visible activity into a score. A player may wait because they're protecting a teammate or because the interface gave them no usable action.

@@ -36,6 +36,26 @@ flowchart TD
     I -->|End| E
 ```
 
+### Specify when a seat can be reclaimed
+
+Imagine a three-player expedition in which a disconnected participant's seat is reserved for thirty seconds. During that interval a substitute can operate the abandoned role, but a reconnecting participant retains the right to reclaim the seat. At expiration, the seat becomes available to a new participant.
+
+```mermaid
+flowchart TD
+    A[Occupied seat] -->|Disconnect| B[Reserved seat]
+    B -->|Reconnect in time| A
+    B -->|Reservation expires| C[Open seat]
+    C -->|New participant accepted| A
+```
+
+Use an explicit boundary: reconnect requests must be accepted before the expiration instant. At exactly thirty seconds the reservation has expired. A new admission and an old reconnect cannot both acquire the same seat.
+
+The diagram describes seat ownership, not character position or reward credit. Define those independently. A substitute may complete work during the absence, and the returning participant needs the current objective state rather than a copy of the state from before disconnection.
+
+Test a reconnect immediately before expiration, exactly at expiration and after another participant has filled the seat. Also test a reconnect while the substitute is performing a committed interaction. Decide how control returns without repeating or discarding an already completed effect.
+
+Thirty seconds is an arbitrary value for this fixture, not a recommended reconnect window. Choose the actual policy around the activity's duration, participation needs and tolerance for interruption. Engineering owns admission and session recovery mechanisms, while design specifies the experience and permitted outcomes.
+
 ## Decide what empty seats mean
 
 A late join may be welcome in a casual exploration session and inappropriate in a tournament match. A bot substitute might preserve a cooperative objective, but in a competitive mode it could change the conditions under which a result was earned.

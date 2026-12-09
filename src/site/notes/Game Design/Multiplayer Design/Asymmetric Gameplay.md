@@ -20,6 +20,24 @@ Asymmetry means participants don't have identical capabilities, information, pos
 
 You can combine these dimensions. A competitive mode may have unequal team sizes and different objectives. A cooperative activity may distribute information and actions across two players without any conflict between their goals.
 
+### Compare decision opportunities across a complete activity
+
+Imagine a two-player survey game with a navigator and an explorer. The navigator interprets a map and identifies a destination. The explorer selects a route and operates equipment at the destination. During travel, the navigator receives no new information until the next junction.
+
+In a 60-second prototype, suppose the navigator makes two route recommendations in the first ten seconds and then waits for fifty seconds. The explorer makes movement and equipment decisions throughout the journey. Equal contribution to the objective doesn't necessarily mean both roles provide an equally engaging activity.
+
+Give the navigator a useful observation during the journey, such as a changing crossing condition that can inform the explorer's next choice. Don't add a button that must be pressed every few seconds merely to make the navigator look busy. The new information should create an actual decision or a useful opportunity to communicate.
+
+| Phase | Navigator's responsibility | Explorer's responsibility |
+|---|---|---|
+| Preparation | Interpret destination information | Select equipment |
+| Travel | Identify changing access conditions | Choose and execute a route |
+| Survey | Interpret collected readings | Position and operate the instrument |
+
+This is one possible allocation of work, not a requirement that every role act continuously. Waiting can create anticipation, provide recovery or allow a player to observe the other person's performance. The problem is waiting without an intended purpose.
+
+Have participants swap roles after the first run. Record when each player can influence the result, what information they need from the other person and whether the decision opportunities match the intended role fantasy. Don't infer equivalent enjoyment solely from identical rewards or completion credit.
+
 ## Evaluate each role's experience
 
 For each role, describe the decisions it makes, the information it receives, the pressure it faces and the effect it has on others. Consider time spent acting and waiting.

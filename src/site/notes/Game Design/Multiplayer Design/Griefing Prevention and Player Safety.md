@@ -32,6 +32,27 @@ flowchart TD
     D --> E["Review reports"]
 ```
 
+### Separate communication controls from gameplay recovery
+
+Imagine a cooperative building activity in which players can attach removable panels to a shared structure. A participant receives unwanted messages from another player and also discovers that a panel blocks access to their work area.
+
+Muting communication solves one part of the problem. It does not restore access to the work area. Removing a panel may solve the access problem but does not stop unwanted messages.
+
+| Player need | Relevant supported response |
+|---|---|
+| Stop receiving unwanted communication | Mute or block as appropriate |
+| Regain access to an intended activity | Shared construction recovery rule |
+| Leave an unwanted interaction | Safe exit or session departure |
+| Request review of harmful conduct | Reporting and review process |
+
+These tools have different responsibilities. Don't imply that a communication block changes shared object ownership unless the game explicitly supports that behavior.
+
+Test the affected player's complete path back to ordinary play. Can they discover the available controls, understand their scope and use them without the other person's permission? What progress is preserved when leaving? Does returning to the session restore an unwanted interaction that was previously blocked?
+
+Consider legitimate construction conflicts as well. A teammate may accidentally obstruct a route while building something useful. A recovery rule can resolve the obstruction without requiring an immediate judgment about intent.
+
+The design goal is to limit unnecessary power over another participant's ability to play. Moderation and trust-and-safety owners determine appropriate enforcement and review. Design should establish the interaction boundaries, protective controls and recovery experience that the game itself can support.
+
 ## Don't make the affected player do all the work
 
 A mute button helps with unwanted communication. It doesn't fix a player destroying a teammate's mission progress. Give the person a practical way to continue playing or leave safely. Explain what the available tools do, including whether a block affects future communication, invitations or matchmaking.

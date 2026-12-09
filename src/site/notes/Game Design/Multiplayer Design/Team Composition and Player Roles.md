@@ -48,6 +48,25 @@ Mechanic, Ranger and Courier cover all three responsibilities. Mechanic, Ranger 
 
 A required capability can create a meaningful team-building decision, but it can also create a queue bottleneck. If no one wants to play the Mechanic, the team can't enter the encounter. You could introduce a slower universal interruption tool, an alternate objective route or a different class with that capability. Each affects the Mechanic's value.
 
+### Check simultaneous responsibilities, not only capability coverage
+
+A fictional salvage encounter requires one participant to maintain a powered gate while another transports cargo through it. A third optional responsibility is monitoring an environmental indicator. The gate and cargo actions cannot be performed by the same character at the same time.
+
+Two available characters each possess both required capabilities. A simple capability checklist reports that the team can operate the gate and carry cargo. The useful question is whether those actions can be assigned simultaneously to distinct participants.
+
+| Team condition | Required work feasible? |
+|---|---|
+| Two available generalists | Yes, one assigned to each action |
+| One generalist available | No, under simultaneous-action rule |
+| Gate specialist and cargo specialist | Yes |
+| Two cargo specialists without gate capability | No |
+
+If the game supports a smaller party, introduce a supported alternate contract, such as a gate that remains open for a declared interval after activation. That changes the execution problem and needs its own timing and recovery tests.
+
+Do not add an entire new class merely to fill every possible composition gap. A shared tool, a temporary role change or an alternate interaction may be more appropriate if the activity does not depend on exclusive specialization.
+
+Test the encounter after a player becomes unavailable. Record which responsibilities remain assigned and whether the remaining players can make progress or recover. A team may have all the necessary abilities on paper but lack sufficient simultaneous participation to use them.
+
 ## Check composition at encounter scale
 
 A class may be useful in one room and have nothing to do in another. Map phases of the encounter against the responsibilities that matter. In a boss fight, a scout might identify a weak point during setup, then have a different responsibility during the damage phase.

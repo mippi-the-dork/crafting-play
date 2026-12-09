@@ -36,6 +36,25 @@ Consider information distribution, simultaneous decisions, role-local responsibi
 
 Watch the least active player during a playtest. What are they deciding? What are they learning? What would change if they stopped contributing?
 
+### Compare synchronization demands with coordination opportunities
+
+A fictional cargo lift requires two operators to engage their controls. Each control stays engaged for 0.6 seconds after acceptance. The lift activates when both accepted intervals overlap for at least 0.2 seconds. Ignore transport delays in this paper fixture.
+
+If A engages at time zero, B must engage by time 0.4 seconds for a successful overlap, assuming B acts at or after A. Engagement at exactly 0.4 produces an overlap of 0.2 and succeeds under the inclusive minimum. Engagement at 0.5 produces an overlap of 0.1 and fails.
+
+| B's accepted start | Overlap | Result |
+|---:|---:|---|
+| 0.0 s | 0.6 s | Success |
+| 0.2 s | 0.4 s | Success |
+| 0.4 s | 0.2 s | Success |
+| 0.5 s | 0.1 s | Failure |
+
+A narrower overlap tolerance makes coordinated execution more demanding without necessarily creating a more interesting planning decision. If the activity is about communication, provide readable readiness cues and a way to recover after a missed attempt. If precision is the intended challenge, measure whether the tolerance supports the expected participants and input methods.
+
+Try a variant where each operator can engage and remain ready until the other arrives. That removes the same timing demand but may preserve the decision about which controls to activate. Compare the versions using players who communicate verbally and players who rely only on supported in-game signals.
+
+Keep the paper rule separate from network implementation. The accepted start times need an agreed authority and resolution policy in an online build. See [[Game Design/Multiplayer Design/Network-Aware Game Design|Network-Aware Game Design]] for that contract.
+
 ## When players differ in skill
 
 Avoid requiring the same execution skill from every role unless that's central to the experience. A stronger player can contribute in demanding situations without taking all the opportunities away from someone learning. Shared recovery and role flexibility can help.

@@ -67,6 +67,26 @@ flowchart TD
     E -->|No| G["Release"]
 ```
 
+### Make reservation release independent of an old request
+
+A fictional team has six energy units. Player A reserves four for a repair, while Player B reserves two for a scan. Neither action has committed. The unspent balance is six, but no energy remains available for another reservation.
+
+A cancels the repair. Four units become available, and B reserves those four for a second supported activity. An old cancellation message associated with A's original reservation arrives afterward.
+
+| Event | Unspent | Reserved | Available |
+|---|---:|---:|---:|
+| Both original reservations | 6 | 6 | 0 |
+| A cancels | 6 | 2 | 4 |
+| B reserves four | 6 | 6 | 0 |
+| Old A cancellation arrives | 6 | 6 | 0 |
+| B commits the two-unit scan | 4 | 4 | 0 |
+
+The duplicate cancellation must not release B's newer claim. A reservation has an identity and a lifetime, not just an amount or a resource name. Committing the scan reduces both unspent and reserved energy by two. Available energy remains unchanged.
+
+Use this fixture to agree on the consequences of cancellation, commitment and repeated events. Include a player leaving while their reservation is pending. Specify whether it is released, transferred or retained for a bounded recovery interval.
+
+Design determines the permitted ownership changes and the player-visible result. Engineering owns the mechanisms that preserve reservation identity and authoritative balances. QA can verify the ledger without needing to assume any particular replication implementation.
+
 ## Don't confuse shared contribution with shared ownership
 
 If a player supplies material to a group objective, decide whether that material still belongs to the individual or becomes part of the project. A player leaving after a contribution shouldn't be able to receive the same material back and leave the project progress unchanged unless duplication is intentional.

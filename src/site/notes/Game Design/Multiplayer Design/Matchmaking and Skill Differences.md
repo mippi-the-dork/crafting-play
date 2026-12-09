@@ -73,6 +73,26 @@ The mean wait is 26 seconds, while the median is 10 seconds. Under the nearest-r
 
 If those five long waits are for the same role, investigate role demand before widening skill tolerances for everyone. Include cancelled searches in the measurement plan. Excluding people who gave up can make a queue appear healthier than it is.
 
+### Compare queue policies using explicit eligibility rules
+
+In a fictional two-player queue, a waiting participant has an estimated skill value of 1000. Three potential opponents have estimates of 1050, 1150 and 1030. Their estimated connection round-trip times are 90, 45 and 180 milliseconds respectively.
+
+Assume the initial search permits a skill difference of at most 100 and a connection estimate of at most 120 milliseconds. A later search expands the skill difference to 200 but does not change the connection limit.
+
+| Candidate | Skill difference | Connection estimate | Initially eligible | Eligible after expansion |
+|---|---:|---:|---|---|
+| A | 50 | 90 ms | Yes | Yes |
+| B | 150 | 45 ms | No | Yes |
+| C | 30 | 180 ms | No | No |
+
+Expanding the skill range introduces B as a possible match. It does not introduce C, despite C being closer in estimated skill. A separate selection policy determines which eligible opponent is chosen.
+
+These thresholds are illustrative, not recommended production settings. Actual matchmaking may consider regional availability, parties, uncertainty in skill estimates and other supported constraints. Connection estimates also do not guarantee the quality of a completed session.
+
+Record why a candidate was eligible, rejected or deferred. Evaluate wait duration, observed connection quality and match outcomes separately. A shorter queue can be useful while still producing undesirable matches. Conversely, a closer skill estimate is not proof that the participants experienced comparable opportunities.
+
+The design team defines which experience compromises are acceptable and how they are communicated. Engineering and matchmaking specialists determine the estimation and search mechanisms.
+
 ## Look at the match after it's formed
 
 Two equally rated teams may have different experience with a map or different ways to coordinate. A party of friends can communicate efficiently but may also be trying unusual strategies. Don't apply a blanket skill adjustment to premade groups without checking the actual game.

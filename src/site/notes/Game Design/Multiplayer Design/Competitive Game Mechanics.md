@@ -39,6 +39,24 @@ A powerful attack may be appropriate if the opponent can recognize its setup, de
 
 If the intended response depends on information the opponent can't access, check whether the game is asking them to plan, predict or simply guess. [[Game Design/Combat Design/Defense and Counterplay\|Counterplay]] and [[Game Design/Combat Design/Telegraphing and Combat Readability\|combat readability]] provide ways to investigate this.
 
+### Check what a team can still accomplish with the time remaining
+
+Consider a fictional contest where scoring occurs in discrete five-second intervals. A team can earn at most two points per interval. Team A leads 11 to 6, and three scoring intervals remain. Assume scores cannot decrease and both teams may score independently.
+
+If A earns no further points, B can still earn six, finishing 12 to 11. If A earns one additional point, B can at best tie. If A earns two additional points, B can no longer tie or win.
+
+| Additional points earned by A | Highest possible B score | Possible B result |
+|---:|---:|---|
+| 0 | 12 | Win |
+| 1 | 12 | Tie |
+| 2 | 12 | Loss |
+
+The calculation establishes an upper bound under the stated rules. It does not establish how likely the trailing team is to reach that bound. Actual positions, resources and scoring requirements may make some of the remaining intervals unavailable.
+
+Use this distinction to investigate whether a match retains useful decisions near its conclusion. If the winner is mathematically determined, the remaining activity might still support practice, secondary objectives or an intentionally complete round. If none of those purposes matters, consider an appropriate early-resolution policy.
+
+Test the exact point at which a comeback or tie becomes impossible. Include the actual overtime and simultaneous-scoring rules. The interface should not promise an achievable comeback after the authoritative rules have made it impossible.
+
 ## Define the match boundary
 
 Test spawn advantage, ties, time limits, overtime, surrender, score ownership and the transition to results. A format that looks fair during a close fight may encourage a player with an early lead to avoid all future interactions.

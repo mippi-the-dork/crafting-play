@@ -29,6 +29,28 @@ Multiplayer design starts with what people can do to and with one another. Their
 | [[Game Design/Multiplayer Design/Multiplayer Playtesting\|Multiplayer Playtesting]] | Test interactions, player groups and network conditions. |
 | [[Game Design/Multiplayer Design/Multiplayer Design Practice Exercise\|Multiplayer Design Practice Exercise]] | Build an original two-player coordination exercise. |
 
+### Follow a shared interaction through its responsibilities
+
+Consider a cooperative station with one shared battery charge and two controls. Each player can request a different use of that charge. The mechanic must establish which requests are legal, how a conflict is resolved, what each participant sees and how they recover afterward.
+
+```mermaid
+flowchart TD
+    A[Define player relationship] --> B[Specify available actions]
+    B --> C[Resolve shared result]
+    C --> D[Communicate to each player]
+    D --> E[Test both perspectives]
+    E --> F[Revise interaction]
+    F --> B
+```
+
+Use [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals|multiplayer fundamentals]] to define how the participants influence one another. [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared resources]] establishes ownership and transaction rules. [[Game Design/Multiplayer Design/Network-Aware Game Design|network-aware design]] identifies the authoritative result and the treatment of pending requests.
+
+If the players are teammates, [[Game Design/Multiplayer Design/Cooperative Game Mechanics|cooperative mechanics]] and [[Game Design/Multiplayer Design/Team Composition and Player Roles|player roles]] can help establish why the interaction is useful to each participant. In a contest, [[Game Design/Multiplayer Design/Competitive Game Mechanics|competitive mechanics]] and [[Game Design/Multiplayer Design/Competitive Integrity|competitive integrity]] address the contest rules and valid result.
+
+Evaluate the interaction using [[Game Design/Multiplayer Design/Multiplayer Playtesting|multiplayer playtesting]]. Include the losing request and the affected participant's recovery, not just the successful action.
+
+The shared result is only one part of the design. The players need useful decisions before it occurs and understandable consequences afterward. Start with a paper fixture before asking engineering to implement a particular replication or service architecture.
+
 ## Start small
 
 Make a paper game with two players before you build an online service. Give each person a decision that changes the other person's options. See whether they talk, plan independently or wait for the other to decide everything.

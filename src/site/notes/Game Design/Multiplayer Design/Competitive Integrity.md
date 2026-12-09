@@ -25,6 +25,27 @@ Separate a legal but dominant tactic from an exploit that violates an intended r
 
 The design team can identify what a system permits, set the intended rules and specify player-facing feedback. Engineering and security handle technical protections. Operations, QA and player safety specialists help investigate incidents and decide how to handle affected matches.
 
+### Separate a provisional result from a committed result
+
+Imagine a contest where the final capture appears on both clients, but the session loses its connection before the scoring authority confirms the match outcome. The visual score is useful feedback, but it does not by itself establish that a final result has been committed.
+
+```mermaid
+flowchart TD
+    A[Match ends] --> B[Resolve official score]
+    B --> C{Result confirmed?}
+    C -->|Yes| D[Record final result]
+    C -->|No| E[Apply interruption policy]
+    D --> F[Deliver result and credit]
+```
+
+A project may support a pending result, a voided match or another explicitly documented outcome. Those policies should be chosen before production relies on ranked rewards.
+
+The final result and the reward delivery can also have different lifetimes. If the result was committed before a player disconnected, reconnecting should recover that result according to the rules. It should not start another match settlement simply because the original reward animation was interrupted.
+
+Test a disconnect before official resolution, after resolution but before acknowledgment, and after acknowledgment. Verify the same match identity across the records and player-facing presentation. A report or disputed result should enter the appropriate review process rather than automatically reversing an otherwise committed outcome.
+
+Design establishes what constitutes a valid contest and which interruption outcomes are permitted. Engineering, service operations and the relevant integrity team establish reliable persistence and investigation procedures. Players need an understandable status, not an explanation of private security internals.
+
 ## What players can verify
 
 Give players enough information to understand the outcome, without exposing information that would compromise other participants or security. A match record can show the rules version, objective scores and whether a result was voided. It doesn't have to expose private reports or technical detection methods.
