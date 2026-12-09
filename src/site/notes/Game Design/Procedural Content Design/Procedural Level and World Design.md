@@ -22,6 +22,25 @@ A graph represents locations as nodes and connections as edges. A room graph mig
 
 Validate each layer and the relationships between them. A path in a room graph doesn't guarantee that a character using the actual movement mechanics can travel it. A route might also be valid initially but become blocked after a door closes.
 
+### Separate socket compatibility from route feasibility
+
+A generated maintenance route has an entrance, a preparation room, a crossing and an exit. Every neighboring socket has a compatible position and orientation. The crossing requires a character capable of climbing, but the selected preparation room supplies only a tool for operating a powered door.
+
+```mermaid
+flowchart TD
+    A[Entrance] --> B[Preparation]
+    B --> C[Crossing]
+    C --> D[Exit]
+```
+
+The graph is connected as an abstract spatial structure. It is not a proof that the selected player can traverse it. The crossing must also satisfy its capability requirement.
+
+Build the route graph using the capabilities relevant to the intended starting state. If the preparation room grants an ability, the graph search needs to include that acquisition in its state. Do not assume a connection is usable merely because an editor can place two compatible pieces beside one another.
+
+Now introduce an optional shortcut that bypasses the crossing. It could make the objective reachable, but it may also bypass an authored learning activity. Decide whether completing the crossing is mandatory or whether the intended goal allows an alternate route.
+
+Validate three separate properties: module assembly, traversable connections and required progression. Then build a greybox with representative character dimensions, movement and cameras. A route graph can identify a missing logical connection. It cannot establish that a socket has sufficient clearance or that the player recognizes a usable path.
+
 ## Build around useful pieces
 
 When authoring room modules, define entrance and exit sockets, collision clearance, traversable height changes and usable space. Include the room's gameplay purpose. A connector leading directly into a recovery room has different pacing implications from one leading into another encounter.

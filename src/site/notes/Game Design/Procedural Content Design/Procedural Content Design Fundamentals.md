@@ -22,6 +22,26 @@ Procedural content generation (PCG) uses a procedure to produce content from rul
 
 Generation can happen in the editor, at build time, when starting a session or as a world is explored. Editor-time generation lets designers inspect and revise the output before release. Runtime generation handles situations that aren't known until play, but it also creates a larger set of possible outcomes to validate.
 
+### Identify the smallest space of useful outcomes
+
+Suppose a generated survey mission contains two approaches, two challenge types and two extraction routes. If every combination is compatible, there are eight possible sequences. But the designer may intend one approach to supply the only tool that makes one challenge valid.
+
+Before adding more modules, enumerate the current combinations. Mark which requirements each module introduces, which earlier activity satisfies them and which relationships change the player's choices.
+
+A generator with eight accepted outputs is not necessarily better than one with four. If the extra four differ only in presentation, they may not provide the intended planning variety. If the four rejected combinations reveal a missing useful relationship, redesigning a module may be more valuable than loosening the validator.
+
+```mermaid
+flowchart TD
+    A[Define intended decision] --> B[Author compatible modules]
+    B --> C[Enumerate candidates]
+    C --> D[Validate relationships]
+    D --> E[Compare accepted play]
+```
+
+Use this sequence with paper modules before investing in runtime generation. The paper model can establish whether the contract permits enough distinct activities. It cannot establish physical clearance, actual challenge or enjoyment.
+
+A small accepted set is also useful for production. It gives designers and QA known fixtures that can be replayed as parameters change. Expand the content library when the new pieces contribute a recognizable activity, relationship or presentation purpose, rather than aiming for a large combination count as an end in itself.
+
 ## The content contract
 
 Instead of asking for "random levels," specify what must always be true. Every required objective needs to be reachable. Every exit needs to be usable after the objectives are met. Early encounters must not assume an ability that the player hasn't obtained.

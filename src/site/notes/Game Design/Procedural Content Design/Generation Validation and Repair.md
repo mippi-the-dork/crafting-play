@@ -35,6 +35,28 @@ flowchart TD
 
 Check the resulting candidate again after each repair or regeneration. Any fallback must also satisfy the applicable rules.
 
+### Validate again after each accepted repair
+
+Imagine a generated route with a missing key, an extraction requirement and a pressure limit. A local repair inserts a key cache before the locked gate. The gate requirement now passes, but the cache adds two pressure units and occupies the only recovery space before the beacon.
+
+The repair has solved one problem while potentially introducing two others. Validation needs to examine the resulting complete candidate, not just the rule that motivated the edit.
+
+```mermaid
+flowchart TD
+    A[Validate candidate] --> B{All rules pass?}
+    B -->|Yes| C[Accept]
+    B -->|No| D{Repair available?}
+    D -->|Yes| E[Apply bounded repair]
+    E --> A
+    D -->|No| F[Explicit failure]
+```
+
+The repair budget is part of the fixture. For example, allow at most two repair operations per candidate. If the second repair still leaves an invalid result, return failure or use a separately approved fallback. Do not keep alternating between removing and restoring a module indefinitely.
+
+Record the original candidate, the violated requirements, each repair and the final result. A previously passing requirement must be checked again if the repair can affect it.
+
+Test a candidate whose repair succeeds, one whose repair violates another rule and one where no permitted repair exists. The designer should be able to explain why the final output was accepted without assuming that the repair operation itself guarantees validity.
+
 ## Choose a failure policy
 
 | Policy | What it does | Risk |

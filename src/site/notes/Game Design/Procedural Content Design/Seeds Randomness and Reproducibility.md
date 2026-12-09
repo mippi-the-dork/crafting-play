@@ -35,6 +35,24 @@ See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and F
 
 [[Game Design/Mathematics for Game Designers/Probability and Random Events\|Probability]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] establish the assumptions behind a draw. A known seed cannot substitute for checking the rule and the generator.
 
+### Test weighted eligibility with fixed random values
+
+A selector considers three eligible modules in a stable order, A, B and C, with weights two, three and five. It maps a random value u in the half-open interval from zero to one onto cumulative normalized weight intervals. A occupies [0, 0.2), B occupies [0.2, 0.5), and C occupies [0.5, 1).
+
+| Fixed value | All modules eligible | C excluded |
+|---:|---|---|
+| 0.10 | A | A |
+| 0.20 | B | A |
+| 0.40 | B | B |
+| 0.50 | C | B |
+| 0.90 | C | B |
+
+When C is excluded, the remaining weights are normalized again. A now occupies [0, 0.4) and B occupies [0.4, 1). The same random value can legitimately select different content when the eligible list changes.
+
+The half-open intervals establish an explicit boundary policy. This fixture uses prerecorded values to test selection semantics rather than the quality of a pseudorandom number generator. Decide how zero-weight and empty eligible sets are handled. A selection cannot be made from a total weight of zero under proportional selection.
+
+Record the ordered eligible IDs, weights and selected ID when investigating a reproduced result. A seed alone cannot explain a changed output if content identity, ordering or eligibility rules have changed. Preserve the version and relevant input state as part of the reproducibility contract.
+
 ## Separate layout variation from decoration
 
 A room generator first chooses an approach, then a challenge, then an extraction. Suppose the decoration system begins requesting random numbers between each of those selections. Adding a new decorative object could now change the mission even with the same seed.

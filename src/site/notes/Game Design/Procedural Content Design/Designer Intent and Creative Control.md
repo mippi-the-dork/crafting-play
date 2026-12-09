@@ -23,6 +23,25 @@ The generator can validate that an observation position exists. It can't guarant
 
 A hard constraint rules out candidates that violate it. A soft constraint expresses a preference, allowing a candidate to be considered even if it doesn't fully meet that preference. Use hard rules for things that would break progression or invalidate an authored moment. Use preferences when several playable outcomes are worth considering.
 
+### Classify the constraints by their purpose
+
+Consider a fictional generated survey mission. Every mission must allow the technician to reach a beacon and extract. The designer wants a recovery opportunity before the reveal, prefers a scenic approach, and allows decorative variation.
+
+| Rule | Classification | Failure policy |
+|---|---|---|
+| Objective reachable | Hard requirement | Reject candidate |
+| Required recovery opportunity | Hard requirement | Reject or repair within contract |
+| Scenic approach | Preference | Rank eligible candidates |
+| Decorative palette | Free variation | Select from compatible options |
+
+A preference is not a weaker form of a hard requirement that the generator can reinterpret at will. If a candidate violates a required objective dependency, an attractive scenic score cannot compensate for it.
+
+Conversely, treating every preference as mandatory may leave no eligible content. A designer should be able to identify whether the lack of output came from an essential gameplay constraint or from an optional preference that could be reconsidered.
+
+Use the classification during authoring and in the preview. Display rejected candidates separately from eligible candidates with low scores. When an authored requirement changes, rerun the accepted-set analysis before making the new configuration a production default.
+
+This is central to Highly Designed Proceduralism: the designer deliberately establishes the playable relationships and controls which parts vary. The generator can choose among alternatives without becoming the authority on which parts of the intended experience are expendable.
+
 ## Protect designer decisions
 
 One useful way to approach this is to treat generated variation as something the designer deliberately shapes. If a setpiece needs a clear approach and a particular world state, reserve those requirements. Let the generator fill the remaining space within the contract. This is a practical expression of Highly Designed Proceduralism rather than a claim that one particular algorithm creates better games.

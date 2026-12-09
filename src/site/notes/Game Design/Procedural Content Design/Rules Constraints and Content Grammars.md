@@ -24,6 +24,24 @@ A grammar defines symbols and rewrite rules. For example, a fictional station mi
 
 That grammar alone doesn't satisfy the dependency. You need a rule that supplies access first or a validation pass that rejects the candidate.
 
+### Reject a prefix when no valid completion remains
+
+A generator fills three variable slots in order. The first two modules each cost three pressure units. The third slot must contain an extraction module costing at least one. The complete mission has a maximum pressure budget of six.
+
+After selecting both first modules, the partial sequence costs six. It has not exceeded the budget yet, but no extraction can fit. The minimum possible completion costs seven.
+
+A useful look-ahead rule compares the accumulated cost with a lower bound on the cost of filling the remaining slots. Reject the prefix if that sum exceeds the total budget. In this example the generator can backtrack before trying every extraction module.
+
+| Partial selection | Accumulated cost | Minimum remaining cost | Can fit budget? |
+|---|---:|---:|---|
+| First module | 3 | 4 | No, if second is fixed at 3 |
+| First and second | 6 | 1 | No |
+| Alternate first costing 2, second costing 3 | 5 | 1 | Yes, by cost alone |
+
+The last row is not proof of validity. The least expensive extraction may have an unmet requirement. A cost lower bound can reject impossible prefixes without proving that the others have a valid completion.
+
+Work with engineering to establish which constraints can safely prune a partial candidate and which need the final result. The designer defines the mandatory content and compatible alternatives. If no valid completion exists, inspect the content contract before raising the attempt limit.
+
 ## Define constraints at the right scope
 
 Local constraints can verify that two neighboring room sockets connect. Global constraints can verify that every required room is reachable from the entrance, that a key isn't placed behind its own lock, and that the mission has a valid completion route.

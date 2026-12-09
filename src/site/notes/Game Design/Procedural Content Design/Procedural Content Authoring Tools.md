@@ -24,6 +24,25 @@ Mixed-initiative generation lets the designer and the procedure work on the same
 
 If a pinned room conflicts with a new constraint, report the conflict. Don't silently remove the pin or overwrite an authored section.
 
+### Make a regeneration preview a proposed change
+
+A designer pins a beacon room and regenerates the approach. The preview contains a new route and moves two unpinned modules. It also changes an access requirement that a nearby authored interaction depends on.
+
+Before applying the result, show which changes are proposed and whether the pinned decisions still hold. A preview that merely draws the resulting geometry cannot establish that the change is safe.
+
+| Preview information | Designer question |
+|---|---|
+| Preserved module identities | Did my pinned work survive? |
+| Replaced modules | What will be overwritten? |
+| Changed requirements | Do connected activities still work? |
+| Validation results | Can this result be committed? |
+
+Keep the previously approved content available until the designer accepts a valid proposal. A failed generation should not destroy the existing arrangement. Undo needs to restore the relevant generated content, authored overrides and associated facts according to the tool's editing contract.
+
+Test canceling the preview, accepting a compatible regeneration, rejecting an invalid regeneration and undoing the accepted change. Include a case where a pinned object no longer has a compatible neighbor.
+
+The designer needs a readable explanation of that conflict rather than an automatic removal of the pinned decision. Engineering and technical design determine the representation and editor transaction behavior. The authoring tool's purpose is to give the designer control over the result without requiring manual reconstruction after each experiment.
+
 ## Show the designer what happened
 
 A useful preview includes the generated result, inputs, relevant measurements and rejected choices where available. Make it possible to identify a module's source, its role and which rule selected it. A designer shouldn't need to read a random stream or step through code just to understand why two recovery rooms appeared next to each other.

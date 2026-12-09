@@ -22,6 +22,28 @@ Exhaustive testing is possible for some small systems. For large generators, sam
 
 Log candidate inputs, output measurements, reasons for rejection and selected fallbacks. Count failures before repair as well as after repair. A generator that produces valid content only because a fallback catches most candidates needs a different investigation from one whose first attempt usually works.
 
+### Sample the rare content family deliberately
+
+Imagine that an accepted generator produces a particular mission family on 5% of independent runs. If a designer samples twenty runs, the probability of never seeing that family is approximately 35.8%, assuming the distribution stays fixed.
+
+$
+P(\text{no appearance})=(1-0.05)^{20}\approx0.3585
+$
+
+To have at least a 95% probability of seeing that family once, under the same assumptions, requires at least 59 independent runs. This does not guarantee that the family will be tested, nor does seeing it once establish that all its variants work.
+
+| Independent runs | Probability of at least one appearance |
+|---:|---:|
+| 20 | About 64.2% |
+| 40 | About 87.1% |
+| 59 | About 95.2% |
+
+For functional verification, directly select known representatives of the family whenever the tool supports it. Use random sampling for questions about the actual distribution and unexpected interactions, not as a replacement for targeted fixtures.
+
+For human playtesting, compare deliberately selected outputs representing distinct activities. Record the selection method so the team does not mistake a balanced test sample for the frequency players will encounter in production.
+
+If history rules, adaptation or weighted eligibility make successive runs dependent, the independent-draw calculation no longer describes the actual process. Inspect the real selection policy and use suitable sequence tests.
+
 ## Choose useful samples
 
 Keep a small set of representative and difficult outputs that can be replayed when the generator changes. Add examples that reveal rare but important failures. When testing variation, include several outputs that represent different content families rather than selecting only the most attractive results.

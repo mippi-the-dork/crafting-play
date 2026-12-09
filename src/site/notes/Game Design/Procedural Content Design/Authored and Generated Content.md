@@ -18,6 +18,24 @@ The reveal at the end of a chapter needs a particular sightline, a character per
 
 A mixed-initiative tool allows the designer and generator to contribute to the same content. The designer might pin a room, regenerate its surroundings and make further adjustments. The output isn't automatically accepted just because the procedure produced it.
 
+### Compare generation at three different scopes
+
+A delivery game needs players to plan routes between settlements. One proposed generator constructs the entire world. Another selects destinations within an authored world. A third keeps the destinations fixed but varies which connections are available.
+
+These approaches solve different problems. If the interesting decision is whether to take a shorter timed crossing or a longer permanent route, changing connection availability may be sufficient. Generating all terrain creates considerably more requirements without necessarily adding another useful decision.
+
+| Variable content | New validation responsibility |
+|---|---|
+| Destination pair | Both locations and delivery requirements are valid |
+| Connection state | Objective and recovery routes remain available |
+| Entire spatial layout | Geometry, navigation, access, cues and objective dependencies |
+
+This is not a universal ranking of implementation cost. An existing tool may make one approach particularly inexpensive. The comparison identifies the additional kinds of evidence each scope requires.
+
+Prototype the same delivery activity using authored locations and a small set of connection states. Observe whether the changing route creates enough variety. If it does not, identify the missing decision before expanding the generator. Perhaps the problem is that every delivery has identical requirements, not that the map is too familiar.
+
+Keep the source of variation connected to the intended player activity. A designer can deliberately author a stable place because familiarity itself is useful, while generating the situations that encourage players to reconsider how they use that place.
+
 ## Where generation pays off
 
 Consider a city with repeatable deliveries. If the locations are authored, the generator can choose reachable destinations and vary conditions instead of creating an entire district each time. If the important decision is how to travel there, that may be enough.

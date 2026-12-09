@@ -22,6 +22,23 @@ A designer can reserve a specific moment within a generated structure. That rese
 
 The location doesn't always need to be fixed. A generator can place the moment in any compatible space. What needs to stay fixed is the relationship that supports it. If the reveal depends on seeing the structure from below, the system needs to preserve that view rather than simply place a marker at an arbitrary point.
 
+### Reserve the conditions, not just the room
+
+Imagine a beacon reveal that needs the player to arrive from a particular approach, with the beacon initially unlit and enough uninterrupted time to recognize the extraction route. A fixed room is only part of that contract. The generated challenge before it might leave an unresolved pursuit, an unavailable interaction or an arrival direction that hides the reveal.
+
+| Required property | Generation responsibility |
+|---|---|
+| Beacon starts unlit | Preserve initial world fact |
+| Reveal readable on entry | Select compatible entrance |
+| Player can activate beacon | Satisfy interaction requirements |
+| Opportunity to inspect exit | Preserve appropriate transition conditions |
+
+A protected moment does not need to be identical every time. The approach, surrounding scenery and previous activities can vary while the relationships in the table remain intact. Conversely, placing the same room in every mission does not guarantee that the player experiences the same moment.
+
+Test two deliberately different generated approaches using the same authored scene. Capture the player state at entry, active threats, camera view and actual available interactions. If the scene depends on a resource that the previous module can consume, the generator must account for that dependency or the scene must support the resulting state.
+
+Work with narrative, level design and engineering to identify which conditions are mandatory and which are preferences. Reserving every aesthetic detail as a hard constraint can unnecessarily eliminate useful variation. Reserve the conditions that make the authored activity work, then evaluate the remaining differences in play.
+
 ## Design the transitions
 
 A strong authored scene can lose its effect when variable content immediately before it changes the player's state. A character might deliver a solemn line during a fight, or the player might arrive at a carefully tuned boss encounter with far more equipment than expected.

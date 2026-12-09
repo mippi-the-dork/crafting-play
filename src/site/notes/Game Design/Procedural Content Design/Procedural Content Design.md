@@ -29,6 +29,28 @@ The designer's work hasn't gone away. It has moved into the rules that govern ho
 | [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] | Test content families, outliers and actual player behavior. |
 | [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise\|Procedural Content Design Practice Exercise]] | Design and inspect an original finite mission generator. |
 
+### Follow a candidate from intent to playable output
+
+Start with an observation station mission in which the player prepares for a challenge, activates a beacon and finds an extraction route. Decide which decisions should change between missions and which conditions need to remain stable. This is the basis for choosing what to generate.
+
+```mermaid
+flowchart TD
+    A[Define intended activity] --> B[Author content contract]
+    B --> C[Generate candidates]
+    C --> D[Validate and select]
+    D --> E[Evaluate playable result]
+    E --> F[Revise design]
+    F --> B
+```
+
+Use [[Game Design/Procedural Content Design/Designer Intent and Creative Control|Designer Intent and Creative Control]] to establish the protected relationships. [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars|Rules, Constraints and Content Grammars]] describes how a procedure can represent them. [[Game Design/Procedural Content Design/Generation Validation and Repair|Generation Validation and Repair]] addresses what happens when an output fails the contract.
+
+An accepted mission is not necessarily an interesting mission. Compare the decisions produced by the accepted candidates using [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|meaningful variation]] and evaluate representative outputs with [[Game Design/Procedural Content Design/Playtesting Procedural Experiences|procedural playtesting]].
+
+Finally, make the authoring loop usable. [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls|parameterization]] and [[Game Design/Procedural Content Design/Procedural Content Authoring Tools|authoring tools]] help designers change a relationship, see the effect and protect approved work. The [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility|reproducibility chapter]] describes the records needed to inspect a particular result again.
+
+The sequence is a study path, not a required technical architecture. The important relationship is between the intended play, the rules that shape the output and the evidence that the output serves the intended experience.
+
 ## Begin with an experience
 
 Decide which part of play benefits from variety. A puzzle tutorial might need a stable example, while its practice rooms can vary the arrangement. An exploration game might generate routes but keep specific story locations fixed. Use [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems design]], [[Game Design/Level and Encounter Design/Level and Encounter Design\|level design]] and [[Game Design/Narrative and Quest Design/Narrative and Quest Design\|quest design]] to define what the generated content needs to do.

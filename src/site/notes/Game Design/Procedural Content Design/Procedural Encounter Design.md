@@ -23,6 +23,25 @@ Assign roles to encounter components rather than relying only on names or damage
 
 Use a budget to limit the generator's choices. Treat it as an estimate that needs tuning. Two enemies with a cost of three each don't necessarily create the same challenge as one enemy with a cost of six.
 
+### Check available responses for each entry condition
+
+Consider a fictional encounter module with two entrances, a recovery platform and an exit. One version places a stationary emitter near the platform. The emitter periodically makes the platform unavailable, but leaves another route usable. The generator is allowed to connect the encounter from either entrance.
+
+From entrance A the player can see the changing platform condition before choosing a path. From entrance B a wall conceals the condition until the player has committed to a narrow approach. The room's threat budget and connections are identical in both cases, but the information available for the decision differs.
+
+| Entry fixture | Required check |
+|---|---|
+| Entrance A | Player can recognize the condition before committing |
+| Entrance B | Provide a readable cue or a reversible approach |
+| Return from exit | Existing world state and active threats are supported |
+| Arrival with reduced movement capability | At least one intended response remains feasible |
+
+These are requirements for a particular encounter contract. A surprise can be appropriate if the design provides a useful opportunity to respond afterward. Don't classify every unseen condition as a failure.
+
+Give each compatible entrance an approach profile rather than relying only on socket dimensions. Include the player's expected knowledge, available space and the first meaningful decision. Test the generated encounter with each supported profile before adding the room to the approved library.
+
+A generator that changes where players arrive can also change how they learn and interpret the encounter. Account for those differences during content authoring instead of treating them as unrelated problems for the camera or UI teams.
+
 ## Check the context
 
 A patrol placed near an alarm panel can turn a simple stealth route into a high-pressure situation. If a guard can see the objective from the start and the player has no opportunity to inspect the area, the encounter may be valid on paper but hard to understand.

@@ -114,6 +114,24 @@ Lower the pressure budget from 5 to 4. The accepted list becomes IDs 1, 23, 24 a
 
 Restore the budget to 5 and find a way to make Ravine appear without allowing a missing item requirement. One option is to change its pressure to zero, making R P B valid because its total pressure becomes 5. That doesn't mean the Ravine activity is actually less demanding. You'd need to redesign or reevaluate it to justify that new value.
 
+### Exercise: add a recovery requirement without adding another module
+
+Return to the original Field Station contract. Keep the maximum pressure at five, the original module grants and requirements, and the three variable slots. Add one new condition: at least one selected module must have pressure zero. For this abstract variant, zero pressure is a required recovery classification, not proof of actual recovery time.
+
+Predict the accepted candidate IDs and which approach families remain represented. Then compare the result with the baseline accepted set.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> Only Cache has pressure zero in the original module tables. Therefore every accepted mission must contain Cache.
+>
+> The new accepted IDs are 21, 23, 24 and 26. The three accepted Survey combinations disappear. Ravine was already absent from the baseline accepted list.
+>
+> Four of the original 27 candidates now satisfy the complete contract, and 23 are rejected. The new requirement is not equivalent to lowering the pressure limit to four: candidate 21 has pressure five and still passes, while candidate 1 has pressure four but fails the recovery requirement.
+
+The designer may have intended to preserve recovery without restricting the approach family. If so, the new condition exposes a limitation in the module library. Adding an appropriate recovery opportunity to another approach or introducing a dedicated recovery slot could support that intent, but each would change the model and need independent verification.
+
+Compare a uniform selection from the four accepted candidates with the original seven-candidate policy. Explain which decisions and activities have disappeared. Do not describe the new output as automatically better merely because it satisfies an additional rule. In a greybox, check whether the selected zero-pressure module actually provides the intended opportunity and whether it occurs at a useful point in the mission.
+
 ## Test the output as a designer
 
 Pick three accepted candidates that use different activities. Sketch one simple room or encounter for each module and walk through the missions. Ask whether the beacon has the breathing room it needs after each challenge. Are the two item-enabled routes different enough to change decisions?

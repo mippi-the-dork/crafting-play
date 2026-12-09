@@ -36,6 +36,27 @@ xychart-beta
 
 Bars are Route A and the line is Route B. Each position is a module, not elapsed time. The adjoining peaks of Route B violate the pair limit.
 
+### Count sequences that preserve a continuous opening
+
+Consider four distinct high-pressure modules H1 through H4 and two distinct recovery modules R1 and R2. For this fixture, ignore the identity differences and examine only the pattern of high-pressure and recovery positions. Every pattern contains four H positions and two R positions, and all have equal total authored pressure.
+
+There are 15 patterns because choosing two recovery positions among six determines the remaining positions. Require that no more than two high-pressure modules occur consecutively. Six patterns meet that requirement.
+
+| Pattern | Longest high-pressure run | Accepted? |
+|---|---:|---|
+| H H R H H R | 2 | Yes |
+| H R H R H H | 2 | Yes |
+| H H H R H R | 3 | No |
+| R R H H H H | 4 | No |
+
+To reproduce the count, distribute the four H positions among the three gaps before, between and after the two R positions. Each gap can contain zero, one or two H positions. The accepted gap lengths are the three permutations of (2, 2, 0) and the three permutations of (2, 1, 1). This gives six accepted patterns out of fifteen, or 40%.
+
+The rule constrains ordering rather than overall difficulty. It does not establish how long the player experiences any particular run. A short high-pressure module and a long one might share the same classification. If duration is important, include a time or activity estimate in the constraint.
+
+Recovery also needs to be useful. A module labeled R may be unable to provide a recovery opportunity if threats follow the player into it or the required action takes longer than the available interval. Validate the module's entry and exit conditions rather than assuming its category alone guarantees the experience.
+
+Compare the accepted patterns in a playable fixture. The goal is to preserve useful changes in pressure while keeping enough sequence variation to support the intended activity.
+
 ## Preserve opportunities for recovery
 
 A low-pressure section can give players time to inspect equipment, plan or simply breathe. It doesn't have to feel empty. Consider what players can actually do there and whether threats can follow them into the space.

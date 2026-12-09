@@ -23,6 +23,23 @@ A mission template describes an activity and its requirements. A generated insta
 
 Joris Dormans and Sander Bakkes distinguish mission structure from physical space in their research on generation for action-adventure games. That distinction is useful in practice. Decide what must happen before deciding exactly where it happens, then verify that the space can support the activity.
 
+### Distinguish mission eligibility from instance validity
+
+A generated delivery template requires an available source, a recipient and a usable connection between them. At the time of the offer, two source depots and two recipients are eligible. Once the player accepts an instance, it binds a particular parcel from depot A to recipient X.
+
+If depot B later closes, the accepted mission is unaffected because it does not depend on that depot. If recipient X becomes unavailable, the instance needs an explicit recovery policy. Automatically changing the recipient to Y would create a different commitment from the one the player accepted.
+
+| World change | Possible instance policy |
+|---|---|
+| Unused depot closes | Keep accepted instance |
+| Bound source closes before collection | Provide supported recovery or fail with explanation |
+| Bound source closes after collection | Preserve the collected parcel and recheck remaining requirements |
+| Bound recipient becomes unavailable | Apply declared wait, replacement or failure policy |
+
+Replacement can be useful, but it needs to preserve the meaning of the mission. A parcel intended for a particular character may not be interchangeable with another delivery. If the game changes the commitment, communicate it and establish whether the player can decline.
+
+Test both generation eligibility and the lifecycle of the accepted instance. Record which world identities remain bound after saving, loading and subsequent generation. A new valid template result must not overwrite a player's existing mission merely because the generator can find another eligible destination.
+
 ## Handle a changing world
 
 A target may leave its location after the mission is accepted. A route might be closed by another event. A teammate might complete an objective before the player arrives.

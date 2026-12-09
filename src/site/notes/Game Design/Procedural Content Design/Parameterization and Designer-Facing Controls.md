@@ -25,6 +25,24 @@ A parameter is an input to a procedure. It might be a numeric value, a category,
 
 Explain the units, scope, default and limits. If two parameters interact, expose the relationship. A designer who asks for five branches within a three-room layout needs to know whether that setting is impossible, gets clamped or creates a different structure.
 
+### Show why a slider can produce a discontinuous result
+
+A fictional encounter generator can place one or two training drones. Each costs three pressure units. The designer's budget slider accepts integer values from zero to six, and there are no other constraints in this example.
+
+| Budget | Maximum eligible drone count |
+|---:|---:|
+| 0 to 2 | 0 |
+| 3 to 5 | 1 |
+| 6 | 2 |
+
+Increasing the budget from three to four changes nothing about the maximum eligible count. Increasing it from five to six introduces a new possibility. A continuous-looking control can govern a discrete selection space.
+
+If at least one drone is mandatory, budgets zero through two produce no valid encounter. That should be visible in the preview rather than interpreted as an empty but successful combat room.
+
+Show the accepted candidate count and the capacity that remains unused. If the designer expects a smooth change in intensity, a budget slider may be the wrong abstraction for this content library. Other controls might adjust the duration of an activity or the probability of choosing an eligible variant, provided the game supports those relationships.
+
+Use boundary fixtures at two, three, five and six. Verify that the tool's displayed limits agree with the actual candidate set. The parameter contract should communicate what changes, what stays fixed and what happens when no output is possible.
+
 ## Make adjustment a useful loop
 
 Provide a preview showing the output and relevant measurements. Let the designer hold the seed and inputs constant while changing one parameter. Then test across a larger collection of seeds to see whether the change affects more than one example.

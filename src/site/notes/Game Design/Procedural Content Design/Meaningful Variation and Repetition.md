@@ -22,6 +22,23 @@ Visual variety can be valuable for atmosphere and identity even when mechanics s
 
 Gillian Smith and Jim Whitehead (2010) describe examining the generator's expressive range rather than focusing only on the number of possible outputs. That is the kinds of output it can produce, examined through relevant properties. A map generator might be sampled for route length and branch count. These properties help reveal which combinations the generator favors or never produces. They aren't a substitute for playtesting.
 
+### Compare individual selection frequency with successive variety
+
+Suppose a generator has three eligible mission families, A, B and C. It selects each independently with equal probability. After any particular first selection, the probability that the next selection repeats that family is one third.
+
+Now prohibit immediate family repetition. Choose uniformly between the other two families. After A, B and C each have probability one half, and A has probability zero. If the first choice is uniform and the eligibility set stays fixed, the marginal distribution at every later position remains uniform across the three families.
+
+| Policy | Immediate repeat probability | Next choice after A |
+|---|---:|---|
+| Independent uniform | 1/3 | A, B, C equally likely |
+| No immediate repeat | 0 | B or C equally likely |
+
+These policies can have the same overall family frequency while producing very different sequences. A frequency chart alone cannot establish how repetitive successive missions feel.
+
+The rule also needs an explicit fallback. If eligibility changes and only the previous family remains valid, decide whether repetition is permitted or generation fails. A history preference should not silently override essential mission requirements.
+
+Test sequence properties as well as output counts. Record runs of similar activity, the gap between appearances of each family and the actual decisions that distinguish them. A family label is only useful if it corresponds to meaningful differences in the resulting play.
+
 ## Prevent repetition at the right scope
 
 Weights control how often choices are selected before validation. History rules can prevent immediate repetition. Categories can ensure that different families of content appear over several runs. Each changes the distribution in a different way.
