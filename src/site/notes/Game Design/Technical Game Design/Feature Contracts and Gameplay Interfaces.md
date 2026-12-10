@@ -133,3 +133,13 @@ Document whether rejection guarantees no committed change, whether partial accep
 > If a recipe start fails after a partial transfer, returning the originally requested four units would create an extra unit. Reconcile against the confirmed transfer instead.
 
 Test an empty inventory, exactly four units, three units and five units. For each, compare the total across both owners and the recipe state. If the recipe consumes ore upon starting, account for that consumption separately. Work with engineering on atomicity when multiple persistent owners must change together. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent state]].
+
+## Interactive exercise: Retry an interrupted transaction
+
+One operation identity begins Ready with four currency. Request enters Pending, Commit spends two and grants one item, and Cancel before commit returns to Ready. Repeated requests and commits are ignored when incompatible with the phase.
+
+```play-lab
+transaction-debugger
+```
+
+Request twice, cancel, request again and commit twice. Exactly two currency is spent and one item is granted. The fixture models one identity in memory, not a durable idempotency implementation. Production retry safety requires persistent operation identity and reconciliation of committed outcomes.

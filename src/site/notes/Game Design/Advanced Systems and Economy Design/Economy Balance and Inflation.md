@@ -74,6 +74,16 @@ Pay attention to the transitions between player groups. A new player who must bu
 
 Avoid removing existing resources just because the number looks large. Durable investments and promises matter. A change that seems harmless in a fresh simulation can invalidate an established player's plans.
 
+## Interactive exercise: Compare corrective feedback
+
+Each round earns fixed income. Spending is income plus correction strength multiplied by the difference between starting stock and target, clamped between zero and available stock. This is a fictional aggregate sink rule, not a market model.
+
+```play-lab
+corrective-economy
+```
+
+Start at 60 with target 30, income 10 and correction 0.5. The stock approaches the target. At zero correction it remains 60. Try correction above one to see overshoot. Clamps change behavior at boundaries. Actual player demand and purchasing power are not represented.
+
 ## Further reading
 
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

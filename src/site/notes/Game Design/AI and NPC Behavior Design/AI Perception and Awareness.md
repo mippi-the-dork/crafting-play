@@ -97,3 +97,13 @@ A guard hears a noise behind a door. The game can report a sound position, but i
 Use separate sensory records for different kinds of evidence. Don't set confirmed awareness merely because a hearing event passed a distance test. Martin Walsh discusses perception and player feedback in *Modeling AI Perception and Awareness in Splinter Cell: Blacklist* (GDC 2014).
 
 Test the guard at the range and angle boundaries, at the edge of cover and during brief exposure between samples. Watch the detection cue while changing the update rate. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]].
+
+## Interactive exercise: Accumulate and lose awareness
+
+Each visible sample adds two evidence, each hidden sample removes one, and evidence is clamped between zero and six. Alert begins at six and persists until evidence reaches zero. Advance individual samples.
+
+```play-lab
+awareness-trace
+```
+
+Three visible samples trigger alert. Five hidden samples leave one evidence and retain alert; the sixth clears it. The separate entry and exit thresholds prevent immediate oscillation near the entry boundary. Actual time depends on sampling frequency; this fixture counts samples, not seconds.

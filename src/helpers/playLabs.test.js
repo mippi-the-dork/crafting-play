@@ -152,3 +152,14 @@ describe("Decision and consequence labs",()=>{
  it("identifies an investigation rather than a premature fix",()=>expect(M.playtestInterpretation("Observe recognition and execution separately")).toBe(true));
  it("separates known facts from candidate answers",()=>{expect(M.clueKnowledge(false,false)).toEqual(["A","B","C"]);expect(M.clueKnowledge(true,true)).toEqual(["C"]);});
 });
+
+describe("Multi-step simulation fixtures",()=>{
+ it("resolves action economy and terminal victory",()=>{let s=M.actionEconomyStart();for(const a of ["Move","Attack","End turn","Attack"])s=M.actionEconomyStep(s,a);expect(s.enemy).toBe(0);expect(s.hp).toBe(2);expect(M.actionEconomyActions(s)).toEqual([]);});
+ it("retains awareness until evidence reaches zero",()=>{let s={evidence:0,alert:false,tick:0};for(let i=0;i<3;i++)s=M.awarenessStep(s,true);expect(s.alert).toBe(true);for(let i=0;i<5;i++)s=M.awarenessStep(s,false);expect(s.alert).toBe(true);expect(M.awarenessStep(s,false).alert).toBe(false);});
+ it("enforces expedition return fuel",()=>{let s={depth:0,fuel:8,loot:0,banked:0,status:"Exploring"};for(let i=0;i<4;i++)s=M.expeditionStep(s,"Explore");expect(M.expeditionStep(s,"Return").banked).toBe(10);expect(M.expeditionStep(s,"Explore").status).toBe("Stranded");});
+ it("converges under moderate correction",()=>{const r=M.correctiveEconomy(60,10,30,.5,10);expect(Math.abs(r.at(-1).stock-30)).toBeLessThan(1);expect(M.correctiveEconomy(60,10,30,0,10).at(-1).stock).toBe(60);});
+ it("compares expiring and accumulated allowance",()=>{expect(M.seasonalAllowance([true,false,true,true],false).at(-1).total).toBe(30);expect(M.seasonalAllowance([true,false,true,true],true).at(-1).total).toBe(40);});
+ it("enforces director recovery",()=>{let s={active:0,rest:0,spawned:false,tick:0};s=M.directorStep(s,true,2,2);expect(s.spawned).toBe(true);s=M.directorStep(s,true,2,2);expect(s.spawned).toBe(false);expect(s.rest).toBe(2);s=M.directorStep(s,true,2,2);expect(s.spawned).toBe(false);expect(M.directorStep(s,true,2,2).spawned).toBe(true);});
+ it("commits a transaction exactly once",()=>{let s={phase:"Ready",balance:4,grants:0};for(const a of ["Request","Request","Cancel","Request","Commit","Commit","Request"])s=M.transactionStep(s,a);expect(s).toEqual({phase:"Committed",balance:2,grants:1});});
+ it("renormalizes only eligible weights",()=>{expect(M.eligibleWeights([6,3,1],[false,true,true]).probabilities).toEqual([0,.75,.25]);expect(M.eligibleWeights([6,3,1],[false,false,false]).total).toBe(0);});
+});

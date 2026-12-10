@@ -75,3 +75,13 @@ Rilla Khaled's 2018 chapter on reflective game design proposes ways to invite pe
 See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] for opportunities to revise a plan and [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] for a decision that doesn't need a single ideal answer.
 
 Reference: Khaled, Rilla. *Questions Over Answers: Reflective Game Design*. In Playful Disruption of Digital Media, Springer, 2018.
+
+## Interactive exercise: Decide when to return
+
+Start with eight fuel. Each exploration step costs one fuel and increases depth by one, awarding loot equal to the new depth. Returning costs fuel equal to current depth and banks loot. If remaining fuel falls below depth, the expedition is stranded and cannot bank loot.
+
+```play-lab
+expedition-return
+```
+
+Explore four times and return with ten loot and zero fuel. A fifth step instead strands the expedition. The risks are deterministic and visible here; a real game may introduce uncertainty, alternative exits or recovery. Avoid hiding the return cost unless uncertainty is deliberately part of the decision.

@@ -106,6 +106,16 @@ Test -1, 0, 1, 6, 12 and 13. Verify that out-of-range inputs are rejected with a
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters, Units and Tuning Ranges]] for spreadsheet validation of the individual parameters. The generator still needs to test their combined effects.
 
+## Interactive exercise: Filter before weighted selection
+
+Three fictional room types have weights six, three and one. Toggle eligibility and compare the normalized probability of each remaining type. Ineligible candidates have effective weight zero.
+
+```play-lab
+eligible-weights
+```
+
+Disable Common: Rare becomes 75% and Special 25%. Disable all candidates: no sample is possible. A high configured weight does not override a hard constraint. A real generator may also need backtracking or repair when a locally eligible choice leaves no valid completion.
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

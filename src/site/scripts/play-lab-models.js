@@ -46,7 +46,15 @@
     "constraint-builder": "Procedural constraint builder",
     "cooperative-coordination": "Cooperative coordination",
     "playtest-interpretation": "Playtest interpretation exercise",
-    "clue-knowledge": "Clue knowledge exercise"
+    "clue-knowledge": "Clue knowledge exercise",
+    "action-economy": "Action economy sandbox",
+    "awareness-trace": "Awareness trace",
+    "expedition-return": "Expedition return planner",
+    "corrective-economy": "Corrective economy simulation",
+    "seasonal-allowance": "Seasonal allowance planner",
+    "director-cycle": "Encounter director cycle",
+    "transaction-debugger": "Gameplay transaction debugger",
+    "eligible-weights": "Eligible generation weights"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -226,5 +234,16 @@
   function coordination(a,b){const supported=["Hold","Cross","Wait"];if(!supported.includes(a)||!supported.includes(b))throw new RangeError("Unknown action");return {crossedA:a==="Cross"&&b==="Hold",crossedB:b==="Cross"&&a==="Hold",holders:Number(a==="Hold")+Number(b==="Hold")};}
   function playtestInterpretation(answer){return answer==="Observe recognition and execution separately";}
   function clueKnowledge(revealA,revealB){return ["A","B","C"].filter(x=>(!revealA||x!=="A")&&(!revealB||x!=="B"));}
-  return Object.freeze({ encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  function actionEconomyStart(){return {ap:3,hp:4,enemy:4,near:false,guard:false,turn:1};}
+  function actionEconomyActions(s){if(s.hp<=0||s.enemy<=0)return [];return [...(!s.near&&s.ap>=1?["Move"]:[]),...(s.near&&s.ap>=2?["Attack"]:[]),...(!s.guard&&s.ap>=1?["Guard"]:[]),"End turn"];}
+  function actionEconomyStep(s,a){if(!actionEconomyActions(s).includes(a))return s;if(a==="Move")return {...s,near:true,ap:s.ap-1};if(a==="Attack")return {...s,ap:s.ap-2,enemy:Math.max(0,s.enemy-2)};if(a==="Guard")return {...s,ap:s.ap-1,guard:true};return {...s,ap:3,hp:Math.max(0,s.hp-(s.guard?0:2)),guard:false,turn:s.turn+1};}
+  function awarenessStep(s,visible){const evidence=Math.max(0,Math.min(6,s.evidence+(visible?2:-1)));return {evidence,alert:s.alert?evidence>0:evidence>=6,tick:s.tick+1};}
+  function expeditionStep(s,a){if(s.status!=="Exploring")return s;if(a==="Return"){return {...s,fuel:s.fuel-s.depth,status:"Returned",banked:s.loot};}if(a==="Explore"&&s.fuel>0){const depth=s.depth+1,fuel=s.fuel-1;return {...s,depth,fuel,loot:s.loot+depth,status:fuel<depth?"Stranded":"Exploring"};}return s;}
+  function correctiveEconomy(initial,income,target,gain,rounds){let stock=initial;return Array.from({length:rounds+1},(_,i)=>{let spend=0;if(i){spend=Math.min(stock+income,Math.max(0,income+gain*(stock-target)));stock+=income-spend;}return {round:i,stock,spend};});}
+  function seasonalAllowance(attendance,carry){let bank=0,total=0;return attendance.map((played,i)=>{bank=carry?bank+10:10;const earned=played?Math.min(20,bank):0;bank-=earned;if(!carry)bank=0;total+=earned;return {week:i+1,earned,bank,total};});}
+  function directorStep(s,request,cap,recovery){let active=Math.max(0,s.active-1),rest=Math.max(0,s.rest-1),spawned=false; if(s.active>0&&active===0)rest=recovery;if(request&&active<cap&&rest===0){active++;spawned=true;}return {active,rest,spawned,tick:s.tick+1};}
+  function transactionStep(s,a){if(a==="Request"&&s.phase==="Ready"&&s.balance>=2)return {...s,phase:"Pending"};if(a==="Commit"&&s.phase==="Pending")return {...s,phase:"Committed",balance:s.balance-2,grants:s.grants+1};if(a==="Cancel"&&s.phase==="Pending")return {...s,phase:"Ready"};return s;}
+  function eligibleWeights(weights,eligible){const effective=weights.map((w,i)=>eligible[i]?w:0);return {effective,...thisWeights(effective)};}
+  function thisWeights(values){return weights(values);}
+  return Object.freeze({ actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

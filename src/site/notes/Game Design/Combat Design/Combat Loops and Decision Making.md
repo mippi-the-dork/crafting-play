@@ -81,6 +81,16 @@ Watch for a positive feedback loop in which successful aggression makes the next
 
 Prototype a recovery opportunity that changes the next decision without simply resetting the encounter. Use [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops\|feedback loops]] and [[Game Design/Combat Design/Defense and Counterplay\|counterplay]] to examine the consequences.
 
+## Interactive exercise: Allocate actions across turns
+
+You start with three action points, four health and an enemy with four health. Move costs one point, Attack costs two and requires proximity, Guard costs one and prevents the next end-turn attack. Ending a turn restores three points and the enemy deals two damage unless guarded. Victory ends the encounter immediately.
+
+```play-lab
+action-economy
+```
+
+Try Move, Attack, End turn, Attack. Then reset and compare a guarded first turn. Spending every point is not the objective; preserving a viable next decision is. This fixture abstracts away enemy movement, targeting and initiative variation.
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).

@@ -102,3 +102,13 @@ Recovery ending only makes selection available again. It doesn't force the direc
 When comparing real runs, also record damage, available resources, player position, time spent on objectives and what players say about the recovery opportunity. A director that always postpones encounters for players with low health may encourage deliberate damage or prolonged waiting. Define a policy for that situation before tuning thresholds.
 
 See Michael Booth's [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) for the original presentation published by Valve. The thresholds and traces above are an original teaching example, not the game's implementation.
+
+## Interactive exercise: Inspect the director's recovery cycle
+
+Each tick removes one active enemy if present. If that clears the last enemy, a two-tick recovery countdown starts. A spawn request is evaluated after removal and countdown; it is accepted only when recovery is zero and active count is below two.
+
+```play-lab
+director-cycle
+```
+
+Request a spawn repeatedly. A spawn is accepted on tick one, then blocked on ticks two and three, then accepted on tick four. The immediate clearance assumption means this fixture cannot exercise a crowded cap; it isolates recovery ordering, not a full director. Real directors need variable lifetimes, spatial eligibility and measured pressure.

@@ -78,3 +78,13 @@ The same requirement can feel different depending on how play is distributed. A 
 Now add a second activity that grants 40 points in 30 minutes. It has the same ideal earning rate, but may appeal to a different player. Test actual completion rates and failure costs before calling them equivalent. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives\|Reward Design and Incentives]] for incentives and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] for the risks of turning optional seasonal content into a recurring obligation.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Interactive exercise: Compare missed-week policies
+
+Four weeks each grant ten earning allowance. An attended week earns up to twenty points from available allowance. Compare allowance that expires each week with allowance that accumulates until used.
+
+```play-lab
+seasonal-allowance
+```
+
+Attend weeks one, three and four. Expiring allowance yields 30 points; carrying yields 40. Miss the final week to see the difference between available allowance and realized progress. Neither policy guarantees participation, and the model does not establish an appropriate season length.
