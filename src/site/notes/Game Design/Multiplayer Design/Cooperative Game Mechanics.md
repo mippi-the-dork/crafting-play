@@ -89,7 +89,7 @@ Use [[Game Design/Social and Community Systems Design/Interdependence and Shared
 
 ## Interactive exercise: coordinate complementary actions
 
-Two players choose one action for the same abstract tick. A player can cross only when the other holds the switch. Holding does not move the holder. Waiting has no effect. Choose both actions and inspect the outcome.
+Two players choose one action for the same abstract tick. A player can cross only when the other holds the switch. Holding does not move the holder. Waiting has no effect. Choose both actions, then press Resolve to inspect the outcome.
 
 ```play-lab
 cooperative-coordination

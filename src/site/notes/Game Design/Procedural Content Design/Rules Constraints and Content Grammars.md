@@ -109,13 +109,13 @@ Chapter 5 of the [authors' PCG textbook](https://www.pcgbook.com/) introduces gr
 
 ## Interactive exercise: constrain a room sequence
 
-Build a three-room sequence from Key, Rest and Gate. Gate must be last and appear exactly once. Key and Gate cost one each, Rest costs two. Repeated non-gate rooms are permitted. Toggle required room types, adjust budget and fix the first room to inspect the remaining completion space.
+Build a three-room sequence from Key, Rest and Gate. Gate must be last and appear exactly once. Key and Gate cost one each, Rest costs two. Repeated non-gate rooms are permitted. Toggle required room types and adjust budget. Add rooms to the three slots in order; undo a room to reconsider a choice. Show valid completions to inspect the remaining solution space.
 
 ```play-lab
 constraint-builder
 ```
 
-With both requirements enabled and budget four, Key–Rest–Gate and Rest–Key–Gate are valid. At budget three neither works. Fixing Gate as the first room also eliminates all completions. A generator that retries an impossible prefix will not find a solution. Propagate constraints before choosing another expansion.
+With both requirements enabled and budget four, Key–Rest–Gate and Rest–Key–Gate are valid. At budget three neither works. Adding Gate as the first room also eliminates all completions. A generator that retries an impossible prefix will not find a solution. Propagate constraints before choosing another expansion.
 
 ## Further reading
 

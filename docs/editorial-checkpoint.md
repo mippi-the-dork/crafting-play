@@ -99,3 +99,7 @@ Add visual dependency relationships, room sequences, cooperative lanes and shape
 ## Interactive presentation pass 8
 
 Replace progression and quest relationship lists with native-button decision graphs. Add a room-sequence builder with explicit costs and optional completion enumeration; stage cooperative actions before resolving a tick in a spatial diagram. Add browser outcome checks for all four exercises. Preserve the underlying models. Previous pass CI 48490868408 succeeded. Current CI and visual review pending.
+
+## Interactive presentation pass 9
+
+Previous CI 48518486772 and Vercel deployment succeeded. Improve director slots and event trace, combat field actions, expedition map, awareness scene, transaction state and ledger, shape controls and clue door presentation. Cap retained trace lengths; align procedural and cooperative instructions with revised controls. Add onboarding completion browser scenario. Preserve model rules. Current CI and direct visual review pending.

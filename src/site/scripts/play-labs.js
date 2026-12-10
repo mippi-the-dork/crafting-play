@@ -254,11 +254,11 @@
       out.setAttribute("role","status");let s,trace;
       const settings=[["Enemy lifetime (ticks)",1,8,4],["Concurrent capacity",1,4,2],["Recovery (ticks)",0,5,2]].map(([name,min,max,initial])=>slider(controls,name,min,max,1,initial,"",()=>reset()));
       function reset(){s={enemies:[],rest:0,reason:"No request",tick:0,active:0,spawned:false};trace=[];draw();}
-      function advance(request){s=M.directorLifetimeStep(s,request,settings[1].value(),settings[2].value(),settings[0].value());trace.push(s);draw();}
+      function advance(request){s=M.directorLifetimeStep(s,request,settings[1].value(),settings[2].value(),settings[0].value());trace.push(s);if(trace.length>8)trace.shift();draw();}
       button(actions,"Request spawn",()=>advance(true));button(actions,"No request",()=>advance(false));button(actions,"Reset",()=>{settings.forEach(x=>x.reset());reset();});
       function draw(){out.replaceChildren();const cap=settings[1].value();rows(out,[["Tick",s.tick],["Active enemies",s.active+" / "+cap],["Recovery remaining",s.rest],["Last request",s.reason]]);
-        const slots=el("div",out,undefined,"cp-lab-phase-strip");for(let i=0;i<cap;i++){const cell=el("span",slots,i<s.enemies.length?"Enemy: "+s.enemies[i]+" ticks":"Empty","cp-lab-phase");cell.dataset.active=String(i<s.enemies.length);}
-        const timeline=el("div",out,undefined,"cp-lab-phase-strip");for(const v of trace.slice(-8))el("span",timeline,v.tick+": "+v.reason,"cp-lab-phase");
+        const slots=el("div",out,undefined,"cp-sim-slots");for(let i=0;i<cap;i++){const cell=el("div",slots,undefined,"cp-sim-slot"),remaining=s.enemies[i]||0;cell.dataset.active=String(remaining>0);const icon=svgEl("svg",cell,{viewBox:"0 0 40 40","aria-hidden":"true"});if(remaining){svgEl("circle",icon,{cx:20,cy:12,r:6,fill:"currentColor"});svgEl("path",icon,{d:"M10 34 V25 Q10 19 20 19 Q30 19 30 25 V34 Z",fill:"currentColor"});}else svgEl("rect",icon,{x:8,y:8,width:24,height:24,rx:4,fill:"none",stroke:"currentColor","stroke-dasharray":"3 3"});el("span",cell,remaining?"Enemy · "+remaining+" ticks":"Empty slot");const track=el("div",cell,undefined,"cp-sim-track");el("div",track,undefined,"cp-sim-fill").style.width=(100*remaining/settings[0].value())+"%";}
+        const timeline=el("div",out,undefined,"cp-sim-events");for(const v of trace.slice(-8)){const tile=el("div",timeline,undefined,"cp-sim-event");tile.dataset.reason=v.reason;el("strong",tile,String(v.tick));el("span",tile,v.reason);el("small",tile,v.active+" active");}
         result(out,"Expire enemies, decrement recovery, then evaluate the request. Changing settings restarts the trace.");}
       reset();return;
     }
@@ -271,13 +271,35 @@
         "transaction-debugger":{start:()=>({phase:"Ready",balance:4,grants:0}),actions:["Request","Commit","Cancel"],step:M.transactionStep,display:s=>[["Phase",s.phase],["Balance",s.balance],["Grants",s.grants]],message:s=>"One operation identity. Duplicate requests or commits cannot grant another item."}
       };
       const c=configs[id],actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");let s=c.start(),history=[],trace=[s];
-      const buttons=c.actions.map(a=>button(actions,a,()=>{const n=c.step(s,a);history.push(a+(n===s?" (ignored)":""));s=n;trace.push(s);draw();}));
+      function act(a){const n=c.step(s,a);history.push(a+(n===s?" (ignored)":""));s=n;trace.push(s);if(history.length>8)history.shift();if(trace.length>15)trace.shift();draw();}
+      const buttons=c.actions.map(a=>button(actions,a,()=>act(a)));
       function draw(){out.replaceChildren();
-        if(id==="action-economy"){const field=el("div",out,undefined,"cp-lab-field");field.setAttribute("aria-hidden","true");for(let i=0;i<5;i++){const cell=el("span",field,"","cp-lab-cell");if(i===(s.near?3:0))el("span",cell,s.guard?"P ◇":"P","cp-lab-token");if(i===4)el("span",cell,s.enemy?"E":"×","cp-lab-token cp-lab-enemy");}bar(out,"Player health",s.hp+" / 4",s.hp/4);bar(out,"Enemy health",s.enemy+" / 4",s.enemy/4);bar(out,"Action points",s.ap+" / 3",s.ap/3);}
-        if(id==="awareness-trace"){const recent=trace.slice(-15);plot(out,"Recent awareness samples",[recent.map((v,i)=>[i,v.evidence])],Math.max(14,recent.length-1),6,[recent.length-1,s.evidence]);}
-        if(id==="expedition-return"){bar(out,"Remaining fuel",s.fuel+" / 8",s.fuel/8);bar(out,"Return requirement",(s.status==="Returned"?0:s.depth)+" / 8",(s.status==="Returned"?0:s.depth)/8);}
-        if(id==="director-cycle"){const timeline=el("div",out,undefined,"cp-lab-phase-strip");for(const v of trace.slice(-8)){el("span",timeline,v.tick+": "+(v.spawned?"Spawn":v.rest?"Rest":"Ready"),"cp-lab-phase");}}
-        if(id==="transaction-debugger"){const strip=el("div",out,undefined,"cp-lab-phase-strip");for(const phase of ["Ready","Pending","Committed"]){const cell=el("span",strip,phase+(s.phase===phase?" ✓":""),"cp-lab-phase");cell.dataset.active=String(s.phase===phase);}}
+        if(id==="action-economy"){
+          const field=el("div",out,undefined,"cp-combat-field"),legal=c.legal(s);
+          for(let i=0;i<5;i++){const cell=el("div",field,undefined,"cp-combat-cell");
+            if(i===(s.near?3:0)){const token=el("span",cell,"P","cp-lab-token");if(s.guard)token.dataset.guarded="true";el("small",cell,"Player");}
+            else if(i===3&&!s.near){const b=button(cell,"Move",()=>act("Move"));b.disabled=!legal.includes("Move");el("small",cell,"1 AP");}
+            else if(i===4){const b=button(cell,s.enemy?"E":"×",()=>act("Attack"));b.className="cp-lab-token cp-lab-enemy";b.setAttribute("aria-label","Attack enemy (2 AP)");b.disabled=!legal.includes("Attack");el("small",cell,s.enemy?"Enemy":"Defeated");}
+          }
+          bar(out,"Player health",s.hp+" / 4",s.hp/4);bar(out,"Enemy health",s.enemy+" / 4",s.enemy/4);bar(out,"Action points",s.ap+" / 3",s.ap/3);
+        }
+        if(id==="awareness-trace"){
+          const scene=svgEl("svg",out,{viewBox:"0 0 320 110",class:"cp-lab-plot cp-awareness-scene",role:"img","aria-label":s.tick===0?"No sample yet":history.at(-1)==="Visible sample"?"Player visible to guard":"Player behind cover"});
+          svgEl("path",scene,{d:"M55 55 L245 10 L245 100 Z",fill:"var(--text-accent)","fill-opacity":".12"});
+          svgEl("circle",scene,{cx:55,cy:55,r:17,fill:"var(--background-secondary)",stroke:"var(--text-accent)","stroke-width":2});
+          const visible=history.at(-1)==="Visible sample";const label=(x,y,t)=>{svgEl("text",scene,{x,y,fill:"currentColor","font-size":12,"text-anchor":"middle"}).textContent=t;};
+          label(55,59,"G");label(55,87,s.alert?"Alert":"Guard");svgEl("rect",scene,{x:180,y:65,width:16,height:37,rx:2,fill:"currentColor","fill-opacity":".55"});
+          if(s.tick){svgEl("circle",scene,{cx:visible?210:220,cy:visible?38:88,r:13,fill:"var(--background-primary)",stroke:"currentColor","stroke-width":2});label(visible?210:220,visible?42:92,"P");}else label(220,55,"No sample");
+          const recent=trace.slice(-15);plot(out,"Recent awareness samples",[recent.map((v,i)=>[i,v.evidence])],Math.max(14,recent.length-1),6,[recent.length-1,s.evidence]);
+        }
+        if(id==="expedition-return"){
+          bar(out,"Remaining fuel",s.fuel+" / 8",s.fuel/8);bar(out,"Return requirement",(s.status==="Returned"?0:s.depth)+" / 8",(s.status==="Returned"?0:s.depth)/8);
+          const map=el("div",out,undefined,"cp-expedition-map");for(let i=0;i<=5;i++){const row=el("div",map,undefined,"cp-expedition-stop");const here=s.status==="Returned"?i===0:i===s.depth;const marker=el("span",row,here?"P":String(i),"cp-expedition-marker");marker.dataset.here=String(here);const label=el("div",row);el("strong",label,i===0?"Base camp":"Depth "+i);el("small",label,i===0?"Bank loot":i+" loot · "+i+" fuel to return");if(s.status==="Exploring"&&(i===s.depth+1||i===0)){const action=i===0?"Return":"Explore";button(row,i===0?"Return to base":"Explore here",()=>act(action));}}
+        }
+        if(id==="transaction-debugger"){
+          const graph=el("div",out,undefined,"cp-tx-graph");for(const [i,phase] of ["Ready","Pending","Committed"].entries()){if(i)el("span",graph,i===1?"Request ↓   ↑ Cancel":"Commit ↓","cp-lab-legend");const node=el("div",graph,phase+(s.phase===phase?" · Current":""),"cp-lab-phase");node.dataset.active=String(s.phase===phase);}
+          const ledger=el("div",out,undefined,"cp-tx-ledger");for(const [label,value,max] of [["Currency",s.balance,4],["Items",s.grants,1]]){const cell=el("div",ledger);el("strong",cell,label+" · "+value);const pips=el("div",cell,undefined,"cp-tx-pips");for(let i=0;i<max;i++){const pip=el("span",pips,i<value?"●":"○");pip.dataset.active=String(i<value);}}
+        }
         rows(out,c.display(s));if(c.meter){const [v,m]=c.meter(s);bar(out,"Evidence",v+" / "+m,v/m);}result(out,c.message(s));el("p",out,history.slice(-6).join(" → ")||"No actions yet.","cp-lab-legend");if(c.legal){const allowed=c.legal(s);buttons.forEach((b,i)=>b.disabled=!allowed.includes(c.actions[i]));}}
       button(body,"Reset",()=>{s=c.start();history=[];trace=[s];draw();});draw();return;
     }
@@ -336,7 +358,7 @@
       if(id==="constraint-builder"){check("Require key before gate",true);check("Require rest before gate",true);select("Total budget",[3,4,5,6],4);select("First room",["Any","Key","Rest","Gate"],"Any");}
       function draw(){out.replaceChildren();const v=inputs.map(i=>i.value());
         if(id==="encounter-responses"){const r=M.encounterResponses(...v);rows(out,r.map(x=>[x.action,x.legal?"Available":"Blocked by "+x.reasons.join(", ")]));result(out,r.filter(x=>x.legal).length+" available responses under these authored rules.");}
-        if(id==="clue-knowledge"){const r=M.clueKnowledge(...v);rows(out,[["Possible safe choices",r.join(", ")],["Number consistent with clues",r.length],["Actual safe choice","C"]]);result(out,r.length===1?"The clues uniquely identify the answer.":"The answer exists, but the revealed clues do not uniquely establish it.");}
+        if(id==="clue-knowledge"){const r=M.clueKnowledge(...v);const doors=el("div",out,undefined,"cp-sim-slots");for(const name of ["A","B","C"]){const cell=el("div",doors,undefined,"cp-sim-slot");cell.dataset.active=String(r.includes(name));const door=svgEl("svg",cell,{viewBox:"0 0 40 40","aria-hidden":"true"});svgEl("rect",door,{x:10,y:4,width:20,height:32,rx:2,fill:"none",stroke:"currentColor","stroke-width":2});svgEl("circle",door,{cx:25,cy:21,r:1.8,fill:"currentColor"});if(!r.includes(name))svgEl("path",door,{d:"M8 7 L32 34 M32 7 L8 34",stroke:"currentColor","stroke-width":3});el("strong",cell,"Door "+name);el("small",cell,r.includes(name)?"Possible":"Ruled out");}rows(out,[["Possible safe choices",r.join(", ")],["Number consistent with clues",r.length],["Actual safe choice","C"]]);result(out,r.length===1?"The clues uniquely identify the answer.":"The answer exists, but the revealed clues do not uniquely establish it.");}
         if(id==="cooperative-coordination"){const r=M.coordination(...v);const scene=el("div",out,undefined,"cp-lab-coop");for(const [name,action,crossed] of [["A",v[0],r.crossedA],["B",v[1],r.crossedB]]){const lane=el("div",scene,undefined,"cp-lab-coop-lane");el("span",lane,crossed?"Start":name+": "+action,"cp-lab-phase");el("span",lane,r.holders?"Open gate":"Closed gate","cp-lab-phase");el("span",lane,crossed?name+": Crossed":"Far side","cp-lab-phase");}rows(out,[["Player A crosses",r.crossedA?"Yes":"No"],["Player B crosses",r.crossedB?"Yes":"No"],["Players holding switch",r.holders]]);result(out,r.crossedA||r.crossedB?"One player crosses while the other holds.":"No player crosses this tick.");}
         if(id==="constraint-builder"){const r=M.constraintPaths(v[0],v[1],Number(v[2]),v[3]==="Any"?[]:[v[3]]);rows(out,[["Valid completions",r.length]]);for(const path of r){const strip=el("div",out,undefined,"cp-lab-phase-strip");for(const room of path)el("span",strip,room+" ("+(room==="Rest"?2:1)+")","cp-lab-phase");}result(out,r.length?"A valid completion exists.":"No amount of retrying this prefix can satisfy these constraints.");}
       }
@@ -357,7 +379,8 @@
       const actions=el("div",body,undefined,"cp-lab-actions");
       const options=onboarding?["Triangle","Circle"]:["Increase damage resistance","Observe recognition and execution separately","Remove the attack"];
       const buttons=options.map(a=>button(actions,a,()=>{if(onboarding){if(M.transferAnswer(stage,a)){stage++;feedback=stage===2?"Both tasks completed.":"Guided task completed. Apply the rule to a new target.";}else feedback="That choice does not match the target. Try again.";}else feedback=M.playtestInterpretation(a)?"This separates two plausible explanations without committing to a fix.":"That change assumes a cause the observation has not established.";draw();}));
-      function draw(){out.replaceChildren();if(onboarding){if(stage<2){const shape=svgEl("svg",out,{viewBox:"0 0 120 90",class:"cp-lab-plot cp-lab-shape",role:"img","aria-label":stage===0?"Triangle":"Circle"});if(stage===0)svgEl("path",shape,{d:"M60 8 L100 78 H20 Z",fill:"var(--text-accent)"});else svgEl("circle",shape,{cx:60,cy:45,r:35,fill:"var(--text-accent)"});}rows(out,[["Task",stage===0?"Guided":stage===1?"Transfer":"Complete"],["Rule","Match the target shape"],["Target",stage===0?"Triangle":stage===1?"Circle":"None"],["Prompt",stage===0?"Choose Triangle":stage===1?"Choose the matching shape yourself":"None"]]);buttons.forEach(b=>b.disabled=stage===2);}else rows(out,[["Observation","Players were hit while trying to dodge."],["Question","What is the next useful investigation?"]]);result(out,feedback||"Choose an action.");}
+      if(onboarding){actions.classList.add("cp-shape-actions");buttons.forEach((b,i)=>{const shape=svgEl("svg",b,{viewBox:"0 0 64 64","aria-hidden":"true"});if(i===0)svgEl("path",shape,{d:"M32 6 L58 54 H6 Z",fill:"currentColor"});else svgEl("circle",shape,{cx:32,cy:32,r:24,fill:"currentColor"});b.prepend(shape);});}
+      function draw(){out.replaceChildren();if(onboarding){if(stage<2){const shape=svgEl("svg",out,{viewBox:"0 0 120 90",class:"cp-lab-plot cp-lab-shape",role:"img","aria-label":stage===0?"Triangle":"Circle"});if(stage===0)svgEl("path",shape,{d:"M60 8 L100 78 H20 Z",fill:"var(--text-accent)"});else svgEl("circle",shape,{cx:60,cy:45,r:35,fill:"var(--text-accent)"});}el("p",out,stage===0?"Guided task · Choose Triangle":stage===1?"Independent task · Match the target shape":"Both tasks completed.","cp-lab-legend");buttons.forEach(b=>b.disabled=stage===2);}else rows(out,[["Observation","Players were hit while trying to dodge."],["Question","What is the next useful investigation?"]]);result(out,feedback||"Choose an action.");}
       button(body,"Reset",()=>{stage=0;feedback="";draw();});draw();return;
     }
     if(id==="quest-dependencies"){
