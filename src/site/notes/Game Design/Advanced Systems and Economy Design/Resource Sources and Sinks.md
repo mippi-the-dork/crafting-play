@@ -83,6 +83,18 @@ List every gold source and sink in one small daily loop. For three player profil
 
 When a balance belongs to a group, access and authority affect the resource rules. See [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]].
 
+## Interactive exercise: compare storage and transaction order
+
+This model begins with an empty store. Every round generates a fixed amount and attempts a fixed spend. Production exceeding capacity is lost. Spending is partial if there is insufficient stock. Compare earning before spending with spending before earning.
+
+```play-lab
+resource-capacity
+```
+
+Set capacity to five, income to eight, spending to six and rounds to one. Earning first loses three units to overflow, spends five and leaves zero. Spending first fails to spend six, then loses three to overflow and ends with five.
+
+The same input rates produce different outcomes because the storage constraint is evaluated at a different point. Track overflow and unmet spending separately. Check the ledger: total produced equals final stock plus total overflow plus actual spending. This example has no other sources, sinks or transfers.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

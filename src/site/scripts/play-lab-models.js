@@ -29,7 +29,11 @@
     "relay-annex": "Relay Annex",
     "wave-trigger": "Wave trigger comparison",
     "upgrade-payback": "Upgrade payback comparison",
-    "cue-budget": "Telegraph timing budget"
+    "cue-budget": "Telegraph timing budget",
+    "quest-dependencies": "Quest dependency explorer",
+    "resource-capacity": "Resource capacity and overflow",
+    "effect-stacking": "Timed effect stacking",
+    "transition-priority": "Competing state transitions"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -154,5 +158,35 @@
   function waveTrigger(clear,scheduled,recovery){return {fixed:scheduled-clear,onClear:0,hybrid:Math.max(scheduled,clear+recovery)-clear};}
   function upgradePayback(cost,base,bonus,remaining){const net=bonus*remaining-cost;return {payback:bonus>0?Math.ceil(cost/bonus):cost===0?0:null,baseline:base*remaining,upgraded:(base+bonus)*remaining-cost,net};}
   function cueBudget(hit,cue,recognition,response){return {available:hit-cue,required:recognition+response,margin:hit-cue-recognition-response};}
-  return Object.freeze({ waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  // All prerequisites are AND conditions. Completed facts are supplied externally.
+  function questDependencies(edges,completed=[]){
+    const ids=Object.keys(edges),known=new Set(completed),order=[];
+    for(const id of ids)if(edges[id].some(p=>!Object.hasOwn(edges,p)))throw new RangeError("Unknown prerequisite");
+    const available=ids.filter(id=>!known.has(id)&&edges[id].every(p=>known.has(p)));
+    let changed=true;while(changed){changed=false;for(const id of ids)if(!known.has(id)&&edges[id].every(p=>known.has(p))){known.add(id);order.push(id);changed=true;}}
+    return {available,order,blocked:ids.filter(id=>!known.has(id))};
+  }
+  function resourceCapacity(initial,income,spend,cap,rounds,spendFirst=false){
+    if(![initial,income,spend,cap,rounds].every(Number.isSafeInteger)||Math.min(initial,income,spend,cap,rounds)<0||initial>cap||rounds>100)throw new RangeError("Invalid resource model");
+    let balance=initial;const rows=[{round:0,balance,overflow:0,spent:0,shortfall:0}];
+    for(let round=1;round<=rounds;round++){let spent=0,overflow=0;
+      const earn=()=>{overflow=Math.max(0,balance+income-cap);balance=Math.min(cap,balance+income);};
+      const use=()=>{spent=Math.min(balance,spend);balance-=spent;};
+      if(spendFirst){use();earn();}else{earn();use();}
+      rows.push({round,balance,overflow,spent,shortfall:spend-spent});
+    }return rows;
+  }
+  // Integer ticks, half-open intervals; reapplication precedes evaluation.
+  function effectStacking(duration,reapply,magnitude,tick){
+    if(![duration,reapply,magnitude,tick].every(Number.isSafeInteger)||duration<1||reapply<0||magnitude<0||tick<0)throw new RangeError("Invalid effect inputs");
+    const first=tick<duration,second=tick>=reapply&&tick<reapply+duration;
+    return {independent:magnitude*(Number(first)+Number(second)),refresh:magnitude*Number(first||second)};
+  }
+  function transitionPriority(stun,complete,stunFirst){
+    if(stun&&complete)return stunFirst?{state:"Stunned",transferred:0}:{state:"Stunned",transferred:6};
+    if(stun)return {state:"Stunned",transferred:0};
+    if(complete)return {state:"Ready",transferred:6};
+    return {state:"Reloading",transferred:0};
+  }
+  return Object.freeze({ questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

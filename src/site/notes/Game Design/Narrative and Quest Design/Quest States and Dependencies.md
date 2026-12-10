@@ -123,6 +123,18 @@ Check whether directing players to Workshop serves the intended navigation exper
 
 A quest can allow the player to depart before completing optional work. Specify what departure locks and what completed work persists. In [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay]], the radio must be restored before departure. Optional tasks consume a limited budget and are performed once. Test attempting departure too early, spending more than remains, repeating a completed action and departing with unused work tokens. Each has a defined result separate from the scene presentation.
 
+## Interactive exercise: break the prerequisite chain
+
+The following miniature quest has four objectives: Key, Power, Salvage and Exit. All listed prerequisites must be completed. Select objectives in an eligible order. Changing a prerequisite restarts the exercise.
+
+```play-lab
+quest-dependencies
+```
+
+Enable both Key requires power and Power requires key. Neither can be completed from the starting state, so Exit is unreachable. Disable either condition and compare the available starting objectives. Requiring salvage for Exit makes a previously optional objective mandatory.
+
+The reachability model assumes permanent completion facts, no resource costs, no mutually exclusive actions and no failure transitions. Exit ends the playable exercise. The dependency analysis checks which facts could be established from the current state without modeling that terminal restriction, so it is not a complete quest solver. Use a full state model when choices consume resources or prevent later actions.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

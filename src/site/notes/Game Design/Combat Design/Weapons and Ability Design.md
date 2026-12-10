@@ -79,3 +79,15 @@ These ratings are hypotheses. Build the situations, measure accepted contacts an
 An ability with two charges and a four-second recharge can behave very differently depending on how recharge works. Use both charges at t = 0 and t = 1. In a sequential recharge model beginning with the first expenditure, charges return at t = 4 and t = 8. If each charge has its own four-second timer, they return at t = 4 and t = 5. Both assume no other restrictions or changes.
 
 Decide whether cancelling an ability refunds its charge, whether changing equipment preserves cooldown, and whether a disabled target can consume a charge. Test the user-facing indication against the authoritative ready state. Use [[Game Design/Combat Design/Combat Documentation and Production\|ability data contracts]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|balancing]].
+
+## Interactive exercise: compare effect lifetimes
+
+A fictional ability applies a timed effect twice, initially at tick zero and again at a selected tick. Compare independently timed additive instances with one refreshed instance of the same magnitude. An application begins immediately and expires at its start tick plus duration; the expiry tick itself is excluded.
+
+```play-lab
+effect-stacking
+```
+
+Set duration to five ticks, reapplication to tick three and magnitude to two. At tick four, independent instances give magnitude four; refreshing gives two. At tick five, both give two. At tick eight, both have expired.
+
+The total magnitude-ticks measure the area under the effect timeline, not necessarily damage or healing. A real periodic effect needs separate tick, rounding, cap and trigger rules. Two effects with the same total can still affect different player decisions if their peaks and timing differ. Try simultaneous applications and a reapplication after expiration.

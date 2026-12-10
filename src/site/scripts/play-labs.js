@@ -195,6 +195,21 @@
 
   function newLabs(root,id) {
     const defs={
+      "resource-capacity":[[["Capacity",1,30,1,10,""],["Income per round",0,20,1,8,""],["Desired spending",0,20,1,6,""],["Rounds",1,20,1,8,""]],(out,[cap,inc,spend,n])=>{
+        const a=M.resourceCapacity(0,inc,spend,cap,n),b=M.resourceCapacity(0,inc,spend,cap,n,true),sum=(arr,key)=>arr.reduce((s,r)=>s+r[key],0);
+        plot(out,"Stored resources by round",[a.map(r=>[r.round,r.balance]),b.map(r=>[r.round,r.balance])],n,cap);
+        el("p",out,"Solid: earn then spend. Dashed: spend then earn.","cp-lab-legend");
+        rows(out,[["Earn first: overflow",sum(a,"overflow")],["Earn first: unmet spending",sum(a,"shortfall")],["Spend first: overflow",sum(b,"overflow")],["Spend first: unmet spending",sum(b,"shortfall")],["Earn first: final stock",a.at(-1).balance],["Spend first: final stock",b.at(-1).balance]]);
+        return "Overflow "+sum(a,"overflow")+" versus "+sum(b,"overflow")+".";
+      }],
+      "effect-stacking":[[["Duration",1,10,1,5," ticks"],["Second application",0,12,1,3," ticks"],["Magnitude per effect",1,10,1,2,""],["Inspect tick",0,22,1,4,""]],(out,[d,r,m,t])=>{
+        const v=M.effectStacking(d,r,m,t),end=Math.max(d,r+d,t,1),samples=Array.from({length:end+1},(_,i)=>i);
+        const stair=key=>samples.flatMap(i=>i===0?[[0,M.effectStacking(d,r,m,0)[key]]]:[[i,M.effectStacking(d,r,m,i-1)[key]],[i,M.effectStacking(d,r,m,i)[key]]]);
+        plot(out,"Effect magnitude by tick",[stair("independent"),stair("refresh")],end,2*m,[t,v.independent]);
+        el("p",out,"Solid: independent additive instances. Dashed: one refreshed instance.","cp-lab-legend");
+        rows(out,[["Independent magnitude",v.independent],["Refreshed magnitude",v.refresh],["Independent total magnitude-ticks",2*d*m],["Refreshed total magnitude-ticks",(d+Math.min(r,d))*m]]);
+        return "At tick "+t+": independent "+v.independent+", refresh "+v.refresh+".";
+      }],
       "wave-trigger":[[["First wave clear",2,24,1,14," s"],["Scheduled next wave",2,24,1,10," s"],["Minimum recovery",0,8,1,2," s"]],(out,[c,s,r])=>{const v=M.waveTrigger(c,s,r);rows(out,[["Fixed trigger",fmt(v.fixed)+" s"],["On clear",fmt(v.onClear)+" s"],["Hybrid",fmt(v.hybrid)+" s"]]);const max=Math.max(c,s,c+r);plot(out,"Active waves and trigger times in seconds",[[[0,1],[c,1],[c,0],[max,0]],[[s,0],[s,2],[max,2]]],max,2);el("p",out,"Solid: first wave active. Dashed: fixed next-wave start. Negative gap = overlap; positive gap = recovery.","cp-lab-legend");return "Fixed gap "+v.fixed+" seconds; hybrid gap "+v.hybrid+" seconds.";}],
       "upgrade-payback":[[["Upgrade price",0,100,5,30," credits"],["Base income",0,20,1,5," / turn"],["Extra income",0,10,1,3," / turn"],["Turns remaining",1,30,1,8,""]],(out,[c,b,g,n])=>{const v=M.upgradePayback(c,b,g,n);rows(out,[["Turns to break even",v.payback===null?"Never":v.payback],["Without upgrade",v.baseline+" credits"],["With upgrade, net of cost",v.upgraded+" credits"],["Net advantage",v.net+" credits"]]);result(out,v.net<0?"Does not repay its price within this horizon.":v.net===0?"Breaks even.":"Repays its price within this horizon.");return "Net advantage "+v.net+" credits.";}],
       "cue-budget":[[["Hit time",200,1500,25,700," ms"],["Identifying cue time",0,1000,25,250," ms"],["Assumed recognition time",0,600,25,200," ms"],["Assumed response time",0,600,25,200," ms"]],(out,[h,c,r,a])=>{const v=M.cueBudget(h,c,r,a);const max=Math.max(h,c+r+a,1);bar(out,"Time to hit",h+" ms",h/max);bar(out,"Cue + recognition + response",(c+r+a)+" ms",(c+r+a)/max);rows(out,[["Time after identifying cue",v.available+" ms"],["Assumed recognition + response",v.required+" ms"],["Remaining margin",v.margin+" ms"]]);result(out,"This is a timing budget, not a prediction of human reaction or fairness. Test the assumptions with players.");return "Timing margin "+v.margin+" milliseconds.";}],
@@ -215,6 +230,26 @@
     };
     if(defs[id])return numerical(root,id,...defs[id]);
     const body=header(root,id);
+    if(id==="quest-dependencies"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const flags=["Key requires power","Power requires key","Exit requires optional salvage"].map((name,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";el("span",l,name);c.addEventListener("change",reset);return c;});
+      let done=[];
+      function graph(){return {Key:flags[0].checked?["Power"]:[],Power:flags[1].checked?["Key"]:[],Salvage:["Key"],Exit:flags[2].checked?["Key","Power","Salvage"]:["Key","Power"]};}
+      function draw(){out.replaceChildren();const g=graph(),r=M.questDependencies(g,done);
+        const list=el("div",out,undefined,"cp-lab-actions");
+        for(const [id,req] of Object.entries(g)){const b=button(list,id+(done.includes(id)?" ✓":""),()=>{done.push(id);draw();});b.disabled=!r.available.includes(id)||done.includes("Exit");}
+        rows(out,[["Key requires",g.Key.join(", ")||"Nothing"],["Power requires",g.Power.join(", ")||"Nothing"],["Salvage requires","Key"],["Exit requires",g.Exit.join(", ")],["Completed",done.join(", ")||"None"],["Available now",done.includes("Exit")?"Quest ended":r.available.join(", ")||"None"],["Blocked by dependencies",r.blocked.join(", ")||"None"]]);
+        result(out,done.includes("Exit")?"Quest completed.":r.blocked.includes("Exit")?"Exit cannot be reached under these prerequisites.":"Exit remains reachable under these prerequisites.");
+      }
+      function reset(){done=[];draw();}
+      button(body,"Reset",()=>{flags.forEach(c=>c.checked=false);reset();});reset();return;
+    }
+    if(id==="transition-priority"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const inputs=["Stun arrives","Reload completes","Resolve stun first"].map((name,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=true;el("span",l,name);c.addEventListener("change",draw);return c;});
+      function draw(){out.replaceChildren();const v=M.transitionPriority(...inputs.map(c=>c.checked));rows(out,[["Starting state","Reloading"],["Ending state",v.state],["Magazine gain",v.transferred],["Spare ammunition",6-v.transferred]]);result(out,v.transferred?"Reload committed once before any stun.":"No ammunition transferred.");}
+      button(body,"Reset",()=>{inputs.forEach(c=>c.checked=true);draw();});draw();return;
+    }
     if(id==="clue-sufficiency"){
       const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
       const inputs=["A is off","B and C differ","B is off"].map((label,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=i<2;el("span",l,label);c.addEventListener("change",draw);return c;});
@@ -279,7 +314,7 @@
     select.addEventListener("change",reset);button(body,"Reset",reset);reset();
   }
 
-  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs};
+  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs,"quest-dependencies":newLabs,"resource-capacity":newLabs,"effect-stacking":newLabs,"transition-priority":newLabs};
   for(const root of document.querySelectorAll("section[data-play-lab]")) {
     const id=root.dataset.playLab;
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;

@@ -122,3 +122,13 @@ describe("Timing and investment comparisons",()=>{
   it("compares upgrade horizon",()=>{expect(M.upgradePayback(30,5,3,8)).toEqual({payback:10,baseline:40,upgraded:34,net:-6});expect(M.upgradePayback(30,5,3,10).net).toBe(0);expect(M.upgradePayback(30,5,0,10).payback).toBeNull();});
   it("compares cue boundaries",()=>{expect(M.cueBudget(700,250,200,200)).toEqual({available:450,required:400,margin:50});expect(M.cueBudget(600,200,200,200).margin).toBe(0);expect(M.cueBudget(300,400,100,100).margin).toBe(-300);});
 });
+
+describe("Interactive rule comparisons",()=>{
+  it("finds circular prerequisites and permits seeded facts",()=>{const g={Key:["Power"],Power:["Key"],Exit:["Key","Power"]};expect(M.questDependencies(g)).toEqual({available:[],order:[],blocked:["Key","Power","Exit"]});expect(M.questDependencies(g,["Key"])).toEqual({available:["Power"],order:["Power","Exit"],blocked:[]});});
+  it("rejects unknown prerequisites",()=>expect(()=>M.questDependencies({Exit:["Missing"]})).toThrow());
+  it("distinguishes spending order and reconciles the ledger",()=>{for(const first of [false,true])for(const cap of [1,10,20]){const r=M.resourceCapacity(0,8,6,cap,8,first);expect(r.at(-1).balance+r.reduce((a,x)=>a+x.overflow+x.spent,0)).toBe(64);expect(r.every(x=>x.balance>=0&&x.balance<=cap)).toBe(true);}});
+  it("tracks lost income and unmet spending separately",()=>{expect(M.resourceCapacity(0,8,6,5,1).at(-1)).toEqual({round:1,balance:0,overflow:3,spent:5,shortfall:1});expect(M.resourceCapacity(0,8,6,5,1,true).at(-1)).toEqual({round:1,balance:5,overflow:3,spent:0,shortfall:6});});
+  it("checks effect intervals at start, overlap and expiry",()=>{for(const [t,a,b] of [[0,2,2],[3,4,2],[5,2,2],[8,0,0]])expect(M.effectStacking(5,3,2,t)).toEqual({independent:a,refresh:b});});
+  it("checks coincident and separated applications",()=>{expect(M.effectStacking(5,0,2,0)).toEqual({independent:4,refresh:2});expect(M.effectStacking(5,8,2,6)).toEqual({independent:0,refresh:0});});
+  it("checks competing transitions",()=>{for(const priority of [false,true])for(const stun of [false,true])for(const complete of [false,true]){const v=M.transitionPriority(stun,complete,priority);expect(v.state).toBe(stun?"Stunned":complete?"Ready":"Reloading");expect(v.transferred).toBe(complete&&(!stun||!priority)?6:0);}});
+});

@@ -95,3 +95,15 @@ This diagram shows state membership and the shared transition, not automatic pro
 Epic's *Overview of StateTree in Unreal Engine* describes one practical implementation of hierarchical selection and transitions. Study its actual selection and task semantics before treating a StateTree graph like a traditional flat FSM or a behavior tree.
 
 Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] to define entry, exit and competing events.
+
+## Interactive exercise: resolve simultaneous transitions
+
+An NPC is reloading with an empty magazine and six spare rounds. A reload completion commits all six rounds once. A stun cancels a reload if it arrives before the commit. Compare two explicit policies when both events occur in the same update.
+
+```play-lab
+transition-priority
+```
+
+With both events enabled, the NPC ends in Stunned under either policy. If stun wins, the magazine remains empty. If completion wins, the six rounds have transferred before the NPC enters Stunned. Turn off either event and compare the results.
+
+The final state name alone doesn't establish whether the operation committed. Test the ammunition ledger and the state together. This small model assumes both events are already validated, and does not prescribe engine-specific scheduling or animation behavior.
