@@ -55,6 +55,8 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  for(const edge of ["Home","End"]){await input.focus();await input.press(edge);const value=await output.innerText();if(value!==initial)changed++;if(/\b(?:NaN|Infinity|undefined)\b/.test(value)&&!/Undefined/.test(value))issue("nonfinite-output",{id,width,value});}
  }
  const resetButton=lab.getByRole("button",{name:"Reset",exact:true});
+ if(["cargo-junction","watchtower","salvage-station"].includes(id)){const footer=lab.locator(".cp-lab-footer");const spacing=await footer.evaluate(e=>{const [a,b]=Array.from(e.querySelectorAll("button")).map(x=>x.getBoundingClientRect());return Math.max(b.left-a.right,b.top-a.bottom);});if(spacing<7)issue("footer-button-spacing",{id,width,spacing});}
+
  if(await resetButton.count()===1){await resetButton.click();reset=(await output.innerText())===initial;}
  if(!rangeCount&&id==="clue-sufficiency"){const check=lab.locator("input[type=checkbox]").last();await check.check();if((await output.innerText()).includes("Unique answer"))changed++;await resetButton.click();reset=(await output.innerText())===initial;}
  const scenarios={"action-economy":{steps:["Move","Attack","End turn","Attack"],expect:"Victory."},"awareness-trace":{steps:["Visible sample","Visible sample","Visible sample"],expect:"Alert persists"},"expedition-return":{steps:["Explore","Explore","Explore","Explore","Return"],expect:"Expedition complete."},"transaction-debugger":{steps:["Request","Request","Cancel","Request","Commit","Commit"],expect:"Committed"},"director-cycle":{steps:["Request spawn","Request spawn","Request spawn"],expect:"Capacity"}};

@@ -470,8 +470,9 @@
   function cargoJunction(root,id){
     const body=header(root,id),out=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions");out.setAttribute("role","status");let s=M.cargoStart(),tokens=[null,null,null],history=[],show=false;
     const run=button(actions,"Dispatch",()=>{if(tokens.includes(null))return;const next=M.cargoStep(s,tokens.filter(x=>x==="A").length);if(next!==s){history.push({a:next.a-s.a,b:next.b-s.b,waste:next.waste-s.waste});s=next;tokens=[null,null,null];draw();}});
-    const analysis=button(body,"Show solution analysis",()=>{show=!show;draw();});
-    button(body,"Reset",()=>{s=M.cargoStart();tokens=[null,null,null];history=[];show=false;draw();});
+    const footer=el("div",body,undefined,"cp-lab-footer");
+    const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});
+    button(footer,"Reset",()=>{s=M.cargoStart();tokens=[null,null,null];history=[];show=false;draw();});
     function draw(){out.replaceChildren();const done=s.tick===4,[ca,cb]=M.cargoCapacity(s.tick),a=tokens.filter(x=>x==="A").length,b=tokens.filter(x=>x==="B").length;
       el("p",out,"Dispatch "+s.tick+" / 4 · Deliver 8 total and 3 per depot. Mastery: 11 total.","cp-lab-legend");
       const source=el("div",out,undefined,"cp-cargo-source");el("strong",source,"Assign three cargo");
@@ -490,7 +491,8 @@
     const start=watch?M.watchStart:M.salvageStart,legal=watch?M.watchActions:M.salvageActions,step=watch?M.watchStep:M.salvageStep,goal=watch?M.watchGoal:M.salvageGoal,mastery=watch?M.watchMastery:M.salvageMastery,analyze=watch?M.watchAnalysis:M.salvageAnalysis;
     let s=start(),show=false,history=[];const names=watch?["Advance","Retreat","Wait","Collect"]:["Harvest","Buy rig","Buy permit","Ship"];
     const buttons=names.map(a=>button(actions,a,()=>{const n=step(s,a);if(n!==s){s=n;history.push(a);draw();}}));
-    const analysis=button(body,"Show solution analysis",()=>{show=!show;draw();});button(body,"Reset",()=>{s=start();show=false;history=[];draw();});
+    const footer=el("div",body,undefined,"cp-lab-footer");
+    const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});button(footer,"Reset",()=>{s=start();show=false;history=[];draw();});
     function draw(){out.replaceChildren();const allowed=legal(s),done=!allowed.length;buttons.forEach((b,i)=>b.disabled=!allowed.includes(names[i]));
       if(watch){el("p",out,"Reach exit in 8 ticks without detection. Mastery: collect intel and peak evidence ≤ 2.","cp-lab-legend");
         const map=el("div",out,undefined,"cp-watch-map");for(const [i,name] of ["Start","Walkway","Cover","Intel","Cover","Exit"].entries()){const cell=el("div",map,undefined,"cp-watch-cell");cell.dataset.here=String(i===s.pos);const visible=(i===1&&s.tick%3!==2)||(i===3&&s.tick%3!==0);cell.dataset.visible=String(!done&&visible);el("strong",cell,name);el("span",cell,i===s.pos?"Player":i===3&&s.intel?"Collected":visible&&!done?"Watched":i===1||i===3?"Clear":"Sheltered");}

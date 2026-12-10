@@ -111,3 +111,7 @@ Add Cargo Junction with four dispatches, capacity limits, depot goals, mastery a
 ## Playable pass 11
 
 Prior pass CI 48522830095 passed. Cargo Junction now requires explicit token assignment every dispatch and alternating capacities; update counts and tests. Add Watchtower (58 wins, 4 mastery) and Salvage Station (26 wins, 13 mastery) with bounded action enumeration, article instructions, directory links and browser mastery paths. Registered tools: 52. Current CI and visual inspection pending; no maturity promotions.
+
+## Playable controls spacing correction
+
+User screenshots showed adjacent analysis and Reset controls touching. Group Cargo Junction, Watchtower and Salvage Station secondary controls in a wrapping footer with an explicit half-rem gap. Apply spacing to legacy adjacent direct-child buttons and add a rendered browser spacing assertion for the three playable footers. Gameplay unchanged. Current CI and visual confirmation pending.
