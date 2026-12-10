@@ -89,3 +89,13 @@ A tool can evaluate affected dependents using a reference graph. If the graph co
 Test a change to an unrelated weapon as a negative case. Its edit shouldn't create warnings for encounters that don't reference it. Test a shared dependency used in more than one place and ensure the report identifies each affected encounter once. If reference indexing is incomplete, report that limitation rather than claiming a clean result.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration|stable references]] to maintain the dependency information and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] to cover the supported checks.
+
+## Interactive exercise: validate an authored definition
+
+A fictional ability definition contains a minimum, maximum, default value and required reference. This project's policy blocks inverted ranges, defaults outside valid ranges and missing references. A default exactly on a valid boundary produces a warning, not an error.
+
+```play-lab
+authoring-validation
+```
+
+Try minimum 3, maximum 12 and default 8. Then move the default to 12, remove the required reference, and invert the range. Notice how the diagnostics identify the actual problem rather than merely reporting invalid content. An inverted range makes the default comparison meaningless, so this model avoids reporting a second derived range error. The policy is intentionally small; production validation also needs stable references, context, units and meaningful authoring guidance.

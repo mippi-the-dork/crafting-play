@@ -125,6 +125,16 @@ See [[Game Design/Mathematics for Game Designers/Kinematics Speed and Accelerati
 movement-approach
 ```
 
+## Interactive exercise: compare exposure with a safe interval
+
+A character crosses an uncovered straight route at constant speed. Set the distance, movement speed and the time before a hazard resumes. Compare crossing time with the available interval.
+
+```play-lab
+traversal-exposure
+```
+
+At 4 meters per second, crossing 12 meters takes three seconds. A 2.5-second interval leaves a half-second deficit. Moving cover to ten meters makes the idealized crossing fit exactly, without any allowance for acceleration or entering cover. Build a metrics fixture and measure the complete action before treating this as a safe route. The model does not calculate enemy accuracy, survival probability or player reaction.
+
 ## Further reading
 
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [metrics](https://book.leveldesignbook.com/process/blockout/metrics) and [modular kit design](https://book.leveldesignbook.com/process/blockout/metrics/modular).

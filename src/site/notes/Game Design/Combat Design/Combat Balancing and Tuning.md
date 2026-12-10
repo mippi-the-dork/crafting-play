@@ -111,6 +111,16 @@ A player uses one ability in 80% of fights. That might mean it is too effective,
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] to calculate the breakpoints and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]] to examine the choices. Ian Schreiber and Brenda Romero's [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) is a useful study reference for comparing costs and values under specified conditions.
 
+## Interactive exercise: find the next damage breakpoint
+
+Assume every attack lands, damage is constant, and the first hit occurs at time zero. Adjust health, damage and the interval between hits. Compare the current result with one extra point of damage.
+
+```play-lab
+damage-breakpoints
+```
+
+Against 60 health, 19 damage requires four hits. At 20 damage, three hits suffice. With a half-second interval, first-hit-to-defeat time drops from 1.5 seconds to one second. A different target health may eliminate that benefit. The timing convention differs from the worksheet below, which includes the interval before the first hit. Record the chosen convention before comparing results.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

@@ -133,3 +133,12 @@ describe("Interactive rule comparisons",()=>{
   it("checks coincident and separated applications",()=>{expect(M.effectStacking(5,0,2,0)).toEqual({independent:4,refresh:2});expect(M.effectStacking(5,8,2,6)).toEqual({independent:0,refresh:0});});
   it("checks competing transitions",()=>{for(const priority of [false,true])for(const stun of [false,true])for(const complete of [false,true]){const v=M.transitionPriority(stun,complete,priority);expect(v.state).toBe(stun?"Stunned":complete?"Ready":"Reloading");expect(v.transferred).toBe(complete&&(!stun||!priority)?6:0);}});
 });
+
+describe("Cross-discipline comparison models",()=>{
+  it("calculates exposure at constant speed",()=>{expect(M.traversalExposure(12,4,2.5)).toEqual({exposure:3,margin:-.5,maxDistance:10});expect(M.traversalExposure(10,4,2.5).margin).toBe(0);});
+  it("counts full trees separately from shared scenes",()=>{expect(M.branchConvergence(2,4)).toEqual({profiles:16,treeScenes:30,sharedScenes:4,localVariants:8});expect(M.branchConvergence(3,1).treeScenes).toBe(3);});
+  it("calculates workload and ideal sampling bound",()=>{expect(M.sensorFrequency(120,10,6)).toEqual({queries:1200,interval:.1,distance:.6});expect(M.sensorFrequency(120,20,6).distance).toBe(.3);});
+  it("checks damage breakpoints",()=>{expect(M.damageBreakpoints(60,19,.5)).toEqual({hits:4,time:1.5,overkill:16});expect(M.damageBreakpoints(60,20,.5)).toEqual({hits:3,time:1,overkill:0});});
+  it("standardizes cohort composition",()=>{expect(M.cohortMix([80,20],[90,30],80,20,50)).toEqual({rawA:68,rawB:42,adjustedA:50,adjustedB:60});});
+  it("separates errors and warnings",()=>{expect(M.authoringValidation(3,12,8,true)).toEqual({errors:[],warnings:[]});expect(M.authoringValidation(12,3,8,false).errors).toHaveLength(2);expect(M.authoringValidation(3,12,3,true).warnings).toHaveLength(1);expect(M.authoringValidation(3,12,13,true).errors).toHaveLength(1);});
+});

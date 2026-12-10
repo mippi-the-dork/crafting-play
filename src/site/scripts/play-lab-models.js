@@ -33,7 +33,13 @@
     "quest-dependencies": "Quest dependency explorer",
     "resource-capacity": "Resource capacity and overflow",
     "effect-stacking": "Timed effect stacking",
-    "transition-priority": "Competing state transitions"
+    "transition-priority": "Competing state transitions",
+    "traversal-exposure": "Traversal exposure",
+    "branch-convergence": "Branching and convergence",
+    "sensor-frequency": "Sensor update frequency",
+    "damage-breakpoints": "Damage breakpoints",
+    "cohort-mix": "Cohort mix comparison",
+    "authoring-validation": "Authoring configuration validator"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -188,5 +194,11 @@
     if(complete)return {state:"Ready",transferred:6};
     return {state:"Reloading",transferred:0};
   }
-  return Object.freeze({ questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  function traversalExposure(distance,speed,safeWindow){return {exposure:distance/speed,margin:safeWindow-distance/speed,maxDistance:speed*safeWindow};}
+  function branchConvergence(choices,stages){return {profiles:choices**stages,treeScenes:Array.from({length:stages},(_,i)=>choices**(i+1)).reduce((a,b)=>a+b,0),sharedScenes:stages,localVariants:choices*stages};}
+  function sensorFrequency(agents,hz,speed){return {queries:agents*hz,interval:1/hz,distance:speed/hz};}
+  function damageBreakpoints(health,damage,interval){const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}
+  function cohortMix(a,b,mixA,mixB,reference){const rate=(r,w)=>(r[0]*w+r[1]*(100-w))/100;return {rawA:rate(a,mixA),rawB:rate(b,mixB),adjustedA:rate(a,reference),adjustedB:rate(b,reference)};}
+  function authoringValidation(min,max,value,reference){const errors=[],warnings=[];if(min>max)errors.push("Minimum exceeds maximum");else if(value<min||value>max)errors.push("Default outside supported range");if(!reference)errors.push("Required reference missing");if(min<=max&&value>=min&&value<=max&&(value===min||value===max))warnings.push("Default at range boundary");return {errors,warnings};}
+  return Object.freeze({ traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

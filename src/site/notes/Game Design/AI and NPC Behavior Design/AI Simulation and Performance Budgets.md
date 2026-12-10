@@ -89,3 +89,13 @@ At 60 frames per second, a frame has about 16.7 ms. That isn't an AI budget. It'
 If every nearby agent updates on the same frame, an otherwise reasonable average query rate can produce spikes. Staggering some updates may help, but check the resulting delay before the agent reacts to the player. Critical events may need a different update policy from routine evaluation.
 
 Test a dense crowd, a sudden alarm and the player rapidly entering a previously quiet region. Log the number of detailed agents, decisions, expensive queries and worst-case frame costs. Review gameplay behavior at the tier boundaries as well as performance. See [[Game Design/Technical Game Design/Performance-Aware Gameplay Design\|Performance-Aware Gameplay Design]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]].
+
+## Interactive exercise: compare sensing cost and responsiveness
+
+Assume every agent performs one query per regularly scheduled sample. A player travels at constant speed across a detection boundary, with detection occurring immediately at the next sample.
+
+```play-lab
+sensor-frequency
+```
+
+120 agents at 10 Hz produce 1,200 queries per second. A player moving at six meters per second can travel up to 0.6 meters during the ideal sampling delay. Doubling the frequency doubles query demand and halves that bound. These counts are not measured runtime costs. Scheduling stalls, occlusion, query processing and movement changes can alter actual detection. Profile representative content with engineering.

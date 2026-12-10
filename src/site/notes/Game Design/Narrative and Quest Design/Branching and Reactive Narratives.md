@@ -89,6 +89,16 @@ See [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Cho
 
 The Harbor Relay exercise in [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Consequences Without Branching]] has five legal world profiles under its initial resource limit and one shared departure scene. It doesn't require five independently maintained script copies. It does require testing every legal profile against the shared scene and any response conditions. If an acknowledgment needs different wording for each combination, budget that content explicitly rather than assuming reactivity removes all authoring work.
 
+## Interactive exercise: count branching and convergence
+
+Compare a full tree with a structure that reconverges after each decision. Each stage offers the same number of choices, and every sequence is possible. A full tree authors a separate scene for each prefix of the choice history, excluding the initial scene. A convergent structure authors one shared scene per stage, plus any necessary conditional responses.
+
+```play-lab
+branch-convergence
+```
+
+Two choices across four stages produce 16 possible histories and 30 full-tree scenes. Four shared scenes can preserve those histories if the relevant facts survive convergence. If each choice needs a local response, that adds eight response variants in this example. These counts describe different units of work, not equivalent production costs. Cross-stage conditional dialogue and testing may still grow with the number of histories.
+
 ## Further reading
 
 - inkle, *Writing with Ink*, sections on choices, conditional text and variables.

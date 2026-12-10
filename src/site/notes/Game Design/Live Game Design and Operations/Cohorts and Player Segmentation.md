@@ -108,3 +108,13 @@ Keep the cohort definition and observation window in the analysis record. Use an
 A small segment may be too sparse to interpret or report safely. There is no universal safe group size. Limit access and choose aggregation rules with the responsible specialists.
 
 See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails#Choose the unit and the decision\|the experiment decision plan]] before treating differences between cohorts as evidence of causation.
+
+## Interactive exercise: compare population composition
+
+Two fictional tutorial versions have fixed completion rates. A completes at 80% for experienced players and 20% for new players; B completes at 90% and 30% respectively. Change the population mix in each version, then compare both versions using one common reference mix.
+
+```play-lab
+cohort-mix
+```
+
+With 80% experienced players in A and 20% in B, the observed aggregate rates are 68% and 42%. At a common 50% experienced mix, standardized rates are 50% and 60%. The aggregate reversal comes from composition in this constructed example. It does not establish causation in observational data. Real comparisons require denominators, uncertainty, missing outcomes and a justified reference population.
