@@ -103,3 +103,7 @@ Replace progression and quest relationship lists with native-button decision gra
 ## Interactive presentation pass 9
 
 Previous CI 48518486772 and Vercel deployment succeeded. Improve director slots and event trace, combat field actions, expedition map, awareness scene, transaction state and ledger, shape controls and clue door presentation. Cap retained trace lengths; align procedural and cooperative instructions with revised controls. Add onboarding completion browser scenario. Preserve model rules. Current CI and direct visual review pending.
+
+## Interactive presentation and playable pass 10
+
+Add Cargo Junction with four dispatches, capacity limits, depot goals, mastery and optional exhaustive continuation counts. Independently enumerate 256 allocation sequences (118 wins, 9 mastery). Add model tests and browser win/failure scenarios. Reduce duplicated state readouts in four labs, correct singular tick wording, disambiguate combat board control names, reinforce shape SVG sizing. Register and link the new tool. Existing models and maturity assessments unchanged. Current CI and visual review pending.

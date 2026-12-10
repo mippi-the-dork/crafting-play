@@ -54,7 +54,8 @@
     "seasonal-allowance": "Seasonal allowance planner",
     "director-cycle": "Encounter director cycle",
     "transaction-debugger": "Gameplay transaction debugger",
-    "eligible-weights": "Eligible generation weights"
+    "eligible-weights": "Eligible generation weights",
+    "cargo-junction": "Cargo Junction"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -252,5 +253,10 @@
   function transactionStep(s,a){if(a==="Request"&&s.phase==="Ready"&&s.balance>=2)return {...s,phase:"Pending"};if(a==="Commit"&&s.phase==="Pending")return {...s,phase:"Committed",balance:s.balance-2,grants:s.grants+1};if(a==="Cancel"&&s.phase==="Pending")return {...s,phase:"Ready"};return s;}
   function eligibleWeights(weights,eligible){const effective=weights.map((w,i)=>eligible[i]?w:0);return {effective,...thisWeights(effective)};}
   function thisWeights(values){return weights(values);}
-  return Object.freeze({ actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  function cargoStart(){return {tick:0,a:0,b:0,waste:0};}
+  function cargoStep(s,allocation){if(s.tick>=4||!Number.isInteger(allocation)||allocation<0||allocation>3)return s;const a=Math.min(2,allocation),b=Math.min(1,3-allocation);return {tick:s.tick+1,a:s.a+a,b:s.b+b,waste:s.waste+3-a-b};}
+  function cargoGoal(s){return s.tick===4&&s.a>=3&&s.b>=3&&s.a+s.b>=8;}
+  function cargoMastery(s){return cargoGoal(s)&&s.a+s.b>=11;}
+  function cargoAnalysis(s){if(s.tick===4)return {wins:Number(cargoGoal(s)),mastery:Number(cargoMastery(s))};let wins=0,mastery=0;for(let i=0;i<=3;i++){const r=cargoAnalysis(cargoStep(s,i));wins+=r.wins;mastery+=r.mastery;}return {wins,mastery};}
+  return Object.freeze({ cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

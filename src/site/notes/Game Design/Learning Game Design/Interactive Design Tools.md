@@ -10,6 +10,8 @@ Start with a question, predict the result, change one condition and compare what
 
 ## Playable challenges
 
+[[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops#Playable exercise: Cargo Junction\|Cargo Junction]]: route cargo through limited-capacity paths while meeting delivery and mastery objectives.
+
 | Tool | What to explore |
 |---|---|
 | [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing and relay restoration]] | Plan a route and test an interaction contract (two tools). |

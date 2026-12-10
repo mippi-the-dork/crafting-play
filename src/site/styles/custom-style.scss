@@ -376,3 +376,11 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-shape-actions svg {width:44px;height:44px;}
  @media(max-width:480px){.cp-combat-cell{min-height:76px;}.cp-expedition-stop{grid-template-columns:28px minmax(0,1fr);}.cp-expedition-stop button{grid-column:2;justify-self:start;}}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-cargo-map {max-width:420px;}
+ .cp-lab-actions button[aria-pressed="true"] {outline:2px solid var(--text-accent);outline-offset:-2px;}
+ .cp-shape-actions button {min-height:88px;height:auto;overflow:visible;}
+ .cp-shape-actions button svg {display:block!important;width:44px!important;height:44px!important;flex:none;}
+ .cp-lab-token.cp-lab-enemy:disabled {opacity:.75;}
+}

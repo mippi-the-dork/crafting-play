@@ -161,6 +161,20 @@ See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|
 reinforcing-feedback
 ```
 
+## Playable exercise: Cargo Junction
+
+A source produces three cargo per dispatch. Route A can deliver two, and route B can deliver one. Allocate all three cargo between the routes each dispatch. Cargo exceeding a route's capacity is lost, not stored. You have four dispatches.
+
+Deliver at least eight total cargo, with at least three reaching each depot. Mastery requires at least eleven delivered while meeting both depot minimums.
+
+```play-lab
+cargo-junction
+```
+
+Try favoring one route, then inspect the loss and the unmet depot requirement. A route's capacity is independent of the amount assigned to it. The source produces twelve cargo across four dispatches, so delivered cargo plus lost cargo must always equal three times the number of completed dispatches.
+
+The optional analysis enumerates future allocation sequences, not unique final states. There are 256 initial sequences, 118 winning sequences and 9 mastery sequences. This fixture has no travel delay or buffer; it isolates throughput and routing decisions. A production logistics model may also need queues, travel time and backpressure.
+
 ## Further reading
 
 - Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).
