@@ -238,6 +238,37 @@
     };
     if(defs[id])return numerical(root,id,...defs[id]);
     const body=header(root,id);
+    if(id==="encounter-responses"||id==="clue-knowledge"||id==="cooperative-coordination"||id==="constraint-builder"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const inputs=[];
+      function check(name,initial){const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=initial;el("span",l,name);c.addEventListener("change",draw);inputs.push({value:()=>c.checked,reset:()=>c.checked=initial});}
+      function select(name,values,initial){const l=el("label",controls,name,"cp-lab-control"),s=el("select",l);for(const v of values){const o=el("option",s,String(v));o.value=v;}s.value=initial;s.addEventListener("change",draw);inputs.push({value:()=>s.value,reset:()=>s.value=initial});}
+      if(id==="encounter-responses"){check("Melee rush",true);check("Ranged fire",true);check("Area denial",false);}
+      if(id==="clue-knowledge"){check("Reveal clue: A is not safe",false);check("Reveal clue: B is not safe",false);}
+      if(id==="cooperative-coordination"){select("Player A action",["Hold","Cross","Wait"],"Hold");select("Player B action",["Hold","Cross","Wait"],"Cross");}
+      if(id==="constraint-builder"){check("Require key before gate",true);check("Require rest before gate",true);select("Total budget",[3,4,5,6],4);select("First room",["Any","Key","Rest","Gate"],"Any");}
+      function draw(){out.replaceChildren();const v=inputs.map(i=>i.value());
+        if(id==="encounter-responses"){const r=M.encounterResponses(...v);rows(out,r.map(x=>[x.action,x.legal?"Available":"Blocked by "+x.reasons.join(", ")]));result(out,r.filter(x=>x.legal).length+" available responses under these authored rules.");}
+        if(id==="clue-knowledge"){const r=M.clueKnowledge(...v);rows(out,[["Possible safe choices",r.join(", ")],["Number consistent with clues",r.length],["Actual safe choice","C"]]);result(out,r.length===1?"The clues uniquely identify the answer.":"The answer exists, but the revealed clues do not uniquely establish it.");}
+        if(id==="cooperative-coordination"){const r=M.coordination(...v);rows(out,[["Player A crosses",r.crossedA?"Yes":"No"],["Player B crosses",r.crossedB?"Yes":"No"],["Players holding switch",r.holders]]);result(out,r.crossedA||r.crossedB?"One player crosses while the other holds.":"No player crosses this tick.");}
+        if(id==="constraint-builder"){const r=M.constraintPaths(v[0],v[1],Number(v[2]),v[3]==="Any"?[]:[v[3]]);rows(out,[["Valid completions",r.length],["Sequences",r.map(p=>p.join(" → ")).join("; ")||"None"]]);result(out,r.length?"A valid completion exists.":"No amount of retrying this prefix can satisfy these constraints.");}
+      }
+      button(body,"Reset",()=>{inputs.forEach(i=>i.reset());draw();});draw();return;
+    }
+    if(id==="progression-route"){
+      let s=M.progressionStart();const actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const buttons=Object.fromEntries(Object.entries({Mobility:2,Power:2,Bridge:2,Gate:3}).map(([a,c])=>[a,button(actions,a+" ("+c+")",()=>{s=M.progressionAction(s,a);draw();})]));
+      function draw(){out.replaceChildren();const won=s.owned.includes("Gate"),legal=M.progressionActions(s);for(const [a,b] of Object.entries(buttons))b.disabled=won||!legal.includes(a);rows(out,[["Remaining budget",s.budget],["Owned",s.owned.join(", ")||"None"],["Gate",won?"Reached":s.owned.includes("Mobility")||s.owned.includes("Bridge")?"Prerequisite met":"Requires Mobility or Bridge"]]);result(out,won?"Gate reached.":M.progressionCanFinish(s)?"A route to the gate remains.":"No route remains within this budget.");}
+      button(body,"Reset",()=>{s=M.progressionStart();draw();});draw();return;
+    }
+    if(id==="onboarding-transfer"||id==="playtest-interpretation"){
+      const onboarding=id==="onboarding-transfer",out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");let stage=0,feedback="";
+      const actions=el("div",body,undefined,"cp-lab-actions");
+      const options=onboarding?["Triangle","Circle"]:["Increase damage resistance","Observe recognition and execution separately","Remove the attack"];
+      const buttons=options.map(a=>button(actions,a,()=>{if(onboarding){if(M.transferAnswer(stage,a)){stage++;feedback=stage===2?"Both tasks completed.":"Guided task completed. Apply the rule to a new target.";}else feedback="That choice does not match the target. Try again.";}else feedback=M.playtestInterpretation(a)?"This separates two plausible explanations without committing to a fix.":"That change assumes a cause the observation has not established.";draw();}));
+      function draw(){out.replaceChildren();if(onboarding){rows(out,[["Task",stage===0?"Guided":stage===1?"Transfer":"Complete"],["Rule","Match the target shape"],["Target",stage===0?"Triangle":stage===1?"Circle":"None"],["Prompt",stage===0?"Choose Triangle":stage===1?"Choose the matching shape yourself":"None"]]);buttons.forEach(b=>b.disabled=stage===2);}else rows(out,[["Observation","Players were hit while trying to dodge."],["Question","What is the next useful investigation?"]]);result(out,feedback||"Choose an action.");}
+      button(body,"Reset",()=>{stage=0;feedback="";draw();});draw();return;
+    }
     if(id==="quest-dependencies"){
       const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
       const flags=["Key requires power","Power requires key","Exit requires optional salvage"].map((name,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";el("span",l,name);c.addEventListener("change",reset);return c;});
@@ -322,7 +353,7 @@
     select.addEventListener("change",reset);button(body,"Reset",reset);reset();
   }
 
-  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs,"quest-dependencies":newLabs,"resource-capacity":newLabs,"effect-stacking":newLabs,"transition-priority":newLabs,"traversal-exposure":newLabs,"branch-convergence":newLabs,"sensor-frequency":newLabs,"damage-breakpoints":newLabs,"cohort-mix":newLabs,"authoring-validation":newLabs};
+  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs,"quest-dependencies":newLabs,"resource-capacity":newLabs,"effect-stacking":newLabs,"transition-priority":newLabs,"traversal-exposure":newLabs,"branch-convergence":newLabs,"sensor-frequency":newLabs,"damage-breakpoints":newLabs,"cohort-mix":newLabs,"authoring-validation":newLabs,"encounter-responses":newLabs,"progression-route":newLabs,"onboarding-transfer":newLabs,"constraint-builder":newLabs,"cooperative-coordination":newLabs,"playtest-interpretation":newLabs,"clue-knowledge":newLabs};
   for(const root of document.querySelectorAll("section[data-play-lab]")) {
     const id=root.dataset.playLab;
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;

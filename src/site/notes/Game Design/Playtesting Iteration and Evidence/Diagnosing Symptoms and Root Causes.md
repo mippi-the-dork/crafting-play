@@ -128,6 +128,16 @@ The diagram organizes an investigation, not an automatic diagnosis. Aiming can b
 
 Keep the original scenario available and check whether the candidate improves the intended decision without making unrelated traversal problems worse. See [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting|movement tuning]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
 
+## Interactive exercise: choose the next investigation
+
+A playtest records that players were hit while trying to dodge. That observation does not establish whether they recognized the attack, chose the wrong defense, pressed too late or encountered an implementation issue.
+
+```play-lab
+playtest-interpretation
+```
+
+Select the next step. Separately observing recognition and execution can help distinguish plausible explanations before choosing a tuning change. It is not the only valid investigation; an input trace or a controlled cue comparison may also help. The exercise favors gathering discriminating evidence over prematurely committing to a particular fix.
+
 ## Further reading
 
 - Steve Bromley, [*How To Be A Games User Researcher*](https://www.stevebromley.com/blog/2021/02/09/how-to-be-a-games-user-researcher-book-out-now/) (2021).

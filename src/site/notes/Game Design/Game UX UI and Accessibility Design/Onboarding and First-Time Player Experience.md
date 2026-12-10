@@ -114,6 +114,16 @@ A prompt that highlights the correct button can help a new player get started, b
 
 A player who can't remember a button assignment may understand the mechanic perfectly. See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding\|Testing Player Understanding]] for gathering evidence of rule knowledge without grading a player's ability to recall your preferred controls.
 
+## Interactive exercise: guided action versus transfer
+
+Complete a guided shape-matching task, then apply the same rule to a different target without the answer being supplied. The first task names the correct action; the second retains the rule and target but removes the answer prompt.
+
+```play-lab
+onboarding-transfer
+```
+
+This tiny demonstration illustrates the difference in task structure. It is not a measurement of learning: the rule remains visible, the task is trivial and repeated attempts are allowed. In a playtest, record independent first attempts and distinguish remembered instructions from understanding. Retain required accessibility support.
+
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).

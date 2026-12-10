@@ -142,3 +142,13 @@ describe("Cross-discipline comparison models",()=>{
   it("standardizes cohort composition",()=>{expect(M.cohortMix([80,20],[90,30],80,20,50)).toEqual({rawA:68,rawB:42,adjustedA:50,adjustedB:60});});
   it("separates errors and warnings",()=>{expect(M.authoringValidation(3,12,8,true)).toEqual({errors:[],warnings:[]});expect(M.authoringValidation(12,3,8,false).errors).toHaveLength(2);expect(M.authoringValidation(3,12,3,true).warnings).toHaveLength(1);expect(M.authoringValidation(3,12,13,true).errors).toHaveLength(1);});
 });
+
+describe("Decision and consequence labs",()=>{
+ it("combines response restrictions",()=>{expect(M.encounterResponses(true,true,true).filter(x=>x.legal)).toHaveLength(0);expect(M.encounterResponses(false,false,false).filter(x=>x.legal)).toHaveLength(4);});
+ it("finds progression dead ends and valid routes",()=>{const s=M.progressionStart();expect(M.progressionCanFinish(s)).toBe(true);expect(M.progressionAction(s,"Gate")).toBe(s);expect(M.progressionCanFinish(M.progressionAction(s,"Power"))).toBe(false);expect(M.progressionAction(M.progressionAction(s,"Mobility"),"Gate")).toEqual({budget:0,owned:["Mobility","Gate"]});});
+ it("distinguishes guided from transfer targets",()=>{expect(M.transferAnswer(0,"Triangle")).toBe(true);expect(M.transferAnswer(1,"Triangle")).toBe(false);expect(M.transferAnswer(1,"Circle")).toBe(true);});
+ it("enumerates constraint completions and impossible prefixes",()=>{expect(M.constraintPaths(true,true,4)).toEqual([["Key","Rest","Gate"],["Rest","Key","Gate"]]);expect(M.constraintPaths(true,true,3)).toEqual([]);expect(M.constraintPaths(true,true,4,["Gate"])).toEqual([]);});
+ it("requires a cooperating holder",()=>{for(const a of ["Hold","Cross","Wait"])for(const b of ["Hold","Cross","Wait"]){const r=M.coordination(a,b);expect(r.crossedA).toBe(a==="Cross"&&b==="Hold");expect(r.crossedB).toBe(b==="Cross"&&a==="Hold");}});
+ it("identifies an investigation rather than a premature fix",()=>expect(M.playtestInterpretation("Observe recognition and execution separately")).toBe(true));
+ it("separates known facts from candidate answers",()=>{expect(M.clueKnowledge(false,false)).toEqual(["A","B","C"]);expect(M.clueKnowledge(true,true)).toEqual(["C"]);});
+});

@@ -87,6 +87,16 @@ Check whether the recovery is worth using. If restarting the encounter is always
 
 Use [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] to examine responsibilities and [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] to establish how players return to useful play. In a test, record the number of meaningful decisions available to each participant during both success and recovery. Don't treat an equal action count as proof that everyone had equal agency.
 
+## Interactive exercise: coordinate complementary actions
+
+Two players choose one action for the same abstract tick. A player can cross only when the other holds the switch. Holding does not move the holder. Waiting has no effect. Choose both actions and inspect the outcome.
+
+```play-lab
+cooperative-coordination
+```
+
+Try both crossing, both holding and then complementary actions. Only the last combination moves a player. The fixture does not model a complete crossing puzzle or a second switch. It isolates the dependency between roles. In production, test how players communicate readiness, switch responsibilities and recover when a partner chooses an unexpected action.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

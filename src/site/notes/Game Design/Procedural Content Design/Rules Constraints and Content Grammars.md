@@ -107,6 +107,16 @@ Try reducing the budget to two and enumerate again. Neither of the baseline vali
 
 Chapter 5 of the [authors' PCG textbook](https://www.pcgbook.com/) introduces grammars and L-systems for vegetation and levels. Dormans and Bakkes distinguish mission structures from spatial structures in their [2011 paper and institutional publication record](https://research.hva.nl/p/en/research-outputs/generating-missions-and-spaces-for-adaptable-play-experiences). The small grammar above is an original teaching exercise.
 
+## Interactive exercise: constrain a room sequence
+
+Build a three-room sequence from Key, Rest and Gate. Gate must be last and appear exactly once. Key and Gate cost one each, Rest costs two. Repeated non-gate rooms are permitted. Toggle required room types, adjust budget and fix the first room to inspect the remaining completion space.
+
+```play-lab
+constraint-builder
+```
+
+With both requirements enabled and budget four, Key–Rest–Gate and Rest–Key–Gate are valid. At budget three neither works. Fixing Gate as the first room also eliminates all completions. A generator that retries an impossible prefix will not find a solution. Propagate constraints before choosing another expansion.
+
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).

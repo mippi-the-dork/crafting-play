@@ -39,7 +39,14 @@
     "sensor-frequency": "Sensor update frequency",
     "damage-breakpoints": "Damage breakpoints",
     "cohort-mix": "Cohort mix comparison",
-    "authoring-validation": "Authoring configuration validator"
+    "authoring-validation": "Authoring configuration validator",
+    "encounter-responses": "Encounter response sandbox",
+    "progression-route": "Progression route planner",
+    "onboarding-transfer": "Guided and independent decisions",
+    "constraint-builder": "Procedural constraint builder",
+    "cooperative-coordination": "Cooperative coordination",
+    "playtest-interpretation": "Playtest interpretation exercise",
+    "clue-knowledge": "Clue knowledge exercise"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -200,5 +207,24 @@
   function damageBreakpoints(health,damage,interval){const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}
   function cohortMix(a,b,mixA,mixB,reference){const rate=(r,w)=>(r[0]*w+r[1]*(100-w))/100;return {rawA:rate(a,mixA),rawB:rate(b,mixB),adjustedA:rate(a,reference),adjustedB:rate(b,reference)};}
   function authoringValidation(min,max,value,reference){const errors=[],warnings=[];if(min>max)errors.push("Minimum exceeds maximum");else if(value<min||value>max)errors.push("Default outside supported range");if(!reference)errors.push("Required reference missing");if(min<=max&&value>=min&&value<=max&&(value===min||value===max))warnings.push("Default at range boundary");return {errors,warnings};}
-  return Object.freeze({ traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  function encounterResponses(rush,fire,area){
+    const blocked={Block:rush?["Melee rush"]:[],Dodge:area?["Area denial"]:[],Retreat:fire?["Ranged fire"]:[],Interrupt:[...(fire?["Ranged fire"]:[]),...(area?["Area denial"]:[])]};
+    return Object.entries(blocked).map(([action,reasons])=>({action,reasons,legal:!reasons.length}));
+  }
+  const progressionCosts={Mobility:2,Power:2,Bridge:2,Gate:3};
+  function progressionStart(){return {budget:5,owned:[]};}
+  function progressionActions(s){return Object.keys(progressionCosts).filter(k=>!s.owned.includes(k)&&progressionCosts[k]<=s.budget&&(k!=="Gate"||s.owned.includes("Mobility")||s.owned.includes("Bridge")));}
+  function progressionAction(s,a){return progressionActions(s).includes(a)?{budget:s.budget-progressionCosts[a],owned:[...s.owned,a]}:s;}
+  function progressionCanFinish(s){return s.owned.includes("Gate")||progressionActions(s).some(a=>progressionCanFinish(progressionAction(s,a)));}
+  function transferAnswer(stage,choice){const goals=["Triangle","Circle"],choices=["Triangle","Circle"];return Number.isInteger(stage)&&stage>=0&&stage<2&&choices.includes(choice)&&choice===goals[stage];}
+  function constraintPaths(keyFirst,needRest,budget,prefix=[]){
+    const types=["Key","Rest","Gate"],all=[];
+    if(prefix.length>3||prefix.some(x=>!types.includes(x)))return all;
+    for(const a of types)for(const b of types)for(const c of types){const p=[a,b,c];if(prefix.some((x,i)=>x!==p[i]))continue;if(p.filter(x=>x==="Gate").length!==1||p[2]!=="Gate")continue;if(keyFirst&&!p.slice(0,2).includes("Key"))continue;if(needRest&&!p.slice(0,2).includes("Rest"))continue;const cost=p.reduce((s,x)=>s+(x==="Rest"?2:1),0);if(cost<=budget)all.push(p);}
+    return all;
+  }
+  function coordination(a,b){const supported=["Hold","Cross","Wait"];if(!supported.includes(a)||!supported.includes(b))throw new RangeError("Unknown action");return {crossedA:a==="Cross"&&b==="Hold",crossedB:b==="Cross"&&a==="Hold",holders:Number(a==="Hold")+Number(b==="Hold")};}
+  function playtestInterpretation(answer){return answer==="Observe recognition and execution separately";}
+  function clueKnowledge(revealA,revealB){return ["A","B","C"].filter(x=>(!revealA||x!=="A")&&(!revealB||x!=="B"));}
+  return Object.freeze({ encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

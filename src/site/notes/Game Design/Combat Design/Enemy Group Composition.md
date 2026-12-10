@@ -73,6 +73,16 @@ Test the group after removing each enemy in turn. If removing the support enemy 
 
 See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] and [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] for larger encounter scheduling.
 
+## Interactive exercise: combine response restrictions
+
+In this deliberately abstract encounter, melee rush prevents blocking, ranged fire prevents retreating and interrupting, and area denial prevents dodging and interrupting. These are authored restrictions for this fixture, not universal combat rules. Toggle each threat independently, then combine them.
+
+```play-lab
+encounter-responses
+```
+
+Each threat alone leaves at least two responses. All three together leave none. This doesn't prove a real encounter is unfair: players may act before threats overlap, use another ability or exploit positioning. It does establish a specific condition worth testing. Change which threats can overlap before adjusting damage.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).

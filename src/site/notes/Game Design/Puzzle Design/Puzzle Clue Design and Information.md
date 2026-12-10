@@ -109,6 +109,16 @@ Test the clue path separately from the solution itself. A tester who already kno
 
 Use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|route analysis]] and [[Game Design/Puzzle Design/Puzzle Accessibility|accessible information]] to inspect alternate approaches.
 
+## Interactive exercise: inspect what the clues establish
+
+Exactly one of three choices is safe. The authored answer is C. Two independent clues exclude A and B. Toggle which clues are revealed and inspect the remaining candidate answers.
+
+```play-lab
+clue-knowledge
+```
+
+The actual answer never changes. With neither clue, three candidates remain; with one clue, two remain; with both, only C remains. The tool deliberately exposes the answer for analysis, not as a playable mystery. When designing a puzzle, distinguish the facts known to the author from the facts a player can reasonably infer at a decision point.
+
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).

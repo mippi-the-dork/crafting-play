@@ -105,6 +105,16 @@ If the design changes toward managing other wardens, establish a new testable pr
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Upgrade Systems#Preserve the work that makes mastery meaningful\|upgrade design]].
 
+## Interactive exercise: preserve a route to the gate
+
+You have five investment points. Mobility, Power and Bridge each cost two. The gate costs three and requires Mobility or Bridge. Purchases are permanent, and no further points can be earned in this fixture.
+
+```play-lab
+progression-route
+```
+
+Try Power first. It is affordable, but it leaves no affordable route through the gate. Reset and try Mobility or Bridge. Both support completion. A legal purchase is not necessarily compatible with the remaining progression requirement. In a real game, decide whether the player should be warned, allowed to recover or intentionally accept that commitment.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
