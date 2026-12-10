@@ -116,6 +116,16 @@ Fill F2:G2 down through row 4. With a fixed spawn of 10 seconds, the hybrid gaps
 > [!TIP] Test the slow clear
 > Change the third clear time to 18 seconds. Compare the overlap from the fixed trigger with the recovery time from the hybrid trigger. Decide which risk fits the encounter's intended pressure. Compare recovery time rather than judging only the total encounter duration.
 
+## Interactive exercise: compare wave triggers
+
+Adjust the clear time while holding the fixed spawn time constant. Compare the gap between the first wave ending and the next beginning under three trigger policies. Negative values mean overlap; positive values mean recovery. The hybrid policy waits until both the scheduled time and the minimum recovery have passed.
+
+```play-lab
+wave-trigger
+```
+
+Try a clear time of 14 seconds, a fixed spawn at 10 and minimum recovery of two. The fixed trigger overlaps by four seconds; the hybrid gives two seconds of recovery. Then try clearing in six seconds. This model measures timing, not experienced intensity. Test enemy combinations and useful recovery actions separately.
+
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).

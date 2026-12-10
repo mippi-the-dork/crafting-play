@@ -89,6 +89,16 @@ Test the late snapshot before producing dozens of upgrades. If all players gravi
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Support more than one fantasy without losing the game\|Marsh Warden example]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates#Check the experience at progression milestones\|progression curves]].
 
+## Interactive exercise: compare investment horizons
+
+Assume the player can afford an upgrade now. It adds a constant income bonus each remaining turn, with no resale value or other effects. Compare the net earnings after accounting for its purchase price.
+
+```play-lab
+upgrade-payback
+```
+
+At a price of 30 and three extra credits per turn, the upgrade needs ten turns to break even. Try eight, ten and twelve remaining turns. The same upgrade changes value without changing its price. Consider what the player could buy instead; this model does not account for opportunity cost, risk or changing income.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

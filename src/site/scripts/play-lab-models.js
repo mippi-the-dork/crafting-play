@@ -26,7 +26,10 @@
     "signal-bench": "Signal Bench",
     "missing-outcomes": "Missing playtest outcomes",
     "switchyard-nine": "Switchyard Nine",
-    "relay-annex": "Relay Annex"
+    "relay-annex": "Relay Annex",
+    "wave-trigger": "Wave trigger comparison",
+    "upgrade-payback": "Upgrade payback comparison",
+    "cue-budget": "Telegraph timing budget"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -148,5 +151,8 @@
   function annexAction(s,a){if(!annexActions(s).includes(a))return s;if(a==="activate")return {...s,time:s.time-1,active:true};if(a==="collect")return {...s,time:s.time-1,salvage:true};if(a==="X")return {...s,p:a,time:s.time-1,energy:s.energy-1};const edge=annexEdges.find(([x,y])=>(x===s.p&&y===a)||(y===s.p&&x===a));return {...s,p:a,time:s.time-edge[2],energy:s.energy-edge[3]};}
   function annexWins(s){if(s.p==="X")return {wins:1,salvageWins:Number(s.salvage)};let wins=0,salvageWins=0;for(const a of annexActions(s)){const r=annexWins(annexAction(s,a));wins+=r.wins;salvageWins+=r.salvageWins;}return {wins,salvageWins};}
 
-  return Object.freeze({ projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  function waveTrigger(clear,scheduled,recovery){return {fixed:scheduled-clear,onClear:0,hybrid:Math.max(scheduled,clear+recovery)-clear};}
+  function upgradePayback(cost,base,bonus,remaining){const net=bonus*remaining-cost;return {payback:bonus>0?Math.ceil(cost/bonus):cost===0?0:null,baseline:base*remaining,upgraded:(base+bonus)*remaining-cost,net};}
+  function cueBudget(hit,cue,recognition,response){return {available:hit-cue,required:recognition+response,margin:hit-cue-recognition-response};}
+  return Object.freeze({ waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

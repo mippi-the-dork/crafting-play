@@ -195,6 +195,9 @@
 
   function newLabs(root,id) {
     const defs={
+      "wave-trigger":[[["First wave clear",2,24,1,14," s"],["Scheduled next wave",2,24,1,10," s"],["Minimum recovery",0,8,1,2," s"]],(out,[c,s,r])=>{const v=M.waveTrigger(c,s,r);rows(out,[["Fixed trigger",fmt(v.fixed)+" s"],["On clear",fmt(v.onClear)+" s"],["Hybrid",fmt(v.hybrid)+" s"]]);const max=Math.max(c,s,c+r);plot(out,"Active waves and trigger times in seconds",[[[0,1],[c,1],[c,0],[max,0]],[[s,0],[s,2],[max,2]]],max,2);el("p",out,"Solid: first wave active. Dashed: fixed next-wave start. Negative gap = overlap; positive gap = recovery.","cp-lab-legend");return "Fixed gap "+v.fixed+" seconds; hybrid gap "+v.hybrid+" seconds.";}],
+      "upgrade-payback":[[["Upgrade price",0,100,5,30," credits"],["Base income",0,20,1,5," / turn"],["Extra income",0,10,1,3," / turn"],["Turns remaining",1,30,1,8,""]],(out,[c,b,g,n])=>{const v=M.upgradePayback(c,b,g,n);rows(out,[["Turns to break even",v.payback===null?"Never":v.payback],["Without upgrade",v.baseline+" credits"],["With upgrade, net of cost",v.upgraded+" credits"],["Net advantage",v.net+" credits"]]);result(out,v.net<0?"Does not repay its price within this horizon.":v.net===0?"Breaks even.":"Repays its price within this horizon.");return "Net advantage "+v.net+" credits.";}],
+      "cue-budget":[[["Hit time",200,1500,25,700," ms"],["Identifying cue time",0,1000,25,250," ms"],["Assumed recognition time",0,600,25,200," ms"],["Assumed response time",0,600,25,200," ms"]],(out,[h,c,r,a])=>{const v=M.cueBudget(h,c,r,a);const max=Math.max(h,c+r+a,1);bar(out,"Time to hit",h+" ms",h/max);bar(out,"Cue + recognition + response",(c+r+a)+" ms",(c+r+a)/max);rows(out,[["Time after identifying cue",v.available+" ms"],["Assumed recognition + response",v.required+" ms"],["Remaining margin",v.margin+" ms"]]);result(out,"This is a timing budget, not a prediction of human reaction or fairness. Test the assumptions with players.");return "Timing margin "+v.margin+" milliseconds.";}],
       "vector-projection":[[["Player X",-2,8,.1,4," m"],["Player Y",0,5,.1,3," m"]],(out,[x,y])=>{
         const r=M.projection(x,y),s=svgEl("svg",out,{viewBox:"0 0 272 170",role:"img","aria-label":"Player and projected point on rail",class:"cp-lab-plot"}),X=v=>60+v*23,Y=v=>145-v*23;
         svgEl("line",s,{x1:X(0),y1:Y(0),x2:X(6),y2:Y(0),stroke:"currentColor","stroke-width":5});
@@ -226,16 +229,17 @@
     const names=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),String.fromCharCode(65+i)])): {E:"Entry",J:"Junction",Y:"Yard",H:"Hall",R:"Relay",S:"Store",X:"Exit"};
     // Native buttons on a responsive schematic preserve keyboard and touch input.
     const board=el("div",body,undefined,"cp-puzzle-board");
+    board.classList.add(puzzle?"cp-switchyard-board":"cp-annex-board");
     board.setAttribute("role","group");board.setAttribute("aria-label",puzzle?"Switchyard Nine board":"Relay Annex map");
     body.insertBefore(board,view);
-    const positions=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),[16+34*(i%3),16+34*Math.floor(i/3)]])):{E:[50,8],J:[50,24],Y:[20,43],H:[80,43],R:[50,69],S:[80,69],X:[50,92]};
+    const positions=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),[16+34*(i%3),16+34*Math.floor(i/3)]])):{E:[50,7],J:[50,27],Y:[19,47],H:[81,47],R:[35,72],S:[81,72],X:[35,93]};
     const edges=puzzle?[[0,1],[0,3],[1,2],[1,4],[2,5],[3,4],[3,6],[4,5],[4,7],[5,8],[6,7],[7,8]].map(([a,b])=>[String(a),String(b)]):[["E","J","1T"],["J","Y","1T"],["J","H","2T"],["Y","R","2T / 3E"],["H","R","2T / 1E"],["H","S","1T"],["R","X","1T / 1E"]];
-    const map=svgEl("svg",board,{viewBox:"0 0 100 100","aria-hidden":"true",class:"cp-puzzle-links"});
+    const map=svgEl("svg",board,{viewBox:"0 0 100 100",preserveAspectRatio:"none","aria-hidden":"true",class:"cp-puzzle-links"});
     const lines=edges.map(([a,b,cost])=>{
       const [x1,y1]=positions[a],[x2,y2]=positions[b];
       const gate=puzzle?(a==="2"||b==="2"?"triangle":a==="6"||b==="6"?"circle":""):a==="R"&&b==="X"?"exit":"";
       const line=svgEl("line",map,{x1,y1,x2,y2,class:"cp-puzzle-edge","data-gate":gate});
-      if(cost){const t=svgEl("text",map,{x:(x1+x2)/2+(x1===x2?3:0),y:(y1+y2)/2-2,"text-anchor":x1===x2?"start":"middle",class:"cp-puzzle-cost"});t.textContent=cost;}
+      if(cost){const anchors={"EJ":[64,17],"JY":[29,36],"JH":[72,36],"YR":[15,59],"HR":[57,58],"HS":[85,60],"RX":[51,83]};const [x,y]=anchors[a+b];const t=el("span",board,cost,"cp-annex-cost");t.style.left=x+"%";t.style.top=y+"%";t.setAttribute("aria-hidden","true");}
       return {line,gate};
     });
     const move={},marks={};
@@ -244,7 +248,7 @@
       b.style.left=positions[a][0]+"%";b.style.top=positions[a][1]+"%";
       marks[a]=el("span",b,"","cp-puzzle-marker");marks[a].setAttribute("aria-hidden","true");
     });
-    const legend=el("p",body,puzzle?"Solid routes are open. Dashed routes require the matching mode. C and G hold seals; E switches mode; I is the exit.":"T = time, E = energy. Select a reachable location; activate the relay before exiting.","cp-lab-legend");
+    const legend=el("p",body,puzzle?"Solid routes are open. Dashed routes require the matching mode. C and G hold seals; E switches mode; I is the exit.":"T = time, E = energy. Outlined locations are reachable; the filled location is yours. Dashed exit requires an active relay. Route costs are paid on each traversal.","cp-lab-legend");
     body.insertBefore(legend,view);
     function updateBoard(allowed){
       for(const [a,b] of Object.entries(move)){
@@ -255,26 +259,27 @@
         if(current)b.setAttribute("aria-current","location");else b.removeAttribute("aria-current");
         let mark="";
         if(puzzle){if(a==="2")mark=state.seals&1?"Seal ✓":"△ Seal";if(a==="6")mark=state.seals&2?"Seal ✓":"○ Seal";if(a==="4")mark="Switch";if(a==="8")mark="Exit";if(a==="0")mark="Start";}
-        else{if(a==="R")mark=state.active?"Active":"Inactive";if(a==="S")mark=state.salvage?"Collected":"Salvage";}
+        else{if(a==="R"&&state.active)mark="✓";if(a==="S"&&state.salvage)mark="✓";}
         marks[a].textContent=mark;
-        b.setAttribute("aria-label","Go to "+names[a]);
+        b.setAttribute("aria-label",(current?"Current location: ":"Go to ")+names[a]+(!puzzle&&a==="R"?(state.active?", active":", inactive"):!puzzle&&a==="S"?(state.salvage?", salvage collected":", salvage available"):""));
       }
       lines.forEach(({line,gate})=>{line.dataset.closed=String(gate==="triangle"&&state.mode!==1||gate==="circle"&&state.mode!==0||gate==="exit"&&!state.active);});
     }
-    const extras=puzzle?["toggle"]:["activate","collect"];extras.forEach(a=>move[a]=button(actions,a==="toggle"?"Toggle mode":a==="activate"?"Activate relay":"Collect salvage",()=>step(a)));
+    const extras=puzzle?["toggle"]:["activate","collect"];extras.forEach(a=>move[a]=button(actions,a==="toggle"?"Toggle mode":a==="activate"?"Activate relay (1T)":"Collect salvage (1T)",()=>step(a)));
     const analysis=el("label",opts,undefined,"cp-lab-check"),show=el("input",analysis);show.type="checkbox";el("span",analysis,"Show solution analysis");show.addEventListener("change",draw);
     function reset(){state=puzzle?start():start(Number(select.value));history=[names[state.p]];message="Choose an action.";draw();}
     function done(){return puzzle?(M.switchGoal(state)||(Number(select.value)>0&&state.actions>=Number(select.value))):state.p==="X";}
     function step(a){if(done())return;const next=act(state,a);if(next===state){message="Action rejected.";draw();return;}state=next;history.push(names[a]||a);message="Action accepted.";draw();}
     function draw(){view.replaceChildren();const allowed=done()?[]:legal(state);Object.entries(move).forEach(([a,b])=>b.disabled=!allowed.includes(a));updateBoard(allowed);
+      if(!puzzle){move.activate.hidden=state.p!=="R"||state.active;move.collect.hidden=state.p!=="S"||state.salvage;actions.hidden=move.activate.hidden&&move.collect.hidden;}
       if(puzzle){const limit=Number(select.value);rows(view,[["Cell",names[state.p]],["Mode",state.mode?"Triangle":"Circle"],["Northern seal",state.seals&1?"Collected":"Not collected"],["Southern seal",state.seals&2?"Collected":"Not collected"],["Actions",state.actions+(limit?" / "+limit:"")]]);result(view,M.switchGoal(state)?"Completed.":done()?"Action limit reached.":"Attempt in progress.");if(show.checked){const r=M.switchRemaining(state);rows(view,[["Minimum remaining actions",r===null?"No solution":r],["Winning continuation",r!==null&&(!limit||r<=limit-state.actions)?"Exists":"None within budget"]]);}}
       else{rows(view,[["Location",names[state.p]],["Time",state.time],["Energy",state.energy],["Relay",state.active?"Active":"Inactive"],["Salvage",state.salvage?"Collected":"Not collected"]]);result(view,state.p==="X"?"Completed.":allowed.length?"Attempt in progress.":"No legal actions remain; restart to try another route.");if(show.checked){const r=M.annexWins(state);rows(view,[["Winning continuations",r.wins],["With salvage",r.salvageWins]]);}}
-      el("p",view,history.join(" → "),"cp-lab-legend");status.textContent=message;
+      if(!puzzle){const list=el("div",view,undefined,"cp-annex-routes");el("p",list,"Available moves");const routes=edges.filter(([a,b])=>a===state.p||b===state.p).filter(([a,b])=>!(state.p==="X")).map(([a,b,cost])=>[a===state.p?b:a,cost]);for(const [dest,cost] of routes){const b=button(list,names[dest]+" · "+cost,()=>step(dest));b.disabled=!allowed.includes(dest);}}el("p",view,history.join(" → "),"cp-lab-legend");status.textContent=message;
     }
     select.addEventListener("change",reset);button(body,"Reset",reset);reset();
   }
 
-  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs};
+  const renderers={"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs};
   for(const root of document.querySelectorAll("section[data-play-lab]")) {
     const id=root.dataset.playLab;
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;

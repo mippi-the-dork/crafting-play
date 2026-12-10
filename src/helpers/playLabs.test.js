@@ -116,3 +116,9 @@ describe("Mathematical domains and boundaries",()=>{
   it("handles zero savings without dividing by zero",()=>{expect(M.investment(10,4,0,3).breakEven).toBeNull();expect(M.investment(10,0,0,3).breakEven).toBe(0);expect(()=>M.investment(1.5,4,8,3)).toThrow();});
   it("rejects noninteger or nonfinite observation counts",()=>{for(const p of [[1.5,2,20],[1,NaN,20],[1,2,Infinity],[1,2,0]])expect(()=>M.missingOutcomes(...p)).toThrow();});
 });
+
+describe("Timing and investment comparisons",()=>{
+  it.each([[6,10,2,4,4],[10,10,2,0,2],[14,10,2,-4,2]])("compares wave triggers", (c,s,r,f,h)=>expect(M.waveTrigger(c,s,r)).toEqual({fixed:f,onClear:0,hybrid:h}));
+  it("compares upgrade horizon",()=>{expect(M.upgradePayback(30,5,3,8)).toEqual({payback:10,baseline:40,upgraded:34,net:-6});expect(M.upgradePayback(30,5,3,10).net).toBe(0);expect(M.upgradePayback(30,5,0,10).payback).toBeNull();});
+  it("compares cue boundaries",()=>{expect(M.cueBudget(700,250,200,200)).toEqual({available:450,required:400,margin:50});expect(M.cueBudget(600,200,200,200).margin).toBe(0);expect(M.cueBudget(300,400,100,100).margin).toBe(-300);});
+});
