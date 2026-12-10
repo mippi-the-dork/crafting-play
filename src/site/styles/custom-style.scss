@@ -300,3 +300,14 @@ body.markdown-preview-view main.content .cp-lab .cp-annex-routes {
     p { flex-basis: 100%; margin: .4rem 0; }
 }
 body.markdown-preview-view main.content .cp-lab .cp-lab-actions[hidden] { display: none; }
+
+/* Compact stateful lab visualizations; textual outputs remain authoritative. */
+body.markdown-preview-view main.content .cp-lab {
+    .cp-lab-field { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 3px; margin: .5rem 0; }
+    .cp-lab-cell { display:flex; justify-content:center; align-items:center; min-height: 46px; border:1px solid var(--background-modifier-border); border-radius:4px; background:var(--background-secondary); }
+    .cp-lab-token { display:inline-flex; justify-content:center; align-items:center; min-width: 1.8rem; min-height:1.8rem; border-radius:50%; border:2px solid var(--text-accent); font-size:.85em; color:var(--text-normal); }
+    .cp-lab-enemy { border-style:dashed; }
+    .cp-lab-phase-strip { display:flex; flex-wrap:wrap; gap:.3rem; margin:.5rem 0; }
+    .cp-lab-phase { flex:1 1 65px; text-align:center; border:1px solid var(--background-modifier-border); padding:.4rem .2rem; border-radius:4px; font-size:.8em; overflow-wrap:anywhere; }
+    .cp-lab-phase[data-active="true"] { border-color:var(--text-accent); background:var(--background-secondary); }
+}

@@ -69,6 +69,8 @@ If you already have some experience, use [[Game Design/Learning Game Design/Game
 
 ## Try an interactive design exercise
 
+Browse the complete [[Game Design/Learning Game Design/Interactive Design Tools\|interactive design tools]] directory by learning objective, from playable challenges to mathematical models and production exercises.
+
 The tools are small models of particular design questions, not complete games. Start with [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: test the route\|Signal Crossing routes]] to test resource and route decisions, then [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#Interactive exercise: step through restoration\|relay restoration]] to explore valid and rejected gameplay requests.
 
 Change one condition at a time and predict what should happen. For more examples, use [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers#Try the interactive examples\|the interactive math reference]], [[Game Design/Combat Design/Attack Timing and Commitment#Interactive exercise: inspect an attack window\|attack timing]] or [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation#Interactive exercise: inspect a resource balance\|economy balance]]. The written examples remain useful when you cannot use the interactive controls.

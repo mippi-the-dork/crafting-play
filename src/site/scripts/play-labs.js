@@ -248,10 +248,16 @@
         "director-cycle":{start:()=>({active:0,rest:0,spawned:false,tick:0}),actions:["Request spawn","No request"],step:(s,a)=>M.directorStep(s,a==="Request spawn",2,2),display:s=>[["Tick",s.tick],["Active enemies",s.active+" / 2"],["Recovery remaining",s.rest],["Spawn accepted",s.spawned?"Yes":"No"]],message:s=>"Each tick removes one active enemy before evaluating the request. Clearing the last starts recovery."},
         "transaction-debugger":{start:()=>({phase:"Ready",balance:4,grants:0}),actions:["Request","Commit","Cancel"],step:M.transactionStep,display:s=>[["Phase",s.phase],["Balance",s.balance],["Grants",s.grants]],message:s=>"One operation identity. Duplicate requests or commits cannot grant another item."}
       };
-      const c=configs[id],actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");let s=c.start(),history=[];
-      const buttons=c.actions.map(a=>button(actions,a,()=>{const n=c.step(s,a);history.push(a+(n===s?" (ignored)":""));s=n;draw();}));
-      function draw(){out.replaceChildren();rows(out,c.display(s));if(c.meter){const [v,m]=c.meter(s);bar(out,"Evidence",v+" / "+m,v/m);}result(out,c.message(s));el("p",out,history.slice(-6).join(" → ")||"No actions yet.","cp-lab-legend");if(c.legal){const allowed=c.legal(s);buttons.forEach((b,i)=>b.disabled=!allowed.includes(c.actions[i]));}}
-      button(body,"Reset",()=>{s=c.start();history=[];draw();});draw();return;
+      const c=configs[id],actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");let s=c.start(),history=[],trace=[s];
+      const buttons=c.actions.map(a=>button(actions,a,()=>{const n=c.step(s,a);history.push(a+(n===s?" (ignored)":""));s=n;trace.push(s);draw();}));
+      function draw(){out.replaceChildren();
+        if(id==="action-economy"){const field=el("div",out,undefined,"cp-lab-field");field.setAttribute("aria-hidden","true");for(let i=0;i<5;i++){const cell=el("span",field,"","cp-lab-cell");if(i===(s.near?3:0))el("span",cell,s.guard?"P ◇":"P","cp-lab-token");if(i===4)el("span",cell,s.enemy?"E":"×","cp-lab-token cp-lab-enemy");}bar(out,"Player health",s.hp+" / 4",s.hp/4);bar(out,"Enemy health",s.enemy+" / 4",s.enemy/4);bar(out,"Action points",s.ap+" / 3",s.ap/3);}
+        if(id==="awareness-trace"){const recent=trace.slice(-15);plot(out,"Recent awareness samples",[recent.map((v,i)=>[i,v.evidence])],Math.max(14,recent.length-1),6,[recent.length-1,s.evidence]);}
+        if(id==="expedition-return"){bar(out,"Remaining fuel",s.fuel+" / 8",s.fuel/8);bar(out,"Return requirement",(s.status==="Returned"?0:s.depth)+" / 8",(s.status==="Returned"?0:s.depth)/8);}
+        if(id==="director-cycle"){const timeline=el("div",out,undefined,"cp-lab-phase-strip");for(const v of trace.slice(-8)){el("span",timeline,v.tick+": "+(v.spawned?"Spawn":v.rest?"Rest":"Ready"),"cp-lab-phase");}}
+        if(id==="transaction-debugger"){const strip=el("div",out,undefined,"cp-lab-phase-strip");for(const phase of ["Ready","Pending","Committed"]){const cell=el("span",strip,phase+(s.phase===phase?" ✓":""),"cp-lab-phase");cell.dataset.active=String(s.phase===phase);}}
+        rows(out,c.display(s));if(c.meter){const [v,m]=c.meter(s);bar(out,"Evidence",v+" / "+m,v/m);}result(out,c.message(s));el("p",out,history.slice(-6).join(" → ")||"No actions yet.","cp-lab-legend");if(c.legal){const allowed=c.legal(s);buttons.forEach((b,i)=>b.disabled=!allowed.includes(c.actions[i]));}}
+      button(body,"Reset",()=>{s=c.start();history=[];trace=[s];draw();});draw();return;
     }
     if(id==="seasonal-allowance"||id==="eligible-weights"){
       const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
