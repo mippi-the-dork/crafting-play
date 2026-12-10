@@ -55,7 +55,9 @@
     "director-cycle": "Encounter director cycle",
     "transaction-debugger": "Gameplay transaction debugger",
     "eligible-weights": "Eligible generation weights",
-    "cargo-junction": "Cargo Junction"
+    "cargo-junction": "Cargo Junction",
+    "watchtower": "Watchtower",
+    "salvage-station": "Salvage Station"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -253,10 +255,25 @@
   function transactionStep(s,a){if(a==="Request"&&s.phase==="Ready"&&s.balance>=2)return {...s,phase:"Pending"};if(a==="Commit"&&s.phase==="Pending")return {...s,phase:"Committed",balance:s.balance-2,grants:s.grants+1};if(a==="Cancel"&&s.phase==="Pending")return {...s,phase:"Ready"};return s;}
   function eligibleWeights(weights,eligible){const effective=weights.map((w,i)=>eligible[i]?w:0);return {effective,...thisWeights(effective)};}
   function thisWeights(values){return weights(values);}
+  const cargoCaps=[[2,1],[1,2],[2,1],[1,2]];
+  function cargoCapacity(tick){return cargoCaps[tick]||[0,0];}
   function cargoStart(){return {tick:0,a:0,b:0,waste:0};}
-  function cargoStep(s,allocation){if(s.tick>=4||!Number.isInteger(allocation)||allocation<0||allocation>3)return s;const a=Math.min(2,allocation),b=Math.min(1,3-allocation);return {tick:s.tick+1,a:s.a+a,b:s.b+b,waste:s.waste+3-a-b};}
+  function cargoStep(s,allocation){if(s.tick>=4||!Number.isInteger(allocation)||allocation<0||allocation>3)return s;const [ca,cb]=cargoCapacity(s.tick),a=Math.min(ca,allocation),b=Math.min(cb,3-allocation);return {tick:s.tick+1,a:s.a+a,b:s.b+b,waste:s.waste+3-a-b};}
   function cargoGoal(s){return s.tick===4&&s.a>=3&&s.b>=3&&s.a+s.b>=8;}
   function cargoMastery(s){return cargoGoal(s)&&s.a+s.b>=11;}
   function cargoAnalysis(s){if(s.tick===4)return {wins:Number(cargoGoal(s)),mastery:Number(cargoMastery(s))};let wins=0,mastery=0;for(let i=0;i<=3;i++){const r=cargoAnalysis(cargoStep(s,i));wins+=r.wins;mastery+=r.mastery;}return {wins,mastery};}
-  return Object.freeze({ cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  // Patrol phase is evaluated before incrementing the tick. Cover always conceals.
+  function watchStart(){return {tick:0,pos:0,evidence:0,peak:0,intel:false,detected:false};}
+  function watchActions(s){return s.detected||s.tick>=8||s.pos===5?[]:[...(s.pos<5?["Advance"]:[]),...(s.pos>0?["Retreat"]:[]),"Wait",...(s.pos===3&&!s.intel?["Collect"]:[])];}
+  function watchStep(s,a){if(!watchActions(s).includes(a))return s;const pos=s.pos+(a==="Advance"?1:a==="Retreat"?-1:0),visible=(pos===1&&s.tick%3!==2)||(pos===3&&s.tick%3!==0),evidence=Math.max(0,s.evidence+(visible?2:-1));return {tick:s.tick+1,pos,evidence,peak:Math.max(s.peak,evidence),intel:s.intel||a==="Collect",detected:evidence>=4};}
+  function watchGoal(s){return s.pos===5&&!s.detected&&s.tick<=8;}
+  function watchMastery(s){return watchGoal(s)&&s.intel&&s.peak<=2;}
+  function watchAnalysis(s){const actions=watchActions(s);if(!actions.length)return {wins:Number(watchGoal(s)),mastery:Number(watchMastery(s))};return actions.reduce((r,a)=>{const n=watchAnalysis(watchStep(s,a));return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
+  function salvageStart(){return {round:0,cash:6,rig:false,permit:false,shipped:0};}
+  function salvageActions(s){if(s.round>=5)return [];return ["Harvest",...(!s.rig&&s.cash>=4?["Buy rig"]:[]),...(!s.permit&&s.cash>=3?["Buy permit"]:[]),...(s.permit&&s.cash>=2?["Ship"]:[])];}
+  function salvageStep(s,a){if(!salvageActions(s).includes(a))return s;return {...s,round:s.round+1,cash:s.cash+(a==="Harvest"?(s.rig?5:2):a==="Buy rig"?-4:a==="Buy permit"?-3:-2),rig:s.rig||a==="Buy rig",permit:s.permit||a==="Buy permit",shipped:s.shipped+Number(a==="Ship")};}
+  function salvageGoal(s){return s.round===5&&s.shipped>=1&&s.cash>=3;}
+  function salvageMastery(s){return salvageGoal(s)&&s.cash>=7;}
+  function salvageAnalysis(s){const actions=salvageActions(s);if(!actions.length)return {wins:Number(salvageGoal(s)),mastery:Number(salvageMastery(s))};return actions.reduce((r,a)=>{const n=salvageAnalysis(salvageStep(s,a));return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
+  return Object.freeze({ cargoCapacity,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

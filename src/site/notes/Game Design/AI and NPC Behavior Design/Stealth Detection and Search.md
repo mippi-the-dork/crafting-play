@@ -81,3 +81,13 @@ A player who deliberately chooses an unexpected route should have a chance to es
 After losing sight, the guard may continue pursuing toward the last confirmed location, check the area and then return to patrol. Communicate the difference between an active chase and an uncertain search through movement, posture, dialogue or a readable interface.
 
 Test two hidden routes from the same last-seen point. With the same sensory events and controlled randomness, the guard should make the same initial search decisions in both cases unless the game explicitly has other evidence. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]].
+
+## Playable exercise: Watchtower
+
+Reach the exit within eight ticks without detection. Advance, retreat or wait; collecting intel at the intel location also consumes one tick. Walkway is watched except when the current tick modulo three is two. Intel is watched except when the current tick modulo three is zero. All other locations are sheltered. The patrol state shown applies to the next action's destination, before the tick advances. Visible actions add two evidence; sheltered actions remove one to a minimum of zero. Four evidence causes immediate detection. Mastery requires collecting intel and never exceeding two evidence.
+
+```play-lab
+watchtower
+```
+
+Compare a direct route with a route that collects intel. Waiting in cover can reduce evidence and change the next patrol phase. The model enumerates 58 winning action sequences, including 4 mastery sequences. This is a deterministic timing exercise, not a geometric line-of-sight simulation.

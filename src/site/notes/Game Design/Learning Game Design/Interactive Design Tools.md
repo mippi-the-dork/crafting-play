@@ -10,6 +10,10 @@ Start with a question, predict the result, change one condition and compare what
 
 ## Playable challenges
 
+[[Game Design/AI and NPC Behavior Design/Stealth Detection and Search#Playable exercise: Watchtower\|Watchtower]]: plan movement around patrol timing and optional intel.
+
+[[Game Design/Advanced Systems and Economy Design/Upgrade Systems#Playable exercise: Salvage Station\|Salvage Station]]: balance investment timing, shipments and remaining cash.
+
 [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops#Playable exercise: Cargo Junction\|Cargo Junction]]: route cargo through limited-capacity paths while meeting delivery and mastery objectives.
 
 | Tool | What to explore |

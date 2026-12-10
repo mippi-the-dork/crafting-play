@@ -163,17 +163,15 @@ reinforcing-feedback
 
 ## Playable exercise: Cargo Junction
 
-A source produces three cargo per dispatch. Route A can deliver two, and route B can deliver one. Allocate all three cargo between the routes each dispatch. Cargo exceeding a route's capacity is lost, not stored. You have four dispatches.
+A source produces three cargo per dispatch. Route capacities alternate between A:2/B:1 and A:1/B:2. Select each cargo token to assign a destination before dispatching. Excess cargo is lost, not stored. All four dispatches require a new allocation.
 
-Deliver at least eight total cargo, with at least three reaching each depot. Mastery requires at least eleven delivered while meeting both depot minimums.
+Deliver at least eight total cargo, including three to each depot. Mastery requires at least eleven delivered while meeting both depot minimums.
 
 ```play-lab
 cargo-junction
 ```
 
-Try favoring one route, then inspect the loss and the unmet depot requirement. A route's capacity is independent of the amount assigned to it. The source produces twelve cargo across four dispatches, so delivered cargo plus lost cargo must always equal three times the number of completed dispatches.
-
-The optional analysis enumerates future allocation sequences, not unique final states. There are 256 initial sequences, 118 winning sequences and 9 mastery sequences. This fixture has no travel delay or buffer; it isolates throughput and routing decisions. A production logistics model may also need queues, travel time and backpressure.
+Watch the capacity change before committing each shipment. Delivered plus lost always equals three times completed dispatches. The optional analysis counts future allocation sequences, not individual token permutations or unique final states. There are 256 allocation sequences, 147 winning and 9 mastery sequences. Travel delays, queues and backpressure are not modeled.
 
 ## Further reading
 

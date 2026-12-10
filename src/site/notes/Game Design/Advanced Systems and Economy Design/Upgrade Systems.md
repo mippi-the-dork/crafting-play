@@ -99,6 +99,16 @@ upgrade-payback
 
 At a price of 30 and three extra credits per turn, the upgrade needs ten turns to break even. Try eight, ten and twelve remaining turns. The same upgrade changes value without changing its price. Consider what the player could buy instead; this model does not account for opportunity cost, risk or changing income.
 
+## Playable exercise: Salvage Station
+
+Start with six credits and five turns. Harvest earns two credits, or five with a rig. Buying a rig costs four; buying a permit costs three. Shipping costs two and requires a permit. Each action consumes one turn. Finish all five turns with at least one shipment and three credits. Mastery requires seven credits and at least one shipment.
+
+```play-lab
+salvage-station
+```
+
+Compare buying the rig early with spending on the permit first. Consider both the price and the turn consumed by each purchase. The model enumerates 26 winning action sequences, including 13 mastery sequences. Cash cannot become negative, and purchases cannot repeat. The fixture omits uncertainty, resale and changing prices to isolate opportunity cost.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

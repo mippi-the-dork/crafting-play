@@ -169,4 +169,9 @@ describe("Director lifetime and capacity",()=>{
  it("starts recovery only when the last enemy expires",()=>{let s=M.directorLifetimeStep({enemies:[],rest:0,tick:0},true,2,2,1);s=M.directorLifetimeStep(s,true,2,2,1);expect(s.reason).toBe("Recovery");expect(s.rest).toBe(2);s=M.directorLifetimeStep(s,true,2,2,1);expect(s.reason).toBe("Recovery");expect(M.directorLifetimeStep(s,true,2,2,1).reason).toBe("Accepted");});
 });
 
-describe("Cargo Junction",()=>{it("enumerates all four-dispatch allocations",()=>{expect(M.cargoAnalysis(M.cargoStart())).toEqual({wins:118,mastery:9});});it("conserves produced cargo and stops at the terminal state",()=>{let s=M.cargoStart();for(const a of [2,2,2,1])s=M.cargoStep(s,a);expect(s.a+s.b+s.waste).toBe(12);expect(M.cargoMastery(s)).toBe(true);expect(M.cargoStep(s,2)).toBe(s);});it("rejects invalid allocations and recognizes failure",()=>{let s=M.cargoStart();expect(M.cargoStep(s,4)).toBe(s);for(let i=0;i<4;i++)s=M.cargoStep(s,0);expect(M.cargoGoal(s)).toBe(false);});});
+describe("Playable challenges",()=>{
+it("enumerates cargo allocations",()=>expect(M.cargoAnalysis(M.cargoStart())).toEqual({"wins":147,"mastery":9}));
+it("conserves cargo and rejects invalid or terminal allocations",()=>{let s=M.cargoStart();expect(M.cargoStep(s,4)).toBe(s);for(const a of [2,1,2,1])s=M.cargoStep(s,a);expect(s.a+s.b+s.waste).toBe(12);expect(M.cargoMastery(s)).toBe(true);expect(M.cargoStep(s,2)).toBe(s);});
+it("enumerates Watchtower and verifies mastery",()=>{expect(M.watchAnalysis(M.watchStart())).toEqual({"wins":58,"mastery":4});let s=M.watchStart();for(const a of ["Advance","Advance","Wait","Advance","Collect","Advance","Advance"])s=M.watchStep(s,a);expect(M.watchMastery(s)).toBe(true);expect(M.watchStep(s,"Wait")).toBe(s);});
+it("enumerates Salvage Station and verifies mastery",()=>{expect(M.salvageAnalysis(M.salvageStart())).toEqual({"wins":26,"mastery":13});let s=M.salvageStart();expect(M.salvageStep(s,"Ship")).toBe(s);for(const a of ["Harvest","Harvest","Harvest","Buy permit","Ship"])s=M.salvageStep(s,a);expect(M.salvageMastery(s)).toBe(true);expect(M.salvageStep(s,"Harvest")).toBe(s);});
+});

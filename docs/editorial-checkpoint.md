@@ -107,3 +107,7 @@ Previous CI 48518486772 and Vercel deployment succeeded. Improve director slots 
 ## Interactive presentation and playable pass 10
 
 Add Cargo Junction with four dispatches, capacity limits, depot goals, mastery and optional exhaustive continuation counts. Independently enumerate 256 allocation sequences (118 wins, 9 mastery). Add model tests and browser win/failure scenarios. Reduce duplicated state readouts in four labs, correct singular tick wording, disambiguate combat board control names, reinforce shape SVG sizing. Register and link the new tool. Existing models and maturity assessments unchanged. Current CI and visual review pending.
+
+## Playable pass 11
+
+Prior pass CI 48522830095 passed. Cargo Junction now requires explicit token assignment every dispatch and alternating capacities; update counts and tests. Add Watchtower (58 wins, 4 mastery) and Salvage Station (26 wins, 13 mastery) with bounded action enumeration, article instructions, directory links and browser mastery paths. Registered tools: 52. Current CI and visual inspection pending; no maturity promotions.
