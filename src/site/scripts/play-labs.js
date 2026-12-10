@@ -47,6 +47,15 @@
     const track=el("div",row,undefined,"cp-lab-track");track.setAttribute("aria-hidden","true");
     el("div",track,undefined,"cp-lab-fill").style.width=Math.max(0,Math.min(100,fraction*100))+"%";
   }
+  // Native buttons remain the interaction surface; SVG supplies decorative connections.
+  function decisionGraph(parent,positions,edges,nodes,onAction){
+    const board=el("div",parent,undefined,"cp-decision-graph");
+    const svg=svgEl("svg",board,{viewBox:"0 0 320 260",preserveAspectRatio:"none","aria-hidden":"true",class:"cp-decision-links"});
+    for(const [a,b,bend] of edges){const [x,y]=positions[a],[u,v]=positions[b];const dx=u-x,dy=v-y,len=Math.hypot(dx,dy)||1;const start=[x+dx/len*34,y+dy/len*30],end=[u-dx/len*38,v-dy/len*33];const mid=[(start[0]+end[0])/2+(bend||0),(start[1]+end[1])/2];svgEl("path",svg,{d:"M"+start.join(" ")+" Q"+mid.join(" ")+" "+end.join(" "),fill:"none",stroke:"currentColor","stroke-opacity":".6","stroke-width":1.8});const angle=Math.atan2(end[1]-mid[1],end[0]-mid[0]);svgEl("path",svg,{d:"M"+end.join(" ")+" L"+(end[0]-8*Math.cos(angle-.5))+" "+(end[1]-8*Math.sin(angle-.5))+" M"+end.join(" ")+" L"+(end[0]-8*Math.cos(angle+.5))+" "+(end[1]-8*Math.sin(angle+.5)),fill:"none",stroke:"currentColor","stroke-width":1.8});}
+    for(const n of nodes){const b=button(board,n.name,()=>onAction(n.name));b.className="cp-decision-node";b.dataset.state=n.state;b.dataset.node=n.name;b.setAttribute("aria-label",n.name+", "+n.detail+", "+n.state);b.style.left=positions[n.name][0]/320*100+"%";b.style.top=positions[n.name][1]/260*100+"%";b.disabled=n.state!=="Available";el("span",b,n.detail,"cp-decision-detail");el("span",b,n.state,"cp-decision-state");}
+    return board;
+  }
+  function roomTile(parent,room){const tile=el("div",parent,undefined,"cp-room-tile");const s=svgEl("svg",tile,{viewBox:"0 0 40 40","aria-hidden":"true"});const attrs={fill:"none",stroke:"currentColor","stroke-width":2.2,"stroke-linecap":"round","stroke-linejoin":"round"};if(room==="Key"){svgEl("circle",s,{cx:13,cy:13,r:7,...attrs});svgEl("path",s,{d:"M18 18 L32 32 M25 25 L30 20 M29 29 L34 24",...attrs});}else if(room==="Rest"){svgEl("path",s,{d:"M5 31 V13 M5 25 H35 V31 M9 25 V17 H20 V25 M20 18 H31 Q35 18 35 23 V25",...attrs});}else if(room==="Gate"){svgEl("path",s,{d:"M8 34 V6 H32 V34 M15 34 V13 H25 V34 M21 24 H22",...attrs});}else svgEl("path",s,{d:"M14 20 H26 M20 14 V26",...attrs});el("span",tile,room);if(room!=="Empty")el("small",tile,(room==="Rest"?2:1)+" cost");return tile;}
   function header(root,id) {
     const body=el("div",root,undefined,"cp-lab-body");
     const title=el("p",body,M.labs[id],"cp-lab-title"); title.setAttribute("role","heading");title.setAttribute("aria-level","3");
@@ -279,7 +288,44 @@
       function draw(){out.replaceChildren();const v=inputs.map(c=>c.checked);if(id==="seasonal-allowance"){const a=M.seasonalAllowance(v,false),b=M.seasonalAllowance(v,true);rows(out,a.map((x,i)=>["Week "+x.week+" earned (expire / carry)",x.earned+" / "+b[i].earned]));rows(out,[["Expiring total",a.at(-1).total],["Carried total",b.at(-1).total]]);result(out,"Ten allowance per week; up to twenty earned per attended week.");}else{const r=M.eligibleWeights([6,3,1],v);r.probabilities.forEach((p,i)=>bar(out,["Common","Rare","Special"][i],fmt(p*100,1)+"%",p));result(out,r.total?"Eligible weight total: "+r.total:"No eligible candidate. Do not sample.");}}
       button(body,"Reset",()=>{inputs.forEach((c,i)=>c.checked=defaults[i]);draw();});draw();return;
     }
-    if(id==="encounter-responses"||id==="clue-knowledge"||id==="cooperative-coordination"||id==="constraint-builder"){
+    if(id==="constraint-builder"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      const checks=["Require key before gate","Require rest before gate"].map(name=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=true;el("span",l,name);c.addEventListener("change",draw);return c;});
+      const label=el("label",controls,"Total budget ","cp-lab-control"),budget=el("select",label);for(const v of [3,4,5,6]){const o=el("option",budget,String(v));o.value=v;}budget.value=4;budget.addEventListener("change",draw);
+      let prefix=[],show=false;
+      const actions=el("div",body,undefined,"cp-lab-actions");
+      const roomButtons=["Key","Rest","Gate"].map(name=>button(actions,"Add "+name,()=>{prefix.push(name);show=false;draw();}));
+      const undo=button(actions,"Undo room",()=>{prefix.pop();show=false;draw();});
+      button(actions,"Show valid completions",()=>{show=!show;draw();});
+      button(body,"Reset",()=>{checks.forEach(c=>c.checked=true);budget.value=4;prefix=[];show=false;draw();});
+      function sequence(parent,items){const strip=el("div",parent,undefined,"cp-room-sequence");items.forEach((room,i)=>{if(i)el("span",strip,"→","cp-room-arrow");roomTile(strip,room);});}
+      function draw(){out.replaceChildren();const cost=prefix.reduce((n,r)=>n+(r==="Rest"?2:1),0),limit=Number(budget.value),valid=M.constraintPaths(checks[0].checked,checks[1].checked,limit,prefix);
+        bar(out,"Budget used",cost+" / "+limit,cost/limit);sequence(out,[...prefix,...Array(3-prefix.length).fill("Empty")]);
+        roomButtons.forEach(b=>b.disabled=prefix.length===3);undo.disabled=!prefix.length;
+        result(out,prefix.length===3?(valid.length?"Valid sequence.":"Invalid sequence."):valid.length?"Valid completions remaining: "+valid.length:"No valid completion remains for this prefix.");
+        if(show){el("p",out,"All valid completions of the current prefix","cp-lab-legend");for(const p of valid)sequence(out,p);if(!valid.length)el("p",out,"None.");}
+      }
+      draw();return;
+    }
+    if(id==="cooperative-coordination"){
+      const choices=["Hold","Cross","Wait"],selected=["Hold","Cross"];let resolved=null;
+      const controls=el("div",body,undefined,"cp-lab-controls"),groups=[];
+      for(let i=0;i<2;i++){const group=el("div",controls,undefined,"cp-coop-actions");el("p",group,"Player "+(i?"B":"A"));const buttons=choices.map(a=>{const b=button(group,a,()=>{selected[i]=a;resolved=null;draw();});b.setAttribute("aria-label","Player "+(i?"B":"A")+": "+a);return b;});groups.push(buttons);}
+      const out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      button(body,"Resolve",()=>{resolved=M.coordination(...selected);draw();});
+      button(body,"Reset",()=>{selected.splice(0,2,"Hold","Cross");resolved=null;draw();});
+      function draw(){out.replaceChildren();groups.forEach((g,i)=>g.forEach((b,j)=>b.setAttribute("aria-pressed",String(selected[i]===choices[j]))));
+        const s=svgEl("svg",out,{viewBox:"0 0 320 150",class:"cp-lab-plot cp-coop-scene",role:"img","aria-label":resolved?"Gate "+(resolved.holders?"open":"closed")+", player A "+(resolved.crossedA?"crossed":"at start")+", player B "+(resolved.crossedB?"crossed":"at start"):"Both players at start; actions not resolved"});
+        const text=(x,y,value)=>{const t=svgEl("text",s,{x,y,"text-anchor":"middle",fill:"currentColor","font-size":11});t.textContent=value;};
+        for(const y of [25,85])svgEl("rect",s,{x:12,y,width:296,height:49,rx:4,fill:"currentColor","fill-opacity":".045",stroke:"currentColor","stroke-opacity":".2"});
+        svgEl("path",s,{d:resolved?.holders?"M160 24 V43 M160 115 V135":"M160 24 V135",stroke:"currentColor","stroke-width":6,"stroke-linecap":"round"});
+        text(160,14,resolved?(resolved.holders?"Gate open":"Gate closed"):"Gate unresolved");
+        for(let i=0;i<2;i++){const y=49+i*60,crossed=resolved&&(i?resolved.crossedB:resolved.crossedA),held=resolved&&selected[i]==="Hold";svgEl("rect",s,{x:22,y:y-13,width:27,height:26,rx:4,fill:held?"var(--text-accent)":"none",stroke:"currentColor","stroke-opacity":".7"});const x=crossed?263:held?35:87;svgEl("circle",s,{cx:x,cy:y,r:14,fill:"var(--background-primary)",stroke:"var(--text-accent)","stroke-width":3});text(x,y+4,i?"B":"A");}
+        result(out,resolved?(resolved.crossedA||resolved.crossedB?"One player crosses while the other holds.":"No player crosses this tick."):"Choose both actions, then resolve the tick.");
+      }
+      draw();return;
+    }
+    if(id==="encounter-responses"||id==="clue-knowledge"){
       const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
       const inputs=[];
       function check(name,initial){const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=initial;el("span",l,name);c.addEventListener("change",draw);inputs.push({value:()=>c.checked,reset:()=>c.checked=initial});}
@@ -297,9 +343,13 @@
       button(body,"Reset",()=>{inputs.forEach(i=>i.reset());draw();});draw();return;
     }
     if(id==="progression-route"){
-      let s=M.progressionStart();const actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
-      const buttons=Object.fromEntries(Object.entries({Mobility:2,Power:2,Bridge:2,Gate:3}).map(([a,c])=>[a,button(actions,a+" ("+c+")",()=>{s=M.progressionAction(s,a);draw();})]));
-      function draw(){out.replaceChildren();const won=s.owned.includes("Gate"),legal=M.progressionActions(s);for(const [a,b] of Object.entries(buttons))b.disabled=won||!legal.includes(a);const graphView=el("div",out,undefined,"cp-lab-dependencies");for(const name of ["Mobility","Bridge"]){const lane=el("div",graphView,undefined,"cp-lab-dependency");el("span",lane,name+(s.owned.includes(name)?" ✓":" (2)"),"cp-lab-phase");el("span",lane,"→");el("span",lane,"Gate"+(won?" ✓":" (3)"),"cp-lab-phase");}el("p",graphView,"Either prerequisite is sufficient. Power has no gate connection.","cp-lab-legend");rows(out,[["Remaining budget",s.budget],["Owned",s.owned.join(", ")||"None"],["Gate",won?"Reached":s.owned.includes("Mobility")||s.owned.includes("Bridge")?"Prerequisite met":"Requires Mobility or Bridge"]]);result(out,won?"Gate reached.":M.progressionCanFinish(s)?"A route to the gate remains.":"No route remains within this budget.");}
+      let s=M.progressionStart();const out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
+      function draw(){out.replaceChildren();const won=s.owned.includes("Gate"),legal=M.progressionActions(s);
+        bar(out,"Investment points",s.budget+" / 5",s.budget/5);
+        decisionGraph(out,{Mobility:[58,55],Power:[160,55],Bridge:[262,55],Gate:[160,204]},[["Mobility","Gate"],["Bridge","Gate"]],Object.entries({Mobility:2,Power:2,Bridge:2,Gate:3}).map(([name,cost])=>({name,detail:cost+" points",state:s.owned.includes(name)?"Owned":!won&&legal.includes(name)?"Available":"Locked"})),a=>{s=M.progressionAction(s,a);draw();});
+        el("p",out,"Gate requires Mobility OR Bridge. Power is optional.","cp-lab-legend");
+        result(out,won?"Gate reached.":M.progressionCanFinish(s)?"A route to the gate remains.":"No route remains within this budget.");
+      }
       button(body,"Reset",()=>{s=M.progressionStart();draw();});draw();return;
     }
     if(id==="onboarding-transfer"||id==="playtest-interpretation"){
@@ -316,10 +366,10 @@
       let done=[];
       function graph(){return {Key:flags[0].checked?["Power"]:[],Power:flags[1].checked?["Key"]:[],Salvage:["Key"],Exit:flags[2].checked?["Key","Power","Salvage"]:["Key","Power"]};}
       function draw(){out.replaceChildren();const g=graph(),r=M.questDependencies(g,done);
-        const list=el("div",out,undefined,"cp-lab-actions");
-        for(const [id,req] of Object.entries(g)){const b=button(list,id+(done.includes(id)?" ✓":""),()=>{done.push(id);draw();});b.disabled=!r.available.includes(id)||done.includes("Exit");b.dataset.objective=id;b.title=req.length?"Requires "+req.join(" and "):"No prerequisites";}
-        const graphView=el("div",out,undefined,"cp-lab-dependencies");for(const [name,requirements] of Object.entries(g)){const lane=el("div",graphView,undefined,"cp-lab-dependency");el("span",lane,requirements.join(" + ")||"Start","cp-lab-phase");el("span",lane,"→");const cell=el("span",lane,name+(done.includes(name)?" ✓":r.blocked.includes(name)?" · Blocked":r.available.includes(name)?" · Available":" · Locked"),"cp-lab-phase");cell.dataset.active=String(done.includes(name)||r.available.includes(name));}rows(out,[["Key requires",g.Key.join(", ")||"Nothing"],["Power requires",g.Power.join(", ")||"Nothing"],["Salvage requires","Key"],["Exit requires",g.Exit.join(", ")],["Completed",done.join(", ")||"None"],["Available now",done.includes("Exit")?"Quest ended":r.available.join(", ")||"None"],["Blocked by dependencies",r.blocked.join(", ")||"None"]]);
+        const edges=Object.entries(g).flatMap(([name,req])=>req.map(p=>[p,name,((p==="Key"&&name==="Power")||(p==="Power"&&name==="Key"))?(p==="Key"?24:-24):0]));
+        decisionGraph(out,{Key:[75,48],Power:[245,48],Salvage:[75,140],Exit:[245,218]},edges,Object.entries(g).map(([name,req])=>({name,detail:req.length?"Needs "+req.join(" + "):"No prerequisites",state:done.includes(name)?"Completed":r.blocked.includes(name)?"Blocked":!done.includes("Exit")&&r.available.includes(name)?"Available":"Locked"})),a=>{done.push(a);draw();});
         result(out,done.includes("Exit")?"Quest completed.":r.blocked.includes("Exit")?"Exit cannot be reached under these prerequisites.":"Exit remains reachable under these prerequisites.");
+        el("p",out,"Arrows point from prerequisite to objective. All incoming prerequisites are required.","cp-lab-legend");
       }
       function reset(){done=[];draw();}
       button(body,"Reset",()=>{flags.forEach(c=>c.checked=false);reset();});reset();return;

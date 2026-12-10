@@ -95,3 +95,7 @@ Sixth pass: add a directory linking all 49 existing tools through 45 article ent
 ## Interactive quality pass 7
 
 Add visual dependency relationships, room sequences, cooperative lanes and shape targets to five existing labs. Extend the director with configurable enemy lifetime, capacity and recovery, explicit rejection reasons and model tests. Retain the old single-tick model for its existing regression fixture; the website uses the new lifetime-aware model. Directory article targets were checked against the repository tree; per-exercise anchor coverage remains outstanding. No maturity promotions. CI and direct visual inspection remain pending.
+
+## Interactive presentation pass 8
+
+Replace progression and quest relationship lists with native-button decision graphs. Add a room-sequence builder with explicit costs and optional completion enumeration; stage cooperative actions before resolving a tick in a spatial diagram. Add browser outcome checks for all four exercises. Preserve the underlying models. Previous pass CI 48490868408 succeeded. Current CI and visual review pending.
