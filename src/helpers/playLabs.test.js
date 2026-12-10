@@ -9,7 +9,8 @@ describe("Interactive lesson registry", () => {
   it.each(Object.keys(M.labs))("renders registered lesson %s", id => {
     const html = md.render("\x60\x60\x60play-lab\n"+id+"\n\x60\x60\x60");
     expect(html).toContain('data-play-lab="'+id+'"');
-    expect(html).toContain("Interactive tool requires JavaScript");
+    expect(html).toContain('class="cp-lab-fallback"');
+    expect(html).toContain("use the written example in this section");
   });
   it.each(["unknown","__proto__",'<img onerror="alert(1)">'])("rejects invalid ID %s", id => {
     expect(()=>md.render("\x60\x60\x60play-lab\n"+id+"\n\x60\x60\x60")).toThrow("Unknown play-lab");
