@@ -240,7 +240,20 @@
     };
     if(defs[id])return numerical(root,id,...defs[id]);
     const body=header(root,id);
-    if(["action-economy","awareness-trace","expedition-return","director-cycle","transaction-debugger"].includes(id)){
+    if(id==="director-cycle"){
+      const controls=el("div",body,undefined,"cp-lab-controls"),actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");
+      out.setAttribute("role","status");let s,trace;
+      const settings=[["Enemy lifetime (ticks)",1,8,4],["Concurrent capacity",1,4,2],["Recovery (ticks)",0,5,2]].map(([name,min,max,initial])=>slider(controls,name,min,max,1,initial,"",()=>reset()));
+      function reset(){s={enemies:[],rest:0,reason:"No request",tick:0,active:0,spawned:false};trace=[];draw();}
+      function advance(request){s=M.directorLifetimeStep(s,request,settings[1].value(),settings[2].value(),settings[0].value());trace.push(s);draw();}
+      button(actions,"Request spawn",()=>advance(true));button(actions,"No request",()=>advance(false));button(actions,"Reset",()=>{settings.forEach(x=>x.reset());reset();});
+      function draw(){out.replaceChildren();const cap=settings[1].value();rows(out,[["Tick",s.tick],["Active enemies",s.active+" / "+cap],["Recovery remaining",s.rest],["Last request",s.reason]]);
+        const slots=el("div",out,undefined,"cp-lab-phase-strip");for(let i=0;i<cap;i++){const cell=el("span",slots,i<s.enemies.length?"Enemy: "+s.enemies[i]+" ticks":"Empty","cp-lab-phase");cell.dataset.active=String(i<s.enemies.length);}
+        const timeline=el("div",out,undefined,"cp-lab-phase-strip");for(const v of trace.slice(-8))el("span",timeline,v.tick+": "+v.reason,"cp-lab-phase");
+        result(out,"Expire enemies, decrement recovery, then evaluate the request. Changing settings restarts the trace.");}
+      reset();return;
+    }
+    if(["action-economy","awareness-trace","expedition-return","transaction-debugger"].includes(id)){
       const configs={
         "action-economy":{start:M.actionEconomyStart,actions:["Move","Attack","Guard","End turn"],step:M.actionEconomyStep,legal:M.actionEconomyActions,display:s=>[["Turn",s.turn],["Action points",s.ap],["Health",s.hp],["Enemy health",s.enemy],["Position",s.near?"Near":"Far"],["Guard",s.guard?"Active":"Inactive"]],message:s=>s.enemy===0?"Victory.":s.hp===0?"Defeated.":"Choose an action. End turn triggers a two-damage enemy attack unless guarded."},
         "awareness-trace":{start:()=>({evidence:0,alert:false,tick:0}),actions:["Visible sample","Hidden sample"],step:(s,a)=>M.awarenessStep(s,a==="Visible sample"),display:s=>[["Tick",s.tick],["Evidence",s.evidence+" / 6"],["Awareness",s.alert?"Alert":"Not alert"]],message:s=>s.alert?"Alert persists until evidence reaches zero.":"Detection occurs at six evidence.",meter:s=>[s.evidence,6]},
@@ -278,15 +291,15 @@
       function draw(){out.replaceChildren();const v=inputs.map(i=>i.value());
         if(id==="encounter-responses"){const r=M.encounterResponses(...v);rows(out,r.map(x=>[x.action,x.legal?"Available":"Blocked by "+x.reasons.join(", ")]));result(out,r.filter(x=>x.legal).length+" available responses under these authored rules.");}
         if(id==="clue-knowledge"){const r=M.clueKnowledge(...v);rows(out,[["Possible safe choices",r.join(", ")],["Number consistent with clues",r.length],["Actual safe choice","C"]]);result(out,r.length===1?"The clues uniquely identify the answer.":"The answer exists, but the revealed clues do not uniquely establish it.");}
-        if(id==="cooperative-coordination"){const r=M.coordination(...v);rows(out,[["Player A crosses",r.crossedA?"Yes":"No"],["Player B crosses",r.crossedB?"Yes":"No"],["Players holding switch",r.holders]]);result(out,r.crossedA||r.crossedB?"One player crosses while the other holds.":"No player crosses this tick.");}
-        if(id==="constraint-builder"){const r=M.constraintPaths(v[0],v[1],Number(v[2]),v[3]==="Any"?[]:[v[3]]);rows(out,[["Valid completions",r.length],["Sequences",r.map(p=>p.join(" → ")).join("; ")||"None"]]);result(out,r.length?"A valid completion exists.":"No amount of retrying this prefix can satisfy these constraints.");}
+        if(id==="cooperative-coordination"){const r=M.coordination(...v);const scene=el("div",out,undefined,"cp-lab-coop");for(const [name,action,crossed] of [["A",v[0],r.crossedA],["B",v[1],r.crossedB]]){const lane=el("div",scene,undefined,"cp-lab-coop-lane");el("span",lane,crossed?"Start":name+": "+action,"cp-lab-phase");el("span",lane,r.holders?"Open gate":"Closed gate","cp-lab-phase");el("span",lane,crossed?name+": Crossed":"Far side","cp-lab-phase");}rows(out,[["Player A crosses",r.crossedA?"Yes":"No"],["Player B crosses",r.crossedB?"Yes":"No"],["Players holding switch",r.holders]]);result(out,r.crossedA||r.crossedB?"One player crosses while the other holds.":"No player crosses this tick.");}
+        if(id==="constraint-builder"){const r=M.constraintPaths(v[0],v[1],Number(v[2]),v[3]==="Any"?[]:[v[3]]);rows(out,[["Valid completions",r.length]]);for(const path of r){const strip=el("div",out,undefined,"cp-lab-phase-strip");for(const room of path)el("span",strip,room+" ("+(room==="Rest"?2:1)+")","cp-lab-phase");}result(out,r.length?"A valid completion exists.":"No amount of retrying this prefix can satisfy these constraints.");}
       }
       button(body,"Reset",()=>{inputs.forEach(i=>i.reset());draw();});draw();return;
     }
     if(id==="progression-route"){
       let s=M.progressionStart();const actions=el("div",body,undefined,"cp-lab-actions"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
       const buttons=Object.fromEntries(Object.entries({Mobility:2,Power:2,Bridge:2,Gate:3}).map(([a,c])=>[a,button(actions,a+" ("+c+")",()=>{s=M.progressionAction(s,a);draw();})]));
-      function draw(){out.replaceChildren();const won=s.owned.includes("Gate"),legal=M.progressionActions(s);for(const [a,b] of Object.entries(buttons))b.disabled=won||!legal.includes(a);rows(out,[["Remaining budget",s.budget],["Owned",s.owned.join(", ")||"None"],["Gate",won?"Reached":s.owned.includes("Mobility")||s.owned.includes("Bridge")?"Prerequisite met":"Requires Mobility or Bridge"]]);result(out,won?"Gate reached.":M.progressionCanFinish(s)?"A route to the gate remains.":"No route remains within this budget.");}
+      function draw(){out.replaceChildren();const won=s.owned.includes("Gate"),legal=M.progressionActions(s);for(const [a,b] of Object.entries(buttons))b.disabled=won||!legal.includes(a);const graphView=el("div",out,undefined,"cp-lab-dependencies");for(const name of ["Mobility","Bridge"]){const lane=el("div",graphView,undefined,"cp-lab-dependency");el("span",lane,name+(s.owned.includes(name)?" ✓":" (2)"),"cp-lab-phase");el("span",lane,"→");el("span",lane,"Gate"+(won?" ✓":" (3)"),"cp-lab-phase");}el("p",graphView,"Either prerequisite is sufficient. Power has no gate connection.","cp-lab-legend");rows(out,[["Remaining budget",s.budget],["Owned",s.owned.join(", ")||"None"],["Gate",won?"Reached":s.owned.includes("Mobility")||s.owned.includes("Bridge")?"Prerequisite met":"Requires Mobility or Bridge"]]);result(out,won?"Gate reached.":M.progressionCanFinish(s)?"A route to the gate remains.":"No route remains within this budget.");}
       button(body,"Reset",()=>{s=M.progressionStart();draw();});draw();return;
     }
     if(id==="onboarding-transfer"||id==="playtest-interpretation"){
@@ -294,7 +307,7 @@
       const actions=el("div",body,undefined,"cp-lab-actions");
       const options=onboarding?["Triangle","Circle"]:["Increase damage resistance","Observe recognition and execution separately","Remove the attack"];
       const buttons=options.map(a=>button(actions,a,()=>{if(onboarding){if(M.transferAnswer(stage,a)){stage++;feedback=stage===2?"Both tasks completed.":"Guided task completed. Apply the rule to a new target.";}else feedback="That choice does not match the target. Try again.";}else feedback=M.playtestInterpretation(a)?"This separates two plausible explanations without committing to a fix.":"That change assumes a cause the observation has not established.";draw();}));
-      function draw(){out.replaceChildren();if(onboarding){rows(out,[["Task",stage===0?"Guided":stage===1?"Transfer":"Complete"],["Rule","Match the target shape"],["Target",stage===0?"Triangle":stage===1?"Circle":"None"],["Prompt",stage===0?"Choose Triangle":stage===1?"Choose the matching shape yourself":"None"]]);buttons.forEach(b=>b.disabled=stage===2);}else rows(out,[["Observation","Players were hit while trying to dodge."],["Question","What is the next useful investigation?"]]);result(out,feedback||"Choose an action.");}
+      function draw(){out.replaceChildren();if(onboarding){if(stage<2){const shape=svgEl("svg",out,{viewBox:"0 0 120 90",class:"cp-lab-plot cp-lab-shape",role:"img","aria-label":stage===0?"Triangle":"Circle"});if(stage===0)svgEl("path",shape,{d:"M60 8 L100 78 H20 Z",fill:"var(--text-accent)"});else svgEl("circle",shape,{cx:60,cy:45,r:35,fill:"var(--text-accent)"});}rows(out,[["Task",stage===0?"Guided":stage===1?"Transfer":"Complete"],["Rule","Match the target shape"],["Target",stage===0?"Triangle":stage===1?"Circle":"None"],["Prompt",stage===0?"Choose Triangle":stage===1?"Choose the matching shape yourself":"None"]]);buttons.forEach(b=>b.disabled=stage===2);}else rows(out,[["Observation","Players were hit while trying to dodge."],["Question","What is the next useful investigation?"]]);result(out,feedback||"Choose an action.");}
       button(body,"Reset",()=>{stage=0;feedback="";draw();});draw();return;
     }
     if(id==="quest-dependencies"){
@@ -304,8 +317,8 @@
       function graph(){return {Key:flags[0].checked?["Power"]:[],Power:flags[1].checked?["Key"]:[],Salvage:["Key"],Exit:flags[2].checked?["Key","Power","Salvage"]:["Key","Power"]};}
       function draw(){out.replaceChildren();const g=graph(),r=M.questDependencies(g,done);
         const list=el("div",out,undefined,"cp-lab-actions");
-        for(const [id,req] of Object.entries(g)){const b=button(list,id+(done.includes(id)?" ✓":""),()=>{done.push(id);draw();});b.disabled=!r.available.includes(id)||done.includes("Exit");}
-        rows(out,[["Key requires",g.Key.join(", ")||"Nothing"],["Power requires",g.Power.join(", ")||"Nothing"],["Salvage requires","Key"],["Exit requires",g.Exit.join(", ")],["Completed",done.join(", ")||"None"],["Available now",done.includes("Exit")?"Quest ended":r.available.join(", ")||"None"],["Blocked by dependencies",r.blocked.join(", ")||"None"]]);
+        for(const [id,req] of Object.entries(g)){const b=button(list,id+(done.includes(id)?" ✓":""),()=>{done.push(id);draw();});b.disabled=!r.available.includes(id)||done.includes("Exit");b.dataset.objective=id;b.title=req.length?"Requires "+req.join(" and "):"No prerequisites";}
+        const graphView=el("div",out,undefined,"cp-lab-dependencies");for(const [name,requirements] of Object.entries(g)){const lane=el("div",graphView,undefined,"cp-lab-dependency");el("span",lane,requirements.join(" + ")||"Start","cp-lab-phase");el("span",lane,"→");const cell=el("span",lane,name+(done.includes(name)?" ✓":r.blocked.includes(name)?" · Blocked":r.available.includes(name)?" · Available":" · Locked"),"cp-lab-phase");cell.dataset.active=String(done.includes(name)||r.available.includes(name));}rows(out,[["Key requires",g.Key.join(", ")||"Nothing"],["Power requires",g.Power.join(", ")||"Nothing"],["Salvage requires","Key"],["Exit requires",g.Exit.join(", ")],["Completed",done.join(", ")||"None"],["Available now",done.includes("Exit")?"Quest ended":r.available.join(", ")||"None"],["Blocked by dependencies",r.blocked.join(", ")||"None"]]);
         result(out,done.includes("Exit")?"Quest completed.":r.blocked.includes("Exit")?"Exit cannot be reached under these prerequisites.":"Exit remains reachable under these prerequisites.");
       }
       function reset(){done=[];draw();}

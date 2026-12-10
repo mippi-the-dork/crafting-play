@@ -103,12 +103,14 @@ When comparing real runs, also record damage, available resources, player positi
 
 See Michael Booth's [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) for the original presentation published by Valve. The thresholds and traces above are an original teaching example, not the game's implementation.
 
-## Interactive exercise: Inspect the director's recovery cycle
+## Interactive exercise: inspect the director's recovery cycle
 
-Each tick removes one active enemy if present. If that clears the last enemy, a two-tick recovery countdown starts. A spawn request is evaluated after removal and countdown; it is accepted only when recovery is zero and active count is below two.
+Configure enemy lifetime, concurrent capacity and recovery duration. Each tick decrements existing enemy lifetimes and removes expired enemies. Recovery begins when the last enemy expires. The request is evaluated after these changes; a new enemy receives its full configured lifetime.
 
 ```play-lab
 director-cycle
 ```
 
-Request a spawn repeatedly. A spawn is accepted on tick one, then blocked on ticks two and three, then accepted on tick four. The immediate clearance assumption means this fixture cannot exercise a crowded cap; it isolates recovery ordering, not a full director. Real directors need variable lifetimes, spatial eligibility and measured pressure.
+With lifetime four, capacity two and recovery two, request spawns on three consecutive ticks. The first two are accepted; the third is blocked by capacity. Stop requesting until the final enemy expires and observe the recovery interval. Try lifetime one to isolate the recovery ordering. A recovery duration of zero permits immediate replacement. Changing a setting restarts the trace.
+
+This deterministic fixture models lifetime, occupancy and recovery, not spatial spawn eligibility, enemy behavior or measured player pressure. A director still needs those inputs to make useful production decisions.

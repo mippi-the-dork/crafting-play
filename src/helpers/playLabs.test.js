@@ -163,3 +163,8 @@ describe("Multi-step simulation fixtures",()=>{
  it("commits a transaction exactly once",()=>{let s={phase:"Ready",balance:4,grants:0};for(const a of ["Request","Request","Cancel","Request","Commit","Commit","Request"])s=M.transactionStep(s,a);expect(s).toEqual({phase:"Committed",balance:2,grants:1});});
  it("renormalizes only eligible weights",()=>{expect(M.eligibleWeights([6,3,1],[false,true,true]).probabilities).toEqual([0,.75,.25]);expect(M.eligibleWeights([6,3,1],[false,false,false]).total).toBe(0);});
 });
+
+describe("Director lifetime and capacity",()=>{
+ it("blocks requests at capacity and permits them after expiry",()=>{let s={enemies:[],rest:0,tick:0};s=M.directorLifetimeStep(s,true,2,2,4);s=M.directorLifetimeStep(s,true,2,2,4);expect(s.active).toBe(2);s=M.directorLifetimeStep(s,true,2,2,4);expect(s.reason).toBe("Capacity");s=M.directorLifetimeStep(s,true,2,2,4);expect(s.reason).toBe("Capacity");s=M.directorLifetimeStep(s,true,2,2,4);expect(s.reason).toBe("Accepted");});
+ it("starts recovery only when the last enemy expires",()=>{let s=M.directorLifetimeStep({enemies:[],rest:0,tick:0},true,2,2,1);s=M.directorLifetimeStep(s,true,2,2,1);expect(s.reason).toBe("Recovery");expect(s.rest).toBe(2);s=M.directorLifetimeStep(s,true,2,2,1);expect(s.reason).toBe("Recovery");expect(M.directorLifetimeStep(s,true,2,2,1).reason).toBe("Accepted");});
+});

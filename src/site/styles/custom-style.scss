@@ -311,3 +311,10 @@ body.markdown-preview-view main.content .cp-lab {
     .cp-lab-phase { flex:1 1 65px; text-align:center; border:1px solid var(--background-modifier-border); padding:.4rem .2rem; border-radius:4px; font-size:.8em; overflow-wrap:anywhere; }
     .cp-lab-phase[data-active="true"] { border-color:var(--text-accent); background:var(--background-secondary); }
 }
+
+body.markdown-preview-view main.content .cp-lab {
+  .cp-lab-dependencies,.cp-lab-coop { display:grid; gap:.35rem; margin:.5rem 0; }
+  .cp-lab-dependency { display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); gap:.35rem; align-items:center; }
+  .cp-lab-coop-lane { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.35rem; }
+  .cp-lab-shape { max-width:140px; }
+}
