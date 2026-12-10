@@ -119,3 +119,7 @@ User screenshots showed adjacent analysis and Reset controls touching. Group Car
 ## Playable pass 12
 
 Add Circuit Works (34 winning, 4 mastery sequences) and Signal Bridge (3006 winning, 6 mastery sequences). Both use bounded exhaustive enumeration, native controls, spaced secondary footers, article instructions, directory links and browser mastery scenarios. Registered tools: 54. No existing maturity promotions. Current CI and visual verification pending.
+
+## Playable pass 13
+
+Add Encounter Workshop with 24 winning and 6 mastery compositions, model tests, browser mastery scenario and design analysis. Improve Circuit Works switch iconography and visible connections; distinguish Signal Bridge player tokens and gate state. Registered tools: 55. Existing gameplay rules and maturity assessments unchanged. Current CI and direct visual review pending.

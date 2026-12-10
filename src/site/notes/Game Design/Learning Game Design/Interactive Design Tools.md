@@ -10,6 +10,8 @@ Start with a question, predict the result, change one condition and compare what
 
 ## Playable challenges
 
+[[Game Design/Combat Design/Enemy Group Composition#Playable exercise: Encounter Workshop\|Encounter Workshop]]: compose overlapping threats and preserve actual recovery opportunities.
+
 [[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence#Playable exercise: Circuit Works\|Circuit Works]]: coordinate switches and prevent cascading overload.
 
 [[Game Design/Multiplayer Design/Cooperative Game Mechanics#Playable exercise: Signal Bridge\|Signal Bridge]]: coordinate simultaneous actions across multiple turns.

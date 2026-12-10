@@ -83,6 +83,20 @@ encounter-responses
 
 Each threat alone leaves at least two responses. All three together leave none. This doesn't prove a real encounter is unfair: players may act before threats overlap, use another ability or exploit positioning. It does establish a specific condition worth testing. Change which threats can overlap before adjusting damage.
 
+## Playable exercise: Encounter Workshop
+
+Compose a five-beat encounter using Rush, Ranged and Heavy at least once. Rush contributes two pressure for two beats; Ranged contributes one for three beats; Heavy contributes three for two beats. Rest introduces nothing. Each beat expires existing threats before adding the chosen role. Pressure is the sum of active threats after that choice.
+
+Finish with peak pressure no greater than four and at least one beat with zero active pressure. Mastery requires peak pressure no greater than three.
+
+```play-lab
+encounter-workshop
+```
+
+Try overlapping Rush and Heavy, then compare separating them with rest. A rest request is not necessarily a recovery opportunity when threats remain active. The model enumerates 24 winning sequences and 6 mastery sequences across 1,024 possible compositions.
+
+**Design analysis:** The pressure values are authored abstractions, not measured difficulty. Role coverage prevents solving the exercise exclusively with low-pressure threats; the empty-beat requirement distinguishes actual recovery from merely stopping spawns. Removing either requirement changes the decision problem. In production, validate pressure assumptions with observed player behavior, positioning and available responses.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
