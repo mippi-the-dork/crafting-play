@@ -130,6 +130,10 @@ circuit-works
 
 Try enabling the pump and feed before cooling, then compare the result with cooling first. A switch can be individually valid but create an invalid combination. The finite model has 34 winning action sequences and 4 mastery sequences. It abstracts electrical behavior into authored gameplay rules; it is not an electrical simulation.
 
+### Design analysis
+
+The three-charge target requires sustained operation rather than a momentary valid state. The turn limit makes wasted actions consequential, and the trip rule makes incorrect ordering observable. Without the trip rule, players could enable the pump before cooling with little immediate consequence. Without a deadline, recovering from a trip would lose much of its cost. Compare a five-turn mastery run with a six-turn recovery run and identify the action that changed the outcome. The fixture uses abstract switches, not physical electrical behavior.
+
 ## Further reading
 
 - Jesper Juul, [*The Open and the Closed: Games of Emergence and Games of Progression*](https://jesperjuul.net/text/openandtheclosed.html) (2002), Computer Games and Digital Cultures conference proceedings.

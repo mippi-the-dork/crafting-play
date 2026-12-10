@@ -436,3 +436,14 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-workshop-pip {height:8px;background:var(--text-accent);border-radius:2px;}
  @media(max-width:480px){.cp-workshop-trace{grid-template-columns:repeat(3,minmax(0,1fr));}}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-workshop-settings {display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.65rem;margin:.5rem 0;}
+ .cp-workshop-settings label {display:flex;flex-direction:column;gap:.3rem;font-size:.85em;}
+ .cp-workshop-settings select {width:100%;}
+ .cp-workshop-meter {height:90px;}
+ .cp-workshop-pip {flex:0 0 8px;}
+ .cp-bridge-map[data-gate="closed"] .cp-bridge-zone:nth-child(3) {border-left:4px double var(--text-muted);}
+ .cp-bridge-map[data-gate="preview"] .cp-bridge-zone:nth-child(3) {border-left:4px dashed var(--text-accent);}
+ .cp-bridge-map[data-gate="open"] .cp-bridge-zone:nth-child(3) {border-left:4px solid var(--text-accent);}
+}

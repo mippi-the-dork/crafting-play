@@ -123,3 +123,7 @@ Add Circuit Works (34 winning, 4 mastery sequences) and Signal Bridge (3006 winn
 ## Playable pass 13
 
 Add Encounter Workshop with 24 winning and 6 mastery compositions, model tests, browser mastery scenario and design analysis. Improve Circuit Works switch iconography and visible connections; distinguish Signal Bridge player tokens and gate state. Registered tools: 55. Existing gameplay rules and maturity assessments unchanged. Current CI and direct visual review pending.
+
+## Playable quality pass 14
+
+Harden Circuit Works device and wire dimensions and grid placement in runtime; add rendered geometry checks rather than relying on source CSS. Clarify Signal Bridge gate boundary. Add configurable Workshop pressure limit, Heavy pressure and recovery requirement with reset and impossible-case test. Add designer-facing rule analysis to Workshop, Circuit Works and Signal Bridge. Preserve default gameplay and existing maturity assessments. Current deployment and browser verification pending.

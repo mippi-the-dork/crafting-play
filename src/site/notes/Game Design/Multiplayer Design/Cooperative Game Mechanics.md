@@ -107,6 +107,10 @@ signal-bridge
 
 Try advancing both together from Switch. Neither crosses. Coordinate a holder and a crossing player, then use the latch to bring the remaining player across. This deterministic model has 3006 winning action sequences and 6 mastery sequences, counting distinct paired choices even when outcomes coincide. In production, communicate readiness and gate state before players commit. This fixture does not model networking or communication latency.
 
+### Design analysis
+
+The simultaneous resolution rule prevents one player's arrival from retroactively satisfying another player's crossing requirement. The permanent latch makes the dependency recoverable: the first crossing changes the rules for the remaining player. Without that latch or another way to transfer the holding responsibility, the second participant could become stranded. Compare both advancing from the switch with one holding and the other advancing. Distinguish the action selected from the action's actual effect. The five-turn deadline allows recovery from some coordination mistakes; mastery makes the minimum sequence matter.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

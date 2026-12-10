@@ -97,6 +97,10 @@ Try overlapping Rush and Heavy, then compare separating them with rest. A rest r
 
 **Design analysis:** The pressure values are authored abstractions, not measured difficulty. Role coverage prevents solving the exercise exclusively with low-pressure threats; the empty-beat requirement distinguishes actual recovery from merely stopping spawns. Removing either requirement changes the decision problem. In production, validate pressure assumptions with observed player behavior, positioning and available responses.
 
+### Change the design rules
+
+The default scenario is the authored challenge. Adjust the pressure limit, Heavy pressure or required empty beats to start a fresh experimental run. Mastery remains one pressure unit below the selected limit. Set the limit to two with Heavy pressure three: the mandatory Heavy role makes the objective impossible, regardless of sequencing. Lower Heavy pressure or relax the limit and compare solution counts. Changing a parameter restarts the run; Reset restores the original challenge. Counts describe action sequences, not difficulty or distinct encounter experiences.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
