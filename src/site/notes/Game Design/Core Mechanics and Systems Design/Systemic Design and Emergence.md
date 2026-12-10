@@ -120,6 +120,16 @@ Specify the behavior when shared rules interact, not merely the behavior of each
 
 Don't rely on incidental callback order to resolve an important gameplay consequence. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic validation]].
 
+## Playable exercise: Circuit Works
+
+Charge a device three times within six turns. Each action changes one switch or waits, then the circuit evaluates. Feed supplies power, Pump consumes it, and Cooling prevents overload. A powered pump without cooling trips the feed off without producing charge. With all three switches on, one charge is stored per turn. Mastery requires finishing within five turns without any trips.
+
+```play-lab
+circuit-works
+```
+
+Try enabling the pump and feed before cooling, then compare the result with cooling first. A switch can be individually valid but create an invalid combination. The finite model has 34 winning action sequences and 4 mastery sequences. It abstracts electrical behavior into authored gameplay rules; it is not an electrical simulation.
+
 ## Further reading
 
 - Jesper Juul, [*The Open and the Closed: Games of Emergence and Games of Progression*](https://jesperjuul.net/text/openandtheclosed.html) (2002), Computer Games and Digital Cultures conference proceedings.

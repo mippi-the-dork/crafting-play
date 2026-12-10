@@ -97,6 +97,16 @@ cooperative-coordination
 
 Try both crossing, both holding and then complementary actions. Only the last combination moves a player. The fixture does not model a complete crossing puzzle or a second switch. It isolates the dependency between roles. In production, test how players communicate readiness, switch responsibilities and recover when a partner chooses an unexpected action.
 
+## Playable exercise: Signal Bridge
+
+Both participants begin at Start. Advance moves from Start to Switch. To cross from Switch to Far side, the other player must already be at Switch and choose Hold, or already be on the Far side, where a permanent latch opens the gate. Wait and Hold do not move a player. Choose both actions before resolving; both moves use the positions before the turn. Reach the far side with both players within five turns. Mastery requires three turns or fewer.
+
+```play-lab
+signal-bridge
+```
+
+Try advancing both together from Switch. Neither crosses. Coordinate a holder and a crossing player, then use the latch to bring the remaining player across. This deterministic model has 3006 winning action sequences and 6 mastery sequences, counting distinct paired choices even when outcomes coincide. In production, communicate readiness and gate state before players commit. This fixture does not model networking or communication latency.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

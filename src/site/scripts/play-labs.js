@@ -503,7 +503,37 @@
       el("p",out,history.join(" → ")||"No actions yet.","cp-lab-legend");analysis.textContent=show?"Hide solution analysis":"Show solution analysis";if(show){const r=analyze(s);el("p",out,r.wins+" winning continuations, "+r.mastery+" mastery continuations.","cp-lab-legend");}
     }draw();
   }
-  const renderers={"cargo-junction":cargoJunction,"watchtower":playableChallenge,"salvage-station":playableChallenge,"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs,"quest-dependencies":newLabs,"resource-capacity":newLabs,"effect-stacking":newLabs,"transition-priority":newLabs,"traversal-exposure":newLabs,"branch-convergence":newLabs,"sensor-frequency":newLabs,"damage-breakpoints":newLabs,"cohort-mix":newLabs,"authoring-validation":newLabs,"encounter-responses":newLabs,"progression-route":newLabs,"onboarding-transfer":newLabs,"constraint-builder":newLabs,"cooperative-coordination":newLabs,"playtest-interpretation":newLabs,"clue-knowledge":newLabs,"action-economy":newLabs,"awareness-trace":newLabs,"expedition-return":newLabs,"corrective-economy":newLabs,"seasonal-allowance":newLabs,"director-cycle":newLabs,"transaction-debugger":newLabs,"eligible-weights":newLabs};
+  function systemChallenge(root,id){
+    const circuit=id==="circuit-works",body=header(root,id),out=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions"),footer=el("div",body,undefined,"cp-lab-footer");
+    out.setAttribute("role","status");const start=circuit?M.circuitStart:M.bridgeStart;let s=start(),selected=[null,null],show=false,history=[];
+    const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});button(footer,"Reset",()=>{s=start();selected=[null,null];show=false;history=[];draw();});
+    function act(a){const n=circuit?M.circuitStep(s,a):M.bridgeStep(s,...selected);if(n!==s){history.push(circuit?a:selected.join(" / "));s=n;selected=[null,null];draw();}}
+    const names=circuit?["Toggle feed","Toggle cooling","Toggle pump","Wait"]:["Advance","Hold","Wait"];
+    let resolve;
+    if(!circuit)resolve=button(actions,"Resolve turn",()=>act());
+    function draw(){out.replaceChildren();const legal=circuit?M.circuitActions(s):M.bridgeActions(s),done=!legal.length,win=circuit?M.circuitGoal(s):M.bridgeGoal(s),master=circuit?M.circuitMastery(s):M.bridgeMastery(s);
+      el("p",out,circuit?"Charge 3 units in 6 turns. Mastery: finish within 5 without tripping.":"Move both players to the far side in 5 turns. Mastery: finish in 3.","cp-lab-legend");
+      bar(out,"Turns used",s.turn+" / "+(circuit?6:5),s.turn/(circuit?6:5));
+      if(circuit){
+        const grid=el("div",out,undefined,"cp-circuit-board");
+        for(const [label,on,action,detail] of [["Feed",s.feed,"Toggle feed","Supplies power"],["Cooling",s.cool,"Toggle cooling","Prevents overload"],["Pump",s.pump,"Toggle pump","Charges when powered"]]){
+          const b=button(grid,label,()=>act(action));b.className="cp-system-tile";b.dataset.active=String(on);b.disabled=done;b.setAttribute("aria-label",action);el("strong",b,on?"ON":"OFF");el("small",b,detail);
+        }
+        el("p",out,s.feed&&s.cool&&s.pump?"Circuit charging":s.feed?"Power available":"Power disconnected","cp-lab-legend");bar(out,"Stored charge",s.charge+" / 3",s.charge/3);el("p",out,"Overload trips: "+s.trips,"cp-lab-legend");
+        const wait=button(out,"Wait",()=>act("Wait"));wait.disabled=done;
+      }else{
+        const map=el("div",out,undefined,"cp-bridge-map");
+        for(const [i,label] of ["Start","Switch","Far side"].entries()){
+          const tile=el("div",map,undefined,"cp-bridge-zone");el("strong",tile,label);const tokens=el("div",tile,undefined,"cp-bridge-tokens");for(const [p,pos] of [["A",s.a],["B",s.b]])if(pos===i)el("span",tokens,p,"cp-bridge-token");el("small",tile,i===1?"Hold to help partner":i===2?"Permanent latch":"Approach");
+        }
+        for(let i=0;i<2;i++){const row=el("div",out,undefined,"cp-lab-actions cp-bridge-choice");el("span",row,"Player "+(i?"B":"A"));for(const a of names){const b=button(row,a,()=>{selected[i]=a;draw();});b.disabled=done;b.setAttribute("aria-label","Player "+(i?"B":"A")+": "+a);b.setAttribute("aria-pressed",String(selected[i]===a));}}
+        resolve.disabled=done||selected.includes(null);
+      }
+      result(out,done?master?"Mastery achieved.":win?"Objective completed.":"Objective failed.":circuit?"Switches change first; then powered pump charges or trips.":"Choose both actions, then resolve together.");
+      el("p",out,history.join(" → ")||"No actions yet.","cp-lab-legend");analysis.textContent=show?"Hide solution analysis":"Show solution analysis";if(show){const r=circuit?M.circuitAnalysis(s):M.bridgeAnalysis(s);el("p",out,r.wins+" winning continuations, "+r.mastery+" mastery continuations.","cp-lab-legend");}
+    }draw();
+  }
+  const renderers={"circuit-works":systemChallenge,"signal-bridge":systemChallenge,"cargo-junction":cargoJunction,"watchtower":playableChallenge,"salvage-station":playableChallenge,"signal-crossing":route,"relay-restoration":relay,"attack-timing":attack,"weighted-rewards":weighted,"economy-balance":economy,"diminishing-returns":growth,"stopping-distance":stopping,"directional-test":direction,"interpolation":interpolation,"vector-projection":newLabs,"damage-falloff":newLabs,"half-life":newLabs,"movement-approach":newLabs,"clue-sufficiency":newLabs,"tooling-investment":newLabs,"reward-thresholds":newLabs,"reinforcing-feedback":newLabs,"signal-bench":newLabs,"missing-outcomes":newLabs,"switchyard-nine":newLabs,"relay-annex":newLabs,"wave-trigger":newLabs,"upgrade-payback":newLabs,"cue-budget":newLabs,"quest-dependencies":newLabs,"resource-capacity":newLabs,"effect-stacking":newLabs,"transition-priority":newLabs,"traversal-exposure":newLabs,"branch-convergence":newLabs,"sensor-frequency":newLabs,"damage-breakpoints":newLabs,"cohort-mix":newLabs,"authoring-validation":newLabs,"encounter-responses":newLabs,"progression-route":newLabs,"onboarding-transfer":newLabs,"constraint-builder":newLabs,"cooperative-coordination":newLabs,"playtest-interpretation":newLabs,"clue-knowledge":newLabs,"action-economy":newLabs,"awareness-trace":newLabs,"expedition-return":newLabs,"corrective-economy":newLabs,"seasonal-allowance":newLabs,"director-cycle":newLabs,"transaction-debugger":newLabs,"eligible-weights":newLabs};
   for(const root of document.querySelectorAll("section[data-play-lab]")) {
     const id=root.dataset.playLab;
     if(!Object.prototype.hasOwnProperty.call(renderers,id))continue;

@@ -115,3 +115,7 @@ Prior pass CI 48522830095 passed. Cargo Junction now requires explicit token ass
 ## Playable controls spacing correction
 
 User screenshots showed adjacent analysis and Reset controls touching. Group Cargo Junction, Watchtower and Salvage Station secondary controls in a wrapping footer with an explicit half-rem gap. Apply spacing to legacy adjacent direct-child buttons and add a rendered browser spacing assertion for the three playable footers. Gameplay unchanged. Current CI and visual confirmation pending.
+
+## Playable pass 12
+
+Add Circuit Works (34 winning, 4 mastery sequences) and Signal Bridge (3006 winning, 6 mastery sequences). Both use bounded exhaustive enumeration, native controls, spaced secondary footers, article instructions, directory links and browser mastery scenarios. Registered tools: 54. No existing maturity promotions. Current CI and visual verification pending.

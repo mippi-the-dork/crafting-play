@@ -57,7 +57,9 @@
     "eligible-weights": "Eligible generation weights",
     "cargo-junction": "Cargo Junction",
     "watchtower": "Watchtower",
-    "salvage-station": "Salvage Station"
+    "salvage-station": "Salvage Station",
+    "circuit-works": "Circuit Works",
+    "signal-bridge": "Signal Bridge"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
   const names = Object.freeze({ C:"Camp", F:"Fork", W:"Workshop", R:"Relay", E:"Exit" });
@@ -275,5 +277,21 @@
   function salvageGoal(s){return s.round===5&&s.shipped>=1&&s.cash>=3;}
   function salvageMastery(s){return salvageGoal(s)&&s.cash>=7;}
   function salvageAnalysis(s){const actions=salvageActions(s);if(!actions.length)return {wins:Number(salvageGoal(s)),mastery:Number(salvageMastery(s))};return actions.reduce((r,a)=>{const n=salvageAnalysis(salvageStep(s,a));return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
-  return Object.freeze({ cargoCapacity,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+  // Circuit: each action consumes one turn, then the powered load is evaluated.
+  function circuitStart(){return {turn:0,feed:false,cool:false,pump:false,charge:0,trips:0};}
+  function circuitActions(s){return s.turn>=6||s.charge>=3?[]:["Toggle feed","Toggle cooling","Toggle pump","Wait"];}
+  function circuitStep(s,a){if(!circuitActions(s).includes(a))return s;let feed=s.feed,cool=s.cool,pump=s.pump,charge=s.charge,trips=s.trips;if(a==="Toggle feed")feed=!feed;if(a==="Toggle cooling")cool=!cool;if(a==="Toggle pump")pump=!pump;if(feed&&pump){if(cool)charge++;else{feed=false;trips++;}}return {turn:s.turn+1,feed,cool,pump,charge,trips};}
+  function circuitGoal(s){return s.charge>=3;}
+  function circuitMastery(s){return circuitGoal(s)&&s.trips===0&&s.turn<=5;}
+  // Both agents choose one action, resolved from the old positions simultaneously.
+  function bridgeStart(){return {turn:0,a:0,b:0};}
+  function bridgeActions(s){return s.turn>=5||(s.a===2&&s.b===2)?[]:["Advance","Hold","Wait"];}
+  function bridgeStep(s,a,b){if(!bridgeActions(s).includes(a)||!bridgeActions(s).includes(b))return s;const move=(p,act,q,other)=>act!=="Advance"||p===2?p:p===0?1:q===1&&other==="Hold"||q===2?2:p;return {turn:s.turn+1,a:move(s.a,a,s.b,b),b:move(s.b,b,s.a,a)};}
+  function bridgeGoal(s){return s.a===2&&s.b===2;}
+  function bridgeMastery(s){return bridgeGoal(s)&&s.turn<=3;}
+  function challengeCount(s,actions,step,goal,mastery){const legal=actions(s);if(!legal.length)return {wins:Number(goal(s)),mastery:Number(mastery(s))};return legal.reduce((r,a)=>{const n=challengeCount(step(s,a),actions,step,goal,mastery);return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
+  function circuitAnalysis(s){return challengeCount(s,circuitActions,circuitStep,circuitGoal,circuitMastery);}
+  function bridgePairs(s){return bridgeActions(s).flatMap(a=>bridgeActions(s).map(b=>[a,b]));}
+  function bridgeAnalysis(s){return challengeCount(s,bridgePairs,(s,p)=>bridgeStep(s,...p),bridgeGoal,bridgeMastery);}
+  return Object.freeze({ circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStep,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

@@ -408,3 +408,14 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-lab-body > button {margin-block:.25rem;}
  .cp-lab-actions {row-gap:.5rem;column-gap:.5rem;}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-circuit-board,.cp-bridge-map {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem;margin:.65rem 0;}
+ .cp-system-tile,.cp-bridge-zone {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;min-height:100px;height:auto;padding:.5rem .2rem;text-align:center;border:1px solid var(--background-modifier-border);border-radius:5px;background:var(--background-secondary);overflow-wrap:anywhere;}
+ .cp-system-tile[data-active="true"] {border:2px solid var(--text-accent);}
+ .cp-system-tile small,.cp-bridge-zone small {font-size:.75em;color:var(--text-muted);}
+ .cp-bridge-tokens {display:flex;gap:.3rem;min-height:30px;}
+ .cp-bridge-token {display:grid;place-items:center;width:28px;height:28px;border:2px solid var(--text-accent);border-radius:50%;}
+ .cp-bridge-choice {align-items:center;}
+ .cp-bridge-choice span {min-width:65px;}
+}

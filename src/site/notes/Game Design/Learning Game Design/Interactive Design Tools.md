@@ -10,6 +10,10 @@ Start with a question, predict the result, change one condition and compare what
 
 ## Playable challenges
 
+[[Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence#Playable exercise: Circuit Works\|Circuit Works]]: coordinate switches and prevent cascading overload.
+
+[[Game Design/Multiplayer Design/Cooperative Game Mechanics#Playable exercise: Signal Bridge\|Signal Bridge]]: coordinate simultaneous actions across multiple turns.
+
 [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search#Playable exercise: Watchtower\|Watchtower]]: plan movement around patrol timing and optional intel.
 
 [[Game Design/Advanced Systems and Economy Design/Upgrade Systems#Playable exercise: Salvage Station\|Salvage Station]]: balance investment timing, shipments and remaining cash.
