@@ -93,6 +93,14 @@ Keep the character's knowledge distinct from what the engine can inspect. If the
 
 Use [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning\|combat AI]] for choosing movement goals. The designer can specify what the behavior accomplishes without prescribing the internal decision architecture.
 
+## Exercise: preserve a role when a preferred destination is blocked
+
+A ranged enemy is intended to force the player out of exposed lanes. Its preferred firing position becomes unreachable after a door closes. Remaining idle indefinitely removes the pressure; switching immediately to melee changes the role.
+
+Author a fallback that preserves the purpose where possible: search for another reachable firing lane, then reposition or suspend the attack with readable feedback. If no lane exists, the enemy may legitimately cease applying that pressure.
+
+Test the same enemy in an open room, a room with one blocked lane and a room with no legal firing position. Judge whether its decisions still support the encounter rather than demanding identical animation or movement in every case.
+
 ## Further reading
 
 - Travis McIntosh, *The Last of Us: Human Enemy AI*, GDC (2014).

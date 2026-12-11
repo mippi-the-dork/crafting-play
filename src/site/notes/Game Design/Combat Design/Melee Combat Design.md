@@ -73,6 +73,19 @@ A basic three-action string can be a good starting point. Try a shorter follow-u
 
 Don't ask animation to author dozens of variations before you know why a player would choose them. Start with temporary poses and contact landmarks. Use [[Game Design/Combat Design/Attack Timing and Commitment\|timing]], [[Game Design/Camera Movement and Traversal Design/Character Design for Play\|character capabilities]] and [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|third-person camera design]] to test tracking, movement assistance and the information that remains visible during the sequence.
 
+## Exercise: compare recovery against the remaining opening
+
+An enemy leaves a 600 ms opening. A short attack contacts at 180 ms and permits defense again at 400 ms. A heavy attack contacts at 450 ms and permits defense at 800 ms. Both can land during the opening, but only the short attack returns control before the next threat begins.
+
+| Attack | Contact margin | Defense margin |
+|---|---:|---:|
+| Short | 420 ms | 200 ms |
+| Heavy | 150 ms | -200 ms |
+
+Assume the next threat starts at the opening boundary and requires immediate defense. If its actual contact occurs later, the heavy attack may still be safe. Do not confuse the beginning of an enemy action with the deadline for the player's response.
+
+Test the two attacks against the same enemy sequence, including a late start. The choice depends on commitment and the available opening, not just damage per second.
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

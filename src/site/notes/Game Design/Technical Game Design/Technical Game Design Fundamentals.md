@@ -69,3 +69,11 @@ This defines a 0.20-second protection interval. It does not decide whether the e
 The gameplay designer owns the intended risk and feel; technical design can establish the fixture, expose the relevant parameters and test the implementation. Engineering owns architectural decisions that affect shared runtime guarantees. Animation and audio help communicate the timing. Actual ownership varies by team, so agree on it explicitly.
 
 If an animator changes the clip length, decide whether the gameplay interval stays fixed or scales with playback. Neither should happen accidentally. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing boundaries]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].
+
+## Exercise: distinguish an invariant from a tuning value
+
+A stamina-consuming action currently costs ten points. The cost may change during balancing, but a rejected action should never remove stamina, and a committed action should not spend the same cost twice.
+
+Document the adjustable cost separately from the invariant. Build cases with exactly enough stamina, insufficient stamina and a duplicate completion request. The fixture should remain useful after the designer changes ten to twelve.
+
+Avoid encoding current tuning values throughout the acceptance criteria when the test is intended to protect a stable behavior. The designer owns the intended rule; technical design and engineering agree on how to expose and verify it.

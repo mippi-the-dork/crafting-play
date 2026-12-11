@@ -68,3 +68,11 @@ The route from the grip directly to the roof is not currently legal, even though
 Test the route as location plus charge, not location alone. If a failed dash consumes its charge, include a recovery route or explicitly accept the risk of failure. Test the reset event on moving platforms, temporary surfaces and interrupted landings. [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|Graphs Paths and Reachability]] describes why state matters when evaluating reachability.
 
 A useful traversal spec identifies the legal route and the combinations that create new ones. A geometry-only test cannot establish whether the intended resource restriction survived.
+
+## Exercise: distinguish replenishment from repeated contact
+
+A dash charge returns when a character establishes a stable landing. A bouncing contact with a moving platform produces several collision notifications before the character actually settles.
+
+If every contact restores a charge, the player may obtain extra dashes without satisfying the intended landing rule. Define the eligible transition and whether repeated notifications within the same landing can restore resources again.
+
+Test a normal landing, a brief wall touch, an interrupted landing and a platform moving away during contact. Record actual charge changes alongside the visible character state. The number of collision callbacks is not the gameplay definition of a landing.

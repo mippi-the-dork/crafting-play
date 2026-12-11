@@ -87,3 +87,11 @@ Suppose activation costs one battery and restores 20 health up to a maximum of 1
 The graph may share its validation logic, but the query is not a reservation or a promise that execution will succeed. Define whether full-health players are eligible before implementing that condition.
 
 Test repeated prompt refreshes, successful activation and a resource change between query and execution. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
+
+## Exercise: separate an initialization path from a repeated activation
+
+A checkpoint graph binds a listener when activated. The player activates it twice and the next event grants two rewards. The graph's nodes may each be working as authored, but their lifetime is wrong.
+
+Define whether activation should replace an existing subscription, do nothing if already active, or create another independent listener. In this fixture only one listener is intended. Deactivation must remove it and a later activation may create it again.
+
+Test activate, activate, event, deactivate, event, activate, event. Expected cumulative reward counts after the three events are one, one and two. Use a trace of subscription ownership rather than adding a cooldown to hide the duplicate response.

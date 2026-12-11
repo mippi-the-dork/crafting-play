@@ -69,6 +69,21 @@ Give each module connection metadata for direction, capability, clearance and re
 
 Try the timed route in [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] as an example of why fixed connectivity isn't enough once access changes over time. See [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]].
 
+## Exercise: validate a route after choosing its pieces
+
+A generator places three traversable rooms along a mandatory route. Their individual connection tests pass, but the middle room contains a one-way drop. A required objective sends the player back to the first room afterward.
+
+```mermaid
+flowchart TD
+    A["Entry"] <--> B["Upper room"]
+    B --> C["Lower room: objective"]
+    C -.->|"Required return unavailable"| A
+```
+
+Test the outward and return goals against directed connections after placement. If a return ability is unlocked in the lower room, include that state in the return search. Otherwise reject the layout or provide an intended alternative.
+
+Do not repair a failed route by adding an arbitrary connection if that connection bypasses another required challenge. Validate the repaired result against the same progression contract.
+
 ## Further reading
 
 - David Pittman, *Level Design in a Day: Procedural Level Design in Eldritch*, GDC (2015).

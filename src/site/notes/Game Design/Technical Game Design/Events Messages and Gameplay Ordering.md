@@ -85,3 +85,11 @@ Specify the origin and classification of secondary effects so listeners can make
 Test both characters reflecting, only the recipient reflecting and neither reflecting. Also test a reflected hit that defeats its recipient. Death notifications still need to follow the committed health result.
 
 See [[Game Design/Combat Design/Damage Health and Survivability|damage resolution]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|result contracts]].
+
+## Exercise: distinguish event history from the current state
+
+A door opens and then closes before a delayed listener processes its opening notification. The notification is true as a historical fact, but the door is no longer open.
+
+A sound intended to mark the original transition may use the event's recorded details. A navigation decision about current access must query the current state or a suitable versioned snapshot.
+
+Specify which consumers need the original payload, which need present eligibility and which should ignore obsolete work. Test two transitions in rapid succession and delivery in the opposite order. Do not assume that receiving an event proves its associated state is still active.

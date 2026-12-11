@@ -215,3 +215,7 @@ CI 659 failed: retrieved browser report and presentation artifact. Thirty page-t
 ## Repository breadth pass 36
 
 CI 660 succeeded, including screenshot processing; presentation artifact 16544770759 (~58 MB) available. Return to twelve previously unexpanded short chapters across economy, world, AI, UX, production, technical and multiplayer design. Add practical edge-case exercises, one vertical Mermaid flow, and clarify contracts for swaps, reservations, late reports, return journeys, obscured information, frame deadlines, delayed requests and recurring phases. New qualified link checked against tree. No maturity promotions, spreadsheet edits or runtime changes. Detailed screenshot inspection and three spreadsheet engine checks remain outstanding. Current CI pending.
+
+## Repository breadth pass 37
+
+Expand twelve technical design, procedural design, combat and camera/traversal chapters with focused edge-case exercises and one vertical Mermaid diagram. Topics: protected regeneration contracts, per-instance state, commitment margins, directed return paths, invariants versus tuning, listener lifecycle, fallback pressure, historical messages, reveal conditions, clamped camera warning distance, landing replenishment and presentation sampling. Reviewed existing headings and closing sections before insertion; exercises before Further reading where present. No new external links, maturity promotions, spreadsheet edits or runtime changes. CI 661 running at initial check; detailed presentation and three spreadsheet checks still pending.

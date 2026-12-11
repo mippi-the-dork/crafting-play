@@ -79,3 +79,11 @@ These are successive positions, not independent samples. The camera remembers it
 For a shared-screen camera, consider the horizontal distance between two players as well as the rendered size of each player. If the camera must show both with 2 m of margin on each side, a 12 m separation requires a visible width of at least 16 m. Once the maximum permitted width is reached, decide whether to restrict separation, split the view or change the activity's rules. Don't quietly let one player disappear.
 
 Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|composition]] for the information requirement and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control|camera assistance]] for transition rules.
+
+## Exercise: calculate the visible warning distance after a camera clamp
+
+A side-scrolling view covers 20 m horizontally. A character appears 35% of the way across it while moving right, leaving 13 m visible ahead. A world boundary prevents further camera movement and the character advances another 5 m. Only 8 m remains visible ahead.
+
+At a constant 4 m/s, those distances represent 3.25 and 2 seconds of travel respectively. Neither includes the player's recognition time, controller response or braking distance.
+
+Test the same hazard when the camera follows normally and when it is clamped. An otherwise consistent level metric may no longer provide the same advance warning near the edge of the camera's travel range.

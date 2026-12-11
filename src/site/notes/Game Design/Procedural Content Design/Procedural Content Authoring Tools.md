@@ -69,6 +69,14 @@ A pin is not a promise that a valid candidate always exists. If every compatible
 
 The 2010 Tanagra paper by Gillian Smith, Jim Whitehead and Michael Mateas describes an example of mixed-initiative level authoring. Use it as inspiration for a collaborative tool, not as a requirement to replicate its underlying algorithm. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]].
 
+## Exercise: identify what a lock actually preserves
+
+A designer locks a room containing a reward and regenerates the neighboring rooms. The reward still exists, but its entrance is now inaccessible. The generator preserved the room's identity without preserving its gameplay purpose.
+
+Specify whether a lock protects the room's contents, transform, connections, or access requirements. These are distinct promises. Show a conflict when an edited connection cannot coexist with a protected requirement rather than silently unlocking the room.
+
+Test a successful regeneration, an impossible request and canceling a preview. The committed layout and its protected data must remain unchanged after a rejected or canceled request.
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

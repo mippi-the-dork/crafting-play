@@ -71,3 +71,11 @@ Inspect the scene from each supported arrival direction after generating the sur
 ## Keep authored meaning when prior events vary
 
 An authored line saying the workshop was saved should depend on whether it was actually saved. If a procedural approach can make the pump unavailable, the subsequent scene must support that state or the generator must prevent it when the pump is required. Keep the story's fixed milestone separate from the facts that can vary. The [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay scene contract]] offers a compact way to document those responsibilities.
+
+## Exercise: preserve the conditions of a reveal
+
+A generated approach leads to a fixed overlook where the player should first see a landmark. One generated route already exposes the landmark from a preceding room. The overlook still exists, but its intended reveal no longer works.
+
+Define the necessary visibility conditions before and at the overlook. Test alternative arrival paths, camera heights and optional routes. If early visibility is acceptable, change the moment's purpose from first reveal to orientation or confirmation.
+
+A protected authored location is only part of the contract. The generator also needs to preserve the relevant preceding experience or explicitly support its variation.

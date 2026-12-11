@@ -130,3 +130,11 @@ For a fixed-time variant, let cancellation win if it arrives at the same time as
 The boundary priority is an example policy, not a requirement for every action. A late animation event from a canceled shove must not apply contact to a subsequent shove. Validate the active action identity and its eligibility, not merely the name of the animation event.
 
 Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|interaction modes]] to specify what happens to movement and camera control when a shove is interrupted.
+
+## Exercise: retain gameplay ownership when a presentation event is missed
+
+An attack normally plays a contact sound and commits damage at its designated landmark. A distant character uses a reduced animation update rate and the visible pose skips over that landmark.
+
+If the feature promises that the attack resolves regardless of presentation sampling, its gameplay result cannot depend on observing that exact rendered pose. Conversely, if the attack requires actual spatial contact, a timing landmark alone is insufficient.
+
+Agree on the authoritative contact condition, the permitted presentation approximation and what happens when synchronization fails. Test the same action under normal and reduced animation updates, interruption and a duplicated notification. Engineering and animation can choose the implementation appropriate to the runtime; design defines the intended outcome.

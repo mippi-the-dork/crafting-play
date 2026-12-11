@@ -81,3 +81,11 @@ Avoid exposing a setting for every possible implementation detail. A designer ne
 Build a small representative authoring scene with two supported objects and one deliberately invalid configuration. Verify that tuning the first object does not alter the second, and that an invalid prerequisite is detected before play where possible. The scene becomes a reference for new users of the component.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|authoring validation]] and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|feature hardening]] before distributing the component across content.
+
+## Exercise: test two instances against shared configuration
+
+Place two healing stations using the same definition. Each starts with three charges. Use station A once. Station A should have two charges and B should still have three if charges belong to individual stations.
+
+Now change the shared definition to four starting charges. Specify separately what happens to newly created stations, existing stations and stations restored from a save. Updating a default is not necessarily a refill operation.
+
+The fixture distinguishes reusable configuration from mutable instance state. Record which values are authored once, which are initialized per instance and which must persist. Engineering can choose the storage mechanism without changing the intended ownership.
