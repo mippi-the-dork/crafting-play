@@ -98,7 +98,7 @@ A fictional ability definition contains a minimum, maximum, default value and re
 authoring-validation
 ```
 
-Try minimum 3, maximum 12 and default 8. Then move the default to 12, remove the required reference, and invert the range. Notice how the diagnostics identify the actual problem rather than merely reporting invalid content. An inverted range makes the default comparison meaningless, so this model avoids reporting a second derived range error. The policy is intentionally small; production validation also needs stable references, context, units and meaningful authoring guidance.
+An inverted range makes the default comparison meaningless, so this model avoids reporting a second derived range error. Independent missing-reference errors are still reported. The policy is intentionally small; production validation also needs stable references, context, units and meaningful authoring guidance.
 
 ## Show the supported range before the author publishes
 

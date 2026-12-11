@@ -107,7 +107,7 @@ Keep variant D, including its 3-tick buffer and 2-tick confirmation delay. Now a
 
 The second case matters because cancellation and eligibility occur on the same tick. If you reverse their ordering, that case changes. The third case prevents an after-the-fact cancellation from reporting a failed activation when the gameplay has already committed.
 
-This is an extension to the paper rules, not part of the spreadsheet below. Don't assume the sheet simulates an event it has no input for.
+This extension is for the paper rules and a separate prototype. Neither the interactive fixture below nor the described spreadsheet inputs model cancellation.
 
 
 ## Variant: change the legal window without changing the buffer
@@ -153,7 +153,7 @@ This is a deterministic rule model, not a measurement of actual device or displa
 
 ## Compare response confirmation with input acceptance
 
-In the Signal Bench, select press tick 2, buffer lifetime 3 and opening tick 5. The request is accepted on tick 5. With confirmation delay 2, feedback arrives on tick 7, or 100 ms after the press. With zero confirmation delay, feedback arrives on tick 5, or 60 ms after the press.
+In the interactive Signal Bench below the window-variant discussion, select press tick 2, buffer lifetime 3 and opening tick 5 (the interactive default opening differs from the original paper exercise). The request is accepted on tick 5. With confirmation delay 2, feedback arrives on tick 7, or 100 ms after the press. With zero confirmation delay, feedback arrives on tick 5, or 60 ms after the press.
 
 | Confirmation delay | Accepted tick | Confirmed tick | Total press-to-confirmation |
 |---:|---:|---:|---:|

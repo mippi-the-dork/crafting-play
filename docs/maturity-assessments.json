@@ -1,13 +1,31 @@
 {
   "Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise.md": {
-    "sha256": "d964e414f8b4538f621b9ce804135b9b4683335d4dfc8bd800a428e5122e3437",
+    "sha256": "62696632e2da58c48c39b011ba8f47fc290e6357ad736fa6e5580a1a4de87acd",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Added explicit press/accept/confirm comparison and expiry case; inspected Signal Bench control ranges and output fields."
+      "accuracy": "Read timing contract, inclusive expiry, two window widths and cancellation extension; checked model source.",
+      "depth": "Separates input eligibility, state change, confirmation and device latency; includes cancellation ordering.",
+      "application": "Paper enumeration, prototype instructions, controlled comparison and boundary cases.",
+      "examples": "Independently enumerated 216 supported timing combinations against the inspected formula; cancellation examples checked by event order.",
+      "verification": "Paper and JS model verified across supported inputs; linked Google spreadsheet formulas and playable prototype not executed.",
+      "readability": "Clarified original vs interactive variant and cancellation extension; consolidated repeated timing explanations.",
+      "integration": "All qualified page paths verified in source tree; spreadsheet access still pending.",
+      "references": "Original hypothetical exercise; Google spreadsheet resource access and content not verified.",
+      "presentation": "Pending rendered Mermaid diagrams, interactive tool, tables and spreadsheet inspection.",
+      "completeness": "Base exercise and extensions fully specified for paper/prototype use; spreadsheet consistency unverified."
     }
   },
   "Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation.md": {
@@ -55,14 +73,32 @@
     }
   },
   "Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules.md": {
-    "sha256": "2f9b82c572d029929e90db72548a4a819e8f3a990a6d5d4e6e96711daa4396ec",
+    "sha256": "7450eb2fe005c4bd25e2a1e0772b751647baa05c4d4a990942ff7291ed4aa770",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Source includes actionable validation fixture with numeric range and missing-reference cases; inspected renderer."
+      "accuracy": "Checked six validation scopes, severity policy and model error/warning conditions; examples distinguish suspicious from invalid.",
+      "depth": "Covers lifecycle stages, dependent graph, warning acknowledgment and limits of static checks.",
+      "application": "Actionable min/max/default/reference exercise and dependent-content negative cases.",
+      "examples": "Checked boundary, missing-reference and inverted-range cases against model source.",
+      "verification": "Checked 18,522 cases against a direct transcription of the inspected pure function and independent eligibility predicate; not browser execution.",
+      "readability": "Consolidated duplicated exercise instructions and retained explicit default/reference cases.",
+      "integration": "All qualified page paths verified in source tree.",
+      "references": "Original hypothetical definitions and design recommendations; no external empirical claims requiring citation.",
+      "presentation": "Pending actual rendered number-line, controls and diagnostic inspection.",
+      "completeness": "Scope covers authoring defaults and validation rules with linked identity, fixtures and UX; implementation-specific validation outside scope."
     }
   },
   "Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals.md": {
@@ -77,14 +113,32 @@
     }
   },
   "Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA.md": {
-    "sha256": "8f770fbd0e1058f3f0b5d9546a45c06b750e182feed1f723c78c521d8e5af27f",
+    "sha256": "83350ffb8dff8340f22e5c6b6cff6c816e8703b187ab094406df23653e95fb38",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Source includes copy-ready acceptance case and distinct cost, access and presentation assertions."
+      "accuracy": "Distinguishes acceptance criteria, verification, validation, severity and priority; examples explicitly scoped to fictional contracts.",
+      "depth": "Covers interruption, duplicate operations, saved state, coverage combinations and disciplinary responsibilities.",
+      "application": "Copy-ready acceptance case and relay acceptance matrix.",
+      "examples": "Checked door, repair, charge and relay examples; clarified initial key policy to avoid contradiction with retained-key Workshop Access.",
+      "verification": "Independently checked repair ledger (2 rejected; 3->0; 5->2), 3×2×2=12 and 3×3=9 legal combinations; relay example checked against stated rules, not a playable build.",
+      "readability": "Read complete source; clarified key rule and removed redundant failure-report paragraph.",
+      "integration": "All qualified page paths and three section headings verified in source tree.",
+      "references": "Original fictional fixtures and ordinary production guidance; no external empirical claims requiring citation.",
+      "presentation": "Pending direct rendered inspection of tables, code template and links.",
+      "completeness": "Covers intended introductory acceptance-contract workflow, including functional versus experience validation; not a comprehensive QA manual."
     }
   },
   "Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes.md": {
@@ -99,14 +153,32 @@
     }
   },
   "Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits.md": {
-    "sha256": "ae20f2c7e508bb9549a75dacdbce060b6e415390a0ece38577b08336ee566a16",
+    "sha256": "2fd46cdace7ee00974293eb4dbb594718e6a92aad4c18689d00c44e72be67289",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Source includes missing outcome exercise and worksheet; checked 12/17, 12/20 and 15/20 example arithmetic."
+      "accuracy": "Checked counts, denominator distinctions, observed fractions, missing-outcome bounds and Wilson interval (43.65–96.99%).",
+      "depth": "Covers distributions, small samples, missingness, reporting and metric/experience distinction.",
+      "application": "Comparison exercise, interactive missing-outcomes fixture and CSV worksheet.",
+      "examples": "Recalculated mean 40, median 24, 12/17, 12/20, 15/20 and report rate changes; examples marked invented.",
+      "verification": "Numeric examples independently checked; CSV formula source inspected, spreadsheet engine execution and interactive rendered behavior pending.",
+      "readability": "Clarified observed completion by cutoff versus eventual completion; distinguished recording failure from ongoing attempts.",
+      "integration": "All qualified page paths, one section target and CSV path verified in source tree.",
+      "references": "NIST and Games User Research citations present; external access and exact source content not reverified.",
+      "presentation": "Pending rendered chart, table, interactive control and worksheet inspection.",
+      "completeness": "Introductory measurement scope appropriately bounded; directs advanced inference to qualified research."
     }
   }
 }

@@ -70,7 +70,7 @@ Take the invented data in [[Game Design/Playtesting Iteration and Evidence/Playt
 
 ## Example: separate failure from abandonment
 
-Suppose 20 players enter a tutorial room. Twelve complete it, five leave the room without completion and three are still attempting when observation ends. Counting the three as failures would pretend their outcomes were observed.
+Suppose 20 players enter a tutorial room. Twelve complete it, five leave the room without completion and three are still attempting when observation ends. They are known not to have completed by the cutoff, but their eventual outcomes remain unresolved. Counting them as eventual failures would pretend those outcomes were observed.
 
 | Observed status | Count |
 |---|---:|
@@ -78,7 +78,7 @@ Suppose 20 players enter a tutorial room. Twelve complete it, five leave the roo
 | Left without completion | 5 |
 | Still attempting | 3 |
 
-The observed completion fraction by the cutoff is 12 of 20, or 60%. Among the 17 resolved observations, 12 completed, about 70.6%. Neither number alone gives the eventual completion rate for all 20. Keep the observation window and unresolved cases visible. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] to understand why people stopped.
+The observed completion fraction by the cutoff is 12 of 20, or 60%. Among the 17 resolved observations, 12 completed, about 70.6%. Neither number alone gives the eventual completion rate for all 20. Unlike the recording-failure example below, their status at the cutoff is known. Keep the observation window and unresolved cases visible. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|Experimental Design and Controlled Iteration]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|Player Interviews and Feedback]] to understand why people stopped.
 
 ## A higher report rate can mean several things
 

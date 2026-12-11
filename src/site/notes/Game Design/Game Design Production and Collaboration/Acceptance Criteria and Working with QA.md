@@ -17,7 +17,7 @@ Acceptance criteria describe observable conditions that must be satisfied. Test 
 | Door is opening | Activate again | No second opening action or duplicate cost. |
 | Door open, checkpoint created | Reload checkpoint | Door loads in the approved open state. |
 
-These are example rules, not universal door behavior. The team needs to agree whether keys are consumed, how interruption works and which state persists before writing the tests.
+These are example rules, not universal door behavior. For this table, the first unlock consumes one key; later activations do not. The team needs to agree on key consumption, interruption and persistence before writing tests. The Workshop Access example below uses a different, retained-key contract.
 
 Give QA the build version, required setup, expected behavior and access to useful diagnostics. Include edge cases that arise from the rules interacting with other systems. A designer shouldn't need to dictate every test implementation, but should be able to explain the expected result.
 
@@ -72,8 +72,6 @@ Suppose a charge attack can be released at any time, but deals its full effect o
 The values are fictional and assume the simulation can represent those times under the agreed clock and comparison policy. If the mechanic uses discrete steps, define the equivalent step boundaries instead of testing an unsupported precision.
 
 ## Make failures actionable
-
-A defect report should make it possible for someone else to reproduce or understand the problem without watching the original designer play for an hour. Include the build, feature revision, setup, actions, actual result, expected result and relevant evidence.
 
 If the player loses health despite a successful dodge, record whether the dodge request was accepted, the invulnerability state was active under the current rules and the damage committed. Those details help determine whether the problem belongs to input, timing, damage or feedback.
 
