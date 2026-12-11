@@ -72,3 +72,11 @@ A player breaks a rule while no NPC is present. If that action affects global re
 A reconciliation task might restore access to a merchant without making the faction friendly. Keep the effect and its scope clear. If a required quest depends on a relationship threshold, provide an intended alternate path when the threshold can't be restored.
 
 Test the same action with a witness, without a witness and with a delayed report. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Quest States and Dependencies]].
+
+## Exercise: prevent a delayed report from undoing reconciliation
+
+An NPC receives a report of an earlier offense after the player completes a reconciliation task. If the report blindly subtracts trust, the repaired relationship may be broken again by an event already accounted for.
+
+Choose whether reconciliation covers a specific incident or simply increases the current trust value. Under the first policy, a repeated report of that incident must not apply its penalty again. Under the second, the late report may legitimately change the relationship.
+
+Record incident identity, who knows it and which consequences have been applied. Test duplicate reports and reports arriving out of order. The player's interpretation depends on the intended scope of reconciliation, not on the use of a particular AI architecture.

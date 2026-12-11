@@ -62,6 +62,14 @@ Make item data reusable so the item designer isn't rebuilding pickup logic for e
 
 Build an eight-item inventory on paper with two equipment slots and four storage slots. Give the player two encounters that favor different preparations. Observe whether the item limit makes planning interesting or just adds sorting work. Try reducing the item count before adding another sorting feature.
 
+## Exercise: test capacity during a swap
+
+A player has four occupied storage slots and one equipped sword. A replacement sword is in storage. Equipping it should exchange the two items, not require an additional empty slot.
+
+Write the before and after ownership records. Then try the same request with a reward sword that is not yet owned. The second operation needs a destination for the old sword; the first can reuse the slot vacated by the replacement.
+
+Test a rejected exchange as well as a successful one. A rejected request should leave both items in their original locations. Avoid implementing the exchange as two independently committed transfers if an intermediate failure could lose or duplicate an item.
+
 ## Further reading
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).

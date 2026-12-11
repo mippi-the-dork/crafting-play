@@ -88,3 +88,11 @@ xychart-beta
 If the encounter requires reaction within 0.30 meters under these assumptions, the 20 Hz schedule sits at the theoretical bound and leaves no allowance for other delays. Test the actual behavior before accepting it. The calculation doesn't establish CPU savings, and it doesn't mean all sensors need the same schedule.
 
 See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets|AI simulation budgets]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]].
+
+## Exercise: distinguish throughput from a frame deadline
+
+A hypothetical gameplay batch requires 6 ms of work every fourth frame. Its average cost is 1.5 ms per frame, but the frame that processes the batch still needs the full 6 ms.
+
+At 60 frames per second, the nominal frame interval is approximately 16.67 ms. If other work on that same critical execution path takes 12 ms, the batch frame takes 18 ms and exceeds that interval, despite an average combined cost of 13.5 ms.
+
+Compare distributing the batch across four frames with processing it together. Distribution may reduce the peak but delay the availability of some results. Specify which gameplay decisions can tolerate that delay. Engineering should measure the actual execution path; the paper estimate does not establish GPU cost, thread overlap or real frame rate.

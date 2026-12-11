@@ -67,6 +67,14 @@ A device attached to the character may become obscured by animation, field of vi
 
 Record the player task and what must be perceived before choosing the interface style. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]], [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] to check the result.
 
+## Exercise: preserve information when its source is obscured
+
+A fictional exploration game displays remaining air on a wrist device. The player begins climbing and the wrist disappears from view. Specify whether the air state remains relevant during climbing and whether the player can safely interrupt the action to inspect it.
+
+Compare an optional overlay, an audible low-air warning and a camera change that exposes the wrist. These are different ways to communicate the same underlying fact. The audible warning alone may not serve a player who cannot hear it, and the camera change may interfere with climbing.
+
+Test critical depletion during the obscured state, not only while the character stands still. Preserve the same depletion threshold and recovery rules between presentations.
+
 ## Further reading
 
 - Erik Fagerholt and Magnus Lorentzon, *Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games* (2009), master's thesis.

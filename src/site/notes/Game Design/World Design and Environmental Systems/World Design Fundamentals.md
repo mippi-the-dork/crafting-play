@@ -64,3 +64,11 @@ Use a quick graph and a plain greybox to test the brief. Does the player have a 
 The brief isn't a replacement for narrative worldbuilding or environment art direction. It's the design contract those disciplines can build on. Revise it if the playable result changes the intended experience. See [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|World Design Practice Exercise]] and [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World Design Documentation and Production]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Exercise: budget the return journey
+
+A beacon is six minutes from the dock on the outward route. Activating it changes the environment and opens a two-minute shortcut back. The outward route introduces a rule; the return allows the player to use the result.
+
+Compare this with an unchanged six-minute return and with immediate teleportation. Each version changes the value of the intervening space, the opportunity to communicate consequences and the total time spent on the task.
+
+Greybox all three using the same outward route. Observe whether players understand what the activation changed and whether the return provides a useful decision. The shortest return is not automatically the best, but repeating a solved journey needs a reason.

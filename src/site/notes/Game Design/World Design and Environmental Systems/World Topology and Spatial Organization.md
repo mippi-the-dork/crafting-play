@@ -82,3 +82,11 @@ You can use this to locate places where changing one condition might isolate sev
 See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Exercise: compare connectivity with useful travel
+
+Two regions are connected by a direct route costing eight minutes and a route through a hub costing three minutes on each leg. The direct route has fewer edges but takes longer.
+
+Now add a four-minute queue at the hub. The indirect trip costs ten minutes and the direct route becomes preferable. If the queue occurs only on the first visit, the preferred path depends on visit history.
+
+Record travel cost, eligibility and whether the cost is paid once or on every traversal. A graph of connections alone cannot establish which route is useful. Use [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph and path modeling]] to distinguish unweighted reachability from cost-aware routing.

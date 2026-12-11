@@ -78,3 +78,11 @@ If ten menus need the same kind of selection, a reusable component can reduce re
 Start with recurring tasks and shared semantics. Record allowed variation, supported inputs, layout behavior and known restrictions. Add examples and verification cases when the component changes.
 
 Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] for shared design-language governance and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design Tooling and Data-Driven Design]] for authoring workflows.
+
+## Exercise: document a request that completes after the menu closes
+
+A player requests an equipment change, then closes the preparation menu before the result arrives. Specify whether closing cancels the request or simply hides its presentation.
+
+If the request remains active, the confirmed equipment must update when it completes. Reopening the menu should show the current authoritative loadout rather than replaying an old success animation or submitting the request again.
+
+Document pending, accepted, rejected and dismissed states separately. Design and UX establish the interaction contract; engineering owns the request lifecycle and authoritative state; UI art establishes the feedback language. Use one fixture to test closure, reopening and delayed rejection.

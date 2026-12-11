@@ -67,3 +67,21 @@ Say a shop normally opens at 08:00 and closes at 18:00. At 17:59 the player begi
 Time, schedule and activity state are different things. A schedule may indicate what the NPC wants to do next without immediately interrupting a valid committed action.
 
 Build a fixture with an occupied workstation, a blocked path and a clock jump across the opening time. See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Game State Across Saves and Sessions]].
+
+## Exercise: separate a workstation reservation from completed work
+
+Two NPCs want to use the same oven. One reserves it and begins walking toward it, but is interrupted before arriving. The other is waiting nearby.
+
+Define when ownership expires, which event releases the reservation and how a delayed arrival is handled. The second NPC must not begin work while the first still owns the station. Neither NPC should produce bread merely because a scheduled completion time passed.
+
+```mermaid
+flowchart TD
+    A["Reserve workstation"] --> B["Approach"]
+    B --> C{"Reservation valid?"}
+    C -->|"Yes"| D["Perform work"]
+    C -->|"No"| E["Release or replan"]
+    D --> F["Commit output"]
+    F --> E
+```
+
+Test interruption before arrival, interruption during work and a delayed release from an expired reservation. The schedule determines intent; the workstation contract determines whether the action is eligible.

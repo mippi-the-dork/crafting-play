@@ -70,3 +70,11 @@ Elapsed time is not the same as active person-hours. The build may run unattende
 Track the actual time from a proposed design change to evidence that can inform the next decision. If remote build availability is the limiting factor, a more elaborate tuning interface may not be the best investment.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tooling fundamentals]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]] to identify the most useful workflow improvement.
+
+## Exercise: establish a stopping condition for a tuning pass
+
+A designer is adjusting an enemy's attack recovery. The intended opportunity is for a player who recognizes and avoids the attack to land one deliberate counterattack.
+
+Before tuning, define a small fixture, representative player actions and a condition for ending the pass. For example, an uninterrupted successful dodge must leave time for one designated counterattack under the fixture's authored timings. A second attack is deliberately not guaranteed.
+
+Once the contract works, inspect whether the opportunity is understandable and enjoyable in play. Do not continue increasing recovery solely because one participant failed to recognize the cue. Separate a timing deficiency from a communication deficiency and record the next question rather than tuning indefinitely.

@@ -67,3 +67,11 @@ After the player restores the pump, change the water reading and access cue. The
 During playtesting, ask players what happened after seeing just the dock, then again after discovering the mill. You're checking whether clues build understanding rather than requiring a particular sequence. Narrative can author the notice, environment art can make the damaged equipment recognizable, and design owns the access change and how it is communicated in play. See [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery\|Exploration Loops and Discovery]] and [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|Narrative Agency and Meaningful Choices]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Exercise: distinguish historical evidence from current instructions
+
+A sign reads that a bridge is closed for repair. The player restores the bridge, but the sign remains. If it is intended as a current instruction, it now contradicts the route. If it is intended as a historical notice, it needs context that makes its age understandable.
+
+Separate the persistent record of the closure from the current access cue. A dated maintenance notice can remain in the environment while a barrier or route marker changes when the repair commits.
+
+Test players arriving for the first time after the repair as well as players returning to a familiar location. Neither group should need to know a previous world state to understand the current access rule.

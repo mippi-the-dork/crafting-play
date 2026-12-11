@@ -96,3 +96,11 @@ If crossing takes three minutes, arriving during the warning doesn't leave enoug
 For this example, do not confuse reconstruction of the current phase with simulation of all missed NPC or quest events. Those need their own time-skip rules. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|boundary evaluation]], [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|world state]] and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|readable cues]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Exercise: reconstruct a repeating phase after a long absence
+
+Use the twelve-minute clear, warning and flood cycle above, beginning at minute zero. At absolute minute 27, the cycle position is 27 modulo 12, or three: clear. At minute 32 it is eight: flood. At minute 36 it is zero: clear again.
+
+This reconstructs current access without simulating every intervening frame. It does not establish how many resources were produced, which NPC activities completed or whether a player survived an omitted hazard.
+
+Define those persistent consequences independently. Test an exact boundary, several skipped cycles and a save restored during flood. Specify whether your clock advances while the game is closed before applying the calculation to saved sessions.

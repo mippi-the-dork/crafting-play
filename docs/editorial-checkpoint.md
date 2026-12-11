@@ -211,3 +211,7 @@ CI 658 succeeded; retrieved actual presentation-review artifact (16495311808), i
 ## Repository verification pass 35
 
 CI 659 failed: retrieved browser report and presentation artifact. Thirty page-test clipping errors, thirty missing evidence entries and nine unvisited labs stemmed from viewport-limited screenshot clipping. Full-page PNGs remain available. Replace browser section captures with offline Pillow crops from CSS-pixel full-page images and document-coordinate article bounds; clamp to actual PNG dimensions, retain 100 px overlap, and isolate capture failures from lab checks. Add two crop regression tests and CI slicing step. No maturity approvals or spreadsheet changes in this regression repair. Current CI pending.
+
+## Repository breadth pass 36
+
+CI 660 succeeded, including screenshot processing; presentation artifact 16544770759 (~58 MB) available. Return to twelve previously unexpanded short chapters across economy, world, AI, UX, production, technical and multiplayer design. Add practical edge-case exercises, one vertical Mermaid flow, and clarify contracts for swaps, reservations, late reports, return journeys, obscured information, frame deadlines, delayed requests and recurring phases. New qualified link checked against tree. No maturity promotions, spreadsheet edits or runtime changes. Detailed screenshot inspection and three spreadsheet engine checks remain outstanding. Current CI pending.

@@ -64,6 +64,14 @@ This is a fictional example, not a recommendation for activity quotas. Set targe
 
 Social systems also affect who feels comfortable joining an established group. Let newcomers understand expectations before committing, and give groups ways to continue when people leave. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities\|Guilds and Persistent Communities]], [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]].
 
+## Exercise: review a shared reward when someone leaves
+
+A three-player team completes two of three objectives. One member disconnects before the final objective. The remaining two finish the activity.
+
+Compare three reward contracts: credit only players present at completion, credit recorded eligible contributions, or preserve an earned partial reward independently of final completion. Each creates different incentives and requires different persistent evidence.
+
+Include a deliberate departure, a network interruption and a returning player. Do not assume that departure proves unwillingness to contribute. The rule should support the intended social relationship without making another player's connection a prerequisite for receiving every earned result.
+
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).
