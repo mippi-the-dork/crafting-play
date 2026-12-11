@@ -95,3 +95,22 @@ A blockout is often part of a prototype. If the project needs evidence of repeat
 Use the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|metrics gym]] to check geometry against representative character behavior, camera framing and controls.
 
 Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|a route graph]] before blocking out several connected regions. Test actual clearance and visibility separately from graph connectivity.
+
+## Separate the route experiment from the encounter experiment
+
+Suppose a blockout has a bridge and a lower tunnel. Players almost always choose the bridge. You want to know whether the tunnel is difficult to find or simply unattractive once found.
+
+Create a small comparison fixture rather than redesigning both routes.
+
+| Variant | Tunnel entrance visibility | Tunnel traversal cost |
+|---|---|---|
+| Baseline | Original | Original |
+| A | Improved | Original |
+| B | Original | Reduced |
+| C | Improved | Reduced |
+
+Keep the bridge, player abilities, spawn position and objectives consistent. Record entrance recognition separately from route selection. Variant C can help identify an interaction between visibility and cost, but alone it cannot isolate which factor changed behavior.
+
+If you reuse participants, rotate variant order where feasible; learning the tunnel location in A can affect their choices in B. For small formative tests, use observations to identify mechanisms rather than claiming a statistically established effect.
+
+This fixture is cheap precisely because the blockout has not committed to final art or encounter scripting. See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels|level playtesting]].

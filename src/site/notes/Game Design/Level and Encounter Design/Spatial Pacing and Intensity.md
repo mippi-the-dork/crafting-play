@@ -102,3 +102,19 @@ Use [[Game Design/Level and Encounter Design/Encounter Design and Composition|en
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [pacing chapter](https://book.leveldesignbook.com/process/preproduction/pacing).
 
 At a larger scale, [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing]] builds rhythms between travel, discovery, encounters and recovery.
+
+## Measure the usable recovery interval across a route
+
+A corridor between encounters is not automatically a recovery beat. Consider a player leaving a fight at second 20, reaching the next fight at second 32, and remaining exposed to a pursuing enemy until second 25. If the player can recover only when not threatened, the usable interval is seven seconds rather than twelve.
+
+| Event | Time |
+|---|---:|
+| Leave encounter | 20 s |
+| Pursuit ends | 25 s |
+| Next threat begins | 32 s |
+
+If a healing action needs two uninterrupted seconds and takes no additional setup time, at most three complete heals fit in that seven-second interval. A traversal challenge occupying seconds 27 through 30 would split the usable windows into two seconds each, allowing at most two complete heals if healing and traversal are mutually exclusive.
+
+Check the fastest legitimate route as well as the slower exploratory route. If a minimum recovery opportunity is an intended requirement, test it against the shortest supported transition and any threats that can carry over.
+
+The calculation is a capacity bound, not a prediction of player behavior. Players may spend the interval navigating, inspecting rewards or planning instead. See [[Game Design/Combat Design/Combat Encounter Pacing|combat pacing]] and [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]].

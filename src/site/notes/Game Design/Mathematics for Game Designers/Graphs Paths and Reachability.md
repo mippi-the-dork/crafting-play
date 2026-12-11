@@ -119,3 +119,27 @@ If an edge restores energy or consumes a key, the search may need to distinguish
 > The three-edge route costs nine, while the two-edge route still costs eight. Neither is affordable with seven energy.
 
 See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]].
+
+## Check whether an optional reward can strand the player
+
+A route can be connected and its exit reachable from the entrance while still containing a reachable state from which completion is impossible. Consider a player with five fuel, no refills and the following directed routes.
+
+```mermaid
+flowchart TD
+    S["Start: 5 fuel"] -->|2 fuel| J["Junction"]
+    J -->|3 fuel| X["Exit"]
+    J -->|1 fuel| R["Optional reward"]
+    R -->|1 fuel| J
+```
+
+The player can finish by going directly from the junction to the exit. Collecting the reward and returning leaves one fuel, which is insufficient for the exit.
+
+A validation pass should distinguish these questions:
+
+- Can any legal sequence reach the exit?
+- Can every reachable nonterminal state still reach the exit?
+- If not, does the game clearly communicate and intentionally permit that failure?
+
+Enumerate states as pairs of location and remaining fuel. Mark terminal successes, then work backward through legal transitions to identify states that can reach a success. The state (Junction, 1) is reachable but cannot finish. A validator that records only the room name would merge it with (Junction, 3) and miss the problem.
+
+This is not an argument against irreversible decisions. It is a method for distinguishing deliberate consequences from accidental softlocks. See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths and optional exploration]].

@@ -100,3 +100,20 @@ Design reviews the experience, animation and audio help diagnose readable cues, 
 - Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).
 
 Use [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] to isolate decision, execution and information failures before changing difficulty.
+
+## Record opportunities, not just successful actions
+
+A low parry count can mean players dislike parrying, cannot recognize a parryable attack, or simply encounter few eligible attacks. Use an opportunity as the denominator before drawing conclusions.
+
+| Hypothetical trace | Eligible opportunities | Attempts | Successes |
+|---|---:|---:|---:|
+| Encounter A | 20 | 10 | 8 |
+| Encounter B | 5 | 4 | 3 |
+
+Encounter A has more successes, but players attempt a parry on 50% of opportunities versus 80% in B. Success per attempt is 80% versus 75%. These small fictional samples illustrate different questions, not evidence of a meaningful population difference.
+
+Define eligibility from the actual action contract, including current player state, before counting an opportunity. Record the attack identity and whether competing demands were present. An eligible action isn't necessarily a reasonable choice.
+
+Separate adoption (attempts per opportunity) from execution (successes per attempt). A change to a cue might improve adoption while leaving execution unchanged; a larger timing window might improve execution without making the defense more attractive.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] when interpreting small or incomplete samples.

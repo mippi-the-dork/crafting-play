@@ -105,3 +105,22 @@ If the effect instead changes the interval to four seconds, preserving fraction 
 The examples intentionally keep these policies separate. The fact that two policies produce the same answer in one case doesn't mean they are equivalent.
 
 Define what occurs when an interval changes exactly on a scheduled event boundary. Test whether a timer can emit two events or lose one during the transition. See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation timing]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]].
+
+## Decide what happens to unused simulation time
+
+A fixed-step simulation and a rendering frame don't necessarily advance together. Suppose an update arrives after 95 ms and your simulation step is 20 ms. Four complete steps consume 80 ms; 15 ms remains for the next update.
+
+| Policy | Steps executed | Time retained | Time discarded |
+|---|---:|---:|---:|
+| No step cap | 4 | 15 ms | 0 ms |
+| Cap at three, retain backlog | 3 | 35 ms | 0 ms |
+| Cap at three, discard whole excess steps | 3 | 15 ms | 20 ms |
+
+The last two policies both limit work, but they produce different gameplay clocks. Retaining backlog allows the simulation to catch up later; discarding it means simulated time falls behind elapsed time. Neither policy automatically makes an overloaded game responsive.
+
+Specify which clock advances cooldowns, damage effects and encounter timers. If a cooldown follows elapsed time while movement follows simulation time, a hitch can change the number of actions available over the same distance.
+
+> [!EXAMPLE]- Exercise: split the update
+> Compare an uninterrupted 95 ms update with five updates of 19 ms, starting with an empty accumulator and no cap. Both should complete four 20 ms steps and retain 15 ms. Repeat with a cap of three steps per update. Explain why the capped policies may now disagree.
+
+See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]] before deciding which behavior belongs in the feature contract.

@@ -79,3 +79,19 @@ Imagine a dash with 100 ms of startup, 200 ms of protection, and a further 150 m
 Test the same pulse at 99, 100, 299 and 300 ms under the defined clock. Log position and protection separately. A player who survives by moving clear doesn't prove the protection interval was correct.
 
 Use [[Game Design/Combat Design/Attack Timing and Commitment\|attack timing]] and [[Game Design/Combat Design/Telegraphing and Combat Readability\|readability]] to make the response learnable. Consider adjustable timing, alternative inputs or simpler defensive options with [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|accessibility design]] where appropriate.
+
+## Evaluate what a successful defense buys
+
+Two defensive actions can prevent the same damage while supporting very different combat decisions. In this hypothetical fixture, an enemy becomes vulnerable for 0.7 seconds after its attack. All response times below are measured from the start of that vulnerability, and the player's follow-up requires 0.35 seconds to land.
+
+| Successful defense | Time before follow-up can start | Time left for follow-up | Can land before window closes? |
+|---|---:|---:|---|
+| Guard | 0.15 s | 0.55 s | Yes |
+| Retreating dodge | 0.45 s | 0.25 s | No |
+| Parry | 0.05 s | 0.65 s | Yes |
+
+The dodge's delay includes returning to attack range. It might still be the best answer if repositioning avoids a second threat. The parry might require a narrower timing window or greater commitment before contact. Don't balance these responses using damage prevented alone.
+
+When playtesting, record protection, final position, resource expenditure and the next available action separately. If every successful defense leads to the same safe punish, the choices may be mechanically distinct but strategically interchangeable.
+
+See [[Game Design/Combat Design/Attack Timing and Commitment|attack commitment]] and [[Game Design/Combat Design/Combat Loops and Decision Making|combat decisions]].

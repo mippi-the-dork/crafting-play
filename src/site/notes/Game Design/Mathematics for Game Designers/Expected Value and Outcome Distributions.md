@@ -151,3 +151,11 @@ The example ignores future earning opportunities, time costs and player preferen
 ```play-lab
 reward-thresholds
 ```
+
+## Exercise: inspect the outcome before comparing averages
+
+In the interactive model, start at zero currency and predict which reward can reach eight. Then increase starting currency to two and predict again. Finally set it to eight.
+
+At zero, the variable reward can meet the requirement while the guaranteed reward cannot. At two, the guaranteed reward always meets it. At eight, both meet it before any reward is granted.
+
+The important change is the player's state, not the average payout. In your own reward system, identify a threshold that changes what a player can do, such as buying a key or affording a repair. Compare the probability of reaching it alongside the average reward. If the threshold can be reached over several attempts, include that time horizon in a separate model.

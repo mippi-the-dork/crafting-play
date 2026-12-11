@@ -125,3 +125,11 @@ The bar shows timing, not hit geometry or a player's reaction. Compare the inten
 ```play-lab
 attack-timing
 ```
+
+## Exercise: inspect the boundary, then change the rule
+
+With the default timing fixture, compare inspect times immediately before and at 0.6 seconds, then immediately before and at 0.8 seconds using the available slider increments. Predict the phase before moving the control.
+
+Next increase windup while keeping active duration unchanged. The contact window moves later without becoming longer. Increasing active duration instead extends the interval during which contact may be accepted; it doesn't necessarily give the player more time to recognize the attack.
+
+For a production feature, repeat this exercise with the actual animation and hit debug display. Check the simulation boundary at full precision rather than inferring it from a rounded UI value.

@@ -114,3 +114,15 @@ See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Compos
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects how early a player can see a cue, while [[Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication\|traversal affordances]] connects environmental signifiers to actual movement permissions.
 
 Use [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|large-scale navigation]] to link local cues to the wider world.
+
+## Test whether a landmark distinguishes the return route
+
+A landmark that works on the outward journey may not work when approaching from the opposite direction. A tall tower can establish general orientation without identifying which of two nearby doors leads back to safety.
+
+Build a junction with two entrances and a single distant landmark. Ask players to visit a room and return without a waypoint. At each approach, record whether the landmark is visible, whether the exit is identifiable and whether players can choose before committing to a corridor.
+
+Try a local signifier that differs by destination, such as a broken arch on the return route, while retaining the distant tower. The local feature identifies the connection; the tower establishes orientation. Neither needs to become a universal visual language unless the wider game teaches it consistently.
+
+Test the fixture with the actual camera, including return approaches and occlusion from doors or nearby characters. An overhead screenshot can make a route look obvious even when its entrance is invisible during play.
+
+See [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation|landmarks]] and [[Game Design/Level and Encounter Design/Greyboxing and Blockouts|blockout comparisons]].

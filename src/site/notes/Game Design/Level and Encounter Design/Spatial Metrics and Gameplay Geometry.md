@@ -150,3 +150,13 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Constant acceleration from rest; stopping begins at achieved entry speed.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Exercise: compare approach speed with exposure
+
+The two interactive models above use different assumptions. The movement approach model starts from rest and accelerates; the exposure model assumes constant speed.
+
+Set target speed to 6 m/s, acceleration to 4 m/s² and approach distance to 3 m. The required approach is 4.5 m, so the character enters the next segment at approximately 4.90 m/s, not 6 m/s.
+
+Now compare a 12 m crossing at 4 m/s against a 2.5 s safe interval. Constant-speed crossing takes 3 s, exceeding the interval by 0.5 s. Try a 10 m crossing at the same speed: it exactly fills the interval.
+
+Don't substitute the target speed from the first model into a constant-speed crossing calculation unless the character actually maintains that speed for the crossing. When acceleration continues through the exposed area, use a piecewise movement calculation or measure the playable fixture. Exact equality also leaves no tolerance for input or timing variation.

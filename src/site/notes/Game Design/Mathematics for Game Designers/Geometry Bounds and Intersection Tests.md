@@ -104,3 +104,24 @@ flowchart TD
 The first stage can reduce the work required by more detailed checks, but the example does not establish an actual performance improvement. That depends on the runtime implementation and candidate distribution.
 
 In a debug view, distinguish preliminary candidates from confirmed overlaps. Showing every broad-phase candidate as a hit makes the tool misleading. See [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]] and [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|spatial combat]].
+
+## Turn a clearance requirement into a testable margin
+
+For a straight corridor with parallel walls, a circular character of radius 0.4 m can pass through a 1.0 m opening with 0.2 m of total spare width. If centered, that is 0.1 m of clearance on each side.
+
+$$
+c=\frac{w-2r}{2}
+$$
+
+Here $w$ is opening width, $r$ is character radius and $c$ is centered clearance. A negative result means the idealized character cannot fit. Zero means exact boundary contact, not necessarily a reliable passage in a real collision implementation.
+
+| Opening | Centered clearance | Interpretation |
+|---|---:|---|
+| 0.75 m | -0.025 m | Cannot fit |
+| 0.80 m | 0 m | Boundary case |
+| 1.00 m | 0.10 m | Positive margin |
+| 1.20 m | 0.20 m | Larger margin |
+
+If the player needs 0.15 m of lateral tolerance on either side, the opening must be at least 1.1 m under these assumptions. The formula does not account for door thickness, turning, collision skin, animation or other agents.
+
+Build three fixtures just below, at and just above the required width. Test both centered and offset approaches. This connects the mathematical condition to [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] rather than treating collision dimensions as an isolated calculation.

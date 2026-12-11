@@ -109,3 +109,25 @@ Whether a blocked hit consumes the contact budget is a separate decision. State 
 In a simple one-dimensional fixture, a narrow attack region moves from x = 0 to x = 1 between two updates. A target occupies x = 0.45 to 0.55. Point samples at the endpoints both miss, but a sweep covering the interval detects a candidate. The actual game may use different shapes, rotation, moving targets and multiple substeps.
 
 Use this test to examine detection behavior with engineering rather than simply inflating reach. See [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|geometry]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation integration]]. In multiplayer, authoritative contact rules and any rewind policy need separate verification by the networking owner.
+
+## Specify which contact wins when several arrive together
+
+A sweeping attack may contact a shield region and a body region in the same simulation step. If the game allows only one accepted hit per target per action, the order of collision callbacks must not accidentally decide whether the target takes damage.
+
+One possible contract is to collect candidate contacts, group by target identity, resolve the guard rule and then consume the contact budget.
+
+```mermaid
+flowchart TD
+    A["Candidate contacts"] --> B["Group by target"]
+    B --> C{"Guard valid?"}
+    C -->|Yes| D["Resolve blocked hit"]
+    C -->|No| E["Resolve body hit"]
+    D --> F["Record contact budget"]
+    E --> F
+```
+
+This diagram assumes a valid guard takes precedence and a blocked contact consumes the budget. Other games may use earliest contact, attack direction or a different priority. Document the intended rule rather than copying this example blindly.
+
+Test the same shield/body fixture with reversed candidate order and duplicate body contacts. Under the stated contract, the outcome should remain one blocked hit. If the intended rule is earliest time of impact, test ties separately.
+
+Engineering owns the collision implementation; design defines the player-facing meaning of these outcomes. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]].
