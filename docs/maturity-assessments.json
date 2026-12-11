@@ -37,7 +37,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pending",
+      "verification": "Pass",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Pass",
@@ -49,10 +49,10 @@
       "depth": "Distinguishes state/history counts, player behavior assumptions, partial versus indivisible purchases and unmet demand.",
       "application": "Column-by-column Foundry and resource-balance spreadsheet recipes plus comparative exercise.",
       "examples": "Independently evaluated ten-round and five-round examples and four-round ledger.",
-      "verification": "Worked arithmetic checked; actual Foundry sheet and downloadable XLSX execution pending. Live Foundry sheet formulas and evaluated eight-row baseline verified; separate downloadable XLSX remains pending.",
+      "verification": "Native Foundry spreadsheet formulas and live eight-row baseline verified previously. For downloadable resource-balance.xlsx (Git blob 5ba041bd08f32af43704704c5943a63a45b65a42), extracted the worksheet XML from the original base64 ZIP payload and checked decompressed length (12375 bytes) and CRC32 (efaf81f6). Executed all 70 original formulas at original cell coordinates in artifact_tool, without relying on cached results. Eight cases passed: default 140/0/10 actual/closing/unmet; surplus 100/40/0; all zero 0/0/0; no income 5/0/15; fractional 13/0/2; negative, missing and text inputs each Check inputs with suppressed ledger and totals. Compared every valid round against an independent ledger. Full XLSX import, formatting and Excel/Google Sheets compatibility not tested.",
       "readability": "Clarified when the balance first falls short and removed repeated partial-payment caveat.",
       "integration": "Qualified page targets and resource-balance.xlsx source path checked.",
-      "references": "Peachpit book listing (2012), DiGRA original paper (2011), Routledge Game Balance (2021) verified; replaced unavailable publisher URL with verified edition listing. Foundry native sheet has anyone-reader permission; A1:P15 live formulas and values match published walkthrough; eight actions valid, final scrap 11, credits 16, kits 1, extractor 1. Downloadable resource-balance.xlsx engine check still pending.",
+      "references": "Peachpit book listing (2012), DiGRA original paper (2011), Routledge Game Balance (2021) verified; replaced unavailable publisher URL with verified edition listing. Foundry native sheet has anyone-reader permission; A1:P15 live formulas and values match published walkthrough; eight actions valid, final scrap 11, credits 16, kits 1, extractor 1. Downloadable resource-balance.xlsx formula execution checked separately; presentation and application-specific import behavior remain unverified.",
       "presentation": "Direct rendered inspection and workbook display pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Covers introductory deterministic ledger, comparison and limits; linked probability and playtesting topics."
     }
