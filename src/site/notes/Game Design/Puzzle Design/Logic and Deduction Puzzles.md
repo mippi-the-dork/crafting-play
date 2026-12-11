@@ -121,3 +121,11 @@ See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue sufficie
 ```play-lab
 clue-sufficiency
 ```
+
+## Exercise: distinguish a redundant clue from a necessary clue
+
+The candidate display now shows all three possible single-switch assignments, including those eliminated by the active clues. Enable A is off and B and C differ. Both clues eliminate A under the rule that exactly one switch is on. Neither eliminates B or C.
+
+Disable A is off. The candidate set remains B and C. Enable B is off to force C. Now disable B and C differ: A becomes possible again. A clue can be redundant in one collection and necessary in another.
+
+For a larger puzzle, remove each clue independently and enumerate remaining solutions. Record whether the clue is necessary for uniqueness, useful for an earlier deduction, or simply confirms a conclusion. Those are different jobs. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]].

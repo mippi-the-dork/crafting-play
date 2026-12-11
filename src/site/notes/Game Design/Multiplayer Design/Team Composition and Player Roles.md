@@ -113,3 +113,13 @@ Fill out one card for each role in the same encounter. Compare the decisions, no
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+
+## Check what the team loses when a role is unavailable
+
+A three-player encounter assigns a scout to reveal hazards, a defender to control threats and a technician to open the exit. If the technician disconnects, the remaining players might still survive indefinitely without being able to finish.
+
+Distinguish a weaker composition from an invalid composition. A replacement role, shared emergency interaction or slower fallback route can preserve completion while retaining the specialist's value.
+
+Write an absence fixture for each role. Record which capabilities disappear, which objectives remain achievable and what additional effort the team must spend. Test departure before and during the specialist's action.
+
+The fallback should not automatically outperform the specialist. Its purpose is to preserve the intended session contract, not erase specialization. See [[Game Design/Multiplayer Design/Multiplayer Session Design|session design]].

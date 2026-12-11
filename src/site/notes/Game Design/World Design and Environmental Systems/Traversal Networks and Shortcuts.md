@@ -111,3 +111,13 @@ Before admitting the player through the drop, guarantee a usable exit, make the 
 > A route is not automatically better because its geometric length is shorter. Count waits, loading, repeated interactions, stamina recovery and navigation errors as appropriate to the game. Keep these separate from risk or resource expenditure until you have a reason to combine them.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Compare a shortcut against a changing destination
+
+A lift costs 20 seconds to unlock and reduces each subsequent trip between two hubs from 35 to 25 seconds. It breaks even after two trips and provides a time saving after the third.
+
+If the next mission moves the player to another region permanently, the lift might never repay its setup time. If optional activities repeatedly send players through the hubs, it can become highly valuable.
+
+Record the expected remaining journeys when placing a shortcut. Test a completion-focused route and an exploration-focused route separately. A shortcut can still be a satisfying discovery even if its time savings are small, but the reward should match its communicated purpose.
+
+See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] and [[Game Design/Advanced Systems and Economy Design/Upgrade Systems|investment payback]].

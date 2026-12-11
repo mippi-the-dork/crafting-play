@@ -97,3 +97,13 @@ Decision rule and review owner:
 ```
 
 Ask a qualified analyst to choose the inference method and sample requirements. For allocation checks, see Aleksander Fabijan and colleagues, *Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners*, KDD, 2019. The paper treats mismatch as an indicator of underlying data problems, not something to ignore by adjusting the final counts. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the cohort comparison]] to understand how composition can distort descriptive comparisons.
+
+## Define the response to a guardrail before starting the test
+
+Suppose a new tutorial aims to improve completion but may cause a progression blocker. The team agrees that a reproducible blocker requires stopping exposure even if completion appears higher.
+
+Distinguish an immediate safety or correctness stop from a scheduled statistical review. The former may rely on a verified incident; the latter requires the agreed analysis plan. Neither should be improvised after seeing favorable results.
+
+Record who can stop exposure, how existing players recover and which version they receive afterward. Test rollback with a player halfway through the new tutorial, not only a fresh account.
+
+See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|rollout compatibility]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery]].

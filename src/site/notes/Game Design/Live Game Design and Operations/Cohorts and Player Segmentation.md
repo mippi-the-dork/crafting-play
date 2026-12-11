@@ -118,3 +118,13 @@ cohort-mix
 ```
 
 With 80% experienced players in A and 20% in B, the observed aggregate rates are 68% and 42%. At a common 50% experienced mix, standardized rates are 50% and 60%. The aggregate reversal comes from composition in this constructed example. It does not establish causation in observational data. Real comparisons require denominators, uncertainty, missing outcomes and a justified reference population.
+
+## Exercise: compare the versions using the same composition
+
+In the population tool, set both experienced shares to 50%. The observed rates become 50% for A and 60% for B. Now set A to 80% and B to 20%. The observed comparison reverses, even though B is ten percentage points higher within each group.
+
+The tool now reports the observed and standardized differences as signed percentage-point values (B minus A). In the second configuration they are -26 and +10 respectively.
+
+Change the reference share while leaving the observed populations unchanged. Because the fictional within-group differences are equal, the standardized difference remains ten points. That need not hold with other rates.
+
+The exercise illustrates composition bias, not causal identification. A real comparison needs appropriate denominators and uncertainty estimates.

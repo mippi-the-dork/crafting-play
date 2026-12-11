@@ -123,3 +123,11 @@ The actual answer never changes. With neither clue, three candidates remain; wit
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
 - Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
+
+## Check whether a clue is understood before the commitment
+
+An inscription excludes the left door, but the player reads it only after entering a corridor that prevents returning to the junction. The clue is correct yet unavailable at the decision it was intended to inform.
+
+Use the clue-knowledge exercise with neither clue revealed, then one, then both. Predict the number of safe candidates before changing the revealed information. The known answer stays C throughout.
+
+For each actual puzzle commitment, record the clue location, earliest discovery, latest useful discovery and any route that bypasses it. If two clues are jointly necessary, verify that both are available on every intended solution route. Optional discovery can still provide shortcuts or extra confidence without being required for a fair decision.

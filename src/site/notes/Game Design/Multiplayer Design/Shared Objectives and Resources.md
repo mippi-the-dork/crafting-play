@@ -127,3 +127,18 @@ If the game redistributes A's share at the moment of disconnection, it may encou
 > Leave just before and just after the documented settlement event. Compare each participant's ledger. Repeat the test with a disconnect, reconnect and host migration if supported.
 
 The participation rule needs to be visible before players begin the job. Don't require a last hit from every role if the intended contribution includes opening a route or defending a teammate. Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is only useful if the players can carry it out|agreement enforcement]] for the underlying strategic model and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|shared ownership]] for the social consequences.
+
+## Design the release of an unused reservation
+
+Two players share six construction units. A reserves four for a bridge but has not committed construction. B needs three for a barricade. B cannot proceed under a strict reservation policy even though no material has been consumed.
+
+| Event | Available | Reserved | Consumed |
+|---|---:|---:|---:|
+| Start | 6 | 0 | 0 |
+| A reserves four | 2 | 4 | 0 |
+| A cancels | 6 | 0 | 0 |
+| B commits three | 3 | 0 | 3 |
+
+Define whether reservations expire, can be extended or require an explicit release. If they expire, a delayed commit must not consume units already reserved by someone else.
+
+Show enough of the shared ledger that teammates can understand why a request is blocked. Test cancellation, departure and delayed confirmation. Engineering determines how the reservation is enforced; design owns the meaning and consequences of the policy.

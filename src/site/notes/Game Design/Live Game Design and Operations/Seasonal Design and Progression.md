@@ -88,3 +88,13 @@ seasonal-allowance
 ```
 
 Attend weeks one, three and four. Expiring allowance yields 30 points; carrying yields 40. Miss the final week to see the difference between available allowance and realized progress. Neither policy guarantees participation, and the model does not establish an appropriate season length.
+
+## Exercise: distinguish earned progress from unused allowance
+
+The seasonal tool now displays cumulative progress and carried allowance after each week. Miss the first three weeks and attend the fourth. Expiring allowance earns ten; carrying earns twenty and leaves twenty unused at the end.
+
+A catch-up policy can reduce the cost of missing a week without making every missed opportunity recoverable. The per-week earning cap still matters.
+
+Compare attending only weeks three and four: the carry policy can earn forty, while expiry yields twenty. Ask whether the intended completion path remains realistic for players who return late. Unused allowance is not earned progress and should not be presented as an already granted reward.
+
+See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up|catch-up design]].

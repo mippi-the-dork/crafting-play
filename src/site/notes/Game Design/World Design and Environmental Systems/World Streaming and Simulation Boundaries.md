@@ -113,3 +113,13 @@ Test after unload and reload:
 Design owns the meaning of repair, access and successful travel. Engineering owns the mechanism for preserving state, collision readiness and asynchronous transitions. Agree together on observable evidence for the contract. Avoid prescribing a streaming radius or memory strategy solely from the gameplay graph.
 
 See [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|world validation]] for tests that distinguish data validity, physical traversal and player interpretation.
+
+## Test a world fact when neither presentation is loaded
+
+A bridge is repaired in region A. Its access marker appears in region B. The player travels to region C, unloading both A and B, then returns directly to B.
+
+The marker should reflect the repaired bridge if that fact is persistent and available to B. Requiring the bridge actor to load first creates an unintended dependency on the travel route.
+
+Test A to B, A to C to B, and save/load in C before visiting B. Compare the route eligibility and the marker separately. If one is correct and the other is stale, investigate the representation rather than changing the gameplay rule.
+
+Specify the persistent fact and its owner with engineering. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

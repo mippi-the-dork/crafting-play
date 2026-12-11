@@ -92,3 +92,13 @@ Record the hint level and the state in which it was offered. See [[Game Design/P
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
+
+## Make repeated hints useful without escalating automatically
+
+A player requests a hint about a gate, reads it, then closes the panel to inspect the room. Reopening the hint should not necessarily reveal the answer. The player may simply need to reread the original information.
+
+Separate reviewing the current hint from requesting more assistance. Preserve the current hint level while the relevant puzzle state remains valid. If the player solves part of the puzzle, update the content to reflect the remaining problem.
+
+Test opening, closing and reopening the hint; requesting escalation explicitly; and changing the puzzle state between requests. Record whether the player received a reminder, a stronger clue or a direct solution. This makes assistance data more meaningful than a single hint count.
+
+See [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].

@@ -85,3 +85,19 @@ expedition-return
 ```
 
 Explore four times and return with ten loot and zero fuel. A fifth step instead strands the expedition. The risks are deterministic and visible here; a real game may introduce uncertainty, alternative exits or recovery. Avoid hiding the return cost unless uncertainty is deliberately part of the decision.
+
+## Exercise: inspect the margin before exploring again
+
+The expedition tool now reports remaining fuel minus the return requirement. Each exploration step reduces this margin by two: one fuel is consumed and one additional fuel is required to return.
+
+| Depth | Fuel | Return margin |
+|---:|---:|---:|
+| 0 | 8 | 8 |
+| 2 | 6 | 4 |
+| 3 | 5 | 2 |
+| 4 | 4 | 0 |
+| 5 | 3 | -2 |
+
+At depth three, predict the margin after one more step. At depth four, the next step is legal under the authored rules but strands the player. Return instead to bank ten loot.
+
+A positive margin is a resource reserve, not a guarantee of safe travel in a more complex world. Alternative exits, changing costs or refueling would require a different model.

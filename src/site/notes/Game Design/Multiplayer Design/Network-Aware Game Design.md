@@ -114,3 +114,20 @@ The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Pr
 Agree how [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI simulation detail]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental state]] affect authoritative gameplay with the relevant engineering owners.
 
 Use [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|gameplay contracts]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|message ordering]] to define accepted requests and confirmed results. The networking implementation remains an engineering design question.
+
+## Separate a predicted interaction from a confirmed shared result
+
+Two players reach the same pickup. Each client can show immediate feedback that its local request was sent, but the game must establish one shared ownership result if the item is exclusive.
+
+```mermaid
+flowchart TD
+    A["Two pickup requests"] --> B["Resolve shared ownership"]
+    B --> C["Accepted player"]
+    B --> D["Other player"]
+    C --> E["Confirmed inventory grant"]
+    D --> F["Reconcile local feedback"]
+```
+
+Define whether the losing player sees an attempted grab, a brief pending state or a rejection cue. Don't promise the item in a permanent inventory display before the result is established unless the feature has a clear reconciliation policy.
+
+Test near-simultaneous requests under representative network conditions with engineering and QA. Verify that exactly one grant exists and both players eventually agree on ownership. This diagram specifies an outcome, not a transport or replication architecture.
