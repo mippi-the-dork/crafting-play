@@ -188,3 +188,11 @@ Open Experiment with rules to change route capacities, the alternating or fixed 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates and time]], [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] make flows explicit and help check the units.
+
+## Exercise: compare the additional stock, not only the final total
+
+The reinforcing feedback exercise now reports the difference between its two final stocks and the income each would produce on the next turn. Both begin with ten units and receive five base units each turn. At zero percent stock-dependent income, both finish with fifty after eight turns.
+
+At ten percent, the stock-dependent path ends at approximately 78.62 units. The difference is not simply ten percent of fifty: income added earlier also contributes to later income.
+
+This is an unconstrained accumulation model. Spending, capacity, decay or declining returns can change its behavior. Test those separately rather than interpreting exponential growth as an inevitable outcome of every reinforcing loop.

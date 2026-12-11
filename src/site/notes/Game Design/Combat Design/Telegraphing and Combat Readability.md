@@ -116,3 +116,11 @@ With a hit at 700 ms, identifying cue at 250 ms and two assumed durations of 200
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects whether the telegraph is available in time for the player to act.
 
 [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|Perception and awareness]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth detection]] distinguish internal information from the cues available to players.
+
+## Exercise: locate the consumed timing budget
+
+The timing tool now displays the cue, recognition and response phases along one timeline with the hit marked independently. At the default values, the assumed response completes at 650 ms, leaving 50 ms before the hit.
+
+Move the cue to 350 ms. The assumed response completes at 750 ms, fifty milliseconds too late. Moving the cue earlier or delaying the hit changes the budget, but neither guarantees players will identify the cue.
+
+If the cue itself occurs after the hit, the available time is negative before recognition even begins. Test that boundary deliberately. The model describes assumed sequential durations, not measured reaction times.

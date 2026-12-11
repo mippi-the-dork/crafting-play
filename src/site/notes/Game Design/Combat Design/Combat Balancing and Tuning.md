@@ -137,3 +137,11 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Positive damage, interval and health; first shot at one full interval; no misses or reloads.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Exercise: inspect the next hit-count threshold
+
+At 60 health and 19 damage, four hits are required. At 20 damage, three hits suffice. With a half-second interval and the first hit at time zero, the corresponding defeat times are 1.5 and 1 second.
+
+The breakpoint tool now displays the minimum integer damage needed to remove one hit from the current count. At one hit, there is no smaller positive hit count. This threshold assumes identical positive hits, no regeneration and no other damage.
+
+The graph uses discrete steps rather than connecting integer damage samples with sloping segments. See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios|rounding rules]] before applying the result to a game with fractional damage.

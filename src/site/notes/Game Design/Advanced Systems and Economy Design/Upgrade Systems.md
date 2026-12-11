@@ -123,3 +123,11 @@ Change the turn limit, rig price or required shipments. A longer horizon gives a
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Diminishing returns]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|bonus stacking]] help compare upgrade paths without accidentally introducing a second stacking rule.
+
+## Exercise: inspect when the investment repays its price
+
+The payback tool now graphs accumulated income and net income after the upgrade cost. At price 30, base income five and bonus three, eight turns produce 40 without the upgrade and 34 after its cost. At ten turns both yield 50. At eleven, the upgraded result is three credits higher.
+
+Set the bonus to zero and leave the price positive. No finite payback exists. Set the price to zero as well: the cost is recovered immediately, even though there is no incremental income.
+
+The model assumes the purchase is affordable initially and does not consume a turn. It measures net return, not cash affordability or the opportunity cost of another purchase. Compare these separately in a playable economy.

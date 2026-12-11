@@ -183,3 +183,7 @@ Ranked note sizes as inspection candidates, not maturity evidence. Reviewed eigh
 ## Repository quality pass 28
 
 Passes 25–27 CI succeeded (650–652). Review seven previously unreviewed mathematical lab renderers and associated model functions, improve each renderer and add seven targeted browser checks. Expand six companion chapters with prediction/edge-case exercises. Earlier tool source review count 35/49; 17 existing renderers improved since pass 20. No model changes, new labs, maturity promotions or XLSX modifications. Spreadsheet engine execution and direct visual review remain outstanding. Current CI pending.
+
+## Repository quality pass 29
+
+Review six additional older lab renderers and pure models, improve wave trigger timestamps and timeline, upgrade payback graph, cue timing timeline, integer damage breakpoint steps, reinforcing stock comparisons and effect overlap/peak readouts. Add six companion exercises and six browser label checks. Earlier source review count 41/49; 23 existing renderers improved since pass 20. Other reviewed renderers inspected preliminarily but not counted. Pass 28 CI in progress at initial check. Models and maturity records unchanged. Direct rendered inspection and spreadsheet engine audit remain outstanding.

@@ -91,3 +91,11 @@ effect-stacking
 Set duration to five ticks, reapplication to tick three and magnitude to two. At tick four, independent instances give magnitude four; refreshing gives two. At tick five, both give two. At tick eight, both have expired.
 
 The total magnitude-ticks measure the area under the effect timeline, not necessarily damage or healing. A real periodic effect needs separate tick, rounding, cap and trigger rules. Two effects with the same total can still affect different player decisions if their peaks and timing differ. Try simultaneous applications and a reapplication after expiration.
+
+## Exercise: compare peak and cumulative effect magnitude
+
+With duration five, second application at tick three and magnitude two, independent effects contribute twenty magnitude-ticks while refresh contributes sixteen. The peak magnitudes are four and two respectively. Reapply at tick five: there is no overlap, and both policies contribute twenty magnitude-ticks.
+
+The tool now reports the overlap duration and peak magnitude separately. An effect that reaches a higher peak may enable a different action even if another policy produces the same total over time.
+
+Magnitude-ticks do not establish actual damage without a periodic application contract. Test tick boundaries, rounding and caps in the real feature.
