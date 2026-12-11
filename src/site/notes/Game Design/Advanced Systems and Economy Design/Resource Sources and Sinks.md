@@ -101,3 +101,18 @@ The same input rates produce different outcomes because the storage constraint i
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
 
 [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental conditions]] can change access to resources, so test availability across world states.
+
+## Exercise: reconcile the ledger over several rounds
+
+In the storage model, set capacity five, income eight, desired spending six and rounds two. Starting stock is zero.
+
+| Policy | Actual spending | Overflow | Unmet spending | Final stock |
+|---|---:|---:|---:|---:|
+| Earn first | 10 | 6 | 2 | 0 |
+| Spend first | 5 | 6 | 7 | 5 |
+
+Both policies produce sixteen units. Verify that actual spending plus overflow plus final stock equals sixteen in each case. Unmet spending is not a sink because those units were never removed.
+
+Try raising capacity to eight. Predict which losses remain before adjusting the slider. Spending before earning still cannot meet the first request, even though the larger container can hold the incoming stock.
+
+Use this distinction when diagnosing a storage upgrade: more capacity addresses overflow, but does not automatically address the time at which a resource is needed.

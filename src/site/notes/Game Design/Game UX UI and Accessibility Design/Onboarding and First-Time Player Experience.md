@@ -130,3 +130,13 @@ This tiny demonstration illustrates the difference in task structure. It is not 
 - Celia Hodent, *The Gamer's Brain* (2017).
 
 An experienced player returning to an unfamiliar version needs different onboarding from a new player. See [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|Live Game Design Fundamentals]].
+
+## Exercise: vary the transfer task instead of repeating the answer
+
+Complete the guided shape exercise and then the independent target. Reset and repeat. Notice that a repeated run can become a memory test rather than a fresh assessment of rule learning.
+
+For a production tutorial about matching shapes, construct three transfer tasks: a new target with the same controls, a different arrangement of the available choices and a gameplay situation where the rule is useful without a direct instruction.
+
+Record the first independent choice, whether the player asks for help and whether they can explain the rule. Retain accessible control labels and any necessary accommodations. Removing answer prompts is not the same as removing all information.
+
+If the first task succeeds but the third fails, inspect whether the game communicates when the rule applies. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|player learning]].

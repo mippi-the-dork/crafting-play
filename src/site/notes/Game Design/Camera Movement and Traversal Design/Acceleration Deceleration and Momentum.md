@@ -134,3 +134,13 @@ This is constant braking on a flat unobstructed path, with no reaction delay, co
 ```play-lab
 stopping-distance
 ```
+
+## Exercise: reserve room for a delayed braking response
+
+Use the stopping-distance exercise with speed 6 m/s and braking 12 m/s². The ideal stopping distance is 1.5 m. If braking begins 0.2 seconds after the stop request and speed stays constant during that delay, the character travels another 1.2 m before braking.
+
+The combined distance is 2.7 m. A 2 m floor budget therefore supports the ideal brake but not the delayed response.
+
+Try speed 4 m/s at the same braking magnitude. Ideal braking takes about 0.67 m and the delay adds 0.8 m, for a total of about 1.47 m.
+
+The existing tool models braking only. Add response distance separately and reserve any clearance or safety margin. Test the actual controller rather than treating the calculated limit as a guaranteed safe platform dimension.

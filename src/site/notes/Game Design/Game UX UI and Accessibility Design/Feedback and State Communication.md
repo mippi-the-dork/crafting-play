@@ -124,3 +124,20 @@ For a related analytical lens, see [[Game Design/Frameworks & Models/Clarity Fra
 For a shared-load generator, distinguish which machine is currently active, how much capacity remains and how much the attempted machine requires. A generic rejection means the action didn't happen. It doesn't help the player distinguish an overloaded generator from a broken switch.
 
 If the design depends on discovering the exact reason, preserve the evidence through the attempt, and provide a safe way to repeat it. The [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|rejection feedback comparison]] separates whether useful information is available from the cost of trying again.
+
+## Represent uncertainty without presenting an unconfirmed outcome as fact
+
+A player requests a purchase while the result is pending. The interface can immediately acknowledge the input without showing a permanent item grant.
+
+```mermaid
+flowchart TD
+    A["Request sent"] --> B["Pending: acknowledge input"]
+    B --> C{"Result confirmed?"}
+    C -->|Success| D["Show granted item"]
+    C -->|Rejected| E["Show reason and next action"]
+    C -->|Unknown| F["Reconcile; avoid duplicate purchase"]
+```
+
+A timeout is not necessarily a rejection. If the outcome remains unknown, communicate that distinction and avoid encouraging another independent purchase until the result can be reconciled.
+
+Test the presentation with immediate, delayed, rejected and unknown results. Design the observable states with engineering rather than requiring a specific network implementation. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

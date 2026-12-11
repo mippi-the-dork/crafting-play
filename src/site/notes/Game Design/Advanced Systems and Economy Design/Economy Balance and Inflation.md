@@ -91,3 +91,16 @@ Start at 60 with target 30, income 10 and correction 0.5. The stock approaches t
 
 A live economy includes prior player investments and persistent balances. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] before changing reward rates.
 
+## Exercise: inspect the direction of a correction
+
+With starting stock 60, target 30 and income 10, set correction strength to 0.5 and rounds to one. The requested spending is 25, leaving 45. Set correction to one: spending becomes 40 and stock reaches 30. At correction 1.5, spending becomes 55 and stock falls to 15.
+
+The unclamped recurrence is:
+
+$$
+S_{t+1}-T=(1-k)(S_t-T)
+$$
+
+Here $S_t$ is stock, $T$ is target and $k$ is correction strength. In this simplified model, correction between zero and one approaches the target without alternating sides. Between one and two it alternates with shrinking deviations, provided spending remains within its bounds. The actual fixture clamps spending, which can change this behavior.
+
+This is a useful control-system analogy, not a prescription for imposing automatic sinks on players. Real spending depends on available purchases and player choices. See [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]].

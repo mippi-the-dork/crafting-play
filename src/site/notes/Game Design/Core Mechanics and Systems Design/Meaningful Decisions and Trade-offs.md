@@ -156,3 +156,11 @@ See [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechani
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013).
+
+## Compare the value of information before committing
+
+A player can spend two seconds inspecting a locked chest before choosing whether to use their only key. Half the chests contain a useful upgrade; the rest contain a reward worth less than keeping the key. If inspection reliably reveals the contents, the player can reserve the key for a worthwhile chest.
+
+The inspection is a decision with its own cost. In a safe room, spending two seconds may be trivial. During pursuit, those seconds might matter more than the key. If inspecting every chest is effectively free and always beneficial, consider revealing the information directly rather than requiring a repeated interaction.
+
+Test three situations: unlimited inspection time, a meaningful deadline and unreliable information. Record whether players inspect, what they learn and how it changes their commitment. See [[Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness|uncertainty]] for the distinction between information the player lacks and outcomes that have not yet been determined.

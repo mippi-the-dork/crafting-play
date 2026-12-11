@@ -159,3 +159,7 @@ Pass 20 CI 48704584573 succeeded. Expand twelve existing articles across mathema
 ## Repository breadth pass 22
 
 Expand twelve chapters across narrative, procedural content, AI and technical design. Add two vertical Mermaid diagrams, seven targeted exercises tied to existing lab source reviews, and worked fixtures for retrospective quest credit, relevant narrative profiles, accepted generation distributions, belief coverage, save migration and owner lifetime. Correctness evidence is limited to source inspection and arithmetic, not rendered tests or comprehensive page assessments. Record partial review evidence separately; no maturity promotions or runtime model changes. Pass 21 CI was still in progress at initial check; current CI pending.
+
+## Repository breadth pass 23
+
+Passes 21 and 22 CI succeeded (48708449314, 48709302519). Expand twelve articles across core mechanics, economy, 3Cs and UX. Add one vertical Mermaid diagram, six existing lab source reviews and targeted prediction exercises. Record five hash-bound partial maturity assessments for application only; other criteria remain unreviewed, and no public statuses or runtime models changed. Current CI and direct rendered review pending. Earlier tool source-review count: 17 of 49.

@@ -145,3 +145,13 @@ A chart of A against F makes the balance trajectory visible. Do not use the char
 - Joris Dormans, [*Integrating Emergence and Progression*](https://dl.digra.org/index.php/dl/article/view/593) (2011).
 
 [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|Spreadsheet models]] make assumptions and units inspectable. Use [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected value and distributions]] when outcomes depend on random events.
+
+## Exercise: distinguish a stable stock from satisfied demand
+
+Set the balance model to starting credits zero, income eight, spending target ten and five rounds. The closing balance is zero every round. Total income and actual spending are both 40, while unmet spending is ten.
+
+Repeat with starting credits ten. The final balance is again zero, but actual spending is 50 and unmet spending is zero.
+
+A chart showing only the final balance makes these cases appear equivalent. One player has met every spending target; the other has missed part of each target. In a game, the difference might represent missing repairs or supplies.
+
+If the requested expense is indivisible, partial payment is not a suitable model. Add a separate purchase rule in the spreadsheet rather than interpreting unmet credits as completed purchases. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|sources and sinks]].

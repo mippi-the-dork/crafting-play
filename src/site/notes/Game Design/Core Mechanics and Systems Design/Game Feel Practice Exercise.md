@@ -150,3 +150,17 @@ signal-bench
 The sheet uses the four original variants, a 20 ms tick, the legal window from tick 4 through tick 6 and an example press on tick 2. Green input cells let you change the timing parameters. The result table shows eligibility, acceptance and confirmation timing separately, and the second table enumerates all nine press times under each variant.
 
 This is a deterministic rule model, not a measurement of actual device or display latency. Use the paper exercise and the prototype instructions above to understand the assumptions and test the experience in play.
+
+## Compare response confirmation with input acceptance
+
+In the Signal Bench, select press tick 2, buffer lifetime 3 and opening tick 5. The request is accepted on tick 5. With confirmation delay 2, feedback arrives on tick 7, or 100 ms after the press. With zero confirmation delay, feedback arrives on tick 5, or 60 ms after the press.
+
+| Confirmation delay | Accepted tick | Confirmed tick | Total press-to-confirmation |
+|---:|---:|---:|---:|
+| 0 ticks | 5 | 5 | 60 ms |
+| 1 tick | 5 | 6 | 80 ms |
+| 2 ticks | 5 | 7 | 100 ms |
+
+Changing confirmation does not change eligibility in this model. Now reduce buffer lifetime to two ticks: the request expires before the legal window. Feedback timing cannot rescue an expired request.
+
+When reviewing a prototype, record the input, acceptance and first perceptible confirmation separately. The paper model cannot establish real device latency or the perceptual quality of feedback.

@@ -103,3 +103,13 @@ A retraction resets the clearance count. For this particular fixture, full 3 m c
 This is a scalar length test along a fixed path. It doesn't establish that a rotating rig or the swept recovery path is collision-free. If no valid pose exists, use the fallback policy rather than hiding the problem inside the interpolation.
 
 In the debug capture, show the requested rig, legal length, resolved pose and visibility tests separately. A visible camera position isn't proof that an enemy, exit or landing is readable. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|framing checks]] to test that second requirement.
+
+## Check what happens when the camera recovers at a junction
+
+A camera can satisfy collision clearance while moving through a pose that temporarily hides the next decision. Consider a character emerging from a narrow passage into a room with an enemy on the left and a mandatory exit on the right. A fast extension may reveal both quickly but produce a distracting change in framing; a slow extension may preserve comfort while delaying visibility.
+
+Construct two recovery variants using the same collision rules, character path and exit placement. Capture the moment the character clears the passage, the first frame each relevant subject is visible and the first moment the player can act on that information.
+
+Evaluate visibility before changing recovery speed. If the exit remains hidden even after the camera reaches its desired pose, the issue may be composition or level geometry instead.
+
+See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]].

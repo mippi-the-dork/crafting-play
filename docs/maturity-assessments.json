@@ -1,1 +1,57 @@
-{}
+{
+  "Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise.md": {
+    "sha256": "d964e414f8b4538f621b9ce804135b9b4683335d4dfc8bd800a428e5122e3437",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Added explicit press/accept/confirm comparison and expiry case; inspected Signal Bench control ranges and output fields."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation.md": {
+    "sha256": "a8f6f5fc4e7729240578f6ae27db07140764bbe9b2f8fc4ac1b06b1441c423ef",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Added two five-round balance cases with explicit spending and unmet demand; inspected balance renderer and its controls."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks.md": {
+    "sha256": "ce83d50d4ee1db6f1f5e7640007d26be452c3006ad68e331448308d8c346a213",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Added two-round storage ledger with both order policies and conservation calculation; inspected capacity renderer."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum.md": {
+    "sha256": "f0e35f5011acf9bea94793bb540e25e5e7f0e88c9ca532adb41c2a6bc8eee28f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Added numerical braking-plus-delay fixture, explicitly distinguishing the existing braking-only renderer."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
+    "sha256": "1327ca63dc8e6eae548d73be9ab81a609e952b6fe181b6974ab77320eeab4322",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Added a transferable learning exercise and independent-first-attempt test plan; inspected shape task renderer."
+    }
+  }
+}

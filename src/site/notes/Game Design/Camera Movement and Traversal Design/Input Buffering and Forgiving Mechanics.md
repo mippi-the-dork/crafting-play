@@ -98,3 +98,19 @@ The last policy requires rules for multiple valid requests, consumption and any 
 A 100 ms window represents about six 60 Hz intervals or three 30 Hz intervals. That doesn't mean an implementation using a fixed number of rendered frames will behave consistently across both rates. Record time in a defined clock and test on different frame rates and update schedules.
 
 Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state transitions]] to define permissions and [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|the timing fixture]] to check exact boundaries. Forgiveness should hide incidental timing friction, not silently remove the commitment that makes a decision interesting.
+
+## Preserve the target of a buffered interaction
+
+A player presses Interact while facing a closed door during a short recovery animation. Before the request can execute, the character turns toward a nearby lever. Should the buffered request open the door or activate the lever?
+
+| Policy | Result when facing changes |
+|---|---|
+| Capture target at press | Revalidate the original door |
+| Resolve target at execution | Evaluate the newly faced lever |
+| Cancel on target change | Reject the pending request |
+
+The appropriate rule depends on what the input communicates. A button associated with an explicit door prompt is different from a general interaction command. Capturing the target does not grant permanent permission; the door might become locked or move out of reach before execution.
+
+Test target destruction, range changes and replacement prompts during the buffer interval. Make the selected policy visible enough that the player can predict what their action will do.
+
+See [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design|interaction design]].

@@ -170,3 +170,13 @@ The wider [[Game Design/Game Design Production and Collaboration/Game Design Doc
 For movement and traversal, the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] provides an example of a shared specification spanning character, camera, controls and level geometry.
 
 For agent-specific behavior, [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|agent contracts]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI verification]] help separate intent, knowledge, decisions and execution.
+
+## Define what remains true across every valid outcome
+
+A feature specification often lists examples without stating the rule that all examples must preserve. For a transferable resource, one such invariant might be that moving stock between two containers does not create or destroy it.
+
+Start with eight units in A and two in B. B can hold five. Request a transfer of four units. Under partial transfer, A ends with five and B with five. Under all-or-nothing transfer, A remains at eight and B at two. Both preserve the total of ten, but only one meets the intended transfer policy.
+
+Specify invariants alongside the policy. Test zero quantity, insufficient stock, insufficient capacity and a repeated request. A conservation check catches duplication even when the UI looks correct; it cannot tell you whether partial transfer is desirable.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

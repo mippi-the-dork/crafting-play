@@ -90,3 +90,13 @@ Record the intended demand and the nuisance demand before changing the interface
 ## Further reading
 
 - Celia Hodent, *The Gamer's Brain* (2017).
+
+## Keep the information available after an interruption
+
+A player opens a map to inspect a destination, then receives an urgent combat cue. Closing the map may be the correct immediate response, but reopening it at the default zoom and location introduces avoidable reconstruction work.
+
+Test a comparison between resetting the map and restoring its previous location, zoom and selected destination. Record how long it takes to resume the original task and whether the player can still identify the destination.
+
+Restoration must account for changed facts. If the destination is removed during the interruption, preserve the nearest useful context and explain the change rather than displaying an invalid selection.
+
+The design goal is not to eliminate every interruption. It is to preserve useful task context when interruption isn't itself the intended challenge. See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|menu navigation]].
