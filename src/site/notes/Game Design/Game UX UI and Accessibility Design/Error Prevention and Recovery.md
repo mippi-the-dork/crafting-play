@@ -85,6 +85,14 @@ Automatically correcting a bad machine combination can be useful in a tool whose
 
 Try a reversible rejection that keeps valid settings and explains the constraint instead. Keep the safeguard if the original action could cause serious unintended loss. Learning the rule isn't a reason to remove essential access or recovery options. See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]].
 
+## Interactive exercise: Undo eligibility bench
+
+```play-lab
+undo-contract
+```
+
+Equip B, then Undo. Repeat the equipment change, sell A and attempt Undo again. The old record still identifies A, but ownership no longer permits restoration. Notice that the rejected action leaves B equipped. Closing the bench clears the undo record. This fixture deliberately allows an invalid Undo request so you can inspect the rejection; a production interface may disable it and explain why. Compare the feedback to the actual eligibility rule, not merely whether the button was pressed.
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).

@@ -102,6 +102,21 @@ Consider the cost of being wrong as well as the cost of the work. If a proposed 
 
 Record whether the team is approving a production change, authorizing an experiment or accepting a limitation. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes|managing changes]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research hypotheses]].
 
+## Decide when to stop refining a feature
+
+A feature can be functioning correctly and still have a long list of plausible improvements. Don't confuse that list with work that should be done now. Compare each proposal against the opportunity cost of leaving another part of the game untouched.
+
+| Proposal | Evidence needed before committing |
+|---|---|
+| Fix a progression blocker | Reproduction and expected behavior |
+| Improve feedback for a frequently misread action | Observed misinterpretation and a testable alternative |
+| Add another optional mode | A distinct player need or design question |
+| Polish an already legible interface | A demonstrated quality gap relative to other priorities |
+
+A useful stopping condition states what must be true for a feature to serve its purpose: the core task is achievable, important state is readable, failure can be understood, and known blockers are addressed. Remaining ideas can stay in the backlog. Reopen the feature when evidence justifies it.
+
+For a small example of workflow opportunity cost, use [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption#Interactive exercise: Workflow cost comparison|the workflow cost exercise]]. A similar principle applies to design effort: faster iteration on one feature is not necessarily the best use of the next available day.
+
 ## Further reading
 
 - Pejman Mirza-Babaei, [*Reporting user research findings to the development team*](https://academic.oup.com/book/26677/chapter-abstract/195460088) (2018), in *Games User Research*.

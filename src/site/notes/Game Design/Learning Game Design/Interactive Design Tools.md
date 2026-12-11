@@ -85,6 +85,14 @@ Start with a question, predict the result, change one condition and compare what
 | [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Transaction debugger]] | Test cancellation and duplicate requests. |
 | [[Game Design/Multiplayer Design/Cooperative Game Mechanics\|Cooperative coordination]] | Compare complementary actions. |
 
+## Interface behavior and production workflows
+
+| Tool | What to explore |
+|---|---|
+| [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery#Interactive exercise: Undo eligibility bench\|Undo eligibility bench]] | Test ownership changes and the limits of recovery. |
+| [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation#Interactive exercise: Focus restoration\|Focus restoration]] | Preserve item identity when a menu changes. |
+| [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption#Interactive exercise: Workflow cost comparison\|Workflow cost comparison]] | Compare total work and time per correct output. |
+
 ## Player understanding and evidence
 
 | Tool | What to explore |

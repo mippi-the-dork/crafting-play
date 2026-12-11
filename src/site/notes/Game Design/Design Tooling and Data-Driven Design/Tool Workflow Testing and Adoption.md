@@ -76,3 +76,14 @@ Measure comparable output quality and record which work is recurring versus a on
 Track blocked tasks as well as completed tasks. A tool that is fast on supported content but cannot handle a necessary encounter may force the team to maintain two workflows indefinitely.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tool investment estimates]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|production scoping]] when deciding whether to extend, simplify or retire the tool.
+
+## Interactive exercise: Workflow cost comparison
+
+```play-lab
+workflow-cost
+```
+
+Compare the previous ten-correct-output workflow (240 minutes) with the new authoring, repair and QA costs. Lowering authoring time alone doesn't prove the new workflow is better. Reduce the number of correct outputs to investigate how failed output changes time per correct result. Zero correct outputs makes that metric undefined, not zero.
+
+Use comparable tasks, representative content and equivalent quality criteria. Record one-time implementation costs separately from recurring workflow costs. The fixture is an accounting model, not a prediction of actual staff productivity.
+

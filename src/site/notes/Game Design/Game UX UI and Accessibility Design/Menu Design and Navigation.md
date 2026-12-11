@@ -75,6 +75,14 @@ Microsoft's [XAG 112](https://docs.xbox.com/build/game-principles/accessibility/
 
 Use [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Equipment Bench]] to model a small flow before adding more screens.
 
+## Interactive exercise: Focus restoration
+
+```play-lab
+focus-restoration
+```
+
+Open details for B, remove it while inspecting it, then return. The model restores C, the next item in the original order. Repeat with C to observe the previous-item fallback. Returning without removing anything preserves identity. The fixture displays a logical focus target using button selection state, rather than moving actual browser keyboard focus. In production, verify both the stored identity and real input focus. Test content refreshes while a modal is open, and don't silently activate the fallback item.
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [112](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation) (UI navigation) and [114](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-114-ui-context) (UI context).

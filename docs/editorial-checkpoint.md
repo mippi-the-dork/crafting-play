@@ -147,3 +147,7 @@ Add Branching patrol and Competing contracts alternate scenarios with direct spa
 ## Playable mechanical pass 19
 
 Add Power allocation and Twin gates alternate scenarios, explicit action commitments, outcome previews, bounded solution analysis and browser mastery paths. Counts: grid 1774/86, twin 366/6. Preserve original scenarios and maturity assessments. Previous passes 17 and 18 CI still running at initial check; current CI and direct visual inspection pending.
+
+## Repository breadth pass 20
+
+Passes 17–19 CI completed successfully (48694236693, 48694758644, 48695203966). Pause repeated expansion of the six playable challenges. Add three compact teaching fixtures to previously uncovered UX/tooling articles: Undo eligibility bench, Focus restoration and Workflow cost comparison. Add supporting instructions, directory entries, model tests and two browser scenarios. Expand Prioritizing Design Changes with a stopping-condition and opportunity-cost discussion. Registry verified at 58. The rest of the 49 earlier tools have not yet been individually audited in this pass. Future work should rotate across subject areas, prioritize article gaps and verify maturity rather than repeatedly expanding one fixture. Existing maturity classifications unchanged; current CI pending.
