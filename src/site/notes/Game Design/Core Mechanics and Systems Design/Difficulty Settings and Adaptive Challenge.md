@@ -53,7 +53,7 @@ flowchart TD
     A["Observe eligible attempts"] --> B["Evaluate evidence"]
     B --> C{"Enough evidence?"}
     C -->|"No"| A
-    C -->|"Yes"| D["Choose bounded adjustment"]
+    C -->|"Yes"| D["Choose bounded adjustment or keep current rules"]
     D --> E["Apply at agreed boundary"]
     E --> F["Observe subsequent attempts"]
     F --> B
@@ -61,7 +61,7 @@ flowchart TD
 
 Define minimum evidence, permitted changes, limits, timing and whether the player can decline or override assistance. Use different entry and exit thresholds or a minimum interval between changes if repeated switching would undermine predictability.
 
-As a paper example, consider adjustments only after three completed attempts at the same encounter. If at least two fail, offer a wider response window. Do not include abandoned attempts as failures unless the intended rule explicitly treats them that way. This example illustrates a policy, not a validated method of estimating ability.
+As a paper example, consider adjustments only after three completed attempts at the same encounter. If at least two fail, offer a wider response window. Count the most recent three eligible attempts only, and evaluate after each eligible completion. A declined offer leaves the current rules unchanged. Do not include abandoned attempts as failures unless the intended rule explicitly treats them that way. Define a separate cooldown or suppression policy before shipping repeated offers. This example illustrates a policy, not a validated method of estimating ability.
 
 ## Exercise: compare assistance against the intended challenge
 

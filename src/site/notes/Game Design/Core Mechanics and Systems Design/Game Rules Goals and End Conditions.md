@@ -31,7 +31,7 @@ Separate the terminal state from the presentation that follows it. A result scre
 
 ```mermaid
 flowchart TD
-    A["Activity active"] --> B["Resolve eligible action"]
+    A["Activity active"] --> B["Resolve action or terminal event"]
     B --> C["Update activity state"]
     C --> D{"End condition met?"}
     D -->|"No"| A
@@ -43,7 +43,7 @@ flowchart TD
 
 Suppose a delivery challenge lasts ten turns. Delivering the final item on turn ten and exhausting the time budget happen during the same resolution. If success checks happen before the delivery commits, the player may lose despite completing the intended task.
 
-One possible contract is to resolve the tenth action, evaluate all completion requirements, then fail if the limit is reached without success. Another is to establish a deadline that excludes actions beginning at a particular boundary. Neither should be an accidental consequence of callback order.
+One possible contract is to resolve the tenth action, evaluate all completion requirements, then fail if the limit is reached without success. A rejected action does not consume a turn in this example. An independent terminal event, such as voluntary abandonment, can also end the activity without an accepted action. Another is to establish a deadline that excludes actions beginning at a particular boundary. Neither should be an accidental consequence of callback order.
 
 | Situation | Expected outcome under the first policy |
 |---|---|

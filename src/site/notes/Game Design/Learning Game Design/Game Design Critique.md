@@ -26,7 +26,7 @@ See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|o
 
 ## Examine a decision in context
 
-Imagine a stealth game in which a guard follows a predictable route through a corridor. Waiting eight seconds guarantees a safe crossing. Moving immediately requires a resource that the player may need later.
+Imagine a stealth game in which a guard follows a predictable route through a corridor. Assume waiting eight seconds guarantees a safe crossing and has no other cost in this fictional example. Moving immediately spends one limited resource that the player may need later.
 
 If the experience is about patience and careful observation, waiting can be exactly the intended solution. If the game promises tense choices under time pressure, guaranteed safe waiting without a meaningful cost may undermine that experience.
 
@@ -46,7 +46,7 @@ If possible, construct a small fixture. Do not claim that a change would improve
 
 Choose a short activity in a game you understand. Play it with at least two reasonable approaches. Note the rules you can establish, the information available before each decision and the consequences you observe.
 
-Write one thing the design does well, one possible contradiction with its apparent purpose and two alternatives. For each alternative, state an observation that would lead you to reject it.
+Write one thing the design does well, one possible contradiction with its apparent purpose and two alternatives. For each alternative, state an observation that would lead you to reject it. For instance, if the goal is to create urgency, a deadline that still leaves waiting as the cheapest safe approach may not change the decision. If a second crossing route makes the existing route irrelevant, it may remove a useful choice rather than add one.
 
 ```
 Game and activity:

@@ -134,6 +134,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Game Rules Goals and End Conditions.md",
+      "sha256": "d19366a7e48022fcd50d8f597aaf148d39aa299c513ef06fbbfebdf348ab779b",
+      "url": "/game-design/core-mechanics-and-systems-design/game-rules-goals-and-end-conditions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions.md",
+      "sha256": "711f239f35a47f86e61fdbe4c58404e7e48a17b9b79aec59df9d46d5e06c1c97",
+      "url": "/game-design/core-mechanics-and-systems-design/game-modes-and-activity-transitions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge.md",
+      "sha256": "609fce1bb46797243be9d212e24eaf9d9a439b68a8453685596a0696dd5c1691",
+      "url": "/game-design/core-mechanics-and-systems-design/difficulty-settings-and-adaptive-challenge/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Learning Game Design/Game Design Critique.md",
+      "sha256": "a9fad41022e54689616ccd119ffd3436d0cc8a20255997b5b48f00f25c2f54d8",
+      "url": "/game-design/learning-game-design/game-design-critique/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

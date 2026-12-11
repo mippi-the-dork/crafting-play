@@ -35,7 +35,9 @@ flowchart TD
     A["Request activity entry"] --> B{"Entry eligible?"}
     B -->|"No"| C["Explain rejection"]
     B -->|"Yes"| D["Prepare activity state"]
-    D --> E["Activate activity rules"]
+    D --> I{"Preparation successful?"}
+    I -->|"No"| J["Recover entry state"]
+    I -->|"Yes"| E["Activate activity rules"]
     E --> F["Resolve outcome or leave"]
     F --> G["Commit allowed persistent effects"]
     G --> H["Restore destination activity"]
@@ -47,7 +49,7 @@ Specify the recovery path when initialization fails. Do not consume an entry cos
 
 Suppose a player enters practice with five campaign potions. Practice supplies three temporary potions. The player uses two, leaving one. On returning to the campaign, the persistent potion count should remain five if practice is explicitly isolated.
 
-Now consider a challenge with an earned reward. It may grant one persistent potion at completion. Returning should leave six, not overwrite the campaign inventory with the challenge inventory. A temporary loadout and a permitted persistent reward are separate operations.
+Now consider a challenge with an earned reward. It may grant one persistent potion at completion. Returning should leave six, not overwrite the campaign inventory with the challenge inventory. This assumes no other persistent inventory change and that the reward is committed exactly once. A repeated delivery of the same result must not grant another potion. A temporary loadout and a permitted persistent reward are separate operations.
 
 Test entry rejection, interruption during loading, voluntary departure, successful completion, duplicate reward delivery and save restoration. See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|saved state]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] for the underlying contracts.
 

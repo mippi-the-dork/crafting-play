@@ -288,5 +288,121 @@
       "presentation": "Pending rendered chart, table, interactive control and worksheet inspection. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Introductory measurement scope appropriately bounded; directs advanced inference to qualified research."
     }
+  },
+  "Game Design/Core Mechanics and Systems Design/Game Rules Goals and End Conditions.md": {
+    "sha256": "d19366a7e48022fcd50d8f597aaf148d39aa299c513ef06fbbfebdf348ab779b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed full source; distinguished personal goals, required state, terminal event, committed outcome and presentation. Clarified rejected-action turn policy and non-action terminal events.",
+      "depth": "Covers open-ended activities, simultaneous completion/deadline conditions and terminal commitment.",
+      "application": "Six-action paper exercise and last-action, abandonment and duplicate-result test list.",
+      "examples": "Rescue contract distinguishes optional salvage from required three crew; four delivery boundary cases under resolve-first rule.",
+      "verification": "Independent enumeration of terminal rules: final item on turn 9 or 10 succeeds; missing item at end 10 fails; post-terminal action leaves result unchanged; rejected action consumes no turn. Hypothetical contract, not a runtime test.",
+      "readability": "Reviewed full note and aligned diagram with terminal events outside accepted actions.",
+      "references": "Original fictional contracts and general design guidance, no external empirical or attributed claims.",
+      "completeness": "Supports specifying bounded activity completion, optional achievement, failure and result recording; transition design linked.",
+      "integration": "Verified 7 qualified internal page destinations against current repository tree; no section-fragment links in note.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added hash-bound capture request."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions.md": {
+    "sha256": "711f239f35a47f86e61fdbe4c58404e7e48a17b9b79aec59df9d46d5e06c1c97",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed full note; scope distinguishes local 3Cs from activity rules and temporary state from permitted persistent writes. Added failed preparation and exactly-once reward assumptions.",
+      "depth": "Covers admission, initialization, state ownership, failure recovery, party departure and persistence.",
+      "application": "Copy-ready mode-boundary contract and repeatable paper transition exercise.",
+      "examples": "Five persistent potions unchanged by three temporary potions minus two; earned persistent reward adds one.",
+      "verification": "Recomputed practice 5 persistent/1 temporary at exit, campaign 5; challenge reward 5+1=6; replay of same reward must leave 6. No executable game claimed.",
+      "readability": "Aligned entry diagram with stated recovery path and clarified persistent reward assumptions.",
+      "references": "Original fictional examples, no attributed or empirical claims.",
+      "completeness": "Covers intended activity-level transition contract, including failure and duplicate results; multiplayer and save implementation linked.",
+      "integration": "Verified 6 qualified internal page destinations against current repository tree; no section-fragment links in note.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added hash-bound capture request."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge.md": {
+    "sha256": "609fce1bb46797243be9d212e24eaf9d9a439b68a8453685596a0696dd5c1691",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed full source; difficulty is contextual, adjustment is not a validated measure of ability. Clarified no-change choice and rolling sample boundary.",
+      "depth": "Separates execution, planning, resources, punishment, attention, accessibility, setting application and bounded adaptation.",
+      "application": "Controlled comparison of three assistance approaches plus supported-option contract.",
+      "examples": "Health 100/130, damage 25, one/two hits per opening; current-health preservation vs fractional preservation; three-attempt assistance example.",
+      "verification": "Independent ceilings: ceil(100/25)=4, ceil(130/25)=6; openings 2,3,6; 30/100*130=39. Enumerated eight binary three-attempt patterns: four satisfy at least two failures; abandoned attempts excluded. No claim of empirical adaptive performance.",
+      "readability": "Reviewed full note; made evidence window and possible no-change outcome explicit.",
+      "references": "Original hypothetical examples and nonempirical design guidance; no attributed claims.",
+      "completeness": "Supports adjustment selection, boundaries, eligible evidence and controlled tests; not an implementation of ability estimation.",
+      "integration": "Verified 7 qualified internal page destinations against current repository tree; no section-fragment links in note.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added hash-bound capture request."
+    }
+  },
+  "Game Design/Learning Game Design/Game Design Critique.md": {
+    "sha256": "a9fad41022e54689616ccd119ffd3436d0cc8a20255997b5b48f00f25c2f54d8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Reviewed full source; separates observation, interpretation, evaluation, hypothesis and proposal; clarified assumed waiting cost.",
+      "depth": "Considers inferred intent, competing purposes, surrounding systems, trade-offs and limits of simplified fixtures.",
+      "application": "Repeatable two-approach critique exercise and copy-ready record.",
+      "examples": "Fictional stealth case illustrates the same behavior under patience versus urgency goals; explicit rejection examples.",
+      "verification": "Checked logical consistency of waiting versus spending under stated assumptions: free safe waiting may dominate for resource conservation absent time pressure; time-sensitive goals may reverse preference. No empirical playtest claimed.",
+      "readability": "Reviewed complete text; clarified hypothetical assumptions and concrete disconfirming observations.",
+      "references": "Original fictional scenario and method; no external attributed claim.",
+      "completeness": "Supports introductory critique without assuming developer intent or claiming prototype evidence proves shipped-game improvement.",
+      "integration": "Verified 7 qualified internal page destinations against current repository tree; no section-fragment links in note.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added hash-bound capture request."
+    }
   }
 }
