@@ -279,24 +279,24 @@
   function salvageMastery(s){return salvageGoal(s)&&s.cash>=7;}
   function salvageAnalysis(s){const actions=salvageActions(s);if(!actions.length)return {wins:Number(salvageGoal(s)),mastery:Number(salvageMastery(s))};return actions.reduce((r,a)=>{const n=salvageAnalysis(salvageStep(s,a));return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
   // Circuit: each action consumes one turn, then the powered load is evaluated.
-  function circuitStart(){return {turn:0,feed:false,cool:false,pump:false,charge:0,trips:0};}
-  function circuitActions(s){return s.turn>=6||s.charge>=3?[]:["Toggle feed","Toggle cooling","Toggle pump","Wait"];}
-  function circuitStep(s,a){if(!circuitActions(s).includes(a))return s;let feed=s.feed,cool=s.cool,pump=s.pump,charge=s.charge,trips=s.trips;if(a==="Toggle feed")feed=!feed;if(a==="Toggle cooling")cool=!cool;if(a==="Toggle pump")pump=!pump;if(feed&&pump){if(cool)charge++;else{feed=false;trips++;}}return {turn:s.turn+1,feed,cool,pump,charge,trips};}
-  function circuitGoal(s){return s.charge>=3;}
-  function circuitMastery(s){return circuitGoal(s)&&s.trips===0&&s.turn<=5;}
+  function circuitStart(config={}){return {turn:0,feed:false,cool:false,pump:false,charge:0,trips:0,config:{limit:config.limit??6,target:config.target??3,power:config.power??2,trip:config.trip??true}};}
+  function circuitActions(s){return s.turn>=s.config.limit||s.charge>=s.config.target?[]:["Toggle feed","Toggle cooling","Toggle pump","Wait"];}
+  function circuitStep(s,a){if(!circuitActions(s).includes(a))return s;let feed=s.feed,cool=s.cool,pump=s.pump,charge=s.charge,trips=s.trips;if(a==="Toggle feed")feed=!feed;if(a==="Toggle cooling")cool=!cool;if(a==="Toggle pump")pump=!pump;if(feed&&pump){if(cool&&s.config.power>=2)charge++;else if(s.config.trip){feed=false;trips++;}}return {...s,turn:s.turn+1,feed,cool,pump,charge,trips};}
+  function circuitGoal(s){return s.charge>=s.config.target;}
+  function circuitMastery(s){return circuitGoal(s)&&s.trips===0&&s.turn<=s.config.limit-1;}
   // Both agents choose one action, resolved from the old positions simultaneously.
-  function bridgeStart(){return {turn:0,a:0,b:0};}
-  function bridgeActions(s){return s.turn>=5||(s.a===2&&s.b===2)?[]:["Advance","Hold","Wait"];}
-  function bridgeStep(s,a,b){if(!bridgeActions(s).includes(a)||!bridgeActions(s).includes(b))return s;const move=(p,act,q,other)=>act!=="Advance"||p===2?p:p===0?1:q===1&&other==="Hold"||q===2?2:p;return {turn:s.turn+1,a:move(s.a,a,s.b,b),b:move(s.b,b,s.a,a)};}
+  function bridgeStart(config={}){return {turn:0,a:0,b:0,config:{limit:config.limit??5,latch:config.latch??true,remote:config.remote??false}};}
+  function bridgeActions(s){return s.turn>=s.config.limit||(s.a===2&&s.b===2)?[]:["Advance","Hold","Wait"];}
+  function bridgeStep(s,a,b){if(!bridgeActions(s).includes(a)||!bridgeActions(s).includes(b))return s;const move=(p,act,q,other)=>act!=="Advance"||p===2?p:p===0?1:(q===1&&other==="Hold")||(q===2&&(s.config.latch||(s.config.remote&&other==="Hold")))?2:p;return {...s,turn:s.turn+1,a:move(s.a,a,s.b,b),b:move(s.b,b,s.a,a)};}
   function bridgeGoal(s){return s.a===2&&s.b===2;}
   function bridgeMastery(s){return bridgeGoal(s)&&s.turn<=3;}
   function challengeCount(s,actions,step,goal,mastery){const legal=actions(s);if(!legal.length)return {wins:Number(goal(s)),mastery:Number(mastery(s))};return legal.reduce((r,a)=>{const n=challengeCount(step(s,a),actions,step,goal,mastery);return {wins:r.wins+n.wins,mastery:r.mastery+n.mastery};},{wins:0,mastery:0});}
   function circuitAnalysis(s){return challengeCount(s,circuitActions,circuitStep,circuitGoal,circuitMastery);}
   function bridgePairs(s){return bridgeActions(s).flatMap(a=>bridgeActions(s).map(b=>[a,b]));}
   function bridgeAnalysis(s){return challengeCount(s,bridgePairs,(s,p)=>bridgeStep(s,...p),bridgeGoal,bridgeMastery);}
-  function workshopStart(config={}){const cap=config.cap??4,heavy=config.heavy??3,recovery=config.recovery??1;return {turn:0,enemies:[],roles:[],peak:0,recovery:0,rest:0,config:{cap,heavy,recovery}};}
+  function workshopStart(config={}){const cap=config.cap??4,heavy=config.heavy??3,recovery=config.recovery??1;return {turn:0,enemies:[],roles:[],peak:0,recovery:0,rest:0,config:{cap,heavy,recovery,rushLife:config.rushLife??2,rangedLife:config.rangedLife??3,heavyLife:config.heavyLife??2}};}
   function workshopActions(s){return s.turn>=5?[]:["Rush","Ranged","Heavy","Rest"];}
-  function workshopStep(s,a){if(!workshopActions(s).includes(a))return s;const enemies=s.enemies.map(e=>({...e,left:e.left-1})).filter(e=>e.left>0);const spec={Rush:[2,2],Ranged:[1,3],Heavy:[s.config.heavy,2]}[a];if(spec)enemies.push({role:a,pressure:spec[0],left:spec[1]});const pressure=enemies.reduce((n,e)=>n+e.pressure,0);return {config:s.config,turn:s.turn+1,enemies,roles:spec?[...new Set([...s.roles,a])]:s.roles,peak:Math.max(s.peak,pressure),recovery:s.recovery+Number(pressure===0),rest:s.rest+Number(a==="Rest")};}
+  function workshopStep(s,a){if(!workshopActions(s).includes(a))return s;const enemies=s.enemies.map(e=>({...e,left:e.left-1})).filter(e=>e.left>0);const spec={Rush:[2,s.config.rushLife],Ranged:[1,s.config.rangedLife],Heavy:[s.config.heavy,s.config.heavyLife]}[a];if(spec)enemies.push({role:a,pressure:spec[0],left:spec[1]});const pressure=enemies.reduce((n,e)=>n+e.pressure,0);return {config:s.config,turn:s.turn+1,enemies,roles:spec?[...new Set([...s.roles,a])]:s.roles,peak:Math.max(s.peak,pressure),recovery:s.recovery+Number(pressure===0),rest:s.rest+Number(a==="Rest")};}
   function workshopGoal(s){return s.turn===5&&s.roles.length===3&&s.peak<=s.config.cap&&s.recovery>=s.config.recovery;}
   function workshopMastery(s){return workshopGoal(s)&&s.peak<=s.config.cap-1;}
   function workshopAnalysis(s){return challengeCount(s,workshopActions,workshopStep,workshopGoal,workshopMastery);}

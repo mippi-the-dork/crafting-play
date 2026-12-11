@@ -101,6 +101,10 @@ Try overlapping Rush and Heavy, then compare separating them with rest. A rest r
 
 The default scenario is the authored challenge. Adjust the pressure limit, Heavy pressure or required empty beats to start a fresh experimental run. Mastery remains one pressure unit below the selected limit. Set the limit to two with Heavy pressure three: the mandatory Heavy role makes the objective impossible, regardless of sequencing. Lower Heavy pressure or relax the limit and compare solution counts. Changing a parameter restarts the run; Reset restores the original challenge. Counts describe action sequences, not difficulty or distinct encounter experiences.
 
+### Experiment with threat lifetimes
+
+The rules panel now also changes each enemy lifetime independently. A one-beat threat expires before the next role enters, so it cannot overlap a subsequent role. With all lifetimes set to one, Rest always creates an empty beat. Compare the solution counts with the original durations. This isolates temporal overlap from individual enemy pressure. Changing a setting restarts the run; Reset restores all authored values.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).

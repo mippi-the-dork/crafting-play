@@ -111,6 +111,10 @@ Try advancing both together from Switch. Neither crosses. Coordinate a holder an
 
 The simultaneous resolution rule prevents one player's arrival from retroactively satisfying another player's crossing requirement. The permanent latch makes the dependency recoverable: the first crossing changes the rules for the remaining player. Without that latch or another way to transfer the holding responsibility, the second participant could become stranded. Compare both advancing from the switch with one holding and the other advancing. Distinguish the action selected from the action's actual effect. The five-turn deadline allows recovery from some coordination mistakes; mastery makes the minimum sequence matter.
 
+### Experiment with the design
+
+Change the turn limit, permanent latch and far-side hold rule. Without the latch or far-side holding, the first crossing strands the remaining player: no winning sequence exists. Enable far-side holding to restore completion by requiring the first player to actively support the second crossing. Compare both versions with the original latch. Mastery remains three turns. The change illustrates how an apparently small dependency can make a system impossible or introduce meaningful role switching.
+
 ## Further reading
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).

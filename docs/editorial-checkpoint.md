@@ -131,3 +131,7 @@ Harden Circuit Works device and wire dimensions and grid placement in runtime; a
 ## Playable quality pass 15
 
 Previous workflow 48639918576 completed successfully, including Circuit Works rendered geometry checks. Add collapsible rule experiments for Cargo Junction, Watchtower and Salvage Station; preserve default counts (147/9, 58/4, 26/13) by executing the authored models. Add variant tests, browser impossible/mastery scenarios and article design analysis. Storage, travel delay and branching routes remain future work. No maturity promotions. Current CI and visual verification pending.
+
+## Playable quality pass 16
+
+Previous CI 48688009649 succeeded. Add circuit capacity/charge/deadline/overload experiments, bridge latch/remote hold/deadline experiments, and independent threat lifetimes. Consolidate Workshop settings into shared collapsible panel. Execute default model counts unchanged; add impossible configurations and restoration browser scenarios. No maturity promotions. Timeline editing and new spatial routes remain outstanding. Current CI pending.
