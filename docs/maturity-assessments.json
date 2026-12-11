@@ -29,47 +29,119 @@
     }
   },
   "Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation.md": {
-    "sha256": "a8f6f5fc4e7729240578f6ae27db07140764bbe9b2f8fc4ac1b06b1441c423ef",
+    "sha256": "28b85ad31c87730c59b9f41b5c0c2af409c3b2ff4811615e0def17b15ed81793",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Added two five-round balance cases with explicit spending and unmet demand; inspected balance renderer and its controls."
+      "accuracy": "Reconciled ten-round partial-spend ledger: 140 spent, 10 unmet, 0 closing; alternate 100 spent, 40 closing. Inspected Foundry formulas and clarified fixed income ordering.",
+      "depth": "Distinguishes state/history counts, player behavior assumptions, partial versus indivisible purchases and unmet demand.",
+      "application": "Column-by-column Foundry and resource-balance spreadsheet recipes plus comparative exercise.",
+      "examples": "Independently evaluated ten-round and five-round examples and four-round ledger.",
+      "verification": "Worked arithmetic checked; actual Foundry sheet and downloadable XLSX execution pending.",
+      "readability": "Clarified when the balance first falls short and removed repeated partial-payment caveat.",
+      "integration": "Qualified page targets and resource-balance.xlsx source path checked.",
+      "references": "Named books, paper and external spreadsheet present; exact access and source contents pending.",
+      "presentation": "Direct rendered inspection and workbook display pending.",
+      "completeness": "Covers introductory deterministic ledger, comparison and limits; linked probability and playtesting topics."
     }
   },
   "Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks.md": {
-    "sha256": "ce83d50d4ee1db6f1f5e7640007d26be452c3006ad68e331448308d8c346a213",
+    "sha256": "9b6551edfa165e98a709981e5862a0e349a609a442cac36d0b1d7005d5e2ca78",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Added two-round storage ledger with both order policies and conservation calculation; inspected capacity renderer."
+      "accuracy": "Checked source, sink, transfer and conversion definitions against accounting boundary; ledger examples reconcile 123, 98 and 108.",
+      "depth": "Addresses reward rate assumptions, transfer fees, refunds, capacity and ordering.",
+      "application": "Five-session accounting exercise and two-order storage fixture.",
+      "examples": "Recomputed both two-round ledgers, including overflow and unmet demand, and one-round case.",
+      "verification": "Recalculated source examples against inspected resourceCapacity ordering; conservation independently checked.",
+      "readability": "Clarified that spending-first requests are unmet, not removed resources; source/sink classification qualified by boundary.",
+      "integration": "All qualified source targets verified.",
+      "references": "Two named books present; publication metadata and access not independently verified.",
+      "presentation": "Direct rendered Mermaid, tables and lab inspection pending.",
+      "completeness": "Covers intended accounting task, economic purpose and limitations; inflation separately linked."
     }
   },
   "Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum.md": {
-    "sha256": "f0e35f5011acf9bea94793bb540e25e5e7f0e88c9ca532adb41c2a6bc8eee28f",
+    "sha256": "c3252e0fcd355482130ebe97ce733bc292206cdfa241f2cfb288cf954b52e76a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Added numerical braking-plus-delay fixture, explicitly distinguishing the existing braking-only renderer."
+      "accuracy": "Checked constant acceleration/braking equations, half-life samples, reversal displacement and delayed-stop budget.",
+      "depth": "Distinguishes steering, velocity direction, braking, damping, controller response and player reaction.",
+      "application": "Stopping-distance tool and measurable reversal, delay and surface fixtures.",
+      "examples": "Recomputed stopping tables, 0.6-second reversal, 2.7-meter delay cases and 16.36 m/s² required braking.",
+      "verification": "Independent arithmetic agrees with inspected stopping function; actual controller tests are learner exercises, not claimed results.",
+      "readability": "Removed repeated doubling-speed statement; clarified that a zero remaining distance is infeasible for finite braking.",
+      "integration": "All qualified source targets verified.",
+      "references": "Elementary kinematics and original hypothetical examples; no external empirical or attributed claims.",
+      "presentation": "Direct rendered charts, lab and table inspection pending.",
+      "completeness": "Sufficient for bounded ideal movement estimates and controller testing; collision and numerical implementation linked."
     }
   },
   "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
-    "sha256": "1327ca63dc8e6eae548d73be9ab81a609e952b6fe181b6974ab77320eeab4322",
+    "sha256": "c7ba7e6c3448fa7cc404e42b275c20ba848e1930b6a5556dc55445e6bc9fb88e",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Added a transferable learning exercise and independent-first-attempt test plan; inspected shape task renderer."
+      "accuracy": "Distinguishes prompted operation from rule transfer; independently checked 9/12 and 11/12 and inspected shape-stage logic.",
+      "depth": "Includes point of need, different starting experience, returning players, independent decisions and accommodations.",
+      "application": "Guided/independent example, first-attempt observation and three transfer tasks.",
+      "examples": "Fictional power and shape tasks are explicitly scoped; fixed shape answers do not establish measured learning.",
+      "verification": "Inspected transferAnswer and renderer target sequence; recalculated completion fractions; no participant study claimed.",
+      "readability": "Consolidated repeated guidance about removing prompts and clarified the role of accessible cues.",
+      "integration": "All qualified page targets and Marsh Warden heading verified.",
+      "references": "Hodent talk and book named; source metadata and exact access pending.",
+      "presentation": "Direct keyboard, accessible-name and rendered layout checks pending.",
+      "completeness": "Covers first-time path and later unfamiliar systems, including skip, help and testing; not a complete accessibility standard."
     }
   },
   "Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules.md": {
@@ -102,14 +174,32 @@
     }
   },
   "Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals.md": {
-    "sha256": "0de91ccc04204781adc2140863607a6e09ae487a336b04c6adcb303f09b36e2b",
+    "sha256": "670fba35494f8fb6c9331a6b66a11a8bbc0cc6de4b8ef3a84e105e252c123f50",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Source includes tooling investment worksheet and explicit production-volume comparisons; inspected renderer."
+      "accuracy": "Checked savings, break-even and cost assumptions against investment function and CSV formulas.",
+      "depth": "Addresses useful output, maintenance, adoption, review and small-tool alternatives.",
+      "application": "Representative task baseline, cumulative model and downloadable worksheet.",
+      "examples": "Recomputed 480-minute saving, 90-variant threshold, 30-variant threshold and 15/30/60 cases.",
+      "verification": "Arithmetic and CSV source checked; actual spreadsheet engine execution pending.",
+      "readability": "Corrected worksheet input description to match supported zero-manual-cost edge case.",
+      "integration": "Qualified page targets and tooling-investment.csv source path verified.",
+      "references": "Katharine Neil talk named; metadata and source access pending.",
+      "presentation": "Direct rendered cost graph, controls and worksheet inspection pending.",
+      "completeness": "Sufficient introductory investment and workflow selection method; maintenance and adoption linked."
     }
   },
   "Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA.md": {
@@ -142,14 +232,32 @@
     }
   },
   "Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes.md": {
-    "sha256": "4c8d781e53c9cb0e5e9fc15f1f1833a16f8a6ebe0d0ddab10062323a469a52a5",
+    "sha256": "2bfbc5faf11111b5cf7b77de3c790521d297f6bafc8e8f000e9a310a6637dab5",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
-      "application": "Pass"
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
     },
     "evidence": {
-      "application": "Source includes diagnosis worksheet and contrasted recognition/execution investigation; inspected renderer."
+      "accuracy": "Distinguishes symptoms, competing hypotheses, evidence and intended experience; does not promise one root cause.",
+      "depth": "Covers controlled comparisons, triangulation, interacting causes and implementation versus design failures.",
+      "application": "Copy-ready diagnosis card, contrasting variants and next-investigation exercise.",
+      "examples": "Checked gate eligibility, jump comparison and dodge alternatives for scope and consistency.",
+      "verification": "Inspected playtestInterpretation predicate and feedback; fictional gate and comparison cases logically checked, no empirical results claimed.",
+      "readability": "Clarified observation versus explanation in initial diagnosis table and removed repeated framing from final exercise.",
+      "integration": "All qualified page targets and two section headings verified.",
+      "references": "Bromley book and Mirza-Babaei chapter named; external access and exact contents pending.",
+      "presentation": "Direct rendered Mermaid, code block, tables and lab inspection pending.",
+      "completeness": "Covers intended practical diagnostic workflow with remaining uncertainty and follow-up."
     }
   },
   "Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits.md": {

@@ -89,7 +89,7 @@ tooling-investment
 
 Open it in a spreadsheet application that supports CSV formulas. Keep the original row positions, edit the labeled input values in column B, and inspect the calculated results beginning at row 9. CSV does not preserve cell styles or validation; save a copy in your preferred workbook format before adding sheets or formatting. If your import treats formulas as text, use the formula bar to activate the trusted formulas in the output rows.
 
-Nonnegative inputs and positive manual authoring cost; verification remains in both approaches.
+Use nonnegative inputs and a whole number of variants. Zero manual authoring cost cannot recover a positive setup cost; if both are zero, the break-even threshold is zero. Verification remains in both approaches.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
 

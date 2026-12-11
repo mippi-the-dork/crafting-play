@@ -91,7 +91,7 @@ This model begins with an empty store. Every round generates a fixed amount and 
 resource-capacity
 ```
 
-Set capacity to five, income to eight, spending to six and rounds to one. Earning first loses three units to overflow, spends five and leaves zero. Spending first fails to spend six, then loses three to overflow and ends with five.
+Set capacity to five, income to eight, spending to six and rounds to one. Earning first loses three units to overflow, spends five and leaves zero. Spending first leaves six units of unmet demand, then loses three units of incoming production to overflow and ends with five.
 
 The same input rates produce different outcomes because the storage constraint is evaluated at a different point. Track overflow and unmet spending separately. Check the ledger: total produced equals final stock plus total overflow plus actual spending. This example has no other sources, sinks or transfers.
 

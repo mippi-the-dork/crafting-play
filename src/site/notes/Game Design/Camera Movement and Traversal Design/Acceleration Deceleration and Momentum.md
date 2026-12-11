@@ -81,7 +81,7 @@ xychart-beta
     line [0.25, 1, 2.25, 4]
 ```
 
-Doubling speed quadruples stopping distance under these assumptions. A change that seems minor in a wide movement gym may break a short ledge or make a narrow corner difficult. Check actual achieved acceleration and collision behavior with [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]]. For driving, see [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]].
+A speed increase that seems minor in a wide movement gym may break a short ledge or make a narrow corner difficult. Check actual achieved acceleration and collision behavior with [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]]. For driving, see [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]].
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
@@ -116,7 +116,7 @@ A character moving at 6 m/s receives a stop request. In this paper model, the co
 
 If the player has 2.5 m of usable floor remaining when they issue the request, the character overshoots by 0.2 m. Doubling braking magnitude reduces the braking portion to 0.9 m, but the initial 0.9 m remains. Reducing the delay instead changes the distance traveled before braking without changing the braking curve.
 
-For a 2 m stopping budget with the original delay, only 1.1 m remains for braking. The ideal required braking magnitude is 36 / (2 × 1.1), or about 16.36 m/s². If the delay alone consumes the entire budget, increasing braking can't make a positive starting speed stop within the remaining distance.
+For a 2 m stopping budget with the original delay, only 1.1 m remains for braking. The ideal required braking magnitude is 36 / (2 × 1.1), or about 16.36 m/s². If the delay alone consumes the entire budget or more, no finite constant braking magnitude can stop a character with positive speed within that budget.
 
 > [!tip]
 > Measure from the moment the request enters the gameplay system, the moment velocity begins changing, and the moment the body stops. A single total time doesn't tell you which part of the controller needs work.

@@ -12,7 +12,7 @@ A symptom is the behavior or experience you notice. A cause is a condition or re
 
 | Observation | Possible explanation | Discriminating test |
 |---|---|---|
-| Player dies before reacting | Warning is unclear | Change the warning without altering damage |
+| Player dies before reacting | Warning may be unclear | Observe recognition and compare a clearer warning without altering damage |
 | Player reacts but still dies | Timing window is too short | Measure response and increase warning duration |
 | Player uses a valid defense but dies | Rule or collision doesn't work as intended | Reproduce the defense with a functional test |
 | Player avoids the doorway entirely | Route or objective isn't understood | Ask them to locate the goal and inspect sightlines |

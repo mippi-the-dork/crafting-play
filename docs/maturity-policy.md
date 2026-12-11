@@ -34,3 +34,7 @@ Run `npm run audit:maturity` from the repository root. It produces CSV and JSON 
 Record manual assessments in `docs/maturity-assessments.json`, keyed by note path relative to src/site/notes. Each record has sha256, reviewer, optional stage, checks and evidence maps keyed by criterion. Valid passing values are Pass and Not applicable; any other value prevents promotion. Evidence must describe the actual check performed. No record is pre-populated with invented evidence.
 
 The earlier canonical register has not been recovered. This is a new repository-native register. It does not restore any prior spreadsheet filters or override earlier decisions.
+
+## Review queue distinctions
+
+The generated register includes queue, outstanding and contentDeficiencies fields. A failed criterion requires correction or remediation; a Pending verification, references or presentation criterion records work not yet performed. Verification outstanding is reserved for current records with all other criteria satisfied and explicit Pending entries only in those three categories. An incomplete record stays Review incomplete. Stale and unreviewed records are separate. Ready for approval is not an automatic public status change.

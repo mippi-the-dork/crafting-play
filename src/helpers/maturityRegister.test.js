@@ -13,3 +13,10 @@ describe("Maturity review policy",()=>{
  it("does not promote a failed criterion",()=>expect(assess(source,{sha256,checks:{...checks,accuracy:"Fail"},evidence,reviewer:"Editor"}).proposed).toBe("In Progress"));
  it("retains an explicit draft assessment",()=>expect(assess(source,{sha256,stage:"Draft"}).proposed).toBe("Draft"));
 });
+
+describe("Maturity queue",()=>{
+ const record={sha256,checks,evidence,reviewer:"Editor"};
+ it("distinguishes verification from content corrections",()=>{expect(assess(source,{...record,checks:{...checks,presentation:"Pending"}}).queue).toBe("Verification outstanding");expect(assess(source,{...record,checks:{...checks,accuracy:"Fail"}}).queue).toBe("Content corrections required");});
+ it("does not classify an unreviewed criterion as verification-only",()=>expect(assess(source,{...record,checks:{application:"Pass"}}).queue).toBe("Review incomplete"));
+ it("keeps approval and stale review separate",()=>{expect(assess(source,record).queue).toBe("Ready for approval");expect(assess(source+"Changed",record).queue).toBe("Re-review required");expect(assess(source).queue).toBe("Unreviewed");});
+});

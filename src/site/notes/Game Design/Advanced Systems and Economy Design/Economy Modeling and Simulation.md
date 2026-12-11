@@ -91,7 +91,7 @@ Then ask whether the model captures the decisions that matter. Players may prefe
 
 Set starting credits, income and desired spending per round. Income arrives before spending. In this simplified economy, spending can be partially fulfilled up to the available balance and unmet spending is recorded separately. The balance cannot fall below zero.
 
-Start with 20 credits, earn 12 and spend 10 for ten rounds. The ending balance is 40. Change the spend target to 15. The balance runs out before the last round and some spending remains unmet. If a real purchase requires payment in full, this partial-spend model would need a different affordability rule.
+Start with 20 credits, earn 12 and spend 10 for ten rounds. The ending balance is 40. Change the spend target to 15. The first six rounds meet the target. Round seven begins with two credits, receives twelve and spends fourteen; the remaining rounds spend twelve each. Total unmet spending is ten. If a real purchase requires payment in full, this partial-spend model would need a different affordability rule.
 
 Compare the resulting balance and actual spending rather than only income minus requested spending. See [[Game Design/Advanced Systems and Economy Design/Economy Balance and Inflation\|economy balance]] for the limits of this small model.
 
@@ -154,4 +154,4 @@ Repeat with starting credits ten. The final balance is again zero, but actual sp
 
 A chart showing only the final balance makes these cases appear equivalent. One player has met every spending target; the other has missed part of each target. In a game, the difference might represent missing repairs or supplies.
 
-If the requested expense is indivisible, partial payment is not a suitable model. Add a separate purchase rule in the spreadsheet rather than interpreting unmet credits as completed purchases. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|sources and sinks]].
+For an indivisible expense, use the full-payment rule described in the unmet-demand example above rather than interpreting partial spending as a completed purchase. See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|sources and sinks]].
