@@ -47,12 +47,13 @@ A state transition is a change from one condition to another. The following is o
 | Opening | Motion completes | Open | Permit passage and signal completion |
 | Opening | Power lost | Jammed | Stop safely and communicate why |
 | Open | Close request, passage clear and powered | Closing | Begin closure, warn approaching players |
-| Closing | A character enters passage | Opening | Reverse motion to avoid crushing them |
+| Closing | A character enters passage, power available | Opening | Reverse motion to avoid crushing them |
+| Closing | Power lost | Jammed | Stop safely; passage availability depends on actual clearance |
 | Closing | Motion completes | Closed | Block passage |
 | Jammed | Power restored | Jammed | Wait for an explicit reset request |
 | Jammed | Reset request, powered | Opening | Continue toward open |
 
-Other events remain to be specified. What happens if power returns while the gate is closed? What if someone locks it while open? What does a request do during Opening or Closing? In a real specification, decide or explicitly defer the missing cases. [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] shows how to handle them. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] applies state invariants to economic transactions, including rejected and repeated requests.
+For this example, loss of power takes precedence over a reversal request when both occur together. A jammed gate is not automatically traversable; evaluate actual clearance separately. Other events remain to be specified. What happens if power returns while the gate is closed? What if someone locks it while open? What does a request do during Opening or Closing? In a real specification, decide or explicitly defer the missing cases. [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] shows how to handle them. [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy resilience]] applies state invariants to economic transactions, including rejected and repeated requests.
 
 Don't confuse visual state with authoritative game state. If a gate appears open while its collision still blocks movement, the player receives two conflicting messages. That may be a bug or a deliberately designed illusion, but it needs to be intentional. The [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] describes the distinction between simulated reality, presentation and the player's mental model.
 

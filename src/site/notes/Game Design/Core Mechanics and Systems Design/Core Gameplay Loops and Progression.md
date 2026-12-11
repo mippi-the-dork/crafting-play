@@ -46,7 +46,9 @@ flowchart TD
     B --> C["Choose a repair action"]
     C --> D["Observe the result"]
     D -->|"Not fixed"| B
-    D -->|"Fixed"| E["Decide what to do next"]
+    D -->|"Appears fixed"| G["Test relay"]
+    G -->|"Test fails"| B
+    G -->|"Test passes"| E["Decide what to do next"]
     E -->|"Another job"| A
     E -->|"Finish"| F["End session"]
 ```
@@ -55,7 +57,7 @@ flowchart TD
 
 A reward is a result that a player values. An incentive is a reason to choose a particular action. Neither term means a loop.
 
-If the repair action is tedious but gives a valuable currency, players might perform it repeatedly. That's evidence that the currency matters to them, not that the action itself is enjoyable. Watch what happens if you give the same reward through a different activity. Are players interested in the activity or only in getting past it?
+If the repair action is tedious but gives a valuable currency, players might perform it repeatedly. That behavior is consistent with pursuing the currency, but repetition alone doesn't establish the player's motive or whether the action itself is enjoyable. Watch what happens if you give the same reward through a different activity. Are players interested in the activity or only in getting past it?
 
 A reward might be new information, access to a place, a changed relationship or the satisfaction of a good performance. There's no need to attach a currency to every loop.
 

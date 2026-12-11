@@ -91,14 +91,14 @@ This table ignores obstacles and other permissions. Add target identity, focus o
 
 Suppose the player focuses a crate at 1.4 m, presses interact, and the crate moves to 1.6 m before an authored contact event. The door next to it remains eligible at 1.2 m.
 
-For this design, the accepted request remembers the crate's identity, then checks its range again at contact. If the crate is out of reach, the action cancels without spending the item. It doesn't silently operate the door instead.
+For this design, the accepted request remembers the crate's identity, then checks its range again at contact. If the crate is out of reach, the action cancels without spending the item. This example reserves no resource at acceptance; if another action spends that resource first, recheck affordability at contact and reject without applying the effect. It doesn't silently operate the door instead.
 
 | Case at contact | Result |
 |---|---|
 | Original crate still within reach | Resolve on crate |
 | Original crate outside reach | Cancel, no spend |
 | Original crate destroyed | Cancel, no spend |
-| Door is closer than crate | No retargeting |
+| Door is closer than crate, crate still eligible | Resolve on crate; no retargeting |
 
 A different game might deliberately select a target at contact time. That choice needs a preview or cue that makes the outcome predictable. Document whether target selection happens when the request is received, accepted or resolved.
 

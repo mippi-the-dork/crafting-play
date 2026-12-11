@@ -6,7 +6,7 @@
 
 A player opens a door by shooting a nearby switch. In the next room they shoot the light beside the door and nothing happens. What did the first room actually teach them?
 
-A mental model is the player's working explanation of how something behaves. It doesn't need to be as precise as the game code. It needs to let them make useful predictions and decisions. If they believe every object near a door opens it when shot, the first room taught a rule that doesn't match the system.
+A mental model is the player's working explanation of how something behaves. Treat it as an inferred explanation rather than a directly observable game state. It doesn't need to be as precise as the game code. It needs to let them make useful predictions and decisions. If they believe every object near a door opens it when shot, the first room taught a rule that doesn't match the system.
 
 ## What the player brings to the game
 
@@ -55,7 +55,7 @@ A["Loads 2 and 1 on"] --> B["Two machines?"]
     C --> D
 ```
 
-The observation fits both explanations. The next attempt must distinguish them, so ask for a prediction before revealing the result.
+The observation fits both explanations. The next attempt must distinguish them, so ask for a prediction and the reason for it before revealing the result. Record the prediction, explanation, actual outcome and subsequent prediction separately. A single correct answer could be a guess; compare contrasting cases before inferring that the player's explanation has changed.
 
 Ask the player to predict what happens if they turn off the one-unit machine and then try the three-unit machine.
 
@@ -105,5 +105,5 @@ See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understandin
 
 ## Further reading
 
-- Howell, Peter, Brett Stevens and Mark Eyles. [*Disrupting the Player's Schematised Knowledge of Game Components*](https://doi.org/10.26503/dl.v2014i1.636). DiGRA, 2014, pp. 9-13.
+- Howell, Peter, Brett Stevens and Mark Eyles. [*Disrupting the Player's Schematised Knowledge of Game Components*](https://doi.org/10.26503/dl.v2014i1.636). DiGRA, 2014. See the [conference publication record](https://dl.digra.org/index.php/dl/article/view/636).
 - [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] examines the distinction between system state, story and the player's mental model.
