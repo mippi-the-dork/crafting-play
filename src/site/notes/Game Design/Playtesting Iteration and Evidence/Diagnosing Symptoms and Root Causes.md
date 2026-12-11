@@ -146,3 +146,11 @@ Select the next step. Separately observing recognition and execution can help di
 For movement-related symptoms, [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting\|movement tuning]] identifies which character, camera and control values might help isolate the cause.
 
 When an NPC fails to move or act, trace [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision selection]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] separately.
+
+## Exercise: identify evidence that would change your next action
+
+The interpretation exercise asks what to investigate when players are hit while attempting a dodge. After selecting an answer, the tool now explains the distinct evidence that would support a recognition or execution problem.
+
+For a real test, create a record with the identifying cue, first defensive input, eligibility result, contact and recovery. Compare an attempt where the player never identifies the attack with one where they identify it but cannot execute the defense.
+
+The appropriate next change may differ even when both players take damage. Record what would disconfirm your preferred explanation before modifying the feature. See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]].

@@ -167,3 +167,7 @@ Passes 21 and 22 CI succeeded (48708449314, 48709302519). Expand twelve articles
 ## Repository breadth pass 24
 
 Expand twelve chapters across puzzles, multiplayer, world design and live operations. Review five older lab sources and improve four website renderers (clue candidates, expedition margins, cohort differences, seasonal progress and allowance). Add four browser assertions and one vertical Mermaid diagram. Preserve models and six recent playable challenges. Earlier source review count 22/49. Existing five partial maturity records retained; no new assessments or promotions. Pass 23 CI in progress at initial check; new CI and rendered inspection pending.
+
+## Repository breadth pass 25
+
+Pass 23 CI 48713089451 succeeded; pass 24 CI was still running at initial check. Expand twelve chapters across tooling, production, playtesting and social systems. Add one vertical Mermaid diagram; improve four existing renderers (authoring range, cumulative tooling cost, missing outcomes and diagnosis feedback) with four browser assertions. Record five further application-only maturity assessments; ten total. Earlier source review count 26/49. Preserve models, public statuses and six playable challenges. Current CI and direct visual review pending.

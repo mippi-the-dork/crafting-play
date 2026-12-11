@@ -98,3 +98,13 @@ If a decision cannot be made immediately, establish a temporary working assumpti
 Record the final decision, its exceptions and the teams affected. Don't require a new leadership meeting for every local animation or tuning adjustment once the shared contract is clear.
 
 See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|managing changes]].
+
+## Distinguish the decision owner from the implementation owner
+
+A designer proposes allowing players to cancel a heal before its resource cost commits. Animation identifies a transition that could communicate cancellation. Engineering identifies a race between completion and cancel. QA identifies inconsistent results in the existing build.
+
+The designer owns the intended player-facing policy within the agreed feature authority. Animation owns the presentation solution, engineering owns the implementation, and QA owns its verification work. A cross-feature conflict may require a higher-level design decision.
+
+Record the decision, affected interfaces and acceptance conditions. Don't assign every implementation task to the feature designer simply because the designer owns the experience. In a small team one person may perform several duties, but the duties remain distinct.
+
+See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|cross-disciplinary collaboration]].

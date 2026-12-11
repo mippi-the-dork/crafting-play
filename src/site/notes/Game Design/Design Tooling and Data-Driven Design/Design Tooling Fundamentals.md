@@ -92,3 +92,17 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Nonnegative inputs and positive manual authoring cost; verification remains in both approaches.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Compare the investment at several production volumes
+
+The tooling investment exercise now plots cumulative manual and tool-assisted effort. With four hours of setup, eight minutes of manual authoring and three minutes of verification per useful variant, both workflows cost 330 minutes at 30 variants.
+
+| Useful variants | Manual | Tool-assisted | Net minutes saved |
+|---:|---:|---:|---:|
+| 15 | 165 | 285 | -120 |
+| 30 | 330 | 330 | 0 |
+| 60 | 660 | 420 | 240 |
+
+This simplified model assumes tool-assisted authoring has no additional per-variant cost, and verification costs the same in both workflows. It is not a complete estimate of maintenance, support or integration.
+
+If only 15 variants are needed before a feature changes direction, the investment may not recover its setup cost. A reusable tool serving several features may have a different useful lifetime. Estimate both cases rather than counting all technically possible outputs as valuable content.

@@ -111,3 +111,13 @@ Keep the exception legible. If the secure door looks and behaves like the ordina
 Do not teach the answer through the assessment question itself. Ask what the player expects to happen and why. If the moderator points out the clearance indicator, record the assistance.
 
 The test should help establish whether the player can use the rule in an unfamiliar situation, not whether they can repeat its wording. See [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]].
+
+## Separate a correct prediction from a correct explanation
+
+A player predicts that a blue switch opens a gate. They are correct, but their explanation is that every blue object opens every gate. The intended rule is that switches affect gates connected by a visible cable.
+
+Build a second fixture where a blue switch is connected to a different gate and a differently colored switch controls the target. Ask for a prediction before the player acts and record the explanation.
+
+A disagreement between prediction and explanation is useful evidence, not necessarily a failure of the player. The first environment may have unintentionally taught color as the important relationship. Compare the communicated rule before adding more instruction.
+
+See [[Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience|onboarding]].

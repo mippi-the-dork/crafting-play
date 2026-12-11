@@ -103,3 +103,13 @@ Resolve acceptance and commitment at the authoritative boundary under the contac
 > A player agrees to a particular action with a particular participant. A completed boost does not give the other player control over another movement.
 
 Test a sequence where B accepts A, revokes the offer, and then receives A's delayed start request. The expected result is no movement. Test the same sequence after commitment under the defined safe interruption policy. Use [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing#Write a test for each affected person\|the social test matrix]] to check other entry points.
+
+## Treat permission to help as specific to the action
+
+A player invites a teammate to help arrange equipment. Accepting advice does not necessarily authorize transferring items or changing the player's loadout.
+
+Define separate permissions for viewing, suggesting and committing changes. When the player revokes a permission, distinguish actions already committed from pending actions that must no longer proceed.
+
+Test an invited helper, an uninvited player and a helper whose permission was revoked while a request was pending. Ensure alternate entry points, such as a shortcut menu, enforce the same rule.
+
+The interface should explain who can do what without making the affected player reconstruct a history of invitations. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|safety defaults]].

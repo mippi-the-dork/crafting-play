@@ -139,3 +139,13 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Fractions are not confidence intervals. Unknown outcomes are distinct from observed failures.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Exercise: make the unknown outcomes visible
+
+The missing-outcomes model now displays the known completion fraction and the additional fraction that could be completed if every unknown outcome were a success.
+
+Set recorded completions to 12 and missing outcomes to 3. Of 20 starts, five are known non-completions. The possible completion fraction is 60% to 75%, while the complete-case rate is 12/17, approximately 70.6%.
+
+Set completions to zero and missing outcomes to 20. The possible range is 0% to 100%, and the complete-case rate is undefined. There is no evidence for a particular completion rate in that group.
+
+These bounds describe the recorded group under extreme assignments of missing outcomes. They do not account for sampling uncertainty or establish a population estimate.

@@ -101,3 +101,20 @@ Float belongs to the schedule and its assumptions. It isn't automatically two ex
 Use float to discuss which delays can be absorbed and which require a new decision. Recalculate it after a meaningful scope or dependency change rather than treating the original schedule as permanent.
 
 See [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access]] for the difference between dependency constraints and shared staffing constraints.
+
+## Plan around a dependency that changes the design question
+
+A movement prototype depends on a temporary capsule and placeholder animation. A final animation is not needed to establish whether a jump can cross a gap, but may be essential to judge whether landing recovery is readable.
+
+Separate the two questions and identify the minimum evidence each requires. The first can proceed with a measured trajectory; the second needs representative feedback and timing.
+
+```mermaid
+flowchart TD
+    A["Movement contract"] --> B["Trajectory fixture"]
+    A --> C["Representative animation"]
+    B --> D["Crossing feasibility"]
+    B --> E["Integrated landing review"]
+    C --> E
+```
+
+This does not mean the animation team should wait until trajectory testing finishes. It means the review has two different dependencies. Record which assumptions remain provisional until integration, and avoid presenting the earlier test as final experience validation.

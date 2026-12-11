@@ -53,5 +53,60 @@
     "evidence": {
       "application": "Added a transferable learning exercise and independent-first-attempt test plan; inspected shape task renderer."
     }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules.md": {
+    "sha256": "2f9b82c572d029929e90db72548a4a819e8f3a990a6d5d4e6e96711daa4396ec",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Source includes actionable validation fixture with numeric range and missing-reference cases; inspected renderer."
+    }
+  },
+  "Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals.md": {
+    "sha256": "0de91ccc04204781adc2140863607a6e09ae487a336b04c6adcb303f09b36e2b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Source includes tooling investment worksheet and explicit production-volume comparisons; inspected renderer."
+    }
+  },
+  "Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA.md": {
+    "sha256": "8f770fbd0e1058f3f0b5d9546a45c06b750e182feed1f723c78c521d8e5af27f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Source includes copy-ready acceptance case and distinct cost, access and presentation assertions."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes.md": {
+    "sha256": "4c8d781e53c9cb0e5e9fc15f1f1833a16f8a6ebe0d0ddab10062323a469a52a5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Source includes diagnosis worksheet and contrasted recognition/execution investigation; inspected renderer."
+    }
+  },
+  "Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits.md": {
+    "sha256": "ae20f2c7e508bb9549a75dacdbce060b6e415390a0ece38577b08336ee566a16",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "application": "Pass"
+    },
+    "evidence": {
+      "application": "Source includes missing outcome exercise and worksheet; checked 12/17, 12/20 and 15/20 example arithmetic."
+    }
   }
 }

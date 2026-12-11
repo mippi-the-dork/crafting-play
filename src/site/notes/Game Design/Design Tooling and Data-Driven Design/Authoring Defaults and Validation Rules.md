@@ -99,3 +99,11 @@ authoring-validation
 ```
 
 Try minimum 3, maximum 12 and default 8. Then move the default to 12, remove the required reference, and invert the range. Notice how the diagnostics identify the actual problem rather than merely reporting invalid content. An inverted range makes the default comparison meaningless, so this model avoids reporting a second derived range error. The policy is intentionally small; production validation also needs stable references, context, units and meaningful authoring guidance.
+
+## Show the supported range before the author publishes
+
+The validation exercise now shows a number line for the configured range and default. An inverted range is marked as invalid rather than drawn as a meaningful interval.
+
+Set minimum to 3, maximum to 12 and default to 8. Move the default to 12 and inspect the boundary warning. Move it to 13 and inspect the error. Remove the required reference while the range is valid: the numeric values can be correct while the definition is still unusable.
+
+A production tool should identify the field and explain the correction without changing the authored value silently. If an automatic repair is offered, make its consequences visible and reversible. See [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|tool UX]].

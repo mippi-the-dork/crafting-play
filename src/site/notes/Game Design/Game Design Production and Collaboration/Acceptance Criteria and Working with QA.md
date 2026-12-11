@@ -141,3 +141,13 @@ An invalid saved combination may still deserve a recovery test if corrupted or i
 Avoid reducing the matrix merely by choosing one representative input method if the methods have different interaction behavior. Conversely, don't multiply every cosmetic choice by every gameplay test when there is no relevant dependency.
 
 Discuss the appropriate integration coverage with QA and engineering. See [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|rule fixtures]].
+
+## Identify which assertion establishes the intended result
+
+A player spends a key to open a gate. A test that checks only the gate animation can pass even if collision remains enabled. A test that checks only collision can pass when the key was not consumed.
+
+Write separate assertions for access, cost and communication. Under a one-key, permanent-unlock contract, the first successful interaction consumes one key, permits traversal and communicates success. Repeated interaction must not consume another key.
+
+Agree which assertions belong to automated rule tests and which require inspection of a representative playable build. QA can verify the contract without owning the design decision about the key's cost or permanence.
+
+See [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]].

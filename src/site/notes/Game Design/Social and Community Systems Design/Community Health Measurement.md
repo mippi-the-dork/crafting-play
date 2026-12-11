@@ -89,3 +89,13 @@ The first pair excludes early departures. The second includes them and uses repo
 The second measure reveals a difference worth investigating. It still doesn't establish the cause of early departure or the number of harmed people. A better report screen could influence the result.
 
 Measure both types of exposure if the question requires it. Pair the rates with feedback from people who leave early, relevant match conditions and information about reporting availability. Use aggregate results rather than publishing personal histories. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|Cohorts and Player Segmentation]].
+
+## Separate reporting access from the underlying harm
+
+Suppose a new report interface reduces the number of steps needed to submit a report. Reports rise from 20 to 35 per 1,000 completed sessions. That change alone does not establish whether harmful behavior increased.
+
+Measure whether players can find and finish reporting, whether reports refer to distinct incidents, and whether corroborating evidence indicates changing exposure. Use consistent denominators and avoid publishing individual histories.
+
+A lower report count is not automatically a success metric for moderation. If players cannot report easily or do not trust the process, fewer reports may conceal a problem.
+
+See [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals|reporting and moderation]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].

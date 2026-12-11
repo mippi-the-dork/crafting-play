@@ -95,3 +95,19 @@ Select the actual runtime instance, not merely the asset in the content browser.
 A captured result from before a status expired may legitimately differ from a current calculation. Display the simulation tick or another relevant ordering marker to keep comparisons meaningful.
 
 Test removal of each modifier independently and compare the displayed chain with the authoritative gameplay result. A debug view must not apply the modifiers again just to display them. See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging gameplay behavior]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|definition resolution]].
+
+## Keep the evidence attached to the decision
+
+An encounter director rejects a spawn request because its capacity is full. By the time a designer pauses the game, an enemy has disappeared and the current capacity display shows room for another spawn.
+
+A live overlay alone can make the rejection look incorrect. A short event record should preserve the requested action, relevant capacity at evaluation, result and ordering marker. The current overlay can then be compared with the historical record without confusing the two.
+
+| Field | Recorded evaluation | Current state |
+|---|---|---|
+| Active enemies | 4 | 3 |
+| Capacity | 4 | 4 |
+| Spawn request | Rejected | Not evaluated |
+
+This distinction applies to collision, AI decisions, resource transactions and animation notifications. Avoid recording every internal value indiscriminately; choose the values needed to explain the feature's contract. Engineering owns the instrumentation and retention cost. Design owns which outcomes must be understandable.
+
+See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging behavior]].

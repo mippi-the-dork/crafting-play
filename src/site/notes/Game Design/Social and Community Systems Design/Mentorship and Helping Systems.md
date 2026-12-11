@@ -93,3 +93,13 @@ Change to help permissions:
 ```
 
 This record is also useful for ordinary cooperative playtesting. A group's objective completion may hide that only one person understands the mechanic. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]].
+
+## Give the learner a way to take back the action
+
+A mentor can demonstrate how to activate a puzzle mechanism. If demonstration immediately completes the learner's objective, the learner may never get a chance to practice.
+
+Offer a distinction between explaining, demonstrating and completing the action together. A resettable practice fixture can allow demonstration without consuming the learner's only attempt. The learner should be able to decline or end assistance.
+
+Test a mentor who moves too quickly, a learner who wants to retry and a learner who explicitly requests completion help. These are different legitimate needs. Record independent performance afterward only when learning was the stated objective.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing understanding]].
