@@ -173,6 +173,10 @@ cargo-junction
 
 Watch the capacity change before committing each shipment. Delivered plus lost always equals three times completed dispatches. The optional analysis counts future allocation sequences, not individual token permutations or unique final states. There are 256 allocation sequences, 147 winning and 9 mastery sequences. Travel delays, queues and backpressure are not modeled.
 
+### Buffered freight scenario
+
+Select Buffered freight to introduce persistent queues and one-tick transportation delay. Each route can retain two waiting cargo after launching. Four production rounds supply three cargo each; a fifth tick credits final arrivals without launching additional cargo. Route capacities by production round are A/B: 1/2, 2/0, 0/2, 2/1. Each tick credits prior launches, adds assigned cargo, launches up to capacity, then discards overflow beyond the two-slot buffer. Cargo remaining in buffers at the deadline is undelivered, not lost. Success requires eight delivered and three per depot; mastery requires ten delivered and zero loss. Exhaustive enumeration yields 197 winning and 14 mastery allocation sequences. Compare with Immediate delivery: a temporarily closed route can still be worth feeding if storage and future capacity allow recovery. This is bounded buffering, not upstream production throttling.
+
 ### Experiment with the design
 
 Open Experiment with rules to change route capacities, the alternating or fixed schedule, and depot minimums. With both routes limited to one cargo per dispatch, mastery is impossible: total throughput is eight over four dispatches. This distinguishes the capacity of a system from the player's ability to allocate resources. Increasing capacity can also remove meaningful routing decisions. Compare the number of valid sequences before and after each change. The experiment retains immediate delivery and loss on overflow; it does not simulate queues or travel time.

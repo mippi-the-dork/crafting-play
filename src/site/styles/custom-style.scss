@@ -456,3 +456,12 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-experiment-grid select {width:100%;}
  .cp-experiment-settings p {margin:.65rem 0 0;}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-scenario-picker {display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0;}
+ .cp-scenario-picker button[aria-pressed="true"] {outline:2px solid var(--text-accent);outline-offset:-2px;}
+ .cp-freight-tokens {display:flex;flex-wrap:wrap;gap:.25rem;justify-content:center;}
+ .cp-freight-tokens span[data-filled="true"] {color:var(--text-accent);}
+ .cp-workshop-beat select {max-width:100%;font-size:.8em;padding:.15rem;}
+ .cp-workshop-active {display:flex;flex-direction:column;gap:.2rem;font-size:.8em;overflow-wrap:anywhere;}
+}

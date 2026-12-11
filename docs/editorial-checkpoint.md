@@ -135,3 +135,7 @@ Previous workflow 48639918576 completed successfully, including Circuit Works re
 ## Playable quality pass 16
 
 Previous CI 48688009649 succeeded. Add circuit capacity/charge/deadline/overload experiments, bridge latch/remote hold/deadline experiments, and independent threat lifetimes. Consolidate Workshop settings into shared collapsible panel. Execute default model counts unchanged; add impossible configurations and restoration browser scenarios. No maturity promotions. Timeline editing and new spatial routes remain outstanding. Current CI pending.
+
+## Playable mechanical pass 17
+
+Previous CI 48691438567 passed. Add Buffered freight as an alternate Cargo Junction scenario with persistent two-slot queues, alternating closures, one-tick transit and a final arrival tick. Enumerate 256 allocation sequences (197 wins, 14 mastery), verify conservation across all terminal sequences. Add Encounter Workshop editable timeline replay and per-beat active threat breakdown. Preserve authored immediate-delivery and sequential scenarios. Add regression and browser scenarios and supporting analysis. Upstream throttling and additional branching spatial scenarios remain outstanding. Current CI pending; no maturity promotions.

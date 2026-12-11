@@ -101,6 +101,10 @@ Try overlapping Rush and Heavy, then compare separating them with rest. A rest r
 
 The default scenario is the authored challenge. Adjust the pressure limit, Heavy pressure or required empty beats to start a fresh experimental run. Mastery remains one pressure unit below the selected limit. Set the limit to two with Heavy pressure three: the mandatory Heavy role makes the objective impossible, regardless of sequencing. Lower Heavy pressure or relax the limit and compare solution counts. Changing a parameter restarts the run; Reset restores the original challenge. Counts describe action sequences, not difficulty or distinct encounter experiences.
 
+### Edit the encounter timeline
+
+Switch to Edit timeline to select roles directly in each beat. Editing an earlier beat replays the entire committed prefix from the original settings, updating later pressure, active threats and recovery. Selecting the empty option truncates the plan at that beat; a gap cannot precede a later committed beat. Each beat shows the threats still active after its resolution. Use this to compare the effect of moving a Heavy or Rest earlier without having to reconstruct the entire encounter. Solution analysis counts continuations of the committed prefix, not arbitrary edits to earlier beats.
+
 ### Experiment with threat lifetimes
 
 The rules panel now also changes each enemy lifetime independently. A one-beat threat expires before the next role enters, so it cannot overlap a subsequent role. With all lifetimes set to one, Rest always creates an empty beat. Compare the solution counts with the original durations. This isolates temporal overlap from individual enemy pressure. Changing a setting restarts the run; Reset restores all authored values.
