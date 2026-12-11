@@ -127,6 +127,8 @@ Use representative scenarios instead of averaging all theoretical situations equ
 
 See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
 
+For difficulty-specific tuning contracts and adaptive policies, see [[Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge|Difficulty Settings and Adaptive Challenge]].
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

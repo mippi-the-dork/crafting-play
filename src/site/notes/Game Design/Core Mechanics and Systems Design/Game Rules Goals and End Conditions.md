@@ -63,3 +63,5 @@ Now change the reward for salvage without changing the required deliveries. Does
 Test success on the last action, early completion, impossible continuation, voluntary abandonment and a duplicate result request. Use [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation|mechanic specifications]] to record the contract. A useful result is a small set of rules another person can apply without needing your interpretation.
 
 For the study path, see [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design|Core Mechanics and Systems Design]].
+
+For entry, exit and ownership across activities, see [[Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions|Game Modes and Activity Transitions]].

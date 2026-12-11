@@ -95,6 +95,8 @@ If the hold is not intended to be a skill challenge, compare a supported toggle 
 
 For language-dependent access and interaction requirements, see [[Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design|Localization-Aware Game Design]].
 
+For the relationship between difficulty options and adjustable demands, see [[Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge|Difficulty Settings and Adaptive Challenge]].
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg).

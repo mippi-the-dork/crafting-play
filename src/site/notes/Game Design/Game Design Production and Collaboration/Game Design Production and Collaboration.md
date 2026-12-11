@@ -30,6 +30,7 @@ This study path covers those decisions from a designer's perspective. It isn't a
 | [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]] | Moving from accepted design to maintainable shipped behavior. |
 | [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise\|Design Production Practice Exercise]] | Planning a playable feature, handling dependencies and reviewing a scope change. |
 | [[Game Design/Game Design Production and Collaboration/Designing with Game Audio\|Designing with Game Audio]] | Specify the experience and gameplay information audio needs to support. |
+| [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers\|Design Leadership and Developing Designers]] | Delegate design decisions, develop skills and protect evaluation time. |
 
 ## Use the existing workbooks
 

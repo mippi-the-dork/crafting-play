@@ -101,3 +101,5 @@ A reviewer can have a useful observation without having the right solution. Reco
 End the review with a decision, a defined experiment or an explicit escalation to the person responsible for the unresolved goal. Don't leave five contradictory suggestions in the task list as though all of them were approved changes.
 
 See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence|playtesting and evidence]].
+
+For using reviews to develop a designer's judgment, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].

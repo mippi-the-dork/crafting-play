@@ -108,3 +108,5 @@ The designer owns the intended player-facing policy within the agreed feature au
 Record the decision, affected interfaces and acceptance conditions. Don't assign every implementation task to the feature designer simply because the designer owns the experience. In a small team one person may perform several duties, but the duties remain distinct.
 
 See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|cross-disciplinary collaboration]].
+
+For delegation as a leadership responsibility, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].

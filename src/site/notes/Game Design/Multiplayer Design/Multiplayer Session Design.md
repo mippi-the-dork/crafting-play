@@ -104,3 +104,5 @@ A player can finish a match and still want to stay with their friends. Another m
 Test result submission, voluntary rematch and returning to a party after a match is voided. The transition into rewards needs its own failure handling. A client disconnecting on the results screen should not be the thing that determines whether its already earned reward persists.
 
 Use [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] to write the boundaries.
+
+For shared and single-player activity boundaries, see [[Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions|Game Modes and Activity Transitions]].

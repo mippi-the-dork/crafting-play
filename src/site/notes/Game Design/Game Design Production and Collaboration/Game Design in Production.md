@@ -78,3 +78,5 @@ The right response depends on the delivery, the importance of the new request an
 If another discipline repeatedly needs a designer to repair an underlying workflow, investigate that dependency with its owner. A designer may be the right person to help establish the expected behavior without becoming the permanent repair mechanism.
 
 Use [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control|scope control]] to make the trade-off explicit and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]] to preserve a useful evaluation loop.
+
+For protecting evaluation time and developing designers, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].

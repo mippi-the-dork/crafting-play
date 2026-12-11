@@ -92,6 +92,8 @@ A player who expresses little emotion may still have engaged with the decision. 
 
 See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessibility design]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|player interviews]].
 
+For changing the functional demands while retaining intended decisions, see [[Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge|Difficulty Settings and Adaptive Challenge]].
+
 ## Further reading
 
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://gala.gre.ac.uk/id/eprint/36658/). CHI PLAY, 2015, Discussion and Future Work.

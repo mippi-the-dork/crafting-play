@@ -168,3 +168,5 @@ For this example, give each accepted mantle a distinct action identity. Completi
 The identity is a way to describe the rule, not a required implementation. The important requirement is that an old callback cannot change a newer action's rules. Have engineering help establish which events can arrive late and expose the active action and mode in the test capture.
 
 Check the corresponding movement transitions in [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|Locomotion States and Transitions]] and define how pending input is treated using [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics|input buffering]].
+
+For activity-level modes rather than local 3Cs transitions, see [[Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions|Game Modes and Activity Transitions]].
