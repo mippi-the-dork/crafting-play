@@ -134,3 +134,11 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Nonnegative weights with positive total; one independent draw. Fractions between zero and one represent probabilities.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Exercise: compare expected counts with one sample
+
+The reward tool now displays expected and observed counts separately after sampling. With weights 6, 3 and 1, a hundred independent draws have expected counts of 60, 30 and 10. A particular sample need not match these counts.
+
+Repeat the sample with unchanged weights. The exact probabilities stay the same while the observed counts may change. Set Crystal to zero and repeat; it must never be selected. Set all weights to zero and verify that no reward can be drawn.
+
+The seeded sample makes the exercise reproducible, not a guarantee of identical outcomes in a production random-number implementation. See [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]] for independent trials.

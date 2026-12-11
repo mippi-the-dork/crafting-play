@@ -148,3 +148,11 @@ See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamental
 ```play-lab
 half-life
 ```
+
+## Exercise: compare actual positions and remaining error
+
+The interpolation exercise now displays two positions along the same two-meter path. At elapsed fraction 0.25, linear interpolation reaches 0.5 m and smoothstep reaches 0.3125 m. At 0.5, both reach 1 m. At 0.75, the respective positions are 1.5 m and 1.6875 m.
+
+Equal positions at the midpoint do not imply equal velocity. The curves describe the progress of a fixed transition, not how a moving target is followed.
+
+In the half-life exercise, compare 0.5-second half-life and one second elapsed against one-second half-life and two seconds elapsed. Both represent two half-lives, leaving 2.5 m of the original ten-meter error. The new elapsed-half-lives readout makes that relationship explicit. See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]].

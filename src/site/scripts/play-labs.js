@@ -145,8 +145,8 @@
     numerical(root,id,[["Wood weight",0,20,1,6,""],["Ore weight",0,20,1,3,""],["Crystal weight",0,20,1,1,""]],(out,v)=>{
       const {total,probabilities}=M.weights(v);
       const counts=drawn&&total?M.sample(v,100,seed):null;
-      ["Wood","Ore","Crystal"].forEach((name,i)=>bar(out,name,fmt(probabilities[i]*100,1)+"%"+(counts?" | "+counts[i]+" of 100":""),probabilities[i]));
-      result(out,total?(drawn?"Sample 100 independent draws (seed "+seed+"). The bars show exact chances.":"Total eligible weight: "+total+"."):"No eligible reward. A draw returns no item.");
+      ["Wood","Ore","Crystal"].forEach((name,i)=>bar(out,name+" expected",fmt(probabilities[i]*100,1)+"%",probabilities[i]));if(counts){for(const [i,name] of ["Wood","Ore","Crystal"].entries())bar(out,name+" observed",counts[i]+" / 100",counts[i]/100);rows(out,["Wood","Ore","Crystal"].map((name,i)=>[name+" count difference (observed minus expected)",fmt(counts[i]-100*probabilities[i],2)]));}
+      result(out,total?(drawn?"Sample 100 independent draws (seed "+seed+"). Expected bars show exact chances; observed bars show this sample.":"Total eligible weight: "+total+"."):"No eligible reward. A draw returns no item.");
       return "Wood "+fmt(probabilities[0]*100,1)+"%, ore "+fmt(probabilities[1]*100,1)+"%, crystal "+fmt(probabilities[2]*100,1)+"%.";
     },{changed(){drawn=false;seed=1;},setup(actions,update){button(actions,"Sample 100 draws",()=>{if(drawn)seed++;drawn=true;update();});}});
   }
@@ -163,7 +163,7 @@
     numerical(root,id,[["Investment",0,200,5,50,""],["Half-benefit cost",10,100,5,50,""]],(out,[x,k])=>{
       const b=M.benefit(x,k),data=Array.from({length:41},(_,i)=>[i*5,M.benefit(i*5,k)]);
       plot(out,"Benefit percentage by investment",[data],200,100,[x,b]);el("p",out,"Benefit (%) by investment","cp-lab-legend");
-      rows(out,[["Benefit",fmt(b)+"%"],["Effective health",fmt(M.effectiveHealth(x,k))],["Next 10 investment",fmt(M.benefit(x+10,k)-b)+" percentage points"]]);
+      const healthData=Array.from({length:41},(_,i)=>[i*5,M.effectiveHealth(i*5,k)]);plot(out,"Effective health against investment", [healthData],200,M.effectiveHealth(200,k),[x,M.effectiveHealth(x,k)]);el("p",out,"Effective health (base 100) by investment","cp-lab-legend");rows(out,[["Benefit",fmt(b)+"%"],["Effective health",fmt(M.effectiveHealth(x,k))],["Next 10 investment",fmt(M.benefit(x+10,k)-b)+" percentage points"]]);
       return fmt(b)+" percent reduction; effective health "+fmt(M.effectiveHealth(x,k))+".";
     });
   }
@@ -187,7 +187,7 @@
       svgEl("circle",s,{cx,cy,r:4,fill:"currentColor"});
       svgEl("line",s,{x1:cx,y1:cy,x2:target[0],y2:target[1],stroke:"currentColor","stroke-opacity":".5"});
       svgEl("circle",s,{cx:target[0],cy:target[1],r:5,fill:"var(--background-primary)",stroke:"currentColor","stroke-width":2});
-      rows(out,[["Dot product",d===0?"Undefined (zero distance)":fmt(p.dot,4)],["Threshold",fmt(p.threshold,4)],["Within angle",p.angular?"Yes":"No"],["Within range",p.inRange?"Yes":"No"],["Eligible",p.eligible?"Yes":"No"]]);
+      rows(out,[["Dot product",d===0?"Undefined (zero distance)":fmt(p.dot,4)],["Threshold",fmt(p.threshold,4)],["Within angle",p.angular?"Yes":"No"],["Angular margin",d===0?"Undefined":fmt(half-Math.abs(angle))+"°"],["Within range",p.inRange?"Yes":"No"],["Range margin",fmt(r-d)+" m"],["Eligible",p.eligible?"Yes":"No"]]);
       result(out,"This checks angle and distance only. Walls and other eligibility rules are separate.");
       return p.eligible?"Target eligible.":"Target not eligible.";
     });
@@ -197,7 +197,7 @@
       const v=M.interpolate(t),samples=Array.from({length:41},(_,i)=>i/40);
       plot(out,"Smoothstep and linear fractions against normalized time",[samples.map(x=>[x,M.interpolate(x).smoothstep]),samples.map(x=>[x,x])],1,1,[t,v.smoothstep]);
       el("p",out,"Solid: smoothstep. Dashed: linear.","cp-lab-legend");
-      rows(out,[["Linear position",fmt(2*v.linear,4)+" m"],["Smoothstep position",fmt(2*v.smoothstep,4)+" m"]]);
+      bar(out,"Linear path position",fmt(2*v.linear,4)+" / 2 m",v.linear);bar(out,"Smoothstep path position",fmt(2*v.smoothstep,4)+" / 2 m",v.smoothstep);rows(out,[["Linear position",fmt(2*v.linear,4)+" m"],["Smoothstep position",fmt(2*v.smoothstep,4)+" m"]]);
       return "Linear "+fmt(2*v.linear,4)+" meters; smoothstep "+fmt(2*v.smoothstep,4)+" meters.";
     });
   }
@@ -237,9 +237,9 @@
         svgEl("line",s,{x1:X(0),y1:Y(0),x2:X(6),y2:Y(0),stroke:"currentColor","stroke-width":5});
         svgEl("line",s,{x1:X(x),y1:Y(y),x2:X(r.q),y2:Y(0),stroke:"var(--text-accent)","stroke-dasharray":"4 3"});
         [[x,y,"P"],[r.q,0,"Q"]].forEach(([a,b,l])=>{svgEl("circle",s,{cx:X(a),cy:Y(b),r:5,fill:"var(--text-accent)"});svgEl("text",s,{x:X(a),y:Y(b)-9,fill:"currentColor","text-anchor":"middle"}).textContent=l;});
-        rows(out,[["Closest point","("+fmt(r.q)+", 0)"],["Distance",fmt(r.distance)+" m"]]);return "Distance "+fmt(r.distance)+" meters."; }],
-      "damage-falloff":[[["Distance",0,8,.1,4," m"]],(out,[d])=>{const r=M.falloff(d),xs=Array.from({length:81},(_,i)=>i/10);plot(out,"Damage by distance",[xs.map(x=>[x,M.falloff(x).linear]),xs.map(x=>[x,M.falloff(x).quadratic])],8,40,[d,r.linear]);el("p",out,"Solid: linear. Dashed: quadratic.","cp-lab-legend");rows(out,[["Linear damage",fmt(r.linear)],["Quadratic damage",fmt(r.quadratic)],["Hits for 100 health, linear",r.linear?Math.ceil(100/r.linear):"Impossible"],["Hits for 100 health, quadratic",r.quadratic?Math.ceil(100/r.quadratic):"Impossible"]]);return "Linear "+fmt(r.linear)+", quadratic "+fmt(r.quadratic);}],
-      "half-life":[[["Half-life",.1,1.5,.05,.5," s"],["Elapsed time",0,3,.05,1," s"]],(out,[h,t])=>{const e=M.halfLife(t,h);plot(out,"Remaining error in meters by seconds",[Array.from({length:61},(_,i)=>[i/20,M.halfLife(i/20,h)])],3,10,[t,e]);rows(out,[["Remaining error",fmt(e,3)+" m"],["Distance covered",fmt(10-e,3)+" m"]]);return "Remaining error "+fmt(e,3)+" meters."; }],
+        rows(out,[["Closest point","("+fmt(r.q)+", 0)"],["Segment fraction",fmt(r.q/6,4)],["Projection classification",x<0?"Clamped to start":x>6?"Clamped to end":x===0?"At start endpoint":x===6?"At end endpoint":"Interior"],["Distance",fmt(r.distance)+" m"]]);return "Distance "+fmt(r.distance)+" meters."; }],
+      "damage-falloff":[[["Distance",0,8,.1,4," m"]],(out,[d])=>{const r=M.falloff(d),xs=Array.from({length:81},(_,i)=>i/10);const graph=plot(out,"Damage by distance",[xs.map(x=>[x,M.falloff(x).linear]),xs.map(x=>[x,M.falloff(x).quadratic])],8,40,[d,r.linear]);svgEl("circle",graph,{cx:40+d/8*216,cy:140-r.quadratic/40*120,r:4,fill:"currentColor",stroke:"var(--background-primary)","stroke-width":1.5});rows(out,[["Inspected distance",fmt(d)+" m"]]);el("p",out,"Solid: linear. Dashed: quadratic.","cp-lab-legend");rows(out,[["Linear damage",fmt(r.linear)],["Quadratic damage",fmt(r.quadratic)],["Hits for 100 health, linear",r.linear?Math.ceil(100/r.linear):"Impossible"],["Hits for 100 health, quadratic",r.quadratic?Math.ceil(100/r.quadratic):"Impossible"]]);return "Linear "+fmt(r.linear)+", quadratic "+fmt(r.quadratic);}],
+      "half-life":[[["Half-life",.1,1.5,.05,.5," s"],["Elapsed time",0,3,.05,1," s"]],(out,[h,t])=>{const e=M.halfLife(t,h);plot(out,"Remaining error in meters by seconds",[Array.from({length:61},(_,i)=>[i/20,M.halfLife(i/20,h)])],3,10,[t,e]);rows(out,[["Elapsed half-lives",fmt(t/h,3)],["Remaining error",fmt(e,3)+" m"],["Distance covered",fmt(10-e,3)+" m"]]);return "Remaining error "+fmt(e,3)+" meters."; }],
       "movement-approach":[[["Target speed",2,12,.5,6," m/s"],["Acceleration",1,12,.5,4," m/s²"],["Approach",0,20,.5,3," m"]],(out,[v,a,d])=>{const r=M.approach(v,a,d);bar(out,"Available distance",fmt(d)+" m",d/Math.max(d,r.required));bar(out,"Required distance",fmt(r.required)+" m",r.required/Math.max(d,r.required));rows(out,[["Entry speed",fmt(r.speed)+" m/s"],["Target supported",d>=r.required?"Yes":"No"]]);return "Entry speed "+fmt(r.speed)+" meters per second."; }],
       "tooling-investment":[[["Useful variants",1,100,1,48,""],["Setup effort",0,12,.5,4," h"],["Manual authoring",1,30,1,8," min"],["Verification",0,15,1,3," min"]],(out,[n,s,m,v])=>{const r=M.investment(n,s,m,v),max=Math.max(r.manual,r.tool,1);const horizon=Math.max(n,Math.min(100,r.breakEven||0),1),end=M.investment(horizon,s,m,v);plot(out,"Cumulative authoring and verification hours by useful variant count",[[[0,0],[horizon,end.manual/60]],[[0,s],[horizon,end.tool/60]]],horizon,Math.max(end.manual,end.tool,1)/60);el("p",out,"Solid: manual. Dashed: tool-assisted.","cp-lab-legend");bar(out,"Manual",fmt(r.manual/60)+" h",r.manual/max);bar(out,"Tool-assisted",fmt(r.tool/60)+" h",r.tool/max);rows(out,[["Break-even quantity",r.breakEven],["Net minutes saved",r.manual-r.tool]]);return "Net minutes saved "+(r.manual-r.tool);}],
       "reward-thresholds":[[["Starting currency",0,8,1,2,""]],(out,[s])=>{const r=M.threshold(s);bar(out,"Guaranteed +6",fmt(r.guaranteed*100)+"%",r.guaranteed);bar(out,"Equal chance +0 or +12",fmt(r.variable*100)+"%",r.variable);result(out,"Both expected rewards equal six. Target: eight currency.");return "Guaranteed "+r.guaranteed*100+" percent; variable "+r.variable*100+" percent."; }],

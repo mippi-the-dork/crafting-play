@@ -134,3 +134,11 @@ The final case is useful: sideways movement does not contribute to the instantan
 A designer could use closing speed to investigate melee approach behavior, camera framing or a pursuit warning. A threshold based solely on facing direction would answer a different question.
 
 At coincident positions the unit direction is undefined. Define a separate handling rule rather than normalizing a zero vector. See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance|vectors]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement|AI movement]].
+
+## Exercise: inspect the difference between angle and distance margins
+
+With the default target at 45 degrees and five meters, the 45-degree half-angle boundary is included and the six-meter range leaves one meter of distance margin. Move the target to 50 degrees while keeping the distance: the angular test fails even though range passes.
+
+Set the target distance to zero. There is no meaningful direction from the origin to itself; the example policy rejects that target. The tool now reports the angular margin only when the direction exists, and reports range margin separately from overall eligibility.
+
+A positive range margin does not establish visibility or satisfy an unrelated angular requirement. Test each condition in isolation before interpreting the combined result.

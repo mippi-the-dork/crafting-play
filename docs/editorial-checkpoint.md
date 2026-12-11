@@ -179,3 +179,7 @@ Pass 24 CI 48714220688 succeeded; pass 25 CI running at initial check. Expand fi
 ## Repository quality pass 27
 
 Ranked note sizes as inspection candidates, not maturity evidence. Reviewed eight shortest chapters plus DORK genre conventions and numbers/units; added bounded practical exercises and one vertical diagram. Inspected all eight CSV formula sets, calculated defaults, and tightened numeric-input guards in seven worksheets while retaining row positions and CRLF. Feature capacity already had suitable numeric guards. This is formula-source inspection, not execution in Excel or Sheets; existing XLSX copies not modified. No runtime tool edits, new maturity records or status promotions. Prior CI runs 650 and 651 were still running at initial check. Current CI pending.
+
+## Repository quality pass 28
+
+Passes 25–27 CI succeeded (650–652). Review seven previously unreviewed mathematical lab renderers and associated model functions, improve each renderer and add seven targeted browser checks. Expand six companion chapters with prediction/edge-case exercises. Earlier tool source review count 35/49; 17 existing renderers improved since pass 20. No model changes, new labs, maturity promotions or XLSX modifications. Spreadsheet engine execution and direct visual review remain outstanding. Current CI pending.
