@@ -83,6 +83,14 @@ A long-term consequence can remain uncertain. Don't confuse that uncertainty wit
 
 A scene can have a fixed ending while allowing the player to decide what to preserve along the way. Name the scope of the promise. If the choice concerns the workshop, the ending needn't change as long as the workshop does. [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Harbor Relay departure]] provides a small state model and a reconciliation test. Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] to see whether players connect the effect to their action.
 
+## Exercise: distinguish control over a decision from control over its result
+
+A player can decide which bridge receives the last repair crew. The weather may still prevent the selected bridge from opening on schedule.
+
+State what the choice guarantees: allocation of the crew, an increased chance of opening, or actual access. If the choice guarantees access, a later random failure contradicts that promise. If the player is choosing how to allocate uncertain assistance, the uncertainty belongs in the decision.
+
+Test acknowledgment even when the desired outcome does not occur. The player should be able to connect their action to the crew's assignment without being told that they controlled the weather.
+
 ## Further reading
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).

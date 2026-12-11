@@ -83,6 +83,23 @@ When the player reopens the conversation, show what's still available based on t
 
 [^autocut]: inkle, *Autocut!* (2023), developer article about responsive dialogue interruption in Highland.
 
+## Exercise: recheck an offer when the world changes
+
+A merchant offers a ferry ticket for five coins. While the conversation remains open, another purchase reduces the player's balance to four. Alternatively, the ferry departs before the player accepts.
+
+An available dialogue option at the time of display is not necessarily a reserved transaction. Define whether the offer guarantees a price, reserves capacity or merely describes current availability.
+
+```mermaid
+flowchart TD
+    A["Show offer"] --> B["Player accepts"]
+    B --> C{"Offer still valid?"}
+    C -->|"Yes"| D["Commit ticket and payment"]
+    C -->|"No"| E["Explain changed condition"]
+    E --> F["Refresh available options"]
+```
+
+Test both invalidation cases without charging the player. If the offer is intentionally reserved, test its expiration and release instead. Keep the wording consistent with the actual guarantee.
+
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).

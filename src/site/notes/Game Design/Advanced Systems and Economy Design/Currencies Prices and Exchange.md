@@ -106,6 +106,14 @@ Use only rows with valid positive conversion outputs for cycle comparisons. Copy
 
 See [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems#Calculate a crafting chain in whole batches\|whole-batch conversion]] for similar rounding and capacity effects outside currency.
 
+## Exercise: calculate the effect of splitting a transaction
+
+An exchange converts one token into three credits and charges a flat fee of two credits per transaction. Exchanging ten tokens at once returns 28 credits. Exchanging them in two groups of five returns 26. Exchanging each separately returns ten.
+
+These results assume every transaction is permitted and the fee is deducted after conversion. If a player must make several small exchanges to afford an immediate purchase, the fee can disproportionately affect that player's route through the economy.
+
+Compare a flat fee, a proportional fee and a minimum transaction size. Record both the effective received rate and the circumstances in which the player has a meaningful choice about transaction size.
+
 ## Further reading
 
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).

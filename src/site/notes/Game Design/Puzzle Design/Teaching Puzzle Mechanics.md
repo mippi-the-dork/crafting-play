@@ -83,6 +83,14 @@ If the player correctly predicts persistence but cannot operate the switch, inve
 
 See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]] and [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design|teaching through space]].
 
+## Exercise: test a rule at its boundary before combining it
+
+A switch remains active for three seconds after release. A teaching room requires one second of travel, so the player can succeed without knowing the duration. A later room requires exactly three seconds.
+
+Decide whether arrival at the expiration instant succeeds, and give the player a readable means to predict the remaining time. Practice with clearly short and clearly long routes before asking for a boundary-sensitive action.
+
+If the later puzzle combines the switch with an unrelated movement challenge, test whether failure comes from misunderstanding the persistence rule or from executing the route. See [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]] for separating these observations.
+
 ## Further reading
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).

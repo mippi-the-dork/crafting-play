@@ -79,6 +79,14 @@ A visible placement preview should not imply that the object can reach the locat
 
 See [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] and [[Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions|interaction contracts]].
 
+## Exercise: account for the object's full transport path
+
+A player must carry a large crate through a narrow doorway and rotate it onto a pressure plate. The crate fits through the opening in one orientation, and its final placement is valid. However, the space beyond the doorway may not permit the necessary turn.
+
+Test the object's occupied space throughout the transport and rotation, including the character's required access. If the game allows dropping, sliding or repositioning the crate, specify which operations are intended.
+
+A valid start and end transform do not establish a valid path between them. Use [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests|geometry and intersection tests]] to establish useful paper estimates before verifying the actual interaction.
+
 ## Further reading
 
 - Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).

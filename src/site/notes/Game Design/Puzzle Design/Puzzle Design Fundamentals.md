@@ -79,6 +79,14 @@ Conversely, if the player must decide whether to retrieve the battery before a r
 
 Watch for the moment when the player predicts a consequence correctly. Then inspect what remains between that realization and completion. Use [[Game Design/Puzzle Design/Spatial and Environmental Puzzles|spatial puzzles]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing|difficulty and sequencing]] to decide which remaining demands belong in the intended experience.
 
+## Exercise: distinguish an alternative solution from an accidental bypass
+
+A puzzle asks the player to route power to a door. The intended realization is that two devices cannot share a limited supply. A player discovers a second arrangement that also respects that limit. Another player reaches the exit by jumping over the door.
+
+The first solution may demonstrate the intended understanding even though it differs from the designer's sequence. The second avoids the problem entirely. Decide whether physical bypasses are part of the experience before changing the geometry.
+
+Record the rule each solution relies on, what the player needed to understand and which later assumptions it affects. See [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits|unintended solutions]] before removing a discovered approach.
+
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).

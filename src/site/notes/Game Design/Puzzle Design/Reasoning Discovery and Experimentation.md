@@ -90,3 +90,11 @@ This does not mean every puzzle should expose an explicit truth table. The desig
 Record the player's prediction before the experiment and their interpretation afterward. A correct action alone does not reveal whether they understood the rule.
 
 See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|competing explanations]] and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].
+
+## Exercise: avoid testing two changed conditions at once
+
+A player suspects that a door opens because a nearby lamp is lit. Their first successful attempt also places a weight on a pressure plate. Both explanations remain possible.
+
+Keep the lamp lit while removing the weight, then restore the weight and extinguish the lamp. Record the resulting door state in each case. A rule requiring both conditions differs from a rule requiring either; testing just the original successful arrangement cannot distinguish them.
+
+If the experiment cannot be repeated because the door latches open, provide a separate test fixture or observable evidence of its triggering condition. The design need not expose its implementation, but it should support the intended investigation.

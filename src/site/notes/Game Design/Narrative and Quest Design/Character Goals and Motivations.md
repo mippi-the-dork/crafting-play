@@ -71,6 +71,14 @@ Define how knowledge is acquired. A character can infer, guess or misinterpret a
 
 Motivation doesn't always require an AI simulation. A small conditional dialogue set may be enough. Use [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] for behavior and [[Game Design/Narrative and Quest Design/Dialogue Design\|dialogue design]] for conveying the character's response. The [[Game Design/Frameworks & Models/DORK Model/DORK Model\|DORK model]] is another useful lens for checking consistent expectations and character behavior.
 
+## Exercise: make a character choose between two responsibilities
+
+A harbor keeper wants to preserve the town's food supply and keep the evacuation route open. Both goals are compatible until the last cart is needed to move either provisions or injured residents.
+
+Specify what the keeper knows, which responsibility they prioritize in this situation and what could make them reconsider. A player offering another cart changes the situation rather than necessarily changing the keeper's personality.
+
+Write an observable response for each outcome, including refusal of the player's proposed solution. The character's motivation should explain their behavior without requiring the player to read an internal relationship score.
+
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).

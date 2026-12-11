@@ -100,3 +100,11 @@ Use this checklist during a quest review. In a vault it can be marked as you wor
 - [ ] Repeated events cannot grant the same reward twice.
 
 Don't fill the spec with every line of final dialogue if the dialogue database already owns it. Reference the stable identifiers and include only the material needed to explain the decision. See [[Game Design/Narrative and Quest Design/Narrative Implementation and Production\|production]] and [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|mechanic specifications]].
+
+## Exercise: trace a changed narrative condition to its consumers
+
+A quest originally requires the player to repair two pumps before departure. A revision makes the second pump optional. The objective text is updated, but the departure gate and completion dialogue still require both.
+
+Record the changed rule and enumerate its consumers: eligibility, objective state, journal text, dialogue selection, rewards and saved progress. Each may legitimately use a different condition, but that difference must be intentional.
+
+Add acceptance cases for departure after one repair and after two repairs, including a save created under the previous rule. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save compatibility]] to agree on how existing progress is interpreted.

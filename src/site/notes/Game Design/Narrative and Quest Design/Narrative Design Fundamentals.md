@@ -75,6 +75,14 @@ Those roles overlap. The narrative designer doesn't need to own the electrical s
 
 Henry Jenkins' *Game Design as Narrative Architecture* (2004) is useful for thinking about space as part of story delivery, rather than assuming narrative happens only in dialogue. See [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|environmental storytelling]] and [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|systemic storytelling]] for practical ways to make those relationships playable.
 
+## Exercise: separate what happened from what the player learned
+
+A pumping station fails before the player arrives. The player can inspect the damage, speak to a witness or restore the machinery without learning the original cause.
+
+Document the historical event, the current world state and the facts available to the player as separate records. Repairing the pump changes the world but does not retroactively establish that the player heard the witness's account.
+
+A later conversation may acknowledge the repair for every player while discussing its cause only when that information was acquired. See [[Game Design/Narrative and Quest Design/Dialogue Design|dialogue design]] for choosing responses from relevant facts.
+
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).

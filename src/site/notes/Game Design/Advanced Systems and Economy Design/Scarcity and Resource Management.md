@@ -107,6 +107,14 @@ Recovery or explicit failure rule:
 
 Use [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange#Check a directed exchange cycle\|exchange cycle checks]] when a recovery route involves resource conversion rather than a fixed cache.
 
+## Exercise: reserve resources according to future access
+
+A player holds six fuel units. The outbound route costs two, the return costs two and an optional detour costs three. A fuel cache worth two units lies after the detour, but requires one additional unit to reach.
+
+After the outbound trip the player has four fuel. The detour and cache approach spend all four, the cache restores two and the return is just affordable. If the cache is unavailable, the same route fails.
+
+Distinguish guaranteed accessible supply from conditional supply. A map showing enough total fuel is not sufficient if the player cannot reach the relevant source before running out. See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-dependent reachability]].
+
 ## Further reading
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).

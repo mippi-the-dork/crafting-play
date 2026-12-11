@@ -82,3 +82,11 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 ## Check expression independently of optimization
 
 If a medic build is always graded by damage output, players who want to protect teammates may have little scope to express that intention. Evaluate contribution against the role's purpose, while checking that the build doesn't invalidate other roles. [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] separates distinct player priorities from a single universal score. Aesthetic choices, mechanical specialization and role preference may overlap, but aren't interchangeable.
+
+## Exercise: compare a build before and after its supporting condition disappears
+
+A defender gains a benefit while protecting a nearby ally. The build performs well in a paired encounter but loses its defining effect when the ally is separated or defeated.
+
+Compare solo, paired and temporarily separated situations. Decide whether the defender should retain a smaller independent contribution, gain a different action or deliberately depend on a partner.
+
+Record which activities support each build and which restrictions are part of the intended specialization. Do not average all activities into one score without checking whether the build has any meaningful decisions in a required activity. See [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]].
