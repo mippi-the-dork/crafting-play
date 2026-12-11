@@ -146,3 +146,12 @@ Report the wording and classification method alongside the result. Check whether
 
 For released games, define version, eligibility and guardrails before comparing outcomes. See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails\|Live Experimentation and Guardrails]].
 
+## Distinguish emotional intensity from a useful emotional outcome
+
+A horror prototype produces stronger reported tension after a cue is removed. That change might support the intended uncertainty, or it might make the player unable to understand how to avoid a threat.
+
+Pair the emotional report with evidence about the player's available decisions. Ask what they believed was happening, what they intended to do and whether they considered the result fair. Record the route and any assistance provided.
+
+A stronger feeling is not automatically an improvement. If the intended experience is suspense while planning an escape, tension caused by an unusable interaction is a different result. Define the target and the unacceptable alternatives before the comparison.
+
+Use [[Game Design/Frameworks & Models/Emotioneering Model/Emotional Journey Mapping|journey mapping]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] to keep the emotional objective separate from the measure.

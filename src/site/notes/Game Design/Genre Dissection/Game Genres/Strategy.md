@@ -196,3 +196,13 @@ flowchart TD
 ```
 
 Test one scenario where immediate defense is important and another where the player has time to invest. If saving wins both scenarios, the unit may not justify its opportunity cost. If recruitment is compulsory in both, the upgrade may exist only on paper.
+
+## Exercise: test whether a planning decision survives contact with the game
+
+Create a small turn-based encounter with one defensive purchase and one investment that increases future income. Give the player enough information to compare the next threat with the investment's delayed benefit.
+
+Test an early threat, a delayed threat and a threat whose timing is explicitly uncertain. Record whether the player can explain the reason for their choice before resolving the turn.
+
+A purchase that dominates all three situations may leave little strategic judgment. But an option can legitimately be a beginner-friendly default if the wider game supports more expressive alternatives.
+
+Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]] to separate numerical affordability from the value of the choice.

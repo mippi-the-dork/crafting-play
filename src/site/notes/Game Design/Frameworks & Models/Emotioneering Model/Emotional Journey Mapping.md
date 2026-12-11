@@ -163,3 +163,13 @@ Use [[Game Design/Frameworks & Models/Emotioneering Model/Defining Emotional Obj
 
 - Frome, Jonathan. [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325). DiGRA, 2007.
 - Cole, Tom, Paul Cairns and Marco Gillies. [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/). CHI PLAY, 2015.
+
+## Map a decision that players can skip
+
+A player can investigate an optional distress signal before entering a shelter. The investigation might create concern for a missing character; skipping it might preserve uncertainty about the shelter's occupants.
+
+Create two intended journey records rather than assuming every player experiences the same emotional beat. The shared shelter scene must still communicate any information necessary for the next mandatory decision.
+
+Record whether players encountered the signal, what they inferred and how they interpreted the shelter. If the optional beat is missed, don't substitute an imagined emotional response. If the later scene only works after the signal, the content may not actually be optional.
+
+See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|optional exploration]].

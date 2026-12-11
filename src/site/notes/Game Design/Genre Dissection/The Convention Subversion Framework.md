@@ -217,3 +217,11 @@ Reference: Howell, Peter, Brett Stevens and Mark Eyles. *Disrupting the Player's
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/) (2013), for conceptual models and signifiers.
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 - Mobius Digital, official *Outer Wilds* game description.
+
+## Separate surprise at a rule from surprise at an outcome
+
+An exploration game teaches that every lit beacon marks a safe rest point. A later beacon is occupied by a threat. If the game changes what the beacon means without evidence, players may lose trust in all future beacons. If the beacon still marks a rest point but the threat temporarily prevents using it, the underlying convention can remain intact.
+
+Prototype both interpretations. Ask players what they expect the next beacon to do before they reach it. This reveals whether the surprise has changed their model of the rule or only their expectation of the immediate situation.
+
+The intended subversion may legitimately challenge a convention. The review should establish what the player can learn afterward, not simply whether the reveal surprised them. See [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust|player trust]].

@@ -770,3 +770,18 @@ Use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]]
 ## Apply this lens to a production problem
 
 Use the model's review questions to identify the specific decision that needs revisiting. Try [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Decide whether disagreement is about goals, evidence or solutions\|Decide whether disagreement is about goals, evidence or solutions]] for a practical example. Test the result rather than assuming the model predicts it.
+
+## Review one change through all four lenses
+
+Imagine a cooperative exploration game in which a player can open a shortcut for the whole team. The shortcut currently becomes available immediately, even while another player is crossing the original route. A proposed change delays activation until the next checkpoint.
+
+| Lens | Question to investigate |
+|---|---|
+| Deliberate Design | Does the delay support a meaningful decision, or merely postpone the reward? |
+| Organic Integration | Does activation fit the route, checkpoint and shared progression rules? |
+| Reliable Consistency | Can every teammate understand when access actually changes? |
+| Kairos Moments | Is the checkpoint a useful moment to introduce the new route, or is the opportunity already gone? |
+
+The lenses can identify different problems with the same proposal. Don't average their answers into a score and assume the higher-scoring design wins. Identify the conflict and decide which player experience matters in this situation.
+
+Test immediate and checkpoint activation using the same route layout. Record the action, shared access state and each player's interpretation. See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|shortcuts]].

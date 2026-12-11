@@ -339,3 +339,13 @@ See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someo
 - Valve. [*The AI Systems of Left 4 Dead*](https://cdn.fastly.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (Michael Booth, AIIDE 2009). See the account of dramatic pacing and the AI Director.
 
 The game examples are design interpretations. Specific rules and features vary by edition and mode.
+
+## Distinguish a remembered interaction from a repeated strategic game
+
+A player encounters a different anonymous teammate in each match. The activity repeats, but a strategy that punishes a particular teammate in the next match may not be implementable because the same participant is unlikely to return.
+
+A persistent group can support different incentives because participants may anticipate future interactions with one another. A reputation system can also carry information between encounters, but it introduces questions about accuracy, visibility and recovery from mistakes.
+
+Before applying a repeated-game model, specify who interacts again, what they observe and whether future actions can depend on the relevant history. Don't assume that a long-running game creates the same incentives as an indefinitely repeated interaction between fixed participants.
+
+See [[Game Design/Social and Community Systems Design/Reputation and Commendation Systems|reputation]] and [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities|persistent communities]].

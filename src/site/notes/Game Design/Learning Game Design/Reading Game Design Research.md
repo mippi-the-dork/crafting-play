@@ -93,3 +93,13 @@ Howell, Stevens and Eyles (2014) propose a model of disruption and knowledge con
 ## Distinguish a design proposal from evidence of player agency
 
 Jerrett, Howell and Dansey (2020) consolidate design principles for values-driven games. Frome (2007) proposes a descriptive model of emotional responses. These are useful ways to frame questions about what a choice expresses and how players interpret its result. Neither establishes that your own alternative produces a particular value judgment. See [[Game Design/Core Mechanics and Systems Design/Player Expression and Constraints\|Player Expression and Constraints]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency\|Testing Player Agency]] for original exercises that turn those questions into tests.
+
+## Keep a trace from the source to the proposed feature
+
+When you read a framework or paper, write down the original claim, the conditions under which it was made, your interpretation and the proposed design change. These are four different things.
+
+For example, a conceptual model may suggest separating input, rules and experience. That can motivate a test of input feedback in your prototype; it does not establish that a specific feedback delay will improve your game.
+
+Record a source locator such as a section, figure or chapter, and distinguish a primary source from a later interpretation. If you cannot inspect the original claim, mark the limitation rather than presenting a secondhand account as verified.
+
+See [[Game Design/Frameworks & Models/Frameworks and Models|frameworks and models]] and [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]].

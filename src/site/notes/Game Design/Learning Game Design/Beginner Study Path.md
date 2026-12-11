@@ -107,3 +107,12 @@ If you want to study what happens after launch, start with [[Game Design/Live Ga
 
 To study how players affect one another, start with [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
 
+## Keep a small record of what your prototype taught you
+
+At the end of each practice session, write down the intended behavior, the result you observed and the next question. Include one rule or assumption that changed during the work.
+
+A useful record might say: players could reach the exit but repeatedly missed the shortcut; changing the marker made the shortcut visible without changing movement rules; the next test is whether players understand its resource cost.
+
+A finished prototype is useful, but so is a discarded version that helped you identify a better design. Keep enough evidence to explain why you changed direction. Avoid turning the record into a long production document when a few sentences and a screenshot establish the result.
+
+See [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|prioritization]].

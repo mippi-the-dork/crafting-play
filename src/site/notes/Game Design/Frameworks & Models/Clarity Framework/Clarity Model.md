@@ -819,3 +819,17 @@ Shared components need clear ownership and a way to handle exceptions. [[Game De
 ## Apply the information contract to feel
 
 A readable action can still feel wrong if confirmation follows much later than the state change, or the animation implies a permission the rules haven't granted. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] separates the input path, gameplay result and sensory feedback. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] addresses the corresponding production contract. The same information must remain meaningful with secondary cues reduced or disabled, rather than making a particular visual effect responsible for the entire signal.
+
+## Diagnose a broken information contract across two features
+
+A door and a crafting station both use a pulsing outline to indicate availability. The door pulses when it can be opened; the crafting station pulses whenever it is selected, including when materials are missing. Both features may be readable in isolation, but the shared signal communicates conflicting meanings.
+
+| Information | Door | Crafting station |
+|---|---|---|
+| Selected | Not represented | Pulsing outline |
+| Available | Pulsing outline | Separate text |
+| Blocked | No outline | Pulsing outline and missing materials |
+
+Start by deciding which meaning the outline should carry across the game. Separate selection from eligibility, then assign a consistent channel to each. Test the two features in alternating order, without explaining the new convention between them.
+
+The four pillars help locate the failure, but the review should end with a concrete signal contract, an owner and an observable test. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]] to distinguish the communicated result from the actual gameplay state.

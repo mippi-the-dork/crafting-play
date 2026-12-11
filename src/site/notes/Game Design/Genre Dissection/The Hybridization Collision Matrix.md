@@ -202,3 +202,13 @@ See [[Game Design/Genre Dissection/Game Genres/Shooter#Make weapon selection mat
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), for examining interdependent game elements.
 
 If two mechanics conflict, [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control\|feature prioritization and scope control]] helps the team compare the cost and player value of the alternatives.
+
+## Test a collision between planning and execution time
+
+A hybrid strategy-action prototype lets players configure equipment while enemies advance in real time. The strategic layer rewards comparing several options; the action layer rewards reacting quickly.
+
+Compare three variants: configuration pauses the threat, configuration is restricted to safe areas, and configuration occurs under pressure with a small set of quick choices. Keep the equipment effects equivalent where possible.
+
+Record whether players actually compare options, whether they can respond to threats and whether the interface forces attention away from a meaningful action. The goal is not to remove all tension between the genres. It is to decide whether that tension is the intended experience or an accidental conflict.
+
+See [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention|attention]] and [[Game Design/Genre Dissection/The Genre Execution and Scoping Blueprint|scoping]].

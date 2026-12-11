@@ -105,7 +105,7 @@
     function act(action){const r=M.routeAction(s,action,shortcut);s=r.state;message=r.message;draw();}
     function draw(){
       view.replaceChildren();
-      rows(view,[["Location",M.names[s.place]],["Charge",s.charge+" / 2"],["Relay",s.restored?"Restored":"Not restored"],["Actions taken",s.actions]]);
+      const map=svgEl("svg",view,{viewBox:"0 0 272 214",role:"img","aria-label":"Signal Crossing connections; current location "+M.names[s.place],class:"cp-lab-plot"});const positions={C:[136,20],F:[136,63],W:[55,117],R:[217,117],E:[217,184]};for(const [a,b] of [["C","F"],["F","W"],["F","R"],["W","R"],["R","E"]]){const [x1,y1]=positions[a],[x2,y2]=positions[b];svgEl("line",map,{x1,y1,x2,y2,stroke:"currentColor","stroke-opacity":b==="E"&&!s.restored?".35":".7","stroke-dasharray":b==="E"&&!s.restored?"4 4":""});}svgEl("text",map,{x:136,y:110,"text-anchor":"middle","font-size":11,fill:"currentColor"}).textContent=shortcut?"1 charge":"Free";for(const [key,[x,y]] of Object.entries(positions)){const g=svgEl("g",map,{"data-location":key,"data-current":String(key===s.place)});svgEl("rect",g,{x:x-40,y:y-13,width:80,height:26,rx:5,fill:key===s.place?"var(--text-accent)":"var(--background-primary)",stroke:"currentColor","stroke-opacity":".65","fill-opacity":key===s.place?".3":"1"});svgEl("text",g,{x,y:y+4,"text-anchor":"middle","font-size":11,fill:"currentColor"}).textContent=M.names[key];}el("p",view,"Exit: "+(s.restored?"unlocked":"requires restoration")+". Current location is highlighted.","cp-lab-legend");rows(view,[["Location",M.names[s.place]],["Charge",s.charge+" / 2"],["Relay",s.restored?"Restored":"Not restored"],["Actions taken",s.actions]]);
       const best=M.shortestRoute(s,shortcut);
       result(view,best===null?"No route to completion.":best.length===0?"Objective complete.":"Shortest remaining path: "+best.length+" actions.");
       Object.keys(move).forEach(key=>{move[key].disabled=!M.places[s.place].includes(key);});
@@ -124,7 +124,7 @@
     function draw(){
       view.replaceChildren();
       rows(view,[["State",s.phase],["Charge",s.charge+" / 2"],["Exit",s.phase==="Restored"?"Available":"Locked"],["Commits",s.commits]]);
-      bar(view,"Progress",fmt(s.elapsed*0.3,1)+" / 1.2 s",s.elapsed/4);
+      const steps=el("div",view,undefined,"cp-sim-slots");for(let i=1;i<=4;i++){const cell=el("div",steps,undefined,"cp-sim-slot");cell.dataset.active=String(i<=s.elapsed);el("strong",cell,"Step "+i);el("small",cell,i<=s.elapsed?"Complete":"Pending");}bar(view,"Progress",fmt(s.elapsed*0.3,1)+" / 1.2 s",s.elapsed/4);
       status.textContent=message;
     }
     draw();

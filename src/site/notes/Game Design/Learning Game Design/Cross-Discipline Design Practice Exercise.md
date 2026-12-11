@@ -207,3 +207,13 @@ These buttons intentionally expose rejected requests and step through logic rath
 ```play-lab
 relay-restoration
 ```
+
+## Inspect route eligibility and restoration progress
+
+Signal Crossing now includes a schematic showing the current location and the authored connections, with a distinct label for the conditional shortcut cost. The exit remains conditional on restoration.
+
+At the fork, predict the shortest remaining action count before moving toward the relay. Compare starting with one charge against starting with two, then enable the shortcut cost and repeat. A connected location is not necessarily an eligible destination.
+
+Relay Restoration now shows four progress steps and a separate commitment count. Recharge, start, advance twice and cancel. Verify that the step indicators reset, charge remains two and no commit exists. Start again and advance four times. Only the final step spends charge and makes the exit available.
+
+The two models isolate route planning and interaction commitment. They do not simulate the full integrated build. Use both to establish the rules before reviewing character, camera, controls, animation and level geometry together.

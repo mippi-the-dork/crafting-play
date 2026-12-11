@@ -171,3 +171,7 @@ Expand twelve chapters across puzzles, multiplayer, world design and live operat
 ## Repository breadth pass 25
 
 Pass 23 CI 48713089451 succeeded; pass 24 CI was still running at initial check. Expand twelve chapters across tooling, production, playtesting and social systems. Add one vertical Mermaid diagram; improve four existing renderers (authoring range, cumulative tooling cost, missing outcomes and diagnosis feedback) with four browser assertions. Record five further application-only maturity assessments; ten total. Earlier source review count 26/49. Preserve models, public statuses and six playable challenges. Current CI and direct visual review pending.
+
+## Repository breadth pass 26
+
+Pass 24 CI 48714220688 succeeded; pass 25 CI running at initial check. Expand fifteen older foundational chapters across frameworks, theory, genres and learning design. Add one vertical Mermaid diagram and two renderer improvements (Signal Crossing schematic and Relay Restoration progress steps), with browser assertions for location and cancellation. Earlier tool source review count 28/49. Preserve all framework pages, models, existing assessments and public statuses. No new maturity records; current CI and direct visual review pending.

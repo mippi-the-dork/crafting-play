@@ -826,3 +826,21 @@ Trace a change to a rule through interacting systems and investigate the resulti
 - Hunicke, Robin, Marc LeBlanc, and Robert Zubek (2004). [*MDA: A Formal Approach to Game Design and Game Research*](https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/). AAAI Workshop on Challenges in Game AI.
 
 The application sections, checklist and hypothetical examples are Crafting Play interpretations.
+
+## Exercise: trace the same rule through different situations
+
+A fictional defense game awards one resource whenever an enemy is defeated. In an open arena, players can choose to pursue enemies or protect a vulnerable objective. In a narrow corridor, every enemy approaches the objective along the same route.
+
+The reward mechanic is identical. The first layout may encourage a tension between pursuing resources and maintaining defense; the second may make the two goals coincide. Neither behavior nor the resulting experience can be inferred from the reward rule alone.
+
+```mermaid
+flowchart TD
+    A["One resource per defeat"] --> B["Open arena"]
+    A --> C["Narrow corridor"]
+    B --> D["Pursuit versus defense"]
+    C --> E["Pursuit and defense coincide"]
+    D --> F["Test competing priorities"]
+    E --> G["Test sustained defense"]
+```
+
+Keep the rule constant and prototype both spaces. Observe target selection and objective exposure, then ask players how they experienced the decisions. The predicted dynamics in the diagram are hypotheses, not guaranteed outcomes. This is an original application of the MDA lens. See [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]].

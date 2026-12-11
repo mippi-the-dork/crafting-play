@@ -252,3 +252,13 @@ Contrast an inviting or familiar setting with its threatening state. Use consist
 [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals\|Camera design]] can control what the player knows about nearby space. Distinguish deliberate information constraints from unreadable interactions.
 
 [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|AI perception]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|search behavior]] help define readable threats and escape opportunities.
+
+## Exercise: compare threat uncertainty with interaction uncertainty
+
+Build a small fictional corridor with two hiding locations and a patrolling creature. In version A, the player knows how to hide but cannot see the creature's exact position. In version B, the creature's location is equally uncertain, but the hiding interaction is poorly communicated.
+
+Keep patrol behavior and hiding permissions constant. Record whether players recognize hiding locations, attempt the interaction and correctly understand its result. Ask which uncertainty contributed to the experience.
+
+The first version can support tension through an unknown threat. The second may add confusion about the player's own capabilities. Both can produce hesitation, so hesitation alone does not establish which experience you created.
+
+See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|AI knowledge]] and [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics|emotional measurement]].

@@ -365,3 +365,18 @@ See [[Game Design/Theory/Game Theory in Video Game Design - An Overview of Impor
 The game design examples and payoff tables on this page are illustrative Crafting Play applications, not findings reported by Nash.
 
 Use payoff models to examine social incentives, not to predict friendship. See [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]] and try [[Game Design/Social and Community Systems Design/Social Design Practice Exercise\|Social Design Practice Exercise]].
+
+## Exercise: identify an equilibrium that is not the best joint outcome
+
+Consider two players deciding independently whether to contribute to a shared defense or conserve their resources. The illustrative payoffs below are ordered (A, B), and each player prefers a larger personal payoff.
+
+| A / B | Contribute | Conserve |
+|---|---|---|
+| Contribute | (3, 3) | (0, 4) |
+| Conserve | (4, 0) | (1, 1) |
+
+For either action by the other player, conserving gives the larger personal payoff. Both conserving is therefore the unique Nash equilibrium of this one-shot game. Both contributing gives each player a better payoff, but either could improve their individual result by deviating alone.
+
+Change the mutual contribution payoff to (5, 5), leaving the other entries unchanged. Both contributing becomes another pure-strategy equilibrium, while both conserving remains one. The revised game also has a mixed equilibrium; identifying pure equilibria alone is not a complete solution.
+
+The design question is whether the incentives support the intended team behavior, not whether an equilibrium exists. See [[Game Design/Theory/Repeated Games and Strategies|repeated games]] and [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared resources]].

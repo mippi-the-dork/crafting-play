@@ -231,3 +231,13 @@ Use [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is o
 - Nash, John F. (1950). [*Equilibrium Points in N-Person Games*](https://doi.org/10.1073/pnas.36.1.48). Proceedings of the National Academy of Sciences, 36(1), 48-49.
 - Osborne, Martin J., and Ariel Rubinstein (1994). [*A Course in Game Theory*](https://mitpress.mit.edu/9780262650403/a-course-in-game-theory/). MIT Press. See chapters 2 and 3 for strategic games and equilibrium, including zero-sum games. The [authors' book site](https://www.economics.utoronto.ca/osborne/cgt/) provides authorized electronic access and a table of contents.
 - Osborne, Martin J. (2004). *An Introduction to Game Theory*. Oxford University Press. A more introductory route through strategic, extensive and coalitional games.
+
+## Exercise: classify the payoff, not the activity name
+
+Two players compete for a single match point. Awarding the winner +1 and the loser -1 produces a zero-sum payoff. Awarding the winner 1 and the loser 0 produces a constant-sum payoff that is strategically equivalent under a fixed additive shift.
+
+Now suppose either player may spend two persistent currency units to improve their chances. The combined net currency payoff can change depending on whether one, both or neither spends. That broader currency model is not constant-sum merely because the match has one winner.
+
+Keep the match score and persistent resource ledger separate. If you combine them into a utility model, explain how players value each outcome rather than adding incomparable units by default.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]].
