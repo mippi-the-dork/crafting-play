@@ -31,7 +31,7 @@ Firing-phase damage rate = 60 / 2 = 30 per second
 Sustained damage rate = 60 / (2 + 2) = 15 per second
 ```
 
-A second weapon might deal 20 damage per second continuously without reloading. Which is better? In a short window the first weapon may have an advantage. In a longer fight the second can overtake it. Actual shot timing, reload interruption, enemy health and the length of safe firing windows all matter.
+A second weapon might deal 20 damage per second continuously without reloading. Which is better? In the simplified two-second firing phase, the first weapon deals 60 damage versus 40 for the second. After the following two-second reload, the first still has 60 damage while the second has dealt 80. These phase-boundary totals do not establish damage at arbitrary sub-second times. Actual shot timing, reload interruption, enemy health and the length of safe firing windows all matter.
 
 The simplified model treats the magazine as a two-second firing phase. If the implementation fires the first shot immediately or starts the reload at a different point, measure the real cycle rather than treating this calculation as exact.
 

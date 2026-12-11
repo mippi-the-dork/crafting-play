@@ -6,7 +6,7 @@
 
 A player activates the wrong machine and gets a failure sound. They try another button, get the same sound and eventually find the combination that opens the door. They succeed, but they may have learned nothing about why it opened.
 
-Productive failure is failure followed by a useful change in understanding or approach. Failure on its own isn't productive. The player needs a way to recognize the problem, form a different idea and try it.
+In this chapter, productive failure means a failed attempt followed by a useful change in understanding or approach. This is a working design definition, not a claim that every failed attempt produces learning. Failure on its own isn't productive. The player needs a way to recognize the problem, form a different idea and try it.
 
 Andrea Gauthier and Jodie Jenkinson studied a molecular biology game and a comparable interactive simulation. Their 2018 analysis reported more productively negative experiences in the game condition and more exploratory behavior in the simulation condition. The game used mandatory activities and additional rules. Their setting was a controlled educational study, with limited play time. This isn't evidence that adding arbitrary punishment makes an entertainment game more educational or enjoyable.
 

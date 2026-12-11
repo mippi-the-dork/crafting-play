@@ -84,7 +84,7 @@ Start with the six-card exercise above. The independent die and the shuffled bag
 | Two failures | 2/3 | 1 |
 | Two successes | 2/3 | 1/2 |
 
-These values assume the bag was not reshuffled between the draws. After two failures, all remaining cards are successes. With the die, the probability of three failures in the first three specified rolls is 1/27. With the bag it is zero. Both systems yield four successes on average per six draws, but the bag guarantees exactly four every full bag.
+These values assume the bag was not reshuffled between the draws. After two failures, all remaining cards are successes. With the die, the probability of three failures in the first three specified rolls is 1/27. With the bag it is zero. Across six independent rolls, the expected number of successes is four. Drawing all six cards from a freshly shuffled bag without replacement guarantees exactly four successes. A six-draw interval spanning a bag reset need not have that guarantee.
 
 The bag reset is part of the rule. If the player can restart an encounter, specify whether it restores the partially used bag or starts a fresh one. That changes both the probability model and what a player can learn from previous outcomes.
 

@@ -112,7 +112,7 @@ A different contract might aggregate both effects before evaluating defeat, prod
 ```mermaid
 flowchart TD
     A["Effects enter resolution window"] --> B["Apply defined ordering or aggregation"]
-    B --> C["Evaluate limits and defeat"]
+    B --> C["Evaluate limits and defeat at the defined boundary"]
     C --> D["Publish committed outcomes"]
 ```
 
@@ -136,7 +136,7 @@ The three-charge target requires sustained operation rather than a momentary val
 
 ### Power allocation scenario
 
-Select Power allocation to distribute two available units each turn between Pump, Cooling and Signal. Pump adds two heat; Cooling removes two heat, otherwise passive cooling removes one. Heat cannot fall below zero. A powered Pump produces one charge if resulting heat is below three; Signal produces one signal. Unassigned units are counted as unused. Finish five turns with two charge, two signals and peak heat no higher than two. Mastery requires three charge, zero unused power and peak heat no higher than one. There are 1774 winning and 86 mastery sequences. Compare the immediate value of powering both productive devices with the long-term value of cooling. The model abstracts electrical and thermal behavior.
+Select Power allocation to choose one of five supported allocations each turn: Pump + Cooling, Signal + Cooling, Pump + Signal, Signal only or Idle. Two power units are available. Pump and Cooling cannot be selected individually in this authored scenario. Pump adds two heat; Cooling removes two heat, otherwise passive cooling removes one. Heat cannot fall below zero. A powered Pump produces one charge if resulting heat is below three; Signal produces one signal. Unassigned units are counted as unused. Finish five turns with two charge, two signals and peak heat no higher than two. Mastery requires three charge, zero unused power and peak heat no higher than one. There are 1774 winning and 86 mastery sequences. Compare the immediate value of powering both productive devices with the long-term value of cooling. The model abstracts electrical and thermal behavior.
 
 ### Experiment with the design
 

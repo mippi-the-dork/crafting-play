@@ -181,6 +181,14 @@ Select Buffered freight to introduce persistent queues and one-tick transportati
 
 Open Experiment with rules to change route capacities, the alternating or fixed schedule, and depot minimums. With both routes limited to one cargo per dispatch, mastery is impossible: total throughput is eight over four dispatches. This distinguishes the capacity of a system from the player's ability to allocate resources. Increasing capacity can also remove meaningful routing decisions. Compare the number of valid sequences before and after each change. The experiment retains immediate delivery and loss on overflow; it does not simulate queues or travel time.
 
+## Exercise: compare the additional stock, not only the final total
+
+The reinforcing feedback exercise reports the difference between its two final stocks and the income each would produce on the next turn. Both begin with ten units and receive five base units each turn. At zero percent stock-dependent income, both finish with fifty after eight turns.
+
+At ten percent, the stock-dependent path ends at approximately 78.62 units. The additional stock is approximately 28.62 units. On the following turn, base income is five in both cases; the stock-dependent path adds approximately 7.86 more, for total income of approximately 12.86. Income added earlier also contributes to later income.
+
+This is an unconstrained accumulation model. Spending, capacity, decay or declining returns can change its behavior. Test those separately rather than interpreting exponential growth as an inevitable outcome of every reinforcing loop.
+
 ## Further reading
 
 - Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).
@@ -188,11 +196,3 @@ Open Experiment with rules to change route capacities, the alternating or fixed 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 
 [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates and time]], [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|spreadsheet models]] make flows explicit and help check the units.
-
-## Exercise: compare the additional stock, not only the final total
-
-The reinforcing feedback exercise now reports the difference between its two final stocks and the income each would produce on the next turn. Both begin with ten units and receive five base units each turn. At zero percent stock-dependent income, both finish with fifty after eight turns.
-
-At ten percent, the stock-dependent path ends at approximately 78.62 units. The difference is not simply ten percent of fifty: income added earlier also contributes to later income.
-
-This is an unconstrained accumulation model. Spending, capacity, decay or declining returns can change its behavior. Test those separately rather than interpreting exponential growth as an inevitable outcome of every reinforcing loop.
