@@ -126,8 +126,8 @@ This tiny demonstration illustrates the difference in task structure. It is not 
 
 ## Further reading
 
-- Celia Hodent, *The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*, GDC (2016).
-- Celia Hodent, *The Gamer's Brain* (2017).
+- Celia Hodent, [*The Gamer's Brain, Part 2: UX of Onboarding and Player Engagement*](https://www.gdcvault.com/play/1023231/The-Gamer-s-Brain-Part), GDC (2016).
+- Celia Hodent, [*The Gamer's Brain*](https://thegamersbrain.com/) (2017).
 
 For the broader update context, see [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals\|Live Game Design Fundamentals]].
 

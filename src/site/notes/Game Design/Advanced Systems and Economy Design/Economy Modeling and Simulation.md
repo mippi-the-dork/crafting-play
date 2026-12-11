@@ -140,7 +140,7 @@ A chart of A against F makes the balance trajectory visible. Do not use the char
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/link/link/p/book/9781032034003) (2021).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - Joris Dormans, [*Integrating Emergence and Progression*](https://dl.digra.org/index.php/dl/article/view/593) (2011).
 

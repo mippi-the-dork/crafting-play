@@ -20,7 +20,7 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  const selected=new Map();
  for(const p of candidates.filter(p=>p.ids.length))selected.set(p.url,p);
  for(const predicate of [p=>p.diagram>0,p=>p.math>0])for(const p of candidates.filter(predicate).sort((a,b)=>a.url.localeCompare(b.url)).filter((_,i)=>i%Math.max(1,Math.floor(candidates.filter(predicate).length/8))===0).slice(0,8))selected.set(p.url,p);
- const seen=new Set();
+ const manifest=JSON.parse(fs.readFileSync("docs/presentation-review-manifest.json","utf8"));const presentation={viewports:report.viewports,pages:[],caveat:"Screenshots and metrics are review evidence, not automatic presentation approval."};const requested=new Map();fs.mkdirSync("presentation-review",{recursive:true});for(const item of manifest.pages){const source=fs.readFileSync(path.join("src/site/notes",item.note),"utf8"),sha=require("node:crypto").createHash("sha256").update(source).digest("hex");if(sha!==item.sha256){issue("presentation-manifest-stale",{note:item.note});continue;}const entry=candidates.find(p=>p.url===item.url);if(!entry){issue("presentation-manifest-missing",{note:item.note,url:item.url});continue;}selected.set(entry.url,entry);requested.set(entry.url,item);}const seen=new Set();
  const {chromium}=require("playwright");
  browser=await chromium.launch({headless:true});
  for(const width of report.viewports){
@@ -38,6 +38,7 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  if(metrics.overflow)issue("document-overflow",{url:entry.url,width});
  if(metrics.diagrams!==entry.diagram||metrics.diagramErrors)issue("diagram-render",{url:entry.url,width,expected:entry.diagram,actual:metrics.diagrams,errors:metrics.diagramErrors,states:metrics.diagramStates});
  if(metrics.math!==entry.math||metrics.mathErrors)issue("math-render",{url:entry.url,width,expected:entry.math,actual:metrics.math,errors:metrics.mathErrors});
+ if(requested.has(entry.url)){const item=requested.get(entry.url),name=item.sha256.slice(0,12)+"-"+width+".png";await page.screenshot({path:path.join("presentation-review",name),fullPage:true,animations:"disabled",timeout:30000});presentation.pages.push({note:item.note,sha256:item.sha256,url:entry.url,width,screenshot:name,metrics,checks:item.checks,review:"Pending manual inspection"});}
  const roots=page.locator("section[data-play-lab]");
  for(let i=0;i<await roots.count();i++){
  const lab=roots.nth(i),id=await lab.getAttribute("data-play-lab");
@@ -109,6 +110,7 @@ function issue(kind,detail){report.issues.push({kind,...detail});}
  }
  await context.close();
  }
+ fs.writeFileSync("presentation-review/manifest.json",JSON.stringify(presentation,null,2)+"\n");for(const item of requested.values())for(const width of report.viewports)if(!presentation.pages.some(p=>p.note===item.note&&p.width===width))issue("presentation-evidence-missing",{note:item.note,width});
  for(const id of Object.keys(labs))if(!seen.has(id))issue("unvisited-lab",{id});
  for(const p of files.filter(p=>/^downloads\/.*\.(csv|xlsx)$/i.test(relative(p)))){
  const url="/"+relative(p),r=await fetch(origin+url),data=Buffer.from(await r.arrayBuffer()),matches=data.equals(fs.readFileSync(p));

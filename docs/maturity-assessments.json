@@ -8,10 +8,10 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pending",
+      "verification": "Pass",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -20,16 +20,16 @@
       "depth": "Separates input eligibility, state change, confirmation and device latency; includes cancellation ordering.",
       "application": "Paper enumeration, prototype instructions, controlled comparison and boundary cases.",
       "examples": "Independently enumerated 216 supported timing combinations against the inspected formula; cancellation examples checked by event order.",
-      "verification": "Paper and JS model verified across supported inputs; linked Google spreadsheet formulas and playable prototype not executed.",
+      "verification": "Paper and JS model verified across supported inputs; linked Google spreadsheet formulas and playable prototype not executed. Live Google Sheets formulas and evaluated default outputs checked against independent enumeration; no mutations or prototype study performed.",
       "readability": "Clarified original vs interactive variant and cancellation extension; consolidated repeated timing explanations.",
       "integration": "All qualified page paths verified in source tree; spreadsheet access still pending.",
-      "references": "Original hypothetical exercise; Google spreadsheet resource access and content not verified.",
+      "references": "Google Drive metadata confirms anyone-reader permission on linked native Signal Bench sheet; inspected A1:G40 formulas and live calculated values. A/B/C/D acceptance counts 3/6/3/6; B accepts at 4, confirms at 4, 40/40 ms; D accepts at 4, confirms at 6, 40/80 ms. Original unmodified; /copy operation not executed.",
       "presentation": "Pending rendered Mermaid diagrams, interactive tool, tables and spreadsheet inspection.",
       "completeness": "Base exercise and extensions fully specified for paper/prototype use; spreadsheet consistency unverified."
     }
   },
   "Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation.md": {
-    "sha256": "28b85ad31c87730c59b9f41b5c0c2af409c3b2ff4811615e0def17b15ed81793",
+    "sha256": "2080a1f18f0c9d10706cc872ef3f61fecc710c9d6ce7693352e9ba0541f29864",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -40,7 +40,7 @@
       "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -49,10 +49,10 @@
       "depth": "Distinguishes state/history counts, player behavior assumptions, partial versus indivisible purchases and unmet demand.",
       "application": "Column-by-column Foundry and resource-balance spreadsheet recipes plus comparative exercise.",
       "examples": "Independently evaluated ten-round and five-round examples and four-round ledger.",
-      "verification": "Worked arithmetic checked; actual Foundry sheet and downloadable XLSX execution pending.",
+      "verification": "Worked arithmetic checked; actual Foundry sheet and downloadable XLSX execution pending. Live Foundry sheet formulas and evaluated eight-row baseline verified; separate downloadable XLSX remains pending.",
       "readability": "Clarified when the balance first falls short and removed repeated partial-payment caveat.",
       "integration": "Qualified page targets and resource-balance.xlsx source path checked.",
-      "references": "Named books, paper and external spreadsheet present; exact access and source contents pending.",
+      "references": "Peachpit book listing (2012), DiGRA original paper (2011), Routledge Game Balance (2021) verified; replaced unavailable publisher URL with verified edition listing. Foundry native sheet has anyone-reader permission; A1:P15 live formulas and values match published walkthrough; eight actions valid, final scrap 11, credits 16, kits 1, extractor 1. Downloadable resource-balance.xlsx engine check still pending.",
       "presentation": "Direct rendered inspection and workbook display pending.",
       "completeness": "Covers introductory deterministic ledger, comparison and limits; linked probability and playtesting topics."
     }
@@ -69,7 +69,7 @@
       "verification": "Pass",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -81,7 +81,7 @@
       "verification": "Recalculated source examples against inspected resourceCapacity ordering; conservation independently checked.",
       "readability": "Clarified that spending-first requests are unmet, not removed resources; source/sink classification qualified by boundary.",
       "integration": "All qualified source targets verified.",
-      "references": "Two named books present; publication metadata and access not independently verified.",
+      "references": "Peachpit official 2012 listing and MIT Press Virtual Economies 2014 listing verified; both are publisher destinations, not unauthorized full copies.",
       "presentation": "Direct rendered Mermaid, tables and lab inspection pending.",
       "completeness": "Covers intended accounting task, economic purpose and limitations; inflation separately linked."
     }
@@ -116,7 +116,7 @@
     }
   },
   "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
-    "sha256": "c7ba7e6c3448fa7cc404e42b275c20ba848e1930b6a5556dc55445e6bc9fb88e",
+    "sha256": "fa61121bf2fc4e9f3f9a5d774e6faa71648bde6e5b004b0ae6780ec8ce7b4e5a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -127,7 +127,7 @@
       "verification": "Pass",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -139,7 +139,7 @@
       "verification": "Inspected transferAnswer and renderer target sequence; recalculated completion fractions; no participant study claimed.",
       "readability": "Consolidated repeated guidance about removing prompts and clarified the role of accessible cues.",
       "integration": "All qualified page targets and Marsh Warden heading verified.",
-      "references": "Hodent talk and book named; source metadata and exact access pending.",
+      "references": "Official GDC Vault session 1023231 and author's thegamersbrain.com site plus CRC Press 2017 bibliographic metadata verified. Added authoritative destinations; no claim of unrestricted full book access.",
       "presentation": "Direct keyboard, accessible-name and rendered layout checks pending.",
       "completeness": "Covers first-time path and later unfamiliar systems, including skip, help and testing; not a complete accessibility standard."
     }
@@ -174,7 +174,7 @@
     }
   },
   "Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals.md": {
-    "sha256": "670fba35494f8fb6c9331a6b66a11a8bbc0cc6de4b8ef3a84e105e252c123f50",
+    "sha256": "1d69670280240797d7915c36815fe74ff91ff8baa935fb45b06c3df394c3aca4",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -185,7 +185,7 @@
       "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -197,7 +197,7 @@
       "verification": "Arithmetic and CSV source checked; actual spreadsheet engine execution pending.",
       "readability": "Corrected worksheet input description to match supported zero-manual-cost edge case.",
       "integration": "Qualified page targets and tooling-investment.csv source path verified.",
-      "references": "Katharine Neil talk named; metadata and source access pending.",
+      "references": "GDC Vault official Katharine Neil session 1023975 confirms title, speaker and design-tool evaluation context; linked official session page, no claim of free video access.",
       "presentation": "Direct rendered cost graph, controls and worksheet inspection pending.",
       "completeness": "Sufficient introductory investment and workflow selection method; maintenance and adoption linked."
     }
@@ -243,7 +243,7 @@
       "verification": "Pass",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -255,7 +255,7 @@
       "verification": "Inspected playtestInterpretation predicate and feedback; fictional gate and comparison cases logically checked, no empirical results claimed.",
       "readability": "Clarified observation versus explanation in initial diagnosis table and removed repeated framing from final exercise.",
       "integration": "All qualified page targets and two section headings verified.",
-      "references": "Bromley book and Mirza-Babaei chapter named; external access and exact contents pending.",
+      "references": "Steve Bromley's original 2021 publication announcement and Oxford Academic chapter 195460088 verified title, attribution and relevance; chapter listing may require access for full text.",
       "presentation": "Direct rendered Mermaid, code block, tables and lab inspection pending.",
       "completeness": "Covers intended practical diagnostic workflow with remaining uncertainty and follow-up."
     }
@@ -272,7 +272,7 @@
       "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
-      "references": "Pending",
+      "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
@@ -284,7 +284,7 @@
       "verification": "Numeric examples independently checked; CSV formula source inspected, spreadsheet engine execution and interactive rendered behavior pending.",
       "readability": "Clarified observed completion by cutoff versus eventual completion; distinguished recording failure from ongoing attempts.",
       "integration": "All qualified page paths, one section target and CSV path verified in source tree.",
-      "references": "NIST and Games User Research citations present; external access and exact source content not reverified.",
+      "references": "Official NIST Handbook 151 publication, public proportion confidence-interval section and Oxford Academic Games User Research volume verified; Wilson method supports worked interval. Book link is publisher listing, not a free full-text claim.",
       "presentation": "Pending rendered chart, table, interactive control and worksheet inspection.",
       "completeness": "Introductory measurement scope appropriately bounded; directs advanced inference to qualified research."
     }

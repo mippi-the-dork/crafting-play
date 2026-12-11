@@ -1,0 +1,139 @@
+{
+  "viewports": [
+    390,
+    768,
+    1440
+  ],
+  "pages": [
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise.md",
+      "sha256": "62696632e2da58c48c39b011ba8f47fc290e6357ad736fa6e5580a1a4de87acd",
+      "url": "/game-design/core-mechanics-and-systems-design/game-feel-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation.md",
+      "sha256": "2080a1f18f0c9d10706cc872ef3f61fecc710c9d6ce7693352e9ba0541f29864",
+      "url": "/game-design/advanced-systems-and-economy-design/economy-modeling-and-simulation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks.md",
+      "sha256": "9b6551edfa165e98a709981e5862a0e349a609a442cac36d0b1d7005d5e2ca78",
+      "url": "/game-design/advanced-systems-and-economy-design/resource-sources-and-sinks/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum.md",
+      "sha256": "c3252e0fcd355482130ebe97ce733bc292206cdfa241f2cfb288cf954b52e76a",
+      "url": "/game-design/camera-movement-and-traversal-design/acceleration-deceleration-and-momentum/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md",
+      "sha256": "fa61121bf2fc4e9f3f9a5d774e6faa71648bde6e5b004b0ae6780ec8ce7b4e5a",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/onboarding-and-first-time-player-experience/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules.md",
+      "sha256": "7450eb2fe005c4bd25e2a1e0772b751647baa05c4d4a990942ff7291ed4aa770",
+      "url": "/game-design/design-tooling-and-data-driven-design/authoring-defaults-and-validation-rules/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals.md",
+      "sha256": "1d69670280240797d7915c36815fe74ff91ff8baa935fb45b06c3df394c3aca4",
+      "url": "/game-design/design-tooling-and-data-driven-design/design-tooling-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA.md",
+      "sha256": "83350ffb8dff8340f22e5c6b6cff6c816e8703b187ab094406df23653e95fb38",
+      "url": "/game-design/game-design-production-and-collaboration/acceptance-criteria-and-working-with-qa/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes.md",
+      "sha256": "2bfbc5faf11111b5cf7b77de3c790521d297f6bafc8e8f000e9a310a6637dab5",
+      "url": "/game-design/playtesting-iteration-and-evidence/diagnosing-symptoms-and-root-causes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits.md",
+      "sha256": "2fd46cdace7ee00974293eb4dbb594718e6a92aad4c18689d00c44e72be67289",
+      "url": "/game-design/playtesting-iteration-and-evidence/metrics-and-measurement-limits/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    }
+  ]
+}

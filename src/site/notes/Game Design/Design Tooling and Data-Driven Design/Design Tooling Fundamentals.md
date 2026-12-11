@@ -31,7 +31,7 @@ The estimated direct saving is 60 × 8 minutes = 480 minutes, or 8 hours. If dev
 
 The value may still be there if the tool prevents expensive errors or lets designers try more encounter ideas. Measure the effort for those cases separately. Don't present an estimate as a measured outcome.
 
-Start with a representative task, including correction and review. Katharine Neil's GDC 2017 talk *Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough* offers useful context on choosing tools for design thinking as well as production.
+Start with a representative task, including correction and review. Katharine Neil's GDC 2017 talk [*Game Design Tools: For When Spreadsheets and Flowcharts Aren't Enough*](https://www.gdcvault.com/play/1023975/Game-Design-Tools-For-When) offers useful context on choosing tools for design thinking as well as production.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|Tool Workflow Testing and Adoption]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]].
 
