@@ -467,38 +467,47 @@
     select.addEventListener("change",reset);button(body,"Reset",reset);reset();
   }
 
+  function experimentSettings(body,out,definitions,onChange){
+    const panel=el("details",body,undefined,"cp-experiment-settings");body.insertBefore(panel,out);el("summary",panel,"Experiment with rules");
+    const grid=el("div",panel,undefined,"cp-experiment-grid");
+    const fields=definitions.map(([label,key,options,initial])=>{const l=el("label",grid,label),select=el("select",l);select.setAttribute("aria-label",label);for(const [value,name] of options){const o=el("option",select,name);o.value=String(value);}select.value=String(initial);select.addEventListener("change",()=>onChange(read()));return {key,select,initial};});
+    function read(){return Object.fromEntries(fields.map(f=>[f.key,f.select.value==="true"?true:f.select.value==="false"?false:Number(f.select.value)]));}
+    el("p",panel,"Changing a rule restarts the run. Reset restores the authored scenario.","cp-lab-legend");return {reset(){fields.forEach(f=>f.select.value=String(f.initial));panel.open=false;}};
+  }
+  const numericOptions=values=>values.map(v=>[v,String(v)]);
   function cargoJunction(root,id){
     const body=header(root,id),out=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions");out.setAttribute("role","status");let s=M.cargoStart(),tokens=[null,null,null],history=[],show=false;
+    const settings=experimentSettings(body,out,[["Route A capacity (first round)","capacityA",numericOptions([1,2,3]),2],["Route B capacity (first round)","capacityB",numericOptions([1,2,3]),1],["Capacity schedule","alternate",[[true,"Alternating"],[false,"Fixed"]],true],["Minimum per depot","minimum",numericOptions([2,3,4,5,6]),3]],config=>{s=M.cargoStart(config);tokens=[null,null,null];history=[];draw();});
     const run=button(actions,"Dispatch",()=>{if(tokens.includes(null))return;const next=M.cargoStep(s,tokens.filter(x=>x==="A").length);if(next!==s){history.push({a:next.a-s.a,b:next.b-s.b,waste:next.waste-s.waste});s=next;tokens=[null,null,null];draw();}});
     const footer=el("div",body,undefined,"cp-lab-footer");
     const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});
-    button(footer,"Reset",()=>{s=M.cargoStart();tokens=[null,null,null];history=[];show=false;draw();});
-    function draw(){out.replaceChildren();const done=s.tick===4,[ca,cb]=M.cargoCapacity(s.tick),a=tokens.filter(x=>x==="A").length,b=tokens.filter(x=>x==="B").length;
-      el("p",out,"Dispatch "+s.tick+" / 4 · Deliver 8 total and 3 per depot. Mastery: 11 total.","cp-lab-legend");
+    button(footer,"Reset",()=>{settings.reset();s=M.cargoStart();tokens=[null,null,null];history=[];show=false;draw();});
+    function draw(){out.replaceChildren();const done=s.tick===4,[ca,cb]=M.cargoCapacity(s.tick,s.config),a=tokens.filter(x=>x==="A").length,b=tokens.filter(x=>x==="B").length;
+      el("p",out,"Dispatch "+s.tick+" / 4 · Deliver 8 total and "+s.config.minimum+" per depot. Mastery: 11 total.","cp-lab-legend");
       const source=el("div",out,undefined,"cp-cargo-source");el("strong",source,"Assign three cargo");
       const picks=el("div",source,undefined,"cp-cargo-picks");tokens.forEach((route,i)=>{const btn=button(picks,route||"?",()=>{tokens[i]=route===null?"A":route==="A"?"B":null;draw();});btn.disabled=done;btn.setAttribute("aria-label","Cargo "+(i+1)+": "+(route||"unassigned")+". Cycle assignment");btn.dataset.route=route||"none";});
       el("small",source,"Select each cargo to cycle Unassigned → A → B.");
       const paths=el("div",out,undefined,"cp-cargo-branches");
-      for(const [name,n,cap,total] of [["A",a,ca,s.a],["B",b,cb,s.b]]){const lane=el("div",paths,undefined,"cp-cargo-lane");el("strong",lane,"Route "+name);el("span",lane,done?"Dispatches complete":"Capacity "+cap);const strip=el("div",lane,undefined,"cp-cargo-picks");for(let i=0;i<n;i++){const box=el("span",strip,i<cap?"✓":"×","cp-cargo-token");box.dataset.loss=String(i>=cap);box.setAttribute("aria-label",i<cap?"Will deliver":"Will be lost");}el("span",lane,"↓");el("strong",lane,"Depot "+name+" · "+total+" delivered");el("small",lane,total>=3?"Minimum met":"Needs "+(3-total)+" more");}
+      for(const [name,n,cap,total] of [["A",a,ca,s.a],["B",b,cb,s.b]]){const lane=el("div",paths,undefined,"cp-cargo-lane");el("strong",lane,"Route "+name);el("span",lane,done?"Dispatches complete":"Capacity "+cap);const strip=el("div",lane,undefined,"cp-cargo-picks");for(let i=0;i<n;i++){const box=el("span",strip,i<cap?"✓":"×","cp-cargo-token");box.dataset.loss=String(i>=cap);box.setAttribute("aria-label",i<cap?"Will deliver":"Will be lost");}el("span",lane,"↓");el("strong",lane,"Depot "+name+" · "+total+" delivered");el("small",lane,total>=s.config.minimum?"Minimum met":"Needs "+(s.config.minimum-total)+" more");}
       bar(out,"Total delivered",s.a+s.b+" / 8",(s.a+s.b)/8);el("p",out,"Mastery: "+(s.a+s.b)+" / 11 · Lost: "+s.waste,"cp-lab-legend");
       if(history.length){const strip=el("div",out,undefined,"cp-sim-events");history.forEach((h,i)=>{const tile=el("div",strip,undefined,"cp-sim-event");el("strong",tile,"Dispatch "+(i+1));el("span",tile,"A "+h.a+" · B "+h.b);el("small",tile,h.waste+" lost");});}
-      result(out,done?M.cargoMastery(s)?"Mastery achieved.":M.cargoGoal(s)?"Objective completed.":"Objective failed.":tokens.includes(null)?"Assign all three cargo before dispatch.":"Ready to dispatch. Capacity changes next round.");
+      result(out,done?M.cargoMastery(s)?"Mastery achieved.":M.cargoGoal(s)?"Objective completed.":"Objective failed.":tokens.includes(null)?"Assign all three cargo before dispatch.":s.config.alternate?"Ready to dispatch. Capacity changes next round.":"Ready to dispatch. Capacity remains fixed.");
       run.disabled=done||tokens.includes(null);analysis.textContent=show?"Hide solution analysis":"Show solution analysis";if(show){const r=M.cargoAnalysis(s);el("p",out,r.wins+" winning continuations, "+r.mastery+" mastery continuations (before committing the next allocation).","cp-lab-legend");}
     }draw();
   }
   function playableChallenge(root,id){
     const watch=id==="watchtower",body=header(root,id),out=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions");out.setAttribute("role","status");
     const start=watch?M.watchStart:M.salvageStart,legal=watch?M.watchActions:M.salvageActions,step=watch?M.watchStep:M.salvageStep,goal=watch?M.watchGoal:M.salvageGoal,mastery=watch?M.watchMastery:M.salvageMastery,analyze=watch?M.watchAnalysis:M.salvageAnalysis;
-    let s=start(),show=false,history=[];const names=watch?["Advance","Retreat","Wait","Collect"]:["Harvest","Buy rig","Buy permit","Ship"];
+    let s=start(),show=false,history=[];const settings=experimentSettings(body,out,watch?[["Tick limit","limit",numericOptions([4,5,6,7,8,9]),8],["Detection threshold","threshold",numericOptions([2,3,4,5,6]),4],["Starting patrol phase","phase",numericOptions([0,1,2]),0]]:[["Turn limit","limit",numericOptions([3,4,5,6,7]),5],["Rig price","rigCost",numericOptions([2,3,4,5,6,7]),4],["Required shipments","shipments",numericOptions([1,2,3]),1]],config=>{s=start(config);history=[];draw();});const names=watch?["Advance","Retreat","Wait","Collect"]:["Harvest","Buy rig","Buy permit","Ship"];
     const buttons=names.map(a=>button(actions,a,()=>{const n=step(s,a);if(n!==s){s=n;history.push(a);draw();}}));
     const footer=el("div",body,undefined,"cp-lab-footer");
-    const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});button(footer,"Reset",()=>{s=start();show=false;history=[];draw();});
+    const analysis=button(footer,"Show solution analysis",()=>{show=!show;draw();});button(footer,"Reset",()=>{settings.reset();s=start();show=false;history=[];draw();});
     function draw(){out.replaceChildren();const allowed=legal(s),done=!allowed.length;buttons.forEach((b,i)=>b.disabled=!allowed.includes(names[i]));
-      if(watch){el("p",out,"Reach exit in 8 ticks without detection. Mastery: collect intel and peak evidence ≤ 2.","cp-lab-legend");
-        const map=el("div",out,undefined,"cp-watch-map");for(const [i,name] of ["Start","Walkway","Cover","Intel","Cover","Exit"].entries()){const cell=el("div",map,undefined,"cp-watch-cell");cell.dataset.here=String(i===s.pos);const visible=(i===1&&s.tick%3!==2)||(i===3&&s.tick%3!==0);cell.dataset.visible=String(!done&&visible);el("strong",cell,name);el("span",cell,i===s.pos?"Player":i===3&&s.intel?"Collected":visible&&!done?"Watched":i===1||i===3?"Clear":"Sheltered");}
-        bar(out,"Evidence",s.evidence+" / 4",s.evidence/4);rows(out,[["Tick",s.tick+" / 8"],["Peak evidence",s.peak],["Intel",s.intel?"Collected":"Not collected"]]);}
-      else{el("p",out,"Ship at least once and finish with 3 credits in five turns. Mastery: finish with 7.","cp-lab-legend");
-        const board=el("div",out,undefined,"cp-sim-slots");for(const [name,value,detail] of [["Credits",s.cash,"Available"],["Rig",s.rig?"Owned":"4 credits",s.rig?"Harvest +5":"Harvest +2"],["Permit",s.permit?"Owned":"3 credits","Required to ship"],["Shipments",s.shipped,"2 credits each"]]){const tile=el("div",board,undefined,"cp-sim-slot");el("strong",tile,name);el("span",tile,String(value));el("small",tile,detail);}bar(out,"Turns used",s.round+" / 5",s.round/5);}
+      if(watch){el("p",out,"Reach exit in "+s.config.limit+" ticks without detection. Mastery: collect intel and peak evidence ≤ 2.","cp-lab-legend");
+        const map=el("div",out,undefined,"cp-watch-map");for(const [i,name] of ["Start","Walkway","Cover","Intel","Cover","Exit"].entries()){const cell=el("div",map,undefined,"cp-watch-cell");cell.dataset.here=String(i===s.pos);const visible=M.watchVisible(s,i);cell.dataset.visible=String(!done&&visible);el("strong",cell,name);el("span",cell,i===s.pos?"Player":i===3&&s.intel?"Collected":visible&&!done?"Watched":i===1||i===3?"Clear":"Sheltered");}
+        bar(out,"Evidence",s.evidence+" / "+s.config.threshold,s.evidence/s.config.threshold);rows(out,[["Tick",s.tick+" / "+s.config.limit],["Peak evidence",s.peak],["Intel",s.intel?"Collected":"Not collected"]]);}
+      else{el("p",out,"Complete "+s.config.shipments+" shipment(s) and finish with 3 credits in "+s.config.limit+" turns. Mastery: finish with 7.","cp-lab-legend");
+        const board=el("div",out,undefined,"cp-sim-slots");for(const [name,value,detail] of [["Credits",s.cash,"Available"],["Rig",s.rig?"Owned":s.config.rigCost+" credits",s.rig?"Harvest +5":"Harvest +2"],["Permit",s.permit?"Owned":"3 credits","Required to ship"],["Shipments",s.shipped,"2 credits each"]]){const tile=el("div",board,undefined,"cp-sim-slot");el("strong",tile,name);el("span",tile,String(value));el("small",tile,detail);}bar(out,"Turns used",s.round+" / "+s.config.limit,s.round/s.config.limit);}
       result(out,done?mastery(s)?"Mastery achieved.":goal(s)?"Objective completed.":watch&&s.detected?"Detected. Objective failed.":"Objective failed.":watch?"Choose an action. Watch the patrol before moving.":"Choose an investment or operation. Each consumes one turn.");
       el("p",out,history.join(" → ")||"No actions yet.","cp-lab-legend");analysis.textContent=show?"Hide solution analysis":"Show solution analysis";if(show){const r=analyze(s);el("p",out,r.wins+" winning continuations, "+r.mastery+" mastery continuations.","cp-lab-legend");}
     }draw();

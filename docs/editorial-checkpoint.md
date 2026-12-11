@@ -127,3 +127,7 @@ Add Encounter Workshop with 24 winning and 6 mastery compositions, model tests, 
 ## Playable quality pass 14
 
 Harden Circuit Works device and wire dimensions and grid placement in runtime; add rendered geometry checks rather than relying on source CSS. Clarify Signal Bridge gate boundary. Add configurable Workshop pressure limit, Heavy pressure and recovery requirement with reset and impossible-case test. Add designer-facing rule analysis to Workshop, Circuit Works and Signal Bridge. Preserve default gameplay and existing maturity assessments. Current deployment and browser verification pending.
+
+## Playable quality pass 15
+
+Previous workflow 48639918576 completed successfully, including Circuit Works rendered geometry checks. Add collapsible rule experiments for Cargo Junction, Watchtower and Salvage Station; preserve default counts (147/9, 58/4, 26/13) by executing the authored models. Add variant tests, browser impossible/mastery scenarios and article design analysis. Storage, travel delay and branching routes remain future work. No maturity promotions. Current CI and visual verification pending.

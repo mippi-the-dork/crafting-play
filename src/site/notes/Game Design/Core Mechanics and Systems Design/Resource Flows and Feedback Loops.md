@@ -173,6 +173,10 @@ cargo-junction
 
 Watch the capacity change before committing each shipment. Delivered plus lost always equals three times completed dispatches. The optional analysis counts future allocation sequences, not individual token permutations or unique final states. There are 256 allocation sequences, 147 winning and 9 mastery sequences. Travel delays, queues and backpressure are not modeled.
 
+### Experiment with the design
+
+Open Experiment with rules to change route capacities, the alternating or fixed schedule, and depot minimums. With both routes limited to one cargo per dispatch, mastery is impossible: total throughput is eight over four dispatches. This distinguishes the capacity of a system from the player's ability to allocate resources. Increasing capacity can also remove meaningful routing decisions. Compare the number of valid sequences before and after each change. The experiment retains immediate delivery and loss on overflow; it does not simulate queues or travel time.
+
 ## Further reading
 
 - Donella H. Meadows, [*Thinking in Systems: A Primer*](https://www.chelseagreen.com/product/thinking-in-systems/) (2008).

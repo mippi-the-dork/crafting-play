@@ -91,3 +91,7 @@ watchtower
 ```
 
 Compare a direct route with a route that collects intel. Waiting in cover can reduce evidence and change the next patrol phase. The model enumerates 58 winning action sequences, including 4 mastery sequences. This is a deterministic timing exercise, not a geometric line-of-sight simulation.
+
+### Experiment with the design
+
+Change the tick limit, detection threshold or starting patrol phase. Four ticks cannot cover the five required moves, regardless of stealth skill. A different patrol phase changes the safe movement windows without changing the map. Raising the detection threshold may permit more mistakes, but does not change the mastery evidence cap. Compare solution counts and replay a previously successful route to distinguish timing difficulty from the tolerance for errors.

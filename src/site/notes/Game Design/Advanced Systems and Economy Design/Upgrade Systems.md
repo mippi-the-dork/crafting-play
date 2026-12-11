@@ -109,6 +109,10 @@ salvage-station
 
 Compare buying the rig early with spending on the permit first. Consider both the price and the turn consumed by each purchase. The model enumerates 26 winning action sequences, including 13 mastery sequences. Cash cannot become negative, and purchases cannot repeat. The fixture omits uncertainty, resale and changing prices to isolate opportunity cost.
 
+### Experiment with the design
+
+Change the turn limit, rig price or required shipments. A longer horizon gives an early investment more opportunities to repay its cost. Increasing the shipment requirement consumes actions and currency that would otherwise be available for harvesting or investment. Three required shipments within three turns is impossible because the permit consumes an additional turn. Compare the remaining solutions before and after an investment. The end-of-run credit targets remain three for success and seven for mastery.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

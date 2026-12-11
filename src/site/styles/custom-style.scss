@@ -447,3 +447,12 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-bridge-map[data-gate="preview"] .cp-bridge-zone:nth-child(3) {border-left:4px dashed var(--text-accent);}
  .cp-bridge-map[data-gate="open"] .cp-bridge-zone:nth-child(3) {border-left:4px solid var(--text-accent);}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-experiment-settings {border:1px solid var(--background-modifier-border);border-radius:5px;padding:.55rem .7rem;margin:.5rem 0;}
+ .cp-experiment-settings summary {cursor:pointer;color:var(--text-normal);}
+ .cp-experiment-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.65rem;margin-top:.65rem;}
+ .cp-experiment-grid label {display:flex;flex-direction:column;gap:.3rem;font-size:.85em;}
+ .cp-experiment-grid select {width:100%;}
+ .cp-experiment-settings p {margin:.65rem 0 0;}
+}
