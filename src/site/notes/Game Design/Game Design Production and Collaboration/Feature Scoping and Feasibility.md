@@ -122,3 +122,5 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Use nonnegative hours; aggregate capacity is not a schedule. Check dependencies and each specialist separately.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+For estimating the cost of supporting a family of variations, see [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|Content Variation and Authoring Budgets]].

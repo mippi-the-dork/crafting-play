@@ -29,6 +29,7 @@ Game UX is about how people experience the entire game, not just the screens the
 | [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing\|Game Usability Testing]] | Observe whether players can use the game as intended. |
 | [[Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise\|Game UX Design Practice Exercise]] | Prototype and test an original equipment interaction flow. |
 | [[Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design\|Localization-Aware Game Design]] | Preserve gameplay meaning, timing and access across supported languages. |
+| [[Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences\|Game Settings and Player Preferences]] | Define configuration scope, dependencies, application and recovery. |
 
 ### Follow a task across presentation, rules and recovery
 

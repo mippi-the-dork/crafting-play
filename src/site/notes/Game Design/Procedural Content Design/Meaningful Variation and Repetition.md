@@ -88,6 +88,8 @@ Compare repetition across consecutive runs and across the full session. Record w
 
 Use [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] to sample generated families deliberately, and [[Game Design/Advanced Systems and Economy Design/Economy Exploits and Resilience\|Economy Exploits and Resilience]] to investigate repeated optimal behavior.
 
+For relating meaningful variation to production capacity, see [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|Content Variation and Authoring Budgets]].
+
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).

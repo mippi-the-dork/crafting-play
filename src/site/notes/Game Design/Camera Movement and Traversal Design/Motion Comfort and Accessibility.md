@@ -97,3 +97,5 @@ Don't interpret this list as proof of accessibility for every player. A player w
 > Let players change a motion setting before the first scene that needs it. Verify the selected setting after respawn, camera transitions, pause, loading a save and a new session. A setting that works only in the menu preview hasn't been fully tested.
 
 Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|the shared 3Cs contract]] to identify which presentation effects may change without altering the action's authoritative rules.
+
+For preference scope and temporary overrides, see [[Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences|Game Settings and Player Preferences]].

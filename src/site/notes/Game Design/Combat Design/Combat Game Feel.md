@@ -110,6 +110,8 @@ Make a short capture with contact, state changes and first visual or audio confi
 
 See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel fundamentals]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation timing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]]. Microsoft's Xbox Accessibility Guidelines 117 is a useful reference when reviewing optional shake or other motion effects.
 
+For separating gameplay effect requirements from artistic implementation, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
+
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).

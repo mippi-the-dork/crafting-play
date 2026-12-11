@@ -108,6 +108,8 @@ cue-budget
 
 With a hit at 700 ms, identifying cue at 250 ms and two assumed durations of 200 ms, the remaining margin is 50 ms. Move the identifying cue later by 100 ms without changing the hit. The margin becomes negative. These are hypothetical durations, not universal human reaction times. Positive margin alone does not establish readability, accessibility or fairness. Use playtests to examine recognition and execution separately.
 
+For a VFX-facing contract covering warning, active and residual presentation, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input) and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).

@@ -62,6 +62,8 @@ Highly Designed Proceduralism can use any of these approaches. The deciding fact
 
 Keep editable ownership clear, including which changes survive regeneration. The Tanagra prototype by Gillian Smith, Jim Whitehead and Michael Mateas is a useful historical example of designer and generator collaborating on a platformer layout. See [[Game Design/Procedural Content Design/Procedural Content Authoring Tools\|Procedural Content Authoring Tools]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature Ownership and Decision Making]].
 
+For representative content families and review budgets, see [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|Content Variation and Authoring Budgets]].
+
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).

@@ -68,3 +68,5 @@ Audio owner and design reviewer:
 This is a discussion aid, not an audio implementation specification. Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|cross-disciplinary collaboration]] to agree on the shared result and leave craft decisions with the appropriate owner.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
+
+For the corresponding visual communication contract, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
