@@ -169,3 +169,9 @@ If the intended experience includes choosing whether to pursue the optional achi
 Test the original and revised budget separately. Verify that exact-cost exits remain legal and that an inactive relay cannot permit exit. In a playable version, investigate whether players can recognize the reduced margin before committing to the detour.
 
 See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|optional exploration]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-based reachability]].
+
+## Distinguish a legal move from a useful continuation
+
+With starting time eight, take the route from Entry through Junction to Hall and Store. Inspect the solution analysis before collecting salvage. The optional achievement cannot be completed within this budget, even though visiting Store and collecting salvage are legal actions.
+
+The analysis now identifies whether a winning continuation exists separately from whether a continuation with salvage exists. These are properties of the current state, not a rating of the route the player already took. Disable analysis for a test of unaided planning.

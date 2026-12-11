@@ -107,3 +107,9 @@ awareness-trace
 ```
 
 Three visible samples trigger alert. Five hidden samples leave one evidence and retain alert; the sixth clears it. The separate entry and exit thresholds prevent immediate oscillation near the entry boundary. Actual time depends on sampling frequency; this fixture counts samples, not seconds.
+
+## Exercise: inspect the distance to each awareness boundary
+
+The awareness tool now reports the visible samples needed to enter alert, or hidden samples needed to clear an active alert. From zero evidence, three visible samples enter alert. After one hidden sample, evidence is five and five more hidden samples are needed to clear it.
+
+Compare five evidence before the first alert against five evidence after alert has begun. The evidence is the same but the alert state differs. This history-dependent behavior is hysteresis. The estimates assume uninterrupted samples of the indicated kind, not continuous elapsed time.

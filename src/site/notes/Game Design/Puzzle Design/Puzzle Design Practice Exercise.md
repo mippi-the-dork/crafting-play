@@ -189,3 +189,9 @@ Now move from E to D. This is legal, but the shortest remaining route from that 
 Use a reverse search from completed states to calculate minimum remaining actions. Then enumerate bounded histories independently to check the completion counts. Verify the original four shortest sequences before using the modified budget.
 
 See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|remaining-action distances]], [[Game Design/Puzzle Design/Puzzle Hint Systems|budget-aware hints]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery design]].
+
+## Inspect the budget margin without changing the rules
+
+Enable solution analysis and choose an eleven-action limit. Follow A, D, G, H, E. Four actions have been spent and five remain necessary, leaving two spare actions. Move to D and inspect the new margin: zero. The move costs one action and increases the minimum remaining route by one.
+
+The analysis now distinguishes remaining budget from spare actions after a shortest completion. Unlimited mode does not have a finite spare-action margin. Leave analysis disabled when testing whether a player can discover the solution independently.

@@ -155,3 +155,9 @@ A helper gets one part in eight seconds instead of one part in twelve. In this s
 Don't automatically equalize every role's earnings per second. A player may enjoy taking responsibility for someone else or prefer a safer task. But if progression requires parts and helping consistently slows progression, the reward rule may undermine the feature.
 
 Prototype the encounter with a personal payout, a shared payout and no currency reward for the help. Record whether players seek help, whether it arrives in time and whether they voluntarily switch roles. The [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#Allocate a reward when each role contributes differently|coalition allocation exercise]] offers a related way to reason about joint value.
+
+## Exercise: distinguish an open gate from successful coordination
+
+Resolve Hold/Hold in the cooperative exercise. The gate opens, but neither player crosses. Resolve Cross/Cross: neither crosses because nobody holds the mechanism. Hold/Cross permits B to cross, while Cross/Hold permits A.
+
+The revised result identifies the number of holders and which player crossed. It describes a single simultaneous decision, not persistent positions across several ticks. To design a multi-stage crossing, specify how players release the mechanism, exchange roles and recover from an interrupted action.

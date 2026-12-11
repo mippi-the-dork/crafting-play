@@ -114,3 +114,11 @@ director-cycle
 With lifetime four, capacity two and recovery two, request spawns on three consecutive ticks. The first two are accepted; the third is blocked by capacity. Stop requesting until the final enemy expires and observe the recovery interval. Try lifetime one to isolate the recovery ordering. A recovery duration of zero permits immediate replacement. Changing a setting restarts the trace.
 
 This deterministic fixture models lifetime, occupancy and recovery, not spatial spawn eligibility, enemy behavior or measured player pressure. A director still needs those inputs to make useful production decisions.
+
+## Exercise: predict the next request after existing lifetimes advance
+
+The director tool now previews whether a request on the next tick would be accepted, blocked by capacity or blocked by recovery. With lifetime four, capacity two and recovery two, request two spawns. The next request is blocked by capacity.
+
+Continue without requesting until the last enemy expires. The preview accounts for expiry and recovery decrement before evaluating the hypothetical request. It does not advance the trace or create an enemy.
+
+Compare this forecast with the actual next request. In a production system, avoid presenting a deterministic forecast when spatial eligibility or other inputs can change before evaluation.

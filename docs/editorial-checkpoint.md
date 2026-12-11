@@ -187,3 +187,7 @@ Passes 25–27 CI succeeded (650–652). Review seven previously unreviewed math
 ## Repository quality pass 29
 
 Review six additional older lab renderers and pure models, improve wave trigger timestamps and timeline, upgrade payback graph, cue timing timeline, integer damage breakpoint steps, reinforcing stock comparisons and effect overlap/peak readouts. Add six companion exercises and six browser label checks. Earlier source review count 41/49; 23 existing renderers improved since pass 20. Other reviewed renderers inspected preliminarily but not counted. Pass 28 CI in progress at initial check. Models and maturity records unchanged. Direct rendered inspection and spreadsheet engine audit remain outstanding.
+
+## Repository quality pass 30
+
+Complete initial targeted source review of all 49 older labs: final eight are Switchyard Nine, Relay Annex, Encounter Responses, Progression Route, Cooperative Coordination, Action Economy, Awareness Trace and Director Cycle. Improve each renderer and companion article, plus replace shifted upgrade-payback axis with signed values. Add eight targeted browser checks and update payback assertion. Cumulative 31 distinct older renderers improved since pass 20; payback revisited. No models, new labs or public maturity statuses changed. CI 653–654 still running at initial check. Initial source review is not a full visual, accessibility or maturity audit. Next phase: criterion-level maturity, terminology, rendered inspection and workbook execution.

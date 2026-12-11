@@ -95,3 +95,11 @@ Try Move, Attack, End turn, Attack. Then reset and compare a guarded first turn.
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
+
+## Exercise: compare the end-turn consequences before committing
+
+The action economy tool now reports the damage that would occur if the player ended the current turn. Move and Attack spend all three points, leaving no Guard action available. Ending the turn costs two health. On the next turn, Attack defeats the enemy immediately.
+
+Reset and choose Move, Guard, End turn. The player keeps four health but the enemy still has four. Compare the remaining attack opportunities rather than only the current health total.
+
+The preview assumes the fixture's deterministic enemy attack. A production enemy can have uncertain intentions or other responses; communicate only information the player is intended to know.

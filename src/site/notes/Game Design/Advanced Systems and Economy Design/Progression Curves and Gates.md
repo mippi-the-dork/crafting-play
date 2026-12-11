@@ -123,3 +123,11 @@ Try Power first. It is affordable, but it leaves no affordable route through the
 Use [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and graphs]] to compare progression values over the entire supported range.
 
 Time-bounded progression adds missed weeks and returning players to the design problem. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression\|Seasonal Design and Progression]] and [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]].
+
+## Exercise: compare affordability with completion feasibility
+
+The progression tool now lists the currently affordable purchases that preserve a winning continuation. At the start, Mobility and Bridge preserve completion; Power does not. Power remains selectable because the fixture deliberately permits irreversible mistakes.
+
+Buy Mobility and inspect the list again. Gate is now the only purchase that preserves completion. Buying Bridge instead consumes points without satisfying the remaining gate cost.
+
+Use this analysis as a designer-facing diagnostic. Revealing every safe purchase to a player may undermine the planning experience. Decide separately what warnings or recovery mechanisms the actual game needs.

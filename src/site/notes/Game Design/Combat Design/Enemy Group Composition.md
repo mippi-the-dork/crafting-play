@@ -115,3 +115,11 @@ The rules panel now also changes each enemy lifetime independently. A one-beat t
 - Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
 
 [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI]] explores reservations, messages and shared limits used to support a group's intended behavior.
+
+## Exercise: inspect simultaneous response restrictions
+
+In the compact Encounter Responses tool, enable Melee rush and Ranged fire. Dodge is the sole available response. Enable Area denial as well: no response remains available under these particular authored restrictions.
+
+The revised display separates available responses from blocked ones and retains every blocking reason. Disable Ranged fire while leaving the other threats active. Retreat becomes available, but Interrupt remains blocked by Area denial.
+
+These are fictional binary restrictions, not universal combat rules. A production encounter may allow responses at different positions or times, and overlapping threats may not actually occur simultaneously. Verify those conditions before treating a zero-response state as unavoidable damage.
