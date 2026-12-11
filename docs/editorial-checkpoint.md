@@ -207,3 +207,7 @@ CI 657 passed. Verified seven outstanding reference criteria using official publ
 ## Repository verification pass 34
 
 CI 658 succeeded; retrieved actual presentation-review artifact (16495311808), inspected manifest: 30 captures across ten articles, zero document overflow. Full-page mobile captures are 9,130–13,445 px high, so overview thumbnails cannot establish readability. Inspected mobile Acceptance Criteria and Working with QA header and two table regions at native resolution; observed narrow-cell text clipping despite no page overflow. Added mobile table overflow wrapping, per-cell overflow diagnostics for assessed mobile pages, and overlapping article-width screenshot slices (1,200 px high, 100 px overlap) alongside full-page captures. No maturity approvals or spreadsheet changes; detailed inspection and spreadsheet engine verification remain pending. Current CI pending.
+
+## Repository verification pass 35
+
+CI 659 failed: retrieved browser report and presentation artifact. Thirty page-test clipping errors, thirty missing evidence entries and nine unvisited labs stemmed from viewport-limited screenshot clipping. Full-page PNGs remain available. Replace browser section captures with offline Pillow crops from CSS-pixel full-page images and document-coordinate article bounds; clamp to actual PNG dimensions, retain 100 px overlap, and isolate capture failures from lab checks. Add two crop regression tests and CI slicing step. No maturity approvals or spreadsheet changes in this regression repair. Current CI pending.
