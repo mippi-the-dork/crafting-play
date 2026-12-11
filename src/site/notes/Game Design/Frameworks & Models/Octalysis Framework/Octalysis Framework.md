@@ -10,6 +10,16 @@ The distinction Chou makes between function-focused and human-focused design is 
 
 Although Octalysis was developed for gamification and behavioral design, it can be applied to video games too. A game doesn't need to be a live service, have an experience bar or even track progress to use it. Think of the framework as a vocabulary for examining motivation, not a proven taxonomy of all human motives or a formula for increasing retention. For a psychological theory backed by research on video games, compare it with the [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]].
 
+## Use this model for a specific question
+
+**Design question:** What makes an activity worth returning to, and what unwanted pressure does it create?
+
+**Practical approach:** Describe the activity without its external rewards, then compare why a player might participate with and without those incentives. Examine the cost of declining participation.
+
+**Limit:** An informal motivation audit does not establish a psychological score or predict retention.
+
+For the next practical step, see [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|Retention and Healthy Engagement]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## The eight core drives
 
 Chou arranges the drives around an octagon. Each drive has a number, which is useful shorthand when discussing systems with the team.

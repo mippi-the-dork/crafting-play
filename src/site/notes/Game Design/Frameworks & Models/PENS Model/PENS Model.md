@@ -12,6 +12,16 @@ Richard M. Ryan, C. Scott Rigby and Andrew K. Przybylski applied Self-Determinat
 
 Use PENS alongside the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] when you want to investigate why a particular mechanic and its resulting player behavior feel rewarding. Where MDA helps trace the relationship between mechanics, dynamics and aesthetics, PENS provides a specific psychological lens.
 
+## Use this model for a specific question
+
+**Design question:** Does the player experience a meaningful choice, growing competence or connection?
+
+**Practical approach:** Choose one need-related question and distinguish the opportunity provided by a feature from the experience reported by the player. Compare observations and responses to a suitable measure.
+
+**Limit:** Counting choices, wins or teammates does not measure need satisfaction.
+
+For the next practical step, see [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|Testing Player Agency]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## Need satisfaction and need frustration
 
 A useful distinction from later SDT research is that a need can be poorly satisfied without being actively frustrated. A quiet single-player puzzle might offer very little social connection. That's different from a team game where teammates routinely humiliate the player.

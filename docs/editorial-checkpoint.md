@@ -243,3 +243,7 @@ CI 665 passed; 666 running at initial check. Reviewed adjacent chapter headings 
 ## Repository coverage pass 43
 
 CI 666 passed; 667 running at initial check. Added three In Progress chapters: Game Design Critique, Encounter and Activity Variety, Designing with Environment Artists. Integrated three study paths and seven related chapters. Existing prototype and validation coverage sufficient for a targeted new communication section in Prototypes and Vertical Slices rather than a separate chapter. One vertical Mermaid diagram, exercises and reusable critique/handoff guidance. Qualified new chapter destinations checked. No runtime changes, framework consolidation, spreadsheet execution or maturity promotions. Detailed presentation and three spreadsheet verification criteria remain pending. Current CI pending.
+
+## Framework application pass 44
+
+CI 667 and 668 succeeded. Reviewed introductions, section structures, selected claims and references across ten model pages; no full primary-source revalidation. Added model-specific question, practical method, limitation and qualified next-step link near the beginning of each page, explicitly labeled original application. Added a decision-oriented lens selector to the framework index. Corrected an imprecise RMDA cross-reference and conditional exploration claim; removed dated access annotation from 6-11. Preserved existing headings, frameworks and detailed content. No status promotions, spreadsheet execution or rendered presentation approvals. Current CI pending.

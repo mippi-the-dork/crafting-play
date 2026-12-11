@@ -24,6 +24,16 @@ Don't confuse a useful design vocabulary with an established universal model of 
 
 Dillon uses this vocabulary to investigate experience in [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] and MDA. Crafting Play can also use it to plan pacing and compare intended with observed emotional responses. It does not replace MDA's categories of aesthetic experience or make them objective measurements.
 
+## Use this model for a specific question
+
+**Design question:** What might motivate the same observable action for different players?
+
+**Practical approach:** Compare two plausible reasons for taking the same route, then change a condition that distinguishes those reasons. Ask players about their goals and feelings without supplying the expected answer.
+
+**Limit:** An emotion label is a hypothesis, not a measured internal state.
+
+For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge|Emotional and Functional Challenge]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## The Core 6 Emotions
 
 These are the six emotions used in Dillon's model. They are proposed categories for game analysis, not a claim that psychology recognizes exactly six universal emotions. For each one, consider the situation, the possible player response and a way to test it.
@@ -258,7 +268,7 @@ For a gathering game, a limited bag is a mechanic. Choosing which items to carry
 
 #### Narrative Integration via RMDA
 
-[[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] is the related Crafting Play discussion of narrative and mechanics. A loss in a story can motivate care for survivors, while betrayal can motivate revenge. Neither is a guaranteed response. Give players a meaningful action that expresses the theme, and check whether the story and rules support each other.
+[[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] provides a related design vocabulary for connecting mechanics, dynamics and aesthetics. A loss in a story can motivate care for survivors, while betrayal can motivate revenge. Neither is a guaranteed response. Give players a meaningful action that expresses the theme, and check whether the story and rules support each other.
 
 ### 4.3 Integration with the Clarity Model (UX & Cognitive Load)
 
@@ -577,6 +587,6 @@ Distinguish the emotion a challenge is intended to evoke from the functional dem
 Selected game references for the examples:
 
 - Bethesda Softworks (2020). *DOOM Eternal: Demon Slaying 101*. Slayer's Club.
-- Electronic Arts. *How to Play Apex Legends as a Beginner*. EA Help (accessed December 2026).
+- Electronic Arts. *How to Play Apex Legends as a Beginner*. EA Help.
 
 The game examples are illustrative readings. Other game-specific details should be checked against the relevant release, mode or official documentation when used as production requirements.

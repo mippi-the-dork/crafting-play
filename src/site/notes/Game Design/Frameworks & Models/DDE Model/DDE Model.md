@@ -25,6 +25,16 @@ flowchart TD
     E -.->|Evidence| D
 ```
 
+## Use this model for a specific question
+
+**Design question:** Which authored contribution is causing a problem in the unfolding experience?
+
+**Practical approach:** Trace the blueprint, mechanics and interface contributions into a playable situation. Observe the resulting dynamics and compare first use with later use before assigning a change.
+
+**Limit:** The layers are analytical distinctions, not a sequential production process.
+
+For the next practical step, see [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|Cross-Disciplinary Collaboration]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## 1. Design
 
 The published framework divides Design into Blueprint, Mechanics and Interface. These are not department names. They tell us different ways a design exists.

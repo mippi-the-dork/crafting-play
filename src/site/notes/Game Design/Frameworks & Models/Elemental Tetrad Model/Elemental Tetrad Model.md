@@ -8,6 +8,16 @@ A perfectly tuned combat system can still feel terrible if the animation hides w
 
 Jesse Schell's Elemental Tetrad gives you four ways to look at these problems. In [*The Art of Game Design: A Book of Lenses*, third edition (publisher information)](https://www.routledge.com/The-Art-of-Game-Design/Schell/p/book/9781138632059), Schell describes mechanics, story, aesthetics and technology as interdependent elements of a game. None automatically gets priority over the others. His diamond diagram arranges the elements by how visible they tend to be to the player, not by importance or by the order in which a team should build them.
 
+## Use this model for a specific question
+
+**Design question:** Are the game's rules, story, sensory presentation and technology supporting the same experience?
+
+**Practical approach:** Review a representative playable situation with relevant disciplines. Identify an interdependency and agree on the shared requirement before assigning implementation work.
+
+**Limit:** The four elements are not four departments, milestones or equal-sized production budgets.
+
+For the next practical step, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## The four elements
 
 | Element | What it covers | Example in a stealth game |

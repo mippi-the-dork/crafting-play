@@ -12,6 +12,28 @@ Suppose players keep dying while managing their inventory during combat. [[Game 
 
 [[Game Design/Learning Game Design/Reading Game Design Research\|Reading Game Design Research]] explains the difference between a proposed model, a research finding and an original Crafting Play exercise.
 
+## Choose a lens by the decision you need to make
+
+You rarely need to run every framework over the same feature. Start with the uncertainty that blocks your next design decision. These are Crafting Play navigation prompts, not a claim that any model exclusively owns a particular problem.
+
+| Current uncertainty | Useful starting lens |
+|---|---|
+| Can the player succeed without demonstrating the intended understanding? | [[Game Design/Frameworks & Models/GEB Model/GEB Model\|GEB Model]] |
+| What might motivate the same observable action for different players? | [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] |
+| Does the player experience a meaningful choice, growing competence or connection? | [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS Model]] |
+| Do the available verbs combine into the intended activity? | [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE framework]] |
+| Which authored contribution is causing a problem in the unfolding experience? | [[Game Design/Frameworks & Models/DDE Model/DDE Model\|DDE Model]] |
+| What makes an activity worth returning to, and what unwanted pressure does it create? | [[Game Design/Frameworks & Models/Octalysis Framework/Octalysis Framework\|Octalysis Framework]] |
+| Does the player's understanding match the rule that actually governs the situation? | [[Game Design/Frameworks & Models/SSM Framework/SSM Framework\|SSM Framework]] |
+| Are the game's rules, story, sensory presentation and technology supporting the same experience? | [[Game Design/Frameworks & Models/Elemental Tetrad Model/Elemental Tetrad Model\|Elemental Tetrad Model]] |
+| Can the team trace a feature's defined mechanics to its intended dynamics and aesthetics? | [[Game Design/Frameworks & Models/RMDA Framework/RMDA Framework\|RMDA Framework]] |
+| Which enjoyment-related criterion deserves investigation in this build? | [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow Model]] |
+
+If the issue is a conflicting shared signal, use [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model|Clarity]]. If the issue concerns a rule producing unintended behavior, use [[Game Design/Frameworks & Models/MDA Framework/MDA Framework|MDA]]. For a critique of a game you do not own, start with [[Game Design/Learning Game Design/Game Design Critique|Game Design Critique]] to distinguish observed behavior from inferred intent.
+
+Choose one question, gather the relevant evidence and record the next decision. Add a second lens when the first leaves a meaningful uncertainty, not to complete a checklist of frameworks.
+
+
 ## Understanding the Foundations:
 
 Start with intent. Who does the game serve, what do they get to do, and what should the experience be like? If the goal is education, define what a learner should be able to do afterward, not just how many levels they finish. [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework\|Player Fantasy Motivation]] helps identify the intended experience. [[Game Design/Frameworks & Models/AGE Framework/AGE framework\|AGE]] gives you a way to trace verbs, rules and goals to that experience.

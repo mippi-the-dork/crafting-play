@@ -10,6 +10,16 @@ The important difference is that a list of actions doesn't tell us what players 
 
 Roberto Dillon developed A.G.E. (Actions, Gameplay, Experience) as a way to analyze and design games. His 2014 paper, [*Towards the Definition of a Framework and Grammar for Game Analysis and Design*](https://erepository.uonbi.ac.ke/server/api/core/bitstreams/06db2865-f039-4800-bb0b-046383a663f4/content), explicitly connects the layers through rules and goals. It also uses his [[Game Design/Frameworks & Models/6-11 Framework/6-11 Framework\|6-11 Framework]] to describe experience.
 
+## Use this model for a specific question
+
+**Design question:** Do the available verbs combine into the intended activity?
+
+**Practical approach:** List eligible actions, identify the rules and goals that organize them, then trace a representative activity from beginning to end. Examine what the player actually does before interpreting their experience.
+
+**Limit:** A list of verbs is not a description of the resulting gameplay.
+
+For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression|Core Gameplay Loops and Progression]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## A.G.E. Architectural Pipeline
 
 | Layer | What to identify | Example |

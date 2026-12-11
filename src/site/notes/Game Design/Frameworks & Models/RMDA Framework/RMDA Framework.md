@@ -6,9 +6,19 @@
 
 You're building a loot-driven action game. The desired experience is discovery and the satisfaction of finding useful gear. Then someone adds a shop that sells every item the player could find. The shop works perfectly. The loot loop doesn't.
 
-The problem isn't necessarily the shopping mechanic on its own. It's the behavior that emerges from the shop interacting with the rest of the economy. If buying equipment is always faster than hunting for it, the player has little reason to explore.
+The problem isn't necessarily the shopping mechanic on its own. It's the behavior that emerges from the shop interacting with the rest of the economy. If buying equipment is faster and otherwise equally valuable, players motivated primarily by acquiring gear may have less reason to explore. Other goals, such as discovery itself, can still make exploration worthwhile.
 
 Rogério Junior and Frutuoso Silva's 2021 paper, [*Redefining the MDA Framework: The Pursuit of a Game Design Ontology*](https://doi.org/10.3390/info12100395), proposes RMDA as a more explicit design vocabulary built on the [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]]. It gives developers a way to describe what an entity does, what behavior that produces during play, and what kind of experience that behavior is meant to support.
+
+## Use this model for a specific question
+
+**Design question:** Can the team trace a feature's defined mechanics to its intended dynamics and aesthetics?
+
+**Practical approach:** Use the model's terminology to clarify an ambiguous feature description. Write the rule being changed, the predicted behavior and evidence that would challenge that prediction.
+
+**Limit:** Consistent vocabulary improves communication; it does not establish a causal effect.
+
+For the next practical step, see [[Game Design/Game Design Production and Collaboration/Game Design Documentation|Game Design Documentation]]. This short review method is a Crafting Play application, not an additional component of the published model.
 
 ## 1. Objective and Context
 

@@ -8,6 +8,16 @@ A serious game can be fun to play and still teach the wrong thing. Imagine a gam
 
 GEB gives evaluators a structured way to look at both gameplay and educational content. It builds on [[Game Design/Frameworks & Models/MDA Framework/MDA Framework\|MDA Framework]] and the Four Pillars of Educational Games (4PEG). It is an evaluation rubric that can also guide design, not a replacement for measuring learning.
 
+## Use this model for a specific question
+
+**Design question:** Can the player succeed without demonstrating the intended understanding?
+
+**Practical approach:** Separate rubric-based product evaluation from evidence of learning. Compare a completion task with a novel transfer task; record which knowledge the learner actually needed.
+
+**Limit:** A high rubric score is not an estimate of how much an individual learned.
+
+For the next practical step, see [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|Testing Player Understanding]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## The published GEB scoring model
 
 The authors divide the 100 available points between three areas. The following is an overview of the weights in their paper (Table 1), not a reproduction of the detailed scoring rubric.

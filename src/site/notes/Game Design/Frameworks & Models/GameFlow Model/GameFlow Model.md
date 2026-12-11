@@ -8,6 +8,16 @@ A player understands how to operate your game, finishes the first encounter and 
 
 Penelope Sweetser and Peta Wyeth proposed GameFlow in 2005 as a way to evaluate enjoyment in games, drawing on flow theory and game usability and experience research. It describes eight areas to examine. The original paper applied the criteria in expert reviews of two real-time strategy games with different review ratings.[^gameflow] That's useful evidence for the model as an evaluation tool in that setting, not a validated universal formula for how much fun every player has.
 
+## Use this model for a specific question
+
+**Design question:** Which enjoyment-related criterion deserves investigation in this build?
+
+**Practical approach:** Select a criterion related to an observed problem, identify competing explanations and design a comparison that helps distinguish them. Retain the context of the player and activity.
+
+**Limit:** An informal checklist total is not a universal measure of enjoyment.
+
+For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Difficulty Settings and Adaptive Challenge|Difficulty Settings and Adaptive Challenge]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## The eight elements
 
 | Element | What to look for in a build |

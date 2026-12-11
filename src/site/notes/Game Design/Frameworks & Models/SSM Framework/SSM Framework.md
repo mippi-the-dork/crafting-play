@@ -16,6 +16,16 @@ Thomas Grip of Frictional Games introduced the System, Story and Mental Model (S
 
 Story in SSM means more than plot. It includes what players see and hear, and the context those signals create. And a mental model isn't necessarily correct. Players may supply explanations the designers never intended.
 
+## Use this model for a specific question
+
+**Design question:** Does the player's understanding match the rule that actually governs the situation?
+
+**Practical approach:** Record the authoritative state, available presentation and the player's prediction separately. Change the signal while preserving the rule if you suspect a communication problem.
+
+**Limit:** A correct outcome does not establish that the player understood the rule.
+
+For the next practical step, see [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|Player Learning and Mental Models]]. This short review method is a Crafting Play application, not an additional component of the published model.
+
 ## 1. System
 
 ### 1.1 Mechanics
