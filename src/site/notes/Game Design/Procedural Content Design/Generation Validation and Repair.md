@@ -127,3 +127,18 @@ Maintain separate totals for original passes, repaired passes, rejected candidat
 > A change to a room may repair a key dependency while invalidating the route, pressure, narrative order or another module's requirement.
 
 The [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars\|grammar exercise]] offers another small finite space for testing a failure policy.
+
+## Measure what the repair policy selects
+
+Suppose a generator produces 100 candidates of each of two room families. Family A passes validation 80 times and Family B passes 20 times. If you discard every invalid candidate, the accepted set contains 80% A and 20% B despite equal candidate counts.
+
+| Family | Candidates | Accepted directly | Repaired successfully | Final accepted |
+|---|---:|---:|---:|---:|
+| A | 100 | 80 | 10 | 90 |
+| B | 100 | 20 | 40 | 60 |
+
+In the hypothetical repaired set, A represents 60% of accepted outputs instead of 80%. Repair changes the resulting distribution as well as the success rate.
+
+Track the original family, final family and repair outcome when a repair can change the content category itself. A high acceptance rate doesn't prove that generated experiences match the intended distribution. Review actual accepted outputs for meaningful variation and challenge.
+
+See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|meaningful variation]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences|procedural playtesting]].

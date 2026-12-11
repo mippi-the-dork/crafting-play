@@ -115,3 +115,20 @@ flowchart TD
 Test two instances with identical definitions and different states. Save and restore them, then change only one. Verify that the shared definition hasn't been mutated. This fixture also reveals bugs that are invisible when testing one object in an empty room.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions|Data-Driven Gameplay Definitions]] for the authoring distinction and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save behavior]] for stable instance identity.
+
+## Test whether an expired owner can still change state
+
+A character begins an interaction with a terminal, then leaves the level before its delayed completion arrives. A new terminal instance may have the same definition but is not necessarily the owner of the old interaction.
+
+| Event | Expected under cancellation-on-unload |
+|---|---|
+| Begin interaction on instance A | Pending operation belongs to A |
+| Unload A | Operation becomes canceled |
+| Spawn instance B | B has no pending operation |
+| Old completion arrives | No state change on B |
+
+If the feature intentionally survives streaming or level travel, put the durable operation under an owner that survives the transition. The presentation instance can reconnect to its result. Do not let a delayed callback silently decide which lifetime the interaction has.
+
+Test instance replacement, repeated completion and restoration separately. A correct final visual state does not prove that the old operation failed safely; inspect resource transfers and objective credit too.
+
+See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

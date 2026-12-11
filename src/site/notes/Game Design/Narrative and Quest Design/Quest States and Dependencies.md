@@ -141,3 +141,20 @@ The reachability model assumes permanent completion facts, no resource costs, no
 - inkle, *Writing with Ink*, documentation on variables and conditional flow.
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] can expose blocked prerequisites. [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|Save and restore contracts]] help preserve quest changes consistently.
+
+## Test facts that arrive before the quest starts
+
+A player finds a missing courier before accepting the search quest. The world fact "courier rescued" is already true, but the objective has never been activated.
+
+| Order of actions | Expected result under retrospective credit |
+|---|---|
+| Accept, rescue, report | Rescue objective completes; reporting becomes available |
+| Rescue, accept, report | Acceptance recognizes the rescue; reporting becomes available |
+| Rescue, save, load, accept | Same result as the second sequence |
+| Rescue, accept, abandon, accept | Rescue remains credited; reward is still unclaimed |
+
+Retrospective credit is a design choice. A quest requiring the player to escort the courier personally might legitimately require a different fact from simply finding the courier alive. Define the distinction in the objective contract.
+
+In the dependency exercise, enable both Key requires power and Power requires key. Predict which objectives are reachable before attempting any action. Remove one dependency and repeat. This exposes a prerequisite cycle, but it doesn't test facts established before acceptance: that requires a separate activation fixture.
+
+See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save behavior]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective communication]].

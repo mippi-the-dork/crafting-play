@@ -92,3 +92,13 @@ Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Ques
 
 - Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. *Agency Reconsidered*. DiGRA, 2009.
 - [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]]
+
+## Distinguish an acknowledged choice from a changed opportunity
+
+A town may thank the player for repairing a generator regardless of whether the repair grants a new service. Acknowledgment communicates that the game noticed an action. A changed opportunity alters what the player can do.
+
+For a fictional harbor, repairing power unlocks a night ferry; recovering a family keepsake changes the captain's greeting. Both can matter, but they fulfill different promises. If the quest describes the keepsake as a way to secure transport, a greeting alone may not fulfill that promise.
+
+Write down the expected acknowledgment, mechanical consequence and persistence separately. Test both choices independently and together. If a player misses a greeting because they approach from another entrance, the ferry availability must not depend on hearing that line unless listening is an explicit requirement.
+
+Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices|meaningful choices]] to evaluate whether the consequences match the decision communicated to the player.

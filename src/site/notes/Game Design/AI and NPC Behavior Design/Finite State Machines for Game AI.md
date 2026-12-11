@@ -107,3 +107,13 @@ transition-priority
 With both events enabled, the NPC ends in Stunned under either policy. If stun wins, the magazine remains empty. If completion wins, the six rounds have transferred before the NPC enters Stunned. Turn off either event and compare the results.
 
 The final state name alone doesn't establish whether the operation committed. Test the ammunition ledger and the state together. This small model assumes both events are already validated, and does not prescribe engine-specific scheduling or animation behavior.
+
+## Exercise: compare the state with the resource ledger
+
+In the simultaneous transition exercise, predict the result with both events enabled before changing their priority. Then disable reload completion and repeat under either priority. A stun without completion should transfer no ammunition.
+
+Disable stun and enable completion. Six rounds should move from spare ammunition into the magazine. Across these cases the sum of magazine gain and spare ammunition remains six.
+
+This invariant catches duplication or loss even when the final state looks correct. It does not establish which simultaneous-event policy the game should choose. That decision depends on the intended interrupt rules and feedback.
+
+In a real feature, test a repeated completion notification after the transfer and an old completion notification after a new reload begins. Those are separate lifecycle cases not represented by this compact fixture. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].

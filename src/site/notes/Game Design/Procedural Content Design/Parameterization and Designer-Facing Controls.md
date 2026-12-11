@@ -119,3 +119,13 @@ Disable Common: Rare becomes 75% and Special 25%. Disable all candidates: no sam
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+
+## Exercise: distinguish configured weight from accepted frequency
+
+Enable all three rooms in the weighting exercise. Common, Rare and Special have probabilities 60%, 30% and 10%. Disable Common and the other two become 75% and 25%. Re-enable Common but disable Special: the two eligible probabilities become approximately 66.7% and 33.3%.
+
+Now imagine that only half of Rare selections pass a later validation rule, while every Common and Special selection passes. With all three enabled, the expected accepted mass per independent proposal is 0.60, 0.15 and 0.10. Conditional on acceptance, the proportions are approximately 70.6%, 17.6% and 11.8%.
+
+This additional calculation assumes independent proposals, constant acceptance probabilities and no repair. The interactive tool only demonstrates eligibility before sampling, not the later validation stage. Distinguish the two when evaluating whether a designer-facing weight produces the intended content frequency.
+
+See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation and repair]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection|weighted selection]].

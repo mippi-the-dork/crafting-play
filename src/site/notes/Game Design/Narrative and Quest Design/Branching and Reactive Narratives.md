@@ -103,3 +103,20 @@ Two choices across four stages produce 16 possible histories and 30 full-tree sc
 
 - inkle, *Writing with Ink*, sections on choices, conditional text and variables.
 - Noah Wardrip-Fruin and colleagues, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
+
+## Reduce the combinations that a scene actually reads
+
+The branching exercise counts possible histories, not the number of distinct responses a particular scene requires. Set two choices per stage and five stages: there are 32 histories and 62 tree scenes. A shared departure scene might read only whether the player rescued an ally and whether they kept a promise.
+
+Those two independent Boolean facts permit four relevant profiles. If a promise cannot be kept without rescuing the ally, only three are reachable. Don't author a fourth response just because a spreadsheet enumerates every combination.
+
+| Rescued ally | Kept promise | Reachable under this rule |
+|---|---|---|
+| No | No | Yes |
+| No | Yes | No |
+| Yes | No | Yes |
+| Yes | Yes | Yes |
+
+Choose the facts each scene needs, identify reachable profiles, then review the response for each. Keep the original history if another scene needs it. Discarding a fact from the response logic does not mean deleting it from the save.
+
+See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]].

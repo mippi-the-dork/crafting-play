@@ -121,3 +121,21 @@ With both requirements enabled and budget four, Key–Rest–Gate and Rest–Key
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).
+
+## Exercise: compare local legality with a valid continuation
+
+In the room sequence builder, keep both requirements enabled and the budget at four. Before adding a room, predict how many completions remain.
+
+| Prefix | Valid completions |
+|---|---:|
+| Empty | 2 |
+| Key | 1 |
+| Rest | 1 |
+| Key, Key | 0 |
+| Gate | 0 |
+
+Key, Key fits within the budget so far, but the remaining slot cannot satisfy both Rest and the final Gate. This is a failure of future feasibility rather than immediate affordability.
+
+Repeat at budget five. With both room requirements and exactly three slots, the extra budget still cannot rescue Key, Key. A resource increase cannot resolve a slot constraint.
+
+For a production generator, record why a prefix has no valid continuation. That reason helps a designer decide whether to change the budget, the room grammar or the required sequence. See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation and repair]].

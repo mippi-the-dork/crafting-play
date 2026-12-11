@@ -155,3 +155,7 @@ Passes 17–19 CI completed successfully (48694236693, 48694758644, 48695203966)
 ## Repository breadth pass 21
 
 Pass 20 CI 48704584573 succeeded. Expand twelve existing articles across mathematics, combat and level design with state reachability, fixed-step backlog, clearance margins, defensive follow-up, opportunity denominators, contact ordering, blockout comparisons, return navigation and recovery capacity. Add two vertical Mermaid diagrams and explicit prediction exercises for four existing lab IDs (reward thresholds, attack timing, movement approach and traversal exposure); inspect those four renderers in source. No runtime changes, new tools or maturity promotions. Worked numerical examples checked by arithmetic; full individual maturity review, remaining earlier tool audit and direct rendered inspection outstanding. Current CI pending.
+
+## Repository breadth pass 22
+
+Expand twelve chapters across narrative, procedural content, AI and technical design. Add two vertical Mermaid diagrams, seven targeted exercises tied to existing lab source reviews, and worked fixtures for retrospective quest credit, relevant narrative profiles, accepted generation distributions, belief coverage, save migration and owner lifetime. Correctness evidence is limited to source inspection and arithmetic, not rendered tests or comprehensive page assessments. Record partial review evidence separately; no maturity promotions or runtime model changes. Pass 21 CI was still in progress at initial check; current CI pending.

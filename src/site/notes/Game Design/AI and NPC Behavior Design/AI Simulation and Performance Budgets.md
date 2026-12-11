@@ -99,3 +99,13 @@ sensor-frequency
 ```
 
 120 agents at 10 Hz produce 1,200 queries per second. A player moving at six meters per second can travel up to 0.6 meters during the ideal sampling delay. Doubling the frequency doubles query demand and halves that bound. These counts are not measured runtime costs. Scheduling stalls, occlusion, query processing and movement changes can alter actual detection. Profile representative content with engineering.
+
+## Exercise: trade sample frequency for population
+
+Compare 120 agents at 10 Hz with 60 agents at 20 Hz in the existing sensing exercise. Both configurations request 1,200 samples per second. At six meters per second, the ideal travel bound falls from 0.6 m to 0.3 m in the second configuration.
+
+If the scene still needs 120 agents, consider assigning 60 nearby agents 20 Hz and 60 distant agents 5 Hz. This requests 1,500 samples per second, not 1,200. A mixed schedule must account for every tier.
+
+The interactive fixture represents one uniform population. Calculate mixed populations separately by summing agent count multiplied by frequency for each tier. The result is a query count, not milliseconds of CPU time.
+
+Test whether agents change tier before the player can exploit a slow response. A nearby threat entering a fast tier may still carry a stale observation until a fresh query completes. Define whether a tier transition requests an immediate sample and measure any resulting burst.

@@ -93,3 +93,20 @@ Decide whether the operation can legitimately be interrupted before completion. 
 Test loading before the action, after the committed result and at each supported save boundary during the action. Where interruption of storage is in scope, work with engineering and QA to test recovery from an incomplete write.
 
 This model does not prescribe database transactions or a particular save format. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery and compensation]] for related distinctions between an aggregate result and individual entitlements.
+
+## Decide how old saves acquire new gameplay facts
+
+A new update adds a door-unlock reward to an existing quest. Players who completed the quest before the update have the completion fact but no record of receiving the new unlock.
+
+Three policies are plausible: grant it retrospectively, require a new optional task, or keep the reward exclusive to new completions. Each changes the player experience. Define the intended policy before engineering implements migration.
+
+| Save fixture | Expected under retrospective unlock |
+|---|---|
+| Quest incomplete | Door remains locked |
+| Quest complete, old save | Door becomes unlocked |
+| Quest complete, new save | Door remains unlocked |
+| Migrated save loaded again | No additional grant or duplicate notification |
+
+The migration must preserve legitimate exceptions, such as a door intentionally disabled by a later story event. Use stable fact identities, not a display name that may change during localization.
+
+Design owns the expected player outcome; engineering owns the migration implementation and recovery strategy. QA should retain representative older saves and verify the resulting state, not only that the load succeeded. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest facts]].

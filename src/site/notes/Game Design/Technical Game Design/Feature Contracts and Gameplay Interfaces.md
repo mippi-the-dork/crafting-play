@@ -143,3 +143,22 @@ transaction-debugger
 ```
 
 Request twice, cancel, request again and commit twice. Exactly two currency is spent and one item is granted. The fixture models one identity in memory, not a durable idempotency implementation. Production retry safety requires persistent operation identity and reconciliation of committed outcomes.
+
+## Exercise: inspect cancellation after the committed result
+
+In the transaction debugger, request and commit the purchase, then attempt cancellation if available. Under the illustrated contract, a committed purchase cannot be undone by canceling a pending request. Check whether the action is disabled or rejected and inspect currency and inventory.
+
+A production refund would be a separate operation with its own eligibility and committed outcome. Treating refund as a late cancel risks returning currency without removing the item, or removing an item the player has since consumed.
+
+```mermaid
+flowchart TD
+    A["Purchase requested"] --> B["Pending"]
+    B -->|Cancel| C["No transfer"]
+    B -->|Commit| D["Currency spent; item granted"]
+    D --> E["Separate refund request"]
+    E --> F{"Refund eligible?"}
+    F -->|Yes| G["Commit refund"]
+    F -->|No| H["Preserve purchase"]
+```
+
+The fixture does not implement refunds. Use it to understand the commit boundary before designing the separate recovery operation. See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|error recovery]].

@@ -80,3 +80,23 @@ A squad alert can communicate that a threat was detected without including the e
 If a scout falsely identifies a noise as the player, don't automatically convert the report into perfect knowledge for every other guard. Use [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] to define what gets shared and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]] to test stale information and lost contact.
 
 A debug view should show why the NPC believes something, not just the position it is moving toward.
+
+## Specify what a negative observation can disprove
+
+A guard hears a noise behind a crate and investigates. On reaching the crate, it sees nothing. That observation may disprove the belief that a visible intruder is standing in the inspected area, but it does not prove there is no intruder anywhere nearby.
+
+```mermaid
+flowchart TD
+    A["Hear noise"] --> B["Possible source area"]
+    B --> C["Inspect visible space"]
+    C --> D{"Intruder seen?"}
+    D -->|Yes| E["Confirmed sighting"]
+    D -->|No| F["Reduce belief in inspected area"]
+    F --> G["Evaluate remaining search"]
+```
+
+Define the coverage of the inspection. If a door blocks sight into the next room, searching the current room shouldn't clear a belief about that room. Conversely, a guard that never reduces confidence after negative observations can repeatedly investigate an empty area.
+
+Test a noise behind an occluder, a noise in an open area and a player moving away before arrival. Record the original observation, inspected region and remaining belief separately. This helps distinguish perception errors from search policy errors.
+
+See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness|perception]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search|search behavior]].
