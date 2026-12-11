@@ -144,6 +144,6 @@ damage-falloff
 
 At four meters, linear damage is 20 and quadratic damage is 10. Against 100 health, these require five and ten hits respectively. Increase distance by 0.1 m and inspect the new hit counts. Small changes in damage can alter the number of successful hits required.
 
-The tool now marks the inspected point on both curves and labels the distance. The hit count uses the underlying damage, not its rounded display value. At eight meters both curves reach zero and defeating the target through these hits alone is impossible.
+The tool marks the inspected point on both curves and labels the distance. The hit count uses the underlying damage, not its rounded display value. At eight meters both curves reach zero and defeating the target through these hits alone is impossible.
 
 Compare the count immediately before and after an authored breakpoint. If the game rounds each hit or imposes minimum damage, its actual breakpoint can differ from this model. See [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios|rounding rules]].

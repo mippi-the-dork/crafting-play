@@ -113,6 +113,6 @@ vector-projection
 
 Set the rail exercise to player position (4,3). The closest point lies within the segment and the connector is perpendicular to the rail. Move the player to (8,3). The infinite-line projection would be (8,0), but the closest point on the finite rail is (6,0). The distance becomes the square root of thirteen, approximately 3.606 m.
 
-The new segment fraction and endpoint classification show when the closest point is constrained by the segment boundary. At exactly (6,3), the projection is at the endpoint without requiring clamping. At (8,3), clamping changes the projection.
+The segment fraction and endpoint classification show when the closest point is constrained by the segment boundary. At exactly (6,3), the projection is at the endpoint without requiring clamping. At (8,3), clamping changes the projection.
 
 For attachment design, test the endpoint as well as the middle of the rail. A distance threshold alone does not establish eligibility.

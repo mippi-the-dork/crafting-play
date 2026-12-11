@@ -126,17 +126,17 @@ wave-trigger
 
 Try a clear time of 14 seconds, a fixed spawn at 10 and minimum recovery of two. The fixed trigger overlaps by four seconds; the hybrid gives two seconds of recovery. Then try clearing in six seconds. This model measures timing, not experienced intensity. Test enemy combinations and useful recovery actions separately.
 
+## Exercise: compare timestamps with recovery gaps
+
+The wave tool reports each policy's next-wave timestamp and its signed gap separately. With clear time 14, scheduled time 10 and recovery 2, fixed begins at 10 (four seconds of overlap), on-clear begins at 14 (zero gap), and hybrid begins at 16 (two seconds of recovery).
+
+Change clear time to six. Fixed and hybrid both begin at ten, leaving four seconds of recovery; on-clear starts at six. The hybrid policy guarantees at least the specified recovery, not exactly that duration.
+
+The timeline shows trigger positions, not the second wave's lifetime. Use [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]] to investigate whether the player can actually recover during the gap.
+
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).
 - Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
 
 [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] covers pacing decisions above the level of a single enemy.
-
-## Exercise: compare timestamps with recovery gaps
-
-The wave tool now reports each policy's next-wave timestamp and its signed gap separately. With clear time 14, scheduled time 10 and recovery 2, fixed begins at 10 (four seconds of overlap), on-clear begins at 14 (zero gap), and hybrid begins at 16 (two seconds of recovery).
-
-Change clear time to six. Fixed and hybrid both begin at ten, leaving four seconds of recovery; on-clear starts at six. The hybrid policy guarantees at least the specified recovery, not exactly that duration.
-
-The timeline shows trigger positions, not the second wave's lifetime. Use [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]] to investigate whether the player can actually recover during the gap.

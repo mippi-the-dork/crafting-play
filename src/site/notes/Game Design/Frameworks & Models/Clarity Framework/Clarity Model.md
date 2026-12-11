@@ -802,20 +802,6 @@ Success is not simply that more players open the door. Look for an accurate expl
 
 Translate a shared information contract into observable feedback and test whether its meaning transfers between features. Try [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication#Show the evidence behind a rejected action\|Show the evidence behind a rejected action]] for a practical example. Test the result rather than assuming the model predicts it.
 
-## Further Reading
-
-- Clarity Design System team (originally VMware). [*Clarity Design System*](https://clarity.design/documentation/) documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
-- Sweller, John, Jeroen J. G. van Merriënboer and Fred Paas (2019). *Cognitive Architecture and Instructional Design: 20 Years Later*. Educational Psychology Review, 31, 261-292.
-- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (publisher and purchase information). See affordances, signifiers, feedback and conceptual models.
-- Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
-- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*. International Journal of Computer and Information Technology, 3(2), pp. 188-193. See the [author's institutional publication record](https://portfolio.jcu.edu.au/researchers/roberto.dillon).
-
-Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.
-
-[[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI affordances]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] illustrate shared interaction contracts that can keep players and NPCs consistent across the world.
-
-[[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable gameplay components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|authored data]] are ways to implement a shared design vocabulary. [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-facing tool UX]] extends the Clarity lens to production workflows.
-
 ## Apply the information contract to feel
 
 A readable action can still feel wrong if confirmation follows much later than the state change, or the animation implies a permission the rules haven't granted. [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|Game Feel and Responsiveness]] separates the input path, gameplay result and sensory feedback. [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] addresses the corresponding production contract. The same information must remain meaningful with secondary cues reduced or disabled, rather than making a particular visual effect responsible for the entire signal.
@@ -833,3 +819,17 @@ A door and a crafting station both use a pulsing outline to indicate availabilit
 Start by deciding which meaning the outline should carry across the game. Separate selection from eligibility, then assign a consistent channel to each. Test the two features in alternating order, without explaining the new convention between them.
 
 The four pillars help locate the failure, but the review should end with a concrete signal contract, an owner and an observable test. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]] and [[Game Design/Design Tooling and Data-Driven Design/Gameplay Debug Visualization|debug visualization]] to distinguish the communicated result from the actual gameplay state.
+
+## Further Reading
+
+- Clarity Design System team (originally VMware). [*Clarity Design System*](https://clarity.design/documentation/) documentation, including *Getting Started*, *Tokens*, *Density*, *Alert*, *Button*, *Charts Accessibility* and *Tree View*, plus *Clarity Guidance (Clarity Improvement Proposals)* and its *Roadmap*. The inspiration for shared design values, reusable interaction patterns, density, information priority, inclusive communication and shared design guidance. Crafting Play extends those ideas to games.
+- Sweller, John, Jeroen J. G. van Merriënboer and Fred Paas (2019). *Cognitive Architecture and Instructional Design: 20 Years Later*. Educational Psychology Review, 31, 261-292.
+- Norman, Don (2013). [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (publisher and purchase information). See affordances, signifiers, feedback and conceptual models.
+- Grip, Thomas (2017). [*The SSM Framework of Game Design*](https://frictionalgames.com/2017-05-the-ssm-framework-of-game-design/). Frictional Games developer blog.
+- Dillon, Roberto (2014). *Towards the Definition of a Framework and Grammar for Game Analysis and Design*. International Journal of Computer and Information Technology, 3(2), pp. 188-193. See the [author's institutional publication record](https://portfolio.jcu.edu.au/researchers/roberto.dillon).
+
+Shared components need clear ownership and a way to handle exceptions. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] explore those responsibilities in production.
+
+[[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI affordances]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]] illustrate shared interaction contracts that can keep players and NPCs consistent across the world.
+
+[[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns\|Reusable gameplay components]] and [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|authored data]] are ways to implement a shared design vocabulary. [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Designer-facing tool UX]] extends the Clarity lens to production workflows.

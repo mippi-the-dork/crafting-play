@@ -139,6 +139,6 @@ At coincident positions the unit direction is undefined. Define a separate handl
 
 With the default target at 45 degrees and five meters, the 45-degree half-angle boundary is included and the six-meter range leaves one meter of distance margin. Move the target to 50 degrees while keeping the distance: the angular test fails even though range passes.
 
-Set the target distance to zero. There is no meaningful direction from the origin to itself; the example policy rejects that target. The tool now reports the angular margin only when the direction exists, and reports range margin separately from overall eligibility.
+Set the target distance to zero. There is no meaningful direction from the origin to itself; the example policy rejects that target. The tool reports the angular margin only when the direction exists, and reports range margin separately from overall eligibility.
 
 A positive range margin does not establish visibility or satisfy an unrelated angular requirement. Test each condition in isolation before interpreting the combined result.

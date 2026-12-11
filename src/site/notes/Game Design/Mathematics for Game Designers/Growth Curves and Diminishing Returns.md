@@ -148,6 +148,14 @@ The calculation doesn't establish whether the later upgrade is undesirable. Two 
 
 Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios|ratios]] to compare the investments. Inspect the player decisions at each threshold rather than evaluating the curve only by its visual shape.
 
+## Exercise: compare effective health against percentage reduction
+
+The interactive model now plots effective health separately from damage reduction. With base health 100 and half-benefit cost 50, investments of 0, 50 and 100 give effective health of 100, 200 and 300 respectively. Their reductions are 0%, 50% and approximately 66.67%.
+
+The reduction curve flattens while effective health grows linearly under this particular damage model. An additional ten investment grants twenty effective health at any starting investment when the half-benefit cost is 50.
+
+Do not infer diminishing survivability gains from the reduction percentage alone. The conclusion assumes every relevant incoming hit is affected by the same reduction and ignores rounding, healing, bypass damage and discrete hit thresholds. See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]].
+
 ## Reusable worksheet: Progression modeling
 
 [Download the progression modeling worksheet (CSV)](/downloads/progression-modeling.csv).
@@ -157,11 +165,3 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Price rounds from original base; compare marginal gain in fraction units. The displayed percentage-point benefit in the chapter is 100 times the worksheet's benefit fraction. For example, a fraction of 0.5 means 50 percentage points of benefit. The next-ten-unit gain of approximately 0.04545 means about 4.545 percentage points.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
-
-## Exercise: compare effective health against percentage reduction
-
-The interactive model now plots effective health separately from damage reduction. With base health 100 and half-benefit cost 50, investments of 0, 50 and 100 give effective health of 100, 200 and 300 respectively. Their reductions are 0%, 50% and approximately 66.67%.
-
-The reduction curve flattens while effective health grows linearly under this particular damage model. An additional ten investment grants twenty effective health at any starting investment when the half-benefit cost is 50.
-
-Do not infer diminishing survivability gains from the reduction percentage alone. The conclusion assumes every relevant incoming hit is affected by the same reduction and ignores rounding, healing, bypass damage and discrete hit thresholds. See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]].

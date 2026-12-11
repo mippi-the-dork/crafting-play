@@ -117,17 +117,17 @@ Select Competing contracts to manage stock as well as currency. Begin with five 
 
 Change the turn limit, rig price or required shipments. A longer horizon gives an early investment more opportunities to repay its cost. Increasing the shipment requirement consumes actions and currency that would otherwise be available for harvesting or investment. Three required shipments within three turns is impossible because the permit consumes an additional turn. Compare the remaining solutions before and after an investment. The end-of-run credit targets remain three for success and seven for mastery.
 
+## Exercise: inspect when the investment repays its price
+
+The payback tool graphs accumulated income and net income after the upgrade cost. At price 30, base income five and bonus three, eight turns produce 40 without the upgrade and 34 after its cost. At ten turns both yield 50. At eleven, the upgraded result is three credits higher.
+
+Set the bonus to zero and leave the price positive. No finite payback exists. Set the price to zero as well: the cost is recovered immediately, even though there is no incremental income.
+
+The model assumes the purchase is affordable initially and does not consume a turn. It measures net return, not cash affordability or the opportunity cost of another purchase. Compare these separately in a playable economy.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Diminishing returns]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|bonus stacking]] help compare upgrade paths without accidentally introducing a second stacking rule.
-
-## Exercise: inspect when the investment repays its price
-
-The payback tool now graphs accumulated income and net income after the upgrade cost. At price 30, base income five and bonus three, eight turns produce 40 without the upgrade and 34 after its cost. At ten turns both yield 50. At eleven, the upgraded result is three credits higher.
-
-Set the bonus to zero and leave the price positive. No finite payback exists. Set the price to zero as well: the cost is recovered immediately, even though there is no incremental income.
-
-The model assumes the purchase is affordable initially and does not consume a turn. It measures net return, not cash affordability or the opportunity cost of another purchase. Compare these separately in a playable economy.

@@ -223,3 +223,7 @@ Expand twelve technical design, procedural design, combat and camera/traversal c
 ## Repository breadth pass 38
 
 CI 661 and 662 succeeded. Expand twelve narrative, puzzle and economy chapters with focused exercises on alternative solutions, competing character duties, historical facts versus acquired knowledge, offer invalidation, object transport clearance, transaction splitting, discriminating experiments, conditional fuel access, uncertain outcomes, quest-rule consumers, timed teaching boundaries and build dependency. One vertical Mermaid diagram; new qualified page links checked against source tree. Insert before Further reading where available. No runtime changes, maturity promotions or spreadsheet edits. Detailed presentation and three spreadsheet engine checks remain pending. Current CI pending.
+
+## Repository consistency pass 39
+
+Retrieved rendered-link-audit artifact 16549864002 from run 663: zero unresolved links, missing pages/assets, missing fragments or zero-inbound pages (navigation included). Reviewed twelve selected chapters for section order and temporary release-note wording. Corrected 12 chapters, moving applied exercises before references or worksheet sections where applicable and replacing temporal renderer wording with stable descriptions. Verified headings preserved. No article deletion, new exercises, runtime changes, maturity promotions or spreadsheet execution. CI 663 in progress at initial check. Detailed presentation verification remains outstanding.

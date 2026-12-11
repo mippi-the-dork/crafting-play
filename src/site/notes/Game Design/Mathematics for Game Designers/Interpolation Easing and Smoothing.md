@@ -155,4 +155,4 @@ The interpolation exercise now displays two positions along the same two-meter p
 
 Equal positions at the midpoint do not imply equal velocity. The curves describe the progress of a fixed transition, not how a moving target is followed.
 
-In the half-life exercise, compare 0.5-second half-life and one second elapsed against one-second half-life and two seconds elapsed. Both represent two half-lives, leaving 2.5 m of the original ten-meter error. The new elapsed-half-lives readout makes that relationship explicit. See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]].
+In the half-life exercise, compare 0.5-second half-life and one second elapsed against one-second half-life and two seconds elapsed. Both represent two half-lives, leaving 2.5 m of the original ten-meter error. The elapsed-half-lives readout makes that relationship explicit. See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]].
