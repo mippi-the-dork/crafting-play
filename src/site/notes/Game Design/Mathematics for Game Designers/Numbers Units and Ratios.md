@@ -110,3 +110,11 @@ The distinction matters when evaluating patches and temporary modifiers. A tool 
 > The increase is 50%, but the reversal is a decrease of 3/9, or approximately 33.33%.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]] and [[Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust|live balance changes]].
+
+## Exercise: distinguish rounding from changing the rule
+
+Three hits each deal 2.4 damage. Rounding each hit to the nearest integer gives six total damage. Accumulating the unrounded damage and rounding once gives seven. Displaying each hit as two while applying 2.4 internally leaves a different result again.
+
+Write down which quantity is stored, when rounding occurs and what the player sees. Test a target with seven health to make the difference observable. Under per-hit rounding it survives three hits; under cumulative rounding at the third hit it does not.
+
+See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]].

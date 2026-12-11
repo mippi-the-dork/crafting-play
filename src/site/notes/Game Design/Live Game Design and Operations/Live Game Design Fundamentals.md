@@ -63,3 +63,11 @@ Some updates change the reasons to play. Others remove friction between the play
 Write two proposals for the dungeon. One should change the encounter with no new assets. The other should repair access without changing its difficulty. State what evidence would make you choose neither.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
+
+## Exercise: write a reversible update brief
+
+Choose the workshop example above. Propose one change to its recipes and one change to its accessibility. For each, record the affected player group, the behavior you want to improve, the persistent facts that must survive, and the evidence that would justify reverting it.
+
+If a recipe changes cost, test an existing partially completed order as well as a new order. If the workshop moves, check a player whose objective already points toward its old location.
+
+The brief is incomplete until the team can explain what happens to players already using the feature. See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|rollout compatibility]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery]].

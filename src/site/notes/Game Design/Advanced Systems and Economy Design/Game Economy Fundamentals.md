@@ -71,3 +71,10 @@ Take one game you know and sketch a resource, two ways to earn it and two ways t
 
 Once the game is released, existing balances and ownership become part of any change. See [[Game Design/Live Game Design and Operations/Live Economy Tuning\|Live Economy Tuning]] and [[Game Design/Live Game Design and Operations/Live Game Design Practice Exercise\|Live Game Design Practice Exercise]].
 
+## Exercise: draw the transaction boundary
+
+Two players begin with ten credits each. A buys an item from B for six credits, with an additional one-credit fee removed by the game. Afterward A has three and B has sixteen. The combined balance falls from twenty to nineteen.
+
+Draw the payment as a transfer between owners and the fee as a separate sink. Repeat with a vendor that is outside the defined player economy: the purchase price now leaves that boundary too.
+
+The classification depends on the boundary, not the name of the transaction. Use [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]] to check the ledger before tuning income.

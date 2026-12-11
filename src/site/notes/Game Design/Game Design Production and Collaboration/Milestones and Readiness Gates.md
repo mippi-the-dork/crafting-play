@@ -76,3 +76,11 @@ flowchart TD
 ```
 
 Not every change requires a complete rerun of every test. The responsible owners should agree on the regression scope based on the actual dependencies and risk. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|release readiness]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression checks]].
+
+## Exercise: distinguish a waiver from a passed criterion
+
+A milestone candidate meets every required criterion except a documented accessibility issue. The authorized owner decides that an internal review may proceed while the issue remains open. That decision does not make the criterion pass.
+
+Record the actual evidence state, the scope of the exception, the responsible owner, and the condition that must be met before a later release decision. An internal review exception must not silently carry into a public release.
+
+Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] to keep the test result separate from the release decision.

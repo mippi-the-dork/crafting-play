@@ -58,3 +58,11 @@ These are example rules, not a genre-wide standard. Don't make the player discov
 Try a test with players who regularly play action games and others who don't. Ask each group what they expect to happen when they press dodge during an attack. Record when the input occurred and whether the rules accepted it. Different expectations may explain why the same rule feels natural to one group and unresponsive to another.
 
 If the intended trade-off works but input feels unreliable, investigate input buffering and cancellation feedback before relaxing the commitment. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation and gameplay integration]], [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise\|the game feel practice exercise]] and [[Game Design/Genre Dissection/The Convention Subversion Framework\|the convention subversion framework]].
+
+## Exercise: identify the source of a convention
+
+Before deciding to break a convention, distinguish what the audience brings from other games from what your own tutorial, presentation and rewards have taught. Ask for a prediction before introducing the rule, then again after a low-risk demonstration.
+
+If experienced players initially predict the wrong behavior but both groups learn the intended rule after the demonstration, the issue may be onboarding rather than the convention itself. If predictions become less accurate after the demonstration, inspect the signals your game uses.
+
+Use the [[Game Design/Genre Dissection/The Convention Subversion Framework|subversion framework]] for the larger trust review; this exercise focuses specifically on the source of an expectation.

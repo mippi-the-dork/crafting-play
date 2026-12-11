@@ -62,3 +62,11 @@ If interacting with the chest broadcasts an assistance request to everyone nearb
 Write down what each person can see and what each can change. Identify whose experience gets interrupted when another player acts.
 
 Weszt Hart describes considering multiple participants in *Being Multi-Minded: How Player Dynamics Designers Think* (Riot Games, 2022). Apply this approach to a mechanic, not merely a social menu. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] for ways to make these choices explicit.
+
+## Exercise: review participation without assuming cooperation
+
+Use a public repair station with a shared contribution target. Create three participant roles: someone who wants to finish the repair, someone who wants to observe, and someone passing through. Specify which actions each can perform without joining the activity.
+
+Run the fixture twice, first with automatic invitations and then with invitations requested explicitly. Record unwanted interruptions, voluntary contributions and whether leaving preserves personal progress. Do not interpret a higher participation count as proof of a better social experience.
+
+Compare the intended relationship with [[Game Design/Social and Community Systems Design/Social Affordances and Consent|consent rules]] and [[Game Design/Social and Community Systems Design/Community Health Measurement|community measurement]].

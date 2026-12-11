@@ -60,3 +60,16 @@ If a player runs behind a pillar just before release, decide whether the archer 
 There's a difference between intelligence and the appearance of intelligence. A few consistent responses with strong animation and level context can sell a believable character. An elaborate planner that repeatedly changes its mind may not.
 
 See [[Game Design/Combat Design/Attack Timing and Commitment\|Attack Timing and Commitment]] for the player's response windows and [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity]] for communicating an NPC's state. Design the simplest behavior that supports those opportunities, then expand it when playtests expose a real need.
+
+## Exercise: find the earliest incorrect result
+
+An enemy chooses cover but stops beside a wall. Establish four observations before requesting a more sophisticated decision system: whether the enemy knows the cover exists, whether it selected the cover, whether a route was found, and whether locomotion reached the destination.
+
+| First unexpected result | Investigate |
+|---|---|
+| Cover unknown | Perception or authored knowledge |
+| Cover known but not selected | Decision conditions or priorities |
+| Selected but unreachable | Navigation or destination eligibility |
+| Route found but movement stalls | Movement execution |
+
+This is a diagnostic sequence, not an architecture requirement. Reproduce the behavior with a simple fixture and inspect the first incorrect result. See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging|AI debugging]].

@@ -175,3 +175,7 @@ Pass 23 CI 48713089451 succeeded; pass 24 CI was still running at initial check.
 ## Repository breadth pass 26
 
 Pass 24 CI 48714220688 succeeded; pass 25 CI running at initial check. Expand fifteen older foundational chapters across frameworks, theory, genres and learning design. Add one vertical Mermaid diagram and two renderer improvements (Signal Crossing schematic and Relay Restoration progress steps), with browser assertions for location and cancellation. Earlier tool source review count 28/49. Preserve all framework pages, models, existing assessments and public statuses. No new maturity records; current CI and direct visual review pending.
+
+## Repository quality pass 27
+
+Ranked note sizes as inspection candidates, not maturity evidence. Reviewed eight shortest chapters plus DORK genre conventions and numbers/units; added bounded practical exercises and one vertical diagram. Inspected all eight CSV formula sets, calculated defaults, and tightened numeric-input guards in seven worksheets while retaining row positions and CRLF. Feature capacity already had suitable numeric guards. This is formula-source inspection, not execution in Excel or Sheets; existing XLSX copies not modified. No runtime tool edits, new maturity records or status promotions. Prior CI runs 650 and 651 were still running at initial check. Current CI pending.

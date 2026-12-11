@@ -88,3 +88,11 @@ B is the only eligible match. A's smaller rating difference doesn't override the
 A pairwise search is much simpler than a team match. Parties may need to stay together, roles may need to be filled and the service may account for latency to different servers. Engineering owns efficient search implementation. Design defines the quality contract and the acceptable trade-offs.
 
 Test a queue with no eligible candidates and allow the player to cancel without losing unrelated state. Use [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty\|Skill Ratings and Uncertainty]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]] to review the inputs.
+
+## Exercise: test the empty candidate set
+
+In the three-candidate example, remove candidate B while keeping the player at the 30-second search threshold. Neither remaining candidate qualifies. A search that chooses the least-bad candidate anyway has violated its declared policy.
+
+Specify what the interface communicates while waiting, when the permitted skill difference expands and whether the player may cancel or choose another mode. At 60 seconds candidate C becomes eligible under the stated schedule, but candidate A still violates the hard connection limit.
+
+Test the boundary immediately before and at the relaxation time. Treat these as example search rules, not universal matchmaking requirements.

@@ -59,3 +59,20 @@ For a production estimate, list the entrances that can reach each required activ
 Philippe Bergeron's GDC 2016 presentation *360 Approach for Open World Mission Design* is relevant further reading. Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] to choose a layout that fits how the game is meant to play.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+## Exercise: count the required arrival conditions
+
+Use the dock, mill, ridge and beacon example. Assume each of the mill and ridge teaches a different prerequisite and the beacon requires both. In a linear structure, the designer can guarantee the teaching order. In an open structure, test mill first, ridge first, and arriving at the beacon before either.
+
+```mermaid
+flowchart TD
+    A["Dock"] --> B["Mill first"]
+    A --> C["Ridge first"]
+    B --> D["Both prerequisites"]
+    C --> D
+    D --> E["Beacon available"]
+    A --> F["Early beacon visit"]
+    F --> G["Communicate missing prerequisites"]
+```
+
+Do not count the two valid orders as two distinct levels unless the content actually differs. The important cost is supporting the information and state contracts of each arrival. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]].

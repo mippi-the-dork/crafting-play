@@ -6,7 +6,7 @@
 "Minimum remaining actions","6"
 "",""
 "",""
-"Remaining budget","=IF(AND(COUNT(B4:B6)=3,MIN(B4:B6)>=0,B4=INT(B4),B5=INT(B5),B6=INT(B6)),B4-B5,""Invalid"")"
+"Remaining budget","=IF(IF(COUNT(B4:B6)=3,AND(MIN(B4:B6)>=0,B4=INT(B4),B5=INT(B5),B6=INT(B6)),FALSE),B4-B5,""Invalid"")"
 "Recovery margin","=IF(ISNUMBER(B9),B9-B6,""Invalid"")"
 "Continuation","=IF(ISNUMBER(B10),IF(B10>=0,""Exists"",""None within budget""),""Invalid"")"
 "",""

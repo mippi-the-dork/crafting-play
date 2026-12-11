@@ -6,7 +6,7 @@
 "Manual minutes per variant","8"
 "Verification minutes per variant","3"
 "",""
-"Manual minutes","=IF(AND(COUNT(B4:B7)=4,MIN(B4:B7)>=0,B4=INT(B4)),B4*(B6+B7),""Invalid"")"
+"Manual minutes","=IF(IF(COUNT(B4:B7)=4,AND(MIN(B4:B7)>=0,B4=INT(B4)),FALSE),B4*(B6+B7),""Invalid"")"
 "Tool-assisted minutes","=IF(ISNUMBER(B9),60*B5+B4*B7,""Invalid"")"
 "Break-even variants","=IF(NOT(ISNUMBER(B9)),""Invalid"",IF(B6>0,ROUNDUP(60*B5/B6,0),IF(B5=0,0,""No finite threshold"")))"
 "Net minutes saved","=IF(ISNUMBER(B9),B9-B10,""Invalid"")"

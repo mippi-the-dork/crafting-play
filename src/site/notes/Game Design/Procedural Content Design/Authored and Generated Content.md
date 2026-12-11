@@ -66,3 +66,11 @@ Keep editable ownership clear, including which changes survive regeneration. The
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
 - Zach Aikman, *Galak-Z: Forever: Building Space-Dungeons Organically*, GDC (2015).
+
+## Exercise: compare the cost of accepted outputs
+
+A designer needs twenty usable rooms. Hand authoring takes thirty minutes per room. A generator takes four hours to set up, and each generated candidate requires five minutes of review. If forty candidates are needed to obtain twenty usable rooms, the simplified generated workflow costs 440 minutes versus 600 minutes manually.
+
+If eighty candidates are needed, review and setup cost 640 minutes. The generated workflow is now more expensive before maintenance or cleanup.
+
+This hypothetical calculation uses an observed candidate count, not a guarantee that a generator will attain a particular acceptance rate. See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tooling investment]].
