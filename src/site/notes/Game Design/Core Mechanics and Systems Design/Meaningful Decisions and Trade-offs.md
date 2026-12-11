@@ -163,4 +163,4 @@ Test three situations: unlimited inspection time, a meaningful deadline and unre
 
 - Katie Salen Tekinbaş and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
-- Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013).
+- Greg Costikyan, [*Uncertainty in Games*](https://mitpress.mit.edu/9780262527538/uncertainty-in-games/) (2013; linked paperback edition, 2015).

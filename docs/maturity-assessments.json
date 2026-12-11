@@ -404,5 +404,150 @@
       "integration": "Verified 7 qualified internal page destinations against current repository tree; no section-fragment links in note.",
       "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added hash-bound capture request."
     }
+  },
+  "Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State.md": {
+    "sha256": "3f17afceaa5d6807b1cc10ac6ccc231b5903ad47b3db42fa81126a7cd5fe72c4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pass",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Operational definitions scoped; gate power/lock/motion distinguished; power-loss precedence, stale completion and clearance explicitly separated.",
+      "depth": "Independent variables, invariants, competing requests and operation identity.",
+      "application": "Paper interaction contract with interruption, repeated request and rejection tests.",
+      "examples": "Powered gate transition table and three independent Boolean facts.",
+      "verification": "Three Boolean facts yield 8 combinations; traced first open request, duplicate, jam, stale completion, reset. This is a hypothetical contract, not a runtime test.",
+      "readability": "Full source reviewed in pass 54; clarified closing power loss and separate clearance.",
+      "integration": "Verified 20 qualified link occurrences and 0 section targets against current source.",
+      "references": "Official Game Studies Sicart 2008 article; University of Huddersfield Fabricatore 2007 presentation record with conference paper link; Peachpit Adams/Dormans 2012 listing. Fabricatore full conference paper not rechecked.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
+      "completeness": "Introductory state and transition specification; explicitly defers unlisted gate transitions."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions.md": {
+    "sha256": "330839fc0dad06848fa45b65e5ca3d0e33e8dff43bdd39d65e53c268a44101f3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes verbs, input, targeting, eligibility, acceptance and commitment; contact-time affordability recheck.",
+      "depth": "Shared semantics, priority, reach hysteresis, cancellation, preview, target identity and production handoff.",
+      "application": "One verb across three situations; gate and lure specifications.",
+      "examples": "Reach thresholds and retained focus, crate at contact and moving obstruction examples.",
+      "verification": "Independently checked 1.4/1.5/1.6/1.7/1.8 distance cases under inclusive thresholds; crate 1.6 rejects, closer door not substituted; blocked preview preserves cost. No executable prototype tested.",
+      "readability": "Full source reviewed pass 54; clarified target still eligible and resource check.",
+      "integration": "Verified 27 qualified link occurrences and 1 section targets against current source.",
+      "references": "Norman author's essay and Hachette book listing, Sicart official journal confirmed. Dillon 2014 institutional bibliography confirmed but linked repository file could not be opened directly; destination verification pending.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
+      "completeness": "Covers bounded interaction contract; detailed controls and engineering interfaces linked."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression.md": {
+    "sha256": "cc8da5d5fea061cec6aace534f8a6f74287de2ad3a4a02f2142d3bb2140e3c92",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes activity, incentive and progression, scale and observable versus inferred motivation.",
+      "depth": "Nested scales, loop interruption, bottlenecks, progression types and removal experiment.",
+      "application": "Repair loop trace and remove-middle comparison.",
+      "examples": "Two ten-minute traces; six versus three gathering trips.",
+      "verification": "Checked 6+2+1+1=10 and 2+2+5+1=10, field share 20%; ceil(24/4)=6 and ceil(24/8)=3; test-relay branch matches prose.",
+      "readability": "Full source reviewed pass 54; corrected inference and diagram.",
+      "integration": "Verified 13 qualified link occurrences and 2 section targets against current source.",
+      "references": "Guardiola 2016 DOI bibliographic record and author's faculty publication list confirmed; DOI destination could not be opened directly. Fabricatore 2018 university publication and Adams/Dormans publisher listing confirmed.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
+      "completeness": "Introductory activity mapping, progression and diagnostic methods; reward economy linked."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs.md": {
+    "sha256": "ef88282d51183eb3591ff1234b6c72638a093811b7f73f7e8db0e93c0f0df955",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pass",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes weak and strict dominance, availability, objectives and opportunity cost.",
+      "depth": "Information timing, scarce resources, competing objectives and decision constraints.",
+      "application": "Unused-option investigation and alternative situation tests.",
+      "examples": "Three-route comparison, cutter/charge feasibility, scouting and Signal Station paper examples.",
+      "verification": "Route A weakly dominates C, B incomparable; cutter 2 energy/4 sec, charge 4/1: feasible cases checked. Signal Station linked fixture source needs independent trace before full verification approval.",
+      "readability": "Full source reviewed pass 54; clarified objective-dependent dominance.",
+      "integration": "Verified 20 qualified link occurrences and 3 section targets against current source.",
+      "references": "MIT Press Rules of Play (2003), Uncertainty in Games (original 2013; linked paperback 2015), Peachpit Game Mechanics (2012) publisher listings verified.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
+      "completeness": "Covers intended introductory decision analysis and multiple objectives, formal strategic models linked."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models.md": {
+    "sha256": "bf1e259e1ba67c270f4f17ce3dfad4835e71a87b4402c68d4f278c9d53e273d4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pass",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes inferred mental model from observable behavior and transfer from retention.",
+      "depth": "Prior knowledge, recognition, rule knowledge, execution, application and adaptation.",
+      "application": "Relay Workshop contrasting prediction exercise and shape/color contrast.",
+      "examples": "Capacity four with loads 1,2,3 and second workshop 2,2,4.",
+      "verification": "Checked all eight original subsets: valid empty, singles, 1+2, 1+3; invalid 2+3 and all. Transfer: small pair and large alone valid, larger plus smaller rejected. Shape/color contrasts distinguish rules. Not a participant study.",
+      "readability": "Full source reviewed pass 53/54; prediction/reason/outcome/subsequent prediction separated.",
+      "integration": "Verified 6 qualified link occurrences and 0 section targets against current source.",
+      "references": "Official DiGRA publication 636 confirms authors, title, DOI and proposed disruption framework; Howell's university 2016 follow-up corroborates prior three-category framework. Official article page accessible; DOI redirect not directly accessible in browser tool.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
+      "completeness": "Covers intended rule learning, boundary tests and transfer; no long-term retention claim."
+    }
   }
 }

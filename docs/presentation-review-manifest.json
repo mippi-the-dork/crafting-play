@@ -186,6 +186,71 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State.md",
+      "sha256": "3f17afceaa5d6807b1cc10ac6ccc231b5903ad47b3db42fa81126a7cd5fe72c4",
+      "url": "/game-design/core-mechanics-and-systems-design/mechanics-rules-and-game-state/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Designing Player Actions and Interactions.md",
+      "sha256": "330839fc0dad06848fa45b65e5ca3d0e33e8dff43bdd39d65e53c268a44101f3",
+      "url": "/game-design/core-mechanics-and-systems-design/designing-player-actions-and-interactions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Core Gameplay Loops and Progression.md",
+      "sha256": "cc8da5d5fea061cec6aace534f8a6f74287de2ad3a4a02f2142d3bb2140e3c92",
+      "url": "/game-design/core-mechanics-and-systems-design/core-gameplay-loops-and-progression/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs.md",
+      "sha256": "ef88282d51183eb3591ff1234b6c72638a093811b7f73f7e8db0e93c0f0df955",
+      "url": "/game-design/core-mechanics-and-systems-design/meaningful-decisions-and-trade-offs/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models.md",
+      "sha256": "bf1e259e1ba67c270f4f17ce3dfad4835e71a87b4402c68d4f278c9d53e273d4",
+      "url": "/game-design/core-mechanics-and-systems-design/player-learning-and-mental-models/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
