@@ -143,3 +143,7 @@ Previous CI 48691438567 passed. Add Buffered freight as an alternate Cargo Junct
 ## Playable mechanical pass 18
 
 Add Branching patrol and Competing contracts alternate scenarios with direct spatial navigation, stock, competing deadlines, contract affordability, and exhaustive analysis. Preserve original scenarios; add unit and browser mastery checks. Counts: branchWatch 156/14, contract 20/14. Previous CI 48694236693 was still running at initial check; current CI and direct visual confirmation pending. No maturity promotions.
+
+## Playable mechanical pass 19
+
+Add Power allocation and Twin gates alternate scenarios, explicit action commitments, outcome previews, bounded solution analysis and browser mastery paths. Counts: grid 1774/86, twin 366/6. Preserve original scenarios and maturity assessments. Previous passes 17 and 18 CI still running at initial check; current CI and direct visual inspection pending.

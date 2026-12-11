@@ -476,3 +476,10 @@ body.markdown-preview-view main.content .cp-lab {
  .cp-contract-board {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.65rem 0;}
  .cp-contract-board button {white-space:normal;}
 }
+
+body.markdown-preview-view main.content .cp-lab {
+ .cp-twin-map {display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.3rem;margin:.65rem 0;}
+ .cp-twin-map .cp-bridge-zone {min-height:95px;font-size:.78em;min-width:0;}
+ .cp-twin-map .cp-bridge-zone:nth-child(2),.cp-twin-map .cp-bridge-zone:nth-child(4) {border-right:3px double var(--text-muted);}
+ @media(max-width:480px){.cp-twin-map{grid-template-columns:repeat(3,minmax(0,1fr));}}
+}

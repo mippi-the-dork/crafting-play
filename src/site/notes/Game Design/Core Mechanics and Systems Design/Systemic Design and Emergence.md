@@ -134,6 +134,10 @@ Try enabling the pump and feed before cooling, then compare the result with cool
 
 The three-charge target requires sustained operation rather than a momentary valid state. The turn limit makes wasted actions consequential, and the trip rule makes incorrect ordering observable. Without the trip rule, players could enable the pump before cooling with little immediate consequence. Without a deadline, recovering from a trip would lose much of its cost. Compare a five-turn mastery run with a six-turn recovery run and identify the action that changed the outcome. The fixture uses abstract switches, not physical electrical behavior.
 
+### Power allocation scenario
+
+Select Power allocation to distribute two available units each turn between Pump, Cooling and Signal. Pump adds two heat; Cooling removes two heat, otherwise passive cooling removes one. Heat cannot fall below zero. A powered Pump produces one charge if resulting heat is below three; Signal produces one signal. Unassigned units are counted as unused. Finish five turns with two charge, two signals and peak heat no higher than two. Mastery requires three charge, zero unused power and peak heat no higher than one. There are 1774 winning and 86 mastery sequences. Compare the immediate value of powering both productive devices with the long-term value of cooling. The model abstracts electrical and thermal behavior.
+
 ### Experiment with the design
 
 The optional rules panel changes the turn limit, charge target, power capacity and overload response. Pump and Cooling together require two power units. With capacity one, the objective is impossible. A stalled load consumes time without charging; unlike a trip, it leaves Feed enabled. Compare the solution space with tripping enabled and disabled. The original six-turn, three-charge challenge remains the default. Mastery requires no trips and at least one unused turn. This is a simplified capacity gate, not a general electrical distribution model.
