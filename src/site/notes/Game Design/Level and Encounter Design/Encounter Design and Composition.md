@@ -92,6 +92,8 @@ The objective is not to guarantee safety at every instant. A demanding encounter
 
 See [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning|tactical positioning]] and [[Game Design/Combat Design/Defense and Counterplay|counterplay]].
 
+For comparing the demands of several authored encounters, see [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]].
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

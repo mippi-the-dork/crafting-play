@@ -103,3 +103,5 @@ Review the integrated result together. If players cannot distinguish the committ
 Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] when describing the observable outcome.
 
 For a focused example of working with audio specialists, see [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|Designing with Game Audio]].
+
+For a focused spatial integration example, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]].

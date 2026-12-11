@@ -201,6 +201,8 @@ A useful case study should help you answer a question about your own game. Don't
 
 Use a model only for the question it can answer. A probability of completion doesn't establish whether the presentation is understandable. A best response doesn't establish whether the player enjoys executing it. For each case, record one model prediction and one observable result that could contradict it.
 
+For a general critique method that separates observation, interpretation and evaluation, see [[Game Design/Learning Game Design/Game Design Critique|Game Design Critique]].
+
 ### Further reading
 
 - Martin J. Osborne, *An Introduction to Game Theory* (2004).

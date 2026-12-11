@@ -33,6 +33,7 @@ This study path covers those decisions from a designer's perspective. It isn't a
 | [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers\|Design Leadership and Developing Designers]] | Delegate design decisions, develop skills and protect evaluation time. |
 | [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects\|Designing with Visual Effects]] | Establish gameplay information, timing and readability requirements for effects. |
 | [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets\|Content Variation and Authoring Budgets]] | Plan meaningful content variation against authoring and verification capacity. |
+| [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists\|Designing with Environment Artists]] | Communicate spatial gameplay requirements and review art integration without freezing creative solutions. |
 
 ## Use the existing workbooks
 

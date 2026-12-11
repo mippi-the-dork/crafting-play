@@ -98,3 +98,11 @@ The second and third encounters do not need the same visual polish as the first 
 If the first encounter relies on a private script that forces the guard to follow the desired route, document that limitation. The script may be an appropriate way to test the fantasy, but another prototype is needed to establish a reusable system.
 
 Agree on which production risks the vertical slice must address. Include representative authoring, performance and supported platform constraints when they are material to the milestone. See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness gates]].
+
+## Communicate what a prototype is intended to demonstrate
+
+A prototype may demonstrate a movement fantasy using temporary collision and a scripted enemy. Someone reviewing it without context might assume that the enemy behavior is reusable or that the space establishes final production metrics.
+
+Attach a brief review contract: the question being tested, supported actions, simulated or missing systems, known limitations and the decision the team needs. Demonstrate the intended behavior, then allow a reviewer to try a contrasting approach. Do not disguise a missing capability merely to make the presentation persuasive.
+
+If the prototype is accepted as evidence for the experience, record which production questions remain open. A convincing demonstration is not an automatic implementation approval. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|prototype validation]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]].

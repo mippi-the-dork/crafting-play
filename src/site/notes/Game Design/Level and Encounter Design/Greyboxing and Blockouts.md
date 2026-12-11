@@ -84,6 +84,8 @@ A controlled comparison is not a requirement for every blockout change. Sometime
 
 See [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]].
 
+For reviewing the transition from proxies to detailed art, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]].
+
 ## Further reading
 
 - Robert Yang and collaborators, [*The Level Design Book*](https://book.leveldesignbook.com/), [layout](https://book.leveldesignbook.com/process/layout) and [blockout](https://book.leveldesignbook.com/process/blockout) chapters.

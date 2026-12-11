@@ -62,3 +62,5 @@ Ask whether the remaining encounters still communicate the intended progression.
 A useful content budget describes what the team can support, not merely how many assets it hopes to produce.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
+
+For a small encounter-family exercise focused on player decisions, see [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]].

@@ -108,6 +108,8 @@ Record the limits of the evidence. A successful navigation test does not establi
 
 Use [[Game Design/Game Design Production and Collaboration/Game Design Documentation|documentation]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|feature handoff]] to establish which decisions need to remain stable for other authors.
 
+For the environment art collaboration and spatial handoff example, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]].
+
 ## Further reading
 
 - Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).

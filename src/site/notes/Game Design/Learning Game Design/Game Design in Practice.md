@@ -81,3 +81,5 @@ A useful example: "When the player cancels relay restoration before completion, 
 Follow with an experience question: "Can a player tell the difference between a cancelled attempt and a completed one?" That gives UX, audio and animation a meaningful problem. It is not enough to say the feature needs more polish.
 
 Try sending the same exercise to another developer or simulating the review with a classmate. Ask them to explain what they can decide independently and what they would need from design. Use [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making#Decide who approves what\|the ownership example]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback#Run a review from evidence rather than taste\|the review example]].
+
+For evaluating existing games and developing testable alternatives, see [[Game Design/Learning Game Design/Game Design Critique|Game Design Critique]].

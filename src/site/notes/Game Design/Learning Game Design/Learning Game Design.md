@@ -19,6 +19,7 @@ When you follow a chapter's sources, [[Game Design/Learning Game Design/Reading 
 | Build an example that combines design disciplines | [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise\|Signal Crossing]] |
 | Analyze games you already play | [[Game Design/Theory/Analysis of Successful Game Designs\|design analysis]] and [[Game Design/Genre Dissection/Genre Dissection\|Genre Dissection]] |
 | Improve a particular skill | The related discipline in [[Game Design/Welcome\|the handbook index]] |
+| Practice evaluating a design | [[Game Design/Learning Game Design/Game Design Critique\|Game Design Critique]] |
 
 The study path below is suggested, not a prerequisite tree. If you already know how to build a movement prototype, jump straight to level design, or pick the system you need to understand.
 

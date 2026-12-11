@@ -18,6 +18,7 @@ That's the job of level design. You're arranging the world so that players can u
 | Progress | What changes as the player moves through the space? |
 | Communication | How does the player understand their surroundings and available actions? |
 | Production | Can the team build, populate, test and maintain this space? |
+| [[Game Design/Level and Encounter Design/Encounter and Activity Variety\|Encounter and Activity Variety]] | Create different decisions with shared mechanics and test whether the variations remain useful. |
 
 The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems section]] provides the foundation. The rules define what is possible. Level design creates situations where those possibilities become relevant.
 
