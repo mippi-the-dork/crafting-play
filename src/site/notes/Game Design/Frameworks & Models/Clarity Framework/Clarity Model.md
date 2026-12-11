@@ -208,7 +208,7 @@ Intentional uncertainty can serve exploration, tension and deduction. Accidental
 
 ## The Four Primary Information Channels
 
-The channels below describe where signals tend to originate. The four pillars that follow describe what the player needs to understand. The two groupings overlap. A single interaction may involve several channels and pillars. Treat the pillars as design review perspectives, not independent departments or isolated features.
+The channels below group common sources of information. The four pillars describe different questions about what the player needs to understand. These are overlapping analytical groupings, not a mutually exclusive taxonomy: a character's attack animation is both an actor signal and a visual signal. Record the fact communicated, its source and its sensory presentation separately when the distinction matters. Treat the pillars as design review perspectives, not independent departments or isolated features.
 
 | Channel | Common sources | Example |
 |---|---|---|
@@ -330,9 +330,9 @@ In practice, we want the player to spend effort understanding the intended activ
 
 ### 3.2 The Cognitive Bandwidth Budget
 
-Treat this as a design heuristic, not a calculable equation or a fixed percentage of a person's capacity.
+Treat this as a design heuristic, not a calculable equation or a fixed percentage of a person's capacity. Attention during familiar play and working-memory demands during learning are related design concerns, not interchangeable measurements.
 
-Ask three questions: What does the player need to learn? What else is competing for attention? Can we change how the information arrives without removing the intended challenge?
+Identify the current task, the information needed before commitment and the competing demands. Separate a failure to learn the rule from a failure to notice its cue at the necessary moment. Change the presentation before removing the intended complexity if the evidence points to a presentation problem.
 
 For example, simplify the presentation of a resource before simplifying the resource-management problem itself. If the player then understands the rule but still struggles to make decisions, you have evidence to examine a different part of the design.
 

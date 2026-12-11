@@ -567,7 +567,7 @@ Design and narrative establish intent with the creative lead. Art, audio, UX, en
 
 ## Implementing Emotioneering:
 
-Use the following checklist when the corresponding feature is relevant. Record test evidence and unresolved questions rather than checking items solely because they exist in the spec.
+Use this checklist selectively. Begin with the emotional opportunity being designed, identify the player action or situation that supports it, then select the relevant checks. The checklist is not an emotional measurement instrument. Record observed behavior, player reports and unresolved questions separately.
 
 ### Identify Core Emotions:
 
@@ -597,6 +597,8 @@ Use the following checklist when the corresponding feature is relevant. Record t
 
 ### Quantifiable Emotional Metrics:
 
+A count of choices, retries or session minutes measures behavior, not emotion. A self-report scale measures a participant's response to a question under particular conditions. Do not combine unlike measures into a single emotional success score without a justified method.
+
 - [ ] Define an observable question and evaluation method.
 - [ ] Collect appropriate player self-report.
 - [ ] Use telemetry only as behavioral evidence.
@@ -625,10 +627,8 @@ Use the following checklist when the corresponding feature is relevant. Record t
 
 ### Player Persona:
 
-- [ ] Create provisional research-informed personas.
-- [ ] Validate assumptions with representative players.
-- [ ] Revise profiles when evidence changes.
-- [ ] Use profiles to choose test questions, not to stereotype.
+- [ ] Use the provisional profiles established under Understand Your Audience to choose recruitment and test questions.
+- [ ] Revise their assumptions when representative observations contradict them.
 
 ### Story Arc:
 
@@ -660,24 +660,16 @@ Use the following checklist when the corresponding feature is relevant. Record t
 
 ### Player Choices:
 
-- [ ] Make the alternatives and stakes understandable.
-- [ ] Check that choices fit the intended role or allow expression.
-- [ ] Communicate consequences.
-- [ ] Evaluate whether choices remain meaningful.
+- [ ] Check what the player can express through the choice, including when the ending remains fixed.
+- [ ] Test whether the consequence is attributed to the player's decision. Apply the Player Agency checks above to available influence and alternative paths.
 
 ### Visual Design:
 
-- [ ] Describe the visual information and mood required.
-- [ ] Test readability and interpretation.
-- [ ] Compare alternative treatments.
-- [ ] Work with art on the solution.
+- [ ] Specify the required information and intended atmosphere; compare interpretation in context. Use [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|visual effects collaboration]] for the presentation contract.
 
 ### Audio Design:
 
-- [ ] Describe the audio information and mood required.
-- [ ] Test interpretation, including sound-off play.
-- [ ] Provide alternative cues for essential information.
-- [ ] Work with audio on timing and mix.
+- [ ] Specify the intended emotional contribution and essential cue meaning. Use [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|audio collaboration]] for timing, competing signals and sound-off verification.
 
 ### Feedback Systems:
 

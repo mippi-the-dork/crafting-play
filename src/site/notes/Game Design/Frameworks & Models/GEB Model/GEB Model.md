@@ -52,7 +52,7 @@ Suppose a hypothetical educational game receives 28 of 40 points for game overvi
 | Educational content | 18/40 | Are practice, guidance and feedback supporting the target skill? |
 | Overall balance | 12/20 | Is the learner using the target skill to succeed or just completing unrelated actions? |
 
-The score tells you where to look, not whether people learned something. Examine the actual item ratings, agree on the evidence behind them and prioritize the weakest relevant area. If reviewers disagree, record why rather than averaging away the difference. Test whether players can apply the skill on a new task.
+The score tells you where to investigate, not whether people learned something. The normalized subtotals are 70%, 45% and 60% of their respective maxima. Educational content has the lowest relative subtotal, but that does not establish which individual rubric item needs attention or which change will improve learning. Inspect item-level evidence and disagreements before selecting a revision. Test transfer separately.
 
 The sections below are Crafting Play's applied design guidance. They retain the original subjects of this page, but they are not presented as Martinez and colleagues' published rubric or a prescribed development process.
 
@@ -622,7 +622,7 @@ Design for the context in which the learner will use the knowledge. A workplace 
 
 ## Implementing the GEB:
 
-Use the following checklist as an applied design review. It does not replace the GEB scoring guide or independent evaluation.
+Use the following checklist to guide development decisions, not to calculate a second GEB score. Start with the target knowledge or skill, then select the relevant gameplay, instructional and production checks. Use the published scoring guide for formal rubric evaluation and a separate assessment for learning outcomes.
 
 #### Understand the GEB Framework:
 
@@ -645,8 +645,8 @@ Use the following checklist as an applied design review. It does not replace the
 
 #### Balance Game Elements:
 
-- [ ] Check whether essential learning affects progress.
-- [ ] Assess playability and learning separately.
+- [ ] Identify whether the target skill is necessary, optional or unrelated to successful completion.
+- [ ] Check for an alternative strategy that permits success without the intended understanding.
 
 #### Create Engaging Game Mechanics:
 
@@ -700,8 +700,7 @@ Use the following checklist as an applied design review. It does not replace the
 
 #### Promote Lifelong Learning:
 
-- [ ] Plan practice and transfer beyond the current activity.
-- [ ] Consider the context outside formal education.
+- [ ] Where transfer beyond the game is an explicit learning goal, identify a relevant independent task and the conditions under which it will be assessed.
 
 #### Commit to Continuous Improvement:
 

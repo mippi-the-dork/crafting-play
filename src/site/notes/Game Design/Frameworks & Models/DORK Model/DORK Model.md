@@ -103,13 +103,13 @@ When a player presses attack, tell them whether the input was accepted. Then com
 
 ##### **Intuitive Control Mapping:**
 
-Inputs should match the action and the context. A jump on a familiar face button can reduce training time, but a game with a grappling hook may need a different arrangement. Test it on each supported device and give players remapping options where possible.
+Distinguish physical mapping from the meaning and eligibility of an action. Familiar mappings can reduce learning demands, but don't establish that the action behaves predictably across contexts. See [[Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes|Input Design and Control Schemes]] for device support and remapping.
 
 For a character who can interact while standing still but cannot interact during a committed dodge, distinguish the control mapping from availability. Reassigning the interact button doesn't resolve inconsistent action eligibility. Test the same input in both states, then ask players whether they understand why the request was refused. A consistent mapping is easier to learn when the rules governing it are equally readable.
 
 ##### **Consistent Rule Application:**
 
-If a heavy attack breaks a shield on one enemy, don't silently change that relationship for another enemy with the same shield. A different shield design or a visible defensive stance can explain an exception. Consistency is what lets players plan from prior experience.
+Deliberate Design asks whether the player can intentionally choose an action. Reliable Consistency asks whether prior knowledge remains useful when that action is attempted elsewhere. A rule can be consistent but poorly communicated; a clear prompt can also describe an inconsistent rule.
 
 Suppose a wooden barrier breaks when struck with a heavy weapon. A barricade built from the same material should either follow that rule or communicate a meaningful difference such as metal reinforcement. Test the exception in a new location without a tutorial. If authors need to override the rule for a story beat, record what players should expect and how the exception will be presented before the location is finished.
 
@@ -716,7 +716,7 @@ Imagine you're building an action game with a heavy enemy that can be interrupte
 | Reliable Consistency | Does the cue communicate the same rule every time? | Reproduce the counter from different positions and game states. Check whether the rules and feedback agree. |
 | Kairos Moments | Has the player had a chance to learn the counter before facing pressure from other enemies? | Introduce the enemy in a controlled encounter, then combine it with another threat. Observe whether players transfer what they learned. |
 
-The point isn't to apply four fixes at once. The questions help you identify where the problem might be, choose a change and see whether it makes a difference. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful before building the feature, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help investigate it in an existing build.
+Use the four lenses to locate the uncertainty, not to generate four simultaneous changes. If the cue is understood but the action is rejected, inspect eligibility and timing before adding another tutorial. If the counter succeeds in isolation but fails in a crowded encounter, investigate integration. Record which lens informed the decision and what evidence would contradict it. The [[Game Design/Workbooks & Tools/Pre-Production/Concept Stress-Test Workbook\|Concept Stress-Test Workbook]] is useful before building the feature, and the [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|Design Health Check Workbook]] can help investigate it in an existing build.
 
 When a design change affects established player expectations, [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]] helps the team track the consequences across features rather than changing one interaction in isolation.
 

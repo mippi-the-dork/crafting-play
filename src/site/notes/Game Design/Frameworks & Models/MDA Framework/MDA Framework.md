@@ -468,15 +468,15 @@ This section retains the broader design perspective from the handbook, not a fou
 
 ### 8.1 Integrated Elements:
 
-Trace a specific rule to the behavior it produces and the intended experience. Fix the relationship that is broken, not just the part that is easiest to tune.
+Trace a specific rule to an observed behavior and the reported experience. Mark any link in that explanation that remains hypothetical.
 
 ### 8.2 Player-Centric Focus:
 
-When an encounter feels wrong, work backward from what players experience. Identify the behavior they are exhibiting before changing rules.
+When working backward from the experience, distinguish the player's own account from the designer's interpretation of their behavior. A player who avoids combat may be frightened, conserving resources or pursuing another goal.
 
 ### 8.3 Iterative Design Process:
 
-Repeat the test after the change. A new behavior might solve one problem and create another elsewhere.
+Change the suspected relationship and compare the result with a baseline. Inspect nearby systems for unintended consequences before accepting the change.
 
 ### 8.4 Dynamic Player Engagement:
 
@@ -596,7 +596,7 @@ Use the following checklist as a Crafting Play production aid. The original pape
 
 ### Balance and Harmony:
 
-- [ ] Check the experience against design goals rather than assuming the three layers need equal weight.
+- [ ] Identify which rule or interaction undermines the intended experience; do not assign numerical weights to the three analytical perspectives.
 
 ### Playtesting:
 
@@ -660,11 +660,11 @@ Use the following checklist as a Crafting Play production aid. The original pape
 
 ### Mentorship and Knowledge Sharing:
 
-- [ ] Give junior designers a worked example and let them explain the reasoning.
+- [ ] Ask a designer to trace a rule into behavior and experience using a worked example. See [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|design leadership]] for developmental review.
 
 ### Documentation for Future Teams:
 
-- [ ] Keep decision records that future teams can understand.
+- [ ] Retain the rule-to-behavior hypothesis, evidence and decision in the feature record rather than duplicating the general documentation checklist.
 
 ### Long-Term Vision:
 
@@ -684,7 +684,7 @@ Use the following checklist as a Crafting Play production aid. The original pape
 
 ### Sustainable Development Practices:
 
-- [ ] Consider production and environmental costs where relevant rather than calling them MDA components.
+- [ ] Assess production and environmental costs separately from the MDA analysis when relevant to the project.
 
 ### Player-Centric Metrics:
 
