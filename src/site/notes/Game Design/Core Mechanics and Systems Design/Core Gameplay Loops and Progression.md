@@ -156,6 +156,8 @@ Trace the loop before and after the upgrade. Identify which player decisions dis
 
 Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|trade-offs]] and [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy fundamentals]] to separate the experience from the reward schedule.
 
+For defining when an individual activity ends without ending the entire game, see [[Game Design/Core Mechanics and Systems Design/Game Rules Goals and End Conditions|Game Rules Goals and End Conditions]].
+
 ## Further reading
 
 - Emmanuel Guardiola, [*The Gameplay Loop: A Player Activity Model for Game Design and Analysis*](https://doi.org/10.1145/3001773.3001791) (2016), ACE conference proceedings.

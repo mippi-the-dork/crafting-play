@@ -101,3 +101,5 @@ Give specialists the relevant constraints, including camera distance, timing, co
 Review the integrated result together. If players cannot distinguish the committed attack from an interruptible one, identify whether the behavior, timing or communication needs to change. Avoid asking every discipline to independently make its contribution louder or more prominent.
 
 Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] when describing the observable outcome.
+
+For a focused example of working with audio specialists, see [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|Designing with Game Audio]].

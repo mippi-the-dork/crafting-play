@@ -42,6 +42,7 @@ These chapters can be read in order or used as a reference when something breaks
 | [[Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics\|Balancing and Tuning Mechanics]] | Define balance goals, measure behavior, change parameters and compare outcomes. |
 | [[Game Design/Core Mechanics and Systems Design/Mechanic Specifications and System Validation\|Mechanic Specifications and System Validation]] | Turn design intent into behavior the team can build, test and maintain. |
 | [[Game Design/Core Mechanics and Systems Design/Systems Design Practice Exercise\|Systems Design Practice Exercise]] | Build and test a small, original resource-management game on paper or in an engine. |
+| [[Game Design/Core Mechanics and Systems Design/Game Rules Goals and End Conditions\|Game Rules Goals and End Conditions]] | Define activity goals, completion and terminal outcomes. |
 
 ## How to study the craft
 

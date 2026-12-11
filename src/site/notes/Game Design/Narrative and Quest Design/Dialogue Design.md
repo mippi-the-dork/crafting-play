@@ -100,6 +100,8 @@ flowchart TD
 
 Test both invalidation cases without charging the player. If the offer is intentionally reserved, test its expiration and release instead. Keep the wording consistent with the actual guarantee.
 
+For translation-sensitive dialogue timing and rule meaning, see [[Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design|Localization-Aware Game Design]].
+
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).

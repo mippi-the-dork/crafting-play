@@ -129,6 +129,8 @@ Test transitions that change only one fact. Losing damage protection should not 
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|locomotion states]] for implementation and movement-specific considerations.
 
+For the distinction between an activity's rules, objectives and terminal outcomes, see [[Game Design/Core Mechanics and Systems Design/Game Rules Goals and End Conditions|Game Rules Goals and End Conditions]].
+
 ## Further reading
 
 - Miguel Sicart, [*Defining Game Mechanics*](https://www.gamestudies.org/0802/articles/sicart/) (2008), Game Studies 8(2).

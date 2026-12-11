@@ -93,6 +93,8 @@ Check the cues in the supported settings and representative layouts. Avoid depen
 
 If the hold is not intended to be a skill challenge, compare a supported toggle mode with the same commitment duration and explicit cancellation. Agree on the rule first, then test both input modes. See [[Game Design/Game Design Production and Collaboration/Managing Design Changes#Work through a shared rule change\|the interaction change]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing#Test the same interaction with different access needs\|the test example]].
 
+For language-dependent access and interaction requirements, see [[Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design|Localization-Aware Game Design]].
+
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) and [*Gaming and Disability Player Experience Guide*](https://docs.xbox.com/build/game-principles/accessibility/gadpeg).

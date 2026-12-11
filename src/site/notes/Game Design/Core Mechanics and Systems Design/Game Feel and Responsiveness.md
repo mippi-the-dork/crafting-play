@@ -170,6 +170,8 @@ Record input, acceptance, contact and presentation separately in a development b
 
 See [[Game Design/Core Mechanics and Systems Design/Game Feel Practice Exercise|Signal Bench]] and [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration|animation integration]].
 
+For a designer-facing audio handoff and cue timing example, see [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|Designing with Game Audio]].
+
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (publisher edition copyright 2009).
