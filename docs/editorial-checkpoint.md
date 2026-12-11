@@ -139,3 +139,7 @@ Previous CI 48688009649 succeeded. Add circuit capacity/charge/deadline/overload
 ## Playable mechanical pass 17
 
 Previous CI 48691438567 passed. Add Buffered freight as an alternate Cargo Junction scenario with persistent two-slot queues, alternating closures, one-tick transit and a final arrival tick. Enumerate 256 allocation sequences (197 wins, 14 mastery), verify conservation across all terminal sequences. Add Encounter Workshop editable timeline replay and per-beat active threat breakdown. Preserve authored immediate-delivery and sequential scenarios. Add regression and browser scenarios and supporting analysis. Upstream throttling and additional branching spatial scenarios remain outstanding. Current CI pending; no maturity promotions.
+
+## Playable mechanical pass 18
+
+Add Branching patrol and Competing contracts alternate scenarios with direct spatial navigation, stock, competing deadlines, contract affordability, and exhaustive analysis. Preserve original scenarios; add unit and browser mastery checks. Counts: branchWatch 156/14, contract 20/14. Previous CI 48694236693 was still running at initial check; current CI and direct visual confirmation pending. No maturity promotions.

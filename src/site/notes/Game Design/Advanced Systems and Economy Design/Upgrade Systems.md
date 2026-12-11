@@ -109,6 +109,10 @@ salvage-station
 
 Compare buying the rig early with spending on the permit first. Consider both the price and the turn consumed by each purchase. The model enumerates 26 winning action sequences, including 13 mastery sequences. Cash cannot become negative, and purchases cannot repeat. The fixture omits uncertainty, resale and changing prices to isolate opportunity cost.
 
+### Competing contracts scenario
+
+Select Competing contracts to manage stock as well as currency. Begin with five credits and six turns. Harvest adds two stock, or three with a rig costing four credits. The local contract consumes two stock and pays four credits, and must be completed by turn three. Export consumes four stock, requires a two-credit fee, and pays nine credits (net seven). Both contracts can be completed once. Finish six turns with nine credits and at least one contract; mastery requires both contracts and twelve credits. There are 20 winning and 14 mastery sequences. Compare committing to the early local deadline with investing in production for the later export. The rules deliberately distinguish cash affordability, inventory availability and action opportunity cost.
+
 ### Experiment with the design
 
 Change the turn limit, rig price or required shipments. A longer horizon gives an early investment more opportunities to repay its cost. Increasing the shipment requirement consumes actions and currency that would otherwise be available for harvesting or investment. Three required shipments within three turns is impossible because the permit consumes an additional turn. Compare the remaining solutions before and after an investment. The end-of-run credit targets remain three for success and seven for mastery.

@@ -92,6 +92,10 @@ watchtower
 
 Compare a direct route with a route that collects intel. Waiting in cover can reduce evidence and change the next patrol phase. The model enumerates 58 winning action sequences, including 4 mastery sequences. This is a deterministic timing exercise, not a geometric line-of-sight simulation.
 
+### Branching patrol scenario
+
+Select Branching patrol to choose between a short exposed route and a longer route through cover and an alcove. The map shows legal adjacent moves; waiting or collecting intel consumes one tick. Walkway is watched except at phase two; Intel is watched except at phase zero; Alcove is watched only at phase one. Other locations are always sheltered. Watched destinations add two evidence; clear destinations remove one. Four evidence causes detection. Escape within seven ticks; mastery also requires intel and peak evidence no higher than two. The model enumerates 156 winning and 14 mastery sequences. Compare route length with exposure and timing: the shortest route is not necessarily best for the optional objective.
+
 ### Experiment with the design
 
 Change the tick limit, detection threshold or starting patrol phase. Four ticks cannot cover the five required moves, regardless of stealth skill. A different patrol phase changes the safe movement windows without changing the map. Raising the detection threshold may permit more mistakes, but does not change the mastery evidence cap. Compare solution counts and replay a previously successful route to distinguish timing difficulty from the tolerance for errors.
