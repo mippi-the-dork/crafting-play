@@ -152,6 +152,8 @@ body.markdown-preview-view main.content {
         .table-wrapper table :is(th, td) {
             padding-inline: 0.45em;
             white-space: normal;
+            overflow-wrap: anywhere;
+            word-break: normal;
             line-height: 1.45;
         }
     }
