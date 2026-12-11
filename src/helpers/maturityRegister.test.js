@@ -20,3 +20,23 @@ describe("Maturity queue",()=>{
  it("does not classify an unreviewed criterion as verification-only",()=>expect(assess(source,{...record,checks:{application:"Pass"}}).queue).toBe("Review incomplete"));
  it("keeps approval and stale review separate",()=>{expect(assess(source,record).queue).toBe("Ready for approval");expect(assess(source+"Changed",record).queue).toBe("Re-review required");expect(assess(source).queue).toBe("Unreviewed");});
 });
+
+describe("Maturity evidence validation",()=>{
+ const record={sha256,checks,evidence,reviewer:"Editor"};
+ it.each([undefined,null,0,42,true,{},[],["Reviewed"],"", "   "])("treats invalid evidence %j as incomplete",value=>{
+  const result=assess(source,{...record,evidence:{...evidence,presentation:value}});
+  expect(result.proposed).toBe("In Progress");
+  expect(result.queue).toBe("Review incomplete");
+  expect(result.outstanding).toEqual(["presentation"]);
+ });
+ it("requires a meaningful explanation for not applicable criteria",()=>{
+  const result=assess(source,{...record,checks:{...checks,references:"Not applicable"},evidence:{...evidence,references:42}});
+  expect(result.proposed).toBe("In Progress");
+  expect(result.outstanding).toContain("references");
+ });
+ it("accepts a documented not applicable criterion",()=>{
+  const result=assess(source,{...record,checks:{...checks,references:"Not applicable"},evidence:{...evidence,references:"Original hypothetical example; no external claims."}});
+  expect(result.proposed).toBe("Published");
+  expect(result.outstanding).toEqual([]);
+ });
+});

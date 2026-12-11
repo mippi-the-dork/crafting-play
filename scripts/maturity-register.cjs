@@ -9,8 +9,9 @@ function assess(source,record){
  const legacy=source.match(/^\s*>\s*\*\*Status:\s*([^*\n]+)\*\*/im)?.[1]?.trim().replace(/\.$/,"")||"Unrecognized";
  const current=record?.sha256===hash;
  const checks=Object.fromEntries(criteria.map(k=>[k,current?(record.checks?.[k]||"Not reviewed"):"Not reviewed"]));
- const ready=criteria.every(k=>["Pass","Not applicable"].includes(checks[k]))&&criteria.filter(k=>checks[k]==="Not applicable").every(k=>record?.evidence?.[k])&&criteria.every(k=>typeof record?.evidence?.[k]==="string"&&record.evidence[k].trim())&&typeof record?.reviewer==="string"&&record.reviewer.trim();
- const outstanding=criteria.filter(k=>!["Pass","Not applicable"].includes(checks[k])||!record?.evidence?.[k]?.trim());
+ const hasEvidence=k=>typeof record?.evidence?.[k]==="string"&&record.evidence[k].trim().length>0;
+ const ready=criteria.every(k=>["Pass","Not applicable"].includes(checks[k])&&hasEvidence(k))&&typeof record?.reviewer==="string"&&record.reviewer.trim().length>0;
+ const outstanding=criteria.filter(k=>!["Pass","Not applicable"].includes(checks[k])||!hasEvidence(k));
  const verificationCriteria=new Set(["verification","references","presentation"]);
  const contentDeficiencies=criteria.filter(k=>checks[k]==="Fail");
  const queue=ready?"Ready for approval":!current?(record?"Re-review required":"Unreviewed"):contentDeficiencies.length?"Content corrections required":outstanding.length&&outstanding.every(k=>verificationCriteria.has(k)&&checks[k]==="Pending")?"Verification outstanding":"Review incomplete";

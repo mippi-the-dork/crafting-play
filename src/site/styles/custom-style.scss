@@ -146,15 +146,38 @@ body.markdown-preview-view main.content {
         padding-block: 0.25em;
     }
 
-    /* Preserve the matrix when columns need to be compared. On phones
-       reduce cell padding before resorting to horizontal scrolling. */
+    /* Keep comparison columns readable on narrow screens. Let the wrapper
+       scroll rather than compressing prose into fragments of words. */
     @media (max-width: 480px) {
+        .table-wrapper {
+            min-width: 0;
+        }
+
+        .table-wrapper table {
+            table-layout: auto;
+            width: max-content;
+            min-width: 100%;
+        }
+
         .table-wrapper table :is(th, td) {
             padding-inline: 0.45em;
             white-space: normal;
-            overflow-wrap: anywhere;
+            overflow-wrap: normal;
             word-break: normal;
+            min-width: 5rem;
+            max-width: 15rem;
             line-height: 1.45;
+        }
+
+        /* Keep single-column notes from unnecessarily scrolling. */
+        .table-wrapper table :is(th, td):only-child {
+            min-width: 0;
+            overflow-wrap: anywhere;
+        }
+
+        /* Identifiers and links can contain genuinely unbreakable strings. */
+        .table-wrapper table :is(a, code) {
+            overflow-wrap: anywhere;
         }
     }
 
