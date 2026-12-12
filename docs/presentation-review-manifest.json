@@ -771,6 +771,149 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Character Design for Play.md",
+      "sha256": "275a2a1372b554953ad3b09900d638f3271f45f3957c581c2bfa30ba4619d23b",
+      "url": "/game-design/camera-movement-and-traversal-design/character-design-for-play/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting.md",
+      "sha256": "7ebc38c7ad345984b06c7ae7964499e44531d2323ec2f91f6057a8d761eeeda9",
+      "url": "/game-design/camera-movement-and-traversal-design/climbing-mantling-and-vaulting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities.md",
+      "sha256": "3e7fe092ef8845b96fa0f96430d19bd9b55e7153bb3ac260b73cd6891ae82f3a",
+      "url": "/game-design/camera-movement-and-traversal-design/traversal-mechanics-and-abilities/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication.md",
+      "sha256": "e194496d04ae01f6ccb28d62274601f39fbeba87e833c6c4bc059010388675be",
+      "url": "/game-design/camera-movement-and-traversal-design/traversal-affordances-and-environmental-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration.md",
+      "sha256": "178c5ab605770fdba0ee0e78082843d8e40bf4c6a956bc3cf89aedbaf164bfef",
+      "url": "/game-design/camera-movement-and-traversal-design/animation-and-gameplay-integration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel.md",
+      "sha256": "d29805e45c3768a27f4b28e2d9db3ed813feea1bc2c230813aa32e495e0a31d4",
+      "url": "/game-design/camera-movement-and-traversal-design/vehicle-handling-and-game-feel/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls.md",
+      "sha256": "462d3697889df33f6eb8df183b6cb3c5b15af6227cf544d5fa93195a6c67d369",
+      "url": "/game-design/camera-movement-and-traversal-design/the-3cs-character-camera-and-controls/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes.md",
+      "sha256": "9532d3b240e00e0bbd22cd8c8dcc6a37f962f397002ca18890afa80f20a83f92",
+      "url": "/game-design/camera-movement-and-traversal-design/3cs-interaction-modes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production.md",
+      "sha256": "f24f46aaee46566f15bc6a8873ed2dc774501aa5854be8af2920c9efd20acbb4",
+      "url": "/game-design/camera-movement-and-traversal-design/3cs-specifications-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise.md",
+      "sha256": "9c59d3bf72921fa748b6ad43b7a9fe9af142dce75ad1a5eff4dfa9055354a99f",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-movement-and-traversal-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design.md",
+      "sha256": "bc86c0fd83c77d9d93c08345c7eb00ab2e9e63c42ebd376d259205ff0f3d6e42",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-movement-and-traversal-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

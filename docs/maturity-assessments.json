@@ -1709,5 +1709,324 @@
       "presentation": "Direct rendered review pending; capture request is not an approval.",
       "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
     }
+  },
+  "Game Design/Camera Movement and Traversal Design/Character Design for Play.md": {
+    "sha256": "275a2a1372b554953ad3b09900d638f3271f45f3957c581c2bfa30ba4619d23b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates body, action reach, rendered silhouette and movement authority.",
+      "depth": "Capability envelopes, alternative routes and character-specific production dependencies.",
+      "application": "Shared passage and mantle handoff fixtures.",
+      "examples": "Checked approved widths 0.8 and 1.2 m; 1 m passage only meets A's margin.",
+      "verification": "Paper geometry checked; motion handoff not executed.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "13 wiki occurrences checked against current repository tree; 0 unresolved paths; 1 heading fragments pending.",
+      "references": "Epic root motion documentation; earlier link inventory only.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Climbing Mantling and Vaulting.md": {
+    "sha256": "7ebc38c7ad345984b06c7ae7964499e44531d2323ec2f91f6057a8d761eeeda9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates candidate discovery, eligibility, ranking, acceptance and revalidation.",
+      "depth": "Clearance, moving destinations, explicit recovery and target identity.",
+      "application": "Four-candidate fixture and moving ledge variants.",
+      "examples": "Executed inclusive height and clearance filter: A only.",
+      "verification": "Paper eligibility checked; actual swept collision and recovery untested.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "7 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Original hypothetical examples and elementary design reasoning; no external attributed claims.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities.md": {
+    "sha256": "3e7fe092ef8845b96fa0f96430d19bd9b55e7153bb3ac260b73cd6891ae82f3a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes geometry from route state, charge, interruption and reset.",
+      "depth": "Ability combinations, one-way routes, progression bypass and refill ownership.",
+      "application": "Charge graph and repeated contact fixture.",
+      "examples": "Checked additive 7 m vs replacement 6 m; direct grip-to-roof unavailable at zero charge.",
+      "verification": "Paper arithmetic and charge trace checked; controller integration untested.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "7 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Original hypothetical examples and elementary design reasoning; no external attributed claims.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Traversal Affordances and Environmental Communication.md": {
+    "sha256": "e194496d04ae01f6ccb28d62274601f39fbeba87e833c6c4bc059010388675be",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes affordance from signifier and temporary eligibility.",
+      "depth": "Consistent cue grammar, blocked routes and prediction versus execution.",
+      "application": "Six-surface prediction test and three-case grab/stand fixture.",
+      "examples": "Reviewed clear/overhang/decorative eligibility distinctions.",
+      "verification": "No player prediction or recognition study performed.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Norman book and essay inventoried; exact claim verification pending.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration.md": {
+    "sha256": "178c5ab605770fdba0ee0e78082843d8e40bf4c6a956bc3cf89aedbaf164bfef",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates authored displacement, gameplay result and visible pose; unique action identity.",
+      "depth": "Root motion, warping, cancellation, playback rate and clock ownership.",
+      "application": "Vault displacement, shove timing and missing-presentation-event tests.",
+      "examples": "Checked .6 m unfulfilled displacement, 96/160/224/320 ms clip landmarks and 199/200/201 ms cancellation outcomes.",
+      "verification": "Paper timing checked; actual animation event and motion authority untested.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "12 wiki occurrences checked against current repository tree; 0 unresolved paths; 3 heading fragments pending.",
+      "references": "Unlinked Epic Motion Warping, Cooper, McIntosh, McComas/Sanmiya references need bibliographic verification.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel.md": {
+    "sha256": "d29805e45c3768a27f4b28e2d9db3ed813feea1bc2c230813aa32e495e0a31d4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates vehicle heading, velocity, turning geometry and instantaneous acceleration demand.",
+      "depth": "Handling trade-offs, steering and braking budget, recovery and camera preview.",
+      "application": "Handling gym, combined acceleration and braking fixtures.",
+      "examples": "Checked radius 4.3301 m, radial demands 3.695/14.780/33.255, max speed 5.8857, remaining brake sqrt(28), combined components 5.6569 and delay stop 15.6 m.",
+      "verification": "Ideal equations checked; actual vehicle controller and handling tests not run.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Unlinked Matthew Harris GDC session attribution/title needs verification before approval.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls.md": {
+    "sha256": "462d3697889df33f6eb8df183b6cb3c5b15af6227cf544d5fa93195a6c67d369",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Treats character, camera and control as one player interaction; distinguishes viewpoint provider and framed subject.",
+      "depth": "Cross-discipline diagnostics, shared metrics and acceptance gates.",
+      "application": "Crouch timing and shared stopping-space example.",
+      "examples": "Checked four 60 Hz updates 66.6667 ms; .8/1.8 m stopping distances, .4/-.6 m margins, required brake 15.",
+      "verification": "Paper arithmetic checked; actual playable acceptance sequence not run.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "22 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Rogers, Lemarchand and Swink bibliographic records inventoried; exact chapter claims pending.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes.md": {
+    "sha256": "9532d3b240e00e0bbd22cd8c8dcc6a37f962f397002ca18890afa80f20a83f92",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Arbitrates conflicting requests before side effects; stale completion identity invalidated.",
+      "depth": "Mode entry/exit, priority, support and input context.",
+      "application": "Copy-ready handoff worksheet and late mantle completion trace.",
+      "examples": "Checked forced-hit priority and A/B identity trace as a paper contract.",
+      "verification": "Actual executable transition/callback handling not tested.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "11 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Original hypothetical examples and elementary design reasoning; no external attributed claims.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production.md": {
+    "sha256": "f24f46aaee46566f15bc6a8873ed2dc774501aa5854be8af2920c9efd20acbb4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes candidate tuning, approved metric, ownership and evidence.",
+      "depth": "Cross-team dependencies, test conditions, handoff and regression.",
+      "application": "Metric change record, shared specification and observer-mode worksheet.",
+      "examples": "Checked 4/6 m/s at 1 m braking distance require 8/18 m/s²; existing 10 gives .8/1.8 m.",
+      "verification": "Paper arithmetic and template reviewed; production approval examples are hypothetical.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "16 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Original hypothetical examples and elementary design reasoning; no external attributed claims.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise.md": {
+    "sha256": "9c59d3bf72921fa748b6ad43b7a9fe9af142dce75ad1a5eff4dfa9055354a99f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Explicit point-motion, orthographic interval, distinct control fixture and discrete tick semantics.",
+      "depth": "Isolates each C and tests speed intervals, raised landing, camera preview and buffer order.",
+      "application": "Eight-section Switchback Yard paper exercise.",
+      "examples": "Recomputed baseline landing 6.8, faster 8.4, raised 6.0, interval 3.75–5.5, warning .325/.2167 s; pass 72 independently executed eight timing cases.",
+      "verification": "Paper model verified; playable prototype is a learner task, not claimed executed.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "6 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
+      "references": "Original hypothetical examples and elementary design reasoning; no external attributed claims.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design.md": {
+    "sha256": "bc86c0fd83c77d9d93c08345c7eb00ab2e9e63c42ebd376d259205ff0f3d6e42",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pending",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Organizes 27 supporting chapters and distinguishes perspective from rig.",
+      "depth": "Problem-based navigation, shared fixture and cross-discipline dependencies.",
+      "application": "Guides reader to Switchback Yard and diagnostic comparisons.",
+      "examples": "Verified coverage of all other 27 discipline notes in chapter table.",
+      "verification": "Navigation and prior exercise evidence reviewed; linked interactive behavior not rechecked.",
+      "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
+      "integration": "65 wiki occurrences checked against current repository tree; 0 unresolved paths; 2 heading fragments pending.",
+      "references": "Eight further-reading entries including unlinked books/talks; exact bibliography and access pending.",
+      "presentation": "Direct rendered review pending; capture requested.",
+      "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
+    }
   }
 }
