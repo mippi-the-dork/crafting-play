@@ -337,3 +337,8 @@ Inspected all 19 mathematics notes for external HTTP(S) references; seven notes 
 ## 3Cs reference review pass 74
 
 Inventoried external references across all 28 discipline notes. Updated four legacy Microsoft accessibility destinations in two chapters, replaced two occurrences of the Scroll Back slide link with Keren's speaker-authored article, and replaced the Building A Better Jump slide link with the official conference session. Recorded verification evidence and limitations for 16 distinct original destinations in docs/reference-review.md. No original slide inspection, video playback, complete book chapter inspection or new maturity approvals claimed. Five public notes and two tracking files modified. Current CI pending.
+
+
+## Spreadsheet verification and capture repair pass 75
+
+CI 691 failed only the browser smoke audit (261 page/viewport checks, 174 labs, 12 downloads, one issue). Inspected browser-audit artifact 16605830736: stale mathematics discipline landing-page presentation request after pass 73. Refreshed capture fingerprint to c42d3935c1bdb89294829129b33a30ce165340ca48891ec930231cd25135a452; historical maturity assessment untouched. Retrieved original formulas from six CSVs and executed all 18 at original B9:B11 coordinates in artifact_tool. Six scenarios per sheet, 36/36 passed, 108 output comparisons. Combat, movement, probability, progression, puzzle recovery and feature capacity covered. No worksheet changes. Detailed fixture results in docs/spreadsheet-verification.md. Existing historical tests of two other CSVs and resource workbook not rerun; three other XLSX workbooks and actual Excel/Sheets import remain pending. No maturity promotions. Current CI pending.
