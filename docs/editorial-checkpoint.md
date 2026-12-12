@@ -412,3 +412,8 @@ Remaining-batch reference inventory (source destinations, not live verification)
 - https://book.leveldesignbook.com/process/overview: Teaching Mechanics Through Level Design
 - https://book.leveldesignbook.com/process/blockout/wayfinding: Wayfinding and Environmental Communication
 - https://mitpress.mit.edu/9780262620017/the-image-of-the-city/: Wayfinding and Environmental Communication
+
+
+## Level design interactive model parity pass 88
+
+CI 703 in progress at initial check. Executed actual exported model source (including the exposure validation change) in isolated JavaScript: 75 assertions (35 Annex, 16 approach, 24 exposure). Existing budget results matched; budget 11 yields 23 ordered wins, one with salvage. Fixed selector omission of 11, added exposure validation for invalid inputs, and added persistent Vitest regression cases. Promoted verification for Relay Annex, spatial metrics and discipline overview based on executed models and prior worksheet/paper evidence. Browser controls and direct rendered review not performed; new Vitest suite not run locally. No public note or status changes. 84 assessments, 685/840 nominal satisfaction; Level and Encounter Design 108/140. Current CI pending.

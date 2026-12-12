@@ -411,7 +411,7 @@
     }
     const puzzle=id==="switchyard-nine",start=puzzle?M.switchStart:M.annexStart,act=puzzle?M.switchAction:M.annexAction,legal=puzzle?M.switchActions:M.annexActions;
     const opts=el("div",body,undefined,"cp-lab-controls"),label=el("label",opts,puzzle?"Action limit ":"Starting time ","cp-lab-control"),select=el("select",label);
-    const values=puzzle?[0,8,9,10,11,12]:[5,6,7,8,9,10];values.forEach(v=>{const o=el("option",select,v===0?"Unlimited":String(v));o.value=v;});select.value=puzzle?"0":"10";
+    const values=puzzle?[0,8,9,10,11,12]:[5,6,7,8,9,10,11];values.forEach(v=>{const o=el("option",select,v===0?"Unlimited":String(v));o.value=v;});select.value=puzzle?"0":"10";
     let state,history=[],message="";
     const view=el("div",body,undefined,"cp-lab-output"),actions=el("div",body,undefined,"cp-lab-actions"),status=el("p",body,"","cp-lab-result");status.setAttribute("role","status");
     const names=puzzle?Object.fromEntries(Array.from({length:9},(_,i)=>[String(i),String.fromCharCode(65+i)])): {E:"Entry",J:"Junction",Y:"Yard",H:"Hall",R:"Relay",S:"Store",X:"Exit"};

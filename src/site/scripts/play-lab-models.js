@@ -218,7 +218,7 @@
     if(complete)return {state:"Ready",transferred:6};
     return {state:"Reloading",transferred:0};
   }
-  function traversalExposure(distance,speed,safeWindow){return {exposure:distance/speed,margin:safeWindow-distance/speed,maxDistance:speed*safeWindow};}
+  function traversalExposure(distance,speed,safeWindow){if(![distance,speed,safeWindow].every(Number.isFinite)||distance<0||speed<=0||safeWindow<0)throw new RangeError("Invalid exposure parameters.");return {exposure:distance/speed,margin:safeWindow-distance/speed,maxDistance:speed*safeWindow};}
   function branchConvergence(choices,stages){return {profiles:choices**stages,treeScenes:Array.from({length:stages},(_,i)=>choices**(i+1)).reduce((a,b)=>a+b,0),sharedScenes:stages,localVariants:choices*stages};}
   function sensorFrequency(agents,hz,speed){return {queries:agents*hz,interval:1/hz,distance:speed/hz};}
   function damageBreakpoints(health,damage,interval){const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}

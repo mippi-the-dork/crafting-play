@@ -194,3 +194,24 @@ it("enumerates contract and verifies mastery",()=>{let s=M.contractStart();expec
 describe("Advanced system scenarios",()=>{it("enumerates allocation and verifies mastery",()=>{let s=M.gridStart();expect(M.gridAnalysis(s)).toEqual({wins:1774,mastery:86});for(const a of ["Pump + cooling","Pump + cooling","Pump + cooling","Signal + cooling","Signal + cooling"])s=M.gridStep(s,a);expect(M.gridMastery(s)).toBe(true);});it("enumerates twin gates and verifies mastery",()=>{let s=M.twinStart();expect(M.twinAnalysis(s)).toEqual({wins:366,mastery:6});for(const [a,b] of [["Advance","Advance"],["Advance","Hold"],["Advance","Advance"],["Advance","Hold"],["Advance","Advance"],["Hold","Advance"]])s=M.twinStep(s,a,b);expect(M.twinMastery(s)).toBe(true);});it("rejects invalid allocations and does not cross closed gates simultaneously",()=>{const s=M.gridStart();expect(M.gridStep(s,"Pump")).toBe(s);let t=M.twinStep(M.twinStart(),"Advance","Advance");expect(M.twinStep(t,"Advance","Advance")).toMatchObject({a:1,b:1});});});
 
 describe("UX and workflow teaching fixtures",()=>{it("rejects undo when ownership changes",()=>{let s=M.undoStep(M.undoStart(),"Equip B");expect(M.undoStep(s,"Undo").equipped).toBe("A");s=M.undoStep(s,"Sell A");expect(M.undoStep(s,"Undo").equipped).toBe("B");expect(M.undoStep(M.undoStep(s,"Close"),"Undo").previous).toBe(null);});it("restores stable focus or a declared fallback",()=>{expect(M.focusRestore(["A","B","C"],["A","C"],"B")).toBe("C");expect(M.focusRestore(["A","B","C"],["A","B"],"C")).toBe("B");expect(M.focusRestore(["A"],[],"A")).toBe("Empty action");});it("includes downstream work and handles zero outputs",()=>{expect(M.workflowCost(90,60,100,10)).toEqual({total:250,perCorrect:25});expect(M.workflowCost(90,60,100,0).perCorrect).toBe(null);});});
+
+
+describe("Level design model parity",()=>{
+  it("supports the eleven-unit exercise variant",()=>expect(M.annexWins(M.annexStart(11))).toEqual({wins:23,salvageWins:1}));
+  it.each([10,11])("checks optional commitment at budget %s",budget=>{
+    let s=M.annexStart(budget);for(const a of ["J","H","S","collect"])s=M.annexAction(s,a);
+    expect(s).toEqual({p:"S",time:budget-5,energy:5,active:false,salvage:true});
+    expect(M.annexWins(s)).toEqual({wins:1,salvageWins:1});expect(M.annexAction(s,"collect")).toBe(s);
+    s=M.annexAction(s,"H");expect(M.annexWins(s)).toEqual({wins:1,salvageWins:1});
+    expect(M.annexWins(M.annexAction(s,"J"))).toEqual({wins:0,salvageWins:0});
+    for(const a of ["R","activate"])s=M.annexAction(s,a);expect(M.annexAction(s,"activate")).toBe(s);
+    s=M.annexAction(s,"X");expect(s).toEqual({p:"X",time:budget-10,energy:3,active:true,salvage:true});expect(M.annexActions(s)).toEqual([]);
+  });
+  it("allows exact-cost exit and rejects unpaid travel",()=>{
+    const s={p:"R",time:1,energy:1,active:true,salvage:false};expect(M.annexAction(s,"X")).toEqual({...s,p:"X",time:0,energy:0});
+    const blocked={...s,active:false};expect(M.annexAction(blocked,"X")).toBe(blocked);
+    const unpaid={...s,energy:0};expect(M.annexAction(unpaid,"X")).toBe(unpaid);
+  });
+  it.each([[12,4,2.5,3,-.5,10],[10,4,2.5,2.5,0,10],[0,4,0,0,0,0],[30,1,8,30,-22,8],[30,10,8,3,5,80]])("checks traversal exposure %s %s %s",(d,v,w,e,m,md)=>expect(M.traversalExposure(d,v,w)).toEqual({exposure:e,margin:m,maxDistance:md}));
+  it.each([[-1,4,2],[1,0,2],[1,-1,2],[1,4,-1],[Infinity,4,2],[1,NaN,2]])("rejects invalid exposure parameters %s %s %s",(...args)=>expect(()=>M.traversalExposure(...args)).toThrow(RangeError));
+});
