@@ -100,3 +100,22 @@ Acknowledging the command isn't the same as occupying the plate. If a locked doo
 A different character might deliberately refuse to enter danger, even if the path is valid. Establish that behavior before the player is required to rely on the companion.
 
 Test whether the player can recover from each failure without issuing the same command repeatedly. A command UI can look polished while the gameplay still leaves the player without information or recourse.
+
+
+## Preserve the player's latest instruction through delayed results
+
+In a fictional puzzle, a companion can operate either of two switches. A command is acknowledged immediately if accepted, but movement and the interaction take time. The player can replace an uncommitted command. Each successful switch operation changes its switch state once.
+
+| Event | Current command | Expected world effect |
+|---|---|---|
+| Player requests switch A | Command 1 | None yet |
+| Player requests switch B before A commits | Command 2 | Cancel command 1 |
+| Delayed arrival for command 1 | Command 2 | No change to A |
+| Command 2 completes | None | B changes once |
+| Duplicate completion for command 2 | None | No additional change |
+
+A separate test begins with command 1 completing before command 2 is accepted. In that case both switches change, once each, because replacing a future instruction does not undo an already committed effect.
+
+The command interface should reflect whether a request is accepted, underway, canceled or completed. Do not show switch A as activated solely because the companion acknowledged the first instruction. If the companion cannot reach B, report that failure rather than silently returning to A.
+
+Decide which commands may be replaced and whether any committed activity must finish first. The design owns the player's delegation rules; engineering owns reliable command identity and event handling. See [[Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI|state instance lifetimes]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|feedback and state communication]].

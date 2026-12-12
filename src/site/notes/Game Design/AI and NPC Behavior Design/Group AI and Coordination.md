@@ -111,3 +111,22 @@ A role replacement follows a separate rule. If the designated flanker becomes un
 - [ ] The player receives readable attack signals even when permissions change rapidly.
 
 Use [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects#Test contested ownership\|contested ownership]] to test the underlying reservation behavior separately.
+
+
+## Verify shared capacity when groups combine
+
+Two teams of fictional maintenance drones work in separate rooms. Each room permits two simultaneous repair operations. A and B hold claims in the first room, while C and D hold claims in the second. A partition is removed, and the merged room has a capacity of two rather than four.
+
+The design must specify what happens to already accepted operations when the scope of a capacity rule changes.
+
+| Merge policy | Active immediately after merge | Consequence |
+|---|---:|---|
+| Finish existing work, deny new starts | 4 | Temporarily exceeds the new capacity |
+| Cancel excess claims before merge becomes effective | 2 | Two operations are interrupted |
+| Delay the merge until capacity is satisfied | At most 2 when merged | World transition may be delayed |
+
+For the second policy, assume A and C are the oldest accepted operations. They retain their claims; B and D cancel without committing their unfinished effects. New requests are denied until a retained claim is released. Delayed cancellation events for B and D must not remove the retained claims.
+
+These are different contracts, not interchangeable implementations of one rule. The first policy only guarantees a limit on new starts, not the total number of active operations during the transition. The third needs a fallback if existing operations do not finish.
+
+Test the reverse merge order, an already canceled operation and a new request during the transition. Coordinate the scope change with the world system owner rather than letting each agent independently reset its local capacity counter. See [[Game Design/AI and NPC Behavior Design/AI and World System Integration|world state integration]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

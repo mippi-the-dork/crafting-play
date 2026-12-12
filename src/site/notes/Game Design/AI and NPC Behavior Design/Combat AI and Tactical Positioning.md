@@ -97,3 +97,20 @@ Test movement commitment separately from position choice. A candidate can become
 Epic's [Environment Query System Overview](https://dev.epicgames.com/documentation/en-us/unreal-engine/environment-query-system-overview-in-unreal-engine) describes filtering and scoring candidates. The switching policy here is a design layer you can apply to such a query, not an engine default.
 
 See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] for decision records and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI and Coordination]] for resolving competing reservations.
+
+
+## Evaluate the position over the activity it supports
+
+Consider a fictional arena game in which a support drone projects a protective effect from a station. It needs two uninterrupted beats at the station to finish one support action. The current activity window lasts five beats; travel consumes the stated number of beats before support can begin. Each completed support action contributes the station's authored usefulness value. Partial actions contribute nothing.
+
+| Station | Usefulness per completion | Travel beats | Completed actions | Total contribution |
+|---|---:|---:|---:|---:|
+| A, current station | 3 | 0 | 2 | 6 |
+| B | 5 | 2 | 1 | 5 |
+| C | 8 | 4 | 0 | 0 |
+
+Ranking only the destination's usefulness selects C. Evaluating the remaining activity window favors staying at A. B becomes preferable if its contribution rises above six, with all other assumptions unchanged.
+
+This is an abstract support-role fixture, not a universal tactical scoring formula. A station could also provide value immediately on arrival, or remain useful after the current window ends. Include those effects if they are part of the intended role.
+
+When a designer reports excessive repositioning, inspect time spent traveling, time available to perform the role and the activity actually completed. A higher position score does not necessarily produce a more useful encounter contribution. See [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles|role intent]] and [[Game Design/Combat Design/Combat Encounter Pacing|usable activity windows]].

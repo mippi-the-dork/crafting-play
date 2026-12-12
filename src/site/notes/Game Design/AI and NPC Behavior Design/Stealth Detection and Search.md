@@ -99,3 +99,22 @@ Select Branching patrol to choose between a short exposed route and a longer rou
 ### Experiment with the design
 
 Change the tick limit, detection threshold or starting patrol phase. Four ticks cannot cover the five required moves, regardless of stealth skill. A different patrol phase changes the safe movement windows without changing the map. Raising the detection threshold may permit more mistakes, but does not change the mastery evidence cap. Compare solution counts and replay a previously successful route to distinguish timing difficulty from the tolerance for errors.
+
+
+## Distinguish an investigation deadline from an evidence deadline
+
+A fictional exploration game uses a caretaker who investigates disturbances in a greenhouse. A report observed at beat zero remains valid until the beginning of beat four. The caretaker receives it at beat one and needs two beats to reach the reported location, then two beats to inspect it. An investigation starts on the beat it is accepted, and each activity completes at the end of its final beat.
+
+| Policy | Travel beats | Inspection beats | Inspection completed? |
+|---|---|---|---|
+| Evidence required only at acceptance | 1, 2 | 3, 4 | Yes |
+| Evidence must remain valid throughout | 1, 2 | 3, canceled at 4 | No |
+| Require enough remaining validity before acceptance | None | None | No |
+
+The first policy permits an accepted activity to outlive its initiating evidence. The second cancels an unfinished inspection when the report expires. The third rejects the investigation because four activity beats do not fit inside the three remaining valid beats.
+
+None of these policies grants the caretaker new information about the disturbance. Fresh evidence can establish a new investigation under its own rules. Expiration is not evidence that the greenhouse is clear.
+
+Decide whether the report's lifetime limits acceptance, continued execution or both. A short information lifetime can accidentally prevent all useful investigations in a large level. Test different travel distances with the same observation and arrival times, then observe whether players can recognize the resulting investigation and recovery behavior.
+
+See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|observation validity]] and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|activity commitment]].

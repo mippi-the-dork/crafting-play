@@ -477,3 +477,8 @@ CI 714 in progress at initial check. Expanded five chapters (9/25 AI discipline)
 ## AI planning, navigation, affordances and world integration editorial pass 100
 
 CI 715 in progress at initial check. Expanded four chapters (13/25 AI discipline). Added remaining-budget replanning, conditional-link arrival timing, reservation throughput, and persistent market reconciliation with one-time operation grants. Replaced outdated practica wording with contextual links to both exercises. 13 independently executed paper-model assertions passed; 10 new contextual wiki occurrences resolve against current tree. No runtime AI, navigation, save/restore or participant tests claimed. Existing references and public statuses preserved. Current CI pending. Next: stealth detection, combat AI, group coordination and companion behavior.
+
+
+## Stealth, tactical positioning, group coordination and companion editorial pass 101
+
+CI 716 completed successfully for pass 100. Expanded four chapters (17/25 AI discipline). Added investigation versus evidence deadline comparison, support station activity-window contribution, shared capacity merge contracts, and replaceable companion command lifecycle fixtures. 18 independently executed paper-model assertions passed; 8 new contextual wiki occurrences resolve against current tree. No runtime AI, browser, or participant tests claimed. Existing references, tools and public maturity statuses preserved. Current CI pending. Next: NPC routines and schedules, social NPCs and relationships, wildlife crowds and ambient agents.
