@@ -316,6 +316,136 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Numbers Units and Ratios.md",
+      "sha256": "88017b61a679184697a5438b32bff5fd4c06d035962e36303eb18ca4da009221",
+      "url": "/game-design/mathematics-for-game-designers/numbers-units-and-ratios/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Rates Time and Frame Independence.md",
+      "sha256": "6e21d4f9005c573053dde58a0ed1f68a09b0e0118bc3365a2f9eda4c882fc478",
+      "url": "/game-design/mathematics-for-game-designers/rates-time-and-frame-independence/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Functions Curves and Graphs.md",
+      "sha256": "0ba02d30c66e4fa457044ea71c0e19fefc0468cb1a8ca745b06ccab852c235a5",
+      "url": "/game-design/mathematics-for-game-designers/functions-curves-and-graphs/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Probability and Random Events.md",
+      "sha256": "ac09ad1b5fb52b8eef72c217b4af418ba3812ff46c2f241bf926030c437fc196",
+      "url": "/game-design/mathematics-for-game-designers/probability-and-random-events/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions.md",
+      "sha256": "3d9f973fd750c7acb678ae3fd6c15f5771763b56c6c8b19e3525c6e11ce9fa33",
+      "url": "/game-design/mathematics-for-game-designers/expected-value-and-outcome-distributions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Weighted Random Selection.md",
+      "sha256": "73418893dd269242c1e9409785595359d7e43f3048e81b334f36339de66373a5",
+      "url": "/game-design/mathematics-for-game-designers/weighted-random-selection/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns.md",
+      "sha256": "9de3f6eb16b122d6ebb6e8b1d4a9950a06c5ba4578da41ab00a5a33285b46db1",
+      "url": "/game-design/mathematics-for-game-designers/growth-curves-and-diminishing-returns/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Vectors Direction and Distance.md",
+      "sha256": "690a471675afbf7a73a4e5da32a99e1d715943d928598230a0793ad5bd4c8a0d",
+      "url": "/game-design/mathematics-for-game-designers/vectors-direction-and-distance/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Dot Product and Directional Tests.md",
+      "sha256": "bdfc89088ed67be440708e7770778fc21fc906f11d7d4eb543d0db848880bffe",
+      "url": "/game-design/mathematics-for-game-designers/dot-product-and-directional-tests/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Cross Product and Surface Orientation.md",
+      "sha256": "65a5644facfad59246f24fd7048f5ae78395470fab934faed05b22bcc32e559b",
+      "url": "/game-design/mathematics-for-game-designers/cross-product-and-surface-orientation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

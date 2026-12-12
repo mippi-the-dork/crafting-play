@@ -694,5 +694,295 @@
       "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
       "completeness": "Supports introductory distribution selection, odds and player-facing uncertainty without claiming fairness follows from math."
     }
+  },
+  "Game Design/Mathematics for Game Designers/Numbers Units and Ratios.md": {
+    "sha256": "88017b61a679184697a5438b32bff5fd4c06d035962e36303eb18ca4da009221",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Units and positive-baseline relative changes; distinct percentage points, stacking, rounding and inversion.",
+      "depth": "Source review passes 61–62: Units and positive-baseline relative changes; distinct percentage points, stacking, rounding and inversion. Explains applicable conditions and limits.",
+      "application": "Dash, price and reversal exercises; test per-hit versus cumulative versus fractional damage.",
+      "examples": "Dash, price and reversal exercises; test per-hit versus cumulative versus fractional damage.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "12*.25=3 m, 240*.85*1.1=224.4; three 2.4 hits produce 6,7,7.2 under three rounding policies.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 11 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Rates Time and Frame Independence.md": {
+    "sha256": "6e21d4f9005c573053dde58a0ed1f68a09b0e0118bc3365a2f9eda4c882fc478",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Constant rates versus scheduled events; retained fractions, clock policies and update grouping.",
+      "depth": "Source review passes 61–62: Constant rates versus scheduled events; retained fractions, clock policies and update grouping. Explains applicable conditions and limits.",
+      "application": "7 points/s accumulator and 95 ms versus five 19 ms steps; timer phase change.",
+      "examples": "7 points/s accumulator and 95 ms versus five 19 ms steps; timer phase change.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Source-reviewed accumulator and 20 ms step example; independent elapsed-time arithmetic: 95=4*20+15, capped 3*20+35, dropped 20; 7*(.2+.1+.7)=7. No runtime scheduler tested.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 10 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://gafferongames.com/post/fix_your_timestep/",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Functions Curves and Graphs.md": {
+    "sha256": "0ba02d30c66e4fa457044ea71c0e19fefc0468cb1a8ca745b06ccab852c235a5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Domains, clamping, piecewise functions, interpolation samples and derivative boundaries.",
+      "depth": "Source review passes 61–62: Domains, clamping, piecewise functions, interpolation samples and derivative boundaries. Explains applicable conditions and limits.",
+      "application": "Shield recharge, pulse falloff and damage breakpoint exercise.",
+      "examples": "Shield recharge, pulse falloff and damage breakpoint exercise.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 61 independently calculated 4.1 m damage 19.5/9.50625 and hits 6/11. Interactive renderer not independently executed.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 11 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Probability and Random Events.md": {
+    "sha256": "ac09ad1b5fb52b8eef72c217b4af418ba3812ff46c2f241bf926030c437fc196",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Independent and conditional probabilities, guarantee counter, replacement and observed frequencies.",
+      "depth": "Source review passes 61–62: Independent and conditional probabilities, guarantee counter, replacement and observed frequencies. Explains applicable conditions and limits.",
+      "application": "Compare lockpick, fresh bag and guaranteed reward distributions.",
+      "examples": "Compare lockpick, fresh bag and guaranteed reward distributions.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 61 checked first-success masses .25,.1875,.140625,.421875; 1-(7/10)*(6/9)=8/15.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 11 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions.md": {
+    "sha256": "3d9f973fd750c7acb678ae3fd6c15f5771763b56c6c8b19e3525c6e11ce9fa33",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distribution spread, stopping time, conditional information and threshold utility.",
+      "depth": "Source review passes 61–62: Distribution spread, stopping time, conditional information and threshold utility. Explains applicable conditions and limits.",
+      "application": "Reward thresholds and deposit survey with explicit costs.",
+      "examples": "Reward thresholds and deposit survey with explicit costs.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 61 checked weak return -2.032258 and survey benefit .24*7-.14*3=1.26; pass 63 stopping-time exercise independently enumerated. Interactive renderer not independently executed.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 11 qualified link occurrences and 1 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Weighted Random Selection.md": {
+    "sha256": "73418893dd269242c1e9409785595359d7e43f3048e81b334f36339de66373a5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Eligible weights, cumulative boundaries, conditional category probabilities and invalid totals.",
+      "depth": "Source review passes 61–62: Eligible weights, cumulative boundaries, conditional category probabilities and invalid totals. Explains applicable conditions and limits.",
+      "application": "Integer tickets, zero weights and staged loot; worksheet and sample tool.",
+      "examples": "Integer tickets, zero weights and staged loot; worksheet and sample tool.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Authored examples reviewed; executable sampler and CSV formula-engine checks outstanding.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 12 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns.md": {
+    "sha256": "9de3f6eb16b122d6ebb6e8b1d4a9950a06c5ba4578da41ab00a5a33285b46db1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Linear and compounded growth, marginal efficiency and effective health with mitigation assumptions.",
+      "depth": "Source review passes 61–62: Linear and compounded growth, marginal efficiency and effective health with mitigation assumptions. Explains applicable conditions and limits.",
+      "application": "Investment curves, cumulative costs, progression worksheet.",
+      "examples": "Investment curves, cumulative costs, progression worksheet.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 61 computed sum first ten upgrades=1900 and average slots per 100=20/700*100. CSV and interactive execution outstanding.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 12 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Vectors Direction and Distance.md": {
+    "sha256": "690a471675afbf7a73a4e5da32a99e1d715943d928598230a0793ad5bd4c8a0d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Displacement, normalization, finite segment projection and zero-length policy.",
+      "depth": "Source review passes 61–62: Displacement, normalization, finite segment projection and zero-length policy. Explains applicable conditions and limits.",
+      "application": "Rail attachment and arrival examples.",
+      "examples": "Rail attachment and arrival examples.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 independently checked rail fractions 2/3,1,0,1 and distances 3,sqrt(13),2,3. Interactive execution pending.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 9 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://gamemath.com/book/vectors.html",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Dot Product and Directional Tests.md": {
+    "sha256": "bdfc89088ed67be440708e7770778fc21fc906f11d7d4eb543d0db848880bffe",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Normalized alignment, projected basis, angle domain and relative closing speed.",
+      "depth": "Source review passes 61–62: Normalized alignment, projected basis, angle domain and relative closing speed. Explains applicable conditions and limits.",
+      "application": "Cone, directional defense and closing speed examples.",
+      "examples": "Cone, directional defense and closing speed examples.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed 2/sqrt(13)=.5547,1/sqrt(10)=.3162, closing rates -4,-2,0,2,-4. Interactive execution pending.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 12 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://gamemath.com/book/vectors.html",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Cross Product and Surface Orientation.md": {
+    "sha256": "65a5644facfad59246f24fd7048f5ae78395470fab934faed05b22bcc32e559b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Cross-product orientation and degeneracy; projected tangent and area sampling.",
+      "depth": "Source review passes 61–62: Cross-product orientation and degeneracy; projected tangent and area sampling. Explains applicable conditions and limits.",
+      "application": "Slope tangent, fallback and triangle area.",
+      "examples": "Slope tangent, fallback and triangle area.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed slope (0,.64,-.48), length .8, sideways (0,1,0), triangle area 6.",
+      "readability": "Full source reviewed in mathematics editorial passes 61–62; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 9 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://immersivemath.com/ila/ch04_vectorproduct/ch04.html",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
   }
 }
