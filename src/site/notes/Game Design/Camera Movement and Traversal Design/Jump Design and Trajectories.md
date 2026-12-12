@@ -20,7 +20,7 @@ The vertical position after elapsed time t is:
 y(t) = u*t - 0.5*g*t*t
 ```
 
-If desired height is h and time to apex is a, then:
+For strictly positive desired height h and time to apex a, then:
 
 ```text
 g = 2*h/(a*a)
@@ -71,7 +71,7 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 Use a separate ideal point-motion example with a launch speed of 5 m/s upward and downward acceleration of 10 m/s². Holding jump produces a maximum height of 1.25 m. At 0.2 s after launch, height is 0.8 m and upward speed is 3 m/s.
 
-If releasing jump immediately caps upward speed at 1 m/s, the remaining ascent adds 0.05 m, producing an apex of 0.85 m at 0.3 s. If release instead doubles downward acceleration to 20 m/s² without changing the current velocity, the remaining ascent adds 0.225 m, producing an apex of 1.025 m at 0.35 s.
+If releasing jump immediately reduces upward speed to at most 1 m/s while ascending, the remaining ascent adds 0.05 m, producing an apex of 0.85 m at 0.3 s. If release instead doubles downward acceleration to 20 m/s² without changing the current velocity, the remaining ascent adds 0.225 m, producing an apex of 1.025 m at 0.35 s.
 
 | Policy | Apex height |
 |---|---:|
@@ -100,7 +100,7 @@ Vary jump release time to test short hops separately from full jumps. Pittman's 
 
 For the raised landing example above, assume an ideal point character with no air steering. The landing surface begins 2.8 m from takeoff and ends at 3.6 m. Reserve 0.2 m at either edge as a design margin for this prototype. The desired descending contact position is therefore between 3.0 and 3.4 m.
 
-At the descending crossing time of 0.8 s, divide each distance by that time. The ideal launch speed interval is 3.75 to 4.25 m/s.
+At the descending crossing time of 0.8 s, divide each distance by that time. The ideal constant horizontal speed interval is 3.75 to 4.25 m/s, including both margin boundaries under this contract.
 
 | Constant horizontal speed | Position at descending crossing | Result |
 |---:|---:|---|

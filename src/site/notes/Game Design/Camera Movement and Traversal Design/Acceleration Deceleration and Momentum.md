@@ -41,7 +41,7 @@ xychart-beta
 
 A constant braking magnitude and a proportional damping rule can both slow a character, but they produce different stopping behavior. Constant braking reduces speed by the same amount per second until zero. Proportional damping reduces speed by a fraction of its current value over a given interval.
 
-For a fictional damping controller that halves speed every 0.2 s, a character starting at 4 m/s reaches 2, 1 and 0.5 m/s after 0.2, 0.4 and 0.6 s respectively. Under ideal continuous exponential damping, speed approaches zero without reaching it in finite time. A practical controller might use a declared stop threshold and clamp to zero.
+For a fictional damping controller that halves speed every 0.2 s, a character starting at 4 m/s reaches 2, 1 and 0.5 m/s after 0.2, 0.4 and 0.6 s respectively. Under ideal continuous exponential damping, a positive initial speed approaches zero without reaching it in finite time. The total remaining travel distance is finite: with half-life 0.2 s and starting speed 4 m/s, it is 4 × 0.2 / ln(2), approximately 1.154 m, before any stop threshold or collision. A practical controller might use a declared stop threshold and clamp to zero.
 
 | Time | Constant brake at 10 m/s² | Half-life 0.2 s |
 |---:|---:|---:|
@@ -141,6 +141,6 @@ Use the stopping-distance exercise with speed 6 m/s and braking 12 m/s². The id
 
 The combined distance is 2.7 m. A 2 m floor budget therefore supports the ideal brake but not the delayed response.
 
-Try speed 4 m/s at the same braking magnitude. Ideal braking takes about 0.67 m and the delay adds 0.8 m, for a total of about 1.47 m.
+Try speed 4 m/s at the same braking magnitude. Ideal braking covers about 0.67 m and the delay adds 0.8 m, for a total of about 1.47 m.
 
 The existing tool models braking only. Add response distance separately and reserve any clearance or safety margin. Test the actual controller rather than treating the calculated limit as a guaranteed safe platform dimension.

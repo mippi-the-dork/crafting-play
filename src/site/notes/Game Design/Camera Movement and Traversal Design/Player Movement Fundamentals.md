@@ -44,7 +44,7 @@ Not every movement controller needs physics-like acceleration. A grid-based tact
 | Facing and steering | Heading changes | Can motion and facing differ? |
 | Destination | Target point or tile | Can the player cancel or replan en route? |
 
-A movement request can be rejected without being lost. For instance, movement into a wall may resolve to motion along its surface. Test sliding along both shallow and steep approach angles. The same input should remain understandable when the contact changes.
+A movement request can be partially fulfilled rather than rejected outright. For instance, movement into a wall may resolve to motion along its surface. This does not imply that rejected input is buffered for later execution. Test sliding along both shallow and steep approach angles. The same input should remain understandable when the contact changes.
 
 For a moving platform, suppose it travels east at 2 m/s and the character runs east relative to it at 3 m/s. Their world speed is 5 m/s while those velocities stay constant. If the jump inherits all platform velocity, the initial horizontal world speed is also 5 m/s. If it inherits none, the initial value is 3 m/s. Those are two example rules, not automatic engine behavior. The same platform can become a moving launch pad under one rule and a simple transport under another.
 
@@ -65,7 +65,7 @@ This assumes a linear input response after any dead zone and a horizontal moveme
 
 ### Test motion relative to the supporting surface
 
-A character stands on a platform traveling east at 2 m/s. Their controller requests 3 m/s east relative to the platform. If support motion is added once, the resulting world velocity is 5 m/s east. If the player requests 3 m/s west relative to the platform, world velocity is 1 m/s west.
+A character stands on a platform traveling east at 2 m/s. Their controller requests 3 m/s east relative to the platform. If the requested relative velocity is fully achieved and support motion is added once, the resulting world velocity is 5 m/s east. If the player requests 3 m/s west relative to the platform, world velocity is 1 m/s west.
 
 | Relative request | World velocity |
 |---|---|

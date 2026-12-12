@@ -303,3 +303,7 @@ Registered ten mathematics chapters using source reviews and independent calcula
 ## Mathematics assessment pass 66
 
 CI 681 succeeded. Registered remaining nine mathematics notes from passes 62–63, completing initial assessment coverage of all nineteen mathematics pages. Checked 138 qualified link occurrences and 6 section targets. External references and direct presentation remain pending as applicable; interpolation interactive execution pending. Added nine hash-bound capture requests. 43 assessed notes, 365/430 nominal satisfied criteria. CI 682 pending at initial check. No public status changes.
+
+## Movement foundations and math model verification pass 67
+
+Reviewed three movement chapters in full and made seven targeted revisions: partial fulfillment vs buffering, achieved relative velocity, stopping-distance wording, exponential damping travel, positive jump parameters, release policy and inclusive landing margins. Executed 58 assertions against exact extracted pure functions from play-lab-models.js at parent commit: weighted tickets/sampling, benefit/effective health, directional, interpolation, projection, falloff, half-life and threshold. Browser renderer and downloadable worksheets not executed, so existing maturity checks remain unchanged. CI 683 pending at initial check. No public status changes.
