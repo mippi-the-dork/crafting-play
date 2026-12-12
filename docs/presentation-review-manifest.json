@@ -1005,6 +1005,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Level Design Practice Exercise.md",
+      "sha256": "650ba28fcab3dab657399b9f6d93327126469117563af6880ce9a190de6fe8ba",
+      "url": "/game-design/level-and-encounter-design/level-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Level and Encounter Design.md",
+      "sha256": "b79be8fab4b0897c0377c87a8d51ab6e6f66c520578a939723ae71bea8c4b5a0",
+      "url": "/game-design/level-and-encounter-design/level-and-encounter-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Playtesting and Iterating on Levels.md",
+      "sha256": "47e4c8014c834a69dff008f7e7a6d6d4384a1f8adb92bb6c91b74d0c777a8139",
+      "url": "/game-design/level-and-encounter-design/playtesting-and-iterating-on-levels/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry.md",
+      "sha256": "e31eb163a9d7d4047c5f253174ff872042f78cc5440b0f0ff337ab54c9521f06",
+      "url": "/game-design/level-and-encounter-design/spatial-metrics-and-gameplay-geometry/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Spatial Pacing and Intensity.md",
+      "sha256": "fc437b343d4eb022e98913af1be9a6fdac83f5313afa25e4865e1404c857fed2",
+      "url": "/game-design/level-and-encounter-design/spatial-pacing-and-intensity/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design.md",
+      "sha256": "c8724bc17fe87201baf9693604f3257c12275aa853ab2d3245de596724291178",
+      "url": "/game-design/level-and-encounter-design/teaching-mechanics-through-level-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Wayfinding and Environmental Communication.md",
+      "sha256": "276df4202b78e806ee60227368bfdeb058fb8781e0cd51aeb75f01aff9ae26a1",
+      "url": "/game-design/level-and-encounter-design/wayfinding-and-environmental-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

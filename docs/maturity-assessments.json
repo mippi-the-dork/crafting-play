@@ -2231,5 +2231,208 @@
       "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
       "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Level and Encounter Design/Level Design Practice Exercise.md": {
+    "sha256": "650ba28fcab3dab657399b9f6d93327126469117563af6880ce9a190de6fe8ba",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates accepted actions, resource budgets, objective flags and voluntary stops.",
+      "depth": "Paper-to-greybox transfer, budget variation and post-commitment recovery.",
+      "application": "Relay Annex route ledger, playable paper exercise and optional commitment variant.",
+      "examples": "Pass 85 independently reproduced all six starting-budget sequence counts and six post-collection fixtures.",
+      "verification": "Paper rules verified; existing website lab parity remains untested.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "13 wiki occurrences resolved to current tree; 0 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Original hypothetical examples and rule reasoning; no attributed external claims.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Level and Encounter Design.md": {
+    "sha256": "b79be8fab4b0897c0377c87a8d51ab6e6f66c520578a939723ae71bea8c4b5a0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Organizes playable spaces, rules and situations as an integrated discipline.",
+      "depth": "Problem-based navigation, shared capability requirements and cross-discipline practice.",
+      "application": "Directs readers to Relay Annex, shared 3Cs metrics and diagnostic methods.",
+      "examples": "All 13 supporting chapter destinations checked; Relay Annex paper evidence available.",
+      "verification": "Linked interactive behavior still pending.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "39 wiki occurrences resolved to current tree; 1 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 2 linked destinations; live access, edition and claim-level verification pending. Unlinked Burgess/Purkeypile GDC attribution included in review scope.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Playtesting and Iterating on Levels.md": {
+    "sha256": "47e4c8014c834a69dff008f7e7a6d6d4384a1f8adb92bb6c91b74d0c777a8139",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes route traces, intent, recognition and resource state.",
+      "depth": "Controlled starting conditions, interventions, diagnosis and denominator selection.",
+      "application": "Junction comparison and return-route fixtures.",
+      "examples": "Pass 85 independently checked 3/8=37.5% and 3/5=60%; paper return route reviewed.",
+      "verification": "Illustrative arithmetic checked; participant studies are learner tasks.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "16 wiki occurrences resolved to current tree; 0 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 4 linked destinations; live access, edition and claim-level verification pending. ",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry.md": {
+    "sha256": "e31eb163a9d7d4047c5f253174ff872042f78cc5440b0f0ff337ab54c9521f06",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes collision, camera, exposure, entry speed and braking envelope.",
+      "depth": "Metrics gym, tolerances, piecewise motion and modular geometry.",
+      "application": "Movement worksheet, two interactive labs and crossing fixture.",
+      "examples": "Pass 83 nine arithmetic checks; pass 75 independently checked movement worksheet formulas.",
+      "verification": "Current lab parity and actual controller behavior not independently rechecked.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "13 wiki occurrences resolved to current tree; 0 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 5 linked destinations; live access, edition and claim-level verification pending. ",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Spatial Pacing and Intensity.md": {
+    "sha256": "fc437b343d4eb022e98913af1be9a6fdac83f5313afa25e4865e1404c857fed2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates authored demand, observed activity and usable recovery.",
+      "depth": "Overlapping pressures, retry overhead, adaptive pacing and recovery capacity.",
+      "application": "Checkpoint comparison and interrupted healing intervals.",
+      "examples": "Pass 84 five retry arithmetic checks: 33/71/147 seconds; revised 72 seconds, 75 saved.",
+      "verification": "Paper arithmetic checked; no measured player emotion claimed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "13 wiki occurrences resolved to current tree; 0 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 4 linked destinations; live access, edition and claim-level verification pending. Booth AIIDE attribution included.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design.md": {
+    "sha256": "c8724bc17fe87201baf9693604f3257c12275aa853ab2d3245de596724291178",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes prompted execution, prediction, transfer and access.",
+      "depth": "Alternate routes, safe practice, cue availability and observation limits.",
+      "application": "Three-room lesson, contrast fixture and copy-ready lesson card.",
+      "examples": "Contrast and transfer fixtures reviewed; no participant data claimed.",
+      "verification": "Formative participant exercise not executed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "15 wiki occurrences resolved to current tree; 0 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 4 linked destinations; live access, edition and claim-level verification pending. ",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Wayfinding and Environmental Communication.md": {
+    "sha256": "276df4202b78e806ee60227368bfdeb058fb8781e0cd51aeb75f01aff9ae26a1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes destination identification, current legal access and route guidance.",
+      "depth": "Cue timing, orientation, return approaches, accessibility and changing route states.",
+      "application": "Junction comparisons and dynamic gate guidance fixture.",
+      "examples": "3/4=.75 seconds and 8/4=2 seconds checked; state table reviewed.",
+      "verification": "Actual cue recognition and navigation aid updates not tested.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical terminology, structure and bounded claims.",
+      "integration": "20 wiki occurrences resolved to current tree; 3 section occurrences match headings confirmed in pass 86 source review.",
+      "references": "Inventoried 4 linked destinations; live access, edition and claim-level verification pending. Lynch spatial categories and Norman affordance attribution included.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
   }
 }

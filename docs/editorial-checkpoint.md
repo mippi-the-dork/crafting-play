@@ -392,3 +392,23 @@ CI 700 in progress at initial check. Reviewed final five Level and Encounter Des
 ## Level and Encounter Design maturity pass 86
 
 CI 701 in progress at initial check. Registered first seven of fourteen chapter assessments and seven hash-bound capture requests. 106 internal link occurrences resolved, 3 exact section occurrences checked; 10 distinct linked destinations inventoried in assessed batch. Full discipline source reference inventory reviewed but live access/claim verification outstanding. 53/70 criteria satisfied in batch; 77 total records, 630/770 nominal satisfaction. Remaining seven assessments deferred because combined transaction exceeded connector call limit. No public source/status changes. Current CI pending.
+
+
+## Level and Encounter Design assessment completion pass 87
+
+CI 702 passed. Registered remaining seven chapter assessments and seven hash-bound capture requests; 14/14 discipline records now registered. 129 internal link occurrences resolved, 4 section occurrences checked against headings confirmed in pass 86. 13 distinct linked destinations inventoried in this batch; live access and attributed claims remain pending. 52/70 criteria satisfied in batch, 105/140 across discipline. 84 total records, 682/840 nominal satisfaction; not a regenerated current-source register. Relay Annex paper verification retained from pass 85; website lab parity not yet tested. No public source or status changes. Current CI pending.
+
+Remaining-batch reference inventory (source destinations, not live verification):
+- https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305: Level and Encounter Design; Spatial Metrics and Gameplay Geometry; Spatial Pacing and Intensity; Teaching Mechanics Through Level Design
+- https://book.leveldesignbook.com/: Level and Encounter Design; Playtesting and Iterating on Levels; Spatial Metrics and Gameplay Geometry; Spatial Pacing and Intensity; Teaching Mechanics Through Level Design; Wayfinding and Environmental Communication
+- https://doi.org/10.1016/B978-044481862-1/50082-0: Playtesting and Iterating on Levels
+- https://book.leveldesignbook.com/process/blockout/playtesting: Playtesting and Iterating on Levels
+- https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/: Playtesting and Iterating on Levels; Teaching Mechanics Through Level Design; Wayfinding and Environmental Communication
+- https://book.leveldesignbook.com/process/blockout/metrics: Spatial Metrics and Gameplay Geometry
+- https://book.leveldesignbook.com/process/blockout/metrics/modular: Spatial Metrics and Gameplay Geometry
+- https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design: Spatial Metrics and Gameplay Geometry
+- https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf: Spatial Pacing and Intensity
+- https://book.leveldesignbook.com/process/preproduction/pacing: Spatial Pacing and Intensity
+- https://book.leveldesignbook.com/process/overview: Teaching Mechanics Through Level Design
+- https://book.leveldesignbook.com/process/blockout/wayfinding: Wayfinding and Environmental Communication
+- https://mitpress.mit.edu/9780262620017/the-image-of-the-city/: Wayfinding and Environmental Communication
