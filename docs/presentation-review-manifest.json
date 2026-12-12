@@ -914,6 +914,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Critical Paths and Optional Exploration.md",
+      "sha256": "34a130c44aec40cd238d8e5822ca5f42abfbd8791982072e05a7bbd63ab53bfe",
+      "url": "/game-design/level-and-encounter-design/critical-paths-and-optional-exploration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Encounter Design and Composition.md",
+      "sha256": "4ef7d6e6514c0c6e8bfd027e11c94cccdc203cc3d2d316f564fe467d8e30adf6",
+      "url": "/game-design/level-and-encounter-design/encounter-design-and-composition/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Encounter and Activity Variety.md",
+      "sha256": "b90d36ab8d47db372ee945301592b9a1344aa7c4834017fbbce338639d6be314",
+      "url": "/game-design/level-and-encounter-design/encounter-and-activity-variety/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Environmental Storytelling.md",
+      "sha256": "9c671c6212b1f2c8346006467a91df237d5748e85e23371a22708820a6816314",
+      "url": "/game-design/level-and-encounter-design/environmental-storytelling/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Greyboxing and Blockouts.md",
+      "sha256": "3bde1b441b27550b301de0ce7fc685a7a7afdf71dbe7d4d3e27ec344c6b80fd5",
+      "url": "/game-design/level-and-encounter-design/greyboxing-and-blockouts/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Level Design Documentation.md",
+      "sha256": "9029540fd9d432656e65ec5b9a8ab081c1ca33b932295342e2493af145991590",
+      "url": "/game-design/level-and-encounter-design/level-design-documentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Level and Encounter Design/Level Design Fundamentals.md",
+      "sha256": "5cbe02c37fb94146521153a79a1346c4a905a04b377edfd2814621bdc7250d2b",
+      "url": "/game-design/level-and-encounter-design/level-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

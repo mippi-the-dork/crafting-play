@@ -2028,5 +2028,208 @@
       "presentation": "Direct rendered review pending; capture requested.",
       "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
     }
+  },
+  "Game Design/Level and Encounter Design/Critical Paths and Optional Exploration.md": {
+    "sha256": "34a130c44aec40cd238d8e5822ca5f42abfbd8791982072e05a7bbd63ab53bfe",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Physical connectivity vs resource and objective reachability",
+      "depth": "Gate alternatives, persistent shortcuts and return commitments",
+      "application": "Fuse exercise and state-aware recovery graph",
+      "examples": "Pass 83 independently enumerated nine reachable states with no dead states versus five with two dead states.",
+      "verification": "Paper route model verified; save/reload not claimed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "18 wiki occurrences resolved to current tree; 1 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 3 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Encounter Design and Composition.md": {
+    "sha256": "4ef7d6e6514c0c6e8bfd027e11c94cccdc203cc3d2d316f564fe467d8e30adf6",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Encounter as response situation, not enemy count",
+      "depth": "Role interactions, entry/exit, overlapping action windows",
+      "application": "Periodic scanner/switch fixture",
+      "examples": "Pass 84 enumerated eight reachable nonterminal states with a win versus four without.",
+      "verification": "Paper model verified; runtime not claimed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "13 wiki occurrences resolved to current tree; 0 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 5 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Encounter and Activity Variety.md": {
+    "sha256": "b90d36ab8d47db372ee945301592b9a1344aa7c4834017fbbce338639d6be314",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Appearance variation vs changed decisions",
+      "depth": "Carryover, constraints, repetition and sequence demands",
+      "application": "Salvage expenditure example and three-encounter exercise",
+      "examples": "Pass 82 four arithmetic checks, including 6 vs 7 unit cost and three-unit carryover.",
+      "verification": "Arithmetic checked; no preference study claimed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "10 wiki occurrences resolved to current tree; 0 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Original hypothetical examples and elementary reasoning; no attributed external claims.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Environmental Storytelling.md": {
+    "sha256": "9c671c6212b1f2c8346006467a91df237d5748e85e23371a22708820a6816314",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Evidence versus inference, current machine state versus persistence",
+      "depth": "Narrative ambiguity, state changes and required information",
+      "application": "Pump states and two-room storytelling exercise",
+      "examples": "Five authored pump states reviewed; tie order explicitly left to project.",
+      "verification": "Persistence behavior and participant interpretation untested.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "15 wiki occurrences resolved to current tree; 0 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 2 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Greyboxing and Blockouts.md": {
+    "sha256": "3bde1b441b27550b301de0ce7fc685a7a7afdf71dbe7d4d3e27ec344c6b80fd5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Playable approximation vs representative fidelity",
+      "depth": "Controlled comparisons, proxies, baseline and art handoff",
+      "application": "Tunnel comparison and fidelity record",
+      "examples": "Comparison conditions and confounds reviewed.",
+      "verification": "Actual blockout exercise unperformed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "18 wiki occurrences resolved to current tree; 0 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 5 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Level Design Documentation.md": {
+    "sha256": "9029540fd9d432656e65ec5b9a8ab081c1ca33b932295342e2493af145991590",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Functional requirement versus geometry and evidence",
+      "depth": "Ownership, stable IDs, acceptance and cross-artifact changes",
+      "application": "Change record and J-01–J-04 evidence mapping",
+      "examples": "Requirements mapped to evidence types.",
+      "verification": "Actual handoff not executed.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "17 wiki occurrences resolved to current tree; 1 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 5 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Level and Encounter Design/Level Design Fundamentals.md": {
+    "sha256": "5cbe02c37fb94146521153a79a1346c4a905a04b377edfd2814621bdc7250d2b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Space, situation, decision and arrival-state distinctions",
+      "depth": "Scale, purpose, capabilities and information",
+      "application": "Comparison layout and route availability fixture",
+      "examples": "Three arrival conditions checked for logical consistency.",
+      "verification": "Playable comparison untested.",
+      "readability": "Source and passes 82–85 editorial revisions reviewed for practical language and instructional structure.",
+      "integration": "15 wiki occurrences resolved to current tree; 1 section occurrences match destination headings checked in current or pass 81 source review.",
+      "references": "Inventoried 3 linked destinations; current external access and claim-level verification pending.",
+      "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
+      "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
+    }
   }
 }
