@@ -121,3 +121,22 @@ If the next mission moves the player to another region permanently, the lift mig
 Record the expected remaining journeys when placing a shortcut. Test a completion-focused route and an exploration-focused route separately. A shortcut can still be a satisfying discovery even if its time savings are small, but the reward should match its communicated purpose.
 
 See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] and [[Game Design/Advanced Systems and Economy Design/Upgrade Systems|investment payback]].
+
+
+## Compare shortcut value across travel directions
+
+A fictional settlement and observatory connect by a road that takes six travel units in either direction. The observatory contains a one-time repair interaction costing three units. It opens a downhill lift from the observatory to the settlement for one unit. The lift cannot travel uphill.
+
+The player is already at the observatory when deciding whether to repair the lift. Count only subsequent crossings, including the first return to the settlement.
+
+| Remaining return trips | Remaining outward trips | Road only | Repair and use lift | Saving |
+|---:|---:|---:|---:|---:|
+| 1 | 0 | 6 | 4 | 2 |
+| 2 | 1 | 18 | 11 | 7 |
+| 3 | 2 | 30 | 18 | 12 |
+
+A symmetric shortcut calculation would incorrectly credit savings on the uphill journey. Here, each downhill crossing saves five units, while each uphill crossing saves nothing. Subtract the one-time repair cost from the total downhill savings.
+
+Now suppose an upgrade reduces the uphill road cost to three units without affecting the downhill road or lift. For two returns and one outward trip, the road-only total becomes fifteen and the repaired route becomes eight. The lift still saves seven units because the changed journey is not one it replaces.
+
+Record direction, availability and the costs the shortcut actually substitutes for. If a lift also accommodates companions that cannot use another descent, document that as a separate benefit. See [[Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds|world structure]] and [[Game Design/AI and NPC Behavior Design/Companion and Ally Behavior|companion traversal needs]].

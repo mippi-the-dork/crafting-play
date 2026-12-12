@@ -101,3 +101,22 @@ The expedition tool now reports remaining fuel minus the return requirement. Eac
 At depth three, predict the margin after one more step. At depth four, the next step is legal under the authored rules but strands the player. Return instead to bank ten loot.
 
 A positive margin is a resource reserve, not a guarantee of safe travel in a more complex world. Alternative exits, changing costs or refueling would require a different model.
+
+
+## Measure whether information changes a subsequent choice
+
+A fictional expedition has two routes to a supply depot. The exposed route costs two travel units when the gate is open and eight when it is closed, including the required detour. The sheltered route always costs five units. Before choosing, the player can spend one travel unit visiting a lookout that reliably reveals the gate state. Assume the gate remains unchanged until arrival and is open on half of comparable expeditions.
+
+Without inspecting, the expected travel cost of either route is five units. With the lookout, the player can choose the exposed route when open and the sheltered route when closed.
+
+| Gate state | Travel without inspecting: sheltered | Inspect and choose |
+|---|---:|---:|
+| Open | 5 | 3 |
+| Closed | 5 | 6 |
+| Expected cost | 5 | 4.5 |
+
+The discovery saves half a travel unit on average under these assumptions, but costs an extra unit on the closed-gate trip compared with taking shelter immediately. It does not guarantee a cheaper individual journey.
+
+If the lookout costs two units instead of one, inspecting raises the expected total to 5.5. At a cost of 1.5, the expected totals tie. These calculations assume the player minimizes expected travel cost. A player who values certainty, views, narrative information or other objectives may make a different choice.
+
+This gives you a way to distinguish information that changes a decision from information that merely describes the world. Change the reliability or cost of the lookout separately from the route costs. Test whether players notice the information and apply it, rather than treating the calculation as a prediction of their behavior. See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|expected value]] and [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation|navigation information]].

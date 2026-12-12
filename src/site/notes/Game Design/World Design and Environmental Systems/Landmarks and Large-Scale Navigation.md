@@ -97,3 +97,20 @@ Don't equate a slower return trip with a failure. A player may choose to investi
 For practical examples of navigation aids, see [Wayfinding in The Level Design Book](https://book.leveldesignbook.com/process/blockout/wayfinding).
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+
+## Check landmark coverage across approaches and conditions
+
+A fictional basin has three decision points: Dock, Mill and Ridge. For each point, identify at least one reference that provides enough orientation for the next intended route decision. In this small fixture, each listed reference is assumed recognizable, correctly interpreted and sufficient for that specific decision. Those assumptions need separate verification in a greybox.
+
+| Decision point | Clear conditions | Fog |
+|---|---|---|
+| Dock | Beacon, coast marker | Coast marker |
+| Mill | Beacon, chimney | None |
+| Ridge | Beacon, stair marker | Stair marker |
+
+All three points have a reference in clear conditions, but only two do in fog. Adding a fourth distant landmark that is also obscured in fog does not improve the fog coverage. Adding a readable local route marker at Mill restores coverage to three of three.
+
+Now test arrivals from the reverse direction. If the coast marker cannot be seen from the return approach to Dock, that arrival is a separate uncovered decision point. A location having one useful landmark somewhere nearby does not establish coverage for every approach.
+
+Use a coverage table to find missing information before adding more visual landmarks. The count is a design diagnostic, not a measure of player comprehension. Verify visibility with actual geometry, camera settings and environmental conditions, then observe whether the player understands the connection. See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] and [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles|environmental variation]].

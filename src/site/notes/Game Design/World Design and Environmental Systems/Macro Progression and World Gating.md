@@ -92,3 +92,20 @@ For a small graph, you can enumerate states by pairing the player's location wit
 A project can deliberately allow sequence breaks. Write the supported bypass in the objective dependency rules, and verify later events and access from the skipped state. See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+
+## Test whether optional spending consumes a mandatory prerequisite
+
+A fictional survey station requires two power cells to open its exit. The player starts with three cells, and no more can be acquired during this visit. An optional archive costs two cells to open. Both interactions permanently consume their stated cost, and each can be completed only once. The exit ends the visit.
+
+| Starting choice | Cells remaining | Can open exit? |
+|---|---:|---|
+| Preserve all cells | 3 | Yes |
+| Open archive | 1 | No |
+| Open archive with four starting cells | 2 | Yes |
+
+The archive is individually affordable in the baseline, but spending on it prevents completion of the mandatory objective. A resource gate must account for competing uses of the same resource, not just the minimum inventory needed at the gate itself.
+
+One recovery policy reserves two cells for the exit, rejecting archive access when it would violate that reserve. Another adds a one-cell recovery cache accessible after opening the archive. Both preserve a winning continuation, but the reserve removes an optional spending decision while the cache introduces another activity. A third possibility is to make the archive and exit consume different resources.
+
+Enumerate the reachable resource and gate states before deciding which solution fits the intended experience. If deliberate failure is allowed, communicate the commitment before spending and establish what restarting or recovering costs. Use [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource flow]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization|state-dependent topology]] to check the complete route rather than each gate in isolation.
