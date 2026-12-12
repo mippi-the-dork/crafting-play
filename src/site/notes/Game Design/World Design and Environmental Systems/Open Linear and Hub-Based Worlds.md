@@ -76,3 +76,22 @@ flowchart TD
 ```
 
 Do not count the two valid orders as two distinct levels unless the content actually differs. The important cost is supporting the information and state contracts of each arrival. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]].
+
+
+## Compare the value of a hub return under different carrying capacities
+
+Return to the hub-and-spokes example with destinations A, B and C. Each destination grants one survey sample on its first visit. Samples must be deposited at H. Each spoke costs two travel units; the connected variant also provides A-to-B and B-to-C links costing one unit in either direction. The player starts and finishes at H, and a deposit clears all carried samples without travel cost.
+
+| Carrying capacity | Spokes only: minimum travel | Cross-connections: minimum travel |
+|---:|---:|---:|
+| 1 sample | 12 | 12 |
+| 2 samples | 12 | 9 |
+| 3 samples | 12 | 6 |
+
+With capacity one, the player must deposit after each collection before collecting another sample. Cross-connections cannot shorten the minimum journey. With capacity two, a combined trip to A and B costs five units, followed by a separate four-unit trip to C. With capacity three, the six-unit circuit becomes possible.
+
+This model permits passing through previously visited locations and allows travel without collecting a sample. The goal is to deposit all three unique samples, not merely visit every destination.
+
+The benefit of the open connection depends on the activity carried across it. If the design requires frequent hub returns for social interactions or recovery, evaluate that relationship before changing carrying capacity or adding shortcuts. A route that looks redundant in one resource configuration may become valuable after an upgrade.
+
+See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|route networks]] and [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource flow]] for the related design contracts.

@@ -72,3 +72,23 @@ A beacon is six minutes from the dock on the outward route. Activating it change
 Compare this with an unchanged six-minute return and with immediate teleportation. Each version changes the value of the intervening space, the opportunity to communicate consequences and the total time spent on the task.
 
 Greybox all three using the same outward route. Observe whether players understand what the activation changed and whether the return provides a useful decision. The shortest return is not automatically the best, but repeating a solved journey needs a reason.
+
+
+## Give a repeated journey a different purpose without changing the terrain
+
+A survey game sends the player from camp to a relay. Two routes connect them: a canal path costing two travel units and a ridge path costing four. Both are available on the first visit. The player has a six-unit expedition allowance, spent on travel only, and must return to camp.
+
+On the second visit, the canal is flooded and cannot be used until a pump is restored at the relay. Restoration is free in travel units. The return route can then use the canal.
+
+| Expedition | Outward route | Return route | Total travel | Fits allowance? |
+|---|---|---|---:|---|
+| First, shortest trip | Canal | Canal | 4 | Yes |
+| First, survey ridge | Ridge | Canal | 6 | Yes |
+| Second, restore pump | Ridge | Canal | 6 | Yes |
+| Second, leave pump inactive | Ridge | Ridge | 8 | No |
+
+The same two paths now support a different expedition. On the first visit, the ridge is optional; on the second, it is necessary and restoring the pump becomes important for a successful return. If the player has no way to know that the pump can restore access, the changed route may instead feel like an unexpected trap.
+
+A world change can make existing terrain valuable for a new reason. It does not automatically make the repeated journey enjoyable. Test the time spent traveling, the information available before departure and the decisions made during the return. Establish a recovery policy for players who cannot complete the trip.
+
+Use [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery|exploration loops]] to define the value of the first survey and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|world pacing]] to evaluate the repeated journey.

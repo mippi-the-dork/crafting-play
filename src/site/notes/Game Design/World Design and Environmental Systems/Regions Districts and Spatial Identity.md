@@ -99,3 +99,23 @@ What we expect players to describe:
 ```
 
 Test the route with temporary graybox geometry and a few readable markers before requesting final art. If players can't distinguish the decision at the junction, determine whether the issue is route design or presentation. Use [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation#Keep three separate test layers\|the three test layers]] to separate those questions.
+
+
+## Compare regional decisions using the same player capabilities
+
+Create two small districts with identical movement, a six-unit travel allowance and two possible routes to a destination. Each route cost includes the entire journey for this fixture. The player must reach the destination within the allowance.
+
+In the canal district, the low route costs three units when dry and is unavailable when flooded. The high route always costs five. In the ridge district, the exposed route costs three units in calm weather and eight in strong wind. The sheltered route always costs five. Wind changes travel cost in this example rather than closing a connection.
+
+| Region and condition | First route | Alternate route | Feasible routes |
+|---|---|---|---|
+| Canal, dry | 3 | 5 | Both |
+| Canal, flooded | Unavailable | 5 | Alternate only |
+| Ridge, calm | 3 | 5 | Both |
+| Ridge, strong wind | 8 | 5 | Alternate only |
+
+Both districts produce the same count of feasible routes under adverse conditions, but the underlying reasons differ. Raising the allowance to eight makes the exposed ridge route feasible again; it does not reopen the flooded canal. The canal requires a change to access, while the ridge permits a different resource decision.
+
+Communicate that distinction with shared world language. The player should recognize an inaccessible crossing separately from a difficult but traversable path. If both simply appear as an identical red route on the map, the interface can obscure the very mechanical identity the region is supposed to establish.
+
+Prototype the same controller and objective in both regions. Ask players to explain why the first route is or is not useful, and what would make it available to them. Use [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions|environmental conditions]] and [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles|changing world conditions]] to define the underlying rules.

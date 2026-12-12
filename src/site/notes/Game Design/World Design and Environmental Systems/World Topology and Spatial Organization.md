@@ -90,3 +90,29 @@ Two regions are connected by a direct route costing eight minutes and a route th
 Now add a four-minute queue at the hub. The indirect trip costs ten minutes and the direct route becomes preferable. If the queue occurs only on the first visit, the preferred path depends on visit history.
 
 Record travel cost, eligibility and whether the cost is paid once or on every traversal. A graph of connections alone cannot establish which route is useful. Use [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph and path modeling]] to distinguish unweighted reachability from cost-aware routing.
+
+
+## Check whether a one-way route preserves a way home
+
+A fictional region has three locations: Camp, Lookout and Basin. Camp and Lookout connect in both directions. A drop permits travel from Lookout to Basin, but not the reverse. From Basin, the player can open a return lift to Camp. The player begins at Camp with the lift closed.
+
+| Connection | Direction | Condition |
+|---|---|---|
+| Camp to Lookout | Both directions | Always |
+| Lookout to Basin | One way | Always |
+| Basin to Camp | One way | Lift opened |
+
+Opening the lift is a separate interaction available only at Basin. It changes the world state and does not change the player's location.
+
+```mermaid
+flowchart TD
+    C[Camp] <--> L[Lookout]
+    L -->|Drop| B[Basin]
+    B -->|Open lift first| C
+```
+
+There are six reachable combinations of location and lift state. In the baseline, every reachable combination has a continuation to Camp. Now change only the lift interaction so that it requires a tool the player does not possess. With no other way to obtain the tool, the open-lift states are unreachable. Basin with the lift closed becomes a state from which return is impossible.
+
+The important test is not simply whether Camp and Basin appear on the same connected map. It is whether the player's actual arrival state permits the required next journey. A deliberate one-way chapter transition may not require return, but an expedition whose objective includes returning to camp does.
+
+Use [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-dependent reachability]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating|access requirements]] to identify these states before building the route.

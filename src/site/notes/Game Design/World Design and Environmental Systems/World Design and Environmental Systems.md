@@ -87,3 +87,22 @@ Expand the world only when the small region demonstrates the experience and prod
 - Nicholas Routhier, *Assassin's Creed Origins: Monitoring and Validation of World Design Data* (GDC, 2018).
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] models connected spaces, while [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable references]] help retain world changes.
+
+
+## Choose the smallest world model that answers the question
+
+Before building a region, identify which relationships need to be represented. A route sketch may answer whether two destinations connect, but not whether the player can afford the trip or whether the connection remains useful after a world change.
+
+Consider a fictional survey region with a camp, a remote station and a repair shelter. The station is reachable from camp in three travel units. The player has a five-unit travel allowance and must return to camp. A return connection also costs three units unless the player restores a shortcut at the station, making the return cost two. Restoration does not consume travel allowance in this example.
+
+| Question | Representation | Result to establish |
+|---|---|---|
+| Can the player reach the station? | Connection graph | Yes |
+| Can the player complete the round trip? | Weighted route graph and allowance | Not with the original route |
+| Does restoring the shortcut solve the trip? | State-dependent route costs | Yes, exactly five units |
+| Can the player recognize the opportunity? | Playable space and cues | Requires observation |
+| Does the shortcut survive a return visit? | Persistent world state test | Requires a persistence contract |
+
+The repair shelter may be useful for a different question, such as recovery during an expedition. It does not need to participate in this first calculation. Add its rules when they become relevant instead of trying to represent every part of the world at once.
+
+Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization|topology]] for connections and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|persistence]] for committed changes. The result of a paper model should guide the next prototype, not substitute for testing the space with the player controller.
