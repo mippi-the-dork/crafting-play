@@ -3004,5 +3004,324 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Covers bounded instructional purpose with practical methods, examples, trade-offs and contextual connections."
     }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects.md": {
+    "sha256": "37997fc83b5d06801314ca95fe2e4498ae243b76466d8f31d895e4d6258ca766",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes discovery, approach, reservation, occupancy and committed use.",
+      "depth": "Ownership, expiration, cancellation, fallback, contested claims and throughput.",
+      "application": "One-slot bench trace and service counter approach/use comparison.",
+      "examples": "One-slot bench trace and service counter approach/use comparison.",
+      "verification": "Pass 100 checked two reservation throughput calculations; actual concurrent claim, cancellation and save restoration not exercised.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "9 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "No attributed external source claims in current chapter; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Authoring and Debugging.md": {
+    "sha256": "5dd1d603a0a3456a034c5107ecb5f8cc3ddff85049fc3054eb3b684db303731f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates decisions, execution results and later inspector values.",
+      "depth": "Decision snapshots, configuration identity, rejection reasons, debug workflow and handoff.",
+      "application": "Copy-ready issue record and two-update utility snapshot.",
+      "examples": "Copy-ready issue record and two-update utility snapshot.",
+      "verification": "Pass 103 checked two utility comparisons; actual instrumentation capture and author workflow not exercised.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "11 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "1 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture.md": {
+    "sha256": "af4dc4ec03632ea78b1beac7ec9b189d01ade212ceb0148fe79979858c7d39a9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates action library, selection architecture and interruption policy.",
+      "depth": "Architecture comparison, eligibility, commitment and decision budgets.",
+      "application": "Six-beat maintenance/inspection trace comparing interruption policies.",
+      "examples": "Six-beat maintenance/inspection trace comparing interruption policies.",
+      "verification": "Pass 98 independently checked both schedules; implementation interruption and authoring workflow not exercised.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "13 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "2 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing.md": {
+    "sha256": "c4466e033182126ed8b027257a41d55a2f0b97bbfe109b06788ba4d4748b7dab",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates pressure estimates, discretionary requests, eligibility and committed encounters.",
+      "depth": "Recovery hysteresis, request validity, capacity and protected moments.",
+      "application": "Director Cycle lab and deferred intervention fixture.",
+      "examples": "Director Cycle lab and deferred intervention fixture.",
+      "verification": "Pass 103 three deferred request assertions; pass 104 compared 1,536 actual director lifecycle states against absolute expiry oracle. Spatial eligibility and player pressure remain outside lab scope.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "8 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "3 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs.md": {
+    "sha256": "0c2bc3d558715ac23901c39ff707ec089552f9dc664b2ff937b928d9bcf6eaf1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes observation, receipt, belief, expiry and authoritative truth.",
+      "depth": "Evidence scope, negative observations, delayed reports and knowledge boundaries.",
+      "application": "Four delayed fault reports and exact expiration boundaries.",
+      "examples": "Four delayed fault reports and exact expiration boundaries.",
+      "verification": "Pass 99 five report validity assertions; actual evidence ingestion, shared memory and hidden-world isolation not exercised.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "12 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "No attributed external source claims in current chapter; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Navigation and Movement.md": {
+    "sha256": "3b3fee4339f2b1e4d1be76506fd41c18ab274be32744d5782b21f6c2a8a545e0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes destination, path eligibility, movement and arrival.",
+      "depth": "Conditional edges, capabilities, cost, waiting and failure contracts.",
+      "application": "Gate opening time versus alternate arrival fixture.",
+      "examples": "Gate opening time versus alternate arrival fixture.",
+      "verification": "Pass 100 four arrival timing checks; actual navmesh, avoidance, collision and action completion not exercised.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "13 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "1 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Perception and Awareness.md": {
+    "sha256": "b29daed5874760422eea67466122df68b9619faa78af094e54299af9aea8a774",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates sampling from accumulated awareness and alert hysteresis.",
+      "depth": "Cone checks, occlusion, sampling, evidence lifetime and time scaling.",
+      "application": "Awareness Trace lab and sample-rate comparison.",
+      "examples": "Awareness Trace lab and sample-rate comparison.",
+      "verification": "Pass 99 six sample-rate assertions; pass 104 2,048 actual awareness state comparisons across 256 eight-sample traces. Real sensing and player cue interpretation outside model scope.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "14 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "2 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Playtesting and Verification.md": {
+    "sha256": "7f67635427bebd2b09e9fe1ced643d9b37824c8586fbb034e66b2d4feb0dceaf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates logic, execution, integration and player interpretation.",
+      "depth": "Synthetic traces, invariants, positive controls, controlled layouts and evidence.",
+      "application": "Paired information-boundary fixture and blocked-lure test plan.",
+      "examples": "Paired information-boundary fixture and blocked-lure test plan.",
+      "verification": "Pass 103 verified two expected decision results from paper model; no actual paired runtime capture, connected level or participant test.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "13 wiki occurrences resolved against current tree; 3 section occurrences matched exact destination headings in pass 106.",
+      "references": "1 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets.md": {
+    "sha256": "53f4ac3f2f782754f3b3b86fff874bc33c6bde3e0f9c4586ebfc1cfb2064c2a0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes workload counts from measured CPU time and tier membership from readiness.",
+      "depth": "Population tiers, bursts, scheduling, sampling bounds and fidelity transitions.",
+      "application": "Sensor Frequency lab and tier initialization workload example.",
+      "examples": "Sensor Frequency lab and tier initialization workload example.",
+      "verification": "Pass 103 three initialization schedules checked; pass 104 thirteen actual sensing assertions including invalid inputs. No engine profiling or tier transition tests.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "9 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "No attributed external source claims in current chapter; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design.md": {
+    "sha256": "4d916c377473cb1560ecddbfba4ee50bc0940e6fc52f7c31c939d2783d8f835b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Organizes NPC behavior around player-facing intent and shared contracts.",
+      "depth": "Study paths, cross-discipline responsibilities and diagnostic trace.",
+      "application": "Station worker request traced through seven behavior layers.",
+      "examples": "Station worker request traced through seven behavior layers.",
+      "verification": "Pass 98 diagnostic source review; supporting paper and actual lab evidence through pass 104. Discipline-wide assessments and connected prototype evidence outstanding.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "52 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "3 linked destinations inventoried; pass 105 bibliography reconciliation retained, full claim/access review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise.md": {
+    "sha256": "6f6ad132c4cefdbf795baa98c5f7ceba122eda1ccd898be1ce6ea5a2290419c0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Defines finite state, allowed inputs, priority and continuation explicitly.",
+      "depth": "Baseline and three controlled variants, worked traces and exhaustive reachability.",
+      "application": "Gatehouse Watch paper exercise and hidden worked answers.",
+      "examples": "Gatehouse Watch paper exercise and hidden worked answers.",
+      "verification": "Pass 103 independently enumerated 460 state/input cases across four variants, checked state counts, traces and invariants. Physical sensing/movement intentionally excluded.",
+      "readability": "Current source headings and preceding editorial expansions reviewed; practical vocabulary, explicit model scope and worked examples.",
+      "integration": "12 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 106.",
+      "references": "No attributed external source claims in current chapter; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through practical explanation, examples, trade-offs and contextual links."
+    }
   }
 }

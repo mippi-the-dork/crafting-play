@@ -59,7 +59,7 @@ flowchart TD
 
 Repeat this evaluation on each update. The state of recovery persists until its exit conditions hold. Otherwise one small change in pressure could cause repeated alternation between escalation and recovery. Existing enemies don't disappear when new encounters are suspended unless that is an explicit rule.
 
-These fictional thresholds are only a tuning example. Michael Booth's *The AI Systems of Left 4 Dead* (AIIDE 2009) describes an approach to adaptive encounter pacing based on estimated intensity. The estimate is a useful control signal, not direct access to what players feel.
+These fictional thresholds are only a tuning example. Michael Booth's [*The AI Systems of Left 4 Dead*](https://www.valvesoftware.com/en/publications) (AIIDE 2009) describes an approach to adaptive encounter pacing based on estimated intensity. The estimate is a useful control signal, not direct access to what players feel.
 
 Protect authored events, safe spaces, spawn visibility and resource budgets. Test a player who moves quickly between areas, one who deliberately waits and one who stays in low health for an extended period. Use [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]] and [[Game Design/Procedural Content Design/Procedural Encounter Design\|Procedural Encounter Design]] to define the opportunities a director can choose.
 

@@ -502,3 +502,8 @@ CI 719 completed successfully for pass 103. Executed actual exported JavaScript 
 ## AI reference reconciliation pass 105
 
 CI 720 in progress at initial check. Inventoried 25 AI chapters; added 24 citation links across 13 notes, 13 distinct destinations in modified notes. Official Game AI Pro authorized chapter index, GDC records, Epic docs, Reynolds author pages, Valve publications and Routledge listing consulted. Added chapter identifiers and utility talk year. Two reference-bearing notes inventoried but not modified due to transaction tool-call limit. Direct PDF/recording inspection and full claim review remain pending. No public maturity changes. Current CI pending. Next: first AI maturity assessment batch, incorporating remaining optional reference link improvements.
+
+
+## AI maturity assessment batch one, pass 106
+
+CI 721 in progress at initial check. Registered first eleven of 25 AI chapter assessments and eleven hash-bound presentation requests. 166 wiki occurrences and 3 exact heading occurrences checked. 10 distinct external linked destinations inventoried in batch. Added Valve publications index link to the previously unlinked Booth mention in AI Directors and Encounter Pacing; hash reflects edited source. Game AI Fundamentals optional series link deferred to its assessment batch due to transaction size. 85/110 criteria satisfied in batch; 115 stored site records, 924/1150 nominal satisfaction, not a regenerated register. Full claim/access checks, direct rendered inspection and runtime tests remain pending where applicable. No public status changes. Current CI pending. Next: remaining fourteen AI assessments, split if transaction limits require.

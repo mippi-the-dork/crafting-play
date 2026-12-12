@@ -1356,6 +1356,149 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects.md",
+      "sha256": "37997fc83b5d06801314ca95fe2e4498ae243b76466d8f31d895e4d6258ca766",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-affordances-and-smart-objects/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Authoring and Debugging.md",
+      "sha256": "5dd1d603a0a3456a034c5107ecb5f8cc3ddff85049fc3054eb3b684db303731f",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-authoring-and-debugging/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture.md",
+      "sha256": "af4dc4ec03632ea78b1beac7ec9b189d01ade212ceb0148fe79979858c7d39a9",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-decision-making-and-behavior-architecture/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing.md",
+      "sha256": "c4466e033182126ed8b027257a41d55a2f0b97bbfe109b06788ba4d4748b7dab",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-directors-and-encounter-pacing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs.md",
+      "sha256": "0c2bc3d558715ac23901c39ff707ec089552f9dc664b2ff937b928d9bcf6eaf1",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-knowledge-memory-and-beliefs/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Navigation and Movement.md",
+      "sha256": "3b3fee4339f2b1e4d1be76506fd41c18ab274be32744d5782b21f6c2a8a545e0",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-navigation-and-movement/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Perception and Awareness.md",
+      "sha256": "b29daed5874760422eea67466122df68b9619faa78af094e54299af9aea8a774",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-perception-and-awareness/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Playtesting and Verification.md",
+      "sha256": "7f67635427bebd2b09e9fe1ced643d9b37824c8586fbb034e66b2d4feb0dceaf",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-playtesting-and-verification/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets.md",
+      "sha256": "53f4ac3f2f782754f3b3b86fff874bc33c6bde3e0f9c4586ebfc1cfb2064c2a0",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-simulation-and-performance-budgets/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design.md",
+      "sha256": "4d916c377473cb1560ecddbfba4ee50bc0940e6fc52f7c31c939d2783d8f835b",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise.md",
+      "sha256": "6f6ad132c4cefdbf795baa98c5f7ceba122eda1ccd898be1ce6ea5a2290419c0",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-and-npc-behavior-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
