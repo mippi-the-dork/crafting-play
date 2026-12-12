@@ -984,5 +984,266 @@
       "presentation": "Pending rendered review; capture request added.",
       "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
     }
+  },
+  "Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames.md": {
+    "sha256": "663fa2c7f8fe0fa97464cc5eb3134f01fa4a77f191bc8148e1eef1047ad4da01",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "World/local/camera coordinates, orthonormal basis and translating/rotating platform distinction.",
+      "depth": "Source review passes 62–63: World/local/camera coordinates, orthonormal basis and translating/rotating platform distinction. Explains applicable conditions and limits.",
+      "application": "Camera-relative analog input and platform velocity.",
+      "examples": "Camera-relative analog input and platform velocity.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed analog norm .55901699; 4*(-.25,.5)=(-1,2); rotating point speed 1*2=2.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 10 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles.md": {
+    "sha256": "15f7082c2df4aa1062f890c7612b270e6df183dbc9e73ca5df43a33c2d31e2ea",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Angle conventions, positive modulo, fan and ring counts, arc length versus displacement.",
+      "depth": "Source review passes 62–63: Angle conventions, positive modulo, fan and ring counts, arc length versus displacement. Explains applicable conditions and limits.",
+      "application": "Aim, fan and moving hazard examples.",
+      "examples": "Aim, fan and moving hazard examples.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed signed wraps 20,-20,-180,10 and fan -30,-10,10,30; source reviewed circle speed and arc length.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 9 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration.md": {
+    "sha256": "3cb0c5efea15bbb4a1c57fe13888aba7c7799d206f5678047d2fb0a916a81290",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Constant-acceleration scope, speed/displacement distinction, symmetric jump and stopping assumptions.",
+      "depth": "Source review passes 62–63: Constant-acceleration scope, speed/displacement distinction, symmetric jump and stopping assumptions. Explains applicable conditions and limits.",
+      "application": "Jump envelope and braking distance with delay.",
+      "examples": "Jump envelope and braking distance with delay.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed gravity 18.75, launch 7.5, range 4; stopping distances 4.5,15,31.5.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 10 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations.md": {
+    "sha256": "5d4216af106b463c8f7bff7040fe831a6bc4b1b761c9fbf76486fee89c1f071a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Column-vector convention, inverse order, affine position/direction and inverse-transpose normal rule.",
+      "depth": "Source review passes 62–63: Column-vector convention, inverse order, affine position/direction and inverse-transpose normal rule. Explains applicable conditions and limits.",
+      "application": "Socket transforms and scale-order comparison.",
+      "examples": "Socket transforms and scale-order comparison.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 62 computed scale then rotate (-1,2), rotate then scale (-2,1), socket (9,6).",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 9 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://gamemath.com/book/graphics.html; https://gamemath.com/book/",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing.md": {
+    "sha256": "f8fe3e653fb130e3e7267aafb2a63ce554d324fb9e385c0c311c288d7ed57500",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Fixed duration versus exponential following, zero-duration policy, velocity and half-life.",
+      "depth": "Source review passes 62–63: Fixed duration versus exponential following, zero-duration policy, velocity and half-life. Explains applicable conditions and limits.",
+      "application": "Door movement and camera half-life examples.",
+      "examples": "Door movement and camera half-life examples.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 63 computed positions .3125,1,1.6875, midpoint speed 3, remaining error .625 after four half-lives. Interactive execution pending.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 12 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests.md": {
+    "sha256": "f7b5650a12bc177f14048f5ddb512532bccb3ad7e739d326c94b137281c4a6ca",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Filled shapes, inclusive bounds, broad/narrow phase and first contact distinction.",
+      "depth": "Source review passes 62–63: Filled shapes, inclusive bounds, broad/narrow phase and first contact distinction. Explains applicable conditions and limits.",
+      "application": "Projectile sweep, sphere contact and clearance.",
+      "examples": "Projectile sweep, sphere contact and clearance.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 63 calculated first contact fraction .4 and clearances -.025,0,.1,.2. Engine collision tests not claimed.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 10 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Graphs Paths and Reachability.md": {
+    "sha256": "64921d886f753cb63fcb7e1f09efc34bb32ae80e553292f73f9464b1dbbd6537",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Weighted paths, state-dependent reachability, prerequisite cycles and reverse state transitions.",
+      "depth": "Source review passes 62–63: Weighted paths, state-dependent reachability, prerequisite cycles and reverse state transitions. Explains applicable conditions and limits.",
+      "application": "Weighted route and fuel-stranding exercises.",
+      "examples": "Weighted route and fuel-stranding exercises.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 63 calculated route costs 9,7,5 and fuel remaining 1 after optional detour; algorithm implementation not tested.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 11 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://www.redblobgames.com/pathfinding/a-star/introduction.html",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise.md": {
+    "sha256": "7f8c6ac840c1b257e59a1c088ce8567d41008ff89fe7d117017fff8abe81cf3a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Relay Turret integrates range, angle, obstruction, damage and stopping conditions.",
+      "depth": "Source review passes 62–63: Relay Turret integrates range, angle, obstruction, damage and stopping conditions. Explains applicable conditions and limits.",
+      "application": "Paper or spreadsheet exercise with health, weight and eligibility variants.",
+      "examples": "Paper or spreadsheet exercise with health, weight and eligibility variants.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "Pass 63 independently enumerated 24-health 20% distribution .36/.64, 32-health .04/.448/.512, 24-health 30% .51/.49; expected times 1.32,1.736,1.245; intermittent 2.32.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 13 qualified link occurrences and 0 section targets against current repository source.",
+      "references": "No external research attribution or source destination in this chapter; original illustrative calculations and standard mathematical definitions.",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Mathematics for Game Designers/Mathematics for Game Designers.md": {
+    "sha256": "960e1e70a31bdc392819d0081dc928dc08e3e50f8ca1a3f02c69850e2923120b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Study path scopes mathematical predictions and implementation assumptions.",
+      "depth": "Source review passes 62–63: Study path scopes mathematical predictions and implementation assumptions. Explains applicable conditions and limits.",
+      "application": "Problem-based index, formula reading and corridor example, links to all eighteen chapters.",
+      "examples": "Problem-based index, formula reading and corridor example, links to all eighteen chapters.; uses explicit hypothetical inputs and assumptions.",
+      "verification": "12/4=3 seconds versus two-second safe window; linked exercises require their own assessments.",
+      "readability": "Full source reviewed in mathematics editorial passes 62–63; corrected terminology, assumptions and boundary cases. Rendered readability pending.",
+      "integration": "Checked 54 qualified link occurrences and 6 section targets against current repository source.",
+      "references": "External destination and attribution checks pending: https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My; https://immersivemath.com/ila/index.html; https://www.youtube.com/watch?v=MOYiVLEnhrw; https://www.3blue1brown.com/; https://www.redblobgames.com/; https://www.khanacademy.org/math/statistics-probability; https://www.desmos.com/calculator; https://gamemath.com/book/; https://gafferongames.com/post/fix_your_timestep/",
+      "presentation": "Pending rendered review; capture request added.",
+      "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
   }
 }

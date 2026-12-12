@@ -446,6 +446,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames.md",
+      "sha256": "663fa2c7f8fe0fa97464cc5eb3134f01fa4a77f191bc8148e1eef1047ad4da01",
+      "url": "/game-design/mathematics-for-game-designers/coordinate-systems-and-reference-frames/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles.md",
+      "sha256": "15f7082c2df4aa1062f890c7612b270e6df183dbc9e73ca5df43a33c2d31e2ea",
+      "url": "/game-design/mathematics-for-game-designers/trigonometry-angles-and-circles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration.md",
+      "sha256": "3cb0c5efea15bbb4a1c57fe13888aba7c7799d206f5678047d2fb0a916a81290",
+      "url": "/game-design/mathematics-for-game-designers/kinematics-speed-and-acceleration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations.md",
+      "sha256": "5d4216af106b463c8f7bff7040fe831a6bc4b1b761c9fbf76486fee89c1f071a",
+      "url": "/game-design/mathematics-for-game-designers/transforms-matrices-and-rotations/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing.md",
+      "sha256": "f8fe3e653fb130e3e7267aafb2a63ce554d324fb9e385c0c311c288d7ed57500",
+      "url": "/game-design/mathematics-for-game-designers/interpolation-easing-and-smoothing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests.md",
+      "sha256": "f7b5650a12bc177f14048f5ddb512532bccb3ad7e739d326c94b137281c4a6ca",
+      "url": "/game-design/mathematics-for-game-designers/geometry-bounds-and-intersection-tests/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Graphs Paths and Reachability.md",
+      "sha256": "64921d886f753cb63fcb7e1f09efc34bb32ae80e553292f73f9464b1dbbd6537",
+      "url": "/game-design/mathematics-for-game-designers/graphs-paths-and-reachability/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise.md",
+      "sha256": "7f8c6ac840c1b257e59a1c088ce8567d41008ff89fe7d117017fff8abe81cf3a",
+      "url": "/game-design/mathematics-for-game-designers/game-mathematics-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Mathematics for Game Designers/Mathematics for Game Designers.md",
+      "sha256": "960e1e70a31bdc392819d0081dc928dc08e3e50f8ca1a3f02c69850e2923120b",
+      "url": "/game-design/mathematics-for-game-designers/mathematics-for-game-designers/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
