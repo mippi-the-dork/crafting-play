@@ -654,6 +654,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals.md",
+      "sha256": "340b06f4ff7fd19b67d81be08b734974098bd9dc9f98501ecd566fd4a5eddae1",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Framing and Composition.md",
+      "sha256": "23732800a3ca748c95588ab7c506a425d32346fbb17e88f001c9ef3b612b9170",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-framing-and-composition/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control.md",
+      "sha256": "7d5ebed38cef86fb9445e04b2157fd7bf717395d55a4696294b1dd2ca067023a",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-assistance-and-player-control/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion.md",
+      "sha256": "65d4782abb400bfb7f8cf290bc123210dd7dc3ec386573f14ef3eb656b769b65",
+      "url": "/game-design/camera-movement-and-traversal-design/camera-collision-and-occlusion/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility.md",
+      "sha256": "0c1414cab91228dc9adfd54b69ab5f28d7bdd9b4390066d1fc5a7eea3efd8eec",
+      "url": "/game-design/camera-movement-and-traversal-design/motion-comfort-and-accessibility/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/First-Person Camera Design.md",
+      "sha256": "cc098bfaedb66339d80c7cf840b2491a31dd3c4d8fe3fbe538dfa5c96de54543",
+      "url": "/game-design/camera-movement-and-traversal-design/first-person-camera-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Second-Person Camera Design.md",
+      "sha256": "80e735bc4ae653ea79fcafef62edb2460d664d5c5f2dcf6d5e8c57a809e230d7",
+      "url": "/game-design/camera-movement-and-traversal-design/second-person-camera-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Third-Person Camera Design.md",
+      "sha256": "67324d451eb16b89e1cf95944ba39702c5a444c3806119536d2f7069a8cbd4df",
+      "url": "/game-design/camera-movement-and-traversal-design/third-person-camera-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras.md",
+      "sha256": "1de7385b7cb49d372fe56ec79d65a2093546e90a5fed6e96f19da5505076ce6a",
+      "url": "/game-design/camera-movement-and-traversal-design/top-down-side-scrolling-and-fixed-cameras/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

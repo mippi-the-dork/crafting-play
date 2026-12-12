@@ -1448,5 +1448,266 @@
       "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
       "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
     }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals.md": {
+    "sha256": "340b06f4ff7fd19b67d81be08b734974098bd9dc9f98501ecd566fd4a5eddae1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Projection, FOV axis, depth and perspective/control distinctions.",
+      "depth": "Zoom versus translation and aspect ratio trade-offs.",
+      "application": "Matched subject-size and edge-of-view fixtures.",
+      "examples": "Height 5.7735 m; doubled coverage FOV 98.2132°; aspect widths 7.698/10.264/13.472 m.",
+      "verification": "Projection arithmetic verified; actual recognition tests are learner tasks.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "External references inventoried in pass 74; exact claim-level evidence not fully established.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Framing and Composition.md": {
+    "sha256": "23732800a3ca748c95588ab7c506a425d32346fbb17e88f001c9ef3b612b9170",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Recognizable cue distinguished from nominal visibility and decision time.",
+      "depth": "Framing, subject priority, screen coordinates and rearward visibility.",
+      "application": "Intersection approach and cue-recognition fixtures.",
+      "examples": "4 m reveal at 4 m/s with .8 m stop gives .8 s; cue distances 2.8/4.8 m.",
+      "verification": "Paper budgets checked; no human recognition study asserted.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "11 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "Original fictional examples and elementary geometry or design reasoning; no externally attributed claims.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control.md": {
+    "sha256": "7d5ebed38cef86fb9445e04b2157fd7bf717395d55a4696294b1dd2ca067023a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Manual ownership, grace intervals and exponential follow distinguished.",
+      "depth": "Authority, cancellation, moving target lag and angle wrap.",
+      "application": "Recenter interruption trace and stationary/moving target comparison.",
+      "examples": "Steady lag 1.1542 m; old error 27° at .8 s; final alignment 1.9333 s.",
+      "verification": "Independent arithmetic and trace reviewed; actual arbitration implementation not tested.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "9 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "Original fictional examples and elementary geometry or design reasoning; no externally attributed claims.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion.md": {
+    "sha256": "65d4782abb400bfb7f8cf290bc123210dd7dc3ec386573f14ef3eb656b769b65",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Hard legality, information exposure and visibility treated separately.",
+      "depth": "Bounded fallback, hysteresis and retraction vs extension.",
+      "application": "Three-pose eligibility and five-update scalar recovery fixture.",
+      "examples": "Executed scalar recovery sequence 1/1.4/1.2/1.2/1.6 m.",
+      "verification": "Scalar fixture verified; actual collision query and fallback not exercised.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "10 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "Original fictional examples and elementary geometry or design reasoning; no externally attributed claims.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility.md": {
+    "sha256": "0c1414cab91228dc9adfd54b69ab5f28d7bdd9b4390066d1fc5a7eea3efd8eec",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Stored preference, effective settings and presentation authority distinguished.",
+      "depth": "Settings combinations, persistent preferences and alternate cues.",
+      "application": "Sprint/landing/handoff/reveal and cue recognition fixtures.",
+      "examples": "Reviewed explicit guard-break cue combinations and settings persistence scenarios; hypothetical only.",
+      "verification": "No actual accessibility participant study or settings implementation verified.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "10 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "External references inventoried in pass 74; exact claim-level evidence not fully established.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/First-Person Camera Design.md": {
+    "sha256": "cc098bfaedb66339d80c7cf840b2491a31dd3c4d8fe3fbe538dfa5c96de54543",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes aim query, action path, posture and viewmodel.",
+      "depth": "FOV response, camera height, clearance and device units.",
+      "application": "Clearance lane, aim obstruction and turn-rate fixtures.",
+      "examples": "1.1 m crouch fits 1.4 m ceiling; 1.8 m standing fails; muzzle x=.3 at y=2; turn .75 s.",
+      "verification": "Ideal geometry checked; actual shot and collision policy not implemented.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "Original fictional examples and elementary geometry or design reasoning; no externally attributed claims.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Second-Person Camera Design.md": {
+    "sha256": "80e735bc4ae653ea79fcafef62edb2460d664d5c5f2dcf6d5e8c57a809e230d7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Working definition separates controlled subject and observer.",
+      "depth": "Observer identity, visibility, input basis and transfer policy.",
+      "application": "Robot/worker observer turn and loss fixtures.",
+      "examples": "45° observer components 2.8284 each at speed 4 m/s.",
+      "verification": "Vector calculation checked; observer transfer and cited game sequence not executed.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "10 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "External references inventoried in pass 74; exact claim-level evidence not fully established.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Third-Person Camera Design.md": {
+    "sha256": "67324d451eb16b89e1cf95944ba39702c5a444c3806119536d2f7069a8cbd4df",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Acquisition and retention thresholds use explicit measurement origins.",
+      "depth": "Parallax, aim preservation, lock identity and rig lag.",
+      "application": "Shoulder switch, corner and lock fixtures.",
+      "examples": "Four lock cases verified; pure delay 1.2 m; shoulder angle 2.8624°.",
+      "verification": "Paper geometry and eligibility checked; actual camera and lock implementation not tested.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "External references inventoried in pass 74; exact claim-level evidence not fully established.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras.md": {
+    "sha256": "1de7385b7cb49d372fe56ec79d65a2093546e90a5fed6e96f19da5505076ce6a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Projection independent of constrained view; stateful camera window.",
+      "depth": "Look-ahead/rearward trade-off, shared screen and view cuts.",
+      "application": "Five-position window trace and clamp exercise.",
+      "examples": "Executed centers 0/0/2/2/0; screen 50/60/65/40/35%; warning travel 3.25/2 s.",
+      "verification": "Scalar window rules verified; rendered game behavior not tested.",
+      "readability": "Current source and pass 69–70 editorial revisions reviewed for terminology, structure and scope.",
+      "integration": "6 wiki occurrences checked against current repository tree; 0 unresolved; 0 heading fragments pending.",
+      "references": "External references inventoried in pass 74; exact claim-level evidence not fully established.",
+      "presentation": "Direct rendered review pending; capture request is not an approval.",
+      "completeness": "Covers stated instructional scope, trade-offs, examples, practical fixtures and linked related material."
+    }
   }
 }

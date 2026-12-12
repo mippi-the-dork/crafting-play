@@ -347,3 +347,8 @@ CI 691 failed only the browser smoke audit (261 page/viewport checks, 174 labs, 
 ## Movement and controls maturity pass 77
 
 CI 692 succeeded. Reviewed eight movement/control notes using passes 67–68 source evidence and current chapter source; refreshed Acceleration Deceleration and Momentum and registered seven new assessments. Checked 72 wiki target occurrences against current tree (0 unresolved). Recomputed representative movement, jump, response curve, stopping and margin calculations. 67/80 criteria satisfied across this batch; presentation pending for all, external references pending for two, further executable rule/model checks pending for three. Added seven hash-bound capture requests; existing acceleration capture fingerprint confirmed. 50 assessments, 423/500 nominal satisfied criteria, not a regenerated current-source register. No public status changes. Three XLSX workbook execution checks remain deferred. Pass 76 diagnostic only. Current CI pending.
+
+
+## Camera and perspective maturity pass 78
+
+CI 693 succeeded. Registered nine camera and perspective source assessments using passes 69–70 and current source. Checked 80 wiki target occurrences (0 unresolved paths), independently recomputed projection, cue budgets, follow lag, interruption timing, scalar recovery, parallax and camera window traces. 70/90 criteria satisfied; direct presentation pending throughout, external claim verification and executable behavior pending where noted. Nine hash-bound presentation capture requests added. 59 records, 493/590 nominal satisfied criteria, not a regenerated current-source register. No public status changes. Current CI pending.
