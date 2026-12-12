@@ -60,3 +60,8 @@ Inspected all 28 notes for HTTP(S) references; 11 notes contain external links (
 | Don Norman, The Design of Everyday Things and Affordances and Design | Author site and publisher listings confirm revised book and public essay; full book not inspected. |
 
 No publication approvals asserted. Remaining limitations include exact legacy destination access, book chapter inspection, video playback, and claim-level review of partially verified sources.
+
+
+## Unlinked bibliography and section reconciliation, pass 81
+
+Verified five previously unlinked resources: Epic Motion Warping documentation (https://dev.epicgames.com/documentation/unreal-engine/motion-warping-in-unreal-engine), Jonathan Cooper's second edition Game Anim (https://www.gameanim.com/book/), Travis McIntosh's GDC 2010 Uncharted session (https://www.gdcvault.com/play/1012451/Animation-and-Player-Control-in), Paul McComas and Jason Sanmiya's GDC 2010 FIFA session (https://www.gdcvault.com/play/1012577), and Matthew Harris's GDC 2018 Vehicle Feel Masterclass (https://www.youtube.com/watch?v=n_A0RqeGado). Game Developer's https://www.gamedeveloper.com/design/video-balancing-accessibility-with-depth-to-make-vehicles-feel-great corroborates camera/input coverage. Epic documentation supports the warp-window and target-transform description. Metadata and topic verification only for books and talks; playback and full book contents not inspected. Kept reference ratings pending conservatively. All six pending source section links match exact headings; three integration criteria resolved. No public note changes.

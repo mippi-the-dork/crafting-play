@@ -1721,7 +1721,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pass"
@@ -1733,7 +1733,7 @@
       "examples": "Checked approved widths 0.8 and 1.2 m; 1 m passage only meets A's margin.",
       "verification": "Paper geometry checked; motion handoff not executed.",
       "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
-      "integration": "13 wiki occurrences checked against current repository tree; 0 unresolved paths; 1 heading fragments pending.",
+      "integration": "13 wiki occurrences checked against current repository tree; 0 unresolved paths; 1 heading fragments pending. Pass 81: all 1 previously pending section fragments matched exact destination Markdown headings at commit 04664fc98965872bb9d85736179c968ea1237ed6. No unresolved source targets. Rendered anchor interaction not manually tested.",
       "references": "Epic root motion documentation; earlier link inventory only.",
       "presentation": "Direct rendered review pending; capture requested.",
       "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
@@ -1837,7 +1837,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pass"
@@ -1849,8 +1849,8 @@
       "examples": "Checked .6 m unfulfilled displacement, 96/160/224/320 ms clip landmarks and 199/200/201 ms cancellation outcomes.",
       "verification": "Paper timing checked; actual animation event and motion authority untested.",
       "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
-      "integration": "12 wiki occurrences checked against current repository tree; 0 unresolved paths; 3 heading fragments pending.",
-      "references": "Unlinked Epic Motion Warping, Cooper, McIntosh, McComas/Sanmiya references need bibliographic verification.",
+      "integration": "12 wiki occurrences checked against current repository tree; 0 unresolved paths; 3 heading fragments pending. Pass 81: all 3 previously pending section fragments matched exact destination Markdown headings at commit 04664fc98965872bb9d85736179c968ea1237ed6. No unresolved source targets. Rendered anchor interaction not manually tested.",
+      "references": "Pass 81: official Epic Motion Warping documentation https://dev.epicgames.com/documentation/unreal-engine/motion-warping-in-unreal-engine confirms target transforms and warping windows; author book page https://www.gameanim.com/book/ confirms Cooper second edition; GDC 2010 listings https://www.gdcvault.com/play/1012451/Animation-and-Player-Control-in and https://www.gdcvault.com/play/1012577 confirm titles and speakers. Further-reading metadata verified; complete book and playback not inspected.",
       "presentation": "Direct rendered review pending; capture requested.",
       "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
     }
@@ -1879,7 +1879,7 @@
       "verification": "Ideal equations checked; actual vehicle controller and handling tests not run.",
       "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
       "integration": "8 wiki occurrences checked against current repository tree; 0 unresolved paths; 0 heading fragments pending.",
-      "references": "Unlinked Matthew Harris GDC session attribution/title needs verification before approval.",
+      "references": "Pass 81: GDC 2018 official session listing https://gdcvault.com/browse/gdc-18?keyword=Vehicle+Feel+Masterclass and official video https://www.youtube.com/watch?v=n_A0RqeGado confirm Matthew Harris, Criterion Games, title and year. https://www.gamedeveloper.com/design/video-balancing-accessibility-with-depth-to-make-vehicles-feel-great corroborates input and camera coverage. Playback not inspected.",
       "presentation": "Direct rendered review pending; capture requested.",
       "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."
     }
@@ -2011,7 +2011,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pending",
       "presentation": "Pending",
       "completeness": "Pass"
@@ -2023,7 +2023,7 @@
       "examples": "Verified coverage of all other 27 discipline notes in chapter table.",
       "verification": "Navigation and prior exercise evidence reviewed; linked interactive behavior not rechecked.",
       "readability": "Reviewed current source with prior pass 70–72 editorial evidence; practical terminology, scope and structure.",
-      "integration": "65 wiki occurrences checked against current repository tree; 0 unresolved paths; 2 heading fragments pending.",
+      "integration": "65 wiki occurrences checked against current repository tree; 0 unresolved paths; 2 heading fragments pending. Pass 81: all 2 previously pending section fragments matched exact destination Markdown headings at commit 04664fc98965872bb9d85736179c968ea1237ed6. No unresolved source targets. Rendered anchor interaction not manually tested.",
       "references": "Eight further-reading entries including unlinked books/talks; exact bibliography and access pending.",
       "presentation": "Direct rendered review pending; capture requested.",
       "completeness": "Supports stated bounded instructional scope with method, examples, trade-offs and related resources."

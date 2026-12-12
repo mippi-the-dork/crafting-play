@@ -362,3 +362,8 @@ CI 694 in progress at initial check. Registered remaining eleven 3Cs assessments
 ## Presentation evidence packaging pass 80
 
 CI 695 succeeded: 339 page/viewport checks, 174 lab checks, 12 downloads, zero browser issues. Presentation artifact 16607989285 contains 210 full-page screenshots and 1493 sections across 70 requested pages, approximately 380 MB compressed. Direct visual inspection was blocked by artifact access; no presentation approvals recorded. Added grouping of original-resolution article sections by discipline and viewport, with source-bound manifests and a lightweight index; CI packages these into viewport-specific artifacts containing discipline ZIPs, retaining the complete original artifact. Added a packaging regression test for grouping, source identity and crop availability. New tests and CI not yet executed at commit time. This changes evidence delivery only, not browser thresholds, publication criteria or page content. Current CI pending.
+
+
+## Reference and integration reconciliation pass 81
+
+CI 696 in progress at initial check. Verified all six outstanding source section fragments against exact destination headings at 04664fc98965872bb9d85736179c968ea1237ed6; three integration criteria now pass. Confirmed five unlinked animation/vehicle resources through official listings, author site and Epic documentation; recorded URLs and limitations in reference review and assessment evidence. References remain pending until remaining claim/access requirements are resolved. No public source modifications or presentation approvals. 70 assessed records, 577/700 nominal satisfied criteria; 3Cs 221/280. Three XLSX execution checks deferred. Current CI pending.
