@@ -116,3 +116,24 @@ Evidence of leaked ownership:
 Run the trace with actors arriving in reversed order. Repeat it after saving and restoring a relevant world state if reservations survive a save. An animation playing on an actor isn't sufficient evidence of a valid claim. Inspect the slot owner and the actor's activity together.
 
 See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] for situations where the resource is a permission to act rather than a physical place.
+
+
+## Compare reservation time with useful occupancy
+
+A fictional service counter has one slot. Each agent takes two beats to approach it and two beats to use it. A claim acquired at the beginning of beat one reserves the slot during approach and use; it is released at the end of beat four. A second agent requests the slot at the beginning of beat two.
+
+| Beat | Slot state | First agent | Second agent |
+|---:|---|---|---|
+| 1 | Reserved | Approach | Ordinary work |
+| 2 | Reserved | Approach | Request denied |
+| 3 | In use | Service | Ordinary work |
+| 4 | In use until end | Service completes | Ordinary work |
+| 5 | Reserved again | Ordinary work | Approach begins |
+
+Only two of the first four beats involve visible service, but all four occupy the slot's claim capacity. Under identical uninterrupted demand and immediate reassignment, the slot can complete one service every four beats, not one every two.
+
+If the approach takes four beats instead of two, the cycle becomes six beats. The visible service duration hasn't changed, but reservation throughput has. This may explain why a busy settlement has idle-looking objects and many agents unable to use them.
+
+An alternative policy might reserve only on arrival. That can improve utilization when approach times are long, but multiple agents may travel to the same slot and discover that it has been taken. Compare wasted travel, waiting, visible congestion and service completion rather than assuming either policy is always better.
+
+See [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules|routine scheduling]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|rates and time]].

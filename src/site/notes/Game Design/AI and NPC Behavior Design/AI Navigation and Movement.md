@@ -84,3 +84,23 @@ Reaching a point near a chair doesn't mean an NPC is ready to sit. The action ma
 Craig Reynolds' *Steering Behaviors For Autonomous Characters* (GDC 1999) separates steering from higher-level goals and lower-level locomotion. A route, movement request and physical motion are distinct responsibilities.
 
 Build a small navigation fixture with a narrow passage, a conditional door, a blocked goal and two agents approaching from opposite directions. Record route status, movement status and the final action result. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].
+
+
+## Account for the time spent waiting at a conditional link
+
+A station attendant must reach a service counter. The direct route requires two seconds of travel to a gate, a wait for the gate to open and one second of travel after it opens. The alternate route takes six seconds from the starting position. Both routes are initially discoverable; the attendant may wait at the gate.
+
+Assume the gate's opening time is known and measured from departure. Passing becomes legal at that exact time. There are no other delays.
+
+| Gate opens at | Direct arrival | Alternate arrival | Earlier arrival |
+|---:|---:|---:|---|
+| 1 s | 3 s | 6 s | Direct |
+| 4 s | 5 s | 6 s | Direct |
+| 5 s | 6 s | 6 s | Tie |
+| 8 s | 9 s | 6 s | Alternate |
+
+The direct arrival time is the later of gate arrival and opening time, plus the remaining travel time. Waiting and approach travel can overlap in the calculation because the gate may open while the attendant is still approaching.
+
+Now suppose the opening time is unknown rather than merely late. Do not invent a guaranteed arrival estimate. Specify whether the attendant tries the gate with a bounded wait, takes the known alternate or requests updated information. If it changes route after reaching the gate, recalculate from that position rather than reusing the six-second departure estimate.
+
+The route search is only one part of the problem. Interaction duration, gate availability, agent clearance and arrival tolerance all contribute to whether the service can actually begin. Use [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects|interaction requirements]] to establish a representative test.

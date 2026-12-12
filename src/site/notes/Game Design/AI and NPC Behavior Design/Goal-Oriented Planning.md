@@ -99,3 +99,23 @@ This is a simplified method overview, not a full HTN search graph. Troy Humphrey
 During planning, the system may simulate the effect HasKey = true. That doesn't give the character a key in the actual world. At execution, the pickup must still succeed under the real rules.
 
 Record which plan was selected, which primitive is executing, what effect was expected and why execution failed. If a plan is invalidated, consider a bounded replan or fallback rather than repeatedly discarding work every decision update. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].
+
+
+## Replan from committed progress and the remaining budget
+
+A fictional maintenance drone starts with five work units and needs to restore a terminal. It can collect a replacement module for two units, install it for two units, or perform a direct repair for five units. Installation requires a held module and an accessible terminal. Direct repair requires an accessible terminal but no module. All costs are paid on successful completion; rejected actions spend nothing.
+
+Initially both routes are available. Collect and Install costs four units, so it is preferred to Direct Repair. After collection, access to the terminal is temporarily blocked. The drone has three units and still holds the module.
+
+| State | Remaining budget | Lowest-cost completion |
+|---|---:|---|
+| Initial, terminal accessible | 5 | Collect, Install (4) |
+| Module collected, access blocked | 3 | None until access returns |
+| Module collected, access restored | 3 | Install (2) |
+| Module lost, access restored | 3 | None within remaining budget |
+
+The original four-unit plan is no longer the relevant comparison after collection. Two units are already spent, and collecting a second module would waste resources if the first remains usable. Conversely, the direct repair is no longer affordable simply because it was an eligible alternative at the beginning.
+
+For this fixture, no activity restores work units. Waiting for access to return doesn't spend units, but a production encounter may impose a deadline or another cost for waiting. Include that condition in the represented state if it matters to success.
+
+Before requesting more sophisticated planning, check whether the action definitions preserve completed effects and actual remaining resources. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|agent knowledge]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-based reachability]].

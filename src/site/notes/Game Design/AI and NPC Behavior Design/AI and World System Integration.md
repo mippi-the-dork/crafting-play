@@ -41,7 +41,7 @@ Build a fixture that advances the alarm state while agents are active and inacti
 
 A story scene may require a character to reach a destination or be available for dialogue. Define how it interacts with ongoing behavior. Interruptions may be allowed, deferred or resolved through a fallback. Don't let a quest advance to a state that requires an NPC who has already been permanently removed unless recovery is designed.
 
-Use [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]], [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|simulation boundaries]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]]. The two practica in this revision model route availability and limited agent knowledge separately so their results can be inspected before combining them in a build.
+Use [[Game Design/World Design and Environmental Systems/Environmental State and Persistence\|environmental persistence]], [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries\|simulation boundaries]], [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest states]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|agent knowledge]]. The [[Game Design/World Design and Environmental Systems/World Design Practice Exercise|Tidebreak Basin]] and [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise|Gatehouse Watch]] exercises model route availability and limited agent knowledge separately so their results can be inspected before combining them in a build.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
@@ -84,3 +84,22 @@ Before changing the AI behavior, identify what the environment provides and what
 For one prototype rule, let the creature investigate the sound and stop at a reachable point if the destination is blocked. Do not assume this is the existing Marsh Warden rule. It is a separate proposal to test. Decide what the creature should do next, how a player reads its response and whether the gate is actually safe.
 
 Run the same lure placement in two layouts. If the creature fails only in one, check navigation and placement constraints before making the lure stronger. See [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification#Test one creature behavior in two layouts\|the AI test]] and [[Game Design/World Design and Environmental Systems/World Design Documentation and Production#Specify shared spatial assumptions\|the world handoff example]].
+
+
+## Reconcile persistent conditions without replaying completed effects
+
+A fictional market has an open or closed state and a one-time compensation grant for each accepted closure operation. The market closes under operation A while an attendant is inactive. It later reopens. The attendant becomes active after reopening.
+
+| Event | Authoritative market state | Compensation grants |
+|---|---|---:|
+| Close operation A accepted | Closed | 1 |
+| Duplicate notification for A | Closed | 1 |
+| Market reopens | Open | 1 |
+| Attendant activates | Open | 1 |
+| Close operation B accepted | Closed | 2 |
+
+The attendant should resume a routine compatible with the open market on activation. It should not replay the obsolete closure gesture or award another compensation grant merely because it has encountered a historical notification.
+
+This fixture deliberately permits a new grant for a distinct accepted closure. If compensation is instead limited to once per day or quest, that is a different rule requiring its own identity and persistence policy. Reconciliation must read the authoritative current condition and preserve already committed results.
+
+Test a duplicate operation, activation during closure, activation after reopening and restoration from a saved state. Record the market state, accepted operation identities and grant count separately from the attendant's animation or routine. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]].

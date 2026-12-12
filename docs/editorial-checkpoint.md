@@ -472,3 +472,8 @@ CI 713 in progress at initial check. Inventoried 25 chapters; expanded first fou
 ## AI perception, memory and decision models editorial pass 99
 
 CI 714 in progress at initial check. Expanded five chapters (9/25 AI discipline). Added sample-rate versus elapsed evidence comparison, delayed report validity, stale completion identity, reactive versus memory sequence requirement invalidation, and utility score difference/switching margin examples. Replaced redundant ASCII tree with compact priority table while preserving existing vertical Mermaid. 28 independently executed paper-model assertions passed; 10 contextual link occurrences resolve against current tree. No actual engine, participant or rendered inspection claimed. Existing references and public statuses preserved. Current CI pending. Next: goal-oriented planning, navigation, affordances and world integration.
+
+
+## AI planning, navigation, affordances and world integration editorial pass 100
+
+CI 715 in progress at initial check. Expanded four chapters (13/25 AI discipline). Added remaining-budget replanning, conditional-link arrival timing, reservation throughput, and persistent market reconciliation with one-time operation grants. Replaced outdated practica wording with contextual links to both exercises. 13 independently executed paper-model assertions passed; 10 new contextual wiki occurrences resolve against current tree. No runtime AI, navigation, save/restore or participant tests claimed. Existing references and public statuses preserved. Current CI pending. Next: stealth detection, combat AI, group coordination and companion behavior.
