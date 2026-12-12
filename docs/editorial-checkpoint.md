@@ -327,3 +327,8 @@ Full source review of five specialized traversal, animation and vehicle chapters
 ## 3Cs consolidation pass 72
 
 Completed source review of all 28 Camera, Movement and Traversal Design notes. Five final pages improved with 23 targeted replacements and one section-order correction: view source versus framed subject, braking budget and ownership, mode arbitration and completion eligibility, production approval and measurement boundaries, Switchback Yard single-slot buffer and support semantics, vertical Mermaid replacing ASCII course schematic, and complete discipline chapter table including animation and vehicles. Independently executed all eight paper timing cases, checked landing coordinates, speed intervals, raised platform crossings, camera lead, stopping budgets and braking requirements. Timing model independently transcribed from the revised paper contract, not game runtime. CI 688 pending at initial check. No new maturity approvals or public status changes. Current CI pending.
+
+
+## Mathematics reference verification pass 73
+
+Inspected all 19 mathematics notes for external HTTP(S) references; seven notes contain links, 13 distinct existing destinations. Verified author-hosted book chapters and named sections, original timestep and graph-search articles, interactive linear algebra authorship, and official educational resource listings. Retained Jorge Rodriguez's playlist and added creator channel fallback; added official Desmos calculator guide. Recorded source-specific evidence and access limitations in docs/reference-review.md. Video playback, interactive external tools and complete claim-level verification not performed. No public status or maturity changes. Current CI pending.

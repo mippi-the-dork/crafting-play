@@ -43,13 +43,13 @@ These are resources you can work through alongside Crafting Play. Some teach mat
 
 | Resource | Best for |
 |---|---|
-| [Math for Game Developers](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My), Jorge Rodriguez | A wide range of game-development math, from character movement and vectors through geometry, matrices, pathfinding and probability. Jorge is a friend of mine and this series is well worth checking out. |
+| [Math for Game Developers](https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My), Jorge Rodriguez | A wide range of game-development math, from character movement and vectors through geometry, matrices, pathfinding and probability. Jorge is a friend of mine and this series is well worth checking out. If the playlist doesn't load, his [official channel](https://www.youtube.com/channel/UCEhBM2x5MG9-e_JSOzU068w) also organizes the lessons by topic. |
 | [Immersive Linear Algebra](https://immersivemath.com/ila/index.html), J. Ström, K. Åström and T. Akenine-Möller | An interactive book. Manipulate vectors and figures to see what dot products, cross products, matrices and linear mappings actually do. |
 | [Math for Game Devs](https://www.youtube.com/watch?v=MOYiVLEnhrw), Freya Holmér | A longer video course with assignments. Start with vectors, normalization, distance and directional triggers, then work through the rest of the series. |
 | [3Blue1Brown](https://www.3blue1brown.com/), Grant Sanderson | Visual explanations. Look for *Essence of Linear Algebra* and *Essence of Calculus* if the equations make sense on paper but you're struggling to picture what they mean. |
 | [Red Blob Games](https://www.redblobgames.com/), Amit Patel | Interactive explanations of pathfinding, grids, noise and map generation. Great for world, level, procedural and AI design. |
 | [Khan Academy: Statistics and Probability](https://www.khanacademy.org/math/statistics-probability), Khan Academy | Practice calculating probabilities, expected values and variance with guided exercises. Useful for loot, combat outcomes and balance models. |
-| [Desmos Graphing Calculator](https://www.desmos.com/calculator), Desmos | Plot functions, compare easing and progression curves, adjust parameters and inspect intersections without building a prototype first. |
+| [Desmos Graphing Calculator](https://www.desmos.com/calculator), Desmos | Plot functions, compare easing and progression curves, adjust parameters and inspect intersections without building a prototype first. The [official calculator guide](https://help.desmos.com/hc/en-us/articles/202529279-Desmos-Graphing-Calculator-User-Guide) explains how to use sliders and tables. |
 
 Try one exercise while using each resource. Draw a vector from an enemy to its target, graph two reward curves or make a tiny weighted route graph. Change a value and predict what will happen before you look at the result.
 
