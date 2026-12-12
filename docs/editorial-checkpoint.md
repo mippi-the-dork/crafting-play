@@ -437,3 +437,8 @@ CI 706 in progress at initial check. Reviewed three additional Combat Design cha
 ## Enemy roles, group composition, boss phases and combat pacing editorial pass 92
 
 CI 707 in progress at initial check. Reviewed four more Combat Design chapters (15/20). Added decision stability/hysteresis fixture, attack permission versus active effect overlap, one-time boss threshold consequences and pressure-end anchored recovery. 13 independently executed paper-model assertions passed; 7 new contextual wiki occurrences resolved against current tree. No actual AI, save/restore or engine implementation verification claimed. Existing references and public statuses unchanged. Current CI pending. Next: combat game feel, balancing and tuning, production, playtesting and Clearance Drill.
+
+
+## Combat game feel, balance, production, playtesting and Clearance Drill editorial pass 93
+
+CI 708 in progress at initial check. Completed remaining five chapters (20/20 Combat Design editorial source review). Added impact hold and buffer expiry, weighted damage breakpoints, shared contact contract change review, commitment-conditioned playtest denominators and verified resolution-order variant. Independently enumerated original Clearance Drill, higher near damage, free guard, movement reward and retaliation-order variants. Existing published counts matched. Retaliation variant: 113 wins, 97 defeats, 4055 timeouts, 20 distinct winning terminal states. 18 independent assertions passed; 10 new contextual wiki occurrences resolve. No actual engine, participant or rendered verification claimed. Existing references and public statuses preserved. Current CI pending. Next: combat interactive model checks, reference reconciliation and maturity assessment batches.

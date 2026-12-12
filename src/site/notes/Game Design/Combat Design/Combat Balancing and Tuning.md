@@ -121,6 +121,25 @@ damage-breakpoints
 
 Against 60 health, 19 damage requires four hits. At 20 damage, three hits suffice. With a half-second interval, first-hit-to-defeat time drops from 1.5 seconds to one second. A different target health may eliminate that benefit. The timing convention differs from the worksheet below, which includes the interval before the first hit. Record the chosen convention before comparing results.
 
+## Measure the distribution of breakpoints, not just a representative enemy
+
+Suppose the game's three fictional enemy types have integrity values 35, 48 and 61. Their proportions in an authored encounter sample are 50%, 30% and 20%. Every accepted pulse deals constant damage, there is no healing, and each hit spends one unit of ammunition.
+
+| Enemy integrity | Hits at 11 damage | Hits at 12 damage | Hits at 13 damage |
+|---:|---:|---:|---:|
+| 35 | 4 | 3 | 3 |
+| 48 | 5 | 4 | 4 |
+| 61 | 6 | 6 | 5 |
+| Weighted hits per enemy | 4.7 | 3.9 | 3.7 |
+
+The first increase saves one hit against 80% of the sample. The second saves one hit against only 20%. The same one-point increase has different aggregate consequences because it crosses different breakpoints.
+
+The weighted result describes this authored sample under the declared assumptions. It is not a predicted player hit rate or observed campaign ammunition consumption. Actual encounters may include misses, other tools, protection, shared damage or enemies the player chooses not to defeat.
+
+Repeat the comparison by encounter family, difficulty and relevant loadout. If the distribution changes over progression, do not tune every enemy against the early-game average. Record the sample and weighting so another designer can reproduce the calculation.
+
+Use [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|weighted outcomes]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|resource management]] to investigate the downstream cost of each saved action.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

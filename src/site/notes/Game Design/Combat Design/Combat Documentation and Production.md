@@ -94,6 +94,24 @@ Write a rejection matrix as well as the accepted path. At minimum test invalid t
 
 A programmer can choose how best to represent these rules. Design should own the expected player-facing behavior. Follow the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs contract]] for shared controller and camera changes, and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|state ownership]] for tracking which system resolves each effect.
 
+## Keep authored intent separate from a shared runtime contract
+
+Suppose a quick attack and a charged attack both depend on the shared rule that an accepted contact consumes the attack's per-target budget. A designer requests that blocked contacts no longer consume this budget for the charged attack.
+
+| Scope of proposed change | What needs review |
+|---|---|
+| Charged attack data | Whether an existing supported policy can express the intended behavior |
+| Shared contact resolver | Whether the change affects other attacks that use the same policy |
+| Animation and feedback | Whether repeated blocked contacts appear as distinct events or one sustained interaction |
+| Enemy defense | Whether a guard dropping during the active interval permits another accepted contact |
+| QA | Duplicate hurt regions, persistent overlaps, guard transitions and interruption |
+
+First establish whether the exception is specific to this tool or changes the meaning of a shared rule. If the existing system supports both policies, use the appropriate data option. If not, agree with engineering on the smallest reusable behavior that supports the requirement. Do not create a separate contact implementation merely because this attack needs a different parameter.
+
+Record the intended acceptance cases under a stable attack identifier and link the maintained shared contract. The designer should be able to adjust supported values without owning the collision code. Conversely, a new behavior that affects other actions needs review by the shared system owner.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|managing design changes]].
+
 ## Further reading
 
 - Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).

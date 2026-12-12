@@ -93,6 +93,23 @@ Check functional behavior with known starting conditions. Then observe players w
 
 Design reviews the experience, animation and audio help diagnose readable cues, QA isolates reproducible cases, and engineering verifies the hit implementation. See [[Game Design/Combat Design/Telegraphing and Combat Readability#Read the attack before choosing the defense\|the cross-discipline attack example]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes#Copy-ready decision record\|the decision record]].
 
+## Compare the same opportunity under different starting commitments
+
+A fictional combat test records twenty presentations of the same warning. Ten occur while the player is ready, and ten occur during a committed action. All twenty are recognized. The response window is the same in both conditions.
+
+| Starting condition | Recognized | Defense attempted | Defense succeeded |
+|---|---:|---:|---:|
+| Ready | 10 | 8 | 6 |
+| Committed | 10 | 8 | 2 |
+
+Both conditions have an 80% attempt rate. Success among attempts differs: 75% when ready and 25% when committed. The aggregate result is eight successes in sixteen attempts, or 50%. That aggregate conceals the difference associated with starting state.
+
+These are hypothetical event counts, not a controlled study or independent participant observations. A commitment may correlate with other factors such as positioning, enemy selection or experience. The table identifies a question, not a proven cause.
+
+For the next test, reproduce the same threat with known initial states. Record the identifying cue, current action, earliest legal defensive acceptance, actual request and protection time. If the response is impossible from a committed state under the intended rules, determine whether the player was expected to avoid the commitment earlier. Check what information was available at that earlier decision.
+
+See [[Game Design/Combat Design/Telegraphing and Combat Readability|cue and commitment budgets]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
+
 ## Further reading
 
 - Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).

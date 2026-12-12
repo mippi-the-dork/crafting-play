@@ -112,6 +112,24 @@ See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness
 
 For separating gameplay effect requirements from artistic implementation, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
 
+## Preserve the player's next input during impact feedback
+
+A fictional attack contacts at 200 ms of wall time and normally completes at 400 ms. A 50 ms impact hold freezes the attack's gameplay clock but does not freeze incoming input. The next action may start at 450 ms of wall time. A buffered request arrives at 350 ms, after the hold has ended.
+
+| Buffer lifetime | Expiry time | Available at readiness? |
+|---:|---:|---|
+| 80 ms | 430 ms | No |
+| 100 ms | 450 ms | Depends on expiry priority |
+| 120 ms | 470 ms | Yes |
+
+These cases use wall-time expiry. The middle case needs a declared boundary rule: if the request expires at the exact readiness time, does consumption or expiry resolve first? If the buffer uses a half-open validity interval, it has already expired.
+
+Without the gameplay hold, readiness is at 400 ms and all three requests remain valid. The hold has changed the opportunity to execute the next action, not just the impact's appearance. A visual-only hold does not change the readiness landmark, but it can still make that landmark difficult to read.
+
+Capture the accepted input, contact, hold start and end, action readiness and buffer consumption. Compare those events with the rendered pose and audible cues. Test the reduced-motion configuration separately, particularly if disabling the hold also changes the gameplay clock. If an option changes the action contract, record that difference rather than treating it as presentation-only.
+
+See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics|input buffering]] and [[Game Design/Combat Design/Attack Timing and Commitment|attack commitment]].
+
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).

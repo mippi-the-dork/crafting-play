@@ -226,3 +226,23 @@ These are exact counts of valid action histories under the stated rules, not pro
 Does movement become more interesting or simply more rewarding? The alternative may encourage relocation, which is the intended design question. It may also reduce the role of Recover. Ask a participant to explain when they chose each action, and compare a version where the new recovery is clearly communicated.
 
 For a follow-up, change the recovery back to zero and instead experiment with a different starting stamina. Don't combine two changes until you've examined their separate effects. See [[Game Design/Combat Design/Combat Loops and Decision Making\|combat decision loops]] and [[Game Design/Combat Design/Combat Balancing and Tuning\|balance]] for evaluating the result.
+
+
+## Check the resolution-order variant against the baseline
+
+The earlier simultaneous-retaliation variant changes only the terminal ordering. Enumerating its legal action histories produces the following comparison. Predict the result before revealing it.
+
+> [!example]- Verified enumeration
+>
+> | Result | Original | Retaliation also resolves on the winning beat |
+> |---|---:|---:|
+> | Win histories | 113 | 113 |
+> | Defeat histories | 97 | 97 |
+> | Timeout histories | 4,055 | 4,055 |
+> | Distinct winning terminal states | 20 | 20 |
+>
+> The terminal ordering changes outcomes or remaining integrity without changing the actions available before the last blow. This is an independent paper-model enumeration, not a measured player success rate.
+
+Compare a winning route that ends on an idle beat with one that ends in the threatened band during a pulse. Check whether the player's remaining integrity changes even when the result stays Win. Use the result to specify the intended reward for completing a threat before its response resolves.
+
+If you implement this variant, keep it separate from the original rule fixture. Do not silently change the published base model. See [[Game Design/Combat Design/Combat Documentation and Production|combat contracts]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-based enumeration]].
