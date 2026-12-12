@@ -25,7 +25,7 @@ The origin stays at (4, 2). Rotation changes the world direction of the local of
 
 A 3D engine may use different axes for forward and up than another engine. It may use a different handedness, which describes how its axes relate to orientation. A screen coordinate system often has y increasing downward. Don't copy a rotation or movement formula without checking these differences.
 
-A position includes the origin. A direction doesn't. Translating a camera changes where it is, not which way it points. Scaling can affect a displacement's length. When you only want a facing direction, use the appropriate orientation and normalize if needed.
+A position is measured relative to an origin. A displacement or direction describes a difference or orientation without a translation offset. Translating a camera changes where it is, not which way it points. Scaling can affect a displacement's length. When you only want a facing direction, use the appropriate orientation and normalize if needed.
 
 See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|transforms]] and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] for camera-relative movement and reference frame choices.
 
@@ -42,7 +42,7 @@ Clamp the combined input length to 1 if diagonals should have the same maximum s
 | (1, 1) | (-1, 1) |
 | (0, 0) | (0, 0) |
 
-For a pitched 3D camera, decide how to construct a ground-plane basis. Projecting the view forward onto the ground can produce a nearly zero vector when looking straight down. Define a fallback or use camera yaw. Don't normalize every nonzero analog input, since that would turn a gentle stick tilt into full-speed movement. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] and [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|Player Movement Fundamentals]].
+For a pitched 3D camera, decide how to construct an orthonormal ground-plane basis. Independently projecting and normalizing two camera axes does not necessarily leave them perpendicular. Derive the second axis from the first and the plane normal, or use a yaw-only basis. Projecting the view forward onto the ground can produce a nearly zero vector when looking straight down. Define a fallback or use camera yaw. Don't normalize every nonzero analog input, since that would turn a gentle stick tilt into full-speed movement. See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] and [[Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals\|Player Movement Fundamentals]].
 
 For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Mathematics for Game Designers]].
 
@@ -95,7 +95,7 @@ $$
 
 The character's movement animation may use relative walking speed while a world-space navigation check uses world velocity. Feeding the world velocity directly into both systems could make a stationary character appear to walk while being carried.
 
-This relationship applies to a purely translating frame. A rotating platform can also contribute velocity depending on the character's position relative to its rotation axis. Do not treat every point on a rotating platform as having identical world velocity.
+This relationship applies to a purely translating frame. A rotating platform can also contribute velocity depending on the character's position relative to its rotation axis. For example, a platform rotating at one radian per second contributes two meters per second of tangential speed at a point two meters from its axis, even when its origin is stationary. Do not treat every point on a rotating platform as having identical world velocity.
 
 Test standing still, walking with the platform, walking against it and leaving the platform. The last case requires a separate design rule: whether and how the character retains inherited velocity after detaching.
 

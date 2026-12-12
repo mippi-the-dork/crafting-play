@@ -6,7 +6,7 @@
 
 A character walks along a wall. You need to find a direction along the wall rather than directly into it. A surface normal describes a perpendicular direction from a surface. Cross products can help construct perpendicular directions in 3D.
 
-For a and b, the cross product a × b is perpendicular to both. Its magnitude is |a| × |b| × sin(theta), where theta is the angle between them. In the usual right-handed mathematical convention:
+For nonparallel, nonzero vectors a and b, the cross product a × b produces a nonzero vector perpendicular to both. Its magnitude is |a| × |b| × sin(theta), where theta is the angle between them. In the usual right-handed mathematical convention:
 
 | Vectors | Cross product |
 |---|---|
@@ -57,7 +57,7 @@ $$
 \mathbf{t}=\mathbf{v}-(\mathbf{v}\cdot\mathbf{n})\mathbf{n}
 $$
 
-If the desired direction is parallel to the normal, the tangent is zero. You need a fallback such as the last valid tangent or a suitable reference axis. Normalization cannot recover a direction from zero.
+If the desired direction is parallel to the normal, the tangent is zero. You need a fallback such as the last valid tangent or a suitable reference axis. Project the fallback onto the current surface and check its length before normalizing; a tangent from the previous surface need not be tangent to the new one. Normalization cannot recover a direction from zero.
 
 ### Practice problem
 
@@ -94,6 +94,6 @@ The triangle covers half of the 4 by 3 meter parallelogram. Its normal points ou
 | A, C, B | 6 m² | -z |
 | A, B, (2,0,0) | 0 m² | Undefined |
 
-This can help with surface sampling and procedural placement. Choosing triangles uniformly by index is not the same as choosing locations uniformly by area when the triangles have different sizes. A uniform-area sampler would select triangles with weights proportional to area and then sample uniformly within the selected triangle.
+This can help with surface sampling and procedural placement. Choosing triangles uniformly by index is not the same as choosing locations uniformly by area when the triangles have different sizes. A uniform-area sampler would select triangles with weights proportional to area and then sample uniformly within the selected triangle. Degenerate zero-area triangles receive zero weight. If every triangle has zero area, there is no surface area to sample.
 
 See [[Game Design/Mathematics for Game Designers/Weighted Random Selection|weighted selection]] and [[Game Design/Procedural Content Design/Procedural Content Design|procedural content design]].

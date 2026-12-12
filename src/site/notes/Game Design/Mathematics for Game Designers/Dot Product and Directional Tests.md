@@ -43,7 +43,7 @@ For a half-angle of 45 degrees, cos(45°) is approximately 0.7071. Use the unrou
 | (1, 1) | About 0.7071 | Yes, on boundary |
 | (-3, 0) | -1 | No |
 
-Total horizontal field of view here is 90 degrees, not 45. Check distance and line of sight separately. A 3D cone can be different from a horizontal field-of-view test because pitch affects the dot product. Specify whether to flatten the vectors onto a plane first.
+Total horizontal field of view here is 90 degrees, not 45. The cosine threshold method applies to half-angles from zero through 180 degrees; validate the authored angle rather than allowing cosine's periodicity to silently change the region. Check distance and line of sight separately. A 3D cone can be different from a horizontal field-of-view test because pitch affects the dot product. Specify whether to flatten the vectors onto a plane first. Normalize again after projection and handle a projected zero vector explicitly.
 
 Decide what happens at zero displacement or if the facing vector itself has zero length. Either makes the normalized directional comparison undefined. If you calculate an angle using inverse cosine, clamp a normalized dot product to [-1, 1] to protect against small floating-point errors. Often the threshold comparison is enough.
 
@@ -60,7 +60,7 @@ A shield protects a 120-degree horizontal arc centered on the defender's facing.
 | (0, 3) | 0 | No |
 | (-2, 0) | -1 | No |
 
-The incoming projectile's velocity can point in the opposite direction from the displacement to its origin. If your rule uses the incoming direction, reverse that velocity before comparing it with defender facing. A hit from an explosion might use the blast center instead.
+The incoming projectile's velocity can point in the opposite direction from the displacement to its origin. If your rule defines attack direction using the reverse of the projectile's velocity at impact, normalize that reversed vector before comparing it with defender facing. For a curved trajectory this is a local approach direction, not necessarily the direction to the original attacker. A hit from an explosion might use the blast center instead.
 
 Decide whether to sample facing at the moment of impact or at the beginning of an attack. A shield can look correct in a static test and still feel broken if you sample the wrong frame during a turn. Try both directions of the same attack in [[Game Design/Combat Design/Defense and Counterplay\|Defense and Counterplay]] and log the values in [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat\|Hitboxes Hurtboxes and Spatial Combat]].
 

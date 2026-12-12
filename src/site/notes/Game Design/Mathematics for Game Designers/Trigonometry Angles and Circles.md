@@ -10,7 +10,7 @@ In a mathematical 2D coordinate system with +x right, +y up and angles increasin
 
 ## Aim and distribute
 
-For eight directions, the angular step is 360° / 8 = 45°. Use a = i × 45° for i from 0 through 7. Convert each angle to radians if the math function expects radians. Don't include a ninth direction at 360°, because it repeats the first one.
+For eight directions, the angular step is 360° / 8 = 45°. Use a = i × 45° for i from 0 through 7. Convert each angle to radians if the math function expects radians. Don't include a ninth direction at 360°, because it repeats the first one. A radial pattern requires a positive integer count to compute its angular step; a count of zero should produce no directions.
 
 | Angle | Unit direction |
 |---:|---|
@@ -29,13 +29,13 @@ $$
 \Delta=((t-c+180)\bmod 360)-180
 $$
 
-Use a modulo operation that produces a nonnegative remainder. The reverse turn is -20 degrees. Exactly opposite directions give -180 degrees under this convention. Choose and document the tie behavior. [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]], [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|rotations]] use these relationships.
+Use a modulo operation that produces a nonnegative remainder. If your language's remainder operator can return a negative value, normalize it using ((x % 360) + 360) % 360, where x is the angle expression inside the modulo. The reverse turn is -20 degrees. Exactly opposite directions give -180 degrees under this convention. Choose and document the tie behavior. [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|camera framing]], [[Game Design/Combat Design/Ranged Combat Design\|ranged combat]] and [[Game Design/Mathematics for Game Designers/Transforms Matrices and Rotations\|rotations]] use these relationships.
 
 ## Build a fan of projectiles without duplicating the center
 
 An aimed attack fires five projectiles across a 60-degree arc, including both boundaries. Measured relative to the aim direction, the offsets should be -30, -15, 0, 15 and 30 degrees.
 
-For N projectiles including both ends of an arc of width W, with N at least 2, the offset of projectile i is -W/2 + i × W/(N - 1), for i from 0 through N - 1. If N is 1, place the shot at the center and avoid division by zero. If N is 0, create no shots. Use this fan formula for a width from zero up to but not including 360 degrees. A zero-width fan puts every shot on the same direction, which may or may not be intended.
+For an integer count N of projectiles including both ends of an arc of width W, with N at least 2, the offset of projectile i is -W/2 + i × W/(N - 1), for i from 0 through N - 1. If N is 1, place the shot at the center and avoid division by zero. If N is 0, create no shots. Use this fan formula for a width from zero up to but not including 360 degrees. A zero-width fan puts every shot on the same direction, which may or may not be intended.
 
 With four projectiles, the offsets are -30, -10, 10 and 30 degrees. There is no center shot. If the design requires one, choose an odd count or define a different pattern.
 

@@ -16,7 +16,7 @@ Its length is sqrt(3² + 4²) = 5 meters. Divide each component by 5 to get the 
 | A + displacement | Move a position by a displacement. |
 | Length of vector | Magnitude of the displacement or velocity. |
 | Normalize | Keep direction, change nonzero length to 1. |
-| Scalar multiplication | Scale the vector's magnitude (negative factors reverse direction). |
+| Scalar multiplication | Scale magnitude by the absolute value of the factor; a negative factor reverses a nonzero direction, and zero produces the zero vector. |
 
 A zero-length displacement has no direction. If the player is exactly at the enemy's position, choose an explicit fallback rather than dividing by zero. Sometimes the correct answer is to keep the last valid facing.
 
@@ -32,7 +32,7 @@ Distance between positions in open space isn't necessarily travel distance. Wall
 
 An NPC at (2, 1) wants to reach (5, 5). The remaining distance is 5 meters. If it moves 2 m/s and the next update advances 3 seconds, a naive movement request covers 6 meters and overshoots.
 
-For an unobstructed arrival rule, move by the lesser of remaining distance and speed × dt along the normalized direction. With a 3-second step, the desired displacement is (3, 4), which ends at the target. With a 0.5-second step, it is (0.6, 0.8).
+For an unobstructed arrival rule with nonnegative speed and elapsed time, move by the lesser of remaining distance and speed × dt along the normalized direction. At zero remaining distance, request zero movement instead of normalizing the displacement. With a 3-second step, the desired displacement is (3, 4), which ends at the target. With a 0.5-second step, it is (0.6, 0.8).
 
 Never set the NPC's position directly through walls merely because the target is nearby. This rule describes a desired movement before collision and navigation constraints are applied. If the target is moving, update the goal on the agreed schedule. A path may also require following intermediate points instead of the final straight-line direction.
 
@@ -101,7 +101,7 @@ The perpendicular projection of P onto the segment is Q, four meters from A and 
 | (-2, 0) | (0, 0) | 2 m |
 | (8, 1) | (6, 0) | $\sqrt{5}$ m |
 
-Clamping is what turns the infinite line into a finite segment. If the rail has zero length, avoid division by zero and treat it as the point A under this model.
+Clamping is what turns the infinite line into a finite segment. If the rail has zero length, avoid division by zero and treat it as the point A under this model. In a numerical implementation, also define a tolerance for effectively zero-length rails in the project's distance units.
 
 This is a geometric proximity test, not a complete attachment rule. A rail mechanic may also require compatible movement direction, clear space or a valid entry state. Use [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests|directional tests]] and [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests|intersection tests]] to specify those additional conditions.
 

@@ -26,7 +26,7 @@ Multiply the matrix by the column vector to get (0, 2). Translate it by (4, 3) t
 
 Euler angles depend on rotation order and can encounter gimbal lock, where parameters lose an independent rotation degree of freedom. Quaternions avoid that particular parameterization problem, but interpolation still requires care about normalization and choosing the intended arc. Prefer the engine's tested rotation operations rather than hand-writing the conversion.
 
-An inverse transform converts in the opposite direction when it exists. A transform with zero scale along an axis can't generally be inverted. Nonuniform scale combined with rotation can introduce complications such as shear. Distinguish transforming a point from transforming a direction or a surface normal. A direction doesn't receive translation. A surface normal under a general invertible linear transform M is transformed by the inverse transpose of M and normalized, rather than simply multiplied by M. This matters when a surface is scaled differently along different axes. See [section 10.4.2 of Dunn and Parberry](https://gamemath.com/book/graphics.html) for the normal transformation.
+An inverse transform converts in the opposite direction when it exists. A transform with zero scale along an axis can't generally be inverted. Nonuniform scale combined with rotation can introduce complications such as shear. Distinguish transforming a point from transforming a direction or a surface normal. A displacement doesn't receive translation, but its magnitude and direction can change under scale or shear. A facing direction may instead need an orientation-only operation. A surface normal under a general invertible linear transform M is transformed by the inverse transpose of M and normalized, rather than simply multiplied by M. This matters when a surface is scaled differently along different axes. See [section 10.4.2 of Dunn and Parberry](https://gamemath.com/book/graphics.html) for the normal transformation.
 
 Reference Fletcher Dunn and Ian Parberry's *3D Math Primer for Graphics and Game Development*, chapters on matrices and orientation. Use [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]] for camera and control applications.
 
@@ -74,7 +74,7 @@ $$
 \mathbf{p}_{l}=\mathbf{R}^{-1}(\mathbf{p}_{w}-\mathbf{t})
 $$
 
-For a pure orthonormal rotation matrix, its inverse equals its transpose. That shortcut doesn't apply to arbitrary scaled matrices.
+For a pure orthonormal rotation matrix, its inverse equals its transpose. That shortcut doesn't apply to arbitrary scaled matrices. For an invertible scale followed by rotation, undo translation, then rotation, then scale, reversing the order of the forward operations.
 
 Try scaling the local point (1, 1) by (2, 1) and rotating it by 90 degrees. With no translation, scaling then rotating gives (2, 1) then (-1, 2). Rotating then scaling gives (-1, 1) then (-2, 1). The two results differ. Specify which coordinate space a nonuniform scale belongs to before combining it with rotation.
 
@@ -93,7 +93,7 @@ $$
 M=\begin{bmatrix}0&-1&10\\1&0&4\\0&0&1\end{bmatrix}
 $$
 
-A position uses a final homogeneous component of 1, while a direction uses 0.
+For this affine transform, a position uses a final homogeneous component of 1, while a displacement direction uses 0. The final zero suppresses translation; it does not suppress scale in a general affine matrix.
 
 $$
 M\begin{bmatrix}2\\0\\1\end{bmatrix}

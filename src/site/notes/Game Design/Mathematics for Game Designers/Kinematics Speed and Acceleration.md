@@ -10,7 +10,7 @@ Kinematics describes motion without requiring a model for the forces causing it.
 
 - Velocity after time t is v = v0 + at.
 - Position is x = x0 + v0t + 0.5at².
-- When acceleration is zero, displacement is constant velocity times time. These equations use signed velocity and acceleration along the chosen axis, with time measured from the initial state.
+- When acceleration is zero, displacement is constant velocity times time. Speed is the magnitude of velocity, so distance traveled is not necessarily the magnitude of the net displacement if the motion reverses. These equations use signed velocity and acceleration along the chosen axis, with time measured from the initial state.
 
 For this platform starting at x0 = 0:
 
@@ -50,7 +50,7 @@ The actual engine may integrate movement in discrete steps, use different gravit
 
 ## Work backward from jump height and airtime
 
-Suppose a designer wants a jump that rises 1.5 meters and lands back at its starting height after 0.8 seconds. Assume a single constant downward acceleration and no collision. The time to the apex is 0.4 seconds.
+Suppose a designer wants a jump that rises 1.5 meters and lands back at its starting height after 0.8 seconds. Assume a single constant downward acceleration and no collision. The time to the apex is 0.4 seconds. This is half the airtime because the model uses one constant downward acceleration and returns to the starting height.
 
 At the apex, vertical velocity is zero. With height h and time to apex T, the required gravity magnitude is 2h / T², and the launch speed is 2h / T. In this example those values are 18.75 m/s² and 7.5 m/s respectively. Gravity points down.
 
@@ -74,7 +74,7 @@ $$
 
 For speed 6 m/s and braking magnitude 12 m/s², the stop takes 0.5 seconds and travels 1.5 meters.
 
-If the player cannot begin braking until 0.2 seconds after a cue first appears, and speed stays constant during that interval, another 1.2 meters passes before braking begins. The total is 2.7 meters, before adding body clearance or another margin required by the design.
+If the player cannot begin braking until 0.2 seconds after a cue first appears, and speed stays constant during that interval, the character travels another 1.2 meters before braking begins. The total is 2.7 meters, before adding body clearance or another margin required by the design.
 
 | Starting speed | Braking time | Braking distance |
 |---:|---:|---:|
