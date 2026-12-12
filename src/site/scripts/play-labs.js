@@ -134,7 +134,7 @@
       const p=M.attackPhase(w,a,r,t),intervals=[["Windup",w],["Active",a],["Recovery",r]];
       const line=el("div",out,undefined,"cp-lab-timeline");line.setAttribute("aria-hidden","true");
       intervals.forEach(([label,value],i)=>{const part=el("div",line,"",i===1?"cp-lab-active":"");part.style.flexGrow=value;});
-      const cursor=el("span",line,undefined,"cp-lab-cursor");cursor.style.left=Math.min(100,t/p.end*100)+"%";
+      const extent=Math.max(p.end,t,1);if(extent>p.end){const complete=el("div",line,"");complete.style.flexGrow=extent-p.end;complete.style.opacity=".3";}const cursor=el("span",line,undefined,"cp-lab-cursor");cursor.style.left=t/extent*100+"%";
       rows(out,[["Current phase",p.phase],["Hit window",fmt(w/1000)+" to "+fmt(p.hitEnd/1000)+" s"],["Total duration",fmt(p.end/1000)+" s"]]);
       result(out,"The hit window includes its start but excludes its end.");
       return p.phase+" at "+fmt(t/1000)+" seconds.";

@@ -116,6 +116,7 @@
   }
   function attackPhase(windup, active, recovery, time) {
     // Integer milliseconds keep boundaries exact.
+    if(![windup,active,recovery,time].every(Number.isSafeInteger)||windup<0||active<0||recovery<0||time<0||!Number.isSafeInteger(windup+active+recovery))throw new RangeError("Invalid attack timing.");
     const hitEnd = windup+active, end = hitEnd+recovery;
     return { phase:time < windup ? "Windup" : time < hitEnd ? "Active hit" : time < end ? "Recovery" : "Complete", hitStart:windup, hitEnd, end };
   }
@@ -185,9 +186,9 @@
   function annexAction(s,a){if(!annexActions(s).includes(a))return s;if(a==="activate")return {...s,time:s.time-1,active:true};if(a==="collect")return {...s,time:s.time-1,salvage:true};if(a==="X")return {...s,p:a,time:s.time-1,energy:s.energy-1};const edge=annexEdges.find(([x,y])=>(x===s.p&&y===a)||(y===s.p&&x===a));return {...s,p:a,time:s.time-edge[2],energy:s.energy-edge[3]};}
   function annexWins(s){if(s.p==="X")return {wins:1,salvageWins:Number(s.salvage)};let wins=0,salvageWins=0;for(const a of annexActions(s)){const r=annexWins(annexAction(s,a));wins+=r.wins;salvageWins+=r.salvageWins;}return {wins,salvageWins};}
 
-  function waveTrigger(clear,scheduled,recovery){return {fixed:scheduled-clear,onClear:0,hybrid:Math.max(scheduled,clear+recovery)-clear};}
+  function waveTrigger(clear,scheduled,recovery){if(![clear,scheduled,recovery].every(v=>Number.isFinite(v)&&v>=0))throw new RangeError("Invalid wave timing.");return {fixed:scheduled-clear,onClear:0,hybrid:Math.max(scheduled,clear+recovery)-clear};}
   function upgradePayback(cost,base,bonus,remaining){const net=bonus*remaining-cost;return {payback:bonus>0?Math.ceil(cost/bonus):cost===0?0:null,baseline:base*remaining,upgraded:(base+bonus)*remaining-cost,net};}
-  function cueBudget(hit,cue,recognition,response){return {available:hit-cue,required:recognition+response,margin:hit-cue-recognition-response};}
+  function cueBudget(hit,cue,recognition,response){if(![hit,cue,recognition,response].every(v=>Number.isFinite(v)&&v>=0))throw new RangeError("Invalid cue timing.");return {available:hit-cue,required:recognition+response,margin:hit-cue-recognition-response};}
   // All prerequisites are AND conditions. Completed facts are supplied externally.
   function questDependencies(edges,completed=[]){
     const ids=Object.keys(edges),known=new Set(completed),order=[];
@@ -221,7 +222,7 @@
   function traversalExposure(distance,speed,safeWindow){if(![distance,speed,safeWindow].every(Number.isFinite)||distance<0||speed<=0||safeWindow<0)throw new RangeError("Invalid exposure parameters.");return {exposure:distance/speed,margin:safeWindow-distance/speed,maxDistance:speed*safeWindow};}
   function branchConvergence(choices,stages){return {profiles:choices**stages,treeScenes:Array.from({length:stages},(_,i)=>choices**(i+1)).reduce((a,b)=>a+b,0),sharedScenes:stages,localVariants:choices*stages};}
   function sensorFrequency(agents,hz,speed){return {queries:agents*hz,interval:1/hz,distance:speed/hz};}
-  function damageBreakpoints(health,damage,interval){const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}
+  function damageBreakpoints(health,damage,interval){if(![health,damage,interval].every(Number.isFinite)||health<=0||damage<=0||interval<0)throw new RangeError("Invalid damage parameters.");const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}
   function cohortMix(a,b,mixA,mixB,reference){const rate=(r,w)=>(r[0]*w+r[1]*(100-w))/100;return {rawA:rate(a,mixA),rawB:rate(b,mixB),adjustedA:rate(a,reference),adjustedB:rate(b,reference)};}
   function authoringValidation(min,max,value,reference){const errors=[],warnings=[];if(min>max)errors.push("Minimum exceeds maximum");else if(value<min||value>max)errors.push("Default outside supported range");if(!reference)errors.push("Required reference missing");if(min<=max&&value>=min&&value<=max&&(value===min||value===max))warnings.push("Default at range boundary");return {errors,warnings};}
   function encounterResponses(rush,fire,area){

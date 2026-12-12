@@ -215,3 +215,19 @@ describe("Level design model parity",()=>{
   it.each([[12,4,2.5,3,-.5,10],[10,4,2.5,2.5,0,10],[0,4,0,0,0,0],[30,1,8,30,-22,8],[30,10,8,3,5,80]])("checks traversal exposure %s %s %s",(d,v,w,e,m,md)=>expect(M.traversalExposure(d,v,w)).toEqual({exposure:e,margin:m,maxDistance:md}));
   it.each([[-1,4,2],[1,0,2],[1,-1,2],[1,4,-1],[Infinity,4,2],[1,NaN,2]])("rejects invalid exposure parameters %s %s %s",(...args)=>expect(()=>M.traversalExposure(...args)).toThrow(RangeError));
 });
+
+
+describe("Combat model boundary contracts",()=>{
+  it.each([[0,"Windup"],[599,"Windup"],[600,"Active hit"],[799,"Active hit"],[800,"Recovery"],[1299,"Recovery"],[1300,"Complete"],[3000,"Complete"]])("preserves attack phase at %s",(t,phase)=>expect(M.attackPhase(600,200,500,t)).toEqual({phase,hitStart:600,hitEnd:800,end:1300}));
+  it("rejects invalid combat timing and damage inputs",()=>{
+    expect(()=>M.attackPhase(100,50,100,-1)).toThrow(RangeError);
+    expect(()=>M.attackPhase(100,50.5,100,0)).toThrow(RangeError);
+    expect(()=>M.cueBudget(700,-1,200,200)).toThrow(RangeError);
+    expect(()=>M.waveTrigger(14,10,-2)).toThrow(RangeError);
+    expect(()=>M.damageBreakpoints(60,0,.5)).toThrow(RangeError);
+    expect(()=>M.damageBreakpoints(0,20,.5)).toThrow(RangeError);
+  });
+  it("keeps a legitimate negative timing margin",()=>{expect(M.cueBudget(300,400,100,100).margin).toBe(-300);expect(M.waveTrigger(18,10,2).fixed).toBe(-8);});
+  it("distinguishes all eight threat combinations",()=>{for(let mask=0;mask<8;mask++){const r=Boolean(mask&1),f=Boolean(mask&2),a=Boolean(mask&4);expect(M.encounterResponses(r,f,a).filter(v=>v.legal).map(v=>v.action)).toEqual([...(r?[]:["Block"]),...(a?[]:["Dodge"]),...(f?[]:["Retreat"]),...(f||a?[]:["Interrupt"])]);}});
+  it("preserves guard recovery and terminal defeat",()=>{let s=M.actionEconomyStart();for(const a of ["Move","Guard","End turn"])s=M.actionEconomyStep(s,a);expect(s).toEqual({ap:3,hp:4,enemy:4,near:true,guard:false,turn:2});s=M.actionEconomyStart();for(const a of ["End turn","End turn"])s=M.actionEconomyStep(s,a);expect(M.actionEconomyActions(s)).toEqual([]);});
+});
