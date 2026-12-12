@@ -61,3 +61,42 @@ jobs:
           name: presentation-review
           path: presentation-review/
           if-no-files-found: error
+      - name: Package selective presentation evidence
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          import shutil
+          from pathlib import Path
+          root = Path("presentation-review-groups")
+          for item in json.loads((root / "index.json").read_text()):
+              folder = root / item["folder"]
+              shutil.make_archive(str(root / item["folder"]), "zip", folder)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: presentation-review-index
+          path: presentation-review-groups/index.json
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: presentation-review-390
+          path: presentation-review-groups/*-390.zip
+          compression-level: 0
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: presentation-review-768
+          path: presentation-review-groups/*-768.zip
+          compression-level: 0
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: presentation-review-1440
+          path: presentation-review-groups/*-1440.zip
+          compression-level: 0
+          if-no-files-found: error
