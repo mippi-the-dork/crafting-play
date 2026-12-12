@@ -15,7 +15,7 @@ The 3Cs describe the means by which players act on and perceive the game. Scott 
 | C | Design question | Examples of decisions |
 |---|---|---|
 | Character | What can the player act through, and what happens when that thing acts? | Collision shape, speed, acceleration, turning, jumps, attacks, interaction reach, stamina, animation commitments. |
-| Camera | What can the player see, and from what perspective? | View angle, projection, position, field of view, framing, look direction, occlusion handling, transitions. |
+| Camera | What visual information is available to the player, and from what perspective? | View angle, projection, position, field of view, framing, look direction, occlusion handling, transitions. |
 | Controls | How does the player express an intention, and how does the game interpret it? | Bindings, reference frames, input response curves, timing, action priority, context, remapping and assistance. |
 
 Character doesn't mean just the person in the story or the character model. It's the playable representation and its capabilities. In a racing game it may be a vehicle. In a strategy game it may be a collection of units and a selection system. Some games have no avatar or moving camera. They still need clear controls and a readable presentation, but don't force the same three-part architecture onto every genre.
@@ -42,7 +42,7 @@ Say we increase the character's top running speed from 4 m/s to 6 m/s. If brakin
 
 The extra speed changes how much space the player needs to stop. It also changes how much advance information the player needs from the camera and when jump input must arrive. If we leave the camera follow lag, corridor lengths and obstacle spacing alone, players could start overshooting turns and missing jumps.
 
-The designer could reduce braking distance, widen the view, adjust look-ahead or change level geometry. Each choice has a different effect on the experience. Agree what the extra speed is meant to achieve before trying every possible fix.
+The designer could change braking behavior, widen the view, adjust look-ahead or change level geometry. Earlier visibility can support an earlier stop request, but cannot shorten the distance traveled after an identical request. Each choice has a different effect on the experience. Agree what the extra speed is meant to achieve before trying every possible fix.
 
 The interaction loop keeps all three Cs connected. The camera is one source of feedback, alongside sound, haptics and other cues.
 
@@ -143,11 +143,11 @@ This is a diagnostic capture, not a universal response-time target. An intention
 
 First-person, third-person and [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person perspectives]] can all show the same controllable character with the same movement rules. But they don't give the player the same information. A successful character-relative turn in a first-person view might look like a reversal when the perspective switches to another character standing opposite them.
 
-For any view change, identify the body that receives input, the body that supplies the view, and the reference frame in which a directional input is interpreted. They can be three separate things. Don't silently tie input interpretation to the active rendering camera if the game supports a cut, remote view or independent observer.
+For any view change, identify the subject that receives input, the source of the view, the subject being framed, and the reference frame in which a directional input is interpreted. They can be three separate things. Don't silently tie input interpretation to the active rendering camera if the game supports a cut, remote view or independent observer.
 
 ## Compare a change to speed against a shared level metric
 
-Suppose a corridor provides 1.2 m of stopping space after the player decides to brake. Use the earlier ideal braking model on level ground.
+Suppose a corridor provides 1.2 m of usable stopping space when braking begins. This budget excludes body clearance and any prior decision or controller response delay. Use the earlier ideal braking model on level ground.
 
 | Character speed | Braking distance | Margin in 1.2 m |
 |---:|---:|---:|
@@ -162,7 +162,7 @@ If a designer wants to preserve the 10 m/s² braking behavior instead, the layou
 
 Use a short sequence of actual play as an approval gate. For an exploration controller, have the player sprint toward a doorway, turn sharply, stop near an edge, interact with a target and recover after an interrupted action. Run the same sequence with camera assistance off, where supported, and with the primary alternative input method.
 
-Record failures by activity rather than assigning them to a department on first sight. If the turn fails, compare the request vector, actual movement and camera orientation. The responsible owner becomes apparent once the failure is isolated. Keep the reproducible case with the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|specification]].
+Record failures by activity rather than assigning them to a department on first sight. If the turn fails, compare the request vector, actual movement and camera orientation. Once the failure is isolated, identify the owner of the affected contract and consult the owners of its dependencies. Some failures require a coordinated change rather than a single department's fix. Keep the reproducible case with the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|specification]].
 
 ## Further reading
 

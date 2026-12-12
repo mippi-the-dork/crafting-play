@@ -38,13 +38,16 @@ y(t) = 4*t - 5*t*t
 
 Here t is elapsed time in seconds since takeoff. The character reaches the apex at 0.4 s, then comes back to y = 0 at 0.8 s.
 
-A simple side view of the layout (not to scale):
+The course runs in increasing x order. This schematic shows the sequence, not the physical scale.
 
-```text
-start        launch    edge       edge  marker          end
-0              3.6     4.0        6.4    6.8            9.0
-====================== |          | ======================
-                       |   gap    |
+```mermaid
+flowchart TD
+    A["Start: x = 0"] --> B["Launch: x = 3.6"]
+    B --> C["Walkway edge: x = 4.0"]
+    C --> D["Gap: 2.4 m"]
+    D --> E["Landing edge: x = 6.4"]
+    E --> F["Desired zone: x = 6.6 to 8.0<br/>Marker: x = 6.8"]
+    F --> G["Walkway end: x = 9.0"]
 ```
 
 The desired landing zone runs from 6.6 to 8.0 on the second walkway.
@@ -63,7 +66,7 @@ The desired landing zone runs from 6.6 to 8.0 on the second walkway.
 | 0.7 | 6.4 | 0.35 |
 | 0.8 | 6.8 | 0.0 |
 
-This lands within the desired zone. Now try taking off at the same x position, but at 2 or 3 m/s. They land at x = 5.2 and x = 6.0 respectively, both within the gap. In this model they fall. A jump at 3.5 m/s lands at x = 6.4, on the platform edge but outside the desired landing zone.
+This lands within the desired zone. Now try taking off at the same x position, but at 2 or 3 m/s. At the descending crossing of y = 0, the character reaches x = 5.2 and x = 6.0 respectively, both within the gap; neither is a landing. In this model they fall. A jump at 3.5 m/s lands at x = 6.4, on the platform edge but outside the desired landing zone.
 
 The minimum speed to reach the desired zone from the launch marker is (6.6 - 3.6) / 0.8 = 3.75 m/s. At the baseline maximum of 4 m/s this gives a small speed margin, not a proven comfortable challenge. Actual collision shape and takeoff timing are not part of the model.
 
@@ -127,12 +130,12 @@ Use a separate discrete timing fixture with 0.05-second simulation ticks. It is 
 
 The rule set:
 
-- A press creates one jump request, valid through the tick two ticks after the press, inclusive.
+- A press in a valid input context creates one jump request, valid through the tick two ticks after the press, inclusive. For this fixture there is one pending slot; a new valid press replaces its previous contents.
 - A normal landing makes a ground jump eligible. A walk-off allows one coyote jump through two ticks after loss of support, inclusive.
 - Leaving the ground by jumping does not create coyote permission.
 - Context cancellation clears pending requests. Holding the input does not generate a new press.
 - On each tick, apply the scripted support or context change first, then the press if any, then expire old requests, then execute at most one eligible jump. Cancellation disables jumping until a new valid context is entered.
-- An accepted jump consumes its request and any ground or coyote permission immediately.
+- An accepted jump consumes its request and any ground or coyote permission immediately, changes support state to airborne, and does not generate a walk-off event.
 
 Use these isolated cases. All unmentioned earlier ticks contain no events and no pending requests.
 
@@ -221,7 +224,7 @@ Return to the original equal-height platforms. At the marked launch position x =
 | Start of desired zone | 3.75 m/s |
 | End of desired zone | 5.5 m/s |
 
-The baseline 4 m/s maximum allows a full-speed jump into the zone. The 6 m/s maximum allows a player to exceed the upper bound. In the paper model, 5 m/s lands at x = 7.6. If the controller only permits full speed when launching, 6 m/s overshoots the zone at this marker.
+The geometric speed interval is 3.75 through 5.5 m/s inclusive. Intersect it with the speeds the controller can actually achieve at the launch marker. The baseline 4 m/s maximum restricts the usable interval to 3.75 through 4 m/s, assuming every speed in that interval is attainable. The 6 m/s maximum allows a player to exceed the upper bound. In the paper model, 5 m/s lands at x = 7.6. If the controller only permits full speed when launching, 6 m/s overshoots the zone at this marker.
 
 Now suppose the desired zone stays fixed, but the launch position can range from 3.2 to 4.0 inclusive. At a fixed speed of 4 m/s, the landing interval is x = 6.4 to 7.2. Not every possible launch is within the desired zone. The earliest launch that reaches it is x = 3.4. Decide whether to move the cue, change the jump or accept a wider landing zone.
 

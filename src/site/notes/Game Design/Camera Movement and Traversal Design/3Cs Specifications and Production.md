@@ -27,7 +27,7 @@ Mode transitions need a shared specification too. See [[Game Design/Camera Movem
 
 A tuning change can preserve a player's intended capability while changing how the capability feels. Write down both the metric you intend to change and the behavior that must survive it. Otherwise a successful change in one test gym can silently break an entire level.
 
-For example, a sprint speed increase should preserve the ability to stop within an approved 1 m braking distance. Under ideal constant braking, moving from 4 to 6 m/s increases the required braking magnitude from 8 to 18 m/s² if that distance remains fixed. If the controller has a response delay, the braking allowance becomes smaller. Compare measured behavior to the approved envelope rather than treating the equation as a guarantee.
+For example, a sprint speed increase should preserve the ability to stop within an approved 1 m braking distance. Under ideal constant braking, moving from 4 to 6 m/s increases the required braking magnitude from 8 to 18 m/s² if that distance remains fixed. If the approved distance instead includes a response delay, subtract the distance traveled during that delay before calculating the required braking magnitude. A braking-only envelope and a post-request stopping envelope are different metrics. Compare measured behavior to the approved envelope rather than treating the equation as a guarantee.
 
 Use this short record when a metric is shared across disciplines:
 
@@ -71,7 +71,7 @@ Specify conditions and tolerances with the implementation owners. A paper formul
 
 Use [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] to establish a representative baseline. The movement gym should be available to level designers before they depend on the metrics. When new actions are added, run the relevant fixtures and a representative level, then update shared references and tests.
 
-A major change to any C is a gameplay change with production consequences. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep it visible. Leave unresolved questions with an owner and a decision date instead of making every content author guess.
+A major change to any C is a gameplay change with production consequences. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|managing design changes]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|QA acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep it visible. Leave unresolved questions with an owner and an agreed decision deadline instead of making every content author guess.
 
 ## Share a feel capture with the specification
 
@@ -118,11 +118,11 @@ This is a reference for [[Game Design/Camera Movement and Traversal Design/Secon
 
 Store the accepted parameters in the data that actually drives the controller, with this page documenting meaning, units and dependencies. Don't ask the level designer to copy values manually into three unrelated spreadsheets.
 
-Review changes with the people whose work depends on the old behavior. If an artist needs a different camera pivot to improve a shot, test what that does to aim, occlusion and authored visibility before approval. Keep the old build or data version available so QA can reproduce a regression. A decision is only ready for content production once its affected cases have an owner and the open risks are recorded.
+Review changes with the people whose work depends on the old behavior. If an artist needs a different camera pivot to improve a shot, test what that does to aim, occlusion and authored visibility before approval. Keep the old build or data version available so QA can reproduce a regression. A decision is ready for dependent content production only when the agreed acceptance cases pass, or an authorized owner explicitly accepts a documented exception and its limits. Assigning a test owner is not the same as passing the test.
 
 ## Distinguish an approved metric from a tuning target
 
-Suppose a platforming game has approved a 1.0 m stopping envelope at 4 m/s, measured from the controller's response to release to the first stationary update. A new sprint tuning proposes 6 m/s without changing the old 10 m/s² braking magnitude. The ideal stopping distance goes from 0.8 m to 1.8 m. To stop from 6 m/s within 1.0 m under constant braking, the braking magnitude would need to be at least 18 m/s².
+Suppose a platforming game has approved a 1.0 m stopping envelope at 4 m/s, measured from actual braking onset to the first stationary update. Record release and response delay separately. A new sprint tuning proposes 6 m/s without changing the old 10 m/s² braking magnitude. The ideal stopping distance goes from 0.8 m to 1.8 m. To stop from 6 m/s within 1.0 m under constant braking, the braking magnitude would need to be at least 18 m/s².
 
 That doesn't establish the new tuning as approved. The stronger braking might undermine the weight the designer wants, and the extra speed still changes approach timing. There are several possible decisions:
 

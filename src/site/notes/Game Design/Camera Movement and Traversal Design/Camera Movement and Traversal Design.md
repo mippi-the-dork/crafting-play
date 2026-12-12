@@ -6,7 +6,7 @@
 
 The character can jump far enough, the camera can follow them and the controls can accept the input. But if these three things don't agree with each other, the player may never make the jump.
 
-Start with [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs: Character, Camera and Controls]]. They aren't three independent tasks for different departments. They form the player's interaction with the game.
+Start with [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|the 3Cs: Character, Camera and Controls]]. They aren't three independent tasks for different departments. The chapters are a problem-based reference collection, not a required linear curriculum. They form the player's interaction with the game.
 
 ## Learn the 3Cs together
 
@@ -48,12 +48,14 @@ Develop each alongside the others. A character's reach and braking distance affe
 | [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] | Documenting, owning and maintaining the 3Cs as a shared design contract. |
 | [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Practice Exercise\|Camera Movement and Traversal Practice Exercise]] | How character motion, camera framing and controls affect the same traversal task. |
 | [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] | Coordinate the handoff between character behavior, camera authority and controls. |
+| [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] | Connect authored motion and pose to gameplay authority and timing. |
+| [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] | Apply the 3Cs to steering, traction, braking and recovery. |
 
 ### Build the study around a playable question
 
 Start with a task such as approaching a doorway, clearing a small gap and stopping on the far side. Choose a version of the task where each of the three Cs can fail independently. A narrow landing tests the movement envelope, a concealed landing tests the view and a change of camera orientation tests the meaning of input.
 
-Study the relevant foundation before adding more features. First establish what the body can do. Then check that the player can recognize the available action and request it reliably. Introduce a new camera mode or ability only after the baseline is understood. This avoids using a complicated level to diagnose three unknown systems at once.
+Study the relevant foundation before adding more features. Establish what the body can do, what the player can perceive and how input becomes an action request together. Isolate each for diagnosis, then verify the combined interaction. Introduce a new camera mode or ability only after the baseline is understood. This avoids using a complicated level to diagnose three unknown systems at once.
 
 Keep the same fixture available as the character, camera and controls evolve. The goal isn't to preserve an old implementation. It's to preserve a repeatable way to determine whether a proposed change still supports the intended activity.
 
@@ -78,28 +80,13 @@ A perspective is the relationship between what the player controls and where the
 | [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-person]] | The subject from an external viewpoint. | Camera clearance, framing and independent facing. |
 | [[Game Design/Camera Movement and Traversal Design/Top-Down Side-Scrolling and Fixed Cameras\|Constrained external view]] | A selected plane, region or composition. | Depth interpretation, screen edges and changes of basis. |
 
-The last row describes camera arrangements rather than another grammatical person. Second-person is an unusual design relationship, not a camera facing the front of a character. It deserves a prototype where the observer moves independently and the player still controls the observed subject.
+The last row describes camera arrangements rather than another grammatical person. Second-person is our working term for an unusual design relationship, not a universally standardized camera category or a camera facing the front of a character. It deserves a prototype where the observer moves independently and the player still controls the observed subject.
 
 For your first 3Cs prototype, pick one action and one obstacle that exposes its weakness. Build the obstacle at several dimensions, change the camera view and test a held input through the transition. Don't start by making a full traversal map. The [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared contract]] gives you the information to carry the working version into level production.
 
 ## Inspect movement and transition models
 
 Before tuning a controller, try [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum#Interactive exercise: tune stopping distance\|the stopping distance tool]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing#Interactive exercise: compare interpolation curves\|the interpolation tool]]. They show ideal reference behavior with declared assumptions. Compare their outputs to measurements in a playable controller gym rather than treating their numbers as implementation guarantees.
-
-## Further reading
-
-- Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.
-- Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021), Chapter 10.
-- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282).
-- John Nesky, *50 Camera Mistakes*, Game Developers Conference (2014).
-- Itay Keren, *Scroll Back: The Theory and Practice of Cameras in Side-Scrollers* (2015).
-- Kyle Pittman, *Math for Game Programmers: Building A Better Jump*, Game Developers Conference (2016).
-- Maddy Thorson, *Celeste & Forgiveness*.
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input) and [117](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-117-visual-distractions-motion) (Visual distractions and motion settings).
-
-[[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal networks]] extends movement capabilities to connections between regions, and [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|world design]] covers their role in progression.
-
-The [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|mathematics study path]] covers [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]].
 
 ## Diagnose the failed action before tuning it
 
@@ -116,3 +103,18 @@ Suppose players repeatedly miss a turn toward a ledge. Before making the charact
 These are starting points, not diagnoses. Capture the visible cue, input request, actual movement and resolved action together. Change one part of the contract at a time when possible. If a camera change solves the problem without affecting movement, don't retune acceleration just because the symptom was a missed jump.
 
 Once the basic action works, test the same contract across different geometry, speed modifiers and interruptions. Use the [[Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting|movement tuning]] chapter to plan that comparison and the [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|shared specification]] to record the agreed result.
+
+## Further reading
+
+- Scott Rogers, *Level Up! The Guide to Great Video Game Design*, third edition, Levels 5 through 7.
+- Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021), Chapter 10.
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282).
+- John Nesky, *50 Camera Mistakes*, Game Developers Conference (2014).
+- Itay Keren, *Scroll Back: The Theory and Practice of Cameras in Side-Scrollers* (2015).
+- Kyle Pittman, *Math for Game Programmers: Building A Better Jump*, Game Developers Conference (2016).
+- Maddy Thorson, *Celeste & Forgiveness*.
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input) and [117](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-117-visual-distractions-motion) (Visual distractions and motion settings).
+
+[[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal networks]] extends movement capabilities to connections between regions, and [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|world design]] covers their role in progression.
+
+The [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|mathematics study path]] covers [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|reference frames]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]], [[Game Design/Mathematics for Game Designers/Kinematics Speed and Acceleration\|kinematics]] and [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|interpolation]].

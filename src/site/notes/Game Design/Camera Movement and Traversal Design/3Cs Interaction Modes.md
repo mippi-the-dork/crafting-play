@@ -48,7 +48,7 @@ Suppose a character is exploring with a free camera. On one simulation update, t
 flowchart TD
     A[Collect requests] --> B{Forced hit?}
     B -->|Yes| C[Enter recovery]
-    B -->|No| D{Mantle valid?}
+    B -->|No| D{Valid mantle<br/>requested?}
     D -->|Yes| E[Commit mantle]
     D -->|No| F[Remain exploring]
 ```
@@ -61,10 +61,10 @@ Ask QA to capture the initial mode, requests, winning event, resource change, ca
 
 For this example:
 
-- Aim can enter from Explore when the player requests it and the character is grounded. Release returns to Explore.
+- Aim can enter from Explore when the player requests it and the character is grounded. Release returns to Explore. In this fixture, loss of ground also exits Aim; the underlying support state determines the resulting locomotion rules.
 - Mantle can enter from Explore or Aim when a valid candidate is selected and the required clearance exists. Entering Mantle leaves Aim.
 - A forced interruption takes priority over a mantle request or completion on the same update. It exits the active movement mode into recovery, then the movement system resolves support.
-- An authored sequence can start from Explore only when the game is in a safe state. Completion or a supported skip restores a legal camera and Explore, or Recover if support is invalid.
+- An authored sequence can start from Explore only when the game is in a safe state. Completion or a supported skip restores a legal camera and Explore if the current state permits it, or Recover if the exit is invalid. Airborne support alone is not an invalid state unless the activity contract requires ground.
 - After any transition, an old press intended for a different context is not reinterpreted as a new action.
 
 These are deliberately limited rules. An actual game needs decisions about requests such as entering a sequence during a mantle, target loss, simultaneous inputs and other exceptional conditions. If a transition isn't specified, don't assume it's allowed.
@@ -120,7 +120,7 @@ For any mode that can end unexpectedly, build one debug shortcut that forces the
 
 ## Review the first playable update
 
-- [ ] The character has a valid position and support state.
+- [ ] The character has a legal position and a resolved support state, including airborne if appropriate.
 - [ ] The active camera is valid for that position.
 - [ ] The input context matches the permitted actions.
 - [ ] Held directions and old presses follow the declared handoff policy.
@@ -154,7 +154,7 @@ Run the same record against a normal exit and a forced interruption. If either c
 
 Imagine the mantle animation sends a completion event after a hit has canceled it. If that event restores the exploration camera regardless of the current mode, it could override the recovery camera or even a newly accepted mantle.
 
-For this example, give each accepted mantle a distinct action identity. Completion applies only to the still-active action. A forced interruption invalidates that identity before choosing the next movement state and camera policy.
+For this example, give each accepted mantle a distinct action identity. Completion applies only to the still-active action, and that action must still satisfy its exit conditions. A forced interruption invalidates that identity before choosing the next movement state and camera policy.
 
 | Event | Expected result |
 |---|---|
