@@ -106,7 +106,7 @@ Test the selected target moving outside reach during startup, being removed befo
 
 ## Further reading
 
-- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
-- Steve Swink, *Game Feel* (2009 copyright edition).
+- Mihir Sheth, [*Evolving Combat in 'God of War' for a New Perspective*](https://www.gdcvault.com/play/1026085/Evolving-Combat-in-God-of), GDC (2019).
+- Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).
 
 [[Game Design/Camera Movement and Traversal Design/Third-Person Camera Design\|Third-person camera design]] covers framing of the character and targets, including lock-on and close geometry.

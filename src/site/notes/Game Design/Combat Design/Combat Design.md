@@ -58,7 +58,7 @@ If you're learning combat design, don't try to build a full character kit, ten e
 
 The order isn't a rigid production schedule. Use it to locate the question you haven't answered yet. Build the [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] alongside the combat prototype. A new camera can change what players see, a new controller can change which openings they can reach, and a new input context can change whether the same button performs the expected action.
 
-For a concrete example, Mihir Sheth's GDC 2019 talk about *God of War* examines the redesign of combat in conjunction with a change in perspective. Kurt Loudy's *Embracing Push Forward Combat in 'DOOM'* (GDC 2018) is useful for studying how systems can support an aggressive combat identity. Compare the design objectives rather than copying either game's numbers.
+For a concrete example, Mihir Sheth's GDC 2019 talk about *God of War* examines the redesign of combat in conjunction with a change in perspective. Kurt Loudy and Jake Campbell's [*Embracing Push Forward Combat in 'DOOM'*](https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-) (GDC 2018) is useful for studying how systems can support an aggressive combat identity. Compare the design objectives rather than copying either game's numbers.
 
 ### Follow a single combat problem across disciplines
 
@@ -105,8 +105,8 @@ A prototype may deliberately abstract one of these relationships. Record what th
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).
-- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
-- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/x/Schreiber-Romero/p/book/9781498799577) (2021).
+- Mihir Sheth, [*Evolving Combat in 'God of War' for a New Perspective*](https://www.gdcvault.com/play/1026085/Evolving-Combat-in-God-of), GDC (2019).
 
 Combat features usually depend on several disciplines. [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature ownership and decision making]] helps clarify who is responsible for each decision.
 

@@ -132,8 +132,8 @@ See [[Game Design/Combat Design/Attack Timing and Commitment|attack commitment]]
 
 ## Further reading
 
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input) and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).
-- Adam Oliver, *Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*, GDC (2023).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [103](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) (Additional channels for visual and audio cues), [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input) and [108](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/108) (Game difficulty options).
+- Adam Oliver, [*Breaking Barriers: Combat Accessibility in 'God of War Ragnarok'*](https://gdcvault.com/free/gdc-23/play/1028726/Breaking-Barriers-Combat-Accessibility-in), GDC (2023).
 
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] affects whether the telegraph is available in time for the player to act.
 

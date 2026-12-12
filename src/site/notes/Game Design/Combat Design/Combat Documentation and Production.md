@@ -114,7 +114,7 @@ See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|
 
 ## Further reading
 
-- Ian Holstead, *Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*, GDC (2021).
-- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+- Ian Holstead, [*Fighting with Data: Learnings from Building the Combat System in 'Assassin's Creed: Valhalla'*](https://www.gdcvault.com/play/1026999/Fighting-with-Data-Learnings-from), GDC (2021).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698) (2012).
 
 Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|feature handoff]] to keep the implemented attacks testable and maintainable.

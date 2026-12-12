@@ -155,6 +155,6 @@ Record enemy defeat time, last dangerous effect time, player recovery eligibilit
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).
-- Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
+- Michael Barclay, Sam Howels and Pete Ellis, [*Creating Conflict: Combat Design for AAA Action Games*](https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for), GDC Europe (2016).
 
 [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing\|AI directors]] covers pacing decisions above the level of a single enemy.

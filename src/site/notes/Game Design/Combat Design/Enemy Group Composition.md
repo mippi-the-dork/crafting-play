@@ -129,8 +129,8 @@ Use [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|contact an
 
 ## Further reading
 
-- Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).
-- Michael Barclay, Sam Howels and Pete Ellis, *Creating Conflict: Combat Design for AAA Action Games*, GDC panel.
+- Rodrigo Barros Lima and Olivier Tremblay-Ross, [*Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*](https://www.gdcvault.com/play/1027917/AI-Summit-Controlled-Chaos-The), GDC (2022).
+- Michael Barclay, Sam Howels and Pete Ellis, [*Creating Conflict: Combat Design for AAA Action Games*](https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for), GDC Europe (2016).
 
 [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|Group AI]] explores reservations, messages and shared limits used to support a group's intended behavior.
 

@@ -122,5 +122,5 @@ See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Arc
 
 ## Further reading
 
-- Travis McIntosh, *The Last of Us: Human Enemy AI*, GDC (2014).
-- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
+- Travis McIntosh, [*The Last of Us: Human Enemy AI*](https://www.gdcvault.com/play/1020338/The-Last-of-Us-Human), GDC (2014).
+- Mihir Sheth, [*Evolving Combat in 'God of War' for a New Perspective*](https://www.gdcvault.com/play/1026085/Evolving-Combat-in-God-of), GDC (2019).

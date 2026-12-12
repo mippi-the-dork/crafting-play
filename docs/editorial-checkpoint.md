@@ -447,3 +447,8 @@ CI 708 in progress at initial check. Completed remaining five chapters (20/20 Co
 ## Combat interactive model verification pass 94
 
 CI 709 in progress at initial check. Executed eight actual exported combat lab models after four input validation improvements: 87 assertions passed (Attack Timing: 14; Cue Budget: 9; Damage Breakpoints: 11; Effect Stacking: 11; Wave Trigger: 9; Encounter Responses: 16; Action Economy: 6; Encounter Workshop: 11). Encounter Workshop independently enumerated all 1,024 five-beat plans for five configurations and continuations of three prefixes; actual model counts matched. Corrected Attack Timing renderer so inspection after completion shows an additional complete interval instead of pinning cursor at recovery end. Added persistent Vitest coverage. Browser interaction and rendered inspection not performed; new Vitest suite not executed locally. No public note/status changes. Current CI pending.
+
+
+## Combat reference reconciliation pass 95
+
+CI 710 in progress at initial check. Reviewed references across 20 chapters; updated 20 URL occurrences and added 20 linked citation occurrences in 14 public notes. 21 distinct current destinations in reference-bearing notes. Corrected DOOM co-speaker and two conference dates. Official source metadata/abstracts consulted; full-content and rendered inspection pending. Updated reference-review record; no maturity promotions. Current CI pending.

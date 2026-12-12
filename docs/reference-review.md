@@ -65,3 +65,31 @@ No publication approvals asserted. Remaining limitations include exact legacy de
 ## Unlinked bibliography and section reconciliation, pass 81
 
 Verified five previously unlinked resources: Epic Motion Warping documentation (https://dev.epicgames.com/documentation/unreal-engine/motion-warping-in-unreal-engine), Jonathan Cooper's second edition Game Anim (https://www.gameanim.com/book/), Travis McIntosh's GDC 2010 Uncharted session (https://www.gdcvault.com/play/1012451/Animation-and-Player-Control-in), Paul McComas and Jason Sanmiya's GDC 2010 FIFA session (https://www.gdcvault.com/play/1012577), and Matthew Harris's GDC 2018 Vehicle Feel Masterclass (https://www.youtube.com/watch?v=n_A0RqeGado). Game Developer's https://www.gamedeveloper.com/design/video-balancing-accessibility-with-depth-to-make-vehicles-feel-great corroborates camera/input coverage. Epic documentation supports the warp-window and target-transform description. Metadata and topic verification only for books and talks; playback and full book contents not inspected. Kept reference ratings pending conservatively. All six pending source section links match exact headings; three integration criteria resolved. No public note changes.
+
+
+## Combat Design reference reconciliation, pass 95
+
+Reviewed 20 chapters (14 containing reference material; six without external references in source inventory). Updated 20 existing URL occurrences and added 20 linked citation occurrences in 14 notes. Official conference records, Microsoft Learn, publisher records, verified creator channel and institutional repository used. DOOM talk co-speaker Jake Campbell restored; Creating Conflict dated GDC Europe 2016; Refining the Rogues Gallery dated GDC 2024. Existing Game Feel publisher and Cole/Cairns/Gillies institutional record retained. Reference scope is destination/metadata and available abstracts or session descriptions, not full book, PDF or video review. Access to full recordings may depend on provider policy. No reference criterion approvals yet.
+
+Current distinct destinations (21):
+- https://gdcvault.com/free/gdc-23/play/1028726/Breaking-Barriers-Combat-Accessibility-in
+- https://gdcvault.com/play/1034367/
+- https://learn.microsoft.com/en-us/xbox/accessibility/guidelines
+- https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103
+- https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107
+- https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/108
+- https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117
+- https://research.uca.ac.uk/4117/
+- https://www.gdcvault.com/play/1020338/The-Last-of-Us-Human
+- https://www.gdcvault.com/play/1023791/Creating-Conflict-Combat-Design-for
+- https://www.gdcvault.com/play/1024921/Boss-Up-
+- https://www.gdcvault.com/play/1024940/Embracing-Push-Forward-
+- https://www.gdcvault.com/play/1026085/Evolving-Combat-in-God-of
+- https://www.gdcvault.com/play/1026999/Fighting-with-Data-Learnings-from
+- https://www.gdcvault.com/play/1027917/AI-Summit-Controlled-Chaos-The
+- https://www.gdcvault.com/play/1028082/Designing-Bosses-For-Sackboy-A
+- https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698
+- https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282
+- https://www.routledge.com/x/Schreiber-Romero/p/book/9781498799577
+- https://www.tandfonline.com/doi/abs/10.1207/S15327051HCI1704_1
+- https://www.youtube.com/watch?v=tycbMSjDDLg

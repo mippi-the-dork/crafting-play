@@ -112,7 +112,7 @@ Use [[Game Design/Combat Design/Combat Encounter Pacing|combat pacing]] and [[Ga
 
 ## Further reading
 
-- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
-- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+- Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/x/Schreiber-Romero/p/book/9781498799577) (2021).
+- Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780132946698) (2012).
 
 [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|Stacking and units]], [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|damage distributions]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|diminishing returns]] help compare different mitigation rules.

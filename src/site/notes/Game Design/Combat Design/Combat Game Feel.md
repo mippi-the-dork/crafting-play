@@ -90,7 +90,7 @@ xychart-beta
 
 The values are not prescriptions. An animation pause might make the pose imply the action is still locked even when the rules allow a new input. Decide whether a new command interrupts the visual hold, whether the buffer lifetime uses wall or gameplay time, whether repeated impacts extend the pause and how cues behave when targets die. In multiplayer, don't silently freeze everyone because one local player landed a hit.
 
-Masahiro Sakurai's *Eight Hit Stop Techniques* is a useful further-study example of deliberately authored hit stop. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for the rule and clock boundaries.
+Masahiro Sakurai's [*Eight Hit Stop Techniques*](https://www.youtube.com/watch?v=tycbMSjDDLg) is a useful further-study example of deliberately authored hit stop. See [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|Animation and Gameplay Integration]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for the rule and clock boundaries.
 
 ## Audit feedback without changing the underlying action
 
@@ -108,7 +108,7 @@ At 60 fixed simulation updates per second, a pause lasting three updates represe
 
 Make a short capture with contact, state changes and first visual or audio confirmation marked. The work of a designer is to specify what the impact communicates and how it affects play. Let the animation and audio owners work out the performance and mix with you.
 
-See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel fundamentals]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation timing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]]. Microsoft's Xbox Accessibility Guidelines 117 is a useful reference when reviewing optional shake or other motion effects.
+See [[Game Design/Core Mechanics and Systems Design/Game Feel and Responsiveness\|game feel fundamentals]], [[Game Design/Camera Movement and Traversal Design/Animation and Gameplay Integration\|animation timing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion settings]]. Microsoft's [Xbox Accessibility Guideline 117](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117) is a useful reference when reviewing optional shake or other motion effects.
 
 For separating gameplay effect requirements from artistic implementation, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
 
@@ -133,6 +133,6 @@ See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgi
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [103](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) (Additional channels for visual and audio cues).
 
 The [[Game Design/Camera Movement and Traversal Design/The 3Cs - Character Camera and Controls\|3Cs]] connect combat response to the character, the input path and the view of threats.

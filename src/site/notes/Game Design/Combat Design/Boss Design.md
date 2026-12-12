@@ -102,6 +102,6 @@ See [[Game Design/World Design and Environmental Systems/Environmental State and
 
 ## Further reading
 
-- Itay Keren, *Boss Up: Boss Battle Design Fundamentals and Retrospective*, GDC (2018).
-- Ramon Huiskamp, *Designing Bosses For 'Sackboy: A Big Adventure'*, GDC (2022).
-- Adam Noonchester, *Refining the Rogues Gallery: Building Boss Fights in 'Marvel's Spider-Man 2'*, GDC presentation.
+- Itay Keren, [*Boss Up: Boss Battle Design Fundamentals and Retrospective*](https://www.gdcvault.com/play/1024921/Boss-Up-), GDC (2018).
+- Ramon Huiskamp, [*Designing Bosses For 'Sackboy: A Big Adventure'*](https://www.gdcvault.com/play/1028082/Designing-Bosses-For-Sackboy-A), GDC (2022).
+- Adam Noonchester, [*Refining the Rogues Gallery: Building Boss Fights in 'Marvel's Spider-Man 2'*](https://gdcvault.com/play/1034367/), GDC (2024).

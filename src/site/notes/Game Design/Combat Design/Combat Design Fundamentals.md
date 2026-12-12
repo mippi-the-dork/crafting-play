@@ -114,5 +114,5 @@ Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Tra
 
 ## Further reading
 
-- Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).
-- Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, *Playability in Action Videogames: A Qualitative Design Model* (2002).
+- Mihir Sheth, [*Evolving Combat in 'God of War' for a New Perspective*](https://www.gdcvault.com/play/1026085/Evolving-Combat-in-God-of), GDC (2019).
+- Carlo Fabricatore, Miguel Nussbaum and Ricardo Rosas, [*Playability in Action Videogames: A Qualitative Design Model*](https://www.tandfonline.com/doi/abs/10.1207/S15327051HCI1704_1) (2002).
