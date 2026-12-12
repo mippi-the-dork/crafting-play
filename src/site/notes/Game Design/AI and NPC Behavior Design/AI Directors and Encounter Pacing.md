@@ -122,3 +122,21 @@ The director tool now previews whether a request on the next tick would be accep
 Continue without requesting until the last enemy expires. The preview accounts for expiry and recovery decrement before evaluating the hypothetical request. It does not advance the trace or create an enemy.
 
 Compare this forecast with the actual next request. In a production system, avoid presenting a deterministic forecast when spatial eligibility or other inputs can change before evaluation.
+
+
+## Measure how long a deferred intervention remains useful
+
+A fictional encounter director requests an activity at beat one because pressure is low. A protected interaction prevents introducing the activity until beat four. Requests are valid for three beats, including the requesting beat and excluding the expiration beat. A request must also pass the current pressure and world eligibility checks before execution.
+
+| Situation at beat four | Expected result |
+|---|---|
+| Old request still pending | Discard: expired |
+| Pressure low, fresh request permitted, entry clear | Accept one fresh request |
+| Pressure high, entry clear | No new request |
+| Pressure low, entry occupied | Defer a fresh request under its own lifetime |
+
+A pending request is not a promise that the world will eventually change. An expired request should not accumulate behind a protected activity and then produce an unintended burst. Conversely, expiration need not prohibit a new request if current conditions justify one.
+
+For this fixture, expire old requests before evaluating new ones, retain at most one pending request, and permit at most one accepted intervention per beat. If the game needs a guaranteed authored encounter, give that obligation a separate contract rather than relying on a discretionary pressure request.
+
+Record the reason for the intervention, the reason for any delay, the current eligibility and the actual committed event. See [[Game Design/AI and NPC Behavior Design/AI and World System Integration|world integration]] and [[Game Design/Combat Design/Combat Encounter Pacing|encounter pressure and recovery]].

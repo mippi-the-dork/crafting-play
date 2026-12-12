@@ -85,3 +85,21 @@ For the proposed blocked-lure behavior in [[Game Design/AI and NPC Behavior Desi
 Write the fallback and end rule with AI design and engineering before testing. Failing to find a path is not automatically a bad behavior. Getting stuck forever when the approved rule calls for recovery is a reproducible issue.
 
 Then watch players. Do they understand that the creature cannot reach the lure, or believe the tool did nothing? The gameplay behavior might be correct, while the player-facing investigation cue is missing. That belongs in a shared review with the relevant disciplines. See [[Game Design/AI and NPC Behavior Design/AI and World System Integration#Coordinate a lure with the environment\|the shared assumptions]] and [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes#Copy-ready diagnosis worksheet\|the diagnosis worksheet]].
+
+
+## Test the information boundary with paired input traces
+
+A decision fixture can establish that an NPC does not use hidden information by comparing two runs with identical permitted inputs and different hidden world conditions. Use a fictional caretaker who receives a sound report at the mill, receives confirmed sight at the ridge, then loses sight. Keep the initial decision state, configuration, evaluation order and random choices identical in both runs.
+
+| Run | Hidden player location after sight is lost | Permitted evidence | Expected decision trace |
+|---|---|---|---|
+| A | Mill | Identical recorded inputs | Search ridge |
+| B | Ridge | Identical recorded inputs | Search ridge |
+
+In a deterministic fixture, the selected activity and remembered destination should agree at every evaluation. A difference indicates either an uncontrolled input or a decision that depends on information outside the intended contract. It does not automatically establish which implementation layer is responsible.
+
+Now introduce a new confirmed sighting at the mill in run A only. Different resulting decisions are permitted and expected. This positive control helps distinguish a properly limited information model from an agent that ignores all new evidence.
+
+Use the same approach for companions receiving orders, merchants receiving incident reports and workers responding to changes in access. Compare only the properties the design requires to be equivalent. Physical paths and animation may differ in a connected world even when decision requests agree.
+
+See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|information boundaries]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled comparisons]].

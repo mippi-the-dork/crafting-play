@@ -109,3 +109,20 @@ If the scene still needs 120 agents, consider assigning 60 nearby agents 20 Hz a
 The interactive fixture represents one uniform population. Calculate mixed populations separately by summing agent count multiplied by frequency for each tier. The result is a query count, not milliseconds of CPU time.
 
 Test whether agents change tier before the player can exploit a slow response. A nearby threat entering a fast tier may still carry a stale observation until a fresh query completes. Define whether a tier transition requests an immediate sample and measure any resulting burst.
+
+
+## Budget the work caused by changing simulation tier
+
+Consider 60 agents promoted to a higher-detail tier on the same update. Routine work already consumes 20 queries per update. The agreed illustrative limit is 40 queries per update, and each promoted agent needs one additional initialization query. Assume all queries count equally toward this request limit; this is not a CPU-time model.
+
+| Promotion policy | Additional queries on successive updates | Peak total requests |
+|---|---|---:|
+| Initialize everyone immediately | 60, 0, 0 | 80 |
+| Initialize at most 20 per update | 20, 20, 20 | 40 |
+| Initialize at most 10 per update | 10, 10, 10, 10, 10, 10 | 30 |
+
+The second policy finishes initialization on the third update, and the third finishes on the sixth. If every newly nearby agent must support a critical interaction by the end of the second update, neither bounded policy satisfies that requirement for all 60 agents. The team needs a different budget, earlier promotion, a smaller critical subset or a valid interaction fallback.
+
+Specify readiness separately from tier membership. An agent can be assigned to a higher tier without having completed the work necessary to provide its intended behavior. Define which interactions must wait and which urgent events bypass ordinary scheduling.
+
+Profile the actual transition burst with engineering. Query counts do not establish frame time or whether parallel execution is safe. See [[Game Design/Technical Game Design/Performance-Aware Gameplay Design|performance-aware design]] and [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness|sensing latency]].

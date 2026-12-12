@@ -487,3 +487,8 @@ CI 716 completed successfully for pass 100. Expanded four chapters (17/25 AI dis
 ## NPC routines, social relationships and ambient populations editorial pass 102
 
 CI 717 completed successfully for pass 101. Expanded three chapters (20/25 AI discipline). Added service deadline feasibility with interruption, incident-specific reconciliation versus clamped general trust, and collectible population ledger across simulation detail. 16 independently executed paper-model assertions passed; 6 new contextual wiki occurrences resolve against current tree. No actual scheduling, streaming, save/restore or participant tests claimed. Existing references, interactive tools and public maturity statuses preserved. Current CI pending. Next: AI directors, simulation budgets, authoring, verification and Gatehouse Watch.
+
+
+## AI directors, simulation, authoring, verification and Gatehouse Watch editorial pass 103
+
+CI 718 in progress at initial check. Expanded final five chapters (25/25 AI discipline). Added deferred director request validity, tier initialization burst budgeting, decision-input snapshots, paired information-boundary fixtures, and worked Gatehouse Watch state enumeration. Independently enumerated 460 transition cases across four written variants (120,120,140,80) and checked published traces plus invariants. 36 independent assertions passed; 10 contextual wiki occurrences resolve against current tree. No actual AI runtime, engine profiling, browser or participant tests claimed. Existing references and statuses preserved. Current CI pending. Next: actual AI interactive model verification and implementation corrections.

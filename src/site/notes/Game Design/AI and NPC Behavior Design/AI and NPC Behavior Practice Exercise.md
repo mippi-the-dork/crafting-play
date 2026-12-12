@@ -183,3 +183,27 @@ In a playable test, observe what the player thinks happened when the guard loses
 Greybox a home post, mill and ridge. Make a wall that breaks sight between the two destinations and an alternate route the player can use while hidden. Record the actual sensory events first, then compare the guard's decisions with the written model. Don't treat the paper model's ticks as seconds unless you define that mapping.
 
 Try deliberately distracting the guard just as its search expires. Ask the player what they think the guard knows. Only change the memory duration if the longer or shorter search produces the intended decision opportunities. Use [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]].
+
+
+## Compare the reachable behavior of each rule variant
+
+The earlier exercises change one priority or continuation duration at a time. Before reviewing the worked comparison, enumerate each variant from the original Patrol state. Use the nine sight/sound combinations plus the separate Disabled input. Count distinct states including mode, target and remaining continuation, rather than counting action histories.
+
+> [!example]- Worked enumeration
+>
+> | Rule variant | Reachable states | State/input combinations | Search reachable? |
+> |---|---:|---:|---|
+> | Baseline | 12 | 120 | Yes |
+> | Sound before search continuation | 12 | 120 | Yes |
+> | Three confirmed continuation ticks | 14 | 140 | Yes |
+> | Zero confirmed continuation ticks | 8 | 80 | No |
+>
+> The sound-priority variant changes transitions without changing the set of reachable states. The longer-memory variant adds one Search state per remembered location. The zero-continuation variant removes both Search countdown states for each location; Chase itself remains reachable.
+
+Across all four models, verify that Disabled is absorbing, confirmed sight wins over sound, and Search can only retain a target from a prior confirmed Chase or Search with positive continuation. These checks concern the represented decision state, not physical movement or actual sensory accuracy.
+
+The enumeration covers 460 state/input combinations across the four models, including repeated input combinations for Disabled. That is a count of transition cases, not the number of independent player observations or a probability of a particular outcome.
+
+Try identifying an input sequence that produces different behavior without changing the reachable state count. Then identify a behavior that becomes impossible in the zero-continuation model. This distinction is useful when reviewing a small priority change that might otherwise appear harmless.
+
+See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|reachability]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification|invariant tests]].

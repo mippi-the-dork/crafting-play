@@ -109,3 +109,21 @@ AI issue record
 ```
 
 A designer can use this record to identify whether to tune the intended behavior, adjust the layout or ask engineering to investigate shared state and navigation. Don't require every designer to debug the underlying implementation before reporting a reproducible defect.
+
+
+## Capture the decision's inputs rather than the inspector's latest values
+
+A fictional service drone evaluates Repair and Recharge at update 12. Both activities are eligible. The authored rule selects the higher score, with no switching margin in this fixture. Recharge wins with 0.7 against Repair at 0.4. At update 13, a new fault report raises Repair to 0.9. The drone has not yet reached its next scheduled decision opportunity.
+
+| Captured value | Update 12 decision | Update 13 inspector |
+|---|---|---|
+| Repair score | 0.4 | 0.9 |
+| Recharge score | 0.7 | 0.7 |
+| Selected activity | Recharge | Recharge |
+| New decision evaluated? | Yes | No |
+
+An inspector showing only the latest scores makes Recharge appear to violate the selection rule. The selection was valid when evaluated. Whether waiting until the next decision opportunity is acceptable depends on the declared interruption and update policies.
+
+For a useful trace, associate the chosen activity with the exact evaluation identity, configuration revision and input snapshot. Distinguish values evaluated for selection from values updated afterward. Include rejected candidates and reasons, not merely scores for the winner.
+
+Test an ordinary changed input, an urgent event that requires immediate reevaluation and an invalidated current action. The trace should help identify which policy applies rather than encourage arbitrary score adjustments. See [[Game Design/AI and NPC Behavior Design/Utility-Based AI|utility comparisons]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|repeatable fixtures]].
