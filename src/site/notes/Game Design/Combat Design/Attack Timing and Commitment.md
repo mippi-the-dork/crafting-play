@@ -16,17 +16,20 @@ The player presses Attack, sees their character begin a swing and then presses D
 
 These are common fighting-game terms that can be useful in other combat genres. A projectile may remain active after the character's recovery ends. A sustained beam can have repeated damage pulses. Don't force every ability into a single hit model.
 
-```text
-Time (ms): 0       200  300                  650
-           |Startup|Active|    Recovery       |
-Next action restricted until 650 unless a defined cancel is available
-```
+| Interval (ms) | Phase |
+|---|---|
+| 0 to before 200 | Startup |
+| 200 to before 300 | Active |
+| 300 to before 650 | Recovery |
+| 650 onward | Complete; ordinary next-action eligibility |
+
+The next action remains restricted until completion unless a defined cancel is available.
 
 Use half-open ranges for the example: startup is 0 to just before 200 ms, active is 200 to just before 300 ms, recovery is 300 to just before 650 ms. The total is 650 ms. A hit detected at precisely 300 ms isn't in that active window.
 
 At a fixed 60 simulation steps per second, a 12-step startup lasts 0.2 seconds. A six-step active phase lasts 0.1 seconds. The example's 350 ms recovery is 21 steps. If your simulation isn't fixed at that rate, don't treat rendered frames as simulation time. Be explicit about the clock.
 
-The three phase durations add up to 650 ms. This chart compares their lengths. The timeline above describes their order and exact boundaries.
+The three phase durations add up to 650 ms. This chart compares their lengths. The interval table above describes their order and exact boundaries.
 
 ```mermaid
 xychart-beta
@@ -133,3 +136,22 @@ With the default timing fixture, compare inspect times immediately before and at
 Next increase windup while keeping active duration unchanged. The contact window moves later without becoming longer. Increasing active duration instead extends the interval during which contact may be accepted; it doesn't necessarily give the player more time to recognize the attack.
 
 For a production feature, repeat this exercise with the actual animation and hit debug display. Check the simulation boundary at full precision rather than inferring it from a rounded UI value.
+
+
+## Specify which clock owns an action request
+
+An attack begins at simulation time zero and becomes ready again at 650 ms. The controller accepts a buffered dodge during the final 100 ms of recovery, including the opening boundary at 550 ms but excluding completion. A request at completion is handled as an ordinary legal action, not a buffered one. For this fixture, the dodge becomes protective 80 ms after it starts; the buffer holds a single request until completion, unless an interruption clears it.
+
+| Dodge request time | Request handling | Earliest protection |
+|---:|---|---:|
+| 549 ms | Too early; rejected | None from this request |
+| 550 ms | Buffered | 730 ms |
+| 649 ms | Buffered | 730 ms |
+| 650 ms | Ordinary accepted action | 730 ms |
+| 651 ms | Ordinary accepted action | 731 ms |
+
+A threat resolving at 729 ms beats every successful request in the table. At 730 ms, the result depends on whether newly active protection or incoming contact resolves first. The example intentionally leaves that ordering as a design decision; specify it before writing the acceptance fixture.
+
+If a hit interrupts the attack at 600 ms, a previously buffered dodge is cleared under these rules. A different project may preserve it, but it must then define when it becomes legal and whether it expires. Don't treat a buffered input as a promise that the requested action will execute regardless of later state.
+
+These numbers describe an integer-millisecond paper model. A fixed-step implementation must map its clock and boundary rules consistently to simulation updates. See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics|input buffering]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]] for the implementation contract.

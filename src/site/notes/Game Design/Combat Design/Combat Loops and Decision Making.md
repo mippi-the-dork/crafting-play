@@ -91,6 +91,21 @@ action-economy
 
 Try Move, Attack, End turn, Attack. Then reset and compare a guarded first turn. Spending every point is not the objective; preserving a viable next decision is. This fixture abstracts away enemy movement, targeting and initiative variation.
 
+## Evaluate the next decision, not only the immediate effect
+
+In a separate two-exchange paper fixture, the drone starts with one charge and three integrity. A target starts with four integrity. The player can Pulse for two damage at no charge cost, or Interrupt for one damage and one charge. Interrupt cancels the target's announced retaliation for that exchange. If the target survives a Pulse, it retaliates for two damage in exchange one and one damage in exchange two. Victory ends the encounter immediately; a surviving target with no drone integrity means defeat. There is no charge recovery.
+
+| First action | State after exchange one | Consequence |
+|---|---|---|
+| Pulse | Drone 1, target 2, charge 1 | A second Pulse wins immediately |
+| Interrupt | Drone 3, target 3, charge 0 | A second Pulse leaves target 1 and drone 2 |
+
+If the encounter must finish in two exchanges, the first route wins and the second misses the deadline. If the deadline is removed, the second route can win with a third Pulse, provided no other threat intervenes. The immediate benefit of preventing retaliation is real, but the objective and remaining action budget determine its value.
+
+Now give the surviving target a new rule: if it is not defeated by the end of exchange two, it escapes. The same first action choices remain legal, but the value of the protection charge changes. Test whether players receive the escape information before choosing the first action. An uncommunicated deadline can make a reasonable defensive decision fail for a reason the player could not anticipate.
+
+Record the next reachable state and remaining objective conditions when evaluating actions. A tool with lower immediate damage may preserve a valuable future response, while a higher-damage tool may remove the need for that response by resolving the encounter. Use [[Game Design/Combat Design/Defense and Counterplay|counterplay]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-aware reachability]] to investigate this relationship.
+
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).

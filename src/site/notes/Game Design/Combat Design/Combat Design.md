@@ -83,6 +83,25 @@ Use [[Game Design/Combat Design/Combat Playtesting|combat playtesting]] to disti
 
 Use [[Game Design/Combat Design/Attack Timing and Commitment#Interactive exercise: inspect an attack window\|the interactive attack window]] to compare windup, active and recovery boundaries, then compare [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests#Interactive exercise: test angle and range\|the directional test]] to see how one spatial condition changes eligibility. Neither model establishes whether combat feels fair or satisfying. Test the combined behavior in a representative encounter.
 
+## Trace the complete exchange before adding content
+
+A combat prototype can pass its damage tests and still fail as an encounter. The player must be able to receive relevant information, select a response, perform it under the current conditions and understand what changed.
+
+Consider the repair drone trying to cross a gate while a hostile emitter periodically threatens the control panel.
+
+| Relationship | Question to resolve |
+|---|---|
+| Intent and objective | Is disabling the emitter necessary, optional or irrelevant to opening the gate? |
+| Information and eligibility | Can the player distinguish a safe operating window from a dangerous one? |
+| Action and commitment | Can the panel operation finish, or be interrupted, within the available window? |
+| Space and motion | Can the drone reach the panel and leave before pressure returns? |
+| Result and feedback | Does the player know whether the gate opened, the action failed or a protection charge was spent? |
+| Next state | Does the result create another useful decision or terminate the encounter? |
+
+Build a minimal version with these relationships before commissioning a larger enemy roster. If the action requires a reachable position, use the [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]] and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]] to establish that position. If the pressure changes over time, use [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]] to verify that overlapping demands still permit a response.
+
+A prototype may deliberately abstract one of these relationships. Record what the abstraction cannot establish. A paper model can prove the gate is reachable under its rules, but it cannot establish that an animated warning is readable in the actual camera. Keep that distinction when handing work to another discipline.
+
 ## Further reading
 
 - Steve Swink, [*Game Feel: A Game Designer's Guide to Virtual Sensation*](https://www.routledge.com/Game-Feel/Swink/p/book/9780123743282) (2009 copyright edition).

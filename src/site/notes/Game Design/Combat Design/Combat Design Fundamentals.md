@@ -94,6 +94,24 @@ Test a version where direct confrontation is not available and a version where i
 
 See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worked example: Marsh Warden\|Marsh Warden example]] and [[Game Design/Combat Design/Combat Playtesting\|combat playtesting]].
 
+## Compare the objective with the behavior the rules reward
+
+Return to the repair drone. The objective is to operate a gate panel and exit. For a small paper comparison, assume the drone has six action units and one protection charge. Every action costs one unit. Three candidate plans are available from the initial state:
+
+| Plan | Action cost | Protection spent | Emitter state at exit |
+|---|---:|---:|---|
+| Protected direct approach | 3 | 1 | Active |
+| Sheltered approach | 5 | 0 | Active |
+| Disable emitter, then operate panel | 4 | 0 | Disabled |
+
+All three satisfy the gate objective. The protected route leaves three action units but no charge. The sheltered route leaves one action unit and retains the charge. The disabling route leaves two units and retains the charge. If disabling carries no other cost or consequence, it is strictly better than the sheltered approach on the stated resource outcomes.
+
+That may be intentional. The designer might want players to learn how to disable emitters before approaching later machinery. If the desired behavior is to weigh several routes, give the sheltered approach an actual job rather than assuming its different appearance creates a trade-off. For example, a later alarm could respond to a disabled emitter, or the disabling action could require another scarce resource. Each addition needs to support the intended experience, not merely prevent a spreadsheet from having a dominant option.
+
+Write down which outcomes matter to the player and which matter to the game. A high score, optional objective, retained resource or persistent change can alter the value of an otherwise identical victory. If the only valued outcome is opening the gate, all three plans are successful.
+
+Use [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]] and [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] to compare those outcomes. The costs here are illustrative; build a representative encounter to determine whether players actually recognize and use the alternatives.
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

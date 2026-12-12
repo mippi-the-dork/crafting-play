@@ -417,3 +417,8 @@ Remaining-batch reference inventory (source destinations, not live verification)
 ## Level design interactive model parity pass 88
 
 CI 703 in progress at initial check. Executed actual exported model source (including the exposure validation change) in isolated JavaScript: 75 assertions (35 Annex, 16 approach, 24 exposure). Existing budget results matched; budget 11 yields 23 ordered wins, one with salvage. Fixed selector omission of 11, added exposure validation for invalid inputs, and added persistent Vitest regression cases. Promoted verification for Relay Annex, spatial metrics and discipline overview based on executed models and prior worksheet/paper evidence. Browser controls and direct rendered review not performed; new Vitest suite not run locally. No public note or status changes. 84 assessments, 685/840 nominal satisfaction; Level and Encounter Design 108/140. Current CI pending.
+
+
+## Combat Design foundations editorial pass 89
+
+CI 704 in progress at initial check. Opened 20-chapter Combat Design discipline; reviewed and expanded first four chapters (overview, fundamentals, loops and attack timing). Added cross-discipline exchange diagnostic, objective/reward comparison, next-state decision fixture and buffered dodge boundary fixture. Replaced ASCII attack timeline with exact interval table while retaining existing duration chart. 13 independent paper-model assertions passed; 9 new contextual wiki occurrences resolve against current tree. No engine, participant or rendered verification claimed. Existing reference attributions retained for later verification; no public maturity status changes. Current CI pending. Next: telegraphing, spatial contact, damage/survivability and defense.
