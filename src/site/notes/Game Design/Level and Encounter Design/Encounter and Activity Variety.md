@@ -53,6 +53,22 @@ Play each situation with the same initial capabilities. Record whether the prefe
 
 Keep the useful variations, identify redundant work and decide whether a fourth activity needs another rule at all. See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|meaningful variation]] and [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|content budgets]] when extending the set.
 
+## Compare variation by its consequences
+
+Return to the salvage game. Give the player six work units and two machines. The passage machine requires four units and the optional recovery machine requires two. Assume each operation is indivisible, moving power costs nothing unless stated, and there is no replenishment within the activity.
+
+| Variant | Required expenditure | Optional recovery possible? |
+|---|---:|---|
+| Passage only | 4 | Not offered |
+| Passage plus recovery | 4 + 2 = 6 | Yes |
+| Passage plus recovery, one extra unit to switch power | 4 + 2 + 1 = 7 | No, if passage completion is required |
+
+In the last variant, the optional reward is not a meaningful resource trade-off at the initial budget: completing both operations is impossible. Increasing the budget to seven makes both possible but still does not guarantee a consequential choice. If the remaining unit carries into the next encounter, a player starting with seven can instead complete only the passage and preserve three units. Now recovery competes with preparation for later content. If unused units disappear, that trade-off does not exist.
+
+Record the starting state, required outcomes, optional outcomes and carryover rules before comparing the encounters. An encounter matrix should reveal why the decision changes, not merely how many different conditions the designer authored.
+
+See [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource flows]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]].
+
 ## Review the sequence as well as each encounter
 
 Test the transitions between activities. Three demanding encounters may each work independently but leave no useful recovery opportunity when placed consecutively. Three teaching encounters may individually communicate a rule but repeat an explanation players have already mastered.

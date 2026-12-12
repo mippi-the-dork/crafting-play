@@ -18,7 +18,7 @@ That's the job of level design. You're arranging the world so that players can u
 | Progress | What changes as the player moves through the space? |
 | Communication | How does the player understand their surroundings and available actions? |
 | Production | Can the team build, populate, test and maintain this space? |
-| [[Game Design/Level and Encounter Design/Encounter and Activity Variety\|Encounter and Activity Variety]] | Create different decisions with shared mechanics and test whether the variations remain useful. |
+| Variety | Which decisions change between activities, and which familiar rules remain stable? |
 
 The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems Design\|mechanics and systems section]] provides the foundation. The rules define what is possible. Level design creates situations where those possibilities become relevant.
 
@@ -32,6 +32,7 @@ The [[Game Design/Core Mechanics and Systems Design/Core Mechanics and Systems D
 | [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication\|Wayfinding and Environmental Communication]] | Guide players through a space without making them depend on a single cue. |
 | [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|Critical Paths and Optional Exploration]] | Plan routes, gates, shortcuts, objectives and recovery from detours. |
 | [[Game Design/Level and Encounter Design/Encounter Design and Composition\|Encounter Design and Composition]] | Combine terrain, threats, resources and objectives into playable situations. |
+| [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]] | Create distinct decisions using established mechanics, constraints and resource states. |
 | [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity\|Spatial Pacing and Intensity]] | Arrange moments of pressure, relief, discovery and anticipation. |
 | [[Game Design/Level and Encounter Design/Teaching Mechanics Through Level Design\|Teaching Mechanics Through Level Design]] | Teach rules through situations that let players apply and transfer their knowledge. |
 | [[Game Design/Level and Encounter Design/Environmental Storytelling\|Environmental Storytelling]] | Use a space and its changes to support the story players discover or create. |

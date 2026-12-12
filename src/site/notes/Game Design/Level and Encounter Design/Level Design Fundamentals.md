@@ -102,6 +102,20 @@ If the intended experience is a sudden ambush, withholding information may be de
 
 See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] and [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]] for evaluating the available information and alternatives.
 
+## Evaluate the route from the player's arrival state
+
+A safe observation position is only useful if the player can actually reach it before committing. Suppose a courtyard has a sheltered entrance, a guarded shortcut and a longer maintenance passage. A player arriving from the previous room with a single traversal charge can use either route. A player arriving without that charge can only use the maintenance passage.
+
+| Arrival condition | Shortcut | Maintenance passage |
+|---|---|---|
+| One charge, both entrances visible | Available | Available |
+| No charge, both entrances visible | Unavailable | Available |
+| One charge, maintenance entrance hidden | Available | Available but not yet discovered |
+
+The last row isn't a different route graph. It is a different information state. A route can be mechanically available without being a practical option for a player who hasn't discovered it. Conversely, a visible shortcut may be unavailable because of a resource or ability restriction.
+
+Test arrival from each supported entrance with the resources and capabilities the preceding content can actually leave the player with. A fixture that always resets to full resources may hide a progression problem. Use [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] to check the legal routes and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] to check whether players can discover them. Record the difference before changing the geometry.
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).
