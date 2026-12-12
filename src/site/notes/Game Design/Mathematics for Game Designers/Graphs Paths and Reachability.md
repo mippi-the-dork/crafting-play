@@ -36,7 +36,7 @@ flowchart TD
 
 ## Represent the actual rules
 
-A locked door might require a key. Reaching a room while holding the key is a different state from reaching the same room without it. Add the relevant state to the graph if it changes what transitions are available. For prerequisite chains, directed cycles may mean the unlock requirements can never be satisfied.
+A locked door might require a key. Reaching a room while holding the key is a different state from reaching the same room without it. Add the relevant state to the graph if it changes what transitions are available. For prerequisite chains, a directed cycle of mandatory unmet prerequisites can prevent any member of the cycle from unlocking. A cycle in a movement graph, or an alternative prerequisite that breaks the dependency, need not cause this problem.
 
 A graph doesn't prove a route is physically traversable or enjoyable. Check the geometry and player abilities in the prototype. See [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|world topology]], [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI navigation]] and [[Game Design/World Design and Environmental Systems/World Design Practice Exercise\|Tidebreak Basin]]. Amit Patel's *Red Blob Games* has interactive explanations of graph search and grids.
 
@@ -54,7 +54,7 @@ flowchart TD
 
 This diagram shows one valid solution through the state graph, not every possible movement edge. Returning from Supply without collecting the key is also possible. It leads back to the original Entry state.
 
-If a reachability tool marks Entry as visited without recording key possession, it might never explore Entry with the key. The tool could report that Exit is unreachable even when the design is fine. A visited state needs to identify every aspect of the world that changes the available transitions.
+If a reachability tool marks Entry as visited without recording key possession, it might never explore Entry with the key. The tool could report that Exit is unreachable even when the design is fine. A visited state needs to identify every aspect of the world that changes the available transitions or whether the goal is satisfied. For a least-cost search, retain the best known cost to that state as well.
 
 Think about consumable keys, switches, unlocked shortcuts and one-way drops the same way. Don't represent irrelevant details that make the state space enormous. See [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]], [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning\|Goal-Oriented Planning]] and Amit Patel's Introduction to the A\* Algorithm (Red Blob Games) for the underlying graph search.
 
@@ -140,6 +140,6 @@ A validation pass should distinguish these questions:
 - Can every reachable nonterminal state still reach the exit?
 - If not, does the game clearly communicate and intentionally permit that failure?
 
-Enumerate states as pairs of location and remaining fuel. Mark terminal successes, then work backward through legal transitions to identify states that can reach a success. The state (Junction, 1) is reachable but cannot finish. A validator that records only the room name would merge it with (Junction, 3) and miss the problem.
+Enumerate states as pairs of location and remaining fuel. First enumerate the reachable state graph using legal transitions, including remaining fuel and any relevant reward state. Mark terminal successes, then work backward along its recorded transitions to identify states that can reach a success. Merely reversing the original location edges would ignore fuel consumption. The state (Junction, 1) is reachable but cannot finish. A validator that records only the room name would merge it with (Junction, 3) and miss the problem.
 
 This is not an argument against irreversible decisions. It is a method for distinguishing deliberate consequences from accidental softlocks. See [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths and optional exploration]].

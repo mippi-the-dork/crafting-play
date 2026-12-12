@@ -16,7 +16,7 @@ Linear interpolation (lerp) between values a and b is a + (b - a)t. For a transi
 | 0.75 | 0.75 | 0.84375 |
 | 1 | 1 | 1 |
 
-Smoothstep starts and ends with zero slope. Applying it to the door's normalized elapsed time produces a gentle start and finish. It doesn't guarantee that the door moves at a safe speed or has correct collision.
+Smoothstep starts and ends with zero slope with respect to normalized time. For this two-meter, one-second transition, its midpoint speed is 3 m/s, compared with 2 m/s for linear interpolation. Applying it to the door's normalized elapsed time produces a gentle start and finish. It doesn't guarantee that the door moves at a safe speed or has correct collision.
 
 Bars are the linear fraction. The line is smoothstep. Both start and finish at the same values, but the change is distributed differently across time.
 
@@ -31,7 +31,7 @@ xychart-beta
 
 ## A fixed duration is different from following a target
 
-For a one-second transition, calculate t = clamp(elapsed / 1 second, 0, 1) and interpolate from a stored start to a stored end. If the target moves every frame, a follow system may instead repeatedly move a fraction of the current error. Using the same fraction per frame makes behavior depend on frame rate.
+For a one-second transition, calculate t = clamp(elapsed / 1 second, 0, 1) and interpolate from a stored start to a stored end. A zero-duration transition needs a separate immediate-completion rule; a negative duration is invalid. If the target moves every frame, a follow system may instead repeatedly move a fraction of the current error. Using the same fraction per frame makes behavior depend on frame rate.
 
 For exponential smoothing toward a fixed target with decay rate k in inverse seconds, use alpha = 1 - exp(-k × dt). Update x to lerp(x, target, alpha) with a nonnegative dt in seconds and k >= 0. With a constant target, two half-second updates have the same mathematical result as one one-second update. A changing target or collision may break equivalence.
 
@@ -151,8 +151,8 @@ half-life
 
 ## Exercise: compare actual positions and remaining error
 
-The interpolation exercise now displays two positions along the same two-meter path. At elapsed fraction 0.25, linear interpolation reaches 0.5 m and smoothstep reaches 0.3125 m. At 0.5, both reach 1 m. At 0.75, the respective positions are 1.5 m and 1.6875 m.
+The interpolation exercise displays two positions along the same two-meter path. At elapsed fraction 0.25, linear interpolation reaches 0.5 m and smoothstep reaches 0.3125 m. At 0.5, both reach 1 m. At 0.75, the respective positions are 1.5 m and 1.6875 m.
 
-Equal positions at the midpoint do not imply equal velocity. The curves describe the progress of a fixed transition, not how a moving target is followed.
+Equal positions at the midpoint do not imply equal velocity. Smoothstep's derivative is 6t(1-t), which is 1.5 at the midpoint. Multiply by the path length and divide by the duration to obtain the speed along this straight path. The curves describe the progress of a fixed transition, not how a moving target is followed.
 
 In the half-life exercise, compare 0.5-second half-life and one second elapsed against one-second half-life and two seconds elapsed. Both represent two half-lives, leaving 2.5 m of the original ten-meter error. The elapsed-half-lives readout makes that relationship explicit. See [[Game Design/Camera Movement and Traversal Design/Camera Design Fundamentals|camera design]].

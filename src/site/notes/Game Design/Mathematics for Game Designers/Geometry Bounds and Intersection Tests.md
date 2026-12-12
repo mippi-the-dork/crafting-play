@@ -18,7 +18,7 @@ A player steps into a pickup radius. The designer expects the pickup to trigger 
 
 Two filled disks with center distance d and nonnegative radii r1 and r2 overlap or touch if d <= r1 + r2, assuming contact counts. For positive radii, use a strict inequality if you require positive-area overlap. A zero-radius shape is a point and has no area. Testing only the circular boundaries is a different problem. For circles at (0, 0) and (3, 4) with radii 2 and 3, distance is 5 and they touch. For a strict overlap rule they do not overlap in area.
 
-Two axis-aligned boxes in 2D overlap or touch if their intervals overlap or touch on both axes. For intervals [aMin, aMax] and [bMin, bMax], the condition is max(aMin, bMin) <= min(aMax, bMax). Check x and y separately. Rotated boxes need a different test. For positive-size boxes, use strict inequalities on both axes if contact alone should not count.
+Two axis-aligned boxes in 2D, expressed in the same coordinate frame with valid ordered bounds, overlap or touch if their intervals overlap or touch on both axes. For intervals [aMin, aMax] and [bMin, bMax], the condition is max(aMin, bMin) <= min(aMax, bMax). Check x and y separately. Rotated boxes need a different test. For positive-size boxes, use strict inequalities on both axes if contact alone should not count.
 
 For example, let box A cover x = 0 to 3 and y = 0 to 2. Box B covers x = 2 to 4 and y = 3 to 5. The x intervals overlap from 2 to 3, but the y intervals are separated, so the boxes don't touch. Moving B down one unit gives contact along y = 2. Moving it down another unit produces an area of overlap.
 
@@ -38,7 +38,7 @@ t=\operatorname{clamp}\left(
 {\|\mathbf{b}-\mathbf{a}\|^2},\,0,\,1\right)
 $$
 
-The closest point is $\mathbf{q}=\mathbf{a}+t(\mathbf{b}-\mathbf{a})$. Here $t=0.5$, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the circle. If both endpoints coincide, use the point-distance test instead of dividing by zero.
+The closest point is $\mathbf{q}=\mathbf{a}+t(\mathbf{b}-\mathbf{a})$. Here $t=0.5$, the closest point is (5, 0), and the distance to the center is zero. The segment intersects the filled disk. The closest-point test establishes whether contact occurs, not the first point of contact. In this example, the first boundary contact is at (4, 0), corresponding to a segment fraction of 0.4, not the closest-point fraction of 0.5. If both endpoints coincide, use the point-distance test instead of dividing by zero.
 
 For a target at (5, 2), the closest point is still (5, 0), but the distance is 2 meters and the test fails. For a target at (12, 0), the unclamped fraction is 1.2. Clamp it to 1, so the closest point is the endpoint (10, 0), again 2 meters away. An infinite-line test would incorrectly report a hit.
 
@@ -113,7 +113,7 @@ $$
 c=\frac{w-2r}{2}
 $$
 
-Here $w$ is opening width, $r$ is character radius and $c$ is centered clearance. A negative result means the idealized character cannot fit. Zero means exact boundary contact, not necessarily a reliable passage in a real collision implementation.
+Here $w$ is opening width, $r$ is character radius and $c$ is centered clearance. Assume a nonnegative opening width and radius, and a circular cross-section moving through the straight opening. A negative result means the idealized character cannot fit. Zero means exact boundary contact, not necessarily a reliable passage in a real collision implementation.
 
 | Opening | Centered clearance | Interpretation |
 |---|---:|---|

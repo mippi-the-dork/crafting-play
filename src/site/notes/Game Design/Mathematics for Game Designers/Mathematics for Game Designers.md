@@ -6,7 +6,7 @@
 
 You want the player to clear a gap, aim an attack, earn enough resources to upgrade a weapon or read a moving camera. All of these problems have mathematics behind them. You don't need to remember every formula to start designing games. Learn how to describe the problem, choose the right calculation and test whether its answer makes sense.
 
-This study path uses engine-independent conventions and deliberately small examples. Start with [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and curves]]. For spatial design, work through [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate systems]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]]. For systems and economy design, start with [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]].
+This study path uses engine-independent conventions and deliberately small examples. The chapters form a reference collection rather than a mandatory linear course; choose the dependencies of the problem you are solving. Start with [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|units and ratios]] and [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs\|functions and curves]]. For spatial design, work through [[Game Design/Mathematics for Game Designers/Coordinate Systems and Reference Frames\|coordinate systems]], [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]], [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|dot products]] and [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles\|trigonometry]]. For systems and economy design, start with [[Game Design/Mathematics for Game Designers/Probability and Random Events\|probability]], [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth curves]].
 
 Use a piece of paper, a spreadsheet, a graphing calculator or your game engine to reproduce the examples. The [[Game Design/Mathematics for Game Designers/Game Mathematics Practice Exercise\|Relay Turret exercise]] combines geometry, probability and timing in a small design problem.
 
@@ -114,7 +114,7 @@ Predict the result before moving a control. If it surprises you, compare the res
 
 A designer wants a patrol encounter to give players enough time to cross an exposed corridor. Mathematics can help establish whether the proposed movement speeds, distances and detection intervals even allow that opportunity. It cannot establish whether the player notices the opportunity or finds the decision interesting.
 
-Start with a small model. A corridor is 12 meters long and the player moves at a constant 4 meters per second. Crossing takes three seconds. A patrol that leaves the corridor exposed for only two seconds cannot provide an uninterrupted crossing under these assumptions.
+Start with a small model. A corridor is 12 meters long and the player moves at a constant 4 meters per second. Crossing takes three seconds. A patrol that leaves a safe crossing window of only two seconds cannot provide an uninterrupted safe crossing under these assumptions.
 
 The next design decision might be to shorten the corridor, increase movement speed, create a hiding place or change the patrol timing. Each changes a different aspect of the experience.
 
@@ -135,8 +135,8 @@ A model is useful when it helps you make a decision or discover a constraint. Yo
 
 ## Further reading
 
-- Fletcher Dunn and Ian Parberry, *3D Math Primer for Graphics and Game Development*, second edition. The authors also make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.
-- Glenn Fiedler, *Fix Your Timestep!*. An engineering-oriented explanation of simulation step sizes and why time handling affects behavior.
+- Fletcher Dunn and Ian Parberry, [*3D Math Primer for Graphics and Game Development*](https://gamemath.com/book/), second edition. The authors make an online edition available through their Game Math Primer website. A reference for vectors, coordinate systems, matrices, rotations, geometric tests and motion.
+- Glenn Fiedler, [*Fix Your Timestep!*](https://gafferongames.com/post/fix_your_timestep/). An engineering-oriented explanation of simulation step sizes and why time handling affects behavior.
 
 A resource isn't a prerequisite to reading this handbook. If you're new to the subject, start with the example that solves your immediate design problem and come back to the more theoretical material as needed.
 

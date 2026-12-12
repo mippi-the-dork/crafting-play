@@ -28,7 +28,7 @@ For each target, calculate the displacement and length. Check the distance and t
 
 Each accepted shot rolls one independent, uniform integer ticket from 0 through 9. Tickets 0-7 deal 8 damage and tickets 8-9 deal 18 damage. Expected damage is 0.8 × 8 + 0.2 × 18 = 10.
 
-Assume an eligible target stays still, has 24 health, and no mitigation. The turret starts its firing timer at elapsed time zero and fires every 0.5 simulation seconds. No shot at time zero. The third shot always ends the attack if the target is still alive.
+Assume an eligible target stays still, has 24 health, and no mitigation. The turret starts its firing timer at elapsed time zero and fires every 0.5 simulation seconds. No shot at time zero. The third accepted shot always defeats a surviving target under these damage rules. Stop immediately on defeat; do not schedule further damage or consume further tickets for this target.
 
 | Event | Result |
 |---|---|
@@ -38,7 +38,7 @@ Assume an eligible target stays still, has 24 health, and no mitigation. The tur
 | Expected shots to defeat | 2.64 |
 | Expected defeat time | 1.32 seconds |
 
-The second shot defeats the target if at least one of the two shots deals 18. The remaining 64% require a third shot. This is a stopping-time model, not merely health divided by expected damage.
+The second shot defeats the target if at least one of the two shots deals 18. Of the 100 equally likely ordered pairs of tickets, 64 contain two low-damage tickets and 36 contain at least one high-damage ticket. The remaining 64% require a third shot. This is a stopping-time model, not merely health divided by expected damage.
 
 There are two independent questions here: whether a target is eligible, and what damage an accepted shot produces. The damage table assumes a stationary eligible target.
 
@@ -76,7 +76,7 @@ Keep the original damage rules and add a wall. Treat the turret and target as po
 
 For (4, 3), the sight line crosses x = 2 at y = 1.5, outside the wall. For (4, 2), the crossing is at y = 1, exactly on its endpoint. Try the cases on graph paper using [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests\|Geometry Bounds and Intersection Tests]].
 
-Now change the timing. Start with the original 0.5-second shot interval and make a target lose eligibility from time 0.4 through 0.8 seconds inclusive. Under a fixed schedule that skips ineligible shots without resetting the timer, the shots at 0.5, 1.0 and 1.5 seconds result in zero, one and one accepted shots respectively. The first accepted shot occurs at 1.0 seconds.
+Now change the timing. Start with the original 0.5-second shot interval and make a target lose eligibility from time 0.4 through 0.8 seconds inclusive. Under a fixed schedule that skips ineligible shots without resetting the timer, the scheduled events at 0.5, 1.0 and 1.5 seconds are skipped, accepted and accepted, respectively, assuming the target remains alive and otherwise eligible. The first accepted shot occurs at 1.0 seconds.
 
 If the firing timer resets whenever a target is lost, specify when it restarts. For example, if eligibility is regained at a recorded event at 0.9 seconds and the timer restarts then, the first shot occurs at 1.4 seconds. The fixed schedule would still produce its first accepted shot at 1.0 seconds. Don't reuse the original expected defeat time in either case. Both policies change when accepted shots can occur.
 
@@ -95,7 +95,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 Return to the original unobstructed Relay Turret exercise. Keep the 0.5-second shot interval, independent ticket draws and all geometry unchanged. The target's starting health is now 32 rather than 24. A low shot still deals 8 and a high shot deals 18.
 
-Predict the possible stopping times before running a simulation. The first shot can't defeat this target. Two shots suffice only when both are high. Three shots suffice when at least one is high. Four low shots already deal 32 damage.
+Predict the possible stopping times before running a simulation. The first shot can't defeat this target. Two shots suffice only when both are high. By three shots, at least one high shot suffices. Runs with two high shots in the first pair have already ended and must not be counted again as third-shot defeats. Four low shots already deal 32 damage.
 
 The chance of two high shots is $0.2^2=0.04$. The chance of three low shots is $0.8^3=0.512$. We need to account for the runs that already ended on the second shot.
 
