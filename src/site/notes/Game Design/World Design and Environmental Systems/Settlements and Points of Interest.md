@@ -99,3 +99,23 @@ Try both using primitive shapes. Add an optional conversation near the square an
 Read [Circulation in The Level Design Book](https://book.leveldesignbook.com/process/layout/flow/circulation) for additional discussion of how movement through a layout supports different uses.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+
+## Measure service coverage against the needs of returning players
+
+A fictional region contains a northern camp and a southern camp. A player may return to either after a survey. Preparation for another expedition requires recovery and resupply. Both services take one beat each, and the player has four beats available before the next expedition begins. The camps are three travel beats apart in either direction.
+
+Initially, the northern camp offers both services while the southern camp offers recovery only. Assume the player can depart on the next expedition from either camp.
+
+| Arrival | Preparation plan | Total beats | Meets deadline? |
+|---|---|---:|---|
+| North | Recover and resupply locally | 2 | Yes |
+| South | Recover locally, travel north, resupply | 5 | No |
+| South | Travel north, recover and resupply | 5 | No |
+| South, local resupply added | Recover and resupply locally | 2 | Yes |
+
+The problem is not simply that the southern camp contains fewer services. It cannot support a particular return state within the intended preparation window.
+
+A duplicate supply vendor resolves that problem, but it is not the only solution. A supply cache that provides just the required expedition item could preserve the northern camp's role as the larger trading destination. Alternatively, a deadline of five beats permits preparation using the original network. These choices affect the settlement's identity, service economy and pacing differently.
+
+Identify the services that are essential for a journey and those that create optional reasons to visit. Test service coverage from representative arrival states before duplicating every feature at every destination. See [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules|service schedules]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|journey pacing]].

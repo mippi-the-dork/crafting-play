@@ -90,3 +90,21 @@ A map that shows only horizontal direction can place the target marker on top of
 Ask testers to find the maintenance room without a floating waypoint. If they can describe the destination but cannot find the first transition, the route information may be insufficient. If they reach floor 3 and continue searching on floor 2, inspect floor identity and map behavior.
 
 Then repair the lift and test a player returning from the target, including someone who chooses to descend the ladder first. The new shortcut should be understandable from both sides. Use [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] for orientation and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|Macro Progression and World Gating]] for return-route viability.
+
+
+## Verify that a layer transition preserves entrance identity
+
+A fictional mill has two exterior entrances: West Yard and East Street. Each leads through a loading transition to the same interior room. From that room, an ordinary Leave interaction is meant to return the player through the entrance they used. A separate roof exit always leads to East Street.
+
+| Arrival entrance | Ordinary Leave | Roof exit |
+|---|---|---|
+| West Yard | West Yard | East Street |
+| East Street | East Street | East Street |
+
+Both arrivals have the same interior room identifier and may even use the same internal spawn position. They are different gameplay states because the expected ordinary exit differs.
+
+If the save records only the room identifier, an ordinary exit cannot reliably reconstruct the intended destination. Defaulting to West Yard produces a correct result for one arrival and an incorrect result for the other. Record the entrance context as part of the supported transition contract, or represent the doors as distinct explicit exits if that better fits the game.
+
+Test entry from each side, save and restore inside, ordinary departure, and the independent roof exit. After leaving via the roof and entering from East Street, ordinary Leave must use the new entrance context, not the original West Yard arrival.
+
+This fixture assumes an entrance-relative exit. A seamless building with physically distinct doors may not need that policy. Coordinate with engineering on how the context is retained, and with level design on what the player sees when arriving or returning. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries|streaming boundaries]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save contracts]].

@@ -116,3 +116,22 @@ C3 =B3/$D$1
 Start with departure in A2 and copy the formulas down. Use a positive speed. Record actual movement and stop durations separately when playtesting. A route with branches needs a row sequence for each representative journey, not a single sorted list of every world location.
 
 See [[Game Design/World Design and Environmental Systems/World Pacing and Travel\|world pacing and travel]] when choosing which gaps to preserve and which to change.
+
+
+## Count how much unique content survives a route choice
+
+A fictional region has two mutually exclusive approaches on each expedition. The northern route exposes discoveries A, B and C. The southern route exposes B, C and D. Discoveries B and C are shared locations visible from either route. Once discovered, each remains recorded; revisiting it does not count as another unique discovery.
+
+| Expedition sequence | Opportunity exposures | Unique discoveries |
+|---|---:|---:|
+| North once | 3 | 3 |
+| North twice | 6 | 3 |
+| North then south | 6 | 4 |
+
+Both two-expedition sequences expose six opportunities, but only the second introduces a fourth unique discovery. The region contains four authored discoveries, not six. Exposure count, unique coverage and new content per visit answer different questions.
+
+Assume for a production comparison that each new discovery costs four authoring units and each route-specific exposure needs one placement and validation unit. The baseline costs sixteen units for four discoveries and six units for their route exposures, or twenty-two in total.
+
+Moving the two shared exposures on the southern route to two new discoveries, E and F, keeps the exposure count at six but raises the unique content count to six. Under the same assumptions the cost rises to thirty units. A north-then-south expedition sequence now exposes six unique discoveries. That additional variety has an explicit production cost.
+
+These are illustrative effort units, not measured studio estimates. Shared content may still require different approach cues, encounter setup and validation. Decide whether repeated exposure serves familiarity, learning or a new activity before commissioning more unique content. See [[Game Design/Procedural Content Design/Authored and Generated Content|content reuse]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|production scoping]].

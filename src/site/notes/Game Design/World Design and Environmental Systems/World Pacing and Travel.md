@@ -115,3 +115,23 @@ Observed travel and departure from plan:
 ```
 
 Compare first traversal, return traversal and the fastest supported route. Use [[Game Design/World Design and Environmental Systems/World Density and Content Distribution#Compare the spacing of two proposed travel routes\|opportunity spacing]] to connect location placement to these travel intervals.
+
+
+## Evaluate recovery after the last demanding activity
+
+A fictional travel route is intended to provide at least twenty uninterrupted seconds of recovery before a required encounter. The player completes an earlier encounter at time zero, then travels for thirty seconds along a route that otherwise requires little attention. The next encounter starts on arrival.
+
+An optional inspection appears ten seconds into the journey. It takes five seconds and is cognitively demanding for this fixture. If accepted, travel pauses until inspection ends and resumes with twenty seconds of travel remaining. A second possible interruption begins five seconds before arrival and lasts five seconds without stopping travel.
+
+| Journey | Arrival time | Recovery immediately before arrival |
+|---|---:|---:|
+| Uninterrupted | 30 s | 30 s |
+| Stop for inspection | 35 s | 20 s |
+| Late interruption only | 30 s | 0 s |
+| Both interruptions | 35 s | 0 s |
+
+The longer journey is not necessarily more restful. If the late interruption ends exactly when the encounter begins, there is no uninterrupted recovery immediately before the encounter, even though the player spent considerable time on the road.
+
+One policy delays the encounter until twenty seconds have passed since the last demanding activity ended. With the late interruption, the encounter must begin no earlier than fifty seconds in the thirty-second arrival case, or fifty-five seconds after the inspection case. This introduces an additional wait unless the player can use that time for something compatible with recovery. Another policy removes or defers the late interruption along the protected approach.
+
+Treat the twenty-second requirement as a design hypothesis, not a universal recovery duration. Instrument activity start and end times, including optional choices, and validate the intended experience through playtesting. See [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing|encounter scheduling]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]].
