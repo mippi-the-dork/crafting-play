@@ -73,3 +73,20 @@ An enemy chooses cover but stops beside a wall. Establish four observations befo
 | Route found but movement stalls | Movement execution |
 
 This is a diagnostic sequence, not an architecture requirement. Reproduce the behavior with a simple fixture and inspect the first incorrect result. See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging|AI debugging]].
+
+
+## Distinguish a predictable rule from a predictable sequence
+
+A fictional maintenance robot inspects one of three stations per beat. Its rule is to select the station with the highest reported need, breaking ties in alphabetical order. A station's need is reduced to zero when inspection completes. For this small fixture, inspection completes within the same beat, reports are accurate, and new needs are added before selection on the next beat.
+
+| Beat | New need added (A, B, C) | Need before selection | Selected | Need after inspection |
+|---:|---|---|---|---|
+| 1 | 2, 1, 0 | 2, 1, 0 | A | 0, 1, 0 |
+| 2 | 0, 0, 3 | 0, 1, 3 | C | 0, 1, 0 |
+| 3 | 1, 0, 0 | 1, 1, 0 | A | 0, 1, 0 |
+
+The robot follows a consistent rule without repeating a fixed itinerary. Changing the reported needs can alter the next selection without changing the underlying behavior. A player who can influence those needs might learn how to redirect the robot.
+
+The tie rule also has a consequence: if A receives one new need every beat, B may remain unattended indefinitely. If eventual service is important, specify an additional requirement such as waiting priority or a maximum acceptable delay. Don't introduce randomness merely to conceal the starvation problem.
+
+Test the expected behavior with controlled changes to the input conditions before investing in a more complicated selection system. Use [[Game Design/AI and NPC Behavior Design/Utility-Based AI|utility selection]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules|NPC schedules]] to develop the alternatives.

@@ -81,6 +81,26 @@ Try [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exerci
 
 For a more production-oriented study of AI, read [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Behavior Intent and Agent Roles]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|AI Decision Making and Behavior Architecture]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]] together. An architecture needs to support the way your team will create, tune, verify and maintain NPCs, not just the initial prototype.
 
+## Trace a behavior from world event to player opportunity
+
+A fictional station worker is supposed to pause maintenance when a service request arrives, acknowledge the request, travel to the service counter and resume maintenance afterward. The player needs to know whether service is forthcoming, even if the counter is temporarily inaccessible.
+
+| Layer | Expected observation | Example first failure |
+|---|---|---|
+| World state | Request exists | Interaction never creates request |
+| Agent information | Worker receives request | Request not delivered to worker |
+| Decision | Service selected | Higher priority maintenance never yields |
+| Eligibility | Counter available | Counter reserved or inaccessible |
+| Execution | Worker reaches counter | Route or movement fails |
+| Result | Service confirmed | Arrival incorrectly treated as completion |
+| Recovery | Maintenance resumes | Old request remains active |
+
+The same visible symptom, a worker who never serves the player, can originate in different layers. Test each layer from a known starting state. Keep the request identity stable throughout the trace so repeated requests cannot be mistaken for a single unfinished activity.
+
+The player-facing requirement is that the worker responds to a valid request within the intended conditions, communicates any meaningful delay and returns to a useful activity. The internal representation of requests, navigation and task execution belongs to the relevant system owners.
+
+See [[Game Design/AI and NPC Behavior Design/AI and World System Integration|world integration]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects|world affordances]] for the shared dependencies.
+
 ## Further reading
 
 - Steve Rabin (editor), [*Game AI Pro: Collected Wisdom of Game AI Professionals*](https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968) and subsequent volumes.

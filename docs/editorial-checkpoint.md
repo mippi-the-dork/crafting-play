@@ -462,3 +462,8 @@ CI 711 in progress at initial check. Registered first ten of twenty Combat Desig
 ## Combat Design assessment completion pass 97
 
 CI 712 in progress at initial check. Registered remaining ten Combat Design assessments and ten hash-bound presentation requests. 103 wiki occurrences and 5 exact heading occurrences checked; 13 distinct linked destinations inventoried in batch. 78/100 criteria satisfied this batch; 154/200 across all 20 Combat Design chapters. Pending criteria: {"presentation":20,"verification":12,"references":14}. 104 site records, 839/1040 nominal satisfaction (stored records, not regenerated register). Full external claim/access checks, direct rendered inspection, workbook execution and representative implementation tests remain pending where applicable. No public note or status changes. Current CI pending. Next: inventory next discipline and resume substantive editorial expansion, while retaining verification backlog.
+
+
+## AI and NPC Behavior Design foundations pass 98
+
+CI 713 in progress at initial check. Inventoried 25 chapters; expanded first four (overview, fundamentals, agent roles, decision architecture). Added service request diagnostic trace, predictable rules versus fixed sequences and starvation, shared request ownership with interruption handoff, and comparable maintenance interruption policies. 11 independent paper-model assertions passed; 8 new contextual wiki occurrences resolve against current tree. Non-combat examples deliberately chosen to broaden the discipline beyond enemy behavior. No engine or participant testing; existing references and public statuses preserved. Current CI pending. Next: perception, knowledge, finite state machines, behavior trees and utility selection.

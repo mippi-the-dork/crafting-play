@@ -96,3 +96,21 @@ A fictional guard can evaluate nearby patrol points or investigate a reported di
 Don't require designers to prescribe thread scheduling or low-level search optimizations. Specify the response the player should see and the conditions under which the NPC may retain, interrupt or replace a decision. Engineers can then choose an implementation that meets that contract.
 
 See [[Game Design/Theory/Case Studies/Upcoming Case Studies/Chess - Game Theory|the chess case study]] for a simple search-cost example and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|test fixtures]] for repeatable validation.
+
+
+## Compare interruption policies using the same action library
+
+A fictional station drone performs maintenance tasks that require three consecutive beats. Each completed task earns one service credit. An ordinary inspection request arrives at the beginning of beats two and five, and takes one beat. The drone has six beats, starts maintenance immediately, and resumes maintenance from zero progress after interruption. Inspection requests remain pending until served.
+
+| Policy | Beat 1 | Beat 2 | Beat 3 | Beat 4 | Beat 5 | Beat 6 |
+|---|---|---|---|---|---|---|
+| Immediate ordinary interruption | M | I | M | M | I | M |
+| Finish committed maintenance | M | M | M | I | I | M |
+
+M represents a maintenance beat and I represents inspection. Immediate interruption completes no maintenance tasks and both inspections. Committed maintenance completes one maintenance task and both inspections, but the first inspection waits two beats before starting.
+
+This is not a universal reason to prefer commitment. If the first inspection must start no later than beat two, the second policy fails that service requirement. A third policy could permit interruption when the request has a deadline that cannot otherwise be met. Define emergency interruption separately from ordinary priority.
+
+The action library, task durations and arrival schedule are identical in the two cases. The difference is the interruption contract. A state machine, behavior tree, utility selector or planner could implement either policy.
+
+Record task completions, request wait time and lost progress when comparing architectures. If a selection model supports the required behavior but is difficult for designers to author or debug, that is another valid production concern. See [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging|AI authoring and debugging]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification|verification]].

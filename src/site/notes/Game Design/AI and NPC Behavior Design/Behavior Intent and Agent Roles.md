@@ -109,3 +109,21 @@ Group test:
 ```
 
 Try the same yard with two scouts instead. If the main difference is that the player receives twice as many similar disturbances, the mixed-role encounter may be more valuable. Test whether players can use the scout's limitations and recognize why the protector changed its position, not merely whether they can defeat both agents.
+
+
+## Define which role owns a shared request
+
+Two fictional station attendants can both respond to a single service request. Each is capable of acknowledging it and completing service. For this fixture, service takes two beats, beginning on the beat a request is accepted. A request has one identity and may be claimed by only one attendant at a time. Both attendants are available at beat one.
+
+| Beat | Attendant A | Attendant B | Request state |
+|---:|---|---|---|
+| 1 | Claims and begins service | Continues ordinary work | Claimed by A |
+| 2 | Completes service | Continues ordinary work | Completed |
+
+If A becomes unavailable at the beginning of beat two, its claim is released before selection. B may claim the request on beat two and complete it on beat three. For this example, interrupted progress is not transferred.
+
+Without shared ownership, both attendants might interrupt their ordinary work and duplicate the same service. Without a release policy, the request could remain claimed indefinitely after A becomes unavailable. Neither problem requires making the attendants more intelligent individually.
+
+Define which system owns the request, when ownership changes and what the player sees during a handoff. Decide whether service progress belongs to the agent or the request. If the intended experience supports a team completing one activity together, author that as a different cooperation contract rather than treating duplicate claims as cooperation.
+
+See [[Game Design/AI and NPC Behavior Design/Group AI and Coordination|group coordination]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
