@@ -1096,6 +1096,136 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Combat Design/Attack Timing and Commitment.md",
+      "sha256": "568e65bd0d01f636915a7476a6e1b454e3d7740f3bfa4c1eec6cb4bb1076912f",
+      "url": "/game-design/combat-design/attack-timing-and-commitment/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Boss Design.md",
+      "sha256": "f1cb86d73ce36de70e083cf7dbb08cf50c3103fb4a467a87baa7e3ed886bc8fd",
+      "url": "/game-design/combat-design/boss-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Balancing and Tuning.md",
+      "sha256": "09964282992feed70fd9dafa1737a87267490560a2c54430896144d78e3f491e",
+      "url": "/game-design/combat-design/combat-balancing-and-tuning/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Design Fundamentals.md",
+      "sha256": "8d7b06b25cd1c244692d96a97c134241302fc5e4a1ef3e69996d061d6c1561a2",
+      "url": "/game-design/combat-design/combat-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Design Practice Exercise.md",
+      "sha256": "5c021f2a98693fab6a09fe430834d9f9f9516b8f5b7a33bb1d2026bfd2c05b6d",
+      "url": "/game-design/combat-design/combat-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Design.md",
+      "sha256": "cb901e823be0e7448ee6bcf424cca5599e061c4fb4052f08d44bfd57cca34b4a",
+      "url": "/game-design/combat-design/combat-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Documentation and Production.md",
+      "sha256": "e62480b9a8f421b17acf4e0d5702d71d133236a99e4e582b3770b8c42d24c254",
+      "url": "/game-design/combat-design/combat-documentation-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Encounter Pacing.md",
+      "sha256": "68415d29c992a9eef090d0226c3396f64f2a826afa87bd990f763f64a73203fb",
+      "url": "/game-design/combat-design/combat-encounter-pacing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Game Feel.md",
+      "sha256": "7c19be38207bb82b5d016f2433a4b5c6765b1b3dce77e4cc25d662039c783f9c",
+      "url": "/game-design/combat-design/combat-game-feel/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Loops and Decision Making.md",
+      "sha256": "5304f4d3124ab5d12fa50d29c8b77acd2d81061db4855b1f5054500510e9449c",
+      "url": "/game-design/combat-design/combat-loops-and-decision-making/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

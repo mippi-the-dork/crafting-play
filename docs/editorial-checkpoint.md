@@ -452,3 +452,8 @@ CI 709 in progress at initial check. Executed eight actual exported combat lab m
 ## Combat reference reconciliation pass 95
 
 CI 710 in progress at initial check. Reviewed references across 20 chapters; updated 20 URL occurrences and added 20 linked citation occurrences in 14 public notes. 21 distinct current destinations in reference-bearing notes. Corrected DOOM co-speaker and two conference dates. Official source metadata/abstracts consulted; full-content and rendered inspection pending. Updated reference-review record; no maturity promotions. Current CI pending.
+
+
+## Combat Design maturity assessment pass 96
+
+CI 711 in progress at initial check. Registered first ten of twenty Combat Design chapter assessments, tied to current source hashes, and ten presentation capture requests. 147 internal wiki occurrences checked against current tree; 7 section occurrences matched exact destination headings. 16 distinct external linked destinations inventoried in batch; pass 95 reconciliation retained, reference approval pending full claim/access checks. 76/100 criteria satisfied in batch. 94 site records, 761/940 nominal satisfaction, not a regenerated register. Paper and actual lab evidence from passes 89–94 retained; wave workbook execution, direct rendered inspection and actual engine/participant tests remain outstanding where applicable. No public note or status changes. Current CI pending. Next: remaining ten combat assessments.

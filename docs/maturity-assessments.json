@@ -2434,5 +2434,285 @@
       "presentation": "Direct rendered inspection pending; hash-bound capture requested.",
       "completeness": "Covers stated bounded instructional scope with methods, examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Combat Design/Attack Timing and Commitment.md": {
+    "sha256": "568e65bd0d01f636915a7476a6e1b454e3d7740f3bfa4c1eec6cb4bb1076912f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes phase boundaries, cancellation, input acceptance and protection onset.",
+      "depth": "Defines clocks, animation landmarks, contact intervals and cross-discipline responsibilities.",
+      "application": "Foundry Guard and five buffered dodge boundary cases; actual attack timing lab.",
+      "examples": "Pass 89 five request boundaries; pass 94 actual attackPhase 14 assertions. Renderer completion interval corrected; browser inspection pending.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "16 wiki occurrences resolved against current tree, 4 section occurrences matched exact destination headings in pass 96.",
+      "references": "Original fictional examples and rule reasoning; no attributed external claims identified.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Boss Design.md": {
+    "sha256": "f1cb86d73ce36de70e083cf7dbb08cf50c3103fb4a467a87baa7e3ed886bc8fd",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates encounter phase, threshold consequence and one-time grants.",
+      "depth": "Phase purpose, rapid damage, skip/queue/clamp policies and checkpoint contracts.",
+      "application": "Bridge and final console example with four damage histories.",
+      "examples": "Pass 92 five paper threshold checks; real checkpoint restore, reward duplication and interrupted transition behavior not exercised.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "5 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 3 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Balancing and Tuning.md": {
+    "sha256": "09964282992feed70fd9dafa1737a87267490560a2c54430896144d78e3f491e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates sustained damage from finite opening output, hit counts and opportunity costs.",
+      "depth": "Tuning matrix, population-weighted breakpoints, resource effects and controlled iteration.",
+      "application": "Three enemy integrity distribution; damage lab and CSV worksheet.",
+      "examples": "Pass 93 weighted counts 4.7/3.9/3.7; pass 94 actual damage model 11 assertions; pass 75 CSV formula fixtures. Human balance validation not claimed.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "12 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Design Fundamentals.md": {
+    "sha256": "8d7b06b25cd1c244692d96a97c134241302fc5e4a1ef3e69996d061d6c1561a2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates success criteria from damage output and role from statistics.",
+      "depth": "Player experience, minimal exchange, objective and resource trade-offs.",
+      "application": "Repair drone gate objective and three candidate plans.",
+      "examples": "Pass 89 three resource deduction assertions; actual prototype and decision observation not performed.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "10 wiki occurrences resolved against current tree, 1 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Design Practice Exercise.md": {
+    "sha256": "5c021f2a98693fab6a09fe430834d9f9f9516b8f5b7a33bb1d2026bfd2c05b6d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Specifies legal actions, costs, turn order and terminal outcomes precisely.",
+      "depth": "Base and four variants, acceptance cases, playtest and real-time extension.",
+      "application": "Clearance Drill with worked routes, full enumeration and hidden answer.",
+      "examples": "Pass 93 independently executed five configurations; base 113/97/4055, stronger pulse 36/187/2604, free guard 160 wins, movement 139 wins, final retaliation same counts. No website lab claimed.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "9 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Original fictional examples and rule reasoning; no attributed external claims identified.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Design.md": {
+    "sha256": "cb901e823be0e7448ee6bcf424cca5599e061c4fb4052f08d44bfd57cca34b4a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Organizes combat as an exchange of information, actions, contact and next states.",
+      "depth": "Problem-oriented study path connects 19 supporting chapters and other disciplines.",
+      "application": "Repair drone gate exchange diagnostic and Foundry Guard cross-discipline case.",
+      "examples": "Pass 89 source diagnostic and pass 94 linked attack model checks; remaining supporting chapter assessments pending.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "56 wiki occurrences resolved against current tree, 2 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 4 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Documentation and Production.md": {
+    "sha256": "e62480b9a8f421b17acf4e0d5702d71d133236a99e4e582b3770b8c42d24c254",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates authored data from shared runtime contracts and accepted/rejected requests.",
+      "depth": "Ownership, dependencies, stable IDs, interruption and reusable acceptance fixtures.",
+      "application": "Pulse action contract and blocked-contact policy review.",
+      "examples": "Paper boundary expectations reviewed; shared contact implementation and handoff not executed.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "9 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Encounter Pacing.md": {
+    "sha256": "68415d29c992a9eef090d0226c3396f64f2a826afa87bd990f763f64a73203fb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates safe interval duration, actual danger end and measured intensity.",
+      "depth": "Wave scheduling, recovery eligibility, emotional/functional challenge and spreadsheet model.",
+      "application": "Wave trigger lab, workbook and persistent field recovery case.",
+      "examples": "Pass 92 three pressure-end anchor checks; pass 94 nine actual wave model assertions. Original XLSX formula execution outstanding.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "11 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 2 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Game Feel.md": {
+    "sha256": "7c19be38207bb82b5d016f2433a4b5c6765b1b3dce77e4cc25d662039c783f9c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes feedback, actual consequences, gameplay clock and perceived control.",
+      "depth": "Impact vocabulary, optional presentation, input expiry and accessibility.",
+      "application": "50 ms hold, buffer expiry cases and controlled feedback comparison.",
+      "examples": "Pass 93 three expiry arithmetic checks; actual animation/audio and reduced-motion behavior not tested.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "12 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 5 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
+  },
+  "Game Design/Combat Design/Combat Loops and Decision Making.md": {
+    "sha256": "5304f4d3124ab5d12fa50d29c8b77acd2d81061db4855b1f5054500510e9449c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Evaluates decisions by future reachable state rather than immediate damage alone.",
+      "depth": "Initiative, repeated decisions, action budget and objective deadlines.",
+      "application": "Drone pulse/interrupt fixture and action economy lab.",
+      "examples": "Pass 89 five state assertions; pass 94 six actual action economy assertions including terminal outcomes. No human study claimed.",
+      "readability": "Reviewed current source structure and passes 89–93 additions; bounded fictional examples, practical terms and explicit assumptions.",
+      "integration": "7 wiki occurrences resolved against current tree, 0 section occurrences matched exact destination headings in pass 96.",
+      "references": "Pass 95 reconciled 1 linked destinations for this chapter; full claim/access review remains pending, no approval based on link metadata alone.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Instructional scope includes practical methods, examples, trade-offs and appropriate cross-links."
+    }
   }
 }
