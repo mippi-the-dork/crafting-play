@@ -47,7 +47,7 @@ Engineering owns the implementation and cost of instrumentation. Design and QA s
 
 Expose meaningful parameters with units, sensible ranges, validation and clear names. Let designers reuse behavior assets or templates without requiring them to know every technical detail. Avoid silent invalid configurations.
 
-Work with engineers and technical designers to maintain tools. A designer should describe the needed workflow and expected behavior. Jonas Gillberg's GDC 2016 session *AI Behavior Editing and Debugging in Tom Clancy's The Division* is further reading on authoring and managing behavior complexity. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared specifications]] and [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|documentation]].
+Work with engineers and technical designers to maintain tools. A designer should describe the needed workflow and expected behavior. Jonas Gillberg's GDC 2016 session [*AI Behavior Editing and Debugging in Tom Clancy's The Division*](https://gdcvault.com/play/1023055/AI-Behavior-Editing-and-Debugging) is further reading on authoring and managing behavior complexity. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|shared specifications]] and [[Game Design/Game Design Production and Collaboration/Game Design Documentation\|documentation]].
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 

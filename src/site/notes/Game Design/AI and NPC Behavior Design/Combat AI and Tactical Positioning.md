@@ -61,7 +61,7 @@ Suppose the distance score rewards nearby positions, protection scores measure s
 | C | 0.4 | 0.9 | 0.8 | 0.72 |
 | D, unreachable | 0.6 | 1 | 1 | Reject |
 
-C wins narrowly. If B is the current position, moving to C for a difference of 0.01 may not be worth exposing the enemy during travel. A switching margin or commitment period can prevent aimless repositioning. Epic's *Environment Query System Overview* describes an engine tool for evaluating environmental candidates. The particular scores here are a fictional design example.
+C wins narrowly. If B is the current position, moving to C for a difference of 0.01 may not be worth exposing the enemy during travel. A switching margin or commitment period can prevent aimless repositioning. Epic's [*Environment Query System Overview*](https://dev.epicgames.com/documentation/unreal-engine/environment-query-system-overview-in-unreal-engine) describes an engine tool for evaluating environmental candidates. The particular scores here are a fictional design example.
 
 ## Make positioning support the player's choices
 

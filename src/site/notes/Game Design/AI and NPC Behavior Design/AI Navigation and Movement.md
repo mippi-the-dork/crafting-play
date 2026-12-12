@@ -81,7 +81,7 @@ If opening the gate adds four cost units, the gate route costs 9 and the wall ro
 
 Reaching a point near a chair doesn't mean an NPC is ready to sit. The action may need a specific position, facing and free slot. Design approach points that support movement and animation for the actual agent sizes, especially around corners and tight furniture.
 
-Craig Reynolds' *Steering Behaviors For Autonomous Characters* (GDC 1999) separates steering from higher-level goals and lower-level locomotion. A route, movement request and physical motion are distinct responsibilities.
+Craig Reynolds' [*Steering Behaviors For Autonomous Characters*](https://www.red3d.com/cwr/steer/gdc99/) (GDC 1999) separates steering from higher-level goals and lower-level locomotion. A route, movement request and physical motion are distinct responsibilities.
 
 Build a small navigation fixture with a narrow passage, a conditional door, a blocked goal and two agents approaching from opposite directions. Record route status, movement status and the final action result. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|Movement Metrics and Level Integration]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]].
 

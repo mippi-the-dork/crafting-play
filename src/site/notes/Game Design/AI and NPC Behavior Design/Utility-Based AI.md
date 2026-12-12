@@ -54,7 +54,7 @@ Scores that cross back and forth can cause an agent to constantly switch actions
 
 Normalize inputs deliberately, document weights and identify which score terms matter. A response curve can make healing much more attractive at low health without making minor damage dominate every decision. Specify tie rules and whether the system ever chooses randomly among options.
 
-Bill Merrill's *Building Utility Decisions into Your Existing Behavior Tree* and Kevin Dill's *Dual-Utility Reasoning* in the *Game AI Pro* series are further reading. See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] for combining approaches.
+Bill Merrill's [*Building Utility Decisions into Your Existing Behavior Tree*](https://www.gameaipro.com/) and Kevin Dill's [*Dual-Utility Reasoning*](https://www.gameaipro.com/) (respectively *Game AI Pro*, chapter 10, and *Game AI Pro 2*, chapter 3) are further reading. See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] for combining approaches.
 
 ## Find the switching point before playtesting it
 
@@ -108,7 +108,7 @@ A score of 0.8 doesn't mean an 80% chance to choose the action. It only becomes 
 
 Eligibility comes first. An unavailable cover point shouldn't receive a high score simply because it offers excellent protection. A valid point may still be undesirable because of travel time, exposure or commitment.
 
-Show designers the raw input, normalized value, curve output, weighted contribution and final score for each candidate. Check ties and near-ties when the agent is already committed to an action. Kevin Dill and Dave Mark's GDC session *Improving AI Decision Modeling Through Utility Theory* discusses using response curves and other utility-based techniques. Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] for authoring controls.
+Show designers the raw input, normalized value, curve output, weighted contribution and final score for each candidate. Check ties and near-ties when the agent is already committed to an action. Kevin Dill and Dave Mark's GDC 2010 session [*Improving AI Decision Modeling Through Utility Theory*](https://www.gdcvault.com/play/1012410/Improving-AI-Decision-Modeling-Through) discusses using response curves and other utility-based techniques. Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] for authoring controls.
 
 
 ## Compare candidate scores without rewarding the same input twice

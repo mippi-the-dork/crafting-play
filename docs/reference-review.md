@@ -93,3 +93,23 @@ Current distinct destinations (21):
 - https://www.routledge.com/x/Schreiber-Romero/p/book/9781498799577
 - https://www.tandfonline.com/doi/abs/10.1207/S15327051HCI1704_1
 - https://www.youtube.com/watch?v=tycbMSjDDLg
+
+
+## AI and NPC Behavior Design reference reconciliation, pass 105
+
+Inventoried all 25 notes. Fifteen reference-bearing notes; ten without attributed external sources in inventory. 24 linked citation occurrences added across 13 notes; 13 distinct linked destinations across modified notes. Official Game AI Pro index explicitly confirms authorized chapter hosting and identifies Walsh (volume 2 ch28), Champandard/Dunstan (volume 1 ch6), Merrill (volume 1 ch10), Dill (volume 2 ch3), Humphreys (volume 1 ch12), Skarupke (2021 ch1). Links use the official HTML chapter index rather than uninspected PDFs. GDC records confirm Orkin 2006, Walsh 2014, Gillberg 2016, Abercrombie 2014 and Dill/Mark 2010. Epic documentation confirms relevant StateTree, behavior tree and EQS terminology. Reynolds author pages support steering and flocking references. Valve publications index confirms both Booth 2009 presentations; existing direct slide links retained, slide files not independently inspected. Routledge book listing retained. AI Directors and Encounter Pacing and Game AI Fundamentals inventoried but not modified due to transaction tool-call limit; optional link improvements remain. Scope: metadata, public index, available descriptions and relevant HTML documentation; not full video/book/slide review. No criterion approvals yet.
+
+Destinations in modified notes:
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/environment-query-system-overview-in-unreal-engine
+- https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-state-tree-in-unreal-engine
+- https://dev.epicgames.com/documentation/unreal-engine/environment-query-system-overview-in-unreal-engine
+- https://gdcvault.com/play/1013459/Three-States-and-a-Plan
+- https://gdcvault.com/play/1021236/Modeling-AI-Perception-and-Awareness
+- https://gdcvault.com/play/1023055/AI-Behavior-Editing-and-Debugging
+- https://red3d.com/cwr/boids/
+- https://www.gameaipro.com/
+- https://www.gdcvault.com/play/1012410/Improving-AI-Decision-Modeling-Through
+- https://www.gdcvault.com/play/1020831/Bringing-BioShock-Infinite-s-Elizabeth
+- https://www.red3d.com/cwr/steer/gdc99/
+- https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968

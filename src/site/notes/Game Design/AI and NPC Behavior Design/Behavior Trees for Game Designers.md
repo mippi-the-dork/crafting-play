@@ -68,7 +68,7 @@ A move action can accept a target and travel constraints. A search behavior can 
 
 Make debug views show the selected branch, active leaf, relevant facts and failure reason. If a movement leaf fails, determine whether the tree chooses a fallback or simply retries forever. Test a running action that never completes.
 
-Alex J. Champandard and Philip Dunstan's *The Behavior Tree Starter Kit* in *Game AI Pro* is further reading. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring and debugging]] for making decision logic inspectable.
+Alex J. Champandard and Philip Dunstan's [*The Behavior Tree Starter Kit*](https://www.gameaipro.com/) in *Game AI Pro*, chapter 6, is further reading. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring and debugging]] for making decision logic inspectable.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 
@@ -94,7 +94,7 @@ If Find Cover fails because every position is occupied, the tree may fall throug
 
 A fallback might hold the current position, request a different set of candidates or retry after a relevant change. Make failures visible in the debug trace. A Retry node isn't a substitute for an exit policy.
 
-Epic's *Behavior Tree Overview* documentation describes Unreal Engine's event-driven approach. Other tree implementations can use different evaluation and interruption semantics. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to expose active branches and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] to verify cancellation of shared claims.
+Epic's [*Behavior Tree Overview*](https://dev.epicgames.com/documentation/en-us/unreal-engine/behavior-tree-in-unreal-engine---overview) documentation describes Unreal Engine's event-driven approach. Other tree implementations can use different evaluation and interruption semantics. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to expose active branches and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] to verify cancellation of shared claims.
 
 
 ## Test what happens when a previously successful requirement changes

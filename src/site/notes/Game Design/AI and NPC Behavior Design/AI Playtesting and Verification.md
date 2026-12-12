@@ -42,7 +42,7 @@ Observe whether the agent's cues convey what it is doing. A correctly implemente
 
 Ask about the player's expectation before describing the internal system. Test several geometry configurations and roles, including non-combat activities. Use [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence\|playtesting and evidence]] for investigation methods.
 
-Malte Skarupke's *Automated AI Testing: Simple tests will save you time* in the 2021 online edition of *Game AI Pro* is further reading. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise provides a small testable decision model rather than a full NPC implementation.
+Malte Skarupke's [*Automated AI Testing: Simple tests will save you time*](https://www.gameaipro.com/) in the 2021 online edition of *Game AI Pro*, chapter 1 is further reading. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise provides a small testable decision model rather than a full NPC implementation.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 

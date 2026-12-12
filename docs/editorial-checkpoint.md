@@ -497,3 +497,8 @@ CI 718 in progress at initial check. Expanded final five chapters (25/25 AI disc
 ## AI interactive model verification pass 104
 
 CI 719 completed successfully for pass 103. Executed actual exported JavaScript models: 3706 assertions (Awareness: 2048; Transition priority: 8; Sensing: 13; Director: 1536; Watchtower linear: 95; Watchtower branching: 6). Independent linear Watchtower enumeration compared all 90 selectable settings combinations and four prefixes; branching baseline and four prefixes matched. Awareness checked all 256 eight-sample sequences, director compared absolute expiration schedules across 192 configurations/request traces. Added sensing input guards and memoized linear Watchtower continuation counts while preserving ordered history multiplicity. Added persistent regression fixtures. No browser inspection, measured performance improvement or local Vitest execution claimed. No public note/status changes. Current CI pending. Next: AI reference reconciliation.
+
+
+## AI reference reconciliation pass 105
+
+CI 720 in progress at initial check. Inventoried 25 AI chapters; added 24 citation links across 13 notes, 13 distinct destinations in modified notes. Official Game AI Pro authorized chapter index, GDC records, Epic docs, Reynolds author pages, Valve publications and Routledge listing consulted. Added chapter identifiers and utility talk year. Two reference-bearing notes inventoried but not modified due to transaction tool-call limit. Direct PDF/recording inspection and full claim review remain pending. No public maturity changes. Current CI pending. Next: first AI maturity assessment batch, incorporating remaining optional reference link improvements.

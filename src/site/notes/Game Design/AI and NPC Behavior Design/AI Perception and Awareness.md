@@ -41,7 +41,7 @@ Test the same crossing at different offsets relative to the sensing schedule. If
 
 A brief glimpse might increase suspicion without immediately causing pursuit. Sustained clear visibility might confirm the threat. Use different enter and exit thresholds where useful so a tiny change doesn't cause constant switching.
 
-Martin Walsh's *Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist* in *Game AI Pro 2* is further reading on awareness and environmental information. Match actual internal state to what the player can reasonably understand.
+Martin Walsh's [*Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist*](https://www.gameaipro.com/) in *Game AI Pro 2*, chapter 28 is further reading on awareness and environmental information. Match actual internal state to what the player can reasonably understand.
 
 Test edge of range, exact angle, occlusion, sound behind a wall, simultaneous stimuli and losing a target. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI memory]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|stealth detection]].
 
@@ -67,7 +67,7 @@ xychart-beta
 
 These are authored numbers for a teaching example, not values from a shipped game. Confirm detection at 1. Decide separately how long a confirmed guard remains alert. Don't immediately revert to unaware when exposure dips below 1.
 
-Sample the target on a known schedule. A raycast every 0.2 seconds won't necessarily catch a player visible for only 0.05 seconds. Decide whether that is acceptable gameplay, then align the visible feedback with the actual sensing behavior. Martin Walsh's chapter in *Game AI Pro 2* discusses sight and awareness as related but distinct parts of the stealth experience.
+Sample the target on a known schedule. A raycast every 0.2 seconds won't necessarily catch a player visible for only 0.05 seconds. Decide whether that is acceptable gameplay, then align the visible feedback with the actual sensing behavior. Martin Walsh's chapter 28 in *Game AI Pro 2* discusses sight and awareness as related but distinct parts of the stealth experience.
 
 See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence\|Rates Time and Frame Independence]], [[Game Design/Frameworks & Models/Clarity Framework/Clarity Model\|Clarity Model]] and [[Game Design/AI and NPC Behavior Design/AI Playtesting and Verification\|AI Playtesting and Verification]].
 
@@ -94,7 +94,7 @@ See [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tes
 
 A guard hears a noise behind a door. The game can report a sound position, but it doesn't need to reveal who made it. A confirmed sighting has a different meaning from a noise in the same place.
 
-Use separate sensory records for different kinds of evidence. Don't set confirmed awareness merely because a hearing event passed a distance test. Martin Walsh discusses perception and player feedback in *Modeling AI Perception and Awareness in Splinter Cell: Blacklist* (GDC 2014).
+Use separate sensory records for different kinds of evidence. Don't set confirmed awareness merely because a hearing event passed a distance test. Martin Walsh discusses perception and player feedback in [*Modeling AI Perception and Awareness in Splinter Cell: Blacklist*](https://gdcvault.com/play/1021236/Modeling-AI-Perception-and-Awareness) (GDC 2014).
 
 Test the guard at the range and angle boundaries, at the edge of cover and during brief exposure between samples. Watch the detection cue while changing the update rate. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs\|AI Knowledge Memory and Beliefs]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search\|Stealth Detection and Search]].
 

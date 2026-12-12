@@ -103,11 +103,11 @@ See [[Game Design/AI and NPC Behavior Design/AI and World System Integration|wor
 
 ## Further reading
 
-- Steve Rabin (editor), [*Game AI Pro: Collected Wisdom of Game AI Professionals*](https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968) and subsequent volumes.
-- Jeff Orkin, *Three States and a Plan: The AI of F.E.A.R.* (GDC, 2006).
-- Martin Walsh, *Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist*, *Game AI Pro 2*.
-- Alex J. Champandard and Philip Dunstan, *The Behavior Tree Starter Kit*, *Game AI Pro*.
-- Bill Merrill, *Building Utility Decisions into Your Existing Behavior Tree*, *Game AI Pro*.
-- Kevin Dill, *Dual-Utility Reasoning*, *Game AI Pro 2*.
+- Steve Rabin (editor), [*Game AI Pro: Collected Wisdom of Game AI Professionals*](https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968) and subsequent volumes. The [official chapter index](https://www.gameaipro.com/) provides authorized downloads of the first three volumes and the 2021 online edition.
+- Jeff Orkin, [*Three States and a Plan: The AI of F.E.A.R.*](https://gdcvault.com/play/1013459/Three-States-and-a-Plan) (GDC, 2006).
+- Martin Walsh, [*Modeling Perception and Awareness in Tom Clancy's Splinter Cell Blacklist*](https://www.gameaipro.com/), *Game AI Pro 2*, chapter 28.
+- Alex J. Champandard and Philip Dunstan, [*The Behavior Tree Starter Kit*](https://www.gameaipro.com/), *Game AI Pro*, chapter 6.
+- Bill Merrill, [*Building Utility Decisions into Your Existing Behavior Tree*](https://www.gameaipro.com/), *Game AI Pro*, chapter 10.
+- Kevin Dill, [*Dual-Utility Reasoning*](https://www.gameaipro.com/), *Game AI Pro 2*, chapter 3.
 
 Use [[Game Design/Technical Game Design/Technical Game Design\|technical design]] for integration contracts and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] for [[Game Design/Mathematics for Game Designers/Dot Product and Directional Tests\|directional tests]], route graphs and decision scoring.

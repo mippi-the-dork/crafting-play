@@ -45,7 +45,7 @@ If a companion is meant to help with puzzles, decide whether they give an option
 
 Test waiting, rapid travel, restricted spaces, enemy encounters and player interruption. Make commands and refusals readable. See [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]], [[Game Design/Puzzle Design/Puzzle Hint Systems\|hint systems]] and [[Game Design/Narrative and Quest Design/Player Identity and Role\|player role]].
 
-John Abercrombie's *Bringing BioShock Infinite's Elizabeth to Life: An AI Development Postmortem* (GDC, 2014) is further reading on the production challenges of companions.
+John Abercrombie's [*Bringing BioShock Infinite's Elizabeth to Life: An AI Development Postmortem*](https://www.gdcvault.com/play/1020831/Bringing-BioShock-Infinite-s-Elizabeth) (GDC, 2014) is further reading on the production challenges of companions.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 

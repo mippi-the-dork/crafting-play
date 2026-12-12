@@ -52,7 +52,7 @@ This is a small deterministic planning problem. More complex planners may use di
 
 A valid plan at selection time may become invalid during execution. If another agent takes the key first, recheck the action requirements and decide whether to replan, wait or choose another goal. Don't assume an intended effect happens merely because the action was selected.
 
-Jeff Orkin's *Three States and a Plan: The AI of F.E.A.R.* (GDC, 2006) discusses real-time action planning in a shipped game. That doesn't mean planning is required for every NPC. Use [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] to compare the alternatives and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|world affordances]] to define usable actions.
+Jeff Orkin's [*Three States and a Plan: The AI of F.E.A.R.*](https://gdcvault.com/play/1013459/Three-States-and-a-Plan) (GDC, 2006) discusses real-time action planning in a shipped game. That doesn't mean planning is required for every NPC. Use [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] to compare the alternatives and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|world affordances]] to define usable actions.
 
 ## Replan when an expected effect doesn't happen
 
@@ -92,7 +92,7 @@ flowchart TD
     C --> F["Check outcome"]
 ```
 
-This is a simplified method overview, not a full HTN search graph. Troy Humphreys' *Exploring HTN Planners through Example* in *Game AI Pro* works through task decomposition and planning concepts.
+This is a simplified method overview, not a full HTN search graph. Troy Humphreys' [*Exploring HTN Planners through Example*](https://www.gameaipro.com/) in *Game AI Pro*, chapter 12, works through task decomposition and planning concepts.
 
 ## Separate predicted effects from committed effects
 

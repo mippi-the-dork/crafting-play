@@ -52,7 +52,7 @@ For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Beha
 
 ## Build recognizable movement from small rules
 
-A flock doesn't need a unique script for every bird. Individual agents can respond to nearby neighbors with separation (avoid crowding), alignment (move in a similar direction) and cohesion (stay near the group). Craig W. Reynolds' *Flocks, Herds, and Schools: A Distributed Behavioral Model* (SIGGRAPH 1987) is a foundational reference for this approach.
+A flock doesn't need a unique script for every bird. Individual agents can respond to nearby neighbors with separation (avoid crowding), alignment (move in a similar direction) and cohesion (stay near the group). Craig W. Reynolds' [*Flocks, Herds, and Schools: A Distributed Behavioral Model*](https://red3d.com/cwr/boids/) (SIGGRAPH 1987) is a foundational reference for this approach.
 
 Those rules can produce convincing motion, but they don't guarantee that the flock stays out of buildings or follows a safe migration path. Add environmental constraints appropriate to the game. A designer should be able to define usable spaces, movement speeds and reaction distances without writing individual flight paths.
 

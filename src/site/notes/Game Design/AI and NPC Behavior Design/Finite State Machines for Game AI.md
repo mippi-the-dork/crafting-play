@@ -92,7 +92,7 @@ flowchart TD
 
 This diagram shows state membership and the shared transition, not automatic progression through the child states.
 
-Epic's *Overview of StateTree in Unreal Engine* describes one practical implementation of hierarchical selection and transitions. Study its actual selection and task semantics before treating a StateTree graph like a traditional flat FSM or a behavior tree.
+Epic's [*Overview of StateTree in Unreal Engine*](https://dev.epicgames.com/documentation/en-us/unreal-engine/overview-of-state-tree-in-unreal-engine) describes one practical implementation of hierarchical selection and transitions. Study its actual selection and task semantics before treating a StateTree graph like a traditional flat FSM or a behavior tree.
 
 Use [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles\|Gameplay State Ownership and Lifecycles]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]] to define entry, exit and competing events.
 
