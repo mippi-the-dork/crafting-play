@@ -29,7 +29,7 @@ A camera tightly attached to an animated head may inherit every small rotation a
 
 ### Make posture changes agree with clearance
 
-Consider a controller with a standing collision height of 1.8 m and a crouched height of 1.1 m. In this simplified fixture, the ceiling is 1.4 m above a flat floor. Crouching is legal but standing is not. Releasing the crouch input under that ceiling must not restore the standing collision shape or imply that the body is fully upright.
+Consider a controller with a standing collision height of 1.8 m and a crouched height of 1.1 m. In this simplified fixture, the ceiling is 1.4 m above a flat floor. Crouching is legal but standing is not. Releasing the crouch input under that ceiling must not restore the standing collision shape or imply that the body is fully upright. Check the entire proposed expansion of the collision shape, including any change in its origin; a height comparison alone is sufficient only in this simplified flat fixture.
 
 Choose whether the stand request is remembered until clearance returns or requires a fresh press. Both policies can work, but they produce different expectations. For a remembered request, test the ceiling moving away, a second crouch request before clearance returns and a forced posture change. The camera height should agree with the resolved posture, not blindly follow the physical button.
 
@@ -39,7 +39,7 @@ The camera may interpolate to its new height while the gameplay shape changes im
 
 A wider FOV may reveal more surroundings but reduce apparent object size and change perceived motion. A narrower one may help focus but hide nearby threats. Specify the FOV axis and supported aspect ratios rather than relying on an unexplained number.
 
-Test look sensitivity across devices and aim states. Aiming may use a separate sensitivity setting. Avoid designing critical interactions that require a specific camera setting unless it's an intentional and justified restriction.
+Test look sensitivity across devices and aim states. Aiming may use a separate sensitivity setting. Keeping degrees per input unit constant across FOV changes preserves angular response, not the apparent screen displacement of a target. Specify which behavior the setting is intended to preserve. Avoid designing critical interactions that require a specific camera setting unless it's an intentional and justified restriction.
 
 See [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|motion comfort]] for settings, [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera collision]] for near-wall behavior, and [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|control design]] for look input and reference frames.
 
@@ -58,7 +58,7 @@ Use a simple test lane with an opening barely wider than the collision shape, a 
 | Walk to a ledge looking forward | Foot position and distance to the edge are unreadable. |
 | Turn while using a wide weapon | Viewmodel and authoritative contact disagree. |
 
-If aiming uses a ray through the center of the view followed by a shot from the muzzle, make both checks explicit. The first identifies intended aim, the second determines whether the shot has a clear path. Decide how a blocked muzzle is communicated before the player wastes a shot.
+If aiming uses a ray through the center of the view followed by a shot from the muzzle, make both checks explicit. The first identifies intended aim, the second determines whether the shot has a clear path. Decide how a blocked muzzle is communicated before the player wastes a shot. Specify whether a blocked attempt is rejected before ammunition is spent or whether firing into the obstacle is a legitimate outcome.
 
 ## Separate look sampling from movement
 
@@ -76,7 +76,7 @@ At a distance of 2 m forward, the camera's ray is still at x = 0. The muzzle-to-
 |---|---|
 | No pillar | Aim and shot reach the target. |
 | Pillar across shot path only | Shot hits pillar; obstruction cue appears. |
-| Pillar across view ray | Aim query selects the nearer obstruction. |
+| Pillar across view ray | Aim query selects the nearer obstruction if it is eligible to block that query; resolve the actual shot path separately. |
 
 The example ignores projectile radius, gravity and travel time. A projectile game may require a different solution for the intended target. Work with the engineer on the actual hit and obstruction queries; design the feedback for the mismatch.
 

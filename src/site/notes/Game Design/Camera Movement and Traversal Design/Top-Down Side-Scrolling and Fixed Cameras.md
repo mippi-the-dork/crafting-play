@@ -30,7 +30,7 @@ Don't assume that centering the character is always the right framing. Test asce
 
 ### Compare look-ahead and visible travel space
 
-Return to an orthographic side view with a 20 m visible horizontal span. A character moving right at 5 m/s sees 10 m ahead when centered. Place the character at 30% of screen width instead and the forward span becomes 14 m. In the absence of occlusion, the additional 4 m provides 0.8 s of travel time at that speed.
+Return to an orthographic side view with a 20 m visible horizontal span. A character moving right at 5 m/s has 10 m of horizontal coverage ahead of its reference point when centered. Place the character at 30% of screen width instead and the forward span becomes 14 m. In the absence of occlusion, the additional 4 m provides 0.8 s of travel time at that speed.
 
 That gain costs rearward visibility. The centered view shows 10 m behind, while the forward-biased view shows only 6 m. If threats approach from behind, that trade-off may be unacceptable.
 
@@ -74,9 +74,9 @@ In an orthographic side-view prototype, the camera shows a 20 m horizontal span.
 | 0 m | 2 m | 40% |
 | -3 m | 0 m | 35% |
 
-These are successive positions, not independent samples. The camera remembers its previous position. The example has no smoothing or world boundaries; either can affect the result.
+These are successive positions, not independent samples. The camera remembers its previous position. The example has no smoothing or world boundaries; either can affect the result. At each step, keep the previous center if the character is inside the window; otherwise move the center by only the amount needed to reach the nearest window edge.
 
-For a shared-screen camera, consider the horizontal distance between two players as well as the rendered size of each player. If the camera must show both with 2 m of margin on each side, a 12 m separation requires a visible width of at least 16 m. Once the maximum permitted width is reached, decide whether to restrict separation, split the view or change the activity's rules. Don't quietly let one player disappear.
+For a shared-screen camera, consider the horizontal distance between two players as well as the rendered size of each player. If the camera must show both point references with 2 m of margin beyond the outermost points on each side, a 12 m horizontal separation requires a visible width of at least 16 m. Include projected body extents as well if the margins are measured from the bodies' edges. Once the maximum permitted width is reached, decide whether to restrict separation, split the view or change the activity's rules. Don't quietly let one player disappear.
 
 Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|composition]] for the information requirement and [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control|camera assistance]] for transition rules.
 
@@ -84,6 +84,6 @@ Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Compos
 
 A side-scrolling view covers 20 m horizontally. A character appears 35% of the way across it while moving right, leaving 13 m visible ahead. A world boundary prevents further camera movement and the character advances another 5 m. Only 8 m remains visible ahead.
 
-At a constant 4 m/s, those distances represent 3.25 and 2 seconds of travel respectively. Neither includes the player's recognition time, controller response or braking distance.
+At a constant 4 m/s, those distances represent 3.25 and 2 seconds of travel respectively. These are travel times to the edge of the visible span, not available decision times. Subtract the relevant recognition, controller response and braking budgets before treating the coverage as sufficient.
 
 Test the same hazard when the camera follows normally and when it is clamped. An otherwise consistent level metric may no longer provide the same advance warning near the edge of the camera's travel range.

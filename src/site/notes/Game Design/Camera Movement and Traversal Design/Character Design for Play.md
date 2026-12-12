@@ -25,7 +25,7 @@ Body dimensions and the rendered model don't always match the actual collision b
 
 ### Specify a capability envelope rather than a single number
 
-Imagine two playable explorers sharing the same levels. Explorer A has a collision radius of 0.35 m and B has a radius of 0.55 m. In a simplified straight passage between parallel walls, require 0.05 m of clearance on either side of the collision shape. A requires at least 0.80 m of width and B requires at least 1.20 m. A 1 m passage is legal for A but not B under this contract. These dimensions don't account for turns, other obstacles or a larger swept shape during an animation.
+Imagine two playable explorers sharing the same levels. Explorer A has a collision radius of 0.35 m and B has a radius of 0.55 m. In a simplified straight passage between parallel walls, require 0.05 m of clearance on either side of the collision shape. A requires at least 0.80 m of width and B requires at least 1.20 m. A 1 m passage meets the approved clearance requirement for A but not B under this contract. Physical fit and the additional design margin are separate conditions. These dimensions don't account for turns, other obstacles or a larger swept shape during an animation.
 
 Don't automatically widen every opening. The difference might be a useful character capability if the level provides a meaningful alternative. If both characters are meant to use the critical route, however, either the geometry or the capability contract has to change.
 
@@ -34,7 +34,7 @@ Don't automatically widen every opening. The difference might be a useful charac
 | Common doorway | Both explorers can enter. |
 | Narrow optional opening | Only A fits, with a readable reason. |
 | Shared interaction beyond opening | Each explorer has a supported route to it. |
-| Character switch near opening | The newly active body must have a legal position. |
+| Character switch near opening | Validate the incoming body's position before committing the switch; define rejection or a permitted relocation if it cannot fit. |
 
 A character selection feature needs to account for these differences during level production, not just during balance. Give the level team the approved collision envelope and give animation the required contact landmarks. Test whether players can recognize the difference from the characters' silhouettes and environmental cues.
 
@@ -78,10 +78,10 @@ Consider a character controlled by simulation during walking and by authored mot
 |---|---|
 | Mantle begins | Walking movement stops supplying displacement |
 | Obstruction halfway through | Collision prevents penetration and enters recovery |
-| Authored motion finishes normally | Grounded state resumes and steering becomes available |
+| Authored motion finishes normally | Grounded state resumes and steering becomes available if the destination and support are valid |
 | Motion is interrupted | No second completion from the abandoned action |
 
-Test holding the movement stick all the way through the mantle and releasing it before the end. A fresh movement request may need to be evaluated immediately on returning to walking, rather than inheriting a direction recorded at mantle start.
+Test holding the movement stick all the way through the mantle and releasing it before the end. The current continuous stick state may need to be evaluated immediately on returning to walking, rather than inheriting a direction recorded at mantle start. Discrete buffered actions still follow their own expiry and context rules.
 
 The designer supplies the expected states and transition behavior. Animation and engineering choose how to deliver the motion without applying it twice. See [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|state transitions]].
 

@@ -40,7 +40,7 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 ### Define target retention separately from acquisition
 
-Suppose a lock-on mode acquires targets within 10 m and 35 degrees of the view center. Once acquired, a target can remain locked up to 12 m and 50 degrees, provided it remains valid under the game's visibility rule. These are fictional inclusive thresholds. The wider retention region avoids switching lock state whenever a target moves slightly across the acquisition boundary.
+Suppose a lock-on mode acquires targets within 10 m of the character's position and within 35 degrees of the camera's forward direction, measured from the camera to the target. Use the same origins for retention in this fixture. Once acquired, a target can remain locked up to 12 m and 50 degrees, provided it remains valid under the game's visibility rule. These are fictional inclusive thresholds. The wider retention region avoids switching lock state whenever a target moves slightly across the acquisition boundary.
 
 | Target distance and angle | Acquire? | Retain existing lock? |
 |---|---|---|
@@ -49,7 +49,7 @@ Suppose a lock-on mode acquires targets within 10 m and 35 degrees of the view c
 | 10 m, 45 degrees | No | Yes |
 | 12.1 m, 20 degrees | No | No |
 
-Target validity is a separate condition. A destroyed or no longer permitted target must not remain locked just because it satisfies the geometric limits. Specify whether temporary occlusion is tolerated and for how long, whether the camera can follow a target behind the player, and how manual cancellation wins over automatic acquisition.
+The table assumes that each candidate satisfies the applicable non-geometric eligibility rules. Target validity is a separate condition. A destroyed or no longer permitted target must not remain locked just because it satisfies the geometric limits. Specify whether temporary occlusion is tolerated and for how long, whether the camera can follow a target behind the player, and how manual cancellation wins over automatic acquisition.
 
 Test two targets crossing in screen space while the player strafes. Target identity should not silently change merely because the other target is closer. If automatic switching is intended, give it an explicit rule and a readable cue.
 
@@ -73,7 +73,7 @@ That last case can become a [[Game Design/Camera Movement and Traversal Design/S
 
 Build a corner with a narrow entry, a target just beyond the corner and a wall behind the player. Compare two shoulder offsets with the same FOV and input sensitivity. Enter from both sides, strafe against the near wall and switch shoulders while tracking the target.
 
-Use the same path at walking and sprinting speed. A 0.2 s pure follow delay at 6 m/s would leave a 1.2 m gap along a straight path. A smoothed follow rig isn't generally a pure delay, so measure the actual lag during turns and starts instead of assuming this equation describes it. Epic Games' [*Camera Components* documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-components?application_version=4.27) (Unreal Engine 4.27) describes spring arm retraction and lag as separate tools. They need separate tuning and a policy for [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|obstruction]].
+Use the same path at walking and sprinting speed. A 0.2 s pure follow delay at a constant 6 m/s would leave the tracked reference point 1.2 m behind its current position along a straight path, after the delay has elapsed. This is additional to the authored rig offset. A smoothed follow rig isn't generally a pure delay, so measure the actual lag during turns and starts instead of assuming this equation describes it. Epic Games' [*Camera Components* documentation](https://dev.epicgames.com/documentation/en-us/unreal-engine/camera-components?application_version=4.27) (Unreal Engine 4.27) describes spring arm retraction and lag as separate tools. They need separate tuning and a policy for [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|obstruction]].
 
 ## Choose what a shoulder swap preserves
 
@@ -82,7 +82,7 @@ Suppose an external camera is 0.5 m to the right of its centered position. It lo
 | Policy during swap | Consequence |
 |---|---|
 | Preserve world aim point | Adjust the view direction toward the existing point. |
-| Preserve view rotation | The center ray shifts sideways by 1 m. |
+| Preserve view rotation | The center ray is translated sideways by 1 m without changing its direction; its intersection with a target surface can change. |
 | Preserve target identity | Track the target if still valid; define target-loss behavior. |
 
 None of these policies guarantees that a projectile has a clear muzzle path. A shoulder swap can also be blocked by geometry. Test the swap while standing at each side of a door, aiming at a moving target, and retracting the camera. Verify that a refused swap doesn't silently move the reticle or change the active shoulder.

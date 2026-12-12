@@ -24,7 +24,7 @@ A recognizable example to study is the mission *The Target* in Ubisoft Reflectio
 
 Use the arrangement when the observer's knowledge, movement or position matters to play. It can be useful for pursuit, stealth, asymmetric perception, remote coordination or a short shift in which the player sees how someone else experiences their actions.
 
-Imagine a rescue robot moving through a warehouse. A stationary worker watches from a doorway. The robot can't see directly, and the player controls it through the worker's view. The worker must move to see around a crate. Their limited sightline becomes a rule that shapes the route, not a cinematic effect.
+Imagine a rescue robot moving through a warehouse. A stationary worker watches from a doorway. The player has no direct view from the robot and controls it through the worker's view. The worker must move to see around a crate. Their limited sightline becomes a rule that shapes the route, not a cinematic effect.
 
 Decide whether losing view of the robot is a challenge or a defect. If the player has to guide the robot into a blind area, give them some way to estimate its motion or observe a consequence. An observer that turns away unpredictably during a precision platforming challenge may make the task arbitrary rather than interesting.
 
@@ -39,7 +39,7 @@ flowchart TD
 
 ## Choose a control reference frame
 
-The awkward bit is directional input. When observer B faces character A, a forward input based on B's view can move A away from the intended destination.
+The awkward bit is directional input. When observer B faces character A, a forward input based on B's view can request a different world direction from one based on A's facing. Which direction leads toward the intended destination depends on the geometry.
 
 Suppose A faces north and B faces south toward A. A forward input based on A's heading requests north. A forward input based on B's heading requests south. This doesn't mean one policy is always right. Choose based on how you teach the player to interpret movement.
 
@@ -54,7 +54,7 @@ See [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|
 
 ## Design the observer as part of the mechanic
 
-The camera target is now a separate actor with its own position, orientation and possibly intentional behavior. It can be stationary, scripted, AI-driven or controlled by another player. Its line of sight and movement need defined constraints.
+The view source is now a separate actor with its own position, orientation and possibly intentional behavior. The subject the observer is looking at is a separate concern. It can be stationary, scripted, AI-driven or controlled by another player. Its line of sight and movement need defined constraints.
 
 - What happens if A moves behind B or out of the field of view?
 - Can B pan to follow A, and can the player influence this?
@@ -98,4 +98,4 @@ At 4 m/s, the observer-relative request at 45 degrees has two components of abou
 
 A third possible mapping locks the world direction when the player first presses forward and updates it only after neutral input. Test release and renewed input as separate events rather than assuming the camera cut resets every input.
 
-If the observer disappears, define the replacement view, the controlled subject and the input basis together. If it is impossible to offer a useful view without revealing hidden information, give the player a defined way to stop or exit the activity. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs specifications]] to document that contract.
+If the observer disappears, define the replacement view, the controlled subject and the input basis together. Treat observer identity and controlled-subject identity as separate state; replacing the observer must not implicitly transfer possession. If it is impossible to offer a useful view without revealing hidden information, give the player a defined way to stop or exit the activity. Use [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs specifications]] to document that contract.
