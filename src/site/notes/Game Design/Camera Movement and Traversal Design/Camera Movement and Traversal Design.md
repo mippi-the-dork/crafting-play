@@ -113,7 +113,7 @@ Once the basic action works, test the same contract across different geometry, s
 - Itay Keren, *Scroll Back: The Theory and Practice of Cameras in Side-Scrollers* (2015).
 - Kyle Pittman, *Math for Game Programmers: Building A Better Jump*, Game Developers Conference (2016).
 - Maddy Thorson, *Celeste & Forgiveness*.
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input) and [117](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-117-visual-distractions-motion) (Visual distractions and motion settings).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input) and [117](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117) (Visual distractions and motion settings).
 
 [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal networks]] extends movement capabilities to connections between regions, and [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|world design]] covers their role in progression.
 

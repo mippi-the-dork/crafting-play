@@ -63,7 +63,7 @@ But a jump that is physically capable of crossing a gap isn't automatically reli
 
 Use a measured launch and landing envelope for the actual collision shape. Include standing jumps, running jumps, different approach angles, low ceilings, slopes and moving platforms. Check what happens when a player jumps against a wall or reaches a platform just short of the top.
 
-See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving mechanics]] for input timing and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for translating a jump into playable geometry. Kyle Pittman's [*Math for Game Programmers: Building A Better Jump*](https://media.gdcvault.com/gdc2016/Presentations/Pittman_Kyle_BuildingBetterJump.pdf) (GDC, 2016) is further reading on designer-facing jump parameters and variations.
+See [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|forgiving mechanics]] for input timing and [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|level metrics]] for translating a jump into playable geometry. Kyle Pittman's [*Math for Game Programmers: Building A Better Jump*](https://www.gdcvault.com/play/1023148/Math-for-Game-Programmers-Building) (GDC, 2016) is further reading on designer-facing jump parameters and variations.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

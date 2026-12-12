@@ -21,7 +21,7 @@ These are design constraints worth investigating before the intended camera beha
 
 No setting guarantees comfort for every person. A wider FOV may help one player and make another uncomfortable. Different game modes and hardware also create different constraints.
 
-Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) discuss motion-related settings and input access. Use relevant guidance with your accessibility specialists, not as a substitute for testing with people who have different access needs.
+Microsoft's [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) discuss motion-related settings and input access. Use relevant guidance with your accessibility specialists, not as a substitute for testing with people who have different access needs.
 
 ## Separate presentation and authoritative gameplay
 
@@ -56,7 +56,7 @@ Test with screen shake disabled, camera bob removed, motion blur reduced, vibrat
 
 If reducing a camera effect also changes actual aim, treat that as a gameplay rule and discuss it with the accessibility and technical owners. Prefer a design where controllable presentation motion is separate from the information and authority required to play. Don't ask a participant to tolerate an uncomfortable effect to finish a test.
 
-Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) [117](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-117-visual-distractions-motion) (Visual distractions and motion settings) and [110](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-110-haptic-feedback) (Haptic feedback) offer useful checks. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for preserving readable motion and impact.
+Microsoft's [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) [117](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117) (Visual distractions and motion settings) and [110](https://learn.microsoft.com/gaming/accessibility/xbox-accessibility-guidelines/110) (Haptic feedback) offer useful checks. See [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]] and [[Game Design/Camera Movement and Traversal Design/Vehicle Handling and Game Feel\|Vehicle Handling and Game Feel]] for preserving readable motion and impact.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
@@ -64,7 +64,7 @@ When testing a wider world, include long travel, [[Game Design/World Design and 
 
 ## Check the whole presentation with settings enabled
 
-A camera shake slider doesn't help much if a sprint animation still moves the horizon constantly. Split optional visual motions into named effects and decide which can be reduced independently. Microsoft's [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), guideline [117](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-117-visual-distractions-motion) (Visual distractions and motion settings), is useful for planning the range of options.
+A camera shake slider doesn't help much if a sprint animation still moves the horizon constantly. Split optional visual motions into named effects and decide which can be reduced independently. Microsoft's [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), guideline [117](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/117) (Visual distractions and motion settings), is useful for planning the range of options.
 
 | Effect | Check after reducing it |
 |---|---|

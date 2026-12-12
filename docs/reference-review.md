@@ -39,3 +39,24 @@ Inventory: all 19 mathematics notes inspected for HTTP(S) destinations; seven no
 | https://www.desmos.com/calculator | Calculator title returned; official guide https://help.desmos.com/hc/en-us/articles/202529279-Desmos-Graphing-Calculator-User-Guide verifies functions, tables and sliders. Calculator execution not tested. |
 
 Two supplemental official destinations added to the discipline index (creator channel and calculator guide). No existing destination established as broken. This establishes bibliographic relevance and varying levels of access evidence, not full playback, interactive operation or exhaustive claim verification. Keep maturity criteria unchanged until hash-bound evidence and remaining requirements are reconciled.
+
+
+## Camera, Movement and Traversal reference review, pass 74
+
+Inspected all 28 notes for HTTP(S) references; 11 notes contain external links (16 distinct original destinations). Updated legacy Microsoft destinations to current official documentation and replaced direct conference slide links with official session or speaker-authored article destinations. The original slides were not inspected.
+
+| Resource | Evidence and remaining limitation |
+|---|---|
+| Xbox Accessibility Guidelines, 107, 110, 117 | Current Microsoft Learn index and guideline pages confirm input, haptics, and visual motion topics. Updated four distinct destinations in two notes. |
+| John Nesky, 50 Camera Mistakes | GDC 2014 official session listing and Game Developer coverage corroborate authorship and topic; playback not checked. |
+| Itay Keren, Scroll Back | Speaker-authored article at https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers identifies itself as a version of the 2015 talk. Prefer readable article to direct slides in two notes. |
+| Kyle Pittman, Building A Better Jump | Official GDC 2016 session https://www.gdcvault.com/play/1023148/Math-for-Game-Programmers-Building and official video description corroborate designer-facing trajectory parameters. Replace slides with session listing; playback not checked. |
+| Epic root motion and Camera Components | Official documentation listings corroborate root extraction and separate spring-arm collision and lag settings; retain explicitly labeled UE 4.27 reference. |
+| Maddy Thorson, Celeste & Forgiveness | Author's Medium listing confirms relocation to personal website; exact archive content not directly checked. |
+| Brendan Keogh, A Sum of Parts: Watching You Play | Original Gameranx listing confirms author and game; specific mission sequence not independently played. |
+| Scott Rogers, Level Up! | Wiley listing confirms third edition and ISBN; full Levels 5–7 not inspected. |
+| Richard Lemarchand, A Playful Production Process | MIT Press listing confirms author and edition; full Chapter 10 not inspected. |
+| Steve Swink, Game Feel | ScienceDirect book record confirms author and ISBN; exact Routledge destination not independently confirmed. |
+| Don Norman, The Design of Everyday Things and Affordances and Design | Author site and publisher listings confirm revised book and public essay; full book not inspected. |
+
+No publication approvals asserted. Remaining limitations include exact legacy destination access, book chapter inspection, video playback, and claim-level review of partially verified sources.

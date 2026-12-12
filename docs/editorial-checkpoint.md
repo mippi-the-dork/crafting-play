@@ -332,3 +332,8 @@ Completed source review of all 28 Camera, Movement and Traversal Design notes. F
 ## Mathematics reference verification pass 73
 
 Inspected all 19 mathematics notes for external HTTP(S) references; seven notes contain links, 13 distinct existing destinations. Verified author-hosted book chapters and named sections, original timestep and graph-search articles, interactive linear algebra authorship, and official educational resource listings. Retained Jorge Rodriguez's playlist and added creator channel fallback; added official Desmos calculator guide. Recorded source-specific evidence and access limitations in docs/reference-review.md. Video playback, interactive external tools and complete claim-level verification not performed. No public status or maturity changes. Current CI pending.
+
+
+## 3Cs reference review pass 74
+
+Inventoried external references across all 28 discipline notes. Updated four legacy Microsoft accessibility destinations in two chapters, replaced two occurrences of the Scroll Back slide link with Keren's speaker-authored article, and replaced the Building A Better Jump slide link with the official conference session. Recorded verification evidence and limitations for 16 distinct original destinations in docs/reference-review.md. No original slide inspection, video playback, complete book chapter inspection or new maturity approvals claimed. Five public notes and two tracking files modified. Current CI pending.

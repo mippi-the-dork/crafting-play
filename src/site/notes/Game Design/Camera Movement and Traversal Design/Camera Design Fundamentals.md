@@ -53,7 +53,7 @@ Compare the two approaches with a character, a nearby column and a distant exit.
 
 A camera can be player-controlled, authored, automatic or a combination. Decide which source controls orientation and position under each condition. If the player turns the camera to inspect a door, an automatic recentering system shouldn't immediately defeat that intention. See [[Game Design/Camera Movement and Traversal Design/Camera Assistance and Player Control\|camera assistance]].
 
-Build the camera with representative character speed and level geometry. A camera that works on an open plain may be unusable in a hallway. John Nesky's [*50 Camera Mistakes*](https://www.gdcvault.com/play/1020460/) (GDC, 2014) is further reading on camera problems including visibility, spatial judgment and comfort. Itay Keren's [*Scroll Back*](https://media.gdcvault.com/gdc2015/presentations/Keren_Itay_ScrollBack.pdf) (2015) explores camera behavior in side-scrolling games.
+Build the camera with representative character speed and level geometry. A camera that works on an open plain may be unusable in a hallway. John Nesky's [*50 Camera Mistakes*](https://www.gdcvault.com/play/1020460/) (GDC, 2014) is further reading on camera problems including visibility, spatial judgment and comfort. Itay Keren's [*Scroll Back*](https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers) (2015) explores camera behavior in side-scrolling games.
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 

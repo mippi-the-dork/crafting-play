@@ -26,7 +26,7 @@ Instead of following every tiny motion, a side-scrolling camera can allow the ch
 
 A camera can also place more of the view in the direction of intended movement. If it switches immediately whenever the player taps the other direction, the view may jerk back and forth. Use a rule that reflects meaningful movement direction, intentional inspection or a short delay.
 
-Don't assume that centering the character is always the right framing. Test ascent, descent, reverse movement and enemies approaching from behind. Itay Keren's [*Scroll Back: The Theory and Practice of Cameras in Side-Scrollers*](https://media.gdcvault.com/gdc2015/presentations/Keren_Itay_ScrollBack.pdf) (2015) discusses examples of camera windows, forward focus and other techniques tailored to gameplay.
+Don't assume that centering the character is always the right framing. Test ascent, descent, reverse movement and enemies approaching from behind. Itay Keren's [*Scroll Back: The Theory and Practice of Cameras in Side-Scrollers*](https://www.gamedeveloper.com/design/scroll-back-the-theory-and-practice-of-cameras-in-side-scrollers) (2015) discusses examples of camera windows, forward focus and other techniques tailored to gameplay.
 
 ### Compare look-ahead and visible travel space
 
