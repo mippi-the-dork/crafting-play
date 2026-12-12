@@ -21,7 +21,7 @@ A camera's intended position may be inside a wall or behind an obstruction. Defi
 
 Define which geometry can obstruct the camera and which can fade. A transparent fence may block the camera physically if it has collision, yet not block the player's perception of an enemy. A decorative plant may hide the character visually without blocking movement.
 
-A camera update first resolves a legal position, then evaluates useful framing. The actual implementation may combine checks, but both requirements need to hold.
+A camera update first resolves a legal position, then evaluates useful framing. The actual implementation may combine checks, but both requirements need to hold. Recheck legality after changing the pose and bound the number of candidate attempts. If no candidate meets all requirements, use a defined fallback without violating hard constraints.
 
 ```mermaid
 %%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
@@ -33,6 +33,9 @@ flowchart TD
     D --> E{"Useful framing?"}
     E -->|Yes| F["Present view"]
     E -->|No| G["Evaluate<br/>alternate framing"]
+    G --> H{"Permitted candidate<br/>available?"}
+    H -->|Yes| B
+    H -->|No| I["Use defined fallback"]
 ```
 
 ## Don't use one ray as proof of visibility
@@ -98,9 +101,9 @@ In the following paper model, the desired rig length is 3 m. The collision query
 | 4 | 3 m | 1.2 m |
 | 5 | 3 m | 1.6 m |
 
-A retraction resets the clearance count. For this particular fixture, full 3 m clearance is required to count an update toward extension. A game could permit extension to a partial legal distance instead. Specify the policy explicitly.
+Any update without full 3 m clearance resets the consecutive clearance count, even when it does not require retraction. For this particular fixture, full 3 m clearance is required to count an update toward extension. A game could permit extension to a partial legal distance instead. Specify the policy explicitly.
 
-This is a scalar length test along a fixed path. It doesn't establish that a rotating rig or the swept recovery path is collision-free. If no valid pose exists, use the fallback policy rather than hiding the problem inside the interpolation.
+This is a scalar length test along a fixed path. It doesn't establish that a rotating rig or the swept recovery path is collision-free. If no valid pose exists on the current rig path, use the fallback policy rather than hiding the problem inside the interpolation. The fallback must itself be checked for legality or use an explicitly supported alternate presentation.
 
 In the debug capture, show the requested rig, legal length, resolved pose and visibility tests separately. A visible camera position isn't proof that an enemy, exit or landing is readable. Use [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|framing checks]] to test that second requirement.
 

@@ -40,7 +40,7 @@ Create a small fixture containing a sprint, a landing, a camera handoff and a sc
 | Camera handoff | New mode inherits the selected comfort policy |
 | Scripted reveal | A supported alternate view or skip still communicates required information |
 
-A settings menu can report the correct value while the active camera uses a different configuration. Capture the resolved effect and the active mode, not only the saved setting. Include combinations of settings when they modify the same motion.
+A settings menu can report the correct value while the active camera uses a different configuration. Capture the resolved effect and the active mode, not only the saved setting. Distinguish the stored preference from the effective value after temporary mode-specific restrictions; ending a temporary restriction must not overwrite the preference. Include combinations of settings when they modify the same motion.
 
 Don't use this fixture to rank people by tolerance. Participants should be free to stop, choose their own settings and describe what was difficult without repeating an uncomfortable sequence. The fixture verifies intended behavior and helps identify questions for accessibility specialists. It doesn't establish that the game is comfortable for everyone.
 
@@ -52,7 +52,7 @@ Work with UX, accessibility and engineering on the specific hardware and impleme
 
 ## Preserve meaning when players reduce effects
 
-Test with screen shake disabled, camera bob removed, motion blur reduced, vibration off and audio muted where relevant, separately and in combination. A camera shake effect that carries the only indication of a guard break may become an access barrier when disabled.
+Test with screen shake disabled, camera bob removed, motion blur reduced, vibration off and audio muted where relevant, separately and in combination. First establish which cues and optional effects remain; then check recognition before a consequential action is required. A camera shake effect that carries the only indication of a guard break may become an access barrier when disabled.
 
 If reducing a camera effect also changes actual aim, treat that as a gameplay rule and discuss it with the accessibility and technical owners. Prefer a design where controllable presentation motion is separate from the information and authority required to play. Don't ask a participant to tolerate an uncomfortable effect to finish a test.
 
@@ -74,7 +74,7 @@ A camera shake slider doesn't help much if a sprint animation still moves the ho
 | Motion blur | Important movement cues stay visible. |
 | FOV adjustment | Reticle, viewmodel and information layout remain usable. |
 
-Check how the options interact. A wide FOV may improve peripheral awareness while making distant targets smaller. Reduced camera lag might make a follow camera respond faster but increase abrupt motion. Give players an understandable preview where possible, and preserve their choices through mode transitions.
+Check how the options interact. A wide FOV may improve peripheral awareness while making distant targets smaller. Reduced camera lag might make a follow camera respond faster but increase abrupt motion. Give players an understandable preview where possible, and preserve their choices through mode transitions. Avoid forcing a potentially uncomfortable effect merely to preview or select its reduction.
 
 For [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer-driven views]], separate the observer's essential orientation from decorative head motion. Consider a stable alternate camera or reduced observer motion mode if the mechanic can support it. In a test session let participants choose settings before movement begins and stop without penalty. Don't use discomfort as a difficulty measurement.
 

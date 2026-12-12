@@ -43,7 +43,7 @@ Use the same distance unit for $d$ and $W$. The distance must be positive and th
 
 ### Compare zoom with moving the camera
 
-A perspective camera looking at a 2 m tall subject on a perpendicular plane 5 m away with a vertical field of view of 60 degrees sees a plane height of approximately 5.77 m. The subject fills about 34.6% of image height. Move the camera to 10 m and keep the field of view fixed: the subject occupies about 17.3%. Alternatively, stay at 5 m and widen the vertical FOV until the visible height doubles. The new FOV is about 98.2 degrees.
+A perspective camera looking at a 2 m tall subject entirely within the view on a perpendicular plane 5 m away with a vertical field of view of 60 degrees sees a plane height of approximately 5.77 m. The subject fills about 34.6% of image height. Move the camera to 10 m and keep the field of view fixed: the subject occupies about 17.3%. Alternatively, stay at 5 m and widen the vertical FOV until the visible height doubles. This is a zoom out, not a change in viewpoint. The new FOV is about 98.2 degrees.
 
 The two wider compositions agree about the size of that one subject, but they don't show the same spatial relationships. An object at a different depth changes apparent size differently when the viewpoint moves. A camera placed farther back may also encounter a wall or reveal foreground objects that were previously behind the viewpoint.
 
@@ -102,7 +102,7 @@ If the game holds vertical FOV fixed, changing the aspect ratio changes the hori
 | 16:9 | 10.26 m |
 | 21:9 | 13.47 m |
 
-These values are width-to-height ratios multiplied by the visible height. If the game instead keeps horizontal FOV fixed, the vertical coverage changes. Letterboxing, split-screen and safe areas can change the usable view again.
+These values are width-to-height ratios multiplied by the visible height, assuming the entire viewport uses the centered projection. The horizontal FOV is 2 × atan(aspect ratio × tan(vertical FOV / 2)); multiplying the vertical angle itself by aspect ratio is not generally correct. If the game instead keeps horizontal FOV fixed, the vertical coverage changes. Letterboxing, split-screen and safe areas can change the usable view again.
 
 Don't approve a camera only at the aspect ratio you happen to use in the editor. Put a relevant exit, threat or landing point near each edge and test what players can see on supported displays.
 

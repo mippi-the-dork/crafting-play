@@ -18,7 +18,7 @@ For a precision jump, show both the takeoff and landing area early enough that t
 | Zoom or distance changes | Includes more subjects in the view. | Loss of readable detail or unexpected motion. |
 | Authored view | Reveals a particular landmark or spatial relationship. | Fighting the player's look input or hiding current danger. |
 
-For a simplified straight path, suppose a hazard is first visible 4 m ahead and the character is moving at 4 m/s. The player has at most one second before reaching it, assuming they maintain speed. If the character must brake 0.8 m before the hazard, they have less time to decide. The real available time also depends on recognizing the cue, input processing, other obstacles and reaction.
+For a simplified straight path, suppose a hazard is first visible 4 m ahead and the character is moving at 4 m/s. The player has at most one second before reaching it, assuming they maintain speed. If braking requires 0.8 m of travel and the response to a stop command is immediate, only 3.2 m remains for recognition and decision-making before braking must begin. At 4 m/s that is 0.8 seconds, before any additional clearance margin. The real available time also depends on recognizing the cue, input processing, other obstacles and reaction.
 
 Work backward from the decision the camera needs to support. A visible object isn't necessarily a recognized target. Test scale, contrast and movement in the actual scene.
 
@@ -54,7 +54,7 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 ## Set a screen-space expectation
 
-Screen space means positions expressed relative to the displayed image rather than world coordinates. A target at 75% of the screen width is three quarters of the way across the image, regardless of the display resolution. Use this to communicate framing constraints without depending on the designer's monitor.
+Screen space means positions expressed relative to the displayed image rather than world coordinates. Here we use normalized screen coordinates, with horizontal zero at the left edge and one at the right; some engine APIs use pixels or other origins instead. A target at 75% of the screen width is three quarters of the way across the image, regardless of the display resolution. Use this to communicate framing constraints without depending on the designer's monitor.
 
 For a side-scroller prototype, try keeping the character between 25% and 45% of screen width while moving right. Reserve more room ahead than behind. These are trial values. At reversal, the camera shouldn't swing across the whole scene for every tiny movement input. Check the last meaningful direction, speed and time since a deliberate turn.
 
@@ -78,7 +78,7 @@ Return to the straight-path example. Assume a flat unobstructed route, instantan
 | 4 m/s | 2 m | 0.8 m | 2.8 m |
 | 6 m/s | 3 m | 1.8 m | 4.8 m |
 
-Add the two distances when estimating the earliest required reveal. A cue visible 4 m ahead meets the first condition but not the second under these assumptions. The 0.5 s interval is a prototype test condition, not a measured human reaction time or an accessibility standard.
+Add the two distances to estimate the latest acceptable reveal point. Measure from the relevant collision boundary and include any additional response or clearance budget not already modeled. A cue visible 4 m ahead meets the first condition but not the second under these assumptions. The 0.5 s interval is a prototype test condition, not a measured human reaction time or an accessibility standard.
 
 If the camera can't reveal a hazard early enough, consider geometry, look-ahead, advance audio or another readable cue, or a lower approach speed. Increasing visibility without maintaining recognizable detail doesn't solve the problem.
 

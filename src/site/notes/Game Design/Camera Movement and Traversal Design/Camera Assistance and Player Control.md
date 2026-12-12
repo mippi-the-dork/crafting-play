@@ -59,7 +59,7 @@ xychart-beta
     line [8, 4, 2, 1, 0.5]
 ```
 
-This illustrates a decay, not recommended camera distances. If the player resumes control during the return, decide whether to cancel, blend out or maintain assistance under the active policy. For full-turn orientation changes, avoid interpolating through an unintended long rotation. See [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation Easing and Smoothing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
+This illustrates a decay, not recommended camera distances. If the player resumes control during the return, decide whether to cancel, blend out or maintain assistance under the active policy. When orientation crosses the angle wrap boundary, avoid interpolating through an unintended long rotation. Specify the shortest arc or a deliberately authored longer arc, including the tie at opposite headings. See [[Game Design/Mathematics for Game Designers/Interpolation Easing and Smoothing\|Interpolation Easing and Smoothing]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
 
 For the study path, see [[Game Design/Camera Movement and Traversal Design/Camera Movement and Traversal Design\|Camera, Movement and Traversal Design]].
 
@@ -71,7 +71,7 @@ A camera position follows a target along one axis with an exponential half-life 
 
 The half-life describes the decay of an offset when the target stops moving. It doesn't mean a moving target will be reached after several half-lives. The camera continues to trail while the target continues moving.
 
-For an unobstructed target at rest, splitting a 0.2 s update into two 0.1 s intervals should leave the same remaining offset under the ideal exponential rule. Starting at 8 m, both update schedules leave 4 m. Test the actual implementation separately with moving targets, collision corrections and abrupt direction changes.
+For a fixed target with no obstruction or other correction, splitting a 0.2 s update into two 0.1 s intervals should leave the same remaining offset under the ideal exponential rule. Starting at 8 m, both update schedules leave 4 m. Test the actual implementation separately with moving targets, collision corrections and abrupt direction changes.
 
 A follow rig may use a different interpolation method, acceleration limits or prediction. Compare the measured position error and the player's ability to see the next decision before changing the half-life. Don't use the steady-state estimate as an exact model of every camera.
 
@@ -89,7 +89,7 @@ Think of assistance as a request with an owner and a reason. A follow camera wan
 
 Suppose you try a grace window of 0.6 s and a recenter speed of 90 degrees/s. Returning from a 45-degree yaw error takes a further 0.5 s at constant rate, so the earliest alignment under those assumptions is 1.1 s after manual input stops. Test whether that conflicts with the next decision. These are not universal settings.
 
-Log the winner of the authority decision, desired angle and actual angle. A camera that seems to ignore input might actually be following an authored volume with the wrong priority. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] to settle when priorities change. When an observer supplies a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], explicitly decide whether the player can steer the observer's gaze at all.
+Log the winner of the authority decision, desired angle and actual angle. Distinguish an active request from the request currently allowed to affect the pose; a suspended request should be revalidated when its priority returns. A camera that seems to ignore input might actually be following an authored volume with the wrong priority. Use [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|interaction modes]] to settle when priorities change. When an observer supplies a [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|second-person view]], explicitly decide whether the player can steer the observer's gaze at all.
 
 ## Specify a recenter interruption trace
 
@@ -103,6 +103,6 @@ Suppose manual look ends at time 0, with the camera 45 degrees away from its des
 | 1.0 to 1.6 s | New grace interval; preserve new orientation. |
 | About 1.93 s | Alignment reached if target stays still. |
 
-This model treats the manual takeover as immediate, cancels the old recenter request and starts a fresh grace period on release. It doesn't account for acceleration, frame quantization, collision or a moving target. Verify that the old blend can't continue to alter orientation when the player is in control.
+This model treats the manual takeover as immediate, cancels the old recenter request and starts a fresh grace period on release. At 0.8 s the original error has fallen to 27 degrees before manual input takes over. The new 30-degree error is measured at release, not added to the old error. It doesn't account for acceleration, frame quantization, collision or a moving target. Verify that the old blend can't continue to alter orientation when the player is in control.
 
 Test opposite-direction input, a target crossing behind the character and a stop during recentering. Decide whether alignment stops if the character stops moving. If the player can explicitly recenter while stationary, define that as a separate request. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|mode handoffs]].
