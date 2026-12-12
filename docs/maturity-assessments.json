@@ -3526,5 +3526,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional purpose addressed with explanation, applications, examples, trade-offs and contextual connections."
     }
+  },
+  "Game Design/AI and NPC Behavior Design/Goal-Oriented Planning.md": {
+    "sha256": "029a226881487b37e29d1ed23fbb4468f7657d077fb3fd4d5e7f20da5b4650d8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes action requirements, predicted effects and committed effects.",
+      "depth": "GOAP, HTN, authored costs, failure and replanning from remaining resources.",
+      "application": "Terminal repair budget example and parcel delivery alternatives.",
+      "examples": "Terminal repair budget example and parcel delivery alternatives.",
+      "verification": "Pass 100 six independent remaining-budget planning assertions; actual planner search and connected action execution not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "10 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "2 linked destinations inventoried; complete source access and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/Group AI and Coordination.md": {
+    "sha256": "dd79d42451b57c4bbac6f9b59479978bfb1de8a141df0a06a8d3528893ebe062",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes shared assignment, occupancy, permission and individual execution.",
+      "depth": "Communication, roles, capacity, queued eligibility and group merge policy.",
+      "application": "Two-room capacity merge comparison and coordination checklist.",
+      "examples": "Two-room capacity merge comparison and coordination checklist.",
+      "verification": "Pass 101 five merge/claim assertions; actual concurrent requests, group merges and encounter behavior not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "9 wiki occurrences resolved against current tree; 1 section occurrences matched exact destination headings in pass 108.",
+      "references": "No attributed external source claims identified; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/NPC Routines and Schedules.md": {
+    "sha256": "92fd5222a1376bbdc70bc6c321dfc4e9d4f8a2caeb1a01b9963ae9c27d754ae4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes scheduled intent, feasible activity and persistent service effects.",
+      "depth": "Deadlines, disruption, missed work, reservation and simulation absence.",
+      "application": "Clinic courier deadline fixture and bakery production examples.",
+      "examples": "Clinic courier deadline fixture and bakery production examples.",
+      "verification": "Pass 102 eight scheduling assertions; actual scheduling, workstation contention and streaming restoration not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "10 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "No attributed external source claims identified; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/Social NPCs and Relationships.md": {
+    "sha256": "2c78b3f3db909f0f750366129947618b383852e6ca31d3b87747f7ad2298a7cc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes personal trust, faction standing, information and service availability.",
+      "depth": "Thresholds, incident identity, reconciliation, delayed reports and recovery.",
+      "application": "Merchant trust ledger comparing specific reconciliation with general clamped trust.",
+      "examples": "Merchant trust ledger comparing specific reconciliation with general clamped trust.",
+      "verification": "Pass 102 three relationship assertions; actual social state persistence, dialogue and player interpretation not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "11 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "No attributed external source claims identified; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/Stealth Detection and Search.md": {
+    "sha256": "ed85e5c5e8844475884071d275fe47338ef2064733ef772160685b646ff0f48c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes detection, investigation, confirmed memory, search and recovery.",
+      "depth": "Search budgets, evidence constraints, investigation duration and deterministic stealth timing.",
+      "application": "Watchtower linear/branching labs and investigation deadline comparison.",
+      "examples": "Watchtower linear/branching labs and investigation deadline comparison.",
+      "verification": "Pass 101 six investigation deadline assertions; pass 104 compared 101 actual Watchtower solution-count assertions including all 90 selectable linear configurations. Geometric sensing and human interpretation outside lab scope.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "10 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "No attributed external source claims identified; original teaching examples and rule reasoning.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/Utility-Based AI.md": {
+    "sha256": "fb262a11bcbdf60083a4cf61b7127b09af18b82289a59453ae15d3efffddb550",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes eligibility, score ordering, score differences and switching policies.",
+      "depth": "Response curves, normalization, ties, hysteresis and explainable candidate contributions.",
+      "application": "Repair versus Recharge score compression and switching margin fixture.",
+      "examples": "Repair versus Recharge score compression and switching margin fixture.",
+      "verification": "Pass 99 eight independent score and switching checks; actual utility system, interruption and tuning workflow not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "9 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "2 linked destinations inventoried; complete source access and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
+  },
+  "Game Design/AI and NPC Behavior Design/Wildlife Crowds and Ambient Agents.md": {
+    "sha256": "389180b384fd1fdc232dc0d4962f6e4ae81dfc0cead7d04a02f51786ce8c5e22",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes decorative agents from gameplay population and committed resources.",
+      "depth": "Crowd clearance, local movement, population constraints, regeneration and fidelity transitions.",
+      "application": "Collectible fish ledger across inactive and active simulation.",
+      "examples": "Collectible fish ledger across inactive and active simulation.",
+      "verification": "Pass 102 five population assertions; actual crowd movement, streaming and resource access not exercised.",
+      "readability": "Current source headings and preceding substantive editorial expansions reviewed; explicit assumptions and practical instructional structure.",
+      "integration": "10 wiki occurrences resolved against current tree; 0 section occurrences matched exact destination headings in pass 108.",
+      "references": "1 linked destinations inventoried; complete source access and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
+    }
   }
 }

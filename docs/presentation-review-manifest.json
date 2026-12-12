@@ -1590,6 +1590,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Goal-Oriented Planning.md",
+      "sha256": "029a226881487b37e29d1ed23fbb4468f7657d077fb3fd4d5e7f20da5b4650d8",
+      "url": "/game-design/ai-and-npc-behavior-design/goal-oriented-planning/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Group AI and Coordination.md",
+      "sha256": "dd79d42451b57c4bbac6f9b59479978bfb1de8a141df0a06a8d3528893ebe062",
+      "url": "/game-design/ai-and-npc-behavior-design/group-ai-and-coordination/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/NPC Routines and Schedules.md",
+      "sha256": "92fd5222a1376bbdc70bc6c321dfc4e9d4f8a2caeb1a01b9963ae9c27d754ae4",
+      "url": "/game-design/ai-and-npc-behavior-design/npc-routines-and-schedules/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Social NPCs and Relationships.md",
+      "sha256": "2c78b3f3db909f0f750366129947618b383852e6ca31d3b87747f7ad2298a7cc",
+      "url": "/game-design/ai-and-npc-behavior-design/social-npcs-and-relationships/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Stealth Detection and Search.md",
+      "sha256": "ed85e5c5e8844475884071d275fe47338ef2064733ef772160685b646ff0f48c",
+      "url": "/game-design/ai-and-npc-behavior-design/stealth-detection-and-search/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Utility-Based AI.md",
+      "sha256": "fb262a11bcbdf60083a4cf61b7127b09af18b82289a59453ae15d3efffddb550",
+      "url": "/game-design/ai-and-npc-behavior-design/utility-based-ai/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Wildlife Crowds and Ambient Agents.md",
+      "sha256": "389180b384fd1fdc232dc0d4962f6e4ae81dfc0cead7d04a02f51786ce8c5e22",
+      "url": "/game-design/ai-and-npc-behavior-design/wildlife-crowds-and-ambient-agents/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
