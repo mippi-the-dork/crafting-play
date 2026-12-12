@@ -68,3 +68,25 @@ A school of fish in a river might react to an approaching player by moving away.
 | Agent leaves the loaded region | Preserve relevant identity or consequences |
 
 Test a crowd near a doorway, a flock approaching an obstacle and a fast player crossing several population regions. Look for repeated spawn/despawn, stuck agents and abrupt changes in density. See [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|AI Navigation and Movement]] and [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets\|AI Simulation and Performance Budgets]].
+
+
+## Preserve population consequences across simulation detail
+
+A fictional river contains six collectible fish and four decorative fish. Only the collectible fish contribute to the player's inventory. The collectible population starts at capacity six. Each successful collection removes one collectible and grants one resource. Every completed regeneration interval restores two collectibles up to capacity. The interval effect is committed once; decorative fish have no effect on this ledger.
+
+| Event | Collectible population | Earned resources |
+|---|---:|---:|
+| Initial state | 6 | 0 |
+| Collect three | 3 | 3 |
+| Region becomes inactive | 3 | 3 |
+| One regeneration interval completes | 5 | 3 |
+| Second interval completes | 6 | 3 |
+| Region becomes active | 6 | 3 |
+
+The same trace should produce the same resource and population counts while the region remains loaded, assuming identical accepted collection events and regeneration intervals. An inactive simulation can omit individual swimming paths without omitting these persistent effects.
+
+If the player returns after only one interval, the population must be five rather than six. Simply repopulating every region to capacity on activation would make crossing a streaming boundary a way to accelerate resource recovery. Conversely, retaining only the original depleted population would prevent intended regeneration.
+
+Distinguish the authoritative collectible population from the number of actors currently rendered. If a performance mode displays fewer collectible agents than the ledger contains, specify how the player can discover and access the remaining opportunities. Do not silently reduce available resources or grant them without a valid interaction.
+
+Test activation at an interval boundary, duplicate regeneration events and a region containing no collectible fish. Define the intended recovery behavior before choosing a simulation representation. See [[Game Design/AI and NPC Behavior Design/AI and World System Integration|world reconciliation]] and [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource sources and sinks]].

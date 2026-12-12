@@ -80,3 +80,23 @@ An NPC receives a report of an earlier offense after the player completes a reco
 Choose whether reconciliation covers a specific incident or simply increases the current trust value. Under the first policy, a repeated report of that incident must not apply its penalty again. Under the second, the late report may legitimately change the relationship.
 
 Record incident identity, who knows it and which consequences have been applied. Test duplicate reports and reports arriving out of order. The player's interpretation depends on the intended scope of reconciliation, not on the use of a particular AI architecture.
+
+
+## Reconcile a specific incident without erasing unrelated history
+
+A fictional village tracks a merchant's personal trust as a baseline of eight plus active incident penalties. The supported range is zero to ten. Incident A is worth minus three trust and incident B is worth minus two. Each incident can be applied only once when the merchant learns of it. Reconciliation for A removes only A's penalty and marks A resolved, even if the merchant has not yet received the report. A later duplicate or delayed report for resolved A cannot restore its penalty.
+
+| Event | Active penalties | Trust |
+|---|---|---:|
+| Initial state | None | 8 |
+| Merchant learns of A | A: -3 | 5 |
+| Merchant learns of B | A: -3, B: -2 | 3 |
+| Player reconciles A | B: -2 | 6 |
+| Duplicate report of A arrives | B: -2 | 6 |
+| Duplicate report of B arrives | B: -2 | 6 |
+
+Compare a different event order: reconciliation for A occurs before either report arrives. Receiving A afterward has no effect under this policy, while receiving B reduces trust to six. The final result is the same as the first sequence.
+
+If reconciliation were instead a general increase of three trust, it would not necessarily produce the same result. For example, reconciliation at trust eight would raise the clamped value to ten; later penalties for A and B would reduce it to five. These are two different meanings for reconciliation, not merely different ways of storing a number.
+
+This fixture intentionally treats trust as a derived value from unresolved known incidents rather than applying irreversible changes to a clamped total. A real relationship system might also support positive events, decay or authored story changes. Define how those interact before combining them. Communicate whether the player has repaired a particular offense or improved the relationship more generally. See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|knowledge and report identity]] and [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices|meaningful consequences]].

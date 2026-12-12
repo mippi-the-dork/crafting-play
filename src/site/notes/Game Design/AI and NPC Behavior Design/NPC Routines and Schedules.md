@@ -85,3 +85,21 @@ flowchart TD
 ```
 
 Test interruption before arrival, interruption during work and a delayed release from an expired reservation. The schedule determines intent; the workstation contract determines whether the action is eligible.
+
+
+## Check whether a routine can meet its service deadline
+
+A fictional settlement has one courier who needs to restock a clinic before it opens. The courier has six beats before opening. Collecting supplies takes two consecutive beats, delivery takes two consecutive beats and an optional inspection takes three consecutive beats. Delivery requires completed collection. All activities occupy the same courier; partial activities produce no effect. Opening occurs after beat six.
+
+| Activity order | Restocked before opening? | Optional inspection completed? |
+|---|---|---|
+| Collect, deliver | Yes, beat 4 | No |
+| Inspect, collect, deliver | No, delivery would finish at beat 7 | Yes |
+| Collect, inspect, deliver | No, delivery would finish at beat 7 | Yes |
+| Collect, deliver, inspect | Yes, beat 4 | No, only two beats remain |
+
+A schedule that lists all three activities within this period is overcommitted. Changing their priority can protect the required service but cannot create the missing beat. With seven available beats, all three activities fit, provided collection precedes delivery.
+
+Now assume a one-beat disruption occurs before any activity starts. Under the six-beat schedule the required delivery still fits, but with four available beats the same disruption makes it impossible. Decide whether the clinic opens with existing stock, waits for delivery or uses an alternate supplier. Make the result visible to the player if service availability matters to their plans.
+
+This is a single-agent scheduling fixture, not an argument for an optimal scheduling algorithm. In a larger simulation, travel, shared workstations and interrupted commitments may introduce more constraints. Design should specify which commitments must survive, which work can be skipped and how a missed service recovers. See [[Game Design/AI and NPC Behavior Design/Goal-Oriented Planning|action dependencies]] and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects|shared interaction capacity]].

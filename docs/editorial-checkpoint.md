@@ -482,3 +482,8 @@ CI 715 in progress at initial check. Expanded four chapters (13/25 AI discipline
 ## Stealth, tactical positioning, group coordination and companion editorial pass 101
 
 CI 716 completed successfully for pass 100. Expanded four chapters (17/25 AI discipline). Added investigation versus evidence deadline comparison, support station activity-window contribution, shared capacity merge contracts, and replaceable companion command lifecycle fixtures. 18 independently executed paper-model assertions passed; 8 new contextual wiki occurrences resolve against current tree. No runtime AI, browser, or participant tests claimed. Existing references, tools and public maturity statuses preserved. Current CI pending. Next: NPC routines and schedules, social NPCs and relationships, wildlife crowds and ambient agents.
+
+
+## NPC routines, social relationships and ambient populations editorial pass 102
+
+CI 717 completed successfully for pass 101. Expanded three chapters (20/25 AI discipline). Added service deadline feasibility with interruption, incident-specific reconciliation versus clamped general trust, and collectible population ledger across simulation detail. 16 independently executed paper-model assertions passed; 6 new contextual wiki occurrences resolve against current tree. No actual scheduling, streaming, save/restore or participant tests claimed. Existing references, interactive tools and public maturity statuses preserved. Current CI pending. Next: AI directors, simulation budgets, authoring, verification and Gatehouse Watch.
