@@ -527,3 +527,8 @@ CI 724 in progress at initial check. Inventoried 22 World Design and Environment
 ## World progression, traversal, exploration and navigation editorial pass 110
 
 CI 725 in progress at initial check. Expanded four chapters (9/22 World Design current cycle). Added mandatory resource reserve and optional spending reachability, direction-dependent shortcut value, expected value of information, and landmark coverage across conditions and approaches. 18 independent paper-model assertions passed, including resource-state reachability. 8 new contextual wiki occurrences resolve against current tree. No actual geometry, browser, runtime or participant tests claimed. Existing references, tools and public maturity statuses preserved. Current CI pending. Next: Environmental Hazards and Conditions, Environmental State and Persistence, Systemic Environmental Interactions, Time Weather and Environmental Cycles.
+
+
+## Environmental rules and persistence editorial pass 111
+
+CI 726 in progress at initial check. Expanded four chapters (13/22 World Design current cycle). Added cumulative exposure and recovery deadline, persistent reinforcement versus reconstructed flood phase, combined versus sequential environmental effects with intermediate transitions, and intersecting periodic access windows. 26 independent paper-model assertions passed; 8 new contextual wiki occurrences resolve against current tree. No runtime environmental, save restoration, rendered or participant tests claimed. Existing references, interactive tools and public maturity statuses preserved. Current CI pending. Next: settlements and points of interest, interiors exteriors and vertical worlds, world density and content distribution, world pacing and travel.

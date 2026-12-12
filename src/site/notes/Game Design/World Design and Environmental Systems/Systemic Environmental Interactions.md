@@ -112,3 +112,22 @@ Define whether navigation and collision respond immediately or at an agreed comm
 Do not interpret this fictional network as a real electrical simulation. It specifies only the relationships needed for this game's interaction rules.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+
+## Compare simultaneous effects with an intermediate transition
+
+A fictional chamber holds three water units, with capacity five. A powered pump removes two units per beat and an inlet adds two. A gate is usable when the final water level is at or below two. Both devices are active during the next beat.
+
+Under a combined-delta policy, calculate the sum of the two changes, clamp the result to the supported range, then evaluate gate access once. Under a sequential policy, clamp and evaluate after each effect.
+
+| Starting water | Combined result | Drain then fill | Fill then drain |
+|---:|---:|---:|---:|
+| 3 | 3 | 3 | 3 |
+| 1 | 1 | 2 | 1 |
+| 4 | 4 | 4 | 3 |
+
+At starting water three, all three policies finish at three. But draining first produces a temporary value of one, opening the gate before filling closes it again. If gate transitions grant access, trigger a quest event or change navigation, the intermediate transition can have consequences even though final water is unchanged.
+
+At starting water one and four, clamping changes the numerical result as well. Neither policy is automatically correct: sequential effects may intentionally represent distinct moments of play, while a combined update represents simultaneous contributions at a shared boundary.
+
+Write down which changes are considered simultaneous, when limits apply and when dependent systems may observe the result. Do not allow an incidental order of component updates to determine whether a player can cross a gate. Compare the committed state and the emitted transitions, not just the final value. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|persistent effects]].

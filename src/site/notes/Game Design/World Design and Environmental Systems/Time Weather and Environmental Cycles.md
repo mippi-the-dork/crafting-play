@@ -1,5 +1,4 @@
----
-{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/","dg-note-properties":{}}
+| Condition | Permitted beats in the twelve-beat cycle |\n|---|---|\n| Water | 0, 1, 4, 5, 8, 9 |\n| Ventilation | 1, 2, 7, 8 |\n| Both | 1, 8 |nk":"/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Working chapter on introducing changing conditions without undermining player planning.
@@ -104,3 +103,24 @@ Use the twelve-minute clear, warning and flood cycle above, beginning at minute 
 This reconstructs current access without simulating every intervening frame. It does not establish how many resources were produced, which NPC activities completed or whether a player survived an omitted hazard.
 
 Define those persistent consequences independently. Test an exact boundary, several skipped cycles and a save restored during flood. Specify whether your clock advances while the game is closed before applying the calculation to saved sessions.
+
+
+## Check the overlap of two repeating access conditions
+
+A fictional passage requires both low water and an inactive ventilation hazard. Use whole simulation beats. The water cycle repeats every four beats and permits crossing during phases zero and one. The ventilation cycle repeats every six beats and permits crossing during phases one and two. Both clocks begin at absolute beat zero. A crossing occupies two consecutive beats and succeeds only if both conditions permit it on every occupied beat.
+
+The combined pattern repeats every twelve beats, the least common multiple of four and six.
+
+| Absolute beat within combined cycle | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Water permits entry | Yes | Yes | No | No | Yes | Yes | No | No | Yes | Yes | No | No |
+| Ventilation permits entry | No | Yes | Yes | No | No | No | No | Yes | Yes | No | No | No |
+| Both permit entry | No | Yes | No | No | No | No | No | No | Yes | No | No | No |
+
+The combined conditions permit entry at beats one and eight, but never for two consecutive beats, including across the cycle boundary. Waiting longer cannot solve this passage under the stated rules.
+
+Now allow the ventilation hazard to remain inactive during phases one, two and three. Check the complete pattern before concluding the route is feasible. The overlapping safe beats are now one, eight and nine.
+
+For this particular offset, phase three occurs at absolute beats three and nine. Beat nine is also a low-water beat, creating a two-beat window beginning at eight. A player arriving at beat nine is too late to complete the two-beat crossing without waiting for the next window.
+
+This is a deterministic authored timing fixture, not a weather forecast. Test the full combined cycle, including its wraparound, whenever independent conditions control a mandatory route. If the clocks can change phase independently, test the supported offsets as well. See [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|simulation time]] and [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions|crossing conditions]].

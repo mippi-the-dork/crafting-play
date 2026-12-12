@@ -83,3 +83,21 @@ $$
 For the exact boundary, define the collision and state update ordering. If arrival at four seconds places the character outside the hazard before its effect is evaluated, the crossing succeeds. Otherwise it fails. Give the player a comfortably readable margin rather than making ordinary traversal depend on that exact frame.
 
 Test the same crossing with a slower character, a movement interruption and a player who reaches the platform just as heat starts. Decide whether players can wait safely and whether the floor communicates its next state through animation, sound and a readable alternative cue. See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|Traversal Networks and Shortcuts]] for alternate paths and [[Game Design/Combat Design/Combat Encounter Pacing\|Combat Encounter Pacing]] for timing around other threats.
+
+
+## Account for cumulative exposure between safe spaces
+
+A fictional maintenance tunnel has two contaminated sections separated by a safe alcove. Each section takes three beats to cross. Each exposed beat adds one dose; each full beat spent waiting in the alcove removes one dose, to a minimum of zero. Reaching six dose causes immediate failure, including on the final beat of a crossing. Start with zero dose.
+
+| Alcove wait | Dose before second crossing | Peak dose | Result |
+|---:|---:|---:|---|
+| 0 beats | 3 | 6 | Failure |
+| 1 beat | 2 | 5 | Success |
+| 2 beats | 1 | 4 | Success |
+| 3 beats | 0 | 3 | Success |
+
+Both exposed sections are individually survivable from zero dose. That does not make the complete journey safe. The alcove provides a recovery opportunity rather than merely dividing the level into smaller spaces.
+
+Now impose a seven-beat journey deadline, including the crossing and waiting beats. Waiting once is the only successful option within that deadline. With a six-beat deadline, no successful journey exists under these rules. If waiting is interrupted, retain the dose already accumulated rather than assuming that reaching a safe space completely resets exposure.
+
+Decide whether the player should be able to calculate the minimum wait or recognize a comfortable recovery margin. The example uses abstract dose units, not a model of real toxic exposure. Test the full sequence with actual movement and recovery rules. See [[Game Design/Combat Design/Damage Health and Survivability|cumulative damage and recovery]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|travel time]].

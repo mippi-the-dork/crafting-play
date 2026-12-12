@@ -82,3 +82,21 @@ In [[Game Design/Learning Game Design/Cross-Discipline Design Practice Exercise#
 Do not save an independent open or closed decoration as the sole evidence that the required restoration happened. Define which facts the world needs and which presentation can be reconstructed from them. If the animation needs to resume midway through a supported save, that is a separate requirement, not part of this settled-state prototype.
 
 Engineering owns the storage and reconstruction approach. World and narrative design define the consequences that players must see when they return. QA checks supported save and reload cases, including two different relay instances. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles#Keep a single source for the gameplay fact\|state ownership]] and [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA#Exercise: build a relay acceptance matrix\|relay acceptance cases]].
+
+
+## Preserve an override separately from a reconstructed condition
+
+A fictional flood barrier is ordinarily open during low water and closed during high water. The player can spend one repair kit to install a permanent reinforcement that keeps the barrier usable during either condition. The reinforcement is a one-time committed change. The current water phase is derived from the world clock; the installed reinforcement is a persistent fact.
+
+| Water phase | Reinforcement installed | Route available |
+|---|---|---|
+| Low | No | Yes |
+| High | No | No |
+| Low | Yes | Yes |
+| High | Yes | Yes |
+
+Saving the route's current open state alone loses the distinction between a temporary opening and permanent reinforcement. A save made at low water without reinforcement and restored at high water must produce a closed route if the supported clock policy advances time across the absence. A save with reinforcement must produce an open route under either phase.
+
+Start with one repair kit. Accept installation once, consuming the kit and recording the reinforcement. A repeated completion or reconstruction does not consume another kit or create another installation. If the original interaction is canceled before commitment, the kit remains and the route still depends on water.
+
+Test the four combinations of water phase and reinforcement, then test cancellation, repeated completion and restoration across a phase change. Define whether the save restores the original clock or advances it before applying the phase rule. Engineering owns the storage and transaction implementation; design establishes which facts and costs must agree. See [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles|clock policies]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
