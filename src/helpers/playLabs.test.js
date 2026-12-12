@@ -231,3 +231,10 @@ describe("Combat model boundary contracts",()=>{
   it("distinguishes all eight threat combinations",()=>{for(let mask=0;mask<8;mask++){const r=Boolean(mask&1),f=Boolean(mask&2),a=Boolean(mask&4);expect(M.encounterResponses(r,f,a).filter(v=>v.legal).map(v=>v.action)).toEqual([...(r?[]:["Block"]),...(a?[]:["Dodge"]),...(f?[]:["Retreat"]),...(f||a?[]:["Interrupt"])]);}});
   it("preserves guard recovery and terminal defeat",()=>{let s=M.actionEconomyStart();for(const a of ["Move","Guard","End turn"])s=M.actionEconomyStep(s,a);expect(s).toEqual({ap:3,hp:4,enemy:4,near:true,guard:false,turn:2});s=M.actionEconomyStart();for(const a of ["End turn","End turn"])s=M.actionEconomyStep(s,a);expect(M.actionEconomyActions(s)).toEqual([]);});
 });
+
+
+describe("AI model verification boundaries",()=>{
+  it("rejects invalid sensing parameters while permitting zero agents and speed",()=>{for(const args of [[-1,1,1],[.5,1,1],[1,0,1],[1,-1,1],[1,1,-1],[1,Infinity,1],[NaN,1,1],[1,1,Infinity]])expect(()=>M.sensorFrequency(...args)).toThrow(RangeError);expect(M.sensorFrequency(0,5,0)).toEqual({queries:0,interval:.2,distance:0});});
+  it("preserves linear Watchtower continuation counts and input state",()=>{let s=M.watchStart();for(const a of ["Advance","Advance","Wait"])s=M.watchStep(s,a);const before=JSON.stringify(s);expect(M.watchAnalysis(s)).toEqual({"wins":13,"mastery":2});expect(JSON.stringify(s)).toBe(before);expect(M.watchAnalysis(M.watchStart({limit:9,threshold:6,phase:2}))).toEqual({"wins":374,"mastery":21});});
+  it("allows immediate director replacement when recovery is zero",()=>{let s=M.directorLifetimeStep({enemies:[],rest:0,tick:0},true,1,0,1);s=M.directorLifetimeStep(s,true,1,0,1);expect(s.enemies).toEqual([1]);expect(s.reason).toBe("Accepted");});
+});
