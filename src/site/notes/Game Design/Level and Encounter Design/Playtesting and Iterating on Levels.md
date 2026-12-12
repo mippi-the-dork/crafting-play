@@ -96,6 +96,24 @@ For return trips, record whether players recognize a destination from the opposi
 
 Do not optimize every path toward the shortest completion time. Exploration and hesitation can be desirable when they reflect meaningful choices. See [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|diagnosis]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]].
 
+## Preserve the denominator when comparing route choices
+
+Suppose a formative junction test includes eight unfamiliar players. Five notice the optional passage before commitment, and three of those five choose it. The remaining three do not notice it and take the main route.
+
+| Observation | Count |
+|---|---:|
+| Participants reaching the junction | 8 |
+| Recognize optional passage | 5 |
+| Choose optional passage after recognizing it | 3 |
+| Choose main route after recognizing both | 2 |
+| Choose main route without noticing optional passage | 3 |
+
+The optional passage is chosen by three of eight participants (37.5%). Among the five who noticed it, three of five (60%) choose it. These answer different questions. The first describes overall route use; the second describes selection among this observed group who recognized the option. Neither establishes a population preference from such a small sample.
+
+If a revision makes the passage more visible, overall use may rise without changing its relative appeal. Record recognition and selection separately, together with the available resources and any assistance. Do not discard participants who missed a cue when evaluating whether the level communicates that cue.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]] and [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] to select a follow-up test. Keep raw counts beside percentages so the team can interpret the evidence.
+
 ## Further reading
 
 - Stephanie Houde and Charles Hill, [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997).

@@ -382,3 +382,8 @@ CI 698 in progress at initial check. Reviewed three chapters (six of fourteen re
 ## Encounter composition, pacing and teaching editorial pass 84
 
 CI 699 passed. Reviewed three chapters, nine of fourteen in discipline. Added incompatible response-window fixture, checkpoint retry pacing calculation and learning evidence comparison. Independently enumerated periodic encounter states: baseline winning continuation true (8 nonterminal reachable states), overlapping switch restriction winning continuation false (4 nonterminal reachable states). Five retry arithmetic assertions passed. Checked 6 added contextual wiki link occurrences against current tree; all resolved. No playable controller, participant study or direct rendered inspection claimed. No public maturity promotions. Current CI pending.
+
+
+## Wayfinding, environmental storytelling, production and Relay Annex editorial pass 85
+
+CI 700 in progress at initial check. Reviewed final five Level and Encounter Design notes (14/14 source reviewed). Added current route-state guidance fixture, persistent environmental evidence fixture, stable spatial requirement IDs and evidence mapping, route-choice denominator example, and optional commitment margin variant. Independently enumerated original Relay Annex ordered winning sequences at six budgets (5–10) and six post-collection states at budgets 10 and 11; all expected counts matched. Two percentage checks passed. 8 added contextual wiki occurrences resolved against repository tree. No actual engine build, participant test, interactive browser execution or direct rendered inspection claimed. No public maturity promotions. Current CI pending.

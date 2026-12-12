@@ -89,6 +89,24 @@ Coordinate persistent environmental changes with the world-state owners. A warni
 
 See [[Game Design/Narrative and Quest Design/Narrative and Quest Design|narrative design]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental persistence]].
 
+## Decide what persists as evidence of the player's actions
+
+Return to the pump room. In this variant, draining takes three simulation ticks after an accepted start request. The low passage remains blocked until the drain completes. A power interruption before completion stops the pump; for this fixture it also restores the original water level. After completion the water stays drained even if power is lost. These are authored rules for this example, not assumptions about real pumps.
+
+| Event or state | Visible evidence | Passage |
+|---|---|---|
+| Before activation | Flooded pit, inactive pump | Blocked |
+| Accepted start, draining | Falling water, running pump | Blocked |
+| Power lost before completion | Water returns, pump stops | Blocked |
+| Drain completed | Empty pit, exposed debris | Open |
+| Power lost after completion | Empty pit, inactive pump | Open |
+
+The final two rows communicate a consequence that survives the machine's current operating state. An inactive pump alone cannot tell the player whether the room was drained. If the player revisits after restoring power elsewhere, the exposed debris can also communicate that their earlier action changed the environment.
+
+Specify which state owns each persistent visual change. A saved room should not show fresh water and a legal dry passage because its art state was reset independently of progression. Test the same state after leaving, returning and loading a save. If an interruption and completion occur together, specify which wins before changing the visual or collision state.
+
+Use [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental state]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|state communication]] to keep evidence, current availability and past consequences distinct.
+
 ## Further reading
 
 - Henry Jenkins, [*Game Design as Narrative Architecture*](https://web.mit.edu/~21fms/People/henry3/games%26narrative.html) (2004), in *First Person: New Media as Story, Performance, and Game*.

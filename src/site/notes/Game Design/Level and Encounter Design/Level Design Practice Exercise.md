@@ -175,3 +175,24 @@ See [[Game Design/Level and Encounter Design/Critical Paths and Optional Explora
 With starting time eight, take the route from Entry through Junction to Hall and Store. Inspect the solution analysis before collecting salvage. The optional achievement cannot be completed within this budget, even though visiting Store and collecting salvage are legal actions.
 
 The analysis now identifies whether a winning continuation exists separately from whether a continuation with salvage exists. These are properties of the current state, not a rating of the route the player already took. Disable analysis for a test of unaided planning.
+
+
+## Variant: preserve a winning continuation after an optional commitment
+
+Return to the original ten-time, five-energy fixture. You reach Store through Entry, Junction and Hall, then collect salvage. At that moment you have five time and five energy remaining. The relay is inactive.
+
+The remaining winning sequence is return to Hall, travel to Relay, activate it and exit. Its costs are five time and two energy. Any additional accepted action before that sequence finishes spends time that the plan cannot spare.
+
+| State | Remaining time | Remaining energy | Minimum time to win |
+|---|---:|---:|---:|
+| Store after collection | 5 | 5 | 5 |
+| Hall after returning | 4 | 5 | 4 |
+| Junction after returning from Hall | 2 | 5 | 5 |
+
+Now change only starting time to eleven. At Hall after collecting salvage and returning, five time remains. The direct continuation still costs four. The player has one unit of slack, but returning to Junction still spends two units and leaves three, insufficient for the five-unit winning continuation.
+
+A resource margin is not necessarily an available alternative. An extra unit can absorb only actions or costs that fit within it. Before adding an optional detour, calculate the actual return commitment rather than treating any positive remaining budget as enough for exploration.
+
+Test the two budgets in the existing Relay Annex model. Compare the remaining winning continuations at Store, Hall and Junction. Then build a greybox in which the player can recognize that the return to Junction is a costly commitment, without requiring them to memorize an invisible ledger. Keep the paper rules unchanged for this comparison.
+
+See [[Game Design/Level and Encounter Design/Level Design Documentation|level documentation]] for recording the commitment and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|pacing]] for evaluating repeated travel.

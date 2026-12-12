@@ -105,6 +105,22 @@ Do not assume that a cue seen in the editor viewport is visible in the playable 
 
 See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|player observation]].
 
+## Test whether the guidance reflects the current route state
+
+A station has a main corridor and a service passage. Initially both reach the relay. A gate later closes the main corridor, leaving the service passage as the only legal approach. A static sign that correctly identified the main corridor still identifies its destination, but it no longer establishes a usable route.
+
+| World state | Main corridor cue | Service passage cue |
+|---|---|---|
+| Both routes open | Destination and normal access | Alternate approach |
+| Main gate closed | Destination plus visible restriction | Available alternate approach |
+| Main gate reopened | Normal access restored | Alternate approach |
+
+The sign doesn't necessarily need to change if the gate's restriction is readable before commitment. A navigation aid that explicitly promises a legal path, however, needs to account for the gate. If a map retains an explored connection, distinguish that memory from current route availability.
+
+Test the gate closing while the player approaches, reopening while they are elsewhere and loading a checkpoint with the gate closed. Check the actual navigation aid and the environmental cues separately. If the player follows outdated guidance, determine whether the route state, information update or spatial placement is responsible.
+
+See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental persistence]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] for the corresponding state and recovery requirements.
+
 ## Further reading
 
 - Kevin Lynch, [*The Image of the City*](https://mitpress.mit.edu/9780262620017/the-image-of-the-city/) (1960), chapter III.

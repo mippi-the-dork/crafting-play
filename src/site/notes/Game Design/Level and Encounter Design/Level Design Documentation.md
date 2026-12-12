@@ -110,6 +110,23 @@ Use [[Game Design/Game Design Production and Collaboration/Game Design Documenta
 
 For the environment art collaboration and spatial handoff example, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]].
 
+## Record the evidence needed to approve a spatial change
+
+Suppose environment art proposes moving a doorway two meters to accommodate a structural support. The route still connects the same rooms, but the move can change the first readable view of a hazard, the player's approach angle and the space available for braking.
+
+| Requirement ID | Acceptance condition | Evidence |
+|---|---|---|
+| J-01 | Both route entrances discoverable before commitment | Approach capture and first-time observation |
+| J-02 | Required doorway accommodates approved movement envelope | Measured clearance and controller fixture |
+| J-03 | Hazard warning remains available before the required response | Cue position and approach-speed measurement |
+| J-04 | Return route and gate rules remain valid | Route-state and checkpoint cases |
+
+Keep the IDs stable when the geometry changes. Record a new measurement or test result against the affected requirement rather than replacing the requirement with the current doorway coordinate. A change that passes J-02 does not automatically pass J-01 or J-03.
+
+For each requirement, identify the owner who can evaluate the result and the other disciplines whose work depends on it. Use the smallest useful evidence: a collision capture may establish clearance, while a first-time observation is needed for discovery. A screenshot showing a visible warning does not by itself establish recognition.
+
+See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels|level playtesting]].
+
 ## Further reading
 
 - Joel Burgess and Nathan Purkeypile, [*Skyrim's Modular Approach to Level Design*](https://www.gamedeveloper.com/design/skyrim-s-modular-approach-to-level-design) (GDC 2013).
