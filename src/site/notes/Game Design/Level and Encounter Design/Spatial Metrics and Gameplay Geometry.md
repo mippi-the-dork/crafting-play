@@ -68,7 +68,7 @@ Build a small test map containing repeatable representative spaces. Keep it sepa
 | Doors and corridors | Move through, turn, pass another agent and reverse. |
 | Ramps, steps and ledges | Traverse at different speeds and approach angles. |
 | Cover | Check standing, crouched and camera sightlines. |
-| Jumps | Test minimum comfortable and maximum possible gaps. |
+| Jumps | Test reliably traversable gaps and the physical maximum under stated conditions. |
 | Interactables | Approach from several angles and inspect prompts and responses. |
 | Navigation | Test each relevant AI type and movement mode. |
 
@@ -134,6 +134,25 @@ traversal-exposure
 ```
 
 At 4 meters per second, crossing 12 meters takes three seconds. A 2.5-second interval leaves a half-second deficit. Moving cover to ten meters makes the idealized crossing fit exactly, without any allowance for acceleration or entering cover. Build a metrics fixture and measure the complete action before treating this as a safe route. The model does not calculate enemy accuracy, survival probability or player reaction.
+
+## Measure the entire crossing, not just the exposed distance
+
+Consider a 12 m exposed route with a safe stopping area extending another 2 m beyond it. For this paper fixture, the character starts at rest at the exposure boundary, accelerates at a constant 4 m/s² to a maximum of 6 m/s, then maintains that speed until reaching the far boundary. Braking begins at the far boundary with magnitude 10 m/s² and no response delay. All distances refer to the same point on the character; body clearance has already been reserved.
+
+| Phase | Distance | Time |
+|---|---:|---:|
+| Accelerate to 6 m/s | 4.5 m | 1.5 s |
+| Maintain 6 m/s to far boundary | 7.5 m | 1.25 s |
+| Brake to rest beyond boundary | 1.8 m | 0.6 s |
+| Total | 13.8 m | 3.35 s |
+
+The player leaves the exposed area at 2.75 s, not the 2 s predicted by dividing the crossing distance by maximum speed. If a hazard becomes active at 2.5 s, the crossing fails its timing condition despite having enough space to stop on the far side. The stopping area has 0.2 m of unused length under the ideal assumptions.
+
+If the character is already moving at 6 m/s when exposure begins, crossing takes 2 s instead. The same geometry can support one entry condition and fail another.
+
+For a playable test, define where exposure begins and ends using the actual hazard and body geometry. If the player needs to stop within cover, verify that separately from reaching its entrance. Test the approach from rest, at full speed and after a reversal. Include controller response delay if braking isn't immediate.
+
+See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum|braking and momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition|camera framing]] for the separate motion and information budgets.
 
 ## Further reading
 

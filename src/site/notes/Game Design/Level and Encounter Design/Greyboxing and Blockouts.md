@@ -116,3 +116,23 @@ Keep the bridge, player abilities, spawn position and objectives consistent. Rec
 If you reuse participants, rotate variant order where feasible; learning the tunnel location in A can affect their choices in B. For small formative tests, use observations to identify mechanisms rather than claiming a statistically established effect.
 
 This fixture is cheap precisely because the blockout has not committed to final art or encounter scripting. See [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] and [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels|level playtesting]].
+
+
+## Identify which temporary systems could invalidate a test
+
+A blockout can be playable without being representative enough to answer a particular question. Before a test, identify the assumptions that could change its result.
+
+Imagine a pursuit room where a player must choose between squeezing through a narrow maintenance passage and crossing a larger exposed floor. The prototype uses a capsule for the pursuer, a temporary navigation mesh and a simple visibility check.
+
+| Temporary implementation | What it lets you investigate | What it cannot establish |
+|---|---|---|
+| Representative player collision and movement | Clearance, traversal time and stopping position | Final animation contact and visual readability |
+| Pursuer with matching collision and route permissions | Whether the pursuer can enter each route | Final enemy tactics and threat pressure |
+| Simplified visibility query | Whether a selected target point is occluded | Whether a player recognizes a threat or cue |
+| Placeholder sound and lighting | Basic location and timing of cues | Final atmosphere, contrast and accessibility |
+
+If the temporary pursuer can use a passage that the intended enemy cannot, the route comparison is testing the wrong encounter. If both versions use the same temporary enemy, their results still don't necessarily transfer to the intended one. Resolve the dependency or narrow the conclusion.
+
+Keep a short fidelity record beside the blockout: the question, representative systems, provisional systems, known mismatches and the tests that must be repeated when those systems change. This is not a demand for finished assets before level design can proceed. It is a way to avoid approving a space on evidence that doesn't support the approval.
+
+See [[Game Design/Level and Encounter Design/Level Design Documentation|level documentation]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|the shared 3Cs contract]].

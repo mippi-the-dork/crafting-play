@@ -12,12 +12,15 @@ Separate the sequence of things the player must accomplish from the spaces they 
 
 Start with nodes representing areas and connections representing movement. A line on a diagram doesn't mean you have solved the geometry, but it does help you find missing connections.
 
-```text
-Start -> Junction -> Yard -> Relay -> Exit
-             |                  ^
-             +-> Service hall -+
-                   |
-                   +-> Optional store
+```mermaid
+flowchart TD
+    A[Start] --> J[Junction]
+    J --> Y[Yard]
+    J --> H[Service hall]
+    H --> S[Optional store]
+    Y --> R[Relay]
+    H --> R
+    R --> X[Exit]
 ```
 
 The yard and service hall provide alternative approaches. The store is a detour. The relay is required if the exit depends on its activation.
@@ -124,6 +127,35 @@ The numerical saving is useful only if the player has a reason to travel between
 Evaluate the shortcut from both directions after unlocking. Check whether the player recognizes the changed route and can use it with the relevant movement abilities. If the shortcut state survives a checkpoint reload, test that restoration separately.
 
 See [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|traversal networks]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph reachability]].
+
+## Check whether every permitted commitment has a recovery
+
+A level may have a winning route from its initial state and still permit the player to enter a state from which winning is impossible. Test both questions.
+
+Consider a fictional junction with one traversal charge. The player must reach a relay and then the exit. A shortcut consumes one charge and reaches the relay directly. An optional alcove also consumes one charge on entry, but its return path is free. A maintenance route to the relay requires no charge.
+
+```mermaid
+flowchart TD
+    J["Junction"] -->|"Spend 1 charge"| R["Relay"]
+    J -->|"Spend 1 charge"| A["Optional alcove"]
+    A -->|"Free return"| J
+    J -->|"Free route"| M["Maintenance"]
+    M --> R
+    R --> X["Exit"]
+```
+
+| Reachable state | Can still reach exit? |
+|---|---|
+| Junction, 1 charge | Yes, either route |
+| Alcove, 0 charges | Yes, return and take maintenance |
+| Junction, 0 charges | Yes, maintenance |
+| Relay, 0 charges | Yes, exit |
+
+Now remove the maintenance connection. The initial state still has a winning route, but visiting the alcove creates a state with no route to the exit. The optional activity has become a progression trap.
+
+A useful route audit enumerates reachable combinations of location, remaining resources and required objective flags. Then, for each reachable nonterminal state, check whether any legal continuation can satisfy the objective. A deliberately terminal failure can be valid if the game communicates it and supports the intended restart or recovery policy. Don't confuse that with a player wandering indefinitely through a level that can no longer be completed.
+
+Use [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-aware reachability]] and [[Game Design/Level and Encounter Design/Level Design Practice Exercise|Relay Annex]] to practice the distinction before building the geometry.
 
 ## Further reading
 
