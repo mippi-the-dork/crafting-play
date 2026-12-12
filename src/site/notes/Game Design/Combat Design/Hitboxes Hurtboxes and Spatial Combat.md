@@ -131,3 +131,22 @@ This diagram assumes a valid guard takes precedence and a blocked contact consum
 Test the same shield/body fixture with reversed candidate order and duplicate body contacts. Under the stated contract, the outcome should remain one blocked hit. If the intended rule is earliest time of impact, test ties separately.
 
 Engineering owns the collision implementation; design defines the player-facing meaning of these outcomes. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|gameplay ordering]].
+
+
+## Keep repeated effects independent of collision sampling frequency
+
+Consider a fictional sustained field that applies two integrity damage to each eligible target immediately on contact and then no more often than once every 200 ms per target. Its active interval is 0 to before 650 ms. For this fixture, an accepted hit sets that target's next eligible time to the accepted contact time plus 200 ms. There is no catch-up damage for missed intervals, and leaving the field does not reset eligibility.
+
+A target stays inside for the entire active interval. With contact checks every 50 ms, it receives effects at 0, 200, 400 and 600 ms. With checks every 100 ms, it receives the same four effects. With checks every 150 ms, it receives effects at 0, 300 and 600 ms. The rule is consistent, but the coarse sampling delays eligibility recognition and changes the total.
+
+| Contact check interval | Accepted effect times | Total integrity damage |
+|---:|---|---:|
+| 50 ms | 0, 200, 400, 600 | 8 |
+| 100 ms | 0, 200, 400, 600 | 8 |
+| 150 ms | 0, 300, 600 | 6 |
+
+If the intended mechanic delivers an effect on a fixed pulse schedule, define that schedule independently of arbitrary overlap callback frequency. A global pulse schedule and a per-target cooldown can also differ when a target enters late. Decide which behavior the game needs and specify how entry, exit and re-entry affect it.
+
+Test more than one target, duplicate hurt regions, a missed pulse and the exact end of the active interval. Ask engineering to expose accepted effect times and per-target eligibility in the debug view. Design owns the intended cadence and meaning; engineering selects a suitable detection and scheduling implementation.
+
+See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|frame independence]].

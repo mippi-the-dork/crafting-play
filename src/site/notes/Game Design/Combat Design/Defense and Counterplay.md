@@ -95,3 +95,21 @@ The dodge's delay includes returning to attack range. It might still be the best
 When playtesting, record protection, final position, resource expenditure and the next available action separately. If every successful defense leads to the same safe punish, the choices may be mechanically distinct but strategically interchangeable.
 
 See [[Game Design/Combat Design/Attack Timing and Commitment|attack commitment]] and [[Game Design/Combat Design/Combat Loops and Decision Making|combat decisions]].
+
+
+## Distinguish a defensive response from a recovery plan
+
+A successful defense need not produce an immediate attack opportunity. Consider a fictional two-beat encounter where a drone starts in the exposed band with one stamina. It can Guard for one stamina without moving, or Relocate to an adjacent sheltered band at no stamina cost. Each beat permits one action. The first pulse affects only the exposed band; both actions avoid integrity loss. The second pulse affects the entire arena and can only be prevented by Guard in this fixture. Remaining in shelter does not protect against it. No stamina recovers between beats.
+
+| First response | Stamina after beat one | Position | Can prevent second pulse? |
+|---|---:|---|---|
+| Guard | 0 | Exposed | No |
+| Relocate | 1 | Sheltered | Yes |
+
+Guard is a valid response to the first pulse but leaves no valid response to the second. If the second threat is known before the first decision, conserving stamina can be an intentional planning challenge. If it arrives without useful warning and cannot be anticipated from established rules, the loss may not support that intended decision.
+
+Now suppose an earlier resource pickup can raise starting stamina to two. Both first responses can preserve a winning defensive sequence, but their final stamina and position differ. The encounter is no longer testing exactly the same resource constraint.
+
+Test not only whether each attack has a counter, but whether successive counters remain executable from reachable states. When the intended challenge is preparation, establish what the player can know before committing resources. When the intended challenge is improvisation, provide an appropriately readable recovery option rather than assuming the player always enters with a full budget.
+
+See [[Game Design/Combat Design/Combat Loops and Decision Making|combat decisions]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition|overlapping encounter demands]].

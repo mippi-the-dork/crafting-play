@@ -32,11 +32,13 @@ A fictional attack begins at 0 ms and contacts at 600 ms. Its first motion is vi
 
 If the controller adds a fixed 50 ms delay between a valid request and acceptance, the latest request moves to 370 ms and the available interval shrinks to 90 ms. These are design model values, not measured reaction times or recommended accessibility thresholds.
 
-```text
-0 ms       280       370 420       600
-Start      Identify  Request       Contact
-                         Accept
-```
+| Landmark | Time from attack start |
+|---|---:|
+| First motion | 0 ms |
+| Identifying cue | 280 ms |
+| Latest request with controller delay | 370 ms |
+| Latest acceptance | 420 ms |
+| Contact | 600 ms |
 
 The request and acceptance landmarks describe the latest legal times in this fixture. The player may act earlier. If contact wins ties, the exact 420 ms acceptance boundary is no longer valid.
 
@@ -109,6 +111,24 @@ cue-budget
 With a hit at 700 ms, identifying cue at 250 ms and two assumed durations of 200 ms, the remaining margin is 50 ms. Move the identifying cue later by 100 ms without changing the hit. The margin becomes negative. These are hypothetical durations, not universal human reaction times. Positive margin alone does not establish readability, accessibility or fairness. Use playtests to examine recognition and execution separately.
 
 For a VFX-facing contract covering warning, active and residual presentation, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
+
+## Check whether a cue is available while the player is committed
+
+A readable warning does not guarantee a usable response. Consider a fictional pulse that resolves at 800 ms. Its identifying cue is available at 300 ms. For this paper fixture, assume recognition and decision together require 150 ms, and the chosen defensive action requires 120 ms from acceptance to protection. Requests are accepted immediately when legal; there is no input buffer in this fixture.
+
+| Current action becomes ready at | Earliest defense start | Earliest protection | Margin before pulse |
+|---:|---:|---:|---:|
+| 400 ms | 450 ms | 570 ms | 230 ms |
+| 600 ms | 600 ms | 720 ms | 80 ms |
+| 700 ms | 700 ms | 820 ms | -20 ms |
+
+Recognition can occur while the player is committed, so the earliest defense start is the later of the completed decision and action readiness. Do not add both waiting intervals together when they overlap.
+
+If the identifying cue is hidden until 550 ms, the first two cases instead become protective at 820 ms. In the third case, the same late identification also produces protection at 820 ms. Moving the cue earlier can help the first two cases, but cannot resolve the third while the commitment remains unchanged.
+
+The model assumes attention is available during commitment. An actual player may be aiming, inspecting feedback or looking elsewhere. Test a warning in the context of the actions that precede it. Record cue availability, recognition, input request, acceptance and protection separately. When a defense cannot fit even under the assumed ideal conditions, investigate the action contract rather than treating the problem as purely visual.
+
+See [[Game Design/Combat Design/Attack Timing and Commitment|attack commitment]] and [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention|cognitive load and attention]].
 
 ## Further reading
 

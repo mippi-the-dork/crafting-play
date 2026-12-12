@@ -90,6 +90,26 @@ Don't show rounded health values as the definitive internal amount if the game s
 
 See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]] for random modifiers and [[Game Design/Combat Design/Combat Documentation and Production\|documentation]] for the accepted order, rounding and protection rules.
 
+## Compare survivability across an actual sequence of effects
+
+A rechargeable shield can change the value of attack spacing even when total requested damage is identical. Consider a fictional drone with six shield and ten integrity. Incoming damage consumes shield first and any excess reduces integrity. The shield refills completely after two consecutive damage-free beats. Resolve incoming effects at the beginning of each beat; update the recovery counter at its end. A beat with positive incoming damage resets that counter. There is no integrity healing.
+
+Compare two sequences of four-damage effects over four beats.
+
+| Beat | Clustered damage | Shield / integrity | Spaced damage | Shield / integrity |
+|---:|---:|---|---:|---|
+| Start | 0 | 6 / 10 | 0 | 6 / 10 |
+| 1 | 4 | 2 / 10 | 4 | 2 / 10 |
+| 2 | 4 | 0 / 8 | 0 | 2 / 10 |
+| 3 | 0 | 0 / 8 | 0 | 6 / 10 |
+| 4 | 0 | 6 / 8 | 4 | 2 / 10 |
+
+Both sequences request eight damage. The clustered sequence causes two integrity damage but ends with full shield. The spaced sequence causes none and ends with two shield. Which outcome is more valuable depends on the next encounter and the game's recovery rules.
+
+This is why a single effective-health number may be insufficient for a protection system with regeneration, timing and distinct pools. Record the starting state, incoming effect schedule, actual deductions, recovery eligibility and final resources when comparing survivability. Test a hit on the recovery boundary and define its order relative to the refill.
+
+Use [[Game Design/Combat Design/Combat Encounter Pacing|combat pacing]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|resource management]] to compare the consequences across several encounters.
+
 ## Further reading
 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).

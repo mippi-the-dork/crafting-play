@@ -422,3 +422,8 @@ CI 703 in progress at initial check. Executed actual exported model source (incl
 ## Combat Design foundations editorial pass 89
 
 CI 704 in progress at initial check. Opened 20-chapter Combat Design discipline; reviewed and expanded first four chapters (overview, fundamentals, loops and attack timing). Added cross-discipline exchange diagnostic, objective/reward comparison, next-state decision fixture and buffered dodge boundary fixture. Replaced ASCII attack timeline with exact interval table while retaining existing duration chart. 13 independent paper-model assertions passed; 9 new contextual wiki occurrences resolve against current tree. No engine, participant or rendered verification claimed. Existing reference attributions retained for later verification; no public maturity status changes. Current CI pending. Next: telegraphing, spatial contact, damage/survivability and defense.
+
+
+## Combat readability, spatial contact, survivability and counterplay editorial pass 90
+
+CI 705 in progress at initial check. Reviewed four chapters (8/20 Combat Design). Added overlapping cue/commitment budget, repeated effect sampling cadence, shield recovery sequence and successive defense feasibility fixtures. Replaced an ASCII cue timeline with exact landmark table. 19 independent paper-model assertions passed; 7 new contextual wiki occurrences resolve against current tree. No engine, participant or rendered verification claimed. Existing references retained for later access/claim verification; public maturity statuses unchanged. Current CI pending. Next: melee, ranged combat and weapons/abilities.
