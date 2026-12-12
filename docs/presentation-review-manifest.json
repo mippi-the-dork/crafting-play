@@ -1226,6 +1226,136 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Combat Design/Combat Playtesting.md",
+      "sha256": "b15a832a2070bab78858d06bf227fc4621282373481f11a369ffc683d0cb8812",
+      "url": "/game-design/combat-design/combat-playtesting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Damage Health and Survivability.md",
+      "sha256": "35fdb4f93bbd4d77486a45f42eead7b6c6679708655485fa8a1a6aceaebc90ac",
+      "url": "/game-design/combat-design/damage-health-and-survivability/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Defense and Counterplay.md",
+      "sha256": "1d7c7695903cabca603697c4fed8aea690687fc104539e46c4b793cd2e47da9a",
+      "url": "/game-design/combat-design/defense-and-counterplay/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Enemy Archetypes and Behaviors.md",
+      "sha256": "e40f29c03b63d71066479775d473ac70209a509ba1610a96cd0c24f1fd1d74e7",
+      "url": "/game-design/combat-design/enemy-archetypes-and-behaviors/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Enemy Group Composition.md",
+      "sha256": "c081367da3779edecbf6f327486b0cead92fbd6bef7fc8fd7a2d3711273bfa58",
+      "url": "/game-design/combat-design/enemy-group-composition/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat.md",
+      "sha256": "f4d517d34516f63de224d9fdbc64e45cf6102644b5a08c4fd565e2f38df2214c",
+      "url": "/game-design/combat-design/hitboxes-hurtboxes-and-spatial-combat/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Melee Combat Design.md",
+      "sha256": "fbc5c09b0e5b18993551531cdcd302d2c2ff7e50456f32f9b273486e6644a3e1",
+      "url": "/game-design/combat-design/melee-combat-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Ranged Combat Design.md",
+      "sha256": "cb412391ad71022270c41acc18f24c9954ac3659ff119fcea8d4973c4130da46",
+      "url": "/game-design/combat-design/ranged-combat-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Telegraphing and Combat Readability.md",
+      "sha256": "c34ca2e443f87010b29d00a7b19ebb98a876ba3b3a2459d4042ffa75c6277e09",
+      "url": "/game-design/combat-design/telegraphing-and-combat-readability/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Combat Design/Weapons and Ability Design.md",
+      "sha256": "071cab6a173575372ae0b5e52eda4cf448f673f24c872ed00a210e7f9fe288dd",
+      "url": "/game-design/combat-design/weapons-and-ability-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
