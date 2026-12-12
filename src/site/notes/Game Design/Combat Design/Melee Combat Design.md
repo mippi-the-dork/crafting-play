@@ -86,6 +86,24 @@ Assume the next threat starts at the opening boundary and requires immediate def
 
 Test the two attacks against the same enemy sequence, including a late start. The choice depends on commitment and the available opening, not just damage per second.
 
+## Separate target selection, assisted movement and contact
+
+A fictional close-range action can select a target within 2.5 m, advance the character by up to 0.5 m, and contact a stationary point target within 1.5 m of the final position. Selection does not guarantee contact. Assume the action advances only as far as needed to reach the target, up to its assistance limit. An obstacle may shorten that movement.
+
+| Initial target distance | Available advance | Remaining distance | Contact? |
+|---:|---:|---:|---|
+| 1.4 m | 0.5 m | 1.4 m | Yes |
+| 1.9 m | 0.5 m | 1.5 m | Yes |
+| 2.0 m | 0.5 m | 1.5 m | Yes |
+| 2.1 m | 0.5 m | 1.6 m | No |
+| 1.9 m | 0.2 m | 1.7 m | No |
+
+All five targets satisfy the selection distance. In the last case, an obstruction limits the advance to 0.2 m; the fixture assumes the obstruction constrains movement but does not independently block the contact test. A real wall may do both.
+
+If the player sees the same targeting indication in all five cases, they may interpret selection as a promise of contact. Decide whether the indicator means selected, reachable by the current action or merely available for targeting. Keep those states distinct.
+
+Test the selected target moving outside reach during startup, being removed before contact and standing beside a ledge. Define whether the action continues in the last valid direction, retargets, stops or cancels. Test against the actual movement constraints instead of treating target assistance as permission to move through geometry. See [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|spatial contact]] and [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions|locomotion transitions]].
+
 ## Further reading
 
 - Mihir Sheth, *Evolving Combat in 'God of War' for a New Perspective*, GDC (2019).

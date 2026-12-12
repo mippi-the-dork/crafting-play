@@ -78,3 +78,22 @@ A targeted camera can change the player's understanding of what's available. If 
 For an arcade hazard game, consider a series of fictional projectiles that form an opening the player can move through. The space between projectiles must account for the player's collision shape and movement rules, not just rendered effect size. A visually obvious gap can be mechanically unusable.
 
 Build one moving pattern, draw its actual collision regions and check the route at several player speeds. If later waves add overlapping patterns, verify how their available paths interact. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Combat Design/Enemy Group Composition\|combined pressure]].
+
+
+## Evaluate a pattern across more than one decision
+
+Return to the abstract three-lane arcade fixture. Use lanes L, M and R, one adjacent move or wait per beat, and movement before the announced effect. There are two beats. Beat one threatens M; beat two threatens M and R. The drone starts at M.
+
+| First response | Safe after beat one? | Safe continuation on beat two? |
+|---|---|---|
+| Move to L | Yes | Yes, remain in L |
+| Wait in M | No | Attempt ends |
+| Move to R | Yes | No, only R or M reachable |
+
+The first beat permits two locally successful responses, but only one preserves a successful continuation. If both beats are announced before the first choice, this can be a planning exercise. If the second pattern is hidden until after the first move, the player cannot distinguish the two choices using the information in this fixture.
+
+Now change beat two to threaten L and M instead. The winning first response changes to R. The number of threats is unchanged, but the route through the pattern changes.
+
+Use this small model to distinguish immediate clearance from future reachability. A warning that arrives in time for the current movement might still arrive too late for the earlier positioning decision it requires. Test the full sequence with the actual player footprint and movement limits before interpreting a paper solution as a playable opening.
+
+See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-aware reachability]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition|overlapping encounter demands]].

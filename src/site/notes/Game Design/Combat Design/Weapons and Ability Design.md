@@ -99,3 +99,22 @@ With duration five, second application at tick three and magnitude two, independ
 The tool now reports the overlap duration and peak magnitude separately. An effect that reaches a higher peak may enable a different action even if another policy produces the same total over time.
 
 Magnitude-ticks do not establish actual damage without a periodic application contract. Test tick boundaries, rounding and caps in the real feature.
+
+
+## Test whether a shared cooldown changes the purpose of a tool
+
+Suppose a fictional drone has three actions: Pulse, which deals two integrity damage; Burst, which deals five; and Shield, which prevents the announced incoming effect for the current beat. Each consumes one action opportunity. Pulse is always available. Burst and Shield share a single charge, initially full, which replenishes at the start of the third beat after use. The target is vulnerable on beats one and three; an incoming effect on beat two defeats the drone unless Shield is used. There is no other defensive action. The goal is to survive and remove at least four target integrity by the end of beat three.
+
+| Sequence | Shared charge result |
+|---|---|
+| Burst, Shield, Pulse | Shield unavailable on beat two; defeat |
+| Pulse, Shield, Pulse | Survives and removes four integrity |
+| Pulse, Pulse, Burst | No protection on beat two; defeat |
+
+The first sequence would survive and remove seven integrity if Burst and Shield instead had separate initially full charges. The shared resource changes the tools' roles without changing their individual damage values or durations.
+
+If the intended choice is whether to spend the shared resource now or reserve it for defense, communicate both the shared cost and the coming demand. If the game intends these tools to support independent decisions, a shared cooldown may accidentally remove that independence.
+
+Test tool availability after expenditure, exactly when recharge becomes available, and after a rejected request. If players can swap equipment, define whether shared eligibility follows the character, slot or individual tool. Do not duplicate shared resource state in each tool unless the implementation guarantees consistency.
+
+See [[Game Design/Combat Design/Defense and Counterplay|successive defense]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops|resource flows]].

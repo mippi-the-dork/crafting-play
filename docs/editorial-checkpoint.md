@@ -427,3 +427,8 @@ CI 704 in progress at initial check. Opened 20-chapter Combat Design discipline;
 ## Combat readability, spatial contact, survivability and counterplay editorial pass 90
 
 CI 705 in progress at initial check. Reviewed four chapters (8/20 Combat Design). Added overlapping cue/commitment budget, repeated effect sampling cadence, shield recovery sequence and successive defense feasibility fixtures. Replaced an ASCII cue timeline with exact landmark table. 19 independent paper-model assertions passed; 7 new contextual wiki occurrences resolve against current tree. No engine, participant or rendered verification claimed. Existing references retained for later access/claim verification; public maturity statuses unchanged. Current CI pending. Next: melee, ranged combat and weapons/abilities.
+
+
+## Melee, ranged and ability design editorial pass 91
+
+CI 706 in progress at initial check. Reviewed three additional Combat Design chapters (11/20). Added target selection/assisted movement/contact fixture, two-beat lane-pattern reachability and shared-charge tool-role comparison. 16 independent assertions passed; 6 new contextual wiki occurrences resolve against current tree. Paper models only, not actual engine or participant tests. Public statuses unchanged; existing references retained for later verification. Current CI pending. Next: enemy archetypes, group composition, bosses and encounter pacing.
