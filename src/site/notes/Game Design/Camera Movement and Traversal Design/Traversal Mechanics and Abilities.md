@@ -34,7 +34,7 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 ### Test the return route separately from the entry route
 
-A dash crosses a gap in one direction and consumes the player's only available charge. The destination is a ledge that does not restore the charge. If the return gap also requires a dash, the player can reach the ledge but cannot return under those rules. A geometric connection is not necessarily a reversible gameplay connection.
+A dash crosses a gap in one direction and consumes the player's only available charge on acceptance in this fixture. The destination is a ledge that does not restore the charge. If the return gap also requires a dash, the player can reach the ledge but cannot return under those rules. A geometric connection is not necessarily a reversible gameplay connection.
 
 Design the destination with the intended consequence in mind. An optional one-way drop could lead to a checkpoint or an alternate exit. A reversible exploration route needs a legal way back, such as a recharge surface or a different traversal action.
 
@@ -46,7 +46,7 @@ A new movement verb changes more than the controller. It creates connections bet
 
 Use a small route graph before building the new ability everywhere. Imagine a courtyard, balcony and roof. The courtyard connects to the balcony by stairs, the balcony to the roof by a locked door. Adding a grapple from courtyard to roof makes the roof reachable before the door opens. If that's intentional, support the consequences. If the door controls story progression, the ability needs a different route or the progression needs a different rule.
 
-Test traversal combinations with an explicit ability budget. Suppose a dash adds 3 m of direct horizontal displacement to a 4 m ideal jump without changing airtime or horizontal speed. Under those simplified assumptions the range becomes 7 m. If the dash instead replaces existing velocity for part of the flight, that addition isn't valid. Measure each combination.
+Test traversal combinations with an explicit ability budget. Suppose a dash adds 3 m of direct horizontal displacement to a 4 m ideal jump without changing airtime or horizontal speed. Under those simplified assumptions the range becomes 7 m. If the dash instead replaces existing velocity for part of the flight, that addition isn't valid. For example, replacing 0.25 s of a 4 m/s, one-second jump with a dash that covers 3 m leaves 3 m of ordinary travel plus 3 m of dash travel, for a total of 6 m rather than 7 m. Measure each combination.
 
 Check ability cooldown, charge consumption and reset triggers when landing on moving or temporary surfaces. A reset on any contact could allow infinite chaining off a wall if you only meant grounded landings. Use [[Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions\|state contracts]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts\|route networks]] to examine the content impact.
 
@@ -73,6 +73,6 @@ A useful traversal spec identifies the legal route and the combinations that cre
 
 A dash charge returns when a character establishes a stable landing. A bouncing contact with a moving platform produces several collision notifications before the character actually settles.
 
-If every contact restores a charge, the player may obtain extra dashes without satisfying the intended landing rule. Define the eligible transition and whether repeated notifications within the same landing can restore resources again.
+If every contact restores a charge, even a controller capped at one available charge may allow extra dashes if a dash consumes that charge between contacts. A capacity limit alone does not enforce the landing requirement. Define the eligible transition and whether repeated notifications within the same landing can restore resources again. For a once-per-landing policy, record whether the current landing has already granted its refill and reset that permission only on a new qualifying landing.
 
 Test a normal landing, a brief wall touch, an interrupted landing and a platform moving away during contact. Record actual charge changes alongside the visible character state. The number of collision callbacks is not the gameplay definition of a landing.

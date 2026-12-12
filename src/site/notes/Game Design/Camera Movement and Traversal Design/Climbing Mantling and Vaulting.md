@@ -21,7 +21,7 @@ A climb changes position using a surface or route, often with ongoing input. A m
 | Destination | Is there sufficient room for the intended stance? |
 | Exit | Can the player cancel, drop, reverse or be interrupted? |
 
-A valid handhold doesn't guarantee a valid mantle destination. Check clearance for the whole motion and final collision shape. If an object moves or disappears during the action, define what happens.
+A valid handhold doesn't guarantee a valid mantle destination. Check clearance for the whole motion and final collision shape. If an object moves or disappears during the action, define what happens. A captured target identity does not guarantee that its current transform, support or clearance is still valid.
 
 ## Communicate eligibility
 
@@ -33,7 +33,7 @@ If a game has contextual traversal on the jump button, define which action wins 
 
 A moving platform may be a valid mantle destination when the player requests the action but become obstructed before the body arrives. Decide which conditions are checked at acceptance and which must remain true until completion. For example, a destination may move within an allowed range while the path and final standing volume remain clear.
 
-Use three variants of the same fixture. The first destination stays valid. The second moves but remains reachable under the agreed motion policy. The third moves behind an obstruction. Only the first two may complete under this example's rule, and the second requires a legal updated path rather than a teleport.
+Use three variants of the same fixture. The first destination stays valid. The second moves but remains reachable under the agreed motion policy. The third moves behind an obstruction. Only the first two may complete under this example's rule, and the second requires a legal updated path rather than a teleport. If neither completion nor return to the starting pose is legal, use a separate recovery policy.
 
 Don't use a completion animation as evidence that the destination remained valid. Capture the selected target, its transform at acceptance, actual body position, updated clearance result and chosen recovery. If the action cannot complete, give the player a readable reason and restore a legal state. Work with animation and engineering to determine which adjustments are safe during the authored motion.
 
@@ -49,13 +49,15 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 A player runs toward two nearby ledges at different heights. Both overlap the traversal detection volume. Which one wins? If the selection changes every update, the animation may start toward one ledge but the game may resolve the other.
 
-Separate discovery, eligibility and selection. Discovery finds possible candidates. Eligibility checks whether the character can perform the action. Selection ranks legal candidates using rules such as intended direction, distance, height and facing. Once accepted, the action should retain its target until a defined invalidation or retargeting event.
+Separate discovery, eligibility and selection. Discovery finds possible candidates. Eligibility checks whether the character can perform the action. Selection ranks legal candidates using rules such as intended direction, distance, height and facing. Define how equivalent candidates are resolved so an unchanged situation does not produce arbitrary target switching. Once accepted, the action should retain its target until a defined invalidation or retargeting event.
 
 ```mermaid
 flowchart TD
     A["Find candidate ledges"] --> B["Check reach and approach"]
     B --> C["Check path and exit"]
-    C --> D["Select legal target"]
+    C --> G{"Any legal<br/>candidates?"}
+    G -->|No| H["Reject request"]
+    G -->|Yes| D["Select legal target"]
     D --> E["Commit traversal"]
     E --> F["Recheck or recover"]
 ```

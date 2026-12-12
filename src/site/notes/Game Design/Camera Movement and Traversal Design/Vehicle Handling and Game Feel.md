@@ -25,9 +25,9 @@ A vehicle may point in one direction while moving in another. Slip angle describ
 
 ## A simple turning model
 
-For a low-speed, no-slip planar bicycle model, represent the vehicle with one rear and one front wheel separated by wheelbase L. If the front steering angle is delta, the rear axle follows a circle with radius R = L / tan(delta). This is a kinematic approximation, not a complete tire or suspension simulation.
+For a low-speed, no-slip planar bicycle model, represent the vehicle with one rear and one front wheel separated by wheelbase L. For a nonzero front steering angle delta with magnitude less than 90 degrees, the rear axle follows a circle with radius magnitude R = L / abs(tan(delta)). The sign of delta selects the turning side under the chosen convention. Zero steering produces straight travel rather than a finite turning radius. This is a kinematic approximation, not a complete tire or suspension simulation.
 
-Suppose wheelbase is 2.5 m and steering angle is 30 degrees. The radius is about 4.33 m. At fixed speed v, the radial acceleration required to follow that circle is v squared divided by R. These values describe the demand imposed by a path, not the available grip.
+Suppose wheelbase is 2.5 m and steering angle is 30 degrees. The radius is about 4.33 m. At fixed rear-axle speed v, the radial acceleration required for that point to follow the circle is v squared divided by R. A different reference point on the vehicle may follow a different radius. These values describe the demand imposed by a path, not the available grip.
 
 | Speed (m/s) | Required radial acceleration (m/s²) |
 |---:|---:|
@@ -91,7 +91,7 @@ See [[Game Design/Camera Movement and Traversal Design/Camera Framing and Compos
 
 A fictional arcade controller has a shared planar acceleration budget of 8 m/s². For this example, lateral acceleration and longitudinal braking are perpendicular components of a single vector, whose magnitude must not exceed that budget.
 
-Suppose the car is traveling at 6 m/s along a 6 m radius turn. Following that path requires 6 m/s² of lateral acceleration. The maximum remaining braking magnitude is the square root of (8² - 6²), or about 5.29 m/s².
+Suppose the car is traveling at 6 m/s along a 6 m radius turn. Following that path requires 6 m/s² of lateral acceleration. The maximum remaining braking magnitude is the square root of (8² - 6²), or about 5.29 m/s². If lateral demand alone exceeds the budget, there is no feasible braking magnitude that also preserves the requested radius at that speed.
 
 | Requested braking | Combined demand | Within budget? |
 |---|---:|---|
@@ -101,7 +101,7 @@ Suppose the car is traveling at 6 m/s along a 6 m radius turn. Following that pa
 
 These are instantaneous demands at the initial speed. As the car slows, the turning demand changes. Don't use the initial remaining braking value as a constant throughout the maneuver without explicitly defining that approximation.
 
-When the player requests more than the budget permits, decide what the controller prioritizes. A braking-first policy could reduce lateral acceleration, making the vehicle run wide. A steering-first policy could reduce braking, preserving the turn but extending the stop. A proportional policy could reduce both components.
+When the player requests more than the budget permits, decide what the controller prioritizes. A braking-first policy could reduce lateral acceleration, making the vehicle run wide. A steering-first policy could reduce braking, preserving the turn but extending the stop. A proportional policy could reduce both components. For the 6 m/s² lateral and 6 m/s² braking request, scaling both by 8 / sqrt(72) yields about 5.66 m/s² on each axis. This respects the budget but preserves neither the requested turn nor the requested braking magnitude.
 
 In a handling gym, repeat the same entry speed, curve and brake request with each policy. Record path error, speed and requested versus achieved acceleration. The choice depends on the intended driving experience, not on which policy looks most physically realistic.
 

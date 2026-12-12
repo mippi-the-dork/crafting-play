@@ -14,13 +14,13 @@ You press dodge and the animation begins to crouch, but the character hasn't mov
 | Root motion | Authored animation provides displacement, subject to gameplay constraints | Strong authored weight and timing, harder to redirect |
 | Hybrid | Controller and authored motion each own defined phases or axes | Can combine strengths, needs explicit handoffs |
 
-Root motion is displacement extracted from animation, often from the skeleton's root bone. It does not guarantee that the movement is legal. A collision sweep, moving target, network correction or action interruption can prevent the intended endpoint. Agree which system owns the gameplay position, which owns the visual pose and how you reconcile a disagreement.
+Root motion is motion extracted from animation, often from the skeleton's root bone; it may include rotation as well as translation. It does not guarantee that the movement is legal. A collision sweep, moving target, network correction or action interruption can prevent the intended endpoint. Agree which system owns the gameplay position, which owns the visual pose and how you reconcile a disagreement.
 
 Motion warping adjusts authored motion to meet a specific target within a defined window. For example, a vault animation designed around a particular rail can be adapted to another eligible rail. It doesn't make every rail vaultable. Validate the target, path, distance, height and final pose with the movement and collision rules. Epic Games' *Motion Warping in Unreal Engine* illustrates an engine implementation of this approach.
 
 ### Handle an authored displacement that cannot finish
 
-Suppose a vault animation supplies a planned displacement of 1.5 m. At the point where an obstacle blocks the remaining path, the character has moved only 0.9 m. The remaining 0.6 m is unfulfilled authored motion, not an obligation to move the character through the obstruction.
+Suppose a vault animation supplies a planned displacement of 1.5 m. At the point where an obstacle blocks the remaining straight path, the character has moved only 0.9 m along the planned direction. The remaining 0.6 m is unfulfilled authored motion, not an obligation to move the character through the obstruction.
 
 Define what happens to the action's gameplay result. For a fixture that requires reaching a safe destination before completion, a blocked vault cannot commit success. If the destination is still reachable through an alternate legal motion, that alternative needs its own rule. Otherwise select a recovery that agrees with the actual position and support.
 
@@ -38,7 +38,7 @@ Imagine a committed shove. These times are fictional, intended to start a conver
 | 280 ms | Follow-through begins yielding to next pose |
 | 400 ms | Movement available |
 
-A montage marker or animation event can help synchronize the effect. But if the pose is blended out before the marker, the game still needs a defined result. If the shove was canceled before 200 ms, no contact should be evaluated. If contact already resolved, a late cancellation doesn't undo it unless the rules explicitly support reversal. Use a unique action instance so that retries, blending transitions and overlapping events cannot accidentally resolve the same contact twice.
+A montage marker or animation event can help synchronize the effect. But if the pose is blended out before the marker, the game still needs a defined result. If the shove was canceled before 200 ms, no contact should be evaluated under this fixture's rule. Define the same-time cancellation priority separately and make the contact condition authoritative even if the presentation event is missed. If contact already resolved, a late cancellation doesn't undo it unless the rules explicitly support reversal. Use a unique action instance so that retries, blending transitions and overlapping events cannot accidentally resolve the same contact twice.
 
 ```mermaid
 %%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
@@ -118,7 +118,7 @@ Return to the shove above. Suppose the clip is authored at normal playback speed
 
 These times assume a uniform rate from the start with no pause or blend delay. If the gameplay contract instead fixes contact at 200 ms and movement availability at 400 ms, speeding up the entire clip without adjusting synchronization separates what the player sees from what the rules allow. Decide whether this is a gameplay speed modifier or a presentation change before choosing the animation response.
 
-For a fixed-time variant, let cancellation win if it arrives at the same time as contact. Test these requests independently against a valid target:
+For a fixed-time variant, let cancellation win if it arrives at the same simulation boundary as contact. The table assumes the event timestamps can be distinguished at the stated millisecond resolution; a coarser simulation step requires its own ordering contract. Test these requests independently against a valid target:
 
 | Event | Expected committed contacts |
 |---|---:|

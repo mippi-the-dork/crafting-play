@@ -26,7 +26,7 @@ Imagine a ledge that is ordinarily climbable but temporarily blocked by a moving
 
 Set up a safe demonstration with three cases: a clear ledge, an identical ledge behind a visible gate and a decorative surface without the climbing cue. Ask players which surfaces support climbing in principle and which they can use right now. Record the two answers separately.
 
-After the gate opens, check whether players recognize the change without needing to attempt every surface again. If they understand the visual grammar but miss the changing gate state, investigate state communication rather than redesigning every climbing cue. The goal is a rule the player can transfer to new spaces.
+After the gate opens, check whether players recognize the change without needing to attempt every surface again. Keep the ordinary climb cue consistent and test a separate restriction cue, including cases where the gate is partially open but clearance is still insufficient. If they understand the visual grammar but miss the changing gate state, investigate state communication rather than redesigning every climbing cue. The goal is a rule the player can transfer to new spaces.
 
 ## Teach the grammar in the level
 
@@ -46,12 +46,12 @@ Build six surfaces with different combinations of visual cues and actual eligibi
 
 | Prediction | Actual rule | What to investigate |
 |---|---|---|
-| Usable | Usable | Did they understand the cue or guess? |
+| Usable | Usable | Correct prediction; check the player's reasoning and transfer to another example. |
 | Usable | Blocked | False promise, unclear restriction or wrong feedback. |
 | Blocked | Usable | Missed opportunity or unreadable cue. |
-| Blocked | Blocked | Intended restriction, unless the cue was accidental. |
+| Blocked | Blocked | Correct prediction; verify whether the player understood the restriction or simply avoided the surface. |
 
-Use actual attempts afterward. A player may correctly identify a climbable ledge but still fail because the camera hides the approach angle. That isn't necessarily a signifier problem.
+Use actual attempts afterward. A player may correctly identify a climbable ledge but still fail because the camera hides the approach angle. Record the specific action they predicted, the current character capability and the approach conditions; a general prediction of climbability is not evidence that every approach should succeed. That isn't necessarily a signifier problem.
 
 Make a shared rule sheet for art and level design. A rough stone material might indicate climbable rock only when paired with suitable geometry. If the intended rule is that all rocks of that material are climbable, dressing a blocked route with it creates an exception players must memorize. Change the art or communicate the restriction.
 
