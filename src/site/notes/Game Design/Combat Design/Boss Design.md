@@ -81,6 +81,25 @@ All three can serve a purpose. But a player may feel cheated when a high-damage 
 
 Save and restore the encounter during each phase and immediately before a transition where saving is supported. Test defeat during transition, fast repeated damage and a reset with hazards still present. Work with [[Game Design/Combat Design/Combat Documentation and Production\|production]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|objective state]] to define the outcome once, rather than relying on several independent scripts to agree.
 
+## Make phase transitions repeatable without repeating their rewards
+
+Consider a fictional boss with 100 integrity and thresholds at 60 and 20. Crossing 60 opens a bridge permanently and grants one preparation charge. Crossing 20 activates a final console. The next active phase is selected from the remaining integrity. For this fixture, defeat at zero takes precedence over entering another phase; crossing consequences are still applied once, including the bridge and console changes.
+
+| Accepted damage history | Final integrity | Phase | Bridge | Preparation charges granted | Console |
+|---|---:|---|---|---:|---|
+| 40 | 60 | 2 | Open | 1 | Inactive |
+| 40, 40 | 20 | 3 | Open | 1 | Active |
+| 85 | 15 | 3 | Open | 1 | Active |
+| 100 | 0 | Defeated | Open | 1 | Active |
+
+The preparation charge is a count of grants, not the player's current inventory. Re-evaluating the phase or restoring a saved state must not grant it again. Keep the one-time transition consequence distinct from the current phase and the presentation of that transition.
+
+A checkpoint may deliberately restart a phase with a new resource allocation. That is a separate policy, not a repeated threshold reward. Document which values are restored and which are reinitialized. Test a save after the charge has been spent, and another after both thresholds have been crossed in one hit.
+
+These rules are one possible boss contract. Another game might suppress the console or preparation reward on defeat, but should explicitly test that policy. The important relationship is that phase selection, required world changes and one-time grants agree.
+
+See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental persistence]] and [[Game Design/Combat Design/Combat Documentation and Production|combat production]].
+
 ## Further reading
 
 - Itay Keren, *Boss Up: Boss Battle Design Fundamentals and Retrospective*, GDC (2018).

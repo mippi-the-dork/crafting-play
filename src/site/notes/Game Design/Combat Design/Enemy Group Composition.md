@@ -109,6 +109,24 @@ Switch to Edit timeline to select roles directly in each beat. Editing an earlie
 
 The rules panel now also changes each enemy lifetime independently. A one-beat threat expires before the next role enters, so it cannot overlap a subsequent role. With all lifetimes set to one, Rest always creates an empty beat. Compare the solution counts with the original durations. This isolates temporal overlap from individual enemy pressure. Changing a setting restarts the run; Reset restores all authored values.
 
+## Track dangerous effects separately from attack permissions
+
+A group has a single permission for a large attack. Enemy A requests it at tick zero, launches a fictional persistent field at tick two and finishes its own recovery at tick four. The field is dangerous from tick two to before tick six. Enemy B can launch a second field immediately when it receives permission, and its field lasts two ticks.
+
+| Permission release policy | Earliest B launch | Simultaneously dangerous ticks |
+|---|---:|---|
+| Release on A launch | 2 | 2, 3 |
+| Release on A recovery completion | 4 | 4, 5 |
+| Release when A field expires | 6 | None |
+
+This fixture assumes immediate reassignment and half-open danger intervals. All three policies enforce a single held permission, but the first two permit two simultaneous dangerous effects. The permission is therefore not automatically a limit on active pressure.
+
+If the intended budget controls enemy animation commitments, releasing at recovery may be appropriate. If it controls persistent threats, retain a separate record of active effects or reserve pressure until the effect expires. Decide how cancellation, defeat, early field removal and encounter reset affect both records. Do not leave a reservation attached to an actor that no longer owns the relevant effect.
+
+Test the simultaneous effects against actual available responses. Two fields may be acceptable if their danger regions leave a useful route; even one field may be excessive in a constrained room.
+
+Use [[Game Design/Combat Design/Hitboxes Hurtboxes and Spatial Combat|contact and effect lifetimes]] and [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]] to connect scheduling to the resulting gameplay situation.
+
 ## Further reading
 
 - Rodrigo Barros Lima and Olivier Tremblay-Ross, *Controlled Chaos: The Combat of 'Marvel's Guardians of the Galaxy'*, GDC (2022).

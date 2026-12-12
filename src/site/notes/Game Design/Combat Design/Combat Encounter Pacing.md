@@ -134,6 +134,24 @@ Change clear time to six. Fixed and hybrid both begin at ten, leaving four secon
 
 The timeline shows trigger positions, not the second wave's lifetime. Use [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]] to investigate whether the player can actually recover during the gap.
 
+## Measure recovery from the end of actual pressure
+
+Return to the hybrid wave trigger. A group is defeated at second 10, but its last persistent field remains dangerous until second 13. The next wave has a scheduled earliest start of second 11 and the designer wants at least two uninterrupted seconds without danger before it begins.
+
+| Trigger policy | Next wave starts | Gap after field expires |
+|---|---:|---:|
+| Fixed at scheduled time | 11 s | -2 s |
+| Hybrid based on group defeat | 12 s | -1 s |
+| Hybrid based on pressure ending | 15 s | 2 s |
+
+The defeat-based hybrid guarantees two seconds after the group is defeated, not after its effects expire. The third policy instead uses the later of group defeat and field expiration as the recovery anchor.
+
+This fixture assumes no other pressure, immediate next-wave danger and a safe player position once the field expires. In a playable encounter, the end of a field may not be the start of useful recovery if the player is still moving out of danger, completing a committed action or dealing with another enemy.
+
+Define the conditions that start the recovery clock. Decide what happens if a new threat interrupts the recovery: restart the interval, pause it or continue counting according to the encounter's intent. Also establish a fallback if a persistent effect can remain indefinitely. A scheduler that waits for a condition that cannot become true may stop the encounter entirely.
+
+Record enemy defeat time, last dangerous effect time, player recovery eligibility and next threat time separately. Use [[Game Design/Combat Design/Enemy Group Composition|group pressure]] and [[Game Design/Level and Encounter Design/Spatial Pacing and Intensity|spatial pacing]] to investigate the usable interval rather than assuming that a wave-clear event guarantees it.
+
 ## Further reading
 
 - Tom Cole, Paul Cairns and Marco Gillies, [*Emotional and Functional Challenge in Core and Avant-garde Games*](https://research.uca.ac.uk/4117/) (2015).

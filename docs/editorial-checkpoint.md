@@ -432,3 +432,8 @@ CI 705 in progress at initial check. Reviewed four chapters (8/20 Combat Design)
 ## Melee, ranged and ability design editorial pass 91
 
 CI 706 in progress at initial check. Reviewed three additional Combat Design chapters (11/20). Added target selection/assisted movement/contact fixture, two-beat lane-pattern reachability and shared-charge tool-role comparison. 16 independent assertions passed; 6 new contextual wiki occurrences resolve against current tree. Paper models only, not actual engine or participant tests. Public statuses unchanged; existing references retained for later verification. Current CI pending. Next: enemy archetypes, group composition, bosses and encounter pacing.
+
+
+## Enemy roles, group composition, boss phases and combat pacing editorial pass 92
+
+CI 707 in progress at initial check. Reviewed four more Combat Design chapters (15/20). Added decision stability/hysteresis fixture, attack permission versus active effect overlap, one-time boss threshold consequences and pressure-end anchored recovery. 13 independently executed paper-model assertions passed; 7 new contextual wiki occurrences resolved against current tree. No actual AI, save/restore or engine implementation verification claimed. Existing references and public statuses unchanged. Current CI pending. Next: combat game feel, balancing and tuning, production, playtesting and Clearance Drill.

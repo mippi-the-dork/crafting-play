@@ -101,6 +101,25 @@ Author a fallback that preserves the purpose where possible: search for another 
 
 Test the same enemy in an open room, a room with one blocked lane and a room with no legal firing position. Judge whether its decisions still support the encounter rather than demanding identical animation or movement in every case.
 
+## Define when an enemy is allowed to change its decision
+
+An enemy can appear indecisive even when every individual action is valid. Suppose a fictional protector drone can defend one of two allied units. Its desired target is the ally with the greater vulnerability score. Both allies remain reachable and eligible throughout this fixture. Reassessment occurs once per beat.
+
+| Beat | Ally A vulnerability | Ally B vulnerability | Select highest every beat | Require improvement of at least 3 to switch |
+|---:|---:|---:|---|---|
+| 1 | 6 | 5 | A | A |
+| 2 | 5 | 6 | B | A |
+| 3 | 6 | 5 | A | A |
+| 4 | 4 | 8 | B | B |
+
+The second policy preserves the current target until the alternative has a sufficiently greater score. It reduces three switches to one without removing the eventual response to the more vulnerable ally. This is a simple example of hysteresis: the condition for changing a decision differs from the condition for initially making it.
+
+These scores are authored test inputs, not estimates of human vulnerability. The threshold should not prevent a required reassessment when the current ally is removed or becomes invalid. A commitment to an already accepted action may also restrict when switching is legal; target selection and action interruption are separate rules.
+
+Test small score changes, a large change, target invalidation and a tie. Record the selected goal and the reason it changed. A designer can specify the desired stability and response to meaningful changes without choosing a particular AI architecture.
+
+See [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|decision architecture]] and [[Game Design/Combat Design/Attack Timing and Commitment|action commitment]].
+
 ## Further reading
 
 - Travis McIntosh, *The Last of Us: Human Enemy AI*, GDC (2014).
