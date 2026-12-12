@@ -251,6 +251,71 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence.md",
+      "sha256": "4ca350ca053004747b380915cb43deac7b0338a54038f0b0d914f7834c2085e3",
+      "url": "/game-design/core-mechanics-and-systems-design/systemic-design-and-emergence/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics.md",
+      "sha256": "0a8ededd3c444f11a69757e0ce680784cc20ae699a70b24d6c52e6327a75e084",
+      "url": "/game-design/core-mechanics-and-systems-design/balancing-and-tuning-mechanics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops.md",
+      "sha256": "0ee1205e570b552175011350dd35d082fd6479bebe0bf8460c5afe3d75b0dc19",
+      "url": "/game-design/core-mechanics-and-systems-design/resource-flows-and-feedback-loops/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation.md",
+      "sha256": "a3fd6962facd25704bdca7b3a634302e15bea43c56e40d373e5d8daa2c667884",
+      "url": "/game-design/core-mechanics-and-systems-design/productive-failure-and-experimentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness.md",
+      "sha256": "f282b1b2f936e7e18cbe34d335d77e654d1da4f52bbf1590277444615717a242",
+      "url": "/game-design/core-mechanics-and-systems-design/randomness-uncertainty-and-fairness/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

@@ -549,5 +549,150 @@
       "presentation": "Pending direct rendered review at 390, 768 and 1440 px.",
       "completeness": "Covers intended rule learning, boundary tests and transfer; no long-term retention claim."
     }
+  },
+  "Game Design/Core Mechanics and Systems Design/Systemic Design and Emergence.md": {
+    "sha256": "4ca350ca053004747b380915cb43deac7b0338a54038f0b0d914f7834c2085e3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Shared rules and emergence distinguished from random behavior; priority and effect ordering scoped to explicit contracts.",
+      "depth": "Addresses shared dependencies, combination tests, authored exceptions, production cost and noncommuting effects.",
+      "application": "Paper composition exercise plus two Circuit Works scenarios.",
+      "examples": "Capacity-four workshop and heal/damage ordering; circuit exercises distinguish authored rules from physical simulation.",
+      "verification": "Passes 56–57 independently enumerated original Circuit Works 34 wins/4 mastery and five-action allocation 1774/86; supported actions checked against gridActions and renderer. Sequential health 50+40-70=20, damage-first defeats. No participant study.",
+      "readability": "Full source reviewed in pass 59; clarified allocation restrictions in pass 57.",
+      "integration": "Checked 20 qualified link occurrences and 1 heading targets against current repository source.",
+      "references": "Juul, Dormans and Adams/Dormans references require destination and attribution checks.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
+      "completeness": "Covers introductory shared-rule composition, failure combinations and bounded exercises."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Balancing and Tuning Mechanics.md": {
+    "sha256": "0a8ededd3c444f11a69757e0ce680784cc20ae699a70b24d6c52e6327a75e084",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Tuning distinguished from balance relative to goals; rate, breakpoint and opportunity assumptions explicit.",
+      "depth": "Covers baseline, coupled parameters, representative situations, metrics and trade-offs.",
+      "application": "Compare two Signal Station variants, record predictions and tests.",
+      "examples": "Magazine/reload phase totals and distance-weighted damage, damage breakpoint chart.",
+      "verification": "Passes 56–57 checked Signal Station 10/6/2 wins; 60 damage per magazine, 30/s firing, 15/s sustained; range-weighted values 14/20/26; ceil(30/d) for d=6..10 gives 5,5,4,4,3.",
+      "readability": "Full source reviewed pass 59; clarified phase boundaries.",
+      "integration": "Checked 19 qualified link occurrences and 2 heading targets against current repository source.",
+      "references": "Game Balance, Game Mechanics and Dormans publication destinations still require current checks.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
+      "completeness": "Supports introductory tuning experiments and interpretation without assuming equal value."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops.md": {
+    "sha256": "0ee1205e570b552175011350dd35d082fd6479bebe0bf8460c5afe3d75b0dc19",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes stock, actual flow, transfer, capacity and feedback; buffered cargo not classified as lost.",
+      "depth": "Explores delay, conservation, reinforcing and balancing loops, capacity and action ordering.",
+      "application": "Ledger exercise, reinforcing model and Cargo Junction scenarios.",
+      "examples": "Battery depletion, discrete repair ledgers, bounded freight and stock-dependent accumulation.",
+      "verification": "Pass 56 independent 256-allocation enumeration: immediate 147/9, buffered 197/14; buffered final conservation in all sequences. Eight-turn growth 60*1.1^8-50=78.6153286, fixed 50, following income 12.86153286 vs 5. Battery 60/(12-8)=15 seconds; capacity ledger 4+9-9=4.",
+      "readability": "Full source reviewed pass 59; exercise moved before references and release-note language removed.",
+      "integration": "Checked 14 qualified link occurrences and 1 heading targets against current repository source.",
+      "references": "Meadows, Dormans, Adams/Dormans and Machinations GDC destination checks pending.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
+      "completeness": "Supports resource accounting, feedback and bounded routing; explicitly excludes unmodeled transport and throttling."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation.md": {
+    "sha256": "a3fd6962facd25704bdca7b3a634302e15bea43c56e40d373e5d8daa2c667884",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pending",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Working definition scoped; distinguishes useful learning from failure itself and educational study from entertainment generalization. Primary research claims still require reference verification.",
+      "depth": "Separates rejection, explanation, recovery cost, exploration and reflection.",
+      "application": "Compare three responses in Relay Workshop; control starting state when testing next prediction.",
+      "examples": "Load rejection and local versus corridor recovery.",
+      "verification": "Checked load 1+3=4, additional 2 rejected; after removing 3 and adding 2 load=3. Five resets: 5*(10+2)=60 and 5*(10+35)=225, difference 165 seconds. Hypothetical comparisons only.",
+      "readability": "Full source reviewed pass 58; scoped definition pass 57.",
+      "integration": "Checked 6 qualified link occurrences and 1 heading targets against current repository source.",
+      "references": "Gauthier/Jenkinson primary article and Khaled chapter attribution and access require direct verification.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
+      "completeness": "Covers failure response, recovery and evidence of changed understanding; does not assert empirical entertainment-game outcomes."
+    }
+  },
+  "Game Design/Core Mechanics and Systems Design/Randomness Uncertainty and Fairness.md": {
+    "sha256": "f282b1b2f936e7e18cbe34d335d77e654d1da4f52bbf1590277444615717a242",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates uncertainty from RNG, independence from memory, and probability from fairness; full bag guarantee scoped.",
+      "depth": "Covers timing, conditional odds, failure protection, seed reproduction and testing.",
+      "application": "Six-card versus die exercise with history-aware decisions.",
+      "examples": "Risky repair and revealed route examples; conditional bag probabilities.",
+      "verification": "Checked 0.8*5+0.2*(-2)=3.6; independent triple heads=1/8; triple failures=1/27; bag conditional success 4/6,4/5,4/4,2/4; shortcut unrevealed 0.5*4+0.5*(-2)=1; revealed 0.5*4+0.5*1=2.5.",
+      "readability": "Full source reviewed pass 58; clarified complete-bag guarantee pass 57.",
+      "integration": "Checked 14 qualified link occurrences and 0 heading targets against current repository source.",
+      "references": "Costikyan and Schreiber/Romero publisher links and editions require current verification.",
+      "presentation": "Pending direct rendered review at 390, 768 and 1440 px; added capture request.",
+      "completeness": "Supports introductory distribution selection, odds and player-facing uncertainty without claiming fairness follows from math."
+    }
   }
 }
