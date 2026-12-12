@@ -30,7 +30,7 @@ The same goes for the camera. A room that technically allows the character to mo
 
 ### Treat tolerance as part of the approved metric
 
-A corridor with a 1.4 m opening and a 0.8 m wide collision shape has 0.3 m of clearance on each side when the character is centered. If the design reserves 0.1 m on each side as an additional margin, the allowed lateral displacement from center is 0.2 m in either direction. This ideal calculation assumes parallel walls and no change in body width or orientation.
+A corridor with a 1.4 m opening and a 0.8 m wide collision shape has 0.3 m of clearance on each side when the character is centered. If the design requires at least 0.1 m of remaining clearance on each side, the allowed lateral displacement from center is 0.2 m in either direction. This ideal calculation assumes parallel walls and no change in body width or orientation.
 
 Use offsets of 0, 0.2 and 0.21 m as separate fixture cases. With inclusive boundaries, the first two meet the margin and the third does not, even though the third may still physically fit.
 
@@ -80,13 +80,13 @@ xychart-beta
 
 Bars show reaction distance alone. The line shows total ideal distance including braking. It grows faster than speed under these assumptions.
 
-These are hypothetical agreed test conditions, not measured human reaction times or real-world vehicle safety guidance. The camera must reveal the barrier before the applicable distance. If players still miss it, check attention, cue contrast, actual speed and the stopping rule. See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
+These are hypothetical agreed test conditions, not measured human reaction times or real-world vehicle safety guidance. Under this model, the barrier must become recognizable no later than the point at which the remaining usable travel distance equals the required stopping distance plus any additional margin. If players still miss it, check attention, cue contrast, actual speed and the stopping rule. See [[Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum\|Acceleration Deceleration and Momentum]] and [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera Framing and Composition]].
 
 ## Calculate a usable approach speed
 
 Imagine the camera reveals a barrier 3 m ahead of the character's collision surface. Reserve 0.5 m of that distance as a design margin. With the same reaction delay of 0.25 s and braking magnitude of 8 m/s², the available stopping distance is 2.5 m.
 
-At 4 m/s the ideal required space is 2 m, leaving the specified margin intact. At 5 m/s it is 1.25 + 1.5625 = 2.8125 m, exceeding the available space. The maximum ideal approach speed for those assumptions is about 4.63 m/s. It isn't a controller recommendation or a measured human limit.
+At 4 m/s the ideal required space is 2 m, leaving the specified margin intact. At 5 m/s it is 1.25 + 1.5625 = 2.8125 m, exceeding the available space. Solving the stopping-distance equation for nonnegative speed gives v = sqrt((a × delay)² + 2a × available distance) - a × delay. Here that is sqrt(44) - 2, or about 4.63 m/s. It isn't a controller recommendation or a measured human limit.
 
 Test the measured reveal distance from the collision surface rather than the camera position. If the required approach speed is higher, the team can change visibility, braking, geometry or the intended challenge. Don't simply ask the level designer to widen every room.
 

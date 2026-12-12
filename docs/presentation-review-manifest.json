@@ -46,7 +46,7 @@
     },
     {
       "note": "Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum.md",
-      "sha256": "c3252e0fcd355482130ebe97ce733bc292206cdfa241f2cfb288cf954b52e76a",
+      "sha256": "3ec7112b96b8da448e011d018825e44a0af427e4d1a09663c08ced95e19c589a",
       "url": "/game-design/camera-movement-and-traversal-design/acceleration-deceleration-and-momentum/index.html",
       "checks": [
         "heading hierarchy",

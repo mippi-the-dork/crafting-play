@@ -32,7 +32,7 @@ Consider a fictional grounded controller with an ordinary maximum speed of 4 m/s
 
 In this example, aim wins over sprint permission, and mud affects the speed permitted by the surviving activity. Entering aim while sprinting in mud changes the requested cap from 3 to 1 m/s. It doesn't necessarily change achieved velocity immediately. The acceleration and braking contract determines how the body reaches the new cap.
 
-Now leave the mud while remaining in aim. The cap becomes 2 m/s, not 6. Release aim while sprint is still held. Decide whether the held sprint request can resume or needs a fresh press. For this fixture, require a fresh press after aim. This prevents a previously suppressed activity from starting unexpectedly.
+Now leave the mud while remaining in aim. The cap becomes 2 m/s, not 6. Release aim while sprint is still held. Decide whether the held sprint request can resume or needs a fresh press; for the latter policy, the player must release and press sprint again. For this fixture, require a fresh press after aim. This prevents a previously suppressed activity from starting unexpectedly.
 
 Check each combination before adding an authored animation for it. The number of poses doesn't need to equal the number of gameplay combinations. Use the active permissions and resolved movement as the basis for animation selection.
 
@@ -95,7 +95,7 @@ Consider a simplified controller with Grounded, Airborne, Mantling and Recoverin
 
 For the blocked destination case in this example, the character must be returned to a collision-safe position with no valid support before ordinary airborne motion resumes. If there is no safe airborne position, the game needs a separate recovery policy.
 
-Define effects as well as destinations. The accepted transition out of Mantling releases its motion authority, invalidates pending completion events and updates the camera and controls. A rejected transition must not do any of these things. Test completion followed by a duplicate completion, a hit on the same update and a delayed completion after recovery. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|3Cs mode handoffs]] for the corresponding action identity example.
+Define effects as well as destinations. The accepted transition out of Mantling releases its motion authority, invalidates pending completion events and updates the camera and controls. A rejected transition must not perform these exit effects. If a different transition wins the same update, only that accepted transition owns the handoff. Test completion followed by a duplicate completion, a hit on the same update and a delayed completion after recovery. Give each mantle attempt an identity so a stale completion from an earlier attempt cannot finish a newly started mantle. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes|3Cs mode handoffs]] for the corresponding action identity example.
 
 > [!warning]
 > Don't use the animation's nominal end time as the only way out of a gameplay state. A canceled or replaced animation may never deliver its expected event. Specify the normal exit, interruption and fallback with the implementation owners.

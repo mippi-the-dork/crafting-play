@@ -71,11 +71,11 @@ For the study path, see [[Game Design/Camera Movement and Traversal Design/Camer
 
 Imagine an attack button that can buffer the next attack during recovery. A player presses it once, then holds it until the attack ends. They should get one queued attack if that is the intended rule, not a whole combo unless holding is explicitly supported.
 
-Think of a pending request as a small record with its action, source context, creation time and expiration. Keep the acceptance decision separate from the arrival event. If the action is accepted, consume the request even if the resulting animation later gets interrupted.
+Think of a pending request as a small record with its action, source context, creation time and expiration. Keep the acceptance decision separate from the arrival event. If the action is accepted, consume the request as part of the same authoritative operation, even if the resulting animation later gets interrupted. A failed acceptance must not silently become a successful execution.
 
 | Boundary case | Design decision |
 |---|---|
-| Press arrives exactly at expiration boundary | Define inclusive or exclusive time comparison. |
+| Pending request becomes eligible exactly at expiration boundary | Define inclusive or exclusive time comparison; handle a new press separately. |
 | Two valid actions arrive together | Define priority or replacement. |
 | Action denied by lack of resource | Drop it or retain until expiry, with readable feedback. |
 | Controller context changes | Clear or explicitly transfer the request. |
@@ -85,7 +85,7 @@ Think of a pending request as a small record with its action, source context, cr
 
 Suppose an action first becomes legal on tick 6, and the buffer has an inclusive lifetime of three ticks. The player presses at tick 2, releases, then presses again at tick 4.
 
-If the latest press replaces the earlier one, the second request expires at tick 7 and executes at tick 6. If the first request is retained without replacement, it expires at tick 5 and neither press executes. Both rules can be implemented, but they serve different expectations.
+If the latest press replaces the earlier one, the second request expires at tick 7 and executes at tick 6. If the first request is retained without replacement and the second press is discarded while that request is pending, it expires after tick 5 and neither press executes. Both rules can be implemented, but they serve different expectations.
 
 | Input policy | Expected result |
 |---|---|

@@ -22,7 +22,7 @@ Use [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Roo
 
 ## Compare controlled variants
 
-Create two versions that differ in one important parameter where practical. Compare braking at 10 and 20 m/s² while keeping the running speed, camera and course the same. If you change braking and camera follow at the same time, you won't know which contributed to the improvement.
+Create two versions that differ in one important parameter where practical. Compare braking at 10 and 20 m/s² while keeping the running speed, camera and course the same. If you change braking and camera follow together, a two-version comparison cannot isolate their individual contributions. If the interaction matters, compare each change separately and both together.
 
 Measure outcomes such as overshoots, collisions, successful landings, time to recover and the number of camera corrections. Ask players whether they could predict the behavior. A completion rate alone doesn't tell you why somebody failed.
 
@@ -37,7 +37,7 @@ For an ideal controller moving at 6 m/s, with constant braking from the moment t
 | 10 | 0.6 s | 1.8 m |
 | 20 | 0.3 s | 0.9 m |
 
-If input release is followed by 0.1 s of unchanged travel before braking starts, both distances increase by 0.6 m. Measure from release and from acceptance separately. The second measurement checks braking itself, while the first includes the delay.
+If input release is followed by 0.1 s of unchanged travel before braking starts, both distances increase by 0.6 m. Measure from input release, request acceptance and actual braking onset separately. Only the distance from braking onset isolates the braking portion; acceptance may precede motion response.
 
 The figures assume no slope, external force or speed change during the delay. Use the actual velocity trace for a controller with nonlinear braking. A player may prefer the slower stop if weight and momentum are intended. Check the meaningful margin in [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|the movement metrics chapter]] before changing the shared value.
 
@@ -89,6 +89,6 @@ Collect a small set of observations tied to the problem you're testing.
 
 Don't interpret extra corrections automatically as bad design. A drifting game may ask the player to make them deliberately. Compare the trace with the intended activity and player explanation.
 
-Run a short repeated test with variants A and B, then return to A. Change the order across participants when you can. Practice may make the second variant seem better even when the tuning isn't responsible. Keep geometry and camera settings unchanged when isolating movement. Then retest the chosen combination in the actual level.
+Run a short repeated test with variants A and B, then return to A. A return to baseline can expose drift or learning but does not erase carryover from earlier attempts. Change the order across participants when you can. Practice may make the second variant seem better even when the tuning isn't responsible. Keep geometry and camera settings unchanged when isolating movement. Then retest the chosen combination in the actual level.
 
 See [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|playtesting fundamentals]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|the shared specification]] for documenting what changed and what the evidence can support.

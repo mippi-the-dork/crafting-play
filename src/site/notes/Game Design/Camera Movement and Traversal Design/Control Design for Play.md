@@ -47,7 +47,7 @@ The character doesn't necessarily reach the requested speed immediately. The cha
 
 ## Handle context and mode changes
 
-If a camera cut rotates the view by 180 degrees while the player is holding forward, immediately adopting the new basis would reverse their world direction. Possible alternatives include retaining the old basis until the input returns to neutral, interpolating the mapping, or keeping a world-relative scheme. Each creates different expectations and needs testing.
+If a camera cut rotates the view by 180 degrees while the player is holding forward, immediately adopting the new basis would reverse their world direction. Possible alternatives include retaining the old basis until the input returns to neutral, rotating the mapping through a defined angular transition, or keeping a world-relative scheme. Each creates different expectations and needs testing.
 
 A lock-on state might turn a character toward a target while movement remains camera-relative or becomes target-relative. Specify what happens when the target is lost, the player exits the mode or the camera encounters a wall.
 
@@ -97,7 +97,7 @@ $$
 | 0.60 | 0.50 | 0.25 |
 | 1.00 | 1 | 1 |
 
-Keep the original direction when the magnitude is nonzero. This example assumes an isotropic radial dead zone, not independent dead zones on the two axes. Without the remapping, the output could jump from zero to a nonzero value at the boundary.
+Keep the original direction when the remapped magnitude is positive. At zero output, request zero motion without normalizing a zero input. This example assumes an isotropic radial dead zone, not independent dead zones on the two axes. Without the remapping, the output could jump from zero to a nonzero value at the boundary.
 
 Try the same small direction changes with both curves before adjusting the full-stick turn speed. Test drift, diagonals, a full reversal and neutral release. These parameters are starting experiments, not device standards.
 
@@ -117,4 +117,4 @@ Don't let a button held for one activity acquire a new meaning by accident when 
 
 For an analog stick, check diagonal magnitude. If horizontal and vertical components are both 1, their vector length is about 1.414. For a controller that caps intended movement magnitude at 1, normalize only when length exceeds 1. Don't normalize every nonzero vector or you'll discard slow analog walking. See [[Game Design/Mathematics for Game Designers/Vectors Direction and Distance\|vectors]].
 
-Camera-relative control needs a special rule for a nearly vertical camera, where projecting forward onto a horizontal movement plane may produce a near-zero vector. Use a stable yaw or other defined basis. An independently moving [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer]] makes this separation especially important.
+Camera-relative control needs a special rule for a nearly vertical camera, where projecting forward onto a horizontal movement plane may produce a near-zero vector. Use a stable yaw or other defined orthonormal basis. If retaining the previous basis across a change in gravity, project and rebuild it on the new movement plane. An independently moving [[Game Design/Camera Movement and Traversal Design/Second-Person Camera Design\|observer]] makes this separation especially important.
