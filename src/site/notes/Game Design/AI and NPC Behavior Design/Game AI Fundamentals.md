@@ -37,7 +37,7 @@ A decision to move to cover is different from finding a route there. Finding a r
 
 Use [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness\|perception]], [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture\|decision architecture]] and [[Game Design/AI and NPC Behavior Design/AI Navigation and Movement\|navigation]] to develop those layers. The [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Practice Exercise\|Gatehouse Watch]] exercise gives a small original behavior model to test.
 
-Steve Rabin's edited *Game AI Pro* series contains practitioner chapters on behavior, navigation and decision systems. It offers a range of approaches, not a single universal solution.
+Steve Rabin's edited [*Game AI Pro* series](https://www.gameaipro.com/) contains practitioner chapters on behavior, navigation and decision systems. It offers a range of approaches, not a single universal solution.
 
 For the study path, see [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|AI and NPC Behavior Design]].
 

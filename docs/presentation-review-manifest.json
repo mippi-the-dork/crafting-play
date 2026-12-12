@@ -1499,6 +1499,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/AI and World System Integration.md",
+      "sha256": "7f365066649dd291748d371f5d9a4d8225ab6afc02db307b5cdec70da5162d20",
+      "url": "/game-design/ai-and-npc-behavior-design/ai-and-world-system-integration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles.md",
+      "sha256": "1ab153c594cf43e79f642b54fb7fd6d55fd7a28a54ea788a9bdef955df145664",
+      "url": "/game-design/ai-and-npc-behavior-design/behavior-intent-and-agent-roles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers.md",
+      "sha256": "3d55456198b822dcbd613cc397c6e4e6ba6855e1c146dc855f855937403ebb77",
+      "url": "/game-design/ai-and-npc-behavior-design/behavior-trees-for-game-designers/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning.md",
+      "sha256": "3985aad36fe65595c8bb64be5b30dd5a17a2c75fb0c04bef7fef74d7ed01277a",
+      "url": "/game-design/ai-and-npc-behavior-design/combat-ai-and-tactical-positioning/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Companion and Ally Behavior.md",
+      "sha256": "c5106df7d294d8ba202e5aba810d9abee0cc05809dd23a0202dfc591341295ca",
+      "url": "/game-design/ai-and-npc-behavior-design/companion-and-ally-behavior/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Finite State Machines for Game AI.md",
+      "sha256": "3ccbbd8f4108c2b10e41962d7eb4bd3dd8cc6b126235bf35d855a9b7121ef949",
+      "url": "/game-design/ai-and-npc-behavior-design/finite-state-machines-for-game-ai/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/AI and NPC Behavior Design/Game AI Fundamentals.md",
+      "sha256": "d717f9e15cc5e59efe31eb794ccf43a0e1053edabd6734ae23f78089af8e15d0",
+      "url": "/game-design/ai-and-npc-behavior-design/game-ai-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
