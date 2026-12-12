@@ -100,3 +100,21 @@ Define the coverage of the inspection. If a door blocks sight into the next room
 Test a noise behind an occluder, a noise in an open area and a player moving away before arrival. Record the original observation, inspected region and remaining belief separately. This helps distinguish perception errors from search policy errors.
 
 See [[Game Design/AI and NPC Behavior Design/AI Perception and Awareness|perception]] and [[Game Design/AI and NPC Behavior Design/Stealth Detection and Search|search behavior]].
+
+
+## Give delayed reports a validity policy as well as a priority
+
+A fictional station worker receives reports of faults at maintenance stations. Each confirmed report is valid for four beats starting at its observation beat; the expiration beat itself is excluded. The worker retains the newest valid confirmed observation for a given fault identity. Delivery order does not change observation time.
+
+| Report | Observed | Received | Expires | Result on arrival |
+|---|---:|---:|---:|---|
+| A, confirmed at east station | 2 | 2 | 6 | Accepted |
+| A, confirmed at west station | 1 | 3 | 5 | Older than retained observation |
+| A, confirmed at north station | 4 | 7 | 8 | Accepted; one beat of validity remains |
+| A, confirmed at south station | 5 | 9 | 9 | Expired on arrival |
+
+The third report is newer than the first but has almost exhausted its useful lifetime before delivery. The fourth never becomes eligible. Receipt is a communication event, not a new observation.
+
+A report about a different fault should not overwrite this record merely because it is newer. Establish which identity the memory is about and whether the report is allowed to replace, supplement or invalidate that record. A confirmed repair may explicitly invalidate a fault report; expiration alone does not prove that the fault was repaired.
+
+Test the memory before and after each arrival and at each expiration boundary. Use [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event ordering]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration|world integration]] to specify how observations and authoritative changes remain distinct.

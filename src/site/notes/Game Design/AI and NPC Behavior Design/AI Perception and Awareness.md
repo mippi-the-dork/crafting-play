@@ -113,3 +113,20 @@ Three visible samples trigger alert. Five hidden samples leave one evidence and 
 The awareness tool now reports the visible samples needed to enter alert, or hidden samples needed to clear an active alert. From zero evidence, three visible samples enter alert. After one hidden sample, evidence is five and five more hidden samples are needed to clear it.
 
 Compare five evidence before the first alert against five evidence after alert has begun. The evidence is the same but the alert state differs. This history-dependent behavior is hysteresis. The estimates assume uninterrupted samples of the indicated kind, not continuous elapsed time.
+
+
+## Preserve the meaning of evidence when changing the sample rate
+
+Return to the awareness exercise. Its visible samples add two evidence and hidden samples remove one. At five samples per second, uninterrupted visibility reaches six evidence after three completed sample intervals, or 0.6 seconds. At ten samples per second, the same per-sample rule takes 0.3 seconds.
+
+If the intended design is a constant accumulation rate of ten evidence per second and a decay rate of five per second, scale each contribution by the elapsed simulation time represented by the sample. Assume visibility is constant throughout each interval and apply the contribution at its end.
+
+| Sample interval | Fixed gain per sample | Rate-based gain per sample | Time to alert, fixed | Time to alert, rate-based |
+|---:|---:|---:|---:|---:|
+| 0.2 s | 2 | 2 | 0.6 s | 0.6 s |
+| 0.1 s | 2 | 1 | 0.3 s | 0.6 s |
+| 0.05 s | 2 | 0.5 | 0.15 s | 0.6 s |
+
+This variant is separate from the integer-sample interactive exercise. Rate scaling preserves the intended accumulation under the stated constant-visibility assumption. It does not recover observations missed between samples. If the target is visible for only part of an interval, a single observation may misrepresent the actual exposure.
+
+Specify whether evidence represents a count of observations or elapsed exposure. Test both steady visibility and brief crossings before approving a lower sensing frequency as a performance optimization. See [[Game Design/AI and NPC Behavior Design/AI Simulation and Performance Budgets|simulation budgets]] and [[Game Design/Mathematics for Game Designers/Rates Time and Frame Independence|frame independence]].

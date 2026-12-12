@@ -20,19 +20,18 @@ In a common implementation:
 
 Execution details vary between implementations. Some trees reevaluate priority branches each update, while others remember a running child until it completes or is interrupted. Agree on the actual semantics.
 
-Example priority tree:
+Example priority tree, expressed in evaluation order:
 
-```text
-Selector
-  Sequence: threatened AND retreat possible -> Retreat
-  Sequence: player visible AND attack available -> Attack
-  Sequence: sound known -> Investigate
-  Patrol
-```
+| Priority | Required conditions | Task |
+|---:|---|---|
+| 1 | Threatened and retreat possible | Retreat |
+| 2 | Player visible and attack available | Attack |
+| 3 | Sound known | Investigate |
+| 4 | No earlier branch succeeds or runs | Patrol |
 
 Each sequence must define what happens if the condition changes while an action is running. Retreat might interrupt patrol but should release its reserved destination when canceled.
 
-The example tree prioritizes retreat, attack, investigate, then patrol. The compact diagram shows initial eligibility on one evaluation, not the full tick or failure semantics. The text tree above specifies the actual conditions. Read it alongside your implementation's execution rules.
+The example tree prioritizes retreat, attack, investigate, then patrol. The compact diagram shows initial eligibility on one evaluation, not the full tick or failure semantics. The table above specifies the actual conditions. Read it alongside your implementation's execution rules.
 
 ```mermaid
 %%{init: {"flowchart":{"nodeSpacing":12,"rankSpacing":24,"padding":7}}}%%
@@ -96,3 +95,20 @@ If Find Cover fails because every position is occupied, the tree may fall throug
 A fallback might hold the current position, request a different set of candidates or retry after a relevant change. Make failures visible in the debug trace. A Retry node isn't a substitute for an exit policy.
 
 Epic's *Behavior Tree Overview* documentation describes Unreal Engine's event-driven approach. Other tree implementations can use different evaluation and interruption semantics. Use [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI Authoring and Debugging]] to expose active branches and [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects\|AI Affordances and Smart Objects]] to verify cancellation of shared claims.
+
+
+## Test what happens when a previously successful requirement changes
+
+A station attendant reserves a counter, travels for two evaluations and then performs service. The counter becomes unavailable after the first travel evaluation. Compare a memory sequence that does not revisit the reservation requirement with a reactive policy that checks ownership before continuing travel. Assume service itself also requires valid ownership at commit.
+
+| Evaluation | Memory sequence | Reactive policy |
+|---:|---|---|
+| 1 | Reserve succeeds; travel running | Reserve succeeds; travel running |
+| 2 | Travel succeeds; service rejected because claim is invalid | Ownership check fails; abort travel and choose fallback |
+| 3 | Fallback may run | Fallback may continue |
+
+Neither policy permits an invalid service effect. The difference is how early the changed requirement interrupts the activity. A reactive policy must not acquire a fresh reservation on every evaluation; its ownership check should be free of duplicate acquisition effects.
+
+If the memory sequence has no final eligibility check, it could commit an invalid effect. If the reactive policy repeatedly retries a closed counter without a changed condition, it may never reach a useful fallback. Define the failure result and retry conditions separately from the tree shape.
+
+See [[Game Design/AI and NPC Behavior Design/AI Affordances and Smart Objects|interaction claims]] and [[Game Design/AI and NPC Behavior Design/AI Decision Making and Behavior Architecture|interruption policy]].

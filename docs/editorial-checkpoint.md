@@ -467,3 +467,8 @@ CI 712 in progress at initial check. Registered remaining ten Combat Design asse
 ## AI and NPC Behavior Design foundations pass 98
 
 CI 713 in progress at initial check. Inventoried 25 chapters; expanded first four (overview, fundamentals, agent roles, decision architecture). Added service request diagnostic trace, predictable rules versus fixed sequences and starvation, shared request ownership with interruption handoff, and comparable maintenance interruption policies. 11 independent paper-model assertions passed; 8 new contextual wiki occurrences resolve against current tree. Non-combat examples deliberately chosen to broaden the discipline beyond enemy behavior. No engine or participant testing; existing references and public statuses preserved. Current CI pending. Next: perception, knowledge, finite state machines, behavior trees and utility selection.
+
+
+## AI perception, memory and decision models editorial pass 99
+
+CI 714 in progress at initial check. Expanded five chapters (9/25 AI discipline). Added sample-rate versus elapsed evidence comparison, delayed report validity, stale completion identity, reactive versus memory sequence requirement invalidation, and utility score difference/switching margin examples. Replaced redundant ASCII tree with compact priority table while preserving existing vertical Mermaid. 28 independently executed paper-model assertions passed; 10 contextual link occurrences resolve against current tree. No actual engine, participant or rendered inspection claimed. Existing references and public statuses preserved. Current CI pending. Next: goal-oriented planning, navigation, affordances and world integration.

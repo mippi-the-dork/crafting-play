@@ -117,3 +117,21 @@ Disable stun and enable completion. Six rounds should move from spare ammunition
 This invariant catches duplication or loss even when the final state looks correct. It does not establish which simultaneous-event policy the game should choose. That decision depends on the intended interrupt rules and feedback.
 
 In a real feature, test a repeated completion notification after the transfer and an old completion notification after a new reload begins. Those are separate lifecycle cases not represented by this compact fixture. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].
+
+
+## Reject completion events from a previous state instance
+
+A fictional service drone enters Repairing and starts a two-beat operation identified as request A. It is interrupted before completion, then enters Repairing again with request B. Both instances use the same state name.
+
+| Event | Active request | Expected result |
+|---|---|---|
+| Begin repair A | A | Start operation |
+| Interrupt A | None | Cancel A; no repair committed |
+| Begin repair B | B | Start a new operation |
+| Delayed completion A | B | Ignore; B remains active |
+| Completion B | B | Commit repair once; leave Repairing |
+| Duplicate completion B | None | Ignore; no additional repair |
+
+Checking only whether the drone is currently Repairing is insufficient: the delayed completion for A could incorrectly finish B. The accepted operation needs an identity or equivalent lifecycle guarantee. The precise representation belongs to engineering.
+
+Use the same test when an NPC is disabled and restored, when a destination changes, or when an animation completion arrives after its owning action has ended. Verify state, committed effects and outstanding work together. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state lifecycles]] and [[Game Design/AI and NPC Behavior Design/Behavior Trees for Game Designers|running task lifetimes]].

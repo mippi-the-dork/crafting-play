@@ -109,3 +109,22 @@ A score of 0.8 doesn't mean an 80% chance to choose the action. It only becomes 
 Eligibility comes first. An unavailable cover point shouldn't receive a high score simply because it offers excellent protection. A valid point may still be undesirable because of travel time, exposure or commitment.
 
 Show designers the raw input, normalized value, curve output, weighted contribution and final score for each candidate. Check ties and near-ties when the agent is already committed to an action. Kevin Dill and Dave Mark's GDC session *Improving AI Decision Modeling Through Utility Theory* discusses using response curves and other utility-based techniques. Use [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges\|Parameters Units and Tuning Ranges]] for authoring controls.
+
+
+## Compare candidate scores without rewarding the same input twice
+
+A maintenance drone chooses between Repair and Recharge. Let fault severity F and battery deficit B range from zero to one. The initial authored scores are Repair = 0.6 × F + 0.4 × B and Recharge = B. The designer intended battery deficit to encourage charging, but also added it to Repair as a general urgency term.
+
+Compare this with Repair = F and Recharge = B, holding eligibility constant.
+
+| F | B | Original repair | Revised repair | Recharge | Original winner | Revised winner |
+|---:|---:|---:|---:|---:|---|---|
+| 0.8 | 0.6 | 0.72 | 0.8 | 0.6 | Repair | Repair |
+| 0.4 | 0.8 | 0.56 | 0.4 | 0.8 | Recharge | Recharge |
+| 0.6 | 0.6 | 0.6 | 0.6 | 0.6 | Tie | Tie |
+
+The winner does not change in these cases. In exact arithmetic, the original difference between Repair and Recharge is 0.6 × (F minus B), so both versions have the same ordering for every pair of inputs. The original version compresses the difference between the scores.
+
+Now require a challenger to exceed the current score by at least 0.15. At F = 0.8 and B = 0.6, the original Repair advantage is 0.12; the revised advantage is 0.2. With Recharge active, only the revised version switches.
+
+A score term can change switching behavior without changing the highest-scoring candidate. Test the score difference as well as the winner, especially when introducing commitment thresholds or combining several correlated inputs. Use [[Game Design/Mathematics for Game Designers/Functions Curves and Graphs|score curves]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging|decision traces]] to inspect contributions before tuning weights.
