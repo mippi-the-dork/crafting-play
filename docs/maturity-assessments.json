@@ -87,7 +87,7 @@
     }
   },
   "Game Design/Camera Movement and Traversal Design/Acceleration Deceleration and Momentum.md": {
-    "sha256": "c3252e0fcd355482130ebe97ce733bc292206cdfa241f2cfb288cf954b52e76a",
+    "sha256": "3ec7112b96b8da448e011d018825e44a0af427e4d1a09663c08ced95e19c589a",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -95,7 +95,7 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
       "integration": "Pass",
       "references": "Not applicable",
@@ -103,16 +103,16 @@
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Checked constant acceleration/braking equations, half-life samples, reversal displacement and delayed-stop budget.",
-      "depth": "Distinguishes steering, velocity direction, braking, damping, controller response and player reaction.",
-      "application": "Stopping-distance tool and measurable reversal, delay and surface fixtures.",
-      "examples": "Recomputed stopping tables, 0.6-second reversal, 2.7-meter delay cases and 16.36 m/s² required braking.",
-      "verification": "Independent arithmetic agrees with inspected stopping function; actual controller tests are learner exercises, not claimed results.",
-      "readability": "Removed repeated doubling-speed statement; clarified that a zero remaining distance is infeasible for finite braking.",
-      "integration": "All qualified source targets verified.",
-      "references": "Elementary kinematics and original hypothetical examples; no external empirical or attributed claims.",
-      "presentation": "Direct rendered charts, lab and table inspection pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
-      "completeness": "Sufficient for bounded ideal movement estimates and controller testing; collision and numerical implementation linked."
+      "accuracy": "Constant acceleration, damping, reversal and response-delay contracts checked against revised source.",
+      "depth": "Separates response time, braking, direction and velocity inheritance.",
+      "application": "Braking lab, reversal lane and delayed-stop exercise.",
+      "examples": "Recomputed 0.8 m start, exponential remaining travel 1.15416 m, reversal .6 s/+0.4 m, delayed stop 2.7 m, required brake 16.3636 m/s².",
+      "verification": "Historical inspected stopping model plus revised arithmetic; interactive browser behavior not directly rechecked.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 11 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
     }
   },
   "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
@@ -1244,6 +1244,209 @@
       "references": "External destination and attribution checks pending: https://www.youtube.com/playlist?list=PLW3Zl3wyJwWOpdhYedlD-yCB7WQoHf-My; https://immersivemath.com/ila/index.html; https://www.youtube.com/watch?v=MOYiVLEnhrw; https://www.3blue1brown.com/; https://www.redblobgames.com/; https://www.khanacademy.org/math/statistics-probability; https://www.desmos.com/calculator; https://gamemath.com/book/; https://gafferongames.com/post/fix_your_timestep/",
       "presentation": "Pending rendered review; capture request added.",
       "completeness": "Covers the stated introductory scope; further applications linked rather than claiming production validation."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals.md": {
+    "sha256": "8de4991e969fa2418da448591a317ef1edc0dc0cf20c5b9b2ecdcc9b7d0b679e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates requested motion, achieved velocity, support and facing; distinguishes slope distance and horizontal displacement.",
+      "depth": "Compares four movement models, analog clamping and support inheritance.",
+      "application": "Movement gym with slope, corner and moving platform fixtures.",
+      "examples": "Independently checked world velocities 2/5/-1 m/s, diagonal sqrt(32), half stick 2 m/s and ramp projections 3.464/2 and 4.619/2.309 m.",
+      "verification": "Pure arithmetic checked; no controller execution claimed.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 7 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories.md": {
+    "sha256": "0b9bd940d28997917d6f2ac4edb443d83b7459f563f0790e80807f48ed52500e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Positive apex parameters, raised landing and velocity-release policies distinguished.",
+      "depth": "Compares trajectory shaping, collision constraints and landing intervals.",
+      "application": "Parameterized jump model and raised-platform landing exercise.",
+      "examples": "Recomputed apex pairs, early release .85/1.025 m, descending crossing .8 s and interval 3.75–4.25 m/s.",
+      "verification": "Paper calculations independently checked; actual controller tests are learner tasks.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 7 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "External reference inventoried in pass 74; full claim-level confirmation remains pending.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Control Design for Play.md": {
+    "sha256": "1033283ffc13c96ad4006705143bff8a2596754e35df4943050fecad2e9dfec6",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Normalized orthogonal basis, magnitude clamp, dead-zone remapping and held-input semantics.",
+      "depth": "Separates curve, filtering, sensitivity and reference frame.",
+      "application": "Beam and camera-cut fixtures; response-curve and device comparison.",
+      "examples": "Checked .3/.4 length .5, linear/squared speeds 2/1, rotated components 1.6/-1.2 and radial remapping .25/.5/1.",
+      "verification": "Arithmetic independently checked; no device or controller test claimed.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 9 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics.md": {
+    "sha256": "5cdc2bb34e6f99b1ff4e8360fe28563699f67ca884f53527b1457fafef02435f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates request acceptance, expiry, permission consumption and target identity.",
+      "depth": "Discusses replacement, retained requests, context cancellation and timing boundaries.",
+      "application": "Tick fixtures, target change cases and linked Switchback Yard.",
+      "examples": "Checked inclusive tick 10+3=13, 1+3=4 and replacement at tick 4 valid through 7; 100 ms gives 6/3 intervals.",
+      "verification": "Paper timing checks and historical Switchback Yard model evidence; not actual gameplay execution.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 10 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "External reference inventoried in pass 74; full claim-level confirmation remains pending.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions.md": {
+    "sha256": "9c25b0378b4c1d5e9c1c63fb5e0f5e7c0cc3d588c39908a7b76dc6b0d0f855bf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates support, movement authority, modifiers and input context; completion requires valid identity and destination.",
+      "depth": "Distinguishes permissions from modifiers and animation blends from gameplay.",
+      "application": "Transition table, forced-hit precedence and stale completion trace.",
+      "examples": "Checked ordinary/sprint/aim caps 4/6/2 dry and 2/3/1 mud; reviewed five transition fixtures by stated priority.",
+      "verification": "Paper contract inspected; no executable state machine test claimed.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 7 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration.md": {
+    "sha256": "04f2faf80f3fae32bfee621d08d042e5351685dd8fc32f4fed85c4427b5ed64c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes minimum physical fit, usable clearance, and measured reveal/stop budgets.",
+      "depth": "Relates metrics to art handoff, body dimensions, camera and reaction time.",
+      "application": "Reusable gym and inverse approach-speed example.",
+      "examples": "Checked lateral tolerance .2 m, totals .75/2/3.75/6 m, inverse speed sqrt(44)-2=4.63325 m/s.",
+      "verification": "Arithmetic independently checked; no actual level collision or camera test claimed.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 12 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
+    }
+  },
+  "Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting.md": {
+    "sha256": "3340d6daba940a74e821c4dc7b9a3ad383070f489beaf28fa35ac6e3343f1629",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes input acceptance, actual response, and display latency; avoids causal inference from ordered trials.",
+      "depth": "Combines controlled variants, player explanation and representative content.",
+      "application": "Diagnostic course, repeated baseline and measurement table.",
+      "examples": "Checked braking times .6/.3 s, distances 1.8/.9 m and .6 m delay; reviewed illustrative order confound.",
+      "verification": "Paper calculation and experimental design review; no human playtest claimed.",
+      "readability": "Reviewed chapter source and prior pass 67–68 revisions; terminology, scope and instructional structure reviewed.",
+      "integration": "Checked 9 wiki destinations against current tree; 0 unresolved paths; 0 heading fragments require separate verification.",
+      "references": "Original hypothetical examples and elementary design/physics reasoning; no external attributed claims in this note.",
+      "presentation": "Direct rendered inspection pending; CI capture requested, not presentation approval.",
+      "completeness": "Supports the stated introductory instructional scope with examples, practical tests and related chapter links."
     }
   }
 }

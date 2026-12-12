@@ -563,6 +563,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Player Movement Fundamentals.md",
+      "sha256": "8de4991e969fa2418da448591a317ef1edc0dc0cf20c5b9b2ecdcc9b7d0b679e",
+      "url": "/game-design/camera-movement-and-traversal-design/player-movement-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories.md",
+      "sha256": "0b9bd940d28997917d6f2ac4edb443d83b7459f563f0790e80807f48ed52500e",
+      "url": "/game-design/camera-movement-and-traversal-design/jump-design-and-trajectories/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Control Design for Play.md",
+      "sha256": "1033283ffc13c96ad4006705143bff8a2596754e35df4943050fecad2e9dfec6",
+      "url": "/game-design/camera-movement-and-traversal-design/control-design-for-play/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics.md",
+      "sha256": "5cdc2bb34e6f99b1ff4e8360fe28563699f67ca884f53527b1457fafef02435f",
+      "url": "/game-design/camera-movement-and-traversal-design/input-buffering-and-forgiving-mechanics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Locomotion States and Transitions.md",
+      "sha256": "9c25b0378b4c1d5e9c1c63fb5e0f5e7c0cc3d588c39908a7b76dc6b0d0f855bf",
+      "url": "/game-design/camera-movement-and-traversal-design/locomotion-states-and-transitions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration.md",
+      "sha256": "04f2faf80f3fae32bfee621d08d042e5351685dd8fc32f4fed85c4427b5ed64c",
+      "url": "/game-design/camera-movement-and-traversal-design/movement-metrics-and-level-integration/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Camera Movement and Traversal Design/Movement Tuning and Playtesting.md",
+      "sha256": "3340d6daba940a74e821c4dc7b9a3ad383070f489beaf28fa35ac6e3343f1629",
+      "url": "/game-design/camera-movement-and-traversal-design/movement-tuning-and-playtesting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
