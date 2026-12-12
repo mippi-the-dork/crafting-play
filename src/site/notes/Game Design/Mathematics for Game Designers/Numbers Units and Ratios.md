@@ -15,7 +15,7 @@ A designer changes a character's speed from 400 to 600. How much faster is that?
 | Distance | 6 meters. |
 | Rate | 6 meters per second. |
 | Ratio | 3 successes out of 5 attempts = 0.6. |
-| Percentage | 0.6 × 100 = 60%. |
+| Percentage | 0.6 expressed as a percentage is 60%. |
 
 A ratio compares two quantities. A rate describes a quantity per unit of another quantity, such as distance per second. Compare values only after converting them to the same units. One meter is 100 centimeters. A duration of 250 milliseconds is 0.25 seconds.
 
@@ -113,8 +113,8 @@ See [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tun
 
 ## Exercise: distinguish rounding from changing the rule
 
-Three hits each deal 2.4 damage. Rounding each hit to the nearest integer gives six total damage. Accumulating the unrounded damage and rounding once gives seven. Displaying each hit as two while applying 2.4 internally leaves a different result again.
+Three hits each deal 2.4 damage. Rounding each hit to the nearest integer gives six total damage. Accumulating the unrounded damage and rounding once gives seven. Displaying each hit as two while applying 2.4 internally produces 7.2 total damage before any health clamp.
 
-Write down which quantity is stored, when rounding occurs and what the player sees. Test a target with seven health to make the difference observable. Under per-hit rounding it survives three hits; under cumulative rounding at the third hit it does not.
+Write down which quantity is stored, when rounding occurs and what the player sees. Test a target with seven health to make the difference observable. Under per-hit rounding it survives three hits with one health remaining. Under cumulative rounding at the third hit it reaches zero. Applying fractional damage directly also defeats it on the third hit, provided defeat is evaluated against the unrounded health.
 
 See [[Game Design/Combat Design/Combat Balancing and Tuning|combat tuning]] and [[Game Design/Design Tooling and Data-Driven Design/Parameters Units and Tuning Ranges|parameter contracts]].

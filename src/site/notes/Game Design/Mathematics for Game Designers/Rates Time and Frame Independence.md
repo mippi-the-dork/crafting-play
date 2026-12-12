@@ -14,7 +14,7 @@ For a constant rate r and interval dt, the change is r × dt.
 | 60 Hz | 1/60 s | 0.2 | 12 |
 | 120 Hz | 1/120 s | 0.1 | 12 |
 
-Keep fractional accumulation if the game uses integer display or integer health. Rounding 0.2 to zero every update would eliminate healing. Specify when and how whole units are applied.
+Keep fractional progress internally. An integer display can round the presentation without changing the stored value; integer health may instead require a separate accumulator. Rounding 0.2 to zero every update would eliminate healing. Specify when and how whole units are applied.
 
 The amount per update decreases at higher update rates, but the total remains 12 health in one second under the stated assumptions.
 
@@ -66,13 +66,13 @@ $$
 
 The floor operation rounds down to an integer. This example assumes no cap has been reached and the recipient remains eligible throughout.
 
-| Step (s) | Accrued | Applied | Kept |
+| Step (s) | Newly accrued | Applied | Kept |
 |---:|---:|---:|---:|
 | 0.2 | 1.4 | 1 | 0.4 |
 | 0.1 | 0.7 | 1 | 0.1 |
 | 0.7 | 4.9 | 5 | 0 |
 
-The total elapsed time is one second, producing seven points. Rounding away the fraction after each update would change the result.
+The total elapsed time is one second, producing seven points. The second update applies one point because its 0.7 newly accrued points combine with the 0.4 carried forward. Rounding away the fraction after each update would change the result.
 
 > [!WARNING] A rate is not a discrete event schedule
 > Multiplying by elapsed time works for this constant rate, but not every rule can be evaluated once per frame. Decide how missed event boundaries, pauses and resource caps affect the accumulator.
@@ -121,6 +121,6 @@ The last two policies both limit work, but they produce different gameplay clock
 Specify which clock advances cooldowns, damage effects and encounter timers. If a cooldown follows elapsed time while movement follows simulation time, a hitch can change the number of actions available over the same distance.
 
 > [!EXAMPLE]- Exercise: split the update
-> Compare an uninterrupted 95 ms update with five updates of 19 ms, starting with an empty accumulator and no cap. Both should complete four 20 ms steps and retain 15 ms. Repeat with a cap of three steps per update. Explain why the capped policies may now disagree.
+> Compare an uninterrupted 95 ms update with five updates of 19 ms, starting with an empty accumulator and no cap. Both should complete four 20 ms steps and retain 15 ms. Repeat with a cap of three steps per update. With a single 95 ms update, retaining backlog leaves 35 ms pending; discarding excess whole steps leaves 15 ms pending and drops 20 ms. Five 19 ms updates never hit the cap, execute four steps and retain 15 ms under either policy. The grouping of elapsed time now matters.
 
 See [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|simulation boundaries]] before deciding which behavior belongs in the feature contract.

@@ -283,3 +283,7 @@ CI 676 succeeded; pass 56 diagnostic only. Independent enumeration verified Sign
 ## Systems assessment pass 60
 
 CI 677 succeeded; passes 58 and 59 were source review only. Registered five systems chapters using the completed source reviews and independent numerical checks from passes 56–59. Verified 73 qualified link occurrences including 5 section targets. All five reference and presentation criteria remain pending; Productive Failure accuracy also pending primary-source confirmation. Added five hash-bound capture requests. 24 assessed notes, 208/240 satisfied criteria assuming current hashes. No public status changes. Current CI pending.
+
+## Mathematics foundations pass 61
+
+CI 678 succeeded. Reviewed seven mathematics chapters in full and made 20 targeted instructional revisions: percentage notation and fractional damage, accumulator semantics and capped-step comparison, derivative boundaries and falloff hit counts, observed versus authored probabilities, guarantee assumptions, expected-value threshold language and information break-even, weighted sampling independence and nonfinite weights, cumulative upgrade cost and starting funds. Independently recomputed selected examples including 4.1 m damage 19.5/9.50625 and hits 6/11, guarantee mass, bag probabilities, survey value 1.26 and ten-upgrade cost 1900. Existing interactive implementations and downloadable CSV files unchanged; worksheet engine verification and direct presentation review pending. No maturity ratings changed. Current CI pending.

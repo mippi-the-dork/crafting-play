@@ -18,7 +18,7 @@ With integer weights, draw an integer uniformly from 0 through 9. Values 0-5 sel
 
 If ore is ineligible, remove it before drawing. Wood now has probability 6/7, crystal 1/7. The weights aren't absolute percentages. Adding an item or changing a weight can affect every other item's probability.
 
-With the given weights, these are the probabilities for one independent draw. A short series of draws need not follow these proportions exactly.
+With the given weights, these are the probabilities for one draw. Repeated draws are independent only if the sampling process and eligibility remain unchanged and no history-dependent rule is applied. A short series of draws need not follow these proportions exactly.
 
 ```mermaid
 xychart-beta
@@ -31,7 +31,7 @@ xychart-beta
 ## Define the edge cases
 
 - Zero-weight entries cannot be selected.
-- Negative weights are invalid.
+- Negative or nonfinite weights are invalid. Reject totals that cannot be represented reliably by the sampling implementation.
 - A total weight of zero needs a specified fallback, such as no reward.
 - Drawing several rewards with replacement leaves the table unchanged between draws. Drawing without replacement removes selected entries and changes subsequent probabilities.
 
@@ -127,7 +127,7 @@ Use [[Game Design/Mathematics for Game Designers/Probability and Random Events|c
 
 ## Exercise: compare expected counts with one sample
 
-The reward tool now displays expected and observed counts separately after sampling. With weights 6, 3 and 1, a hundred independent draws have expected counts of 60, 30 and 10. A particular sample need not match these counts.
+The reward tool displays expected and observed counts separately after sampling. With weights 6, 3 and 1, a hundred independent draws have expected counts of 60, 30 and 10. A particular sample need not match these counts.
 
 Repeat the sample with unchanged weights. The exact probabilities stay the same while the observed counts may change. Set Crystal to zero and repeat; it must never be selected. Set all weights to zero and verify that no reward can be drawn.
 

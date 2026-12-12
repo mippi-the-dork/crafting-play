@@ -27,7 +27,7 @@ xychart-beta
 
 ## Expected damage isn't time to kill
 
-If an enemy has 15 health and both attacks can be repeated with no other mechanics, reliable requires exactly two hits. Swingy requires one successful 20-damage hit. Under independent 50% success per attempt, the expected number of attempts is two, but some fights last much longer.
+If an enemy has 15 health and both attacks can be repeated with no other mechanics, Reliable requires exactly two successful attacks. Swingy requires one successful 20-damage attack. Under independent 50% success per attempt, the expected number of attempts is two, but some fights last much longer.
 
 A ratio of health to expected damage is not generally a valid exact estimate of attempts to kill. Discrete hits, overkill, misses, mitigation and state changes matter. Model stopping conditions if that outcome matters.
 
@@ -78,7 +78,7 @@ xychart-beta
     bar [12.5,37.5,37.5,12.5]
 ```
 
-If the next required item costs 30 credits, the reliable system always reaches that threshold. In the variable system, only outcomes of 40 or 60 succeed, totaling 50% of players under the stated model.
+If the next required item costs 30 credits, the reliable system always reaches that threshold. In the variable system, only outcomes of 40 or 60 succeed, giving a 50% probability of meeting the requirement under the stated model.
 
 ### Practice problem
 
@@ -115,7 +115,7 @@ $$
 | Weak | 9.7% | -2.03 |
 
 > [!EXAMPLE]- Check the value of the information
-> Suppose skipping a deposit earns nothing, the survey is free, and the player always mines after a strong reading and skips after a weak one. Strong readings occur 38% of the time. The average net return of that policy is $0.38(3.32)\approx1.26$ credits per deposit. Using the exact conditional return gives 1.26. A survey costing more than that wouldn't be worth using under these assumptions.
+> Suppose skipping a deposit earns nothing, the survey is free, and the player always mines after a strong reading and skips after a weak one. Strong readings occur 38% of the time. The average net return of that policy is $0.38(3.32)\approx1.26$ credits per deposit. Using the exact conditional return gives 1.26. A survey costing more than 1.26 credits per deposit has negative expected net value relative to the best unsurveyed policy under these assumptions. At exactly 1.26, the two policies have equal expected net value.
 
 This calculation values the reading under a specific action policy and objective. It doesn't account for survey time, a player who likes mining anyway or a deposit that another player can take while they wait. Test whether the information is accurate enough to act on and arrives while the choice is still available.
 

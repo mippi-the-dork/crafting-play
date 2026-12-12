@@ -130,7 +130,7 @@ xychart-beta
     line [40,22.5,10,2.5,0]
 ```
 
-The linear curve loses five damage per meter throughout the interval. The quadratic curve loses damage more rapidly near the origin and more slowly near its outer boundary. Its derivative in the interior of the interval is $-10(1-d/8)$ damage per meter. The clamped extension has zero slope outside the authored range, and the slope at a boundary may be undefined.
+The linear curve loses five damage per meter throughout the interval. The quadratic curve loses damage more rapidly near the origin and more slowly near its outer boundary. Its derivative in the interior of the interval is $-10(1-d/8)$ damage per meter. The clamped extension has zero slope outside the authored range. For A, the slope is undefined at both boundaries because its one-sided slopes differ. For B, the slope is undefined at zero but is zero at eight, where both one-sided slopes agree.
 
 The quadratic curve therefore penalizes moving away from point-blank range more strongly near the origin. At the far boundary, its local slope is shallower than the linear curve's, even though its damage is lower throughout the interior. Whether that creates interesting decisions depends on enemy behavior, mobility, health breakpoints and the alternatives available to the player.
 
@@ -142,7 +142,7 @@ damage-falloff
 
 ## Exercise: check the breakpoint without rounding the underlying damage
 
-At four meters, linear damage is 20 and quadratic damage is 10. Against 100 health, these require five and ten hits respectively. Increase distance by 0.1 m and inspect the new hit counts. Small changes in damage can alter the number of successful hits required.
+At four meters, linear damage is 20 and quadratic damage is 10. Against 100 health, these require five and ten hits respectively. Increase distance by 0.1 m. Linear damage becomes 19.5 and quadratic damage becomes 9.50625. The required hit counts become six and eleven, respectively, under the unrounded damage rule. Small changes in damage can alter the number of successful hits required.
 
 The tool marks the inspected point on both curves and labels the distance. The hit count uses the underlying damage, not its rounded display value. At eight meters both curves reach zero and defeating the target through these hits alone is impossible.
 

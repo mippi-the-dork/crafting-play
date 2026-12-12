@@ -27,7 +27,7 @@ Probability describes distributions, not what must happen to an individual playe
 
 ## Keep the denominator tied to eligibility
 
-In a fictional encounter test, 100 runs contain 40 boss victories. A rare material appears in 10 of those victories and nowhere else. The chance of the material per run is 10/100, or 10%. Given a victory, the chance is 10/40, or 25%.
+In a fictional encounter test, 100 runs contain 40 boss victories. A rare material appears in 10 of those victories and nowhere else. The observed material frequency per run is 10/100, or 10%. Given a victory, the observed frequency is 10/40, or 25%. These sample proportions estimate probabilities; they do not independently establish the authored drop rule.
 
 If the player wins 40% of the time and the reward is conditional on winning, the overall chance is $0.4(0.25)=0.1$. These are different measurements. Track the number of eligible victories as well as the number of runs. If there are no victories, the measured drop rate per victory is undefined, not zero.
 
@@ -67,7 +67,7 @@ For the study path, see [[Game Design/Mathematics for Game Designers/Mathematics
 
 In a fictional crafting reward system, each attempt has a 25% chance to give a rare token until the fourth attempt. If the first three attempts all fail, the fourth is guaranteed. A success ends the sequence.
 
-The probability of the first success on attempt $k$ before the guarantee is
+For the first three attempts, assuming each eligible random roll has the same conditional chance of success given previous failures, the probability of first success on attempt $k$ is
 
 $$
 P(T=k)=(1-p)^{k-1}p

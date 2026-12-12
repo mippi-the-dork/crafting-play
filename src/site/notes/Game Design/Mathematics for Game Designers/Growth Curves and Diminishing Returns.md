@@ -92,7 +92,7 @@ $$
 
 For five upgrades, the costs are 100, 120, 140, 160 and 180 credits. The total is 700 credits.
 
-| Upgrade number | Next cost | Total spent |
+| Upgrade number | Cost of this upgrade | Total spent |
 |---:|---:|---:|
 | 1 | 100 | 100 |
 | 2 | 120 | 220 |
@@ -100,7 +100,7 @@ For five upgrades, the costs are 100, 120, 140, 160 and 180 credits. The total i
 | 4 | 160 | 520 |
 | 5 | 180 | 700 |
 
-A designer might compare each individual cost to the income per mission and forget that several previous purchases are required. If the player earns 100 credits per mission with no other spending or income, they need seven missions to buy all five upgrades in order. With a required competing purchase, that estimate changes.
+A designer might compare each individual cost to the income per mission and forget that several previous purchases are required. If the player starts with zero credits and earns 100 credits per mission with no other spending or income, they need seven missions to buy all five upgrades in order. With a required competing purchase, that estimate changes.
 
 ### Practice problem
 
@@ -150,7 +150,7 @@ Use [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|
 
 ## Exercise: compare effective health against percentage reduction
 
-The interactive model now plots effective health separately from damage reduction. With base health 100 and half-benefit cost 50, investments of 0, 50 and 100 give effective health of 100, 200 and 300 respectively. Their reductions are 0%, 50% and approximately 66.67%.
+The interactive model plots effective health separately from damage reduction. With base health 100 and half-benefit cost 50, investments of 0, 50 and 100 give effective health of 100, 200 and 300 respectively. Their reductions are 0%, 50% and approximately 66.67%.
 
 The reduction curve flattens while effective health grows linearly under this particular damage model. An additional ten investment grants twenty effective health at any starting investment when the half-benefit cost is 50.
 
