@@ -377,3 +377,8 @@ CI 697 succeeded. Generated maturity register: 464 notes, 394 unreviewed, 69 cur
 ## Spatial metrics, greyboxing and critical paths editorial pass 83
 
 CI 698 in progress at initial check. Reviewed three chapters (six of fourteen reviewed in discipline). Added piecewise crossing and braking fixture, temporary-system fidelity record and state-aware progression recovery fixture. Converted existing ASCII route diagram to vertical Mermaid; clarified gap test wording. Nine arithmetic assertions passed; state graph with maintenance route has 9 reachable states and no dead states; without it 5 reachable states and two dead states (alcove and junction at zero charge). These are independent paper model checks, not playable controller or rendered tests. No maturity promotions; current CI pending.
+
+
+## Encounter composition, pacing and teaching editorial pass 84
+
+CI 699 passed. Reviewed three chapters, nine of fourteen in discipline. Added incompatible response-window fixture, checkpoint retry pacing calculation and learning evidence comparison. Independently enumerated periodic encounter states: baseline winning continuation true (8 nonterminal reachable states), overlapping switch restriction winning continuation false (4 nonterminal reachable states). Five retry arithmetic assertions passed. Checked 6 added contextual wiki link occurrences against current tree; all resolved. No playable controller, participant study or direct rendered inspection claimed. No public maturity promotions. Current CI pending.

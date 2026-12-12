@@ -95,6 +95,26 @@ Inspect the fastest and slowest legitimate exits from the combat room. A player 
 
 Use [[Game Design/Level and Encounter Design/Encounter Design and Composition|encounter composition]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|world pacing]] to evaluate transitions at the appropriate scale.
 
+## Account for the pacing cost of retrying a section
+
+The first successful traversal of a level is only one possible pacing sequence. Players who fail may repeatedly experience the approach, anticipation and recovery content surrounding the challenge.
+
+Consider a fictional hazard room with a 25-second approach from the checkpoint, an 8-second crossing and a 5-second reset after failure. Assume a failed attempt consumes the entire crossing duration, the player must repeat the approach, and the successful attempt has no reset cost.
+
+| Failed attempts before success | Approach time | Crossing time | Reset time | Total time |
+|---:|---:|---:|---:|---:|
+| 0 | 25 s | 8 s | 0 s | 33 s |
+| 1 | 50 s | 16 s | 5 s | 71 s |
+| 3 | 100 s | 32 s | 15 s | 147 s |
+
+Move the checkpoint to a safe position immediately before the crossing. Keep the initial approach and the same reset duration, but assume subsequent attempts require no repeated approach. Three failures followed by success now take 25 + 32 + 15 = 72 seconds.
+
+The change removes 75 seconds of repeated travel without changing the hazard or its execution requirement. Whether that is desirable depends on what the approach does. It may establish a meaningful preparation decision, let players gather resources or deliberately contribute to the cost of failure. If it does none of those things, repeating it may interrupt practice without creating useful play.
+
+Record time from failure to the next meaningful attempt, not only the total duration of a completed level. Test different failure positions and checkpoint states, including whether important preparation choices and accessibility settings are preserved.
+
+See [[Game Design/Level and Encounter Design/Playtesting and Iterating on Levels|level playtesting]] for recording retries and [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation|productive failure]] for evaluating the information and costs associated with another attempt.
+
 ## Further reading
 
 - Michael Booth, [*The AI Systems of Left 4 Dead*](https://cdn.cloudflare.steamstatic.com/apps/valve/2009/ai_systems_of_l4d_mike_booth.pdf) (AIIDE 2009).

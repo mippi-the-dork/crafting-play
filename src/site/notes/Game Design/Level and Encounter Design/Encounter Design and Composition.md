@@ -94,6 +94,28 @@ See [[Game Design/AI and NPC Behavior Design/Combat AI and Tactical Positioning|
 
 For comparing the demands of several authored encounters, see [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]].
 
+## Give each pressure a response that can actually be executed
+
+An encounter may contain several threats with individually readable counters, yet require the player to perform incompatible actions when their response windows overlap.
+
+Consider a fictional maintenance yard. A player can take one action per tick: move, operate a switch or wait. The player starts at Entry, adjacent to Cover, which is adjacent to Exit. The switch at Cover opens Exit permanently. Movement and switch operation resolve before threat checks. The player cannot enter a closed exit, and reaching an open exit ends the encounter immediately.
+
+A scanner threatens Entry on tick 1 and Cover on tick 3. The scanner is announced before the player acts. Under these rules, a successful sequence is move to Cover on tick 1, operate the switch on tick 2 and move to Exit on tick 3.
+
+| Tick | Required action in this sequence | Result |
+|---:|---|---|
+| 1 | Move to Cover | Avoid the Entry sweep |
+| 2 | Operate switch | Open Exit while remaining at Cover |
+| 3 | Move to Exit | Finish before the Cover sweep |
+
+Now add a second pressure that prohibits switch operation on tick 2. Assume the scanner repeats its three-tick pattern, threatening Entry on ticks 1, 4, 7 and Cover on ticks 3, 6, 9. The second pressure prohibits switch operation on every second tick of that pattern (2, 5, 8). Waiting at Entry on tick 1 fails. Operating the switch on tick 3 would leave the player at Cover during its sweep. Retreating to Entry on tick 3 is legal, but the same problem repeats when the player returns to Cover.
+
+Each threat makes sense independently. Their combination leaves no winning sequence, even if the player understands both rules. Removing the restriction on tick 2 restores the original solution. An alternate safe location, a different action duration or another opening in the threat schedule could also restore a solution; check those changes against the intended encounter rather than reducing pressure indiscriminately.
+
+This is a discrete paper fixture, not a real-time enemy controller. In a playable encounter, measure action duration, movement time, animation commitment, information availability and whether the player can cancel or combine actions. Establish a response budget before adjusting enemy health or damage.
+
+Use [[Game Design/Combat Design/Attack Timing and Commitment|action commitment]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|state-aware reachability]] to identify when overlapping demands remove a legal response.
+
 ## Further reading
 
 - Christopher W. Totten, [*An Architectural Approach to Level Design*](https://www.routledge.com/Architectural-Approach-to-Level-Design-Processes-and-Experiences/Totten/p/book/9781351116305), second edition (2019).

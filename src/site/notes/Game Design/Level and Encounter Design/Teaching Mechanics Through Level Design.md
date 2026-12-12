@@ -121,6 +121,25 @@ Record predictions and attempts in the transfer room. A player who asks why the 
 
 See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|mental models]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|understanding tests]].
 
+## Separate opportunities to learn from evidence of understanding
+
+A progression gate can establish that a player performed an action without establishing why they performed it. Consider a room teaching that a scanner is blocked by a solid barrier. The exit opens after the player avoids a sweep.
+
+| Observed behavior | What the completion establishes | What remains uncertain |
+|---|---|---|
+| Followed a highlighted path behind the barrier | Can execute the prompted route | Whether the player understands the protection rule |
+| Waited behind the barrier before the warning | Occupied a safe position | Whether the player predicted the sweep |
+| Identified a different barrier in a changed room and moved behind it before the sweep | Applied the rule in a new arrangement | Whether the rule transfers to other relevant contexts |
+| Predicted a decorative object would block the scan, then corrected the prediction after seeing the result | Revised a prediction after feedback | Whether the new prediction is reliable |
+
+The evidence becomes stronger when the player predicts an outcome before it happens, chooses a response without a solution marker and repeats the reasoning in a changed arrangement. A designer should not infer understanding from a single successful movement.
+
+For a small formative test, record the first prediction, first attempt, available cues, assistance used and whether the player had an opportunity to recover. If a participant cannot perceive the warning or operate the input, record that separately from a misunderstanding of the rule. Don't require a verbal explanation from every participant to demonstrate understanding; behavior and other accessible forms of communication can provide useful evidence.
+
+If the level permits skipping the initial lesson, test the later challenge with a player who has never encountered that lesson. Provide a safe opportunity to acquire missing knowledge before a consequential commitment. A flag that says the tutorial was completed is not a substitute for an available learning opportunity.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing player understanding]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|critical paths]] to connect these observations to progression.
+
 ## Further reading
 
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/donald-a-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
