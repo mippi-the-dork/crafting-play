@@ -102,3 +102,22 @@ See [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]].
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
+
+## Verify that an action hint preserves a winning continuation
+
+Consider a small deterministic puzzle with five states: Entry, Junction, Relay, Alcove and Goal. Every move costs one action. Entry leads to Junction. From Junction the player can activate Relay or inspect Alcove. Relay leads to Goal. Alcove leads back to Junction. Reaching Goal ends the attempt. The only legal moves are those described here.
+
+At Junction, the player has two legal choices. Their remaining minimum completion costs, including the recommended action, are two actions through Relay and four through Alcove.
+
+| Actions remaining at Junction | Relay recommendation | Alcove recommendation |
+|---:|---|---|
+| 1 | Cannot finish within budget | Cannot finish within budget |
+| 2 | Preserves a solution | Cannot finish within budget |
+| 3 | Preserves a solution | Cannot finish within budget |
+| 4 | Preserves a solution | Preserves a solution |
+
+If the player requests help finding evidence in Alcove, the hint system should not recommend entering it when only two actions remain unless it also explains that doing so sacrifices the current attempt. An unlimited-action variant does not have that conflict.
+
+A hint can be legal without being appropriate to the active completion or mastery requirement. Check the state, the remaining budget and the rule variant before displaying action-specific guidance. If the player has already exhausted the completion budget, offer the documented recovery policy rather than promising that the next action will solve the puzzle.
+
+For a reasoning hint, describe the relevant relationship without necessarily selecting an action. The shortest route is not automatically the most educational route. See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|remaining solution distances]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery policies]].

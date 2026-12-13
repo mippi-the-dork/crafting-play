@@ -116,3 +116,24 @@ Ask players to explain their plan at a useful decision point. Compare their unde
 ## Further reading
 
 - Penelope Sweetser and Peta Wyeth, [*GameFlow: A Model for Evaluating Player Enjoyment in Games*](https://doi.org/10.1145/1077246.1077253) (2005).
+
+## Verify that optional lesson routes preserve the opportunity to learn
+
+A level has two optional lesson rooms. Room A demonstrates a persistent latch, and room B demonstrates a movable battery. A later mandatory puzzle needs both concepts. Before its entrance, the player may have visited neither room, either room or both rooms.
+
+Assume visits make the relevant lesson available but do not prove that the player understood it. A local practice station can demonstrate either concept independently without revealing the mandatory puzzle's solution.
+
+| Prior lessons available | Missing teaching opportunities | Minimum additional demonstrations |
+|---|---|---:|
+| Neither | Latch and battery | 2 |
+| A only | Battery | 1 |
+| B only | Latch | 1 |
+| Both | None | 0 |
+
+A policy that disables the local practice station whenever the player has visited any lesson room leaves two of the four arrival profiles without an opportunity to learn a required concept. Keeping both demonstrations independently available covers all four profiles, even if the player chooses not to use them.
+
+The number of additional demonstrations is a property of this teaching inventory, not a measure of difficulty. A single well-designed combined demonstration might teach both concepts, but that would be a different teaching contract.
+
+Record the concepts each mandatory puzzle requires, the evidence each route offers, and the availability of local practice after checkpoints or skips. Keep that record distinct from player comprehension. Players who already know the mechanic may reasonably skip a demonstration; players who visited it may still need help.
+
+See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics|teaching mechanics]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration|optional route design]].

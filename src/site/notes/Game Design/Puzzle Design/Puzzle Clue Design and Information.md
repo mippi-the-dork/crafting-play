@@ -131,3 +131,22 @@ An inscription excludes the left door, but the player reads it only after enteri
 Use the clue-knowledge exercise with neither clue revealed, then one, then both. Predict the number of safe candidates before changing the revealed information. The known answer stays C throughout.
 
 For each actual puzzle commitment, record the clue location, earliest discovery, latest useful discovery and any route that bypasses it. If two clues are jointly necessary, verify that both are available on every intended solution route. Optional discovery can still provide shortcuts or extra confidence without being required for a fair decision.
+
+## Distinguish an observation from an outdated observation
+
+A maintenance puzzle has two valves, A and B. Exactly one is safe to open. In the initial pressure mode, A is safe; after the player changes the pressure mode, B is safe. A gauge indicates the current safe valve when inspected. Assume the gauge is accurate and the mode does not change again until the player operates the control.
+
+| Last gauge observation | Current mode | Safe valve | Observation still applicable? |
+|---|---|---|---|
+| A safe | Initial | A | Yes |
+| A safe | Changed | B | No |
+| B safe | Changed | B | Yes |
+| B safe | Initial | A | No |
+
+A journal that records the first observation without its associated pressure mode may present accurate historical information as though it were a current instruction. The player can remember the clue perfectly and still make the wrong choice.
+
+Specify whether a clue describes a permanent fact, a current state or a past event. When a fact can change, give the player a way to recognize the change and obtain updated evidence before committing. A journal could retain the mode associated with each observation, while the gauge remains the source of current information.
+
+Test both directions of the mode change, including a player who inspects the gauge and immediately leaves. Do not invalidate permanent clues merely because other world state changes. This fixture concerns information validity, not whether the player notices or interprets the gauge correctly.
+
+See [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|state persistence]] and [[Game Design/Puzzle Design/Puzzle Hint Systems|state-sensitive hints]].

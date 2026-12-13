@@ -95,3 +95,24 @@ If the later puzzle combines the switch with an unrelated movement challenge, te
 
 - Peter Howell, [*Schematically Disruptive Game Design*](https://dl.digra.org/index.php/dl/article/view/536) (2011).
 - Ira Fay, Jesse Schell and Naomi Clark, [*Teaching Puzzle Design*](https://gdcvault.com/play/1025845/Teaching-Puzzle), GDC (2019).
+
+## Test transfer with examples that break incidental correlations
+
+A tutorial teaches a shared power capacity of four units. The player may activate any subset of distinct machines, and all active machines must fit the capacity. The first demonstration contains machines with loads of two units each. Two machines fit; three do not.
+
+Two explanations predict those results: at most two machines can be active, or total load must not exceed four. A player who learns the first explanation can finish the tutorial without learning the intended rule.
+
+| Active loads | Two-machine hypothesis | Four-unit capacity rule |
+|---|---|---|
+| 2, 2 | Allowed | Allowed |
+| 2, 2, 2 | Rejected | Rejected |
+| 1, 1, 2 | Rejected | Allowed |
+| 2, 3 | Allowed | Rejected |
+
+The last two examples distinguish the explanations in opposite directions. One demonstrates that more than two machines can be supported; the other demonstrates that two machines can exceed capacity.
+
+Provide distinct machines with readable load values and keep the interaction and response consistent. Give players a chance to predict each result before committing. Then present a new arrangement that requires them to choose an eligible combination, rather than merely repeat either demonstration.
+
+The two additional fixtures are not a complete test of every possible mental model. A player may still memorize a list of accepted combinations. Observe their reasoning with unfamiliar loads and a different goal. If they cannot read a load label, that is an information problem rather than evidence that they failed to learn the capacity relationship.
+
+See [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation|competing explanations]] and [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|transfer testing]].
