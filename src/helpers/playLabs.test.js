@@ -301,3 +301,10 @@ describe("Puzzle lesson exhaustive contracts",()=>{
   });
   it("matches all clue subsets",()=>{for(let mask=0;mask<8;mask++){const [a,b,c]=[0,1,2].map(i=>Boolean(mask&(1<<i)));expect(M.clues(a,b,c)).toEqual(["A","B","C"].filter(x=>(!a||x!=="A")&&(!b||x==="B"||x==="C")&&(!c||x!=="B")));}for(let mask=0;mask<4;mask++){const a=Boolean(mask&1),b=Boolean(mask&2);expect(M.clueKnowledge(a,b)).toEqual(["A","B","C"].filter(x=>!(a&&x==="A")&&!(b&&x==="B")));}});
 });
+
+
+describe("Narrative lesson model contracts",()=>{
+  it("enumerates all supported full tree configurations",()=>{for(let c=2;c<=4;c++)for(let n=1;n<=6;n++){let histories=[""],prefixes=[];for(let i=0;i<n;i++){histories=histories.flatMap(h=>Array.from({length:c},(_,j)=>h+String(j)));prefixes.push(...histories);}expect(M.branchConvergence(c,n)).toEqual({profiles:histories.length,treeScenes:prefixes.length,sharedScenes:n,localVariants:c*n});}});
+  it("matches exhaustive prerequisite reachability for every rule and supplied-fact mask",()=>{for(let mask=0;mask<8;mask++){const g={Key:mask&1?["Power"]:[],Power:mask&2?["Key"]:[],Salvage:["Key"],Exit:mask&4?["Key","Power","Salvage"]:["Key","Power"]};const ids=Object.keys(g);for(let seed=0;seed<16;seed++){const done=ids.filter((_,i)=>seed&(1<<i)),q=[done],seen=new Set([done.slice().sort().join(",")]);const legal=s=>ids.filter(a=>!s.includes(a)&&g[a].every(p=>s.includes(p)));for(let i=0;i<q.length;i++)for(const a of legal(q[i])){const n=[...q[i],a],k=n.slice().sort().join(",");if(!seen.has(k)){seen.add(k);q.push(n);}}const reachable=new Set(q.flat()),r=M.questDependencies(g,done);expect(r.available).toEqual(legal(done));expect(r.blocked).toEqual(ids.filter(a=>!reachable.has(a)));const s=[...done];for(const a of r.order){expect(legal(s)).toContain(a);s.push(a);}expect(s.slice().sort()).toEqual([...reachable].sort());}}});
+  it("rejects invalid branching counts and unknown supplied facts",()=>{for(const args of [[0,4],[2,0],[2,1.5],[2,54],[NaN,2]])expect(()=>M.branchConvergence(...args)).toThrow(RangeError);expect(()=>M.questDependencies({Key:[]},["Unknown"])).toThrow(RangeError);});
+});

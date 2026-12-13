@@ -192,6 +192,7 @@
   // All prerequisites are AND conditions. Completed facts are supplied externally.
   function questDependencies(edges,completed=[]){
     const ids=Object.keys(edges),known=new Set(completed),order=[];
+    if(completed.some(id=>!Object.hasOwn(edges,id)))throw new RangeError("Unknown completed objective");
     for(const id of ids)if(edges[id].some(p=>!Object.hasOwn(edges,p)))throw new RangeError("Unknown prerequisite");
     const available=ids.filter(id=>!known.has(id)&&edges[id].every(p=>known.has(p)));
     let changed=true;while(changed){changed=false;for(const id of ids)if(!known.has(id)&&edges[id].every(p=>known.has(p))){known.add(id);order.push(id);changed=true;}}
@@ -220,7 +221,7 @@
     return {state:"Reloading",transferred:0};
   }
   function traversalExposure(distance,speed,safeWindow){if(![distance,speed,safeWindow].every(Number.isFinite)||distance<0||speed<=0||safeWindow<0)throw new RangeError("Invalid exposure parameters.");return {exposure:distance/speed,margin:safeWindow-distance/speed,maxDistance:speed*safeWindow};}
-  function branchConvergence(choices,stages){return {profiles:choices**stages,treeScenes:Array.from({length:stages},(_,i)=>choices**(i+1)).reduce((a,b)=>a+b,0),sharedScenes:stages,localVariants:choices*stages};}
+  function branchConvergence(choices,stages){if(!Number.isSafeInteger(choices)||choices<1||!Number.isSafeInteger(stages)||stages<1||!Number.isSafeInteger(choices**stages)||!Number.isSafeInteger(choices*stages))throw new RangeError("Invalid branching parameters.");let treeScenes=0,profiles=1;for(let i=0;i<stages;i++){profiles*=choices;treeScenes+=profiles;if(!Number.isSafeInteger(treeScenes))throw new RangeError("Branching count exceeds safe integer range.");if(choices===1){treeScenes=stages;break;}}return {profiles,treeScenes,sharedScenes:stages,localVariants:choices*stages};}
   function sensorFrequency(agents,hz,speed){if(!Number.isSafeInteger(agents)||agents<0||!Number.isFinite(hz)||hz<=0||!Number.isFinite(speed)||speed<0||!Number.isFinite(agents*hz)||!Number.isFinite(1/hz)||!Number.isFinite(speed/hz))throw new RangeError("Invalid sensing parameters.");return {queries:agents*hz,interval:1/hz,distance:speed/hz};}
   function damageBreakpoints(health,damage,interval){if(![health,damage,interval].every(Number.isFinite)||health<=0||damage<=0||interval<0)throw new RangeError("Invalid damage parameters.");const hits=Math.ceil(health/damage);return {hits,time:(hits-1)*interval,overkill:hits*damage-health};}
   function cohortMix(a,b,mixA,mixB,reference){const rate=(r,w)=>(r[0]*w+r[1]*(100-w))/100;return {rawA:rate(a,mixA),rawB:rate(b,mixB),adjustedA:rate(a,reference),adjustedB:rate(b,reference)};}
