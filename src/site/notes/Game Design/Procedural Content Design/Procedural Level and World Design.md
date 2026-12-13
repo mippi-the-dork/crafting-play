@@ -86,9 +86,9 @@ Do not repair a failed route by adding an arbitrary connection if that connectio
 
 ## Further reading
 
-- David Pittman, *Level Design in a Day: Procedural Level Design in Eldritch*, GDC (2015). [official session record](https://gdcvault.com/play/1022111/Level-Design-in-a-Day).
+- David Pittman, *Level Design in a Day: Procedural Level Design in Eldritch*, GDC (2015). [official session record](https://www.gdcvault.com/play/1022110/Level-Design-in-a-Day).
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011). [institutional record and published paper](https://research.hva.nl/p/en/research-outputs/generating-missions-and-spaces-for-adaptable-play-experiences).
-- Brian Hess, *Plot and Parcel: Procedural Level Design in XCom 2*, GDC (2018). [official session record](https://gdcvault.com/play/1025387/Plot-and-Parcel-Procedural-Level).
+- Brian Hess, *Plot and Parcel: Procedural Level Design in XCom 2*, GDC (2018). [official session record](https://www.gdcvault.com/play/1025213/Plot-and-Parcel-Procedural-Level).
 
 A generated route needs more than connectivity. Use the actual [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera constraints]] when validating traversable geometry.
 

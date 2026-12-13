@@ -4398,7 +4398,7 @@
     }
   },
   "Game Design/Procedural Content Design/Authored and Generated Content.md": {
-    "sha256": "220761ac8ce3ad309f1da63e2c289e399d5702464486c26c6d5260f8701a077a",
+    "sha256": "f029e91f6cedf32e6c2dfdc262ccb1bffaadd55d3b4fe52b5642249bbd810072",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -4421,7 +4421,7 @@
       "verification": "Pass 119 illustrative cost checks; actual studio costs and regeneration preservation untested.",
       "readability": "Current source structure and prior editorial expansion reviewed; rendered inspection pending.",
       "integration": "10 wiki occurrences resolve against current tree; no section fragments.",
-      "references": "2 distinct external destinations inventoried; publication identity supported by publisher, institutional, research group or conference listing. Comprehensive claim and full-source review pending.",
+      "references": "Two external destinations inventoried; GDC Vault search explicitly confirms original Galak-Z session 1021999, restored after incorrect pass 124 replacement. Comprehensive source and claim review pending.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
@@ -4625,6 +4625,238 @@
       "readability": "Current source structure and prior editorial expansion reviewed; rendered inspection pending.",
       "integration": "37 wiki occurrences resolve against current tree; no section fragments.",
       "references": "2 distinct external destinations inventoried; publication identity supported by publisher, institutional, research group or conference listing. Comprehensive claim and full-source review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Content Design Fundamentals.md": {
+    "sha256": "b0688c986c9f35df8d37fa070e1afbf156a68290585cfd264abb6cce7e418d68",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates candidate count, accepted count and mechanical distinctions.",
+      "depth": "Select a useful generation scope and specify an output contract.",
+      "application": "Trail and Canal approaches, Patrol and Floodgate challenges, two exits.",
+      "examples": "Trail and Canal approaches, Patrol and Floodgate challenges, two exits.",
+      "verification": "Pass 118 verified eight candidates, six valid and three mechanically equivalent approach/challenge pairs; actual play and production value untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "1 distinct external destinations inventoried; comprehensive source and claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Content Design Practice Exercise.md": {
+    "sha256": "d7af4b1262d14ed9d078267283b6561699702b24e603f6a7d182be34407f38d7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Defines finite candidate enumeration, item requirements, pressure and bounded replacement.",
+      "depth": "Reproduce candidate lists, failure overlaps, variants and output distributions.",
+      "application": "Field Station: 27 candidates, seven baseline valid, three-check policy and fallback.",
+      "examples": "Field Station: 27 candidates, seven baseline valid, three-check policy and fallback.",
+      "verification": "Pass 121 independently reproduced all baseline candidates, three variants, full and bounded search, and fallback invalidation. Paper exercise verification passes within its declared scope; human participant testing not performed.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "No external attribution identified in reference inventory; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Encounter Design.md": {
+    "sha256": "9edb6e0bcb1b022378c055c84ca4b7d6b320e9fa603d0c876b2bd6b980b30f29",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes individual threat cost from simultaneous response denial.",
+      "depth": "Define space, capability, approach and encounter composition constraints.",
+      "application": "Three threat modules, three defensive responses, three distinct pairs.",
+      "examples": "Three threat modules, three defensive responses, three distinct pairs.",
+      "verification": "Pass 120 verified pairwise response availability; actual combat, transition timing and counterplay untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "1 distinct external destinations inventoried; comprehensive source and claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Level and World Design.md": {
+    "sha256": "6ce8a3c955e71e3a3e0ff1bcbc1939b1e4483823e7cf7735daf59a80c3250ba2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates assembled sockets, directed traversal and capability-dependent progression.",
+      "depth": "Validate completion and promised return access for supported characters.",
+      "application": "Scout and Carrier with distinct jump thresholds and optional lower route.",
+      "examples": "Scout and Carrier with distinct jump thresholds and optional lower route.",
+      "verification": "Pass 120 paper capability and path-cost checks; actual geometry, camera, movement and recognition untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "3 distinct external destinations inventoried; comprehensive source and claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Mission Design.md": {
+    "sha256": "5193840f6224ea5520bc651fc8496caf773680c94a4422fd473023b0600e1ca4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes offer eligibility, accepted commitment and exclusive resource reservation.",
+      "depth": "Define durable identity, revalidation, recovery and acceptance contracts.",
+      "application": "Three delivery offers compete for two exclusive parcels.",
+      "examples": "Three delivery offers compete for two exclusive parcels.",
+      "verification": "Pass 120 verified compatible commitments; actual authoritative transactions, cancellation, persistence and multiplayer replication untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "1 distinct external destinations inventoried; comprehensive source and claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Procedural Pacing and Difficulty.md": {
+    "sha256": "496a60978bb177bbf4644fd7d0c9bb39412ff5d371ed35cfd482a5edf319cbd0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes module pressure from continuous cross-module demands.",
+      "depth": "Evaluate ordering, transition windows and recovery intervals.",
+      "application": "Four activity modules, 24 orderings, eight accepted under two-second limit.",
+      "examples": "Four activity modules, 24 orderings, eight accepted under two-second limit.",
+      "verification": "Pass 120 enumerated all 24 orderings and checked boundary-rule equivalence; actual player pressure and recovery untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 1 section-fragment occurrences verified against exact source headings.",
+      "references": "No external attribution identified in reference inventory; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Rules Constraints and Content Grammars.md": {
+    "sha256": "be4b22984c64f3277302137188ce79db49e5f833134bad3c93f745c075af05b8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes grammar expansion, local eligibility, global rules and suffix feasibility.",
+      "depth": "Specify dependency-aware pruning, pinned conflicts and complete validation.",
+      "application": "Key-dependent three-slot mission and existing constraint-builder lab.",
+      "examples": "Key-dependent three-slot mission and existing constraint-builder lab.",
+      "verification": "Pass 118 paper enumeration and pass 122 actual model comparisons across 640 supported settings and prefixes; browser interaction and production integration untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "7 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "2 distinct external destinations inventoried; comprehensive source and claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Procedural Content Design/Seeds Randomness and Reproducibility.md": {
+    "sha256": "757dd6d1504d39ac3b4c7ec82ca64f99fedc69a7b076f0bc01d505fd88ad5e49",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes seeds, ordered inputs, eligibility and proposal versus accepted output distributions.",
+      "depth": "Record replay context and compare bounded retries with fallback outcomes.",
+      "application": "50/30/20 proposal weights with one always-invalid family.",
+      "examples": "50/30/20 proposal weights with one always-invalid family.",
+      "verification": "Pass 118 independent distribution checks; actual deterministic replay across generator versions and platforms untested.",
+      "readability": "Current headings and prior substantive editorial review support instructional structure; direct rendering pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences verified against exact source headings.",
+      "references": "No external attribution identified in reference inventory; original instructional material.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
