@@ -92,3 +92,24 @@ Test with one inaccurate report, one stale report and one correct report. Ask re
 
 Communication outside gameplay matters when a live feature changes or fails. See [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
 
+## Distinguish readiness from agreement to a specific plan
+
+Two players are choosing between a north crossing and a south crossing. Each can indicate readiness after selecting a route. The group may depart only when both players have confirmed the same current plan. A general Ready indicator is not sufficient if the players have confirmed different destinations.
+
+| A confirmed route | B confirmed route | Departure allowed |
+|---|---|---|
+| North | North | Yes |
+| North | South | No |
+| South | North | No |
+| South | South | Yes |
+| North | None | No |
+
+Now suppose both confirmed North, but A proposes South before departure. Under the example policy, changing the plan clears both confirmations. A late confirmation for the previous North plan does not count toward the new South plan.
+
+Give the current proposal a distinguishable identity, even when a group changes from North to South and back to North. Otherwise an old confirmation may accidentally apply to a newer proposal with the same destination.
+
+The interface should communicate what each participant is confirming and whether that confirmation is still valid. A player who has not agreed to the current route should not appear ready simply because they pressed Ready earlier.
+
+This does not mean every cooperative action requires unanimous consent. If the intended mechanic lets a leader choose the route, the other players may only need to acknowledge the destination. Establish which decision is being made before designing the signal.
+
+See [[Game Design/Multiplayer Design/Network-Aware Game Design|network-aware design]] for delayed events and [[Game Design/Multiplayer Design/Multiplayer Session Design|session design]] for readiness and commitment.

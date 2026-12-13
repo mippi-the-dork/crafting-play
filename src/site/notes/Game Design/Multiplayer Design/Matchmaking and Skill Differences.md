@@ -104,3 +104,23 @@ The specialized chapters on [[Game Design/Social and Community Systems Design/Sk
 ## Further reading
 
 - Ralf Herbrich, Tom Minka and Thore Graepel, *TrueSkill: A Bayesian Skill Rating System*, Advances in Neural Information Processing Systems 19 (2007 proceedings publication).
+
+## Compare team averages with the distribution of responsibilities
+
+A fictional two-versus-two mode has one pilot and one gunner per team. The following estimated ratings are on an illustrative common scale. Assume the estimates are role-specific and comparable for this fixture.
+
+| Team | Pilot rating | Gunner rating | Mean rating |
+|---|---:|---:|---:|
+| A | 1400 | 1000 | 1200 |
+| B | 1200 | 1200 | 1200 |
+| C | 1400 | 1000 | 1200 |
+
+Teams A and B have the same mean, but A has a 200-point pilot advantage and a 200-point gunner disadvantage. A and C also share the same mean, but their corresponding role estimates match exactly.
+
+An average-rating comparison treats both matches as equivalent. A policy that minimizes the largest difference between corresponding roles would favor A versus C, because that difference is zero instead of 200. Neither comparison establishes actual win probability or match quality. The pilot and gunner may interact in ways that make an advantage in one responsibility more valuable than an advantage in the other.
+
+If participants can switch roles during play, the initial role assignment may also be a poor description of the match. Decide whether the matchmaking service has reliable evidence about role-specific experience before using it as a constraint.
+
+Test proposed grouping rules against actual outcomes, queue availability and player experience. Additional constraints can reduce the number of eligible matches, and finer estimates may be less reliable when there is little evidence for a particular role.
+
+Use [[Game Design/Multiplayer Design/Team Composition and Player Roles|role composition]] and [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty|rating uncertainty]] to establish what the comparison does and does not represent.

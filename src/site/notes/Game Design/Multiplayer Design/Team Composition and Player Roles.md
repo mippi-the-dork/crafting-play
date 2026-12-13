@@ -123,3 +123,21 @@ Distinguish a weaker composition from an invalid composition. A replacement role
 Write an absence fixture for each role. Record which capabilities disappear, which objectives remain achievable and what additional effort the team must spend. Test departure before and during the specialist's action.
 
 The fallback should not automatically outperform the specialist. Its purpose is to preserve the intended session contract, not erase specialization. See [[Game Design/Multiplayer Design/Multiplayer Session Design|session design]].
+
+## Check whether overlapping capabilities actually provide backup
+
+A three-person expedition requires a pilot, a scanner and a repair operator at the same time. Each participant can perform one responsibility per interval. The pilot can also scan, the scanner can also repair, and the repair operator can also pilot. All three participants are initially available.
+
+| Participant | Available responsibilities |
+|---|---|
+| A | Pilot, scan |
+| B | Scan, repair |
+| C | Repair, pilot |
+
+There are two valid full assignments: A pilots, B scans and C repairs; or A scans, B repairs and C pilots. Flexibility allows the group to exchange responsibilities without changing its composition. It does not provide enough capacity to fill three simultaneous positions after losing a participant.
+
+If C leaves, all three capabilities remain represented across A and B, but only two can be exercised at once. If the game provides an automated scanner as an emergency fallback, the remaining players can pilot and repair. That restores feasibility while changing the decisions the group needs to make.
+
+Test capability coverage, actual assignments and recovery independently. A composition screen that marks all three capabilities as covered can still be misleading when the same participant is counted twice. Likewise, a fallback tool that occupies one of the remaining players may not increase simultaneous capacity at all.
+
+Decide whether flexibility is meant to support role preference, tactical adaptation or resilience to absence. Those objectives can require different rules. Use [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals|participation requirements]] and [[Game Design/Multiplayer Design/Multiplayer Session Design|session recovery]] to specify the limits of the fallback.

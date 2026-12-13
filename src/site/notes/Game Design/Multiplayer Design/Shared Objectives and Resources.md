@@ -142,3 +142,23 @@ Two players share six construction units. A reserves four for a bridge but has n
 Define whether reservations expire, can be extended or require an explicit release. If they expire, a delayed commit must not consume units already reserved by someone else.
 
 Show enough of the shared ledger that teammates can understand why a request is blocked. Test cancellation, departure and delayed confirmation. Engineering determines how the reservation is enforced; design owns the meaning and consequences of the policy.
+
+## Preserve a shared contribution when the contributor leaves
+
+A team construction objective requires six units of material. A player can contribute material permanently or pledge material that remains theirs until construction commits. Both types of contribution are allowed in this fictional fixture, but a pledged unit cannot be spent elsewhere while pledged.
+
+| Event | Permanently deposited | Pledged | Total committed or reserved |
+|---|---:|---:|---:|
+| A deposits two | 2 | 0 | 2 |
+| B pledges three | 2 | 3 | 5 |
+| A leaves | 2 | 3 | 5 |
+| B leaves before construction | 2 | 0 | 2 |
+| C deposits four | 6 | 0 | 6 |
+
+Assume departure releases a player's outstanding pledge to their inventory, while permanent deposits remain with the project. Construction is not yet complete merely because the sum of deposits and pledges reaches six. The group must commit construction, consuming any necessary pledged material and recording the finished project.
+
+The same progress indicator should not silently treat these two types of contribution as interchangeable. If pledged material can be withdrawn, communicate how much progress is secured and how much is conditional. If a departed player receives a refund for a permanent deposit under a different policy, reduce the corresponding project balance as well.
+
+Test departure on either side of commitment and verify that each unit belongs to exactly one destination. A completed project must not be undone merely because a participant leaves unless the design explicitly supports that behavior.
+
+Use [[Game Design/Multiplayer Design/Multiplayer Progression|progression ownership]] and [[Game Design/Core Mechanics and Systems Design/Resource Flows and Feedback Loops|resource ledgers]] to distinguish retained benefits from refundable contributions.
