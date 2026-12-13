@@ -123,3 +123,21 @@ The marker should reflect the repaired bridge if that fact is persistent and ava
 Test A to B, A to C to B, and save/load in C before visiting B. Compare the route eligibility and the marker separately. If one is correct and the other is stale, investigate the representation rather than changing the gameplay rule.
 
 Specify the persistent fact and its owner with engineering. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
+
+
+## Advance persistent production without replaying loaded activity
+
+A fictional settlement produces one supply crate at each whole multiple of four simulation beats. Storage holds at most three crates. The player leaves at beat three with one crate in storage and returns at beat thirteen. No supplies are collected while absent. Production at beats four, eight and twelve is due during that absence; the third new crate exceeds capacity and is discarded.
+
+| Return time | Production boundaries since departure | Stored crates |
+|---:|---|---:|
+| 3 | None | 1 |
+| 4 | 4 | 2 |
+| 8 | 4, 8 | 3 |
+| 13 | 4, 8, 12 | 3 |
+
+The result does not require simulating the worker's walk to the storage shed every frame. It does require a contract for the production schedule, capacity, elapsed time and any other activity that can change storage. Reconstructing a worker's current animation is a different problem from reconstructing the available supply.
+
+After resolving the interval ending at beat thirteen, record that the interval has been processed. If the player collects two crates and the area loads again at beat thirteen, the storage must remain at one. Reapplying missed production would incorrectly recreate collected supplies. At beat sixteen, one new crate is due.
+
+This simplified calculation assumes production is the only change during absence. If distant agents consume crates, the ordering of those events and production can matter; aggregating production and consumption separately may give the wrong result when capacity is limited. Test the actual supported absence policy, not just the visible worker routine. See [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules|NPC schedules]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|persistent world facts]].

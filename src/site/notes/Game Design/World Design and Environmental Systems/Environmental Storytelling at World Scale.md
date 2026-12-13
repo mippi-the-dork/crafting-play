@@ -75,3 +75,21 @@ A sign reads that a bridge is closed for repair. The player restores the bridge,
 Separate the persistent record of the closure from the current access cue. A dated maintenance notice can remain in the environment while a barrier or route marker changes when the repair commits.
 
 Test players arriving for the first time after the repair as well as players returning to a familiar location. Neither group should need to know a previous world state to understand the current access rule.
+
+
+## Preserve the meaning of evidence across discovery orders
+
+A fictional settlement has a dated report of a bridge failure, an account of a later repair, and a current route indicator. The report establishes that the bridge failed at beat two. The account records a successful repair at beat five. The route indicator reports present access and must reflect the authoritative condition.
+
+A player may discover the repair account before the failure report. The later discovery of an older report should not, by itself, change the inferred chronology or the current access instruction.
+
+| Discovery order | Historical facts available after both records | Current route cue |
+|---|---|---|
+| Failure report, then repair account | Failure at 2, repair at 5 | Current access |
+| Repair account, then failure report | Failure at 2, repair at 5 | Current access |
+
+If the bridge fails again at beat eight, both historical records can remain accurate. Neither establishes the current route state. The current indicator now needs to communicate closure, even to a player who has never seen the historical records.
+
+For a journal that automatically organizes discovered records, keep event chronology distinct from the order in which the player acquired the information. A deliberately unreliable account may require different treatment; label its role rather than silently treating all discovered claims as authoritative facts.
+
+Test both orders before and after a new closure. Ask participants to distinguish what happened in the past from what they can do now. The data fixture establishes the consistency of available information, not whether a player actually understands or believes it. See [[Game Design/World Design and Environmental Systems/Exploration Loops and Discovery|discovery]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|observation and event chronology]].

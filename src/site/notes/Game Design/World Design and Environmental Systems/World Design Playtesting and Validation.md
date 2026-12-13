@@ -104,3 +104,23 @@ Retest condition:
 ```
 
 See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries#Specify a failed arrival before specifying the loading effect\|arrival failure fixtures]] for additional tests involving unloaded regions. Record which layers passed instead of marking the entire region as validated after a graph check alone.
+
+
+## Compare journey fixtures by the conditions they actually cover
+
+A fictional route must work from either entrance, under either of two water conditions, and after either a continuous journey or a save restoration. Treat these as three binary fixture dimensions. There are eight combinations if all combinations are supported.
+
+A small smoke test might use only these four:
+
+| Entrance | Water | Arrival history |
+|---|---|---|
+| West | Low | Continuous |
+| West | High | Restored |
+| East | Low | Restored |
+| East | High | Continuous |
+
+Every pair of dimensions occurs in all four possible combinations. But the suite never tests East, High, Restored together. A stale access marker that appears only under that combination could pass the smoke test.
+
+Add the missing combination as a targeted regression once that dependency is identified. For this small fixture, running all eight combinations may be simpler than maintaining a reduced suite. For a larger world, choose coverage based on plausible interactions, criticality and actual supported states. Exclude impossible combinations only with a documented reason.
+
+Record the fixture dimensions alongside the expected access, physical traversal and communication outcomes. A coverage count establishes which conditions were exercised, not that any participant understood the resulting route. See [[Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries|boundary behavior]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression coverage]].

@@ -190,3 +190,29 @@ Try removing waiting from the model or changing which phase allows entry. Recalc
 See [[Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles\|Time Weather and Environmental Cycles]], [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graphs Paths and Reachability]] and [[Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions\|Environmental Hazards and Conditions]]. If you build a greybox, measure whether players understand the closing condition, recognize the alternate route and know they can finish a crossing they have already started.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
+
+
+## Exercise: distinguish timed inconvenience from a progression failure
+
+Use the baseline and repeating flood variants above. Keep the state and movement rules unchanged except where a row explicitly says otherwise. Treat completed objective states as successful states in the reachability graph; continuing to explore after completion is allowed for this enumeration.
+
+Predict what happens if waiting is removed, or if the tunnel becomes available during only one phase, or during no phase at all. In each case, check both the minimum complete cost and whether every reachable state retains a path to a successful objective.
+
+> [!EXAMPLE]- Reveal the graph search results
+>
+> | Variant | Reachable states | Minimum complete cost | Minimum with repair |
+> |---|---:|---:|---:|
+> | Untimed baseline | 34 | 18 | 20 |
+> | Untimed, repair costs 4 | 34 | 18 | 23 |
+> | Timed, original entry window | 204 | 19 | 21 |
+> | Timed, no waiting action | 153 | 24 | 24 |
+> | Timed, entry at phase 2 only | 204 | 23 | 23 |
+> | Timed, tunnel never available | 204 | 24 | 24 |
+>
+> In all six variants, every reachable state has a path to a lit beacon and return to Dock. None permits reaching Beacon or lighting it before activating the pump. The high route remains available even when the lower tunnel never opens.
+
+Removing waiting changes which phase and location combinations are reachable. Closing the tunnel permanently does not change the reachable state count in this timed fixture because waiting and the other connections still provide access to the same combinations. It does change the minimum cost.
+
+Use the search to distinguish a route losing its value from the complete objective becoming impossible. If the intended activity requires using the tunnel, rather than merely lighting the beacon and returning, the objective predicate needs to represent that requirement. A passing test for the wrong objective can conceal a design defect.
+
+See [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation|world validation]] and [[Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts|route value]] for the distinction between reachable objectives, useful connections and the experience of traveling through them.

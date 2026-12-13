@@ -90,3 +90,29 @@ A creature encounter should not need its own undocumented navigation rules every
 World, level and AI designers agree on spatial assumptions. Art checks that collision and visual treatment are consistent with the intended affordances. Engineering owns the underlying queries and implementation constraints. Test the example and a second layout before expanding content.
 
 If a new obstacle type violates an assumption, record the change where other content authors can discover it. See [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness#Hand off the second placement\|the handoff test]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks#Preserve a small set of integration fixtures\|regression fixtures]].
+
+
+## Track which validation fixtures a world change invalidates
+
+Suppose a team changes a pump-dependent route so it also requires a repaired bridge. The existing route keeps its stable identifier. Its access predicate changes from pump active to pump active AND bridge repaired.
+
+| Pump active | Bridge repaired | Previous access | Proposed access |
+|---|---|---|---|
+| No | No | Closed | Closed |
+| No | Yes | Closed | Closed |
+| Yes | No | Open | Closed |
+| Yes | Yes | Open | Open |
+
+Only one of the four Boolean combinations changes its expected route result. That does not mean only one test or asset is affected. A quest that assumes pump activation is sufficient, a navigation link, a route marker and a return-path fixture may all depend on that combination.
+
+Separate the direct change in the rule from the work of bringing its consumers into agreement. Identify which fixtures need new expected results, which need to be rerun without changing their expectations, and which are unrelated. A test that still expects the previous rule may be revealing an outdated contract rather than an implementation defect.
+
+For the proposal, record:
+
+- The stable route identifier and approved access predicate.
+- The player-facing purpose of the additional requirement.
+- Each known consumer of the access fact and its responsible owner.
+- The expected results for the four combinations, including saved-state restoration.
+- The route and objective reachability checks needed before approval.
+
+The example is a hypothetical contract change, not a modification to Tidebreak Basin. Review the complete journey before accepting the proposal. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] and [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating|progression dependencies]].
