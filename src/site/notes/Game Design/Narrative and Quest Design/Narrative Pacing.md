@@ -87,3 +87,22 @@ In a greybox, record when the player becomes eligible to hear the line, when it 
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Jiuzhen Deng, *The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions* (2025).
+
+## Check whether interrupted information is still useful when it resumes
+
+An engineer begins describing a route through a maintenance hatch. The route instruction takes six seconds. At the second second, a hazard warning interrupts it for four seconds. Assume the original instruction has not yet delivered its required location fact.
+
+There are two possible world conditions when the warning ends: the hatch remains usable, or the hazard has blocked it. The player can resume listening or approach the route during the interruption.
+
+| Hatch state after warning | Original route instruction | Required next information |
+|---|---|---|
+| Usable | Still applicable | Hatch location and access |
+| Blocked | Obsolete | Blockage and current alternative |
+
+Resuming the original instruction saves recording and playback work only when its content remains applicable. If the hatch is now blocked, finishing the old line may direct the player into an unavailable route. Reevaluate the instruction before resuming it.
+
+For the usable case, resuming the remaining four seconds completes the original instruction at ten seconds after it began. Restarting all six completes it at twelve seconds. If the player reaches the decision at eight seconds, neither policy guarantees that the information arrives in time. Provide a concise, current instruction at the decision point instead of relying solely on the queue.
+
+These timings assume one interruption and no other delays. They illustrate availability of information, not emotional pacing or actual audio performance.
+
+Test interruption, changed relevance, fast arrival and replay separately. Coordinate with audio and UI on the delivery policy, while design specifies the information needed for the next action. See [[Game Design/Narrative and Quest Design/Dialogue Design|interruption contracts]] and [[Game Design/Combat Design/Combat Encounter Pacing|competing activity and pacing]].

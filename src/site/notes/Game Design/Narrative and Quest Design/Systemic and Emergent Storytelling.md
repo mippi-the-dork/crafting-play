@@ -90,3 +90,22 @@ A player lights a beacon and the harbor scene immediately shows it glowing. Late
 - Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 
 [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC routines]] and [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|environmental interactions]] provide examples of shared systems that can produce meaningful events.
+
+## Attribute an incident to the action that actually changed the world
+
+A workshop loses power whenever its generator is disabled. Two independent causes are possible: a player operates a cutoff, or a simulated fault disables the generator. Both actions request the same change. Assume the first accepted request changes the generator from running to disabled; later disable requests while it is already disabled have no effect.
+
+| Request order | Accepted cause of outage |
+|---|---|
+| Player cutoff, simulated fault | Player cutoff |
+| Simulated fault, player cutoff | Simulated fault |
+
+The final power state is identical. The event that caused the transition is not. A system that overwrites the recorded cause with every disable request would attribute the first outage to the last request, even when that request changed nothing.
+
+Preserve the cause when an actual transition occurs if later content needs attribution. If the generator is restored and disabled again, record a new incident rather than pretending the earlier outage never happened. A story about the current outage may need only the latest incident; an investigation into repeated failures may need a bounded history.
+
+Keep attribution separate from what a character knows. A worker who only notices the stopped machinery can describe the outage, but cannot reliably blame the player without relevant evidence. A worker can also hold an incorrect belief if the narrative deliberately supports it.
+
+Test the two request orders, a repeated request and a second outage after restoration. Establish the order of simultaneous events with engineering where the result matters. This is a design contract for observable causality, not a prescription for an event system.
+
+See [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|character knowledge]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].

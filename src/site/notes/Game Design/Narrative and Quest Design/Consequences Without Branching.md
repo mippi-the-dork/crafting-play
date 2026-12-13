@@ -102,3 +102,21 @@ For a fictional harbor, repairing power unlocks a night ferry; recovering a fami
 Write down the expected acknowledgment, mechanical consequence and persistence separately. Test both choices independently and together. If a player misses a greeting because they approach from another entrance, the ferry availability must not depend on hearing that line unless listening is an explicit requirement.
 
 Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices|meaningful choices]] to evaluate whether the consequences match the decision communicated to the player.
+
+## Verify a consequence at its point of use
+
+A ferry departs in one shared scene. Before departure, the player may send a supply crate to the destination, consuming their only shipping permit. The crate travels independently and may arrive before or after the player. Assume a delivered crate allows a workshop to open, and the workshop has no other prerequisites.
+
+| Crate committed | Crate arrived | Workshop available |
+|---|---|---|
+| No | No | No |
+| Yes | No | No |
+| Yes | Yes | Yes |
+
+The commitment is durable immediately, but the promised opportunity depends on delivery. A departure acknowledgment can recognize the shipment without claiming that the workshop is already open. On arrival, a player whose crate is still in transit needs a way to discover its status.
+
+If the workshop is the promised consequence, test it when the player actually tries to use it. A correct departure line is not sufficient evidence that the opportunity exists. Conversely, when the crate arrives, the workshop should become available even if the player missed the departure acknowledgment.
+
+Specify how the shipment progresses when the destination is unloaded, if the game supports that behavior. Decide whether delivery is guaranteed or can fail. Failure would add another outcome to the contract and needs its own communication and recovery policy.
+
+This fixture uses one shared departure scene and three reachable shipment states. The state count is not a measure of authoring cost. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies|durable and temporary state]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|world persistence]] to identify where the consequence must remain valid.

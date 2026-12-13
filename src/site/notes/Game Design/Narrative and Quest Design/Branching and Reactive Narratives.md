@@ -120,3 +120,21 @@ Those two independent Boolean facts permit four relevant profiles. If a promise 
 Choose the facts each scene needs, identify reachable profiles, then review the response for each. Keep the original history if another scene needs it. Discarding a fact from the response logic does not mean deleting it from the save.
 
 See [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]].
+
+## Preserve the distinction between a declined offer and an unseen offer
+
+A station guide offers to escort the player across a hazardous yard. The player can accept, decline or reach the destination without ever meeting the guide. All three routes reconverge at the same arrival scene. Assume the guide is present there and knows whether they escorted the player.
+
+| Offer history | Escort occurred | Appropriate acknowledgment |
+|---|---|---|
+| Never offered | No | Introduce the guide |
+| Offered and declined | No | Recognize the earlier meeting |
+| Offered and accepted | Yes | Acknowledge the shared journey |
+
+A single Boolean recording whether the escort occurred distinguishes the successful escort from the other two histories, but cannot distinguish declining from never receiving the offer. If the arrival scene needs to recognize an earlier meeting, that information must survive convergence.
+
+Under the stated rules, three histories require three distinguishable response conditions. A scene that only needs to know whether the escort occurred has two relevant conditions instead. Do not add a persistent fact just because a history exists; add it because some supported content needs the distinction.
+
+Decide how an interrupted escort would fit before permitting it. Accepting an offer and completing the journey may then require separate facts. Do not treat the acceptance flag as proof that the guide arrived safely.
+
+When reviewing a shared scene, group histories according to the facts it needs and look for contradictory acknowledgments within each group. Use [[Game Design/Narrative and Quest Design/Dialogue Design|dialogue conditions]] and [[Game Design/Narrative and Quest Design/Narrative Design Documentation|narrative documentation]] to preserve the distinctions that matter.
