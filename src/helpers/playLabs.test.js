@@ -286,3 +286,18 @@ describe("Procedural lesson contract coverage",()=>{
   });
   it.each([[[-1,3],[false,true]],[[6,3,1],[true]],[[6,3,1],[true,true,true,false]],[[6,3,1],[1,true,true]]])("rejects malformed configured weights or eligibility", (weights,flags)=>expect(()=>M.eligibleWeights(weights,flags)).toThrow(RangeError));
 });
+
+
+describe("Puzzle lesson exhaustive contracts",()=>{
+  const edges=["AB","AD","BC","BE","CF","DE","DG","EF","EH","FI","GH","HI"],gates={BC:1,CF:1,DG:0,GH:0},cells="ABCDEFGHI";
+  const key=s=>[s.p,s.mode,s.seals].join(":");
+  const goal=s=>s.p===8&&s.seals===3;
+  function actions(s){if(goal(s))return [];const p=cells[s.p];return edges.filter(e=>e.includes(p)&&(!(e in gates)||gates[e]===s.mode)).map(e=>String(cells.indexOf(e[0]===p?e[1]:e[0]))).concat(p==="E"?["toggle"]:[]).sort();}
+  function step(s,a){if(!actions(s).includes(a))return s;if(a==="toggle")return {...s,mode:1-s.mode,actions:s.actions+1};const p=Number(a);return {...s,p,seals:s.seals|(p===2?1:p===6?2:0),actions:s.actions+1};}
+  function distance(s){const q=[[s,0]],seen=new Set([key(s)]);for(let i=0;i<q.length;i++){const [x,d]=q[i];if(goal(x))return d;for(const a of actions(x)){const n=step(x,a);if(!seen.has(key(n))){seen.add(key(n));q.push([n,d+1]);}}}return null;}
+  it("matches published transitions, rejected actions and remaining distance for all reachable states",()=>{
+    const q=[{p:0,mode:0,seals:0,actions:0}],seen=new Set([key(q[0])]);expect(M.switchStart()).toEqual(q[0]);
+    for(let i=0;i<q.length;i++){const s=q[i];expect(M.switchGoal(s)).toBe(goal(s));expect(M.switchActions(s).sort()).toEqual(actions(s));expect(M.switchRemaining(s)).toBe(distance(s));for(const a of [...Array.from({length:9},(_,j)=>String(j)),"toggle","invalid"]){const n=step(s,a);expect(M.switchAction(s,a)).toEqual(n);if(n===s)expect(M.switchAction(s,a)).toBe(s);else if(!seen.has(key(n))){seen.add(key(n));q.push(n);}}}expect(q.length).toBe(60);
+  });
+  it("matches all clue subsets",()=>{for(let mask=0;mask<8;mask++){const [a,b,c]=[0,1,2].map(i=>Boolean(mask&(1<<i)));expect(M.clues(a,b,c)).toEqual(["A","B","C"].filter(x=>(!a||x!=="A")&&(!b||x==="B"||x==="C")&&(!c||x!=="B")));}for(let mask=0;mask<4;mask++){const a=Boolean(mask&1),b=Boolean(mask&2);expect(M.clueKnowledge(a,b)).toEqual(["A","B","C"].filter(x=>!(a&&x==="A")&&!(b&&x==="B")));}});
+});
