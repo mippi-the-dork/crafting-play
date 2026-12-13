@@ -195,3 +195,28 @@ See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|rem
 Enable solution analysis and choose an eleven-action limit. Follow A, D, G, H, E. Four actions have been spent and five remain necessary, leaving two spare actions. Move to D and inspect the new margin: zero. The move costs one action and increases the minimum remaining route by one.
 
 The analysis now distinguishes remaining budget from spare actions after a shortest completion. Unlimited mode does not have a finite spare-action margin. Leave analysis disabled when testing whether a player can discover the solution independently.
+
+## Exercise: remove a connection without introducing a dead end
+
+Return to the unlimited baseline with the switch at E. Keep every other rule intact. In each separate variant below, remove exactly one normally open bidirectional connection. Do not remove all three together.
+
+Before looking at the results, predict whether each modification changes the shortest solution, the number of shortest sequences or recoverability. Use the original 60-state, nine-action, four-shortest-sequence baseline as your control.
+
+> [!EXAMPLE]- Reveal the verified results
+>
+> | Removed connection | Reachable states | Minimum actions | Shortest sequences | Dead ends |
+> |---|---:|---:|---:|---:|
+> | None | 60 | 9 | 4 | 0 |
+> | A-B | 60 | 9 | 4 | 0 |
+> | A-D | 60 | 11 | 8 | 0 |
+> | E-F | 59 | 9 | 2 | 0 |
+>
+> Each variant retains two reachable completed states. Dead ends here exclude completed states and refer to the unlimited-action contract.
+
+Removing A-B leaves the shortest solutions unchanged. Removing A-D increases the minimum by two actions while increasing the number of shortest sequences. Removing E-F reduces the number of shortest sequences and changes the reachable state count without increasing the minimum.
+
+Now apply the nine-action limit to each variant. A-D makes completion impossible, whereas the other two modifications still permit completion. The unlimited recovery contract and the bounded mastery contract need separate checks.
+
+The existing interactive exercise represents the baseline; use a paper grid or your own state model for these connection-removal variants. A route modification that preserves solvability does not necessarily preserve the intended experience. Ask what new decision the removed connection creates before choosing a variant for production.
+
+Use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits|alternate solution review]] and [[Game Design/Puzzle Design/Puzzle Difficulty and Sequencing|sequencing]] to evaluate the resulting differences.

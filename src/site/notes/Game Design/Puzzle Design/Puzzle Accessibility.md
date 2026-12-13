@@ -125,3 +125,21 @@ See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing|acces
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input), and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).
+
+## Preserve the scope of an inspection
+
+A puzzle panel has three receivers, A, B and C. The player can inspect the receiver they are standing beside. Each inspection communicates its current signal strength as Weak or Strong. The goal is to compare the receivers and identify the unique strong signal.
+
+| Receiver | Authored strength | Inspection response |
+|---|---|---|
+| A | Weak | A: Weak |
+| B | Strong | B: Strong |
+| C | Weak | C: Weak |
+
+An alternative interface that announces the current receiver and its strength preserves the information provided by an ordinary inspection. An interface that announces every receiver's strength from the entrance changes when the information becomes available. That might be useful as optional navigation assistance, but it is not the same accommodation.
+
+Now change the puzzle so the player can inspect receivers remotely. Both interfaces should support the new inspection rule. Do not retain an unnecessary movement requirement in just one presentation.
+
+Record the facts available through each interaction, the conditions for obtaining them and whether obtaining them changes puzzle state. Test inspection from the entrance, beside each receiver and after a signal changes. If an inspection is free, invoking it through an alternate control must not spend a puzzle action.
+
+The goal is equivalent access to relevant information, not identical presentation or identical physical effort. Some players may need navigation assistance as well as alternate cues. Work with UX and accessibility specialists to distinguish those needs and test the supported combinations. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue availability]] and [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing|accessibility testing]].

@@ -110,3 +110,23 @@ When the component changes, identify every puzzle using the affected contract. R
 Keep the intended realization in the puzzle sheet alongside the acceptance cases. If a proposed fix changes a continuous plate into a permanent latch, that may resolve a defect while invalidating the reasoning challenge.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]].
+
+## Identify which authored puzzles depend on a changed rule
+
+A shared switch component supports two explicitly configured behaviors: Continuous and Latched. Three authored rooms use it. Room A uses Continuous. Room B uses Latched. Room C uses one of each.
+
+A proposed component revision changes only the Continuous release rule: a gate that previously closed immediately now closes after two seconds. The Latched behavior remains unchanged by the intended contract.
+
+| Room | Continuous instances | Latched instances | Directly affected? |
+|---|---:|---:|---|
+| A | 1 | 0 | Yes |
+| B | 0 | 1 | No |
+| C | 1 | 1 | Yes |
+
+Two of the three rooms require direct design review. Room C also needs a combination test because the changed continuous gate interacts with a latched gate. Room B remains useful as a regression fixture for verifying that the unaffected behavior stayed intact.
+
+For a Continuous fixture, specify the state immediately after release, immediately before the two-second boundary, and at that boundary. For Latched, confirm that release does not revoke the established state. State whether another activation cancels or replaces a pending close event.
+
+The dependency inventory should identify component behavior, authored configuration and puzzle-specific assumptions, rather than merely listing assets that use the component. A change to a shared dependency can invalidate a solution even if no level file changes.
+
+Design owns the intended behavior and acceptance conditions. Engineering owns the shared implementation, and QA helps establish coverage. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]] and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks|regression fixtures]] to keep this review reproducible.

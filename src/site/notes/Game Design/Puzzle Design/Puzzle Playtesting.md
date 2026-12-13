@@ -101,3 +101,22 @@ A later transfer puzzle can test whether the player applies the proposed offset 
 Avoid interrupting every experiment with a question. Doing so may change the reasoning experience. Decide beforehand which observations require an immediate prediction and which can be discussed afterward.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior|observation]] and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback|interviews]] to keep behavior, reported reasoning and designer interpretation separate.
+
+## Compare completion time without losing the unsuccessful attempts
+
+Consider two hypothetical puzzle variants, each tested by six first-time players under an eight-minute session limit. The numbers below are invented examples, not participant measurements.
+
+| Variant | Completion times in minutes | Did not complete |
+|---|---|---:|
+| A | 2, 3, 4 | 3 |
+| B | 3, 4, 5, 6, 7 | 1 |
+
+The mean time among completers is three minutes for A and five for B. If that were the only reported measure, A would appear faster. However, only three of six players complete A, compared with five of six for B.
+
+At four minutes, three players in A and two in B have completed. At the session limit, three in A and five in B have completed. These are cumulative completion counts from all six attempts in each group, not just from the successful attempts.
+
+Do not assign an exact eight-minute completion time to someone who never completed. If a player abandons early, distinguish that from someone still attempting the puzzle when the session ends. The two outcomes might require different investigations.
+
+Before collecting data, decide whether the question concerns recognition, execution, completion, persistence or another aspect of the experience. Record assistance and prior exposure separately. A faster completion among successful players does not establish a better puzzle for the entire group.
+
+See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
