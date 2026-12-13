@@ -76,3 +76,21 @@ Include a deliberate departure, a network interruption and a returning player. D
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
+
+## Make the benefit of a social feature independent of unwanted obligations
+
+A four-person community can contribute to a shared workshop. Members receive a personal token for each completed contribution, while six contributions unlock a shared decoration. Each member can contribute up to two tasks during the event. Contributions persist when a member leaves. Assume tokens are earned on completion and the decoration does not grant gameplay power.
+
+| Completed contributions by member | Shared total | Decoration unlocked? |
+|---|---:|---|
+| 2, 2, 2, 0 | 6 | Yes |
+| 2, 2, 1, 0 | 5 | No |
+| 2, 2, 2, 2 | 8 | Yes |
+
+The personal token is independent of the group's completion. Someone who contributes once keeps that token even if the community misses the decoration. The group can reach the target without every member participating, but it still needs at least three contributors under these rules.
+
+Now compare withholding every personal token until the decoration unlocks. That policy makes an individual's earned recognition depend on the rest of the community. It can increase pressure to participate even when the reward values have not changed.
+
+Decide whether the group activity is intended to create a commitment between participants or provide an optional reason to play together. A shared target can serve both purposes, but the rules for leaving, missed participation and personal recognition should match the intended relationship.
+
+Test the feature with synthetic schedules and ask participants how they would respond to a member who cannot join. Avoid assuming that completing the target indicates a positive social experience. See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities|persistent communities]] and [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|healthy engagement]].

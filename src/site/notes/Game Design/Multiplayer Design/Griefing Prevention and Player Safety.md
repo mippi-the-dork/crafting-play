@@ -103,3 +103,22 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared obje
 ## Further reading
 
 - Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).
+
+## Preserve earned progress when a player uses a protective exit
+
+A cooperative expedition contains three checkpoints. At each completed checkpoint, participants receive two personal credits. Unfinished checkpoint work grants no credits under the stated rule. A participant can leave voluntarily or use a protective exit that immediately ends their participation.
+
+| Exit point | Completed checkpoints | Earned credits retained |
+|---|---:|---:|
+| Before first checkpoint | 0 | 0 |
+| During second checkpoint | 1 | 2 |
+| During third checkpoint | 2 | 4 |
+| After expedition completion | 3 | 6 |
+
+The protective exit should preserve the same already-earned credits as ordinary departure. It does not need to grant the final completion reward or claim that unfinished work succeeded. A player does not have to demonstrate another person's intent to retain an outcome that has already been earned.
+
+Distinguish the immediate protective action from any later investigation. Leaving the session should work even if no report is submitted. If a report is submitted, its review should not be a prerequisite for recovering ordinary access to play.
+
+Check that the protective exit does not expose the reporting player's private information or create an additional interaction with the person they are trying to avoid. Work with player safety and operations specialists on appropriate protections, evidence handling and any account-level consequences.
+
+Use scripted scenarios with dummy accounts to test exit before and after each settlement boundary, interruption during the exit process and return to the game's normal activity selection. See [[Game Design/Multiplayer Design/Multiplayer Progression|progression credit]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing|safe abuse-case testing]].

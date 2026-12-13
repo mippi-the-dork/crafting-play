@@ -90,3 +90,21 @@ A fictional ranked match ends with Team A winning 5 to 4. One participant is rep
 A correction to the standings doesn't necessarily make affected players whole. They may have lost an opportunity to qualify or spent limited entry resources. Define the recovery rule before the first ranked season rather than improvising a different remedy for each incident.
 
 Design owns the competitive consequences and player explanation in collaboration with the enforcement and operations owners. Security and moderation determine evidence requirements; engineering owns authoritative records and implementation. See [[Game Design/Analysis/Cheating & How Game Design Can Help Prevent It|cheating prevention]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery and compensation]].
+
+## Apply corrections to the affected result rather than replaying settlement
+
+A competition awards three standings points for a win, one per team for a draw and none for a loss. Two teams finish a match with A winning. A later authorized review changes the official result to a draw. Both teams have already received the original standings points.
+
+| Result version | A's match contribution | B's match contribution | Change from previous version |
+|---|---:|---:|---|
+| Original win | 3 | 0 | A +3, B +0 |
+| Corrected draw | 1 | 1 | A -2, B +1 |
+| Same correction delivered again | 1 | 1 | No change |
+
+The correction replaces the contribution from that match. It does not award an additional draw on top of the original win. The total contribution changes from three points to two because the scoring rule awards a different total for a draw.
+
+A later legitimate match should retain its own result. If A earns another three points after the original match but before the correction, its combined contribution becomes four, not one. Do not restore the entire standings record to an earlier snapshot and discard unrelated progress.
+
+This example assumes an additive standings system. A skill rating that depends on the order of prior outcomes may require a different correction procedure. Work with the ranking and service owners to determine the appropriate reconciliation.
+
+Design specifies the permitted correction, player-facing status and consequences. Enforcement specialists authorize review outcomes, and engineering maintains the authoritative records. Test repeated corrections, unrelated subsequent matches and recovery after interrupted delivery. Use [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery and compensation]] and [[Game Design/Multiplayer Design/Multiplayer Progression|progression ownership]] to trace the affected results.
