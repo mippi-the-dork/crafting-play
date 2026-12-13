@@ -98,3 +98,24 @@ These are not universal gift rules. Some games use a mail system with different 
 > A recipient can receive something without being required to thank the sender or open a message. A gift is not permission for future requests.
 
 Use [[Game Design/Social and Community Systems Design/Social Affordances and Consent#Trace competing offers\|the permission trace]] to design acceptance and revocation, and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation#Trace the recovery ledger\|the recovery ledger]] for retry behavior. Test with synthetic accounts before supporting transfers that carry economic value.
+
+## Budget the attention required to receive asynchronous contributions
+
+A trail exploration game lets players leave route suggestions for other explorers. A recipient returns after three days to find 24 suggestions along a familiar trail. Each suggestion may be useful on its own, but presenting all of them as separate interruptions can make the trail harder to navigate.
+
+Decide which records are discoverable, which deserve an interruption and which can be grouped. For this fixture, twelve suggestions concern a closed bridge, eight concern a usable shortcut and four are about other locations. The bridge suggestions are no longer valid for navigation under the current map revision. The shortcut suggestions can be grouped into one discoverable marker. The other four remain available at their relevant locations.
+
+| Stage | Records or presentations |
+|---|---:|
+| Stored suggestions | 24 |
+| Eligible current suggestions | 12 |
+| Distinct discoverable presentations | 5 |
+| Mandatory interruption | 0 |
+
+These counts assume each of the other four suggestions describes a separate location. Grouping doesn't require deleting the underlying contribution records. If the player inspects the shortcut, they can see appropriate supporting information under the current contact and visibility policy.
+
+Consider whether displaying a sender's name is actually necessary to make the route useful. A current block or privacy restriction may prevent showing an attributed contribution. A separately maintained public route record might still be available under its own rules, provided it doesn't reveal restricted information through attribution or counts.
+
+Test a return after a long absence, several contradictory suggestions for one location and a map revision that invalidates the most popular suggestion. The player's attention budget is part of the design, not merely a notification setting.
+
+Use [[Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology|Social Spaces and Encounter Topology]] to place discoverable contributions and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] to establish disclosure boundaries.

@@ -110,3 +110,24 @@ Player-facing messages:
 ```
 
 Use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] to identify cases involving unwanted pressure, misleading offers or a repeatedly interrupted trade. Preventing an item duplication bug does not automatically make an exchange socially safe.
+
+## Allocate scarce shared stock without promising it twice
+
+A community workshop holds ten gears. Four are reserved for an approved repair, leaving six available for other work. Two members independently request four gears each. Both requests appear affordable if each reads the same initial inventory, but satisfying both would violate the existing reservation.
+
+Choose a conflict policy before implementing the withdrawal screen. In this example, the first valid request that commits receives all four gears. A request that cannot be fulfilled in full fails rather than silently issuing a partial withdrawal.
+
+| Event | Workshop owns | Reserved | Available |
+|---|---:|---:|---:|
+| Initial state | 10 | 4 | 6 |
+| First withdrawal commits | 6 | 4 | 2 |
+| Second request rejected | 6 | 4 | 2 |
+| Repair reservation released | 6 | 0 | 6 |
+
+The four withdrawn gears now belong to the successful recipient. The example has no production or consumption, so total ownership across the workshop and recipient remains ten. Releasing a reservation does not create new stock.
+
+A first-commit policy favors whoever reaches the service first. That may be acceptable for ordinary supplies but undesirable for a scheduled distribution of rare materials. Alternatives include advance allocations, a declared priority order or a simultaneous allocation round. Each changes when a player can rely on an expected share. Don't call a request a guaranteed allocation unless the system can honor it.
+
+Test both orderings of the two withdrawals and a repeated acknowledgment of the successful request. The losing participant should see that availability changed, not be accused of an invalid action merely for acting on an older display. Engineering determines atomic validation and duplicate handling; design owns the allocation contract, feedback and recovery options.
+
+See [[Game Design/Social and Community Systems Design/Guilds and Persistent Communities|Guilds and Persistent Communities]] for spending authority and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery|Conflict Resolution and Group Recovery]] for allocation disagreements.

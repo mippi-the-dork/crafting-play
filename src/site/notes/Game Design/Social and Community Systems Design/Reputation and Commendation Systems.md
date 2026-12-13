@@ -90,3 +90,23 @@ An experiment can separate exposure from incentives. In one prototype the thank-
 > Let people recognize a contribution without converting approval into access, currency or an obligation to reciprocate.
 
 Use [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]] for useful measures and [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the weighted population comparison]] for interpreting group differences. Keep recognition separate from policy enforcement and skill-based matchmaking.
+
+## Distinguish repeated appreciation from breadth of recognition
+
+Two players each receive twelve optional commendations over twelve eligible encounters. Player A receives all twelve from the same recurring partner. Player B receives one from each of twelve different partners. The total and observed rate are identical, but the records describe different patterns of interaction.
+
+| Observation | Player A | Player B |
+|---|---:|---:|
+| Commendations | 12 | 12 |
+| Distinct senders | 1 | 12 |
+| Largest sender's share | 100% | 8.3% |
+
+Breadth isn't proof of helpfulness either. A regular pair may genuinely enjoy supporting each other. Someone in a large public activity may naturally meet more people. A repeated sender is not sufficient evidence of abuse.
+
+Suppose a cosmetic reward requires five distinct senders. A cannot earn it through their usual partner alone, while B qualifies. That rule reduces the value of repeated votes for this reward, but also changes which social play patterns the game values. It may encourage players to abandon familiar groups or seek endorsements they don't otherwise want.
+
+A private thank-you can remain useful regardless of whether it counts toward a separate reward. Before creating that reward, compare its intended benefit with the extra pressure it introduces. Consider recognition for a specific contribution without a public counter, or eliminate the reward entirely.
+
+Test a stable pair, a large rotating group and a group that does not use the commendation interface. Record who can reasonably access recognition and whether any participant feels obliged to reciprocate. Review suspicious patterns in context rather than automatically penalizing a player for their relationship structure.
+
+Use [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems|Mentorship and Helping Systems]] to examine incentive effects and [[Game Design/Social and Community Systems Design/Community Health Measurement|Community Health Measurement]] to establish appropriate measurement boundaries.
