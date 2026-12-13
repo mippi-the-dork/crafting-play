@@ -3729,5 +3729,324 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional purpose addressed through examples, practical trade-offs and contextual connections."
     }
+  },
+  "Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions.md": {
+    "sha256": "ca6b722bc7727f361a689127b7a3f689a97c5947e4fc2536b3e6b3d0bd7d67e6",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes exposure, traversal eligibility, timing and recovery.",
+      "depth": "Hazard contract, overlapping conditions, safe interval boundaries, cumulative exposure.",
+      "application": "Two contaminated sections and alcove recovery deadline.",
+      "examples": "Two contaminated sections and alcove recovery deadline.",
+      "verification": "Pass 111 checked six exposure and deadline assertions; actual movement, hazard volumes and recovery readability untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Environmental State and Persistence.md": {
+    "sha256": "d3dc674fd32e5f63c8ed21f233e0301d88a53df3bcfa6f7bd580d6755e3f998c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates durable facts, derived conditions and one-time committed consequences.",
+      "depth": "Save ownership, reconstruction, irreversible changes, clock-derived access and persistent overrides.",
+      "application": "Flood barrier reinforcement, one-kit commitment and phase-dependent restoration.",
+      "examples": "Flood barrier reinforcement, one-kit commitment and phase-dependent restoration.",
+      "verification": "Pass 111 checked nine state and commitment assertions; actual save/load transactions, unload and reconstruction untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 3 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale.md": {
+    "sha256": "da9c1f9232c9b7fc846ce078baf6eeecf8f35ef0dd65b0b77d192621ef94b3fb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes historical evidence, discovery order and current access.",
+      "depth": "Connected locations, essential route information, optional interpretation and changed world evidence.",
+      "application": "Bridge failure and repair records, current route indicator.",
+      "examples": "Bridge failure and repair records, current route indicator.",
+      "verification": "Pass 113 checked chronology sorting in both orders; current-access independence illustrated but not tested in runtime or with participants.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Exploration Loops and Discovery.md": {
+    "sha256": "49db950e8c84a1c5d07c57fd240252c46184765fd30e59d7f4a9b032008a47e3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes discovery, recognition, application, travel cost and retained information.",
+      "depth": "Discovery transfer, return decisions, expected value and reflection.",
+      "application": "Expedition Return lab and lookout information-cost comparison.",
+      "examples": "Expedition Return lab and lookout information-cost comparison.",
+      "verification": "Pass 110 expected-cost calculations and pass 114 actual Expedition Return exports, terminal states and exact fuel boundaries checked; complete participant and browser testing not performed.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "2 external destinations inventoried; pass 115 records link reconciliation, but full source and claim review not independently established in this pass.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Interiors Exteriors and Vertical Worlds.md": {
+    "sha256": "ad8a7c30d9f6cc9a56b42c0178f2e8e287b67125a9126c7eb781eb5a61e6beef",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes horizontal proximity, layer identity and directed access.",
+      "depth": "Thresholds, floor cues, camera clearance, entrance-relative exit and restoration.",
+      "application": "Mill shared interior with west/east entry and independent roof exit.",
+      "examples": "Mill shared interior with west/east entry and independent roof exit.",
+      "verification": "Pass 112 seven independent entrance-context checks; actual loading, camera transitions and restore behavior untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation.md": {
+    "sha256": "fba109f0cf634505bdfcf4951e7715580a43209f3a30d3ef83edaa51161808cb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates orientation, destination recognition, local route choice and visibility.",
+      "depth": "Landmark scale, changing conditions, arrival direction and coverage.",
+      "application": "Fog coverage table and return approach.",
+      "examples": "Fog coverage table and return approach.",
+      "verification": "Pass 110 coverage calculations checked; actual geometry, camera visibility and navigation comprehension untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "7 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "1 external destinations inventoried; pass 115 records link reconciliation, but full source and claim review not independently established in this pass.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Macro Progression and World Gating.md": {
+    "sha256": "0c076802a006ef569a6d67249a253ec3dd7d0935ac1f29ded93b290393b34ea9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes individually affordable actions from complete objective feasibility.",
+      "depth": "Gate types, prerequisite cycles, return safety, optional spending and recovery.",
+      "application": "Power cells shared by optional archive and mandatory exit.",
+      "examples": "Power cells shared by optional archive and mandatory exit.",
+      "verification": "Pass 110 four resource-state graph checks; actual progression, traversal bypasses and recovery cues untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds.md": {
+    "sha256": "854c4fbdd387af049286c5eb7b8e067c1ae7fb592a7c9dbe47becaecb760db42",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes physical layout from activity-dependent practical connectivity.",
+      "depth": "Linear, hub, interconnected and open structures, arrival dependencies and resource capacity.",
+      "application": "Hub sample delivery with one to three carrying slots.",
+      "examples": "Hub sample delivery with one to three carrying slots.",
+      "verification": "Pass 109 independently computed six minimum-cost sample delivery configurations; actual travel, arrival behavior and production assumptions untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "8 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "1 external destinations inventoried; pass 115 records link reconciliation, but full source and claim review not independently established in this pass.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Regions Districts and Spatial Identity.md": {
+    "sha256": "54eed52ce327ade7ea13be9fcee4878ef9084bbbbabb0ad735ccc960b9230559",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes visual identity from recurring decisions and shared rules.",
+      "depth": "Region role, transition cues, directed and cost-based constraints.",
+      "application": "Canal access versus exposed ridge travel cost under adverse conditions.",
+      "examples": "Canal access versus exposed ridge travel cost under adverse conditions.",
+      "verification": "Pass 109 five feasibility assertions; actual threshold presentation and player interpretation untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "8 wiki occurrences resolve against current tree; 1 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Settlements and Points of Interest.md": {
+    "sha256": "bf688135ba10f18bf75c2f7893ee14581687b0ee86da6666b53e49a92ecd2c0d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes destination purpose, service coverage and journey feasibility.",
+      "depth": "Service circuits, placement, access, preparation deadlines and recovery.",
+      "application": "Northern and southern camp service coverage.",
+      "examples": "Northern and southern camp service coverage.",
+      "verification": "Pass 112 four shortest service preparation checks; actual movement, service availability and settlement experience untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "8 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "1 external destinations inventoried; pass 115 records link reconciliation, but full source and claim review not independently established in this pass.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
+  },
+  "Game Design/World Design and Environmental Systems/Systemic Environmental Interactions.md": {
+    "sha256": "9897372edad8afe3a7d4c240216bd97a661adeddb91eb31ae5efefc3b1593b76",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes simultaneous contributions, intermediate changes and committed state.",
+      "depth": "Shared resource budgets, cyclic propagation, ordering, clamping and notifications.",
+      "application": "Pump and inlet comparison across three water levels.",
+      "examples": "Pump and inlet comparison across three water levels.",
+      "verification": "Pass 111 six independent combined/sequential effect checks; actual event ordering, navigation and simultaneous requests untested.",
+      "readability": "Current headings and previous substantive editorial source reviews support instructional structure; rendered readability separately pending.",
+      "integration": "7 wiki occurrences resolve against current tree; 0 fragment occurrences match exact destination headings checked in pass 116.",
+      "references": "No attributed external source claims identified in reference inventory; original instructional reasoning and examples.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional purpose addressed through explanation, practical examples, trade-offs and contextual connections."
+    }
   }
 }

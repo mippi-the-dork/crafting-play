@@ -1681,6 +1681,149 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Environmental Hazards and Conditions.md",
+      "sha256": "ca6b722bc7727f361a689127b7a3f689a97c5947e4fc2536b3e6b3d0bd7d67e6",
+      "url": "/game-design/world-design-and-environmental-systems/environmental-hazards-and-conditions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Environmental State and Persistence.md",
+      "sha256": "d3dc674fd32e5f63c8ed21f233e0301d88a53df3bcfa6f7bd580d6755e3f998c",
+      "url": "/game-design/world-design-and-environmental-systems/environmental-state-and-persistence/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale.md",
+      "sha256": "da9c1f9232c9b7fc846ce078baf6eeecf8f35ef0dd65b0b77d192621ef94b3fb",
+      "url": "/game-design/world-design-and-environmental-systems/environmental-storytelling-at-world-scale/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Exploration Loops and Discovery.md",
+      "sha256": "49db950e8c84a1c5d07c57fd240252c46184765fd30e59d7f4a9b032008a47e3",
+      "url": "/game-design/world-design-and-environmental-systems/exploration-loops-and-discovery/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Interiors Exteriors and Vertical Worlds.md",
+      "sha256": "ad8a7c30d9f6cc9a56b42c0178f2e8e287b67125a9126c7eb781eb5a61e6beef",
+      "url": "/game-design/world-design-and-environmental-systems/interiors-exteriors-and-vertical-worlds/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation.md",
+      "sha256": "fba109f0cf634505bdfcf4951e7715580a43209f3a30d3ef83edaa51161808cb",
+      "url": "/game-design/world-design-and-environmental-systems/landmarks-and-large-scale-navigation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Macro Progression and World Gating.md",
+      "sha256": "0c076802a006ef569a6d67249a253ec3dd7d0935ac1f29ded93b290393b34ea9",
+      "url": "/game-design/world-design-and-environmental-systems/macro-progression-and-world-gating/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Open Linear and Hub-Based Worlds.md",
+      "sha256": "854c4fbdd387af049286c5eb7b8e067c1ae7fb592a7c9dbe47becaecb760db42",
+      "url": "/game-design/world-design-and-environmental-systems/open-linear-and-hub-based-worlds/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Regions Districts and Spatial Identity.md",
+      "sha256": "54eed52ce327ade7ea13be9fcee4878ef9084bbbbabb0ad735ccc960b9230559",
+      "url": "/game-design/world-design-and-environmental-systems/regions-districts-and-spatial-identity/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Settlements and Points of Interest.md",
+      "sha256": "bf688135ba10f18bf75c2f7893ee14581687b0ee86da6666b53e49a92ecd2c0d",
+      "url": "/game-design/world-design-and-environmental-systems/settlements-and-points-of-interest/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Systemic Environmental Interactions.md",
+      "sha256": "9897372edad8afe3a7d4c240216bd97a661adeddb91eb31ae5efefc3b1593b76",
+      "url": "/game-design/world-design-and-environmental-systems/systemic-environmental-interactions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
