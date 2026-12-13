@@ -131,3 +131,24 @@ flowchart TD
 Define whether the losing player sees an attempted grab, a brief pending state or a rejection cue. Don't promise the item in a permanent inventory display before the result is established unless the feature has a clear reconciliation policy.
 
 Test near-simultaneous requests under representative network conditions with engineering and QA. Verify that exactly one grant exists and both players eventually agree on ownership. This diagram specifies an outcome, not a transport or replication architecture.
+
+## Test the age of the information used for a decision
+
+A cooperative transport game shows the next departure window to both players. A route report is generated at simulation time 1000 ms and remains useful for 200 ms. A participant needs 80 ms after seeing it to choose and submit an action. Assume submission then takes 40 ms to reach the authority, with no other processing or presentation delay.
+
+| Report delivery delay | Report age at accepted request arrival | Within the example window? |
+|---:|---:|---|
+| 20 ms | 140 ms | Yes |
+| 60 ms | 180 ms | Yes |
+| 80 ms | 200 ms | No |
+| 100 ms | 220 ms | No |
+
+This fixture uses an end-exclusive window: the request must arrive before simulation time 1200 ms. The 80 ms delivery delay leaves enough time for the participant to submit, but not enough for the request to reach the authority before expiry.
+
+The relevant question is not simply whether the report arrives. It is whether the participant receives information early enough to make the intended decision under the actual evaluation rule.
+
+A game could publish the report earlier, extend the window, allow a fresh request for current information or use another agreed timing contract. Those alternatives affect the mechanic differently. Do not treat the values in this example as recommended network budgets.
+
+Ask engineering to establish which clocks and events are comparable. Designers should not subtract unrelated client timestamps as though they share a common timebase. QA can then record the observed delivery, input and authoritative resolution against the agreed fixture.
+
+See [[Game Design/Multiplayer Design/Player Communication|information lifetime]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing contracts]].

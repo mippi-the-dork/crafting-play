@@ -106,3 +106,23 @@ Test result submission, voluntary rematch and returning to a party after a match
 Use [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] to write the boundaries.
 
 For shared and single-player activity boundaries, see [[Game Design/Core Mechanics and Systems Design/Game Modes and Activity Transitions|Game Modes and Activity Transitions]].
+
+## Separate a participant's seat from their permission to act
+
+A two-player repair session allows a substitute to control an absent participant's technician. The original participant retains their seat during the reconnect window. The substitute does not acquire permanent ownership of that seat.
+
+Suppose a repair takes three seconds. The substitute starts it at time zero, and the original participant reconnects at time two. Choose a handoff rule before implementing the transition.
+
+| Handoff policy | Repair at time three | Returning participant |
+|---|---|---|
+| Cancel uncommitted repair | Not completed | Can start another action after handoff |
+| Finish the current repair before handoff | Completed once | Waits until the repair resolves |
+| Transfer control of the in-progress repair | Completes if its requirements remain satisfied | Continues the existing action |
+
+Each policy can be reasonable, but they offer different recovery experiences. Under the second policy, the original participant regains admission immediately while control remains temporarily with the substitute. Under the third, the repair must retain its original identity rather than creating another request for the same effect.
+
+Specify who can start a new action during the handoff. If a substitute begins another repair after the returning player has reclaimed control, that request should not be accepted under a single-controller rule. An already committed result, however, should remain part of the shared session.
+
+Test the returning participant immediately before completion, at completion and afterward. Check the current objective, control permissions and resource costs from both perspectives. Work with engineering on the transfer mechanism and QA on interruption fixtures.
+
+See [[Game Design/Multiplayer Design/Team Composition and Player Roles|role responsibilities]] and [[Game Design/Multiplayer Design/Network-Aware Game Design|authoritative action contracts]].

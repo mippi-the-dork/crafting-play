@@ -165,3 +165,28 @@ Return to the original Operator-first rule. Suppose each role can lock one reque
 | Final round closes | Reject further requests |
 
 Test the timeout while a player is disconnected and while both players are connected but decide slowly. Check if waiting deliberately can reveal information or change the already locked action. See [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] and [[Game Design/Multiplayer Design/Network-Aware Game Design\|Network-Aware Game Design]].
+
+## Exercise: combine the cargo limit with reversed resolution
+
+Use the reduced cargo capacity of one from the earlier exercise. Enumerate both resolution orders independently while retaining the original initial state, four-round limit and delivery target. Try to predict whether a successful strategy exists in each version before revealing the counts.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> | Result | Operator first | Courier first |
+> |---|---:|---:|
+> | Reachable terminal states | 18 | 15 |
+> | Winning terminal states | 2 | 0 |
+> | All request histories | 6561 | 6561 |
+> | Histories with all requests accepted | 1112 | 942 |
+> | Winning request histories | 18 | 0 |
+> | Winning histories with all requests accepted | 8 | 0 |
+>
+> With capacity one, two deliveries in four rounds require the Courier to alternate Gather, Deliver, Gather, Deliver. No Gather can be wasted. Courier-first resolution means calibration and sufficient battery must already exist before the second-round delivery. The Operator has only the first round to prepare both requirements. Charging leaves calibration incomplete; calibrating spends the initial battery. Waiting satisfies neither requirement. The second-round delivery cannot succeed.
+>
+> Operator-first resolution permits the Operator to supply the missing requirement in round two. The original plans still work.
+
+The impossibility follows from the combined rules, not from either change alone. Courier-first resolution remains solvable with the original capacity two. Capacity one remains solvable with Operator-first resolution.
+
+Try increasing the round limit or changing the initial battery as a separate experiment. Predict which dependency is relaxed and enumerate the resulting model before claiming the change restores completion.
+
+Use [[Game Design/Multiplayer Design/Cooperative Game Mechanics|cooperative dependencies]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|solution space analysis]] to examine whether a buffering restriction supports the intended coordination or accidentally removes all valid plans.

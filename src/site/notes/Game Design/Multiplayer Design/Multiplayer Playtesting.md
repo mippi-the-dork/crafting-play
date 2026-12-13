@@ -83,3 +83,23 @@ If a player claims an item and sees it vanish, record the action on their screen
 For group-level questions, report group-level observations. If you have four teams of three, that's four team outcomes, not twelve independent team outcomes. Individual opinions are still valuable, but interactions within a team affect them.
 
 Use [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]] to build repeatable edge cases, and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]] to separate what someone did from why you think they did it.
+
+## Measure recovery at the session level
+
+Imagine eight cooperative test sessions that each encounter one scripted participant interruption. Four recover and finish, two recover but fail the gameplay objective, and two cannot resume. All eight use the same fictional interruption fixture.
+
+| Outcome | Sessions |
+|---|---:|
+| Resumed and completed | 4 |
+| Resumed and failed objective | 2 |
+| Unable to resume | 2 |
+
+Six of eight sessions resume. Four of those six complete the objective. The overall completion count is four of eight. These measurements describe different stages: recovery, success after recovery and success across all interrupted sessions.
+
+A report that only examines resumed sessions would omit two important failures. A report that treats every objective failure as a failed reconnection would also be misleading.
+
+These counts are invented, not a measure of a real service. In an actual study, record why a session did not resume, whether the group chose to leave, and whether the expected interruption policy was available. Observe whether the returning participant can understand what happened during their absence and whether the remaining group can continue useful play.
+
+Use a separate uninterrupted baseline to investigate whether the resumed sessions differ in gameplay difficulty. Rotate the affected role when possible. Repeated tests with the same group may reveal a reproducible defect but are not independent samples of audience behavior.
+
+Agree with engineering and QA on the supported interruption conditions before defining success. See [[Game Design/Multiplayer Design/Multiplayer Session Design|session recovery]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
