@@ -92,3 +92,21 @@ A valid start and end transform do not establish a valid path between them. Use 
 - Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
 
 [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]] help specify the physical rules that a spatial puzzle depends on.
+
+## Test the clearance of an entire rotation
+
+A rectangular object is two units long and one unit wide. The player must rotate it through 90 degrees about its center inside a square staging area. Assume the object stays horizontal, its center stays fixed at the center of the area, and touching the boundary is allowed.
+
+At an angle of zero degrees, the object's axis-aligned width and height are two and one. At 45 degrees, both are three divided by the square root of two, or approximately 2.121 units. At 90 degrees, they are one and two.
+
+| Square area side | Start fits? | End fits? | Entire centered rotation fits? |
+|---:|---|---|---|
+| 2.00 | Yes | Yes | No |
+| 2.15 | Yes | Yes | No |
+| 2.24 | Yes | Yes | Yes |
+
+The maximum width during the rotation occurs at approximately 26.565 degrees, not 45 degrees. The maximum height occurs at approximately 63.435 degrees. Both maxima equal the square root of five, approximately 2.236 units. Checking just the endpoints and the halfway angle would incorrectly approve the 2.15-unit area.
+
+This is a rigid rectangle in an idealized two-dimensional fixture. It does not account for character clearance, collision margins, translation during rotation or the way the actual interaction chooses a pivot. Allowing a different maneuver may change feasibility.
+
+Specify which maneuver is intended and whether alternative maneuvers should work. Verify the actual swept volume in a greybox rather than treating this estimate as proof of collision behavior. See [[Game Design/Mathematics for Game Designers/Geometry Bounds and Intersection Tests|bounds and intersection tests]] and [[Game Design/Level and Encounter Design/Spatial Metrics and Gameplay Geometry|spatial metrics]].

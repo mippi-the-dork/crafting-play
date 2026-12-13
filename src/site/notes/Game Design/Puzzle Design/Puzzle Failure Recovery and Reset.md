@@ -122,3 +122,21 @@ Suppose the two preparations take 30 seconds each and the final experiment takes
 The difference is useful when the earlier work no longer contributes to reasoning. It may be less appropriate when the challenge is committing to an entire plan without revision.
 
 See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation|productive failure]] and [[Game Design/Technical Game Design/Game State Across Saves and Sessions|persistent state]].
+
+## Specify what happens to delayed consequences after a reset
+
+A puzzle has a control that schedules a gate-opening event two seconds later. Reset restores the gate to closed. The player activates the control at time zero, resets at time one, and activates the control again at time 1.5.
+
+| Time | Event | Expected gate state |
+|---:|---|---|
+| 0 | First activation schedules opening at 2 | Closed |
+| 1 | Reset invalidates first attempt | Closed |
+| 1.5 | Second activation schedules opening at 3.5 | Closed |
+| 2 | Old event becomes due | Closed |
+| 3.5 | Current event becomes due | Open |
+
+Canceling scheduled events is one possible implementation. Another is associating each event with the attempt that created it and rejecting events belonging to an obsolete attempt. In either case, the first event must not open the gate during the second attempt.
+
+Test reset before the event, at the exact event boundary and after the event has been processed. Specify the ordering when reset and completion occur together. If completion is durable, an already committed reward must not be granted again merely because the physical puzzle is replayed.
+
+The expected player-facing behavior is the design contract. Engineering determines how to implement cancellation or attempt ownership, especially when save restoration or multiplayer is involved. See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing boundaries]].

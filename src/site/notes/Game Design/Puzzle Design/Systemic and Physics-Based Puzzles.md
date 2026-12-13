@@ -119,3 +119,20 @@ The example assumes angles near 30 degrees. A general angular comparison needs t
 If the receiver must remain aligned for a duration, define what happens when the beam briefly leaves the accepted region. A continuous hold, an accumulating timer and a latched completion are different contracts.
 
 Test boundary values and representative control increments. Don't use the paper tolerance as proof of physics or floating-point behavior in the engine. See [[Game Design/Mathematics for Game Designers/Trigonometry Angles and Circles|angles]] and [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries|timing]].
+
+## Separate activation hysteresis from permanent completion
+
+A reusable platform controls a gate using an authored supported-load value. Unlike the earlier latched platform, this gate can close again. It opens at ten units or more and closes below eight units. Between eight and ten, it retains its previous state. Assume instantaneous evaluation and no hold timer for this fixture.
+
+| Load | Gate initially closed | Gate initially open |
+|---:|---|---|
+| 7 | Closed | Closed |
+| 8 | Closed | Open |
+| 9 | Closed | Open |
+| 10 | Open | Open |
+
+The separation between the opening and closing thresholds is hysteresis. It can prevent rapid switching when the measured load fluctuates near ten. Starting closed, the sequence 10, 9, 10, 8, 7 opens the gate on the first sample and closes it on the last. A single threshold of ten would produce four state changes over the same sequence.
+
+This choice changes the puzzle's rules, not just its visual polish. A player can maintain an already-open gate with nine units even though nine cannot open a closed gate. If the intended challenge requires ten units throughout traversal, this policy changes that requirement. Communicate the difference or choose another stabilization method.
+
+Separate transient activation from durable objective completion. Test both initial gate states and both exact thresholds, then test the actual measurement and feedback at supported simulation rates. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|state information]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|recovery contracts]].
