@@ -125,3 +125,22 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 - Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
+
+## Define when a successful result is no longer sufficient
+
+A maintenance mission requires a pump to be operational when a supply vessel arrives. The player can repair the pump, but a later outage can disable it again. The vessel arrives only once during this mission. The designer needs to distinguish a historical repair from the condition required at arrival.
+
+| Events before arrival | Pump operational at arrival? | Mission succeeds? |
+|---|---|---|
+| No repair | No | No |
+| Repair | Yes | Yes |
+| Repair, outage | No | No |
+| Repair, outage, repair | Yes | Yes |
+
+This mission is about providing a working service at a particular moment, not simply performing a repair once. The initial repair can satisfy a preparation task without satisfying the final mission condition. If the pump fails again, the player needs updated guidance and a reasonable opportunity to respond if recovery is intended.
+
+Define when the mission evaluates its outcome and whether that outcome remains committed after the vessel departs. In this example a subsequent outage does not retroactively change the result. A different mission about maintaining the service over a longer period would need a different success condition.
+
+Test arrival while a repair is in progress, not just before and after a completed repair. Agree on which event takes precedence if restoration and arrival occur together. Design establishes the required behavior; engineering determines how the events are processed reliably.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest state]] to distinguish historical achievements from current conditions and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|environmental persistence]] to specify how the pump behaves outside the immediate mission.

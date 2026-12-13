@@ -96,3 +96,22 @@ Test the same objective with markers hidden, if that's a supported option, and w
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised edition (2013).
+
+## Distinguish a blocked objective from a completed objective
+
+A transport quest asks the player to deliver a sealed package to a courier. The courier can temporarily leave the station. Delivery requires both possession of the package and the courier's presence. Once delivery is accepted, it remains complete even if the courier subsequently leaves.
+
+| Delivery committed | Package held | Courier present | Current guidance |
+|---|---|---|---|
+| No | No | Yes or no | Obtain the package |
+| No | Yes | No | Courier unavailable; use the documented recovery option |
+| No | Yes | Yes | Deliver the package |
+| Yes | No | Yes or no | Delivery complete |
+
+The absence of an available delivery interaction does not mean the objective has been achieved. Conversely, a completed delivery should not revert to an incomplete task merely because the recipient is no longer present.
+
+Decide how the player can recover from the temporary blockage. If the courier follows a known schedule, communicate the next opportunity where appropriate. If an alternate recipient is supported, explain that route. If the courier cannot return, define an actual failure or replacement objective rather than leaving the player with a permanent waiting instruction.
+
+Keep map markers and interaction prompts consistent with the current guidance. A marker may identify the meeting place rather than the courier's current position, but it should make that distinction clear.
+
+Test the courier leaving before the player arrives, returning while the journal is open, and leaving after completion. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest state]] and [[Game Design/AI and NPC Behavior Design/AI and World System Integration|NPC availability]].

@@ -108,3 +108,23 @@ For translation-sensitive dialogue timing and rule meaning, see [[Game Design/Ga
 - inkle, *Writing with Ink* and *Running Your Ink*.
 
 [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|Social NPCs and relationships]] explores the facts, relationships and availability that can inform dialogue selection.
+
+## Separate a line being selected from a fact being delivered
+
+A dispatcher can tell the player the location of a replacement fuse. The conversation has three stages: introduction, location information and closing remarks. The player may leave after any stage. The location fact becomes available when the location information is delivered through the supported presentation, and a persistent journal entry is then created.
+
+| Last stage delivered | Location recorded? | Return interaction |
+|---|---|---|
+| Introduction | No | Offer the location information again |
+| Location information | Yes | Offer a reminder if requested |
+| Closing remarks | Yes | Offer a reminder if requested |
+
+Selecting the original question does not establish that the location was communicated. Similarly, requiring the closing remarks to finish before recording information can make the journal disagree with something the player has already learned.
+
+Define how skipping works. In this fixture, skipping directly past the location line creates the same journal entry, making the required information retrievable without forcing the player to listen to the performance. Leaving before the information is delivered does not create that entry.
+
+Test interruption before delivery, after delivery and during closing remarks. Also test skipping and reopening the conversation. The location record should be created at most once. The player must retain access to the information when it is required by progression.
+
+A recorded fact establishes availability, not comprehension. A player may still misunderstand the location. Test that separately instead of assuming the journal flag proves the dialogue was understood.
+
+Use [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective communication]] and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessible presentation]] to establish equivalent information delivery.

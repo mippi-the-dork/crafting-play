@@ -158,3 +158,23 @@ Retrospective credit is a design choice. A quest requiring the player to escort 
 In the dependency exercise, enable both Key requires power and Power requires key. Predict which objectives are reachable before attempting any action. Remove one dependency and repeat. This exposes a prerequisite cycle, but it doesn't test facts established before acceptance: that requires a separate activation fixture.
 
 See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save behavior]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective communication]].
+
+## Check whether satisfying one prerequisite invalidates another
+
+A quest requires the player to obtain two access credentials before entering a restricted area. The first credential costs one authorization token. The second costs two. The player begins with two tokens, and no further tokens can be earned during the quest. Neither credential can be exchanged or surrendered for a refund.
+
+| Acquired credential | Remaining tokens | Other credential affordable? |
+|---|---:|---|
+| Neither | 2 | Either individually |
+| First | 1 | No |
+| Second | 0 | No |
+
+Both credentials appear reachable when examined separately from the initial state. A dependency graph that treats each prerequisite as a permanent fact obtainable without cost might therefore approve the quest. But no legal sequence can establish both facts together.
+
+Include the remaining token balance in the state model. From the initial state there are only three reachable configurations before the attempted entry: neither credential, the first credential, or the second credential. The goal is unreachable.
+
+Try increasing the starting budget to three. Both acquisition orders now reach the same state containing both credentials and zero tokens. The original prerequisite structure has not changed; the resource constraint has.
+
+This distinction matters when several quests draw from the same inventory, reserve an exclusive NPC or consume an opportunity. Reachability of individual requirements is not proof that their conjunction is reachable. Validate combinations under the actual commitment and resource rules.
+
+See [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|solution spaces]] and [[Game Design/Procedural Content Design/Procedural Mission Design|procedural mission design]] for related validation of mutually constrained actions.
