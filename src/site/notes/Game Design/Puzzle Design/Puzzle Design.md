@@ -71,7 +71,7 @@ The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine 
 
 - Scott Kim, [*The Puzzlemaker's Survival Kit: Principles, Case Studies and Design Process*](https://gdcvault.com/play/1022731/The-Puzzlemaker-s-Survival-Kit), GDC (2003).
 - Jesse Schell, [*The Art of Game Design: A Book of Lenses*](https://www.oreilly.com/library/view/the-art-of/9781466598645/), second edition (2014).
-- Jeremy Gibson Bond, *Introduction to Game Design, Prototyping, and Development*, second edition (2017).
+- Jeremy Gibson Bond, [*Introduction to Game Design, Prototyping, and Development*](https://www.informit.com/store/introduction-to-game-design-prototyping-and-development-9780134659862), second edition (2017).
 
 A puzzle that works in isolation still needs to survive integration into its level. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps define that evidence.
 

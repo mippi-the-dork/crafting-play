@@ -2256,7 +2256,7 @@
     },
     {
       "note": "Game Design/Puzzle Design/Puzzle Design.md",
-      "sha256": "0a2d9e100b33d61daea47fcbea87f4dd5f3f7e53cd052f36ab3cd39a48472430",
+      "sha256": "dc2683a9151382a13b7e46148aec113db17a37e6d14eab4066220c38794c9528",
       "url": "/game-design/puzzle-design/puzzle-design/index.html",
       "checks": [
         "heading hierarchy",
@@ -2297,6 +2297,110 @@
       "note": "Game Design/Puzzle Design/Puzzle Failure Recovery and Reset.md",
       "sha256": "2da535f3a04104759958984d80cbb9f69b3ecc2f7d2aa81cb7286859fec9fa5f",
       "url": "/game-design/puzzle-design/puzzle-failure-recovery-and-reset/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Hint Systems.md",
+      "sha256": "c2a6972124217979875bd78c539b84a651e9848cfe04b4106f8808a3e8d0b9f0",
+      "url": "/game-design/puzzle-design/puzzle-hint-systems/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Playtesting.md",
+      "sha256": "1bd15a8183dbbb1e5b5110e756860f9482ebd98e48aa21ec32e5a1b16cb314db",
+      "url": "/game-design/puzzle-design/puzzle-playtesting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces.md",
+      "sha256": "3d10e84b498615762b8671a279d1cf8aedc710b9f8760f6d1ed9bbb59f09ff9c",
+      "url": "/game-design/puzzle-design/puzzle-rules-constraints-and-solution-spaces/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Reasoning Discovery and Experimentation.md",
+      "sha256": "20bbc46c1d8160ea9469a78bca2b97ac8bccf12eff85cf7b6b0d6d62ba7f4a1d",
+      "url": "/game-design/puzzle-design/reasoning-discovery-and-experimentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Spatial and Environmental Puzzles.md",
+      "sha256": "a016224e90ff8eefbec345afa8d3ac906bc4937ea083b2b7f79c99f773a8846c",
+      "url": "/game-design/puzzle-design/spatial-and-environmental-puzzles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Systemic and Physics-Based Puzzles.md",
+      "sha256": "668b08197770e3ed4cc3b1b728a2e78e8d748c261047e9d4de9d18a83d5ece3d",
+      "url": "/game-design/puzzle-design/systemic-and-physics-based-puzzles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Teaching Puzzle Mechanics.md",
+      "sha256": "afd0639cbb0d24ac73eb2b8722acecea1c08880d2eba962ba55dde494a9993c1",
+      "url": "/game-design/puzzle-design/teaching-puzzle-mechanics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits.md",
+      "sha256": "9066490689a5b2eb14950830159116ee195e58cdd8e4143c5a0684333b40754c",
+      "url": "/game-design/puzzle-design/unintended-solutions-and-puzzle-exploits/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
