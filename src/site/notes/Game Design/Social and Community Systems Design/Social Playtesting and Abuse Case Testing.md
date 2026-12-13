@@ -115,3 +115,26 @@ Start with two synthetic members and one synthetic officer. Each member contribu
 Repeat with the officer absent, with a request arriving during approval, and after a permissions change. Use scripted accounts and fictitious identities; don't recruit someone to endure actual harassment or reveal private player information. A failed case is evidence about the product, not a judgment of the tester.
 
 Link the result to the relevant [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|ownership specification]] and record the safeguard that failed rather than only the visible symptom.
+
+## Distinguish a test that fails from a test that never exercised the promise
+
+A fictional game promises that blocking an account cancels a pending assistance offer. A regression test creates an offer, blocks the sender and checks that there is no pending offer. It passes. However, the offer might never have been created because the test accounts were outside the permitted interaction range.
+
+A useful fixture establishes that the relevant action was possible before testing the protection.
+
+| Stage | Required evidence |
+|---|---|
+| Establish | Both accounts eligible and within range |
+| Positive control | Valid offer becomes pending |
+| Intervention | Recipient blocks sender |
+| Check | Pending offer no longer authorizes assistance |
+| Negative control | Delayed acceptance cannot authorize assistance |
+| Unrelated control | Recipient can still use ordinary movement |
+
+If the positive control fails, the fixture is inconclusive for the cancellation promise. Investigate the setup rather than counting the missing offer as evidence of safety. If the protection works but movement fails, record a separate regression against unrelated gameplay.
+
+Create a deliberately defective version of the toy state model in which a block fails to cancel a pending offer. The regression check should detect it. This is a useful way to examine whether the test distinguishes the intended rule from a plausible implementation defect. Do not introduce defective protections into a live environment.
+
+Record the source revision, initial state, action order and observations that support each outcome. Distinguish passed, failed, inconclusive and not run. A specification review can establish that the expected rule is clear, but cannot establish that the actual service enforced it.
+
+Use synthetic identities and approved environments, and arrange specialist involvement where safety or privacy is at issue. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|Social Safety Defaults and Privacy]] for the policy and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] for the relevant permission transitions.

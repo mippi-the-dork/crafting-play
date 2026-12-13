@@ -101,3 +101,27 @@ Run a new activity from the original zero-token state. For this exercise, a cont
 The accepted contribution from A stays valid despite the block and departure. C completes the repair. A and C receive their earned tokens exactly once. B doesn't have to accept help or interact with A to participate, but the activity closes before B contributes.
 
 Test a block arriving before an acceptance, after an acceptance and during a help action. For simultaneous operations, choose an authoritative order and define which state changes remain committed. Check the permission and grant records separately. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering\|Events Messages and Gameplay Ordering]].
+
+## Extend Harbor Crew with an explicit recovery outcome
+
+The original activity closes successfully when two distinct players contribute. A contributes, then B and C leave without contributing. No remaining participant can provide a second distinct contribution. The original reward rule is clear, but the activity no longer has a reachable success state under its current membership.
+
+For this paper exercise, add a separate recovery rule without changing the original successful completion rule. Leaving is permanent for this variant, no replacement can join, and the service checks recovery after every accepted contribution or departure. An open activity closes as incomplete when the number of accepted contributors plus remaining eligible noncontributors is less than two. Incomplete closure grants no completion tokens; previously accepted contributions remain in the activity record.
+
+| State | Accepted | Remaining eligible noncontributors | Outcome |
+|---|---:|---:|---|
+| Initial | 0 | 3 | Open |
+| A contributes | 1 | 2 | Open |
+| B leaves | 1 | 1 | Open |
+| C leaves | 1 | 0 | Incomplete |
+| Alternative: C contributes before leaving | 2 | 0 | Complete, A and C receive tokens |
+
+The alternative branches from the state after B leaves. Once closed, neither outcome can be reopened by a delayed contribution. The example concerns the original completion tokens, not ownership or consumption of repair materials; a version that consumes personal resources needs its own explicit refund or compensation policy.
+
+Try every combination of contribution, departure and skipping in a fixed A, B, C order. Then repeat with each of the six account orders. Check that successful closure awards exactly two tokens, incomplete closure awards none, and accepted contributions never disappear. A skipped opportunity does not mean the player has left; an open activity may remain viable even when the trace ends.
+
+> [!EXAMPLE]- Reveal one expected result
+>
+> A contributes, B leaves and C skips. The activity remains open because C is still eligible to contribute. A timeout would require a separate rule; it is not established by this fixture.
+
+Compare the recovery variant with an alternative that allows replacements. Consider what each does to willingness to contribute early, the cost of waiting and the clarity of the activity's outcome. See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency|Interdependence and Shared Agency]] for participation dependencies and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery|Conflict Resolution and Group Recovery]] for viable fallback outcomes.

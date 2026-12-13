@@ -88,3 +88,24 @@ Assign comparable groups to the variants and rotate their starting roles. Ask th
 > Sometimes the best decision is to wait, hold a position or avoid a fight. A metric that rewards only visible actions may encourage players to create problems in order to solve them.
 
 Jeffrey Lin's [*Enhancing Sportsmanship in Online Games*](https://www.gdcvault.com/play/1020389/Enhancing-Sportsmanship-in-Online) (GDC 2014) is a publicly available developer talk on facilitating positive interactions. The escort test here is a separate design exercise, not a reproduction of Riot's study.
+
+## Make a conceded contest a legitimate outcome
+
+A fictional team contest has five minutes remaining. One team is far behind and wants to end the match. Its members disagree about whether the remaining time is useful practice or an unwanted commitment. The game needs to distinguish a legitimate concession from an individual abandoning the match.
+
+For this exercise, each team has four players. After a declared checkpoint, three affirmative votes can concede on behalf of the team. The opponent receives the win under the normal contest rules. Abstentions are not approvals, and a failed proposal cannot immediately be reopened.
+
+| Responses | Contest outcome |
+|---|---|
+| Three yes, one no | Concession |
+| Two yes, two no | Continue |
+| Two yes, two abstain | Continue |
+| Four abstain | Continue |
+
+The numbers are illustrative policy choices. A concession should not automatically label a player unsporting, and a vote to end a contest should not become a vote to punish a teammate. Preserve the official result separately from any authorized conduct review.
+
+Consider the incentives introduced by rewards. If conceding grants the same repeatable participation reward as playing a full match, a coordinated group may have reason to concede immediately whenever the checkpoint allows. If conceding removes every previously earned reward, players may feel compelled to remain in an unproductive contest. Evaluate both behaviors alongside legitimate reasons to leave.
+
+Test the losing team's ability to initiate and decline a concession without exposing unnecessary individual voting details. Test the winning team's result screen and a player who needs personal protection regardless of the vote. A respectful conclusion does not require mandatory post-match contact.
+
+See [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery|Conflict Resolution and Group Recovery]] for scoped group decisions and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals|Reporting Moderation and Appeals]] for independent conduct review.
