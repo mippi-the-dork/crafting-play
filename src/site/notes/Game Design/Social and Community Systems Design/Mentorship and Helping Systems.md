@@ -103,3 +103,24 @@ Offer a distinction between explaining, demonstrating and completing the action 
 Test a mentor who moves too quickly, a learner who wants to retry and a learner who explicitly requests completion help. These are different legitimate needs. Record independent performance afterward only when learning was the stated objective.
 
 See [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|testing understanding]].
+
+## Escalate assistance without replacing the learner's decision
+
+A learner is practicing a repair puzzle with three controls. Their goal is to identify which control releases pressure before opening a valve. The mentor knows the solution. Repeated failure can justify offering more help, but it does not authorize the mentor to take over.
+
+| Requested help | Mentor action | Decision retained by learner |
+|---|---|---|
+| Direction | Identify the relevant gauge | Interpret the reading and select a control |
+| Explanation | Describe the pressure rule | Apply the rule to the current arrangement |
+| Demonstration | Solve a separate practice fixture | Apply the demonstrated method independently |
+| Completion | Perform an agreed action in the live fixture | Decide whether to delegate and what to do next |
+
+Treat these as options rather than mandatory stages. An experienced player with an unfamiliar interface might want a demonstration immediately. Someone who already understands the rule may only need an accessibility adjustment. Assistance level is not a ranking of player competence.
+
+Suppose the learner permits direction but rejects explanation. The mentor may offer explanation again only according to the agreed prompting policy; a failed attempt is not permission to reveal the answer. If the learner later requests demonstration, use a resettable example that preserves their live attempt. If they revoke help before a pending intervention, reject that intervention rather than treating the earlier request as permanent authorization.
+
+In a playtest, give the learner a different arrangement with the same pressure rule afterward. Record whether they identify the gauge, interpret it and choose the correct control. Keep accessibility supports in place. Independent performance means no mentor supplying the decision, not removing tools a player needs to access the task.
+
+Compare requested help, actual assistance and retained decisions. If mentors consistently supply more than requested, inspect the available actions, feedback and rewards before attributing the problem solely to their behavior.
+
+See [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] for revocation and [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging|Community Onboarding and Belonging]] for making help discoverable without making it obligatory.

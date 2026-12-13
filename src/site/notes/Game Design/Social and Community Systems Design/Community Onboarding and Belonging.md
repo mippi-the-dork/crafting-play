@@ -94,3 +94,25 @@ Evidence of a voluntary next interaction:
 Test whether players choose a suitable activity and can explain the group rules, not whether they always accept an invitation. More invitations accepted does not automatically mean better belonging.
 
 Link to [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity#Specify ready-state changes\|the party state test]] when defining the join flow and [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] for protective defaults.
+
+## Don't confuse joining with finding a suitable group
+
+A community discovery screen can improve its join conversion while making the experience worse for newcomers. Imagine two versions of a lobby, each tested with 100 eligible participants who see the screen once. Version A emphasizes a prominent join button. Version B previews the activity's commitment and makes declining equally easy.
+
+These are invented observations for an exercise, not measured player behavior.
+
+| Observation | Version A | Version B |
+|---|---:|---:|
+| Players who join | 80 | 60 |
+| Joined players who report a suitable activity | 40 | 45 |
+| Players who decline | 20 | 40 |
+
+Version A has an 80% join rate; version B has a 60% join rate. Among joiners, the reported suitability rates are 50% and 75%. Across all exposed players, the rates of joining and reporting a suitable activity are 40% and 45%.
+
+Which version is preferable depends on the design objective. Neither table tells us whether declining players understood the choices, whether reporting was affected by social pressure, or whether people who joined felt able to leave. It also doesn't establish that the interface caused the difference.
+
+Run a follow-up task with people who decline: ask them to find another activity, explain its requirements and identify how they would exit. Offer a private way to report mismatched expectations. Avoid collecting unnecessary personal information merely to measure belonging.
+
+When you compare versions, keep the denominator visible. Measure understanding, appropriate selection and voluntary return separately from initial conversion. A player who knowingly chooses solo play may be an onboarding success even though they never join a group.
+
+See [[Game Design/Social and Community Systems Design/Social Design Fundamentals|Social Design Fundamentals]] for individual and collective benefit, and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] for the difference between an invitation and a commitment.

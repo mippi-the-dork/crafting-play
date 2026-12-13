@@ -91,3 +91,24 @@ flowchart TD
 Define the fallback for a guild with only one officer or no eligible officers. Requiring two votes without an escape route can permanently disable a group. A support-assisted recovery path is one option, but discuss its cost and verification requirements with support before promising it. A small group may instead be able to create a replacement guild without losing personal progress.
 
 Design owns the permission contract, readable status and consequences for players. Service engineering owns authoritative membership and permission enforcement. Community and support teams own the policies for investigating contested ownership. Give them an audit record of the request, approvals and completed transfer without exposing personal account details to other members.
+
+## Check whether the group can still govern itself
+
+A permission structure can be secure against unauthorized changes and still leave a community unable to function. Consider a guild that requires two distinct eligible officers to approve a workshop expenditure. It has three officers at launch, but the number of active officers gradually falls.
+
+| Eligible officers available | Distinct approvals required | Expenditure possible |
+|---:|---:|---|
+| 3 | 2 | Yes |
+| 2 | 2 | Yes |
+| 1 | 2 | No |
+| 0 | 2 | No |
+
+This example assumes all available officers agree. Availability is not agreement, and an offline officer need not lose their permissions merely because they are temporarily unavailable.
+
+Separate routine operations from exceptional changes. Members might be able to schedule an ordinary expedition without approval, while disposing of communal property requires a quorum. A narrow spending allowance can preserve ordinary workshop use without allowing one person to liquidate the group's assets. For example, an authorized officer may spend at most three communal materials per day on predefined repairs. A request for four must use the higher approval path rather than being split to evade the limit.
+
+Decide what happens when the quorum cannot be reached. A recovery procedure might include an inactivity threshold, a protected review period or a support-assisted transfer. Don't silently lower the quorum when an officer leaves; doing so may change the agreement under which members contributed property.
+
+Exercise this policy with a two-member guild, a large guild with inactive officers and a guild whose members dispute a proposed transfer. Record which ordinary operations still work and which exceptional operations remain blocked. The goal is to preserve useful participation without undermining custody of shared assets.
+
+See [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity|Party Formation and Group Continuity]] for temporary group authority and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] for permission boundaries.

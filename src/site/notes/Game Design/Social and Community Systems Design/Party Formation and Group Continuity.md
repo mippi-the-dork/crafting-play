@@ -109,3 +109,24 @@ Expected player feedback:
 Run the fixture again with leader departure, a failed search and a disconnect after a match actually starts. A party may reserve a slot while a match has different reconnect rules. Specify both rather than assuming they are interchangeable.
 
 See [[Game Design/Multiplayer Design/Multiplayer Session Design\|Multiplayer Session Design]] for the match lifecycle and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery#Choose a decision rule for a shared resource\|the shared resource decision]] for group agreement.
+
+## Separate the reconnect reservation from the decision to wait
+
+A four-person expedition needs three active players to continue. One disconnects. The other three can finish the current encounter, but the disconnected player's place is reserved for 90 seconds. That reservation protects their opportunity to return; it does not necessarily require everyone else to stop playing.
+
+For this example, the group can continue through an encounter while the reservation is active, but cannot invite a replacement into the reserved place. At expiry, the place becomes available. A returning player after expiry must request admission under the current party rules.
+
+| Seconds since disconnect | Reserved place | Replacement eligible |
+|---:|---|---|
+| 0 | Yes | No |
+| 45 | Yes | No |
+| 89 | Yes | No |
+| 90 | No | Yes |
+
+Decide what happens to rewards separately. A disconnected player might retain a reward already earned without qualifying for subsequent encounters. Don't use the party slot as the sole evidence of contribution.
+
+Consider two deadlines: the reservation expiry and the next activity's admission cutoff. If the cutoff arrives at 60 seconds, a return at 75 seconds may restore party membership but not entry into that particular activity. The player needs feedback explaining both outcomes.
+
+Test the boundary at expiry and simultaneous reconnect and replacement requests. Engineering must resolve these authoritatively so two players cannot occupy the same place. Design specifies which outcomes are acceptable, whether a player can appeal a mistaken removal, and what the rest of the party sees.
+
+See [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency|Interdependence and Shared Agency]] for the distinction between one player's decision and the group's ability to proceed. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] when deciding whether a returning player inherits previous permissions.
