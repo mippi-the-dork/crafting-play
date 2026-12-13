@@ -238,3 +238,31 @@ describe("AI model verification boundaries",()=>{
   it("preserves linear Watchtower continuation counts and input state",()=>{let s=M.watchStart();for(const a of ["Advance","Advance","Wait"])s=M.watchStep(s,a);const before=JSON.stringify(s);expect(M.watchAnalysis(s)).toEqual({"wins":13,"mastery":2});expect(JSON.stringify(s)).toBe(before);expect(M.watchAnalysis(M.watchStart({limit:9,threshold:6,phase:2}))).toEqual({"wins":374,"mastery":21});});
   it("allows immediate director replacement when recovery is zero",()=>{let s=M.directorLifetimeStep({enemies:[],rest:0,tick:0},true,1,0,1);s=M.directorLifetimeStep(s,true,1,0,1);expect(s.enemies).toEqual([1]);expect(s.reason).toBe("Accepted");});
 });
+
+
+describe("Expedition return lifecycle",()=>{
+  it("matches every reachable depth and exposes the exact return margin",()=>{
+    let s=M.expeditionStart();
+    for(let d=0;d<=5;d++){
+      expect(s).toEqual({depth:d,fuel:8-d,loot:d*(d+1)/2,banked:0,status:d===5?"Stranded":"Exploring"});
+      expect(M.expeditionForecast(s)).toEqual({margin:8-2*d,nextMargin:d===5?null:6-2*d,returnCost:d});
+      expect(M.expeditionActions(s)).toEqual(d===5?[]:["Explore","Return"]);
+      const snapshot=JSON.stringify(s);
+      const returned=M.expeditionStep(s,"Return");
+      expect(JSON.stringify(s)).toBe(snapshot);
+      if(d===5){expect(returned).toBe(s);expect(M.expeditionStep(s,"Explore")).toBe(s);}
+      else{
+        expect(returned).toEqual({depth:0,fuel:8-2*d,loot:0,banked:d*(d+1)/2,status:"Returned"});
+        expect(M.expeditionForecast(returned)).toEqual({margin:null,nextMargin:null,returnCost:0});
+        expect(M.expeditionActions(returned)).toEqual([]);
+        for(const action of ["Explore","Return","Unknown"])expect(M.expeditionStep(returned,action)).toBe(returned);
+      }
+      if(d<5)s=M.expeditionStep(s,"Explore");
+    }
+  });
+  it("rejects an unaffordable return without creating negative fuel",()=>{
+    const s={depth:3,fuel:2,loot:6,banked:0,status:"Exploring"};
+    expect(M.expeditionActions(s)).toEqual(["Explore"]);
+    expect(M.expeditionStep(s,"Return")).toBe(s);
+  });
+});
