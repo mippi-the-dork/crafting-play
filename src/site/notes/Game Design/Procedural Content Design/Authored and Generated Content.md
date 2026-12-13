@@ -76,3 +76,22 @@ A designer needs twenty usable rooms. Hand authoring takes thirty minutes per ro
 If eighty candidates are needed, review and setup cost 640 minutes. The generated workflow is now more expensive before maintenance or cleanup.
 
 This hypothetical calculation uses an observed candidate count, not a guarantee that a generator will attain a particular acceptance rate. See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Design Tooling Fundamentals|tooling investment]].
+
+## Compare the cost of keeping content editable after approval
+
+A team needs twelve station rooms. Each approved room receives a unique lighting pass and a hand-placed interaction. The team can either bake the generated rooms as independent assets or retain a live relationship to the generator. A later change to the shared doorway rule affects every room.
+
+Assume the following illustrative work estimates. Both approaches require 180 minutes of initial generation and approval; the twelve unique finishing passes take ten minutes each. For each subsequent doorway revision, baked rooms require six minutes per room to migrate and verify. Live rooms require a twenty-minute shared update plus two minutes per room to check the preserved edits.
+
+| Doorway revisions | Baked rooms (minutes) | Live rooms (minutes) |
+|---:|---:|---:|
+| 0 | 300 | 300 |
+| 1 | 372 | 344 |
+| 2 | 444 | 388 |
+| 3 | 516 | 432 |
+
+The live approach is cheaper under these assumptions only because the individual finishing edits survive regeneration. If each revision also destroys those edits, restoring them costs another 120 minutes per revision. After one revision the live total would then be 464 minutes, more than the baked approach.
+
+Before deciding whether a generated asset stays live, identify its stable identifiers, which overrides are retained, how conflicts are reported and who approves the new output. Test an actual revision with one representative finished room. A regeneration button that silently destroys approved work isn't a usable maintenance workflow.
+
+These estimates omit implementation cost, concurrent edits and the cost of unexpected migration failures. Use measured production data when making a real investment decision. See [[Game Design/Procedural Content Design/Procedural Content Authoring Tools|authoring tools]] and [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|authoring budgets]].

@@ -79,3 +79,18 @@ A generated approach leads to a fixed overlook where the player should first see
 Define the necessary visibility conditions before and at the overlook. Test alternative arrival paths, camera heights and optional routes. If early visibility is acceptable, change the moment's purpose from first reveal to orientation or confirmation.
 
 A protected authored location is only part of the contract. The generator also needs to preserve the relevant preceding experience or explicitly support its variation.
+
+## Preserve a protected moment across different arrival times
+
+An authored overlook should give the player four uninterrupted seconds to recognize a beacon before a threat begins. The player can move freely throughout the scene. The generator selects either a short approach taking six seconds or a long approach taking ten seconds. A threat is scheduled at absolute time twelve seconds after entering the approach. Assume no other demands, and that the approach ends precisely when the player arrives at the overlook.
+
+| Approach | Arrival | Threat begins | Uninterrupted time at overlook | Meets four-second requirement? |
+|---|---:|---:|---:|---|
+| Short | 6 s | 12 s | 6 s | Yes |
+| Long | 10 s | 12 s | 2 s | No |
+
+Both approaches connect to the correct room, and neither requires changing the authored geometry. The failure concerns the relationship between two activities rather than the placement of either activity.
+
+Consider a policy that begins the threat at the later of its original scheduled time and four seconds after arrival. The short approach retains the twelve-second trigger; the long approach moves it to fourteen seconds. The required opportunity is now preserved in both fixtures. This is an authored timing rule, not a guarantee that the player spends four seconds looking at the beacon. If leaving early is permitted, specify what happens when the player does so; don't lock movement merely to satisfy the measurement.
+
+A threat that is already active before arrival cannot be corrected merely by delaying a new spawn. Account for pursuit, existing hazards and player-controlled interruptions when defining the transition. Observe actual recognition and threat perception in a playable build. See [[Game Design/AI and NPC Behavior Design/AI Directors and Encounter Pacing|encounter scheduling]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|uninterrupted recovery]].

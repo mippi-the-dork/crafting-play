@@ -93,3 +93,20 @@ For relating meaningful variation to production capacity, see [[Game Design/Game
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010).
+
+## Compare consecutive variety with return frequency
+
+A generator selects one of three mechanically distinct activity families: A, B and C. Two hypothetical six-mission sessions contain each family twice.
+
+| Session | Sequence | Adjacent repeats | Transitions that change family |
+|---|---|---:|---:|
+| Grouped | A, A, B, B, C, C | 3 | 2 of 5 |
+| Interleaved | A, B, C, A, B, C | 0 | 5 of 5 |
+
+A frequency chart of either session would show the same one-third share for each family. Both also contain three unique families. Neither of those measurements captures the clustering.
+
+There is another difference. In the grouped sequence, each family returns after one position. In the interleaved sequence, each returns after three positions. Define this return gap as the difference between occurrence indices, so adjacent occurrences have a gap of one. This is not the number of intervening missions.
+
+The interleaved session has no immediate repeats, but is itself a predictable repeating pattern. If the designer wants surprise, enforcing a fixed rotation may solve clustering while creating a new problem. If the designer wants a predictable training curriculum, that same rotation might be useful.
+
+Record at least the family distribution, adjacent transitions and return gaps for representative sessions. Then observe whether players actually change their decisions. The sequence labels describe authored activity families, not perceived novelty or strategic adaptation. See [[Game Design/Procedural Content Design/Seeds Randomness and Reproducibility|selection policies]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences|procedural playtesting]].

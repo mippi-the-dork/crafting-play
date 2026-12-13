@@ -129,3 +129,23 @@ Now imagine that only half of Rare selections pass a later validation rule, whil
 This additional calculation assumes independent proposals, constant acceptance probabilities and no repair. The interactive tool only demonstrates eligibility before sampling, not the later validation stage. Distinguish the two when evaluating whether a designer-facing weight produces the intended content frequency.
 
 See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation and repair]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection|weighted selection]].
+
+## Show how one parameter changes the feasible range of another
+
+A room authoring tool exposes minimum cover count and minimum enemy count. Each cover object consumes two placement units and each enemy consumes three. The room has twelve placement units. Assume the two object types use the same capacity, and no other spatial restrictions apply to this paper fixture.
+
+| Minimum cover count | Remaining capacity after required cover | Maximum feasible minimum enemy count |
+|---:|---:|---:|
+| 0 | 12 | 4 |
+| 1 | 10 | 3 |
+| 2 | 8 | 2 |
+| 3 | 6 | 2 |
+| 4 | 4 | 1 |
+
+Both controls may accept their own legal integer ranges. A minimum of three cover objects and three enemies is nevertheless impossible: it requires fifteen units. Two cover objects and two enemies require ten units, leaving two unused.
+
+When a designer increases the minimum cover count while keeping a previously selected minimum enemy count, the tool should communicate the new feasible bound. It can retain the conflicting values and explain the conflict, or offer an explicit adjustment. Don't silently reduce an independently authored minimum. If the two controls are preferences rather than requirements, document which preference yields first and show the actual generated counts.
+
+A capacity calculation is a necessary test, not proof that objects fit in the real room. Geometry, traversal and sightlines may impose additional constraints. When the preview cannot establish exact feasibility, distinguish an upper bound from a verified solution count.
+
+Use [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX|tool UX]] and [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars|constraint scope]] to specify the feedback and validation policy.
