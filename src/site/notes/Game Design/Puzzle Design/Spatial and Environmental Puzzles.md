@@ -89,7 +89,7 @@ A valid start and end transform do not establish a valid path between them. Use 
 
 ## Further reading
 
-- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://gdcvault.com/play/1023139/Level-Design-Workshop-Solving-Puzzle), GDC (2016).
 
 [[Game Design/Camera Movement and Traversal Design/Jump Design and Trajectories\|Jump design]] and [[Game Design/Camera Movement and Traversal Design/Traversal Mechanics and Abilities\|traversal abilities]] help specify the physical rules that a spatial puzzle depends on.
 

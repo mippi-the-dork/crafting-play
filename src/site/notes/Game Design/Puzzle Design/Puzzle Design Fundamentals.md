@@ -90,7 +90,7 @@ Record the rule each solution relies on, what the player needed to understand an
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
-- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://gdcvault.com/play/1023139/Level-Design-Workshop-Solving-Puzzle), GDC (2016).
 
 ## Distinguish learning a rule from learning a particular answer
 

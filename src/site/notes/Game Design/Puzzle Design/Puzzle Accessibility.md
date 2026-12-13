@@ -124,7 +124,7 @@ See [[Game Design/Playtesting Iteration and Evidence/Accessibility Testing|acces
 
 ## Further reading
 
-- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input), and [108](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-108-difficulty-options) (Game difficulty options).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [103](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) (Additional channels for visual and audio cues), [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input), and [108](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/108) (Game difficulty options).
 
 ## Preserve the scope of an inspection
 

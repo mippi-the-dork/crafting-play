@@ -122,7 +122,7 @@ The actual answer never changes. With neither clue, three candidates remain; wit
 ## Further reading
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
-- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
+- Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://gdcvault.com/play/1023139/Level-Design-Workshop-Solving-Puzzle), GDC (2016).
 
 ## Check whether a clue is understood before the commitment
 
