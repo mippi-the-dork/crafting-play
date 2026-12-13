@@ -263,8 +263,11 @@
     return {enemies,rest,reason,tick:s.tick+1,spawned:reason==="Accepted",active:enemies.length};
   }
   function transactionStep(s,a){if(a==="Request"&&s.phase==="Ready"&&s.balance>=2)return {...s,phase:"Pending"};if(a==="Commit"&&s.phase==="Pending")return {...s,phase:"Committed",balance:s.balance-2,grants:s.grants+1};if(a==="Cancel"&&s.phase==="Pending")return {...s,phase:"Ready"};return s;}
-  function eligibleWeights(weights,eligible){const effective=weights.map((w,i)=>eligible[i]?w:0);return {effective,...thisWeights(effective)};}
-  function thisWeights(values){return weights(values);}
+  function eligibleWeights(values,eligible){
+    weights(values); // Validate configured weights even when a module is excluded.
+    if(!Array.isArray(eligible)||eligible.length!==values.length||!eligible.every(v=>typeof v==="boolean"))throw new RangeError("Eligibility must contain one Boolean per weight.");
+    const effective=values.map((w,i)=>eligible[i]?w:0);return {effective,...weights(effective)};
+  }
   function cargoCapacity(tick,config={}){if(tick>=4)return [0,0];const a=config.capacityA??2,b=config.capacityB??1;return config.alternate===false||tick%2===0?[a,b]:[b,a];}
   function cargoStart(config={}){return {tick:0,a:0,b:0,waste:0,config:{capacityA:config.capacityA??2,capacityB:config.capacityB??1,alternate:config.alternate??true,minimum:config.minimum??3}};}
   function cargoStep(s,allocation){if(s.tick>=4||!Number.isInteger(allocation)||allocation<0||allocation>3)return s;const [ca,cb]=cargoCapacity(s.tick,s.config),a=Math.min(ca,allocation),b=Math.min(cb,3-allocation);return {...s,tick:s.tick+1,a:s.a+a,b:s.b+b,waste:s.waste+3-a-b};}

@@ -305,9 +305,9 @@
     }
     if(id==="seasonal-allowance"||id==="eligible-weights"){
       const controls=el("div",body,undefined,"cp-lab-controls"),out=el("div",body,undefined,"cp-lab-output");out.setAttribute("role","status");
-      const defaults=id==="seasonal-allowance"?[true,false,true,true]:[true,true,false];
+      const defaults=id==="seasonal-allowance"?[true,false,true,true]:[true,true,true];
       const inputs=defaults.map((v,i)=>{const l=el("label",controls,undefined,"cp-lab-check"),c=el("input",l);c.type="checkbox";c.checked=v;el("span",l,id==="seasonal-allowance"?"Play week "+(i+1):["Common room (weight 6)","Rare room (weight 3)","Special room (weight 1)"][i]);c.addEventListener("change",draw);return c;});
-      function draw(){out.replaceChildren();const v=inputs.map(c=>c.checked);if(id==="seasonal-allowance"){const a=M.seasonalAllowance(v,false),b=M.seasonalAllowance(v,true);plot(out,"Cumulative seasonal progress by week",[[[0,0],...a.map(x=>[x.week,x.total])],[[0,0],...b.map(x=>[x.week,x.total])]],4,40);el("p",out,"Solid: expiry. Dashed: carry.","cp-lab-legend");rows(out,a.map((x,i)=>["Week "+x.week+" earned (expire / carry)",x.earned+" / "+b[i].earned]));rows(out,b.map(x=>["Week "+x.week+" unused carried allowance",x.bank]));rows(out,[["Expiring total",a.at(-1).total],["Carried total",b.at(-1).total]]);result(out,"Ten allowance per week; up to twenty earned per attended week.");}else{const r=M.eligibleWeights([6,3,1],v);r.probabilities.forEach((p,i)=>bar(out,["Common","Rare","Special"][i],fmt(p*100,1)+"%",p));result(out,r.total?"Eligible weight total: "+r.total:"No eligible candidate. Do not sample.");}}
+      function draw(){out.replaceChildren();const v=inputs.map(c=>c.checked);if(id==="seasonal-allowance"){const a=M.seasonalAllowance(v,false),b=M.seasonalAllowance(v,true);plot(out,"Cumulative seasonal progress by week",[[[0,0],...a.map(x=>[x.week,x.total])],[[0,0],...b.map(x=>[x.week,x.total])]],4,40);el("p",out,"Solid: expiry. Dashed: carry.","cp-lab-legend");rows(out,a.map((x,i)=>["Week "+x.week+" earned (expire / carry)",x.earned+" / "+b[i].earned]));rows(out,b.map(x=>["Week "+x.week+" unused carried allowance",x.bank]));rows(out,[["Expiring total",a.at(-1).total],["Carried total",b.at(-1).total]]);result(out,"Ten allowance per week; up to twenty earned per attended week.");}else{const r=M.eligibleWeights([6,3,1],v);r.probabilities.forEach((p,i)=>bar(out,["Common","Rare","Special"][i]+(v[i]?"":" (excluded)"),fmt(p*100,1)+"%",p));rows(out,[["Eligible rooms",v.filter(Boolean).length+" / 3"],["Effective weight total",r.total]]);result(out,r.total?"Probabilities are normalized over eligible rooms only.":"No eligible candidate. Do not sample.");}}
       button(body,"Reset",()=>{inputs.forEach((c,i)=>c.checked=defaults[i]);draw();});draw();return;
     }
     if(id==="constraint-builder"){
@@ -318,12 +318,12 @@
       const actions=el("div",body,undefined,"cp-lab-actions");
       const roomButtons=["Key","Rest","Gate"].map(name=>button(actions,"Add "+name,()=>{prefix.push(name);show=false;draw();}));
       const undo=button(actions,"Undo room",()=>{prefix.pop();show=false;draw();});
-      button(actions,"Show valid completions",()=>{show=!show;draw();});
+      const reveal=button(actions,"Show valid completions",()=>{show=!show;draw();});
       button(body,"Reset",()=>{checks.forEach(c=>c.checked=true);budget.value=4;prefix=[];show=false;draw();});
       function sequence(parent,items){const strip=el("div",parent,undefined,"cp-room-sequence");items.forEach((room,i)=>{if(i)el("span",strip,"→","cp-room-arrow");roomTile(strip,room);});}
       function draw(){out.replaceChildren();const cost=prefix.reduce((n,r)=>n+(r==="Rest"?2:1),0),limit=Number(budget.value),valid=M.constraintPaths(checks[0].checked,checks[1].checked,limit,prefix);
         bar(out,"Budget used",cost+" / "+limit,cost/limit);sequence(out,[...prefix,...Array(3-prefix.length).fill("Empty")]);
-        roomButtons.forEach(b=>b.disabled=prefix.length===3);undo.disabled=!prefix.length;
+        roomButtons.forEach(b=>b.disabled=prefix.length===3);undo.disabled=!prefix.length;reveal.textContent=show?"Hide valid completions":"Show valid completions";reveal.setAttribute("aria-expanded",String(show));
         result(out,prefix.length===3?(valid.length?"Valid sequence.":"Invalid sequence."):valid.length?"Valid completions remaining: "+valid.length:"No valid completion remains for this prefix.");
         if(show){el("p",out,"All valid completions of the current prefix","cp-lab-legend");for(const p of valid)sequence(out,p);if(!valid.length)el("p",out,"None.");}
       }

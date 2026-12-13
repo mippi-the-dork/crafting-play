@@ -266,3 +266,23 @@ describe("Expedition return lifecycle",()=>{
     expect(M.expeditionStep(s,"Return")).toBe(s);
   });
 });
+
+
+describe("Procedural lesson contract coverage",()=>{
+  const prefixes=[[]];
+  for(let length=1;length<=3;length++)prefixes.push(...prefixes.filter(p=>p.length===length-1).flatMap(p=>["Key","Rest","Gate"].map(room=>[...p,room])));
+  it("matches every supported constraint setting and prefix against an independent complete list",()=>{
+    const complete=[["Key","Key","Gate"],["Key","Rest","Gate"],["Rest","Key","Gate"],["Rest","Rest","Gate"]];
+    for(const key of [false,true])for(const rest of [false,true])for(const budget of [3,4,5,6])for(const prefix of prefixes){
+      const expected=complete.filter(p=>prefix.every((room,i)=>p[i]===room)&&(!key||p.includes("Key"))&&(!rest||p.includes("Rest"))&&3+p.filter(room=>room==="Rest").length<=budget);
+      expect(M.constraintPaths(key,rest,budget,prefix)).toEqual(expected);
+    }
+  });
+  it("normalizes every eligibility mask including the empty set",()=>{
+    for(let mask=0;mask<8;mask++){
+      const flags=[0,1,2].map(i=>Boolean(mask&(1<<i))),effective=[6,3,1].map((w,i)=>flags[i]?w:0),total=effective.reduce((a,b)=>a+b,0);
+      expect(M.eligibleWeights([6,3,1],flags)).toEqual({effective,total,probabilities:effective.map(w=>total?w/total:0)});
+    }
+  });
+  it.each([[[-1,3],[false,true]],[[6,3,1],[true]],[[6,3,1],[true,true,true,false]],[[6,3,1],[1,true,true]]])("rejects malformed configured weights or eligibility", (weights,flags)=>expect(()=>M.eligibleWeights(weights,flags)).toThrow(RangeError));
+});
