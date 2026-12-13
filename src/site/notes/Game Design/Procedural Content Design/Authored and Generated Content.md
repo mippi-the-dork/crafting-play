@@ -67,7 +67,7 @@ For representative content families and review budgets, see [[Game Design/Game D
 ## Further reading
 
 - Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010). [research group publication record](https://expressiveintelligence.github.io/publications/).
-- Zach Aikman, *Galak-Z: Forever: Building Space-Dungeons Organically*, GDC (2015). [official session record](https://gdcvault.com/play/1021999/Galak-Z-Forever-Building-Space).
+- Zach Aikman, *Galak-Z: Forever: Building Space-Dungeons Organically*, GDC (2015). [official session record](https://www.gdcvault.com/play/1022000/Procedural-Generation-in-Game-Design).
 
 ## Exercise: compare the cost of accepted outputs
 

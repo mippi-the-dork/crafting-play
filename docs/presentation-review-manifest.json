@@ -1967,6 +1967,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Authored Moments in Procedural Experiences.md",
+      "sha256": "24c8122148a7e18738ad2f1166e1f7397550fddbba4f2ed4e69252064168b5d0",
+      "url": "/game-design/procedural-content-design/authored-moments-in-procedural-experiences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Authored and Generated Content.md",
+      "sha256": "220761ac8ce3ad309f1da63e2c289e399d5702464486c26c6d5260f8701a077a",
+      "url": "/game-design/procedural-content-design/authored-and-generated-content/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Designer Intent and Creative Control.md",
+      "sha256": "e879c76b2170bd14e037512eb5f51fb117616ea4a09bda00cf5c697b1f123c8c",
+      "url": "/game-design/procedural-content-design/designer-intent-and-creative-control/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Generation Validation and Repair.md",
+      "sha256": "38f1447fa5970ddd82d3905c594a02d685e0360fd1d0f785fb718e6864442002",
+      "url": "/game-design/procedural-content-design/generation-validation-and-repair/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Meaningful Variation and Repetition.md",
+      "sha256": "186d4241a76957c6a1e49894effeea2fb5419e5f28f7250f3944aaee87398064",
+      "url": "/game-design/procedural-content-design/meaningful-variation-and-repetition/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls.md",
+      "sha256": "dbdbf9aff09ed303a49e1ebc18a9b022c3c507eb5579f0ab6a2beb7d4dc69cfa",
+      "url": "/game-design/procedural-content-design/parameterization-and-designer-facing-controls/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Playtesting Procedural Experiences.md",
+      "sha256": "3abfe83bb93c275e94145966078a1400478784f98f4ca44dfd0b37ec88e0ec68",
+      "url": "/game-design/procedural-content-design/playtesting-procedural-experiences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Procedural Content Authoring Tools.md",
+      "sha256": "eebd7a320717ba738711a7959868ffe3000a49f22f0778b0153b753adc4ab544",
+      "url": "/game-design/procedural-content-design/procedural-content-authoring-tools/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Procedural Content Design/Procedural Content Design.md",
+      "sha256": "29edb73c6d7d58fded5e919fc6e777f6a42744fa9864753d198b96c01b464810",
+      "url": "/game-design/procedural-content-design/procedural-content-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

@@ -92,7 +92,7 @@ For relating meaningful variation to production capacity, see [[Game Design/Game
 
 ## Further reading
 
-- Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010). [workshop paper database](https://www.pcgworkshop.com/database.php).
+- Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010). [workshop paper database](https://expressiveintelligence.github.io/publications/).
 
 ## Compare consecutive variety with return frequency
 
