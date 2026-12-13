@@ -78,3 +78,21 @@ A designer can require a ferry to depart at the end of a sequence while leaving 
 ## Further reading
 
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
+
+## Protect an authored decision when ranking valid candidates
+
+A rescue generator offers three valid candidates. Each has a reachable captive and an extraction route. The designer also requires two distinct approach options before commitment. The scenic score is only a selection preference.
+
+| Candidate | Approach options | Scenic score |
+|---|---:|---:|
+| A | 1 | 10 |
+| B | 2 | 6 |
+| C | 3 | 4 |
+
+Reject A if the two-option requirement means at least two mechanically distinct and usable approaches. Of the remaining candidates, B has the higher scenic score. If scenic quality alone ranks every candidate, A wins and the intended decision disappears.
+
+Now make the second approach in B inaccessible to a player without a climbing ability. For that player state, B no longer meets the requirement unless an accessible alternative exists. C remains eligible if at least two of its approaches are usable. A count of authored connections isn't a count of available choices.
+
+Record the player-state assumptions alongside the protected relationship. Validate those assumptions before comparing preference scores. A designer-facing override that permits a requirement violation should be explicit and recorded, not disguised as an ordinary preference adjustment.
+
+See [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating|progression requirements]] and [[Game Design/Procedural Content Design/Parameterization and Designer-Facing Controls|designer-facing controls]].

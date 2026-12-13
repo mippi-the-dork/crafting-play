@@ -93,3 +93,21 @@ For each production fixture, store the generator and rules versions, stable cont
 When comparing revisions, first replay the original fixture on its original build to establish a baseline. Then replay with the new build. Test the output invariants separately. A different route may be an intentional result of new content. A route that cannot reach the objective is a failure regardless of whether the seed changed.
 
 Use [[Game Design/Procedural Content Design/Playtesting Procedural Experiences\|Playtesting Procedural Experiences]] for the corresponding regression record.
+
+## Compare final output frequencies with the proposed distribution
+
+A fictional selector proposes modules A, B and C independently on each attempt with probabilities 50%, 30% and 20%. For a fixed player state, A and C always pass validation and B always fails. Assume fresh independent draws and no repair.
+
+| Module | Proposal probability | Probability among accepted results |
+|---|---:|---:|
+| A | 50% | 5/7 |
+| B | 30% | 0 |
+| C | 20% | 2/7 |
+
+The probability of accepting one attempt is 70%. If selection stops after two attempts, the probability that both fail is 9%. A fixed fallback F used only after both attempts fail therefore appears in 9% of completed generations. Across all completed generations, A appears in 65%, C in 26% and F in 9%.
+
+The accepted-result proportions assume successful proposals only; the final proportions include fallback. Those are different denominators. The fallback may also represent a different gameplay experience from the ordinary candidates, so record it separately.
+
+This calculation depends on constant eligibility and independent proposals. If failed attempts change the candidate list or trigger repairs, reconstruct the actual selection procedure before estimating the distribution.
+
+See [[Game Design/Mathematics for Game Designers/Probability and Random Events|probability]] and [[Game Design/Procedural Content Design/Generation Validation and Repair|failure policies]].

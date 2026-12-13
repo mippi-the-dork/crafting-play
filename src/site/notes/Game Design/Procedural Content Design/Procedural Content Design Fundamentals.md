@@ -85,3 +85,22 @@ The rule set is deliberately small. Expand it only when you know which new decis
 ## Further reading
 
 - Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).
+
+## Count accepted content separately from the choices players encounter
+
+An original paper fixture combines two approaches (Trail and Canal), two challenges (Patrol and Floodgate) and two extraction modules (Road and Ferry). Trail grants no tool; Canal grants a pump kit. Floodgate requires the kit, while Patrol has no requirement. Road and Ferry are compatible with either challenge.
+
+| Approach | Challenge | Accepted exits |
+|---|---|---|
+| Trail | Patrol | Road, Ferry |
+| Trail | Floodgate | None |
+| Canal | Patrol | Road, Ferry |
+| Canal | Floodgate | Road, Ferry |
+
+Six of eight candidates are valid. If Road and Ferry are selected by the generator and differ only in appearance, the six accepted sequences represent just three mechanical approach/challenge combinations under that assumption.
+
+Now give Ferry a limited departure window and allow Road at any time. That can introduce different planning demands, but only if the player can act on the distinction. If each mission contains just one exit, the decision may be about timing rather than choosing an exit.
+
+Before increasing a module library, report the candidate count, accepted count and the specific mechanical distinctions the accepted outputs support. Don't label mechanically equivalent outputs as wasted work if their purpose is visual variety. Measure them against that purpose instead.
+
+See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|variation]] and [[Game Design/Procedural Content Design/Generation Validation and Repair|validation]] for the two different evaluations.

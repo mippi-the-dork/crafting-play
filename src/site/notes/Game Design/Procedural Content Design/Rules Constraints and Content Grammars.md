@@ -139,3 +139,24 @@ Key, Key fits within the budget so far, but the remaining slot cannot satisfy bo
 Repeat at budget five. With both room requirements and exactly three slots, the extra budget still cannot rescue Key, Key. A resource increase cannot resolve a slot constraint.
 
 For a production generator, record why a prefix has no valid continuation. That reason helps a designer decide whether to change the budget, the room grammar or the required sequence. See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation and repair]].
+
+## Check whether a locally eligible choice has any valid suffix
+
+Consider an independent three-slot mission: preparation, challenge and extraction. Preparation A grants a key and costs two; preparation B grants nothing and costs one. Challenge Lock requires a key and costs one; challenge Patrol costs two. Extraction Lift requires a key and costs one; extraction Road costs two. The total budget is four. Keys are retained throughout this fixture.
+
+| Preparation | Challenge | Extraction | Cost | Accepted? |
+|---|---|---|---:|---|
+| A | Lock | Lift | 4 | Yes |
+| A | Lock | Road | 5 | No |
+| A | Patrol | Lift | 5 | No |
+| A | Patrol | Road | 6 | No |
+| B | Lock | Lift | 3 | No |
+| B | Lock | Road | 4 | No |
+| B | Patrol | Lift | 4 | No |
+| B | Patrol | Road | 5 | No |
+
+Preparation B is affordable and has no immediate dependency violation. It nevertheless has no valid suffix. A budget-only lower bound cannot detect the missing key in every case. A dependency-aware feasibility check can identify the conflict before committing to the preparation.
+
+If a designer pins B, report that no valid mission exists under the current contract. Raising the budget to five makes B–Patrol–Road valid without changing the key rule. Raising it cannot make B–Lock–Lift valid.
+
+Use a small exhaustive fixture like this to verify pruning against complete enumeration. In a large generator, ask engineering to choose an appropriate search or constraint method; the designer must specify the relationships that method needs to preserve. See [[Game Design/Procedural Content Design/Generation Validation and Repair|validation and repair]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|reachability]].

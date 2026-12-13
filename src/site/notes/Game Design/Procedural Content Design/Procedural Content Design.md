@@ -83,3 +83,20 @@ The ability to author, validate and maintain generated content matters just as m
 [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World design]] provides the larger structure that generated content needs to support. [[Game Design/AI and NPC Behavior Design/AI and NPC Behavior Design\|NPC behavior]] covers the agents that use it.
 
 [[Game Design/Design Tooling and Data-Driven Design/Design Tooling and Data-Driven Design\|Design tooling]] and [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|game mathematics]] provide the general authoring, probability and spatial foundations for procedural systems.
+
+## Decide when a generated choice becomes a player choice
+
+A station mission has two approach modules, two challenge modules and two exits. The designer wants the player to choose between a safe and a risky extraction after reaching the beacon.
+
+If the generator selects one exit before play and removes the other, it can produce eight different missions. If it selects the approach and challenge but preserves both exits, there are four mission configurations. Assume all combinations are compatible.
+
+| Policy | Mission configurations | Extraction options per mission |
+|---|---:|---:|
+| Generate one exit | 8 | 1 |
+| Preserve both exits | 4 | 2 |
+
+The first policy produces more configurations, while the second preserves a decision the designer considers important. Neither count measures enjoyment. If the exits are mechanically equivalent, preserving both may not create a meaningful decision either.
+
+For each variable in your generator, identify who chooses it, when the choice occurs, and what information is available. The generator may choose the terrain, the designer may pin the objective and the player may choose the route through it. Don't treat those three decisions as interchangeable.
+
+Use [[Game Design/Procedural Content Design/Designer Intent and Creative Control|designer intent]] and [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|meaningful variation]] to determine which decisions should survive generation.
