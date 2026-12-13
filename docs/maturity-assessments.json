@@ -5614,5 +5614,237 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Narrative and Quest Design/Narrative Playtesting.md": {
+    "sha256": "10bc5181f4771b3ee72969528c390fc40c36beec8edceff87716ae270637238b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes functional state checks, comprehension, preference and recognition.",
+      "depth": "Separate method-specific observations from combined metrics; control selection effects.",
+      "application": "Six lift users and six staircase users, recognition six versus two.",
+      "examples": "Six lift users and six staircase users, recognition six versus two.",
+      "verification": "Pass 137 illustrative arithmetic; real participant protocol and measurements pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 2 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Narrative and Quest Design.md": {
+    "sha256": "172288f43aebbe89a05682839d094ce1fadeb56afade2ceae15290608e5ed972",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes fixed narrative milestones from persistent player-selected consequences.",
+      "depth": "Study path connects player role, playable decision, implementation and evidence.",
+      "application": "One transport slot, three cargo states, shared departure.",
+      "examples": "One transport slot, three cargo states, shared departure.",
+      "verification": "Pass 134 illustrative state fixture; study-path usability and actual player interpretation pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "53 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "4 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path explicitly identifies cinematic design, worldbuilding, procedural missions and long-form interactive stories as planned specialized work."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Objective Design and Communication.md": {
+    "sha256": "9d7b7ef6b8c5840a393ccccbb409233ba011c58f7f21aba86e73db61efd90023",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes current guidance, historical completion, blockers and failure.",
+      "depth": "Derive guidance from current facts and recovery policy.",
+      "application": "Delivery committed versus package possession and courier presence.",
+      "examples": "Delivery committed versus package possession and courier presence.",
+      "verification": "Pass 135 guidance comparisons; actual journal, markers, NPC availability and accessibility pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Player Identity and Role.md": {
+    "sha256": "4176fdc0ed41e8ff5cf411330663edca60c33ca84bfb91cba84cf43839b4bfe9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates player and character knowledge, role authority and physical capability.",
+      "depth": "Establish role contract and test mandatory objective dependencies.",
+      "application": "Inspector operates gate; dispatcher issues permit.",
+      "examples": "Inspector operates gate; dispatcher issues permit.",
+      "verification": "Pass 134 role/capability fixtures; actual player role recognition and coordination pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "12 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Quest Design Practice Exercise.md": {
+    "sha256": "f287af51480421405c3a28e297c07d1c93ae867ebc7621bf624992b8a59f5575",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Defines a finite quest state, optional flags, legal commitments and terminal behavior.",
+      "depth": "Enumerate baseline and modified state models; test rejection and recovery.",
+      "application": "Last Transmission baseline 17 states; replaceable cell variant 25.",
+      "examples": "Last Transmission baseline 17 states; replaceable cell variant 25.",
+      "verification": "Pass 137 baseline and replaceable-cell enumeration supports those two paper fixtures. Other confirmation and consultation variants, all published acceptance cases and save/load semantics need explicit verification; human playtesting and prototype implementation pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "8 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Quest States and Dependencies.md": {
+    "sha256": "2b2f0ddc5cd90afb3bf7b1f34ed0c8034efb7df15c876ef55190fa787f200c62",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates quest progression, durable facts, temporary selection and resource-dependent reachability.",
+      "depth": "Test prerequisite combinations, ordering, transactions and retrospective credit.",
+      "application": "Two credentials cost one and two tokens; budget two cannot satisfy both.",
+      "examples": "Two credentials cost one and two tokens; budget two cannot satisfy both.",
+      "verification": "Pass 135 resource graph and pass 138 actual dependency model checks across 128 supplied-fact/rule combinations; actual persistence, transaction and browser interaction pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "24 wiki occurrences resolve against current tree; 5 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Quest and Mission Design.md": {
+    "sha256": "6b53527e4eb96035968fa7cb577478654200348065192dacf837df6af71a441f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes task sequence, current world requirements and historical achievements.",
+      "depth": "Specify evaluation point and alternative routes to completion.",
+      "application": "Pump must operate when vessel arrives; prior repair may be insufficient.",
+      "examples": "Pump must operate when vessel arrives; prior repair may be insufficient.",
+      "verification": "Pass 135 illustrative mission outcome cases; actual timing, arrival ordering and playtesting pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "16 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "3 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling.md": {
+    "sha256": "b6d20618cec05d9ce1223f91f06e3fc9de91a1e93af7e17d510109f1ec3cef65",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates requested events, accepted transitions, causal facts and character beliefs.",
+      "depth": "Preserve meaningful incident attribution and verify observation paths.",
+      "application": "First accepted generator cutoff or fault determines outage cause.",
+      "examples": "First accepted generator cutoff or fault determines outage cause.",
+      "verification": "Pass 136 incident sequence comparisons; runtime simultaneous events, AI integration and player interpretation pending.",
+      "readability": "Current source structure and prior substantive editorial review support instructional readability; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URL destinations identified in current source. Independent destination and comprehensive source-claim verification pending; pass 139 claims are not sufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
   }
 }

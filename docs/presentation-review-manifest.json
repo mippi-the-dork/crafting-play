@@ -2526,6 +2526,110 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Playtesting.md",
+      "sha256": "10bc5181f4771b3ee72969528c390fc40c36beec8edceff87716ae270637238b",
+      "url": "/game-design/narrative-and-quest-design/narrative-playtesting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative and Quest Design.md",
+      "sha256": "172288f43aebbe89a05682839d094ce1fadeb56afade2ceae15290608e5ed972",
+      "url": "/game-design/narrative-and-quest-design/narrative-and-quest-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Objective Design and Communication.md",
+      "sha256": "9d7b7ef6b8c5840a393ccccbb409233ba011c58f7f21aba86e73db61efd90023",
+      "url": "/game-design/narrative-and-quest-design/objective-design-and-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Player Identity and Role.md",
+      "sha256": "4176fdc0ed41e8ff5cf411330663edca60c33ca84bfb91cba84cf43839b4bfe9",
+      "url": "/game-design/narrative-and-quest-design/player-identity-and-role/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Quest Design Practice Exercise.md",
+      "sha256": "f287af51480421405c3a28e297c07d1c93ae867ebc7621bf624992b8a59f5575",
+      "url": "/game-design/narrative-and-quest-design/quest-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Quest States and Dependencies.md",
+      "sha256": "2b2f0ddc5cd90afb3bf7b1f34ed0c8034efb7df15c876ef55190fa787f200c62",
+      "url": "/game-design/narrative-and-quest-design/quest-states-and-dependencies/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Quest and Mission Design.md",
+      "sha256": "6b53527e4eb96035968fa7cb577478654200348065192dacf837df6af71a441f",
+      "url": "/game-design/narrative-and-quest-design/quest-and-mission-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling.md",
+      "sha256": "b6d20618cec05d9ce1223f91f06e3fc9de91a1e93af7e17d510109f1ec3cef65",
+      "url": "/game-design/narrative-and-quest-design/systemic-and-emergent-storytelling/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
