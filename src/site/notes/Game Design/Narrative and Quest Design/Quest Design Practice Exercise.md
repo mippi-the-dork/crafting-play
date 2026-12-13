@@ -159,3 +159,29 @@ How many distinct runtime states are reachable if the temporary selection is inc
 A confirmation could reduce accidental commitment, but it also adds a step to every transmission. Test whether it helps players understand the irreversible choice or merely makes a fully understood action slower. The mathematical state count doesn't answer that design question.
 
 Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|choice commitment]] and [[Game Design/Narrative and Quest Design/Dialogue Design\|interaction rules]] to decide whether this variation serves the experience.
+
+## Variant: make the cell replaceable before commitment
+
+Return to the original Last Transmission rules, without confirmation and without requiring consultation for either recipient. Add a temporary external loss of power while Active. The station's spare cell may become unavailable, then be restored. Model the two changes as explicit events for this paper exercise, not as a timer.
+
+Loss is legal only while Active with one cell; it changes the cell count to zero. Restore is legal only while Active with zero cells; it changes the count to one. Neither event changes the optional flags. Optional interactions and abandonment remain legal with zero cells. Both send actions still require one cell. Terminal states reject all events. Abandonment preserves the current cell count, which may now be zero.
+
+Predict the reachable state count, the number of terminal states, and whether every Active configuration retains a route to resolution. Assume restore remains available whenever the cell is missing.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> | Quest status | Baseline | Replaceable cell |
+> |---|---:|---:|
+> | Offered | 1 | 1 |
+> | Active | 4 | 8 |
+> | Resolved | 8 | 8 |
+> | Abandoned | 4 | 8 |
+> | Total | 17 | 25 |
+>
+> There are 16 terminal states in the variant. Every Active configuration can reach either recipient: restore the cell first if necessary. Loss and restore do not create any new successful recipient outcomes.
+
+Test Accept, Loss, Send to crew: the send is rejected, the recipient remains unset, and the quest stays Active. Restore, Send to crew then succeeds once. Test abandonment while the cell is missing and verify that restoration cannot change the terminal result.
+
+This variation changes resource availability, not the original quest's stakes after commitment. If restoration were not guaranteed, recoverability would need a different analysis. Compare the additional interaction and communication cost before deciding whether the variation is useful.
+
+See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective guidance]].

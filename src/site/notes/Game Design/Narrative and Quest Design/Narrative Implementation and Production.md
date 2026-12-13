@@ -104,3 +104,24 @@ See [[Game Design/Narrative and Quest Design/Quest States and Dependencies#Keep 
 Use [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]] to agree which deliverables narrative, design, art, engineering and QA need from each other.
 
 [[Game Design/AI and NPC Behavior Design/AI and World System Integration\|AI integration]] helps establish when authored scenes can interrupt agent autonomy and when a fallback is needed.
+
+## Separate a committed gameplay result from a retried presentation
+
+A quest completes when a player delivers a parcel. Delivery consumes the parcel and grants a one-time reward of ten credits. A spoken acknowledgment is scheduled afterward. Assume the game supports replaying an interrupted acknowledgment on return.
+
+| Event | Parcel held | Credits granted by quest | Acknowledgment |
+|---|---|---:|---|
+| Before delivery | Yes | 0 | Not eligible |
+| Delivery committed | No | 10 | Eligible |
+| Playback interrupted | No | 10 | May retry |
+| Return and replay | No | 10 | Delivered |
+
+The ability to retry presentation does not authorize another delivery or reward. A conversation system can receive a request to acknowledge an existing outcome without initiating the original gameplay transaction.
+
+Agree on what the player sees if the acknowledgment cannot play because the speaker is unavailable. A journal summary may communicate the result without delaying completion indefinitely. If the actual quest requires a conversation to receive a reward, that is a different contract and should be documented as such.
+
+During implementation review, ask which system owns the durable completion and which owns presentation progress. Verify that reloading a completed quest or retrying an interrupted line cannot consume the item or grant the reward again.
+
+Test a deliberately interrupted placeholder performance before recording final audio. The designer specifies the expected player-facing result, engineering establishes safe transaction and restoration behavior, and narrative and audio establish the delivery policy.
+
+See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]] and [[Game Design/Narrative and Quest Design/Dialogue Design|dialogue interruption]].

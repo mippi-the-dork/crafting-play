@@ -108,3 +108,24 @@ A quest originally requires the player to repair two pumps before departure. A r
 Record the changed rule and enumerate its consumers: eligibility, objective state, journal text, dialogue selection, rewards and saved progress. Each may legitimately use a different condition, but that difference must be intentional.
 
 Add acceptance cases for departure after one repair and after two repairs, including a save created under the previous rule. Use [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save compatibility]] to agree on how existing progress is interpreted.
+
+## Track the conditions behind a recorded line
+
+A station quest has a line that says "Both pumps are running." Its original eligibility requires both pumps to be restored. A revised quest allows departure after either pump is restored, without changing the physical behavior of the pumps.
+
+| Pump A | Pump B | Departure permitted under revised rule | Original line accurate? |
+|---|---|---|---|
+| Off | Off | No | No |
+| On | Off | Yes | No |
+| Off | On | Yes | No |
+| On | On | Yes | Yes |
+
+The new departure condition is not a suitable replacement for the line's original condition. The line describes a more specific fact than the revised quest milestone.
+
+Maintain a small record of the claims a line makes, alongside its stable identifier and eligibility. For this example, the recorded line asserts two operational pumps. A shared alternative such as "We can leave now" asserts departure eligibility instead. Neither line needs to be rewritten merely because the other exists.
+
+When a rule changes, identify which content consumes that rule and which content describes a related but different fact. A reference search for the changed condition is a useful starting point, but review the meaning of the dependent content as well.
+
+Give QA the four combinations above rather than asking them to replay a preferred walkthrough. Include subtitles, translated lines and any journal summary that makes the same claim. This is a documentation fixture, not a requirement to maintain a second dialogue database.
+
+See [[Game Design/Narrative and Quest Design/Narrative Implementation and Production|production handoff]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration|stable content references]].

@@ -104,3 +104,22 @@ See [[Game Design/Narrative and Quest Design/Player Identity and Role#Make the r
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
+
+## Measure recognition separately for each supported outcome
+
+A fictional quest supports two ways to restore access: repair a lift or reopen a staircase. A shared acknowledgment is supposed to recognize the actual method. In a hypothetical test, six players use each method.
+
+| Method | Participants | Correctly identify their method in the later acknowledgment |
+|---|---:|---:|
+| Lift | 6 | 6 |
+| Staircase | 6 | 2 |
+
+Eight of twelve participants correctly recognize their method in the acknowledgment. That overall figure hides a substantial difference between the two routes: six of six versus two of six.
+
+The counts are invented for this exercise. They do not establish statistical significance, prove a defect or prescribe a target percentage. A real test should investigate the actual delivered line, whether the participant heard or read it, and their interpretation afterward.
+
+If the methods are selected voluntarily, participants using them may differ in prior knowledge, preferences or familiarity with the game. Do not attribute the difference solely to the route without further evidence. A controlled fixture can assign the method to test acknowledgment independently of method preference. A natural play session can then test whether the complete experience supports agency.
+
+Record the world state, the response delivered, the response channel and the player's account as separate observations. Include a return visit when the response is intended to persist. This helps identify whether the issue concerns eligibility, delivery, interpretation or memory.
+
+See [[Game Design/Playtesting Iteration and Evidence/Testing Player Agency|testing agency]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled iteration]].
