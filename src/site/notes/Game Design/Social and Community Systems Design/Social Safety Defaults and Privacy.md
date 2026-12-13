@@ -104,3 +104,24 @@ flowchart TD
 ```
 
 This trace applies only to the pending offer example above, not an animation that has already committed. Leave private settings out of the rejection message. The blocked player needs to know what can happen next, not which private action another player took.
+
+## Check whether a restricted fact can be inferred from an allowed response
+
+Imagine a player who has hidden their private party membership. The profile correctly omits the party name, but the invitation interface returns a different message depending on whether the recipient is alone or already in a private party. A sender can infer the hidden state without ever opening the profile.
+
+For this fictional policy, unsolicited invitations are unavailable in both of the following states. The sender has no permission to distinguish the underlying reason.
+
+| Hidden state | Invitation permitted | Sender-facing response |
+|---|---|---|
+| Recipient alone, invitations disabled | No | Invitation unavailable |
+| Recipient in private party, invitations disabled | No | Invitation unavailable |
+
+The recipient's own settings screen can explain their choice in more detail because they are authorized to inspect it. The sender does not need that explanation to understand that the invitation cannot proceed.
+
+Check the whole observable result, including the availability of a button, returned counts, notification behavior and differences between supported entry points. A generic error message alone is insufficient if another part of the interface exposes the same restricted fact. Conversely, don't hide useful information from someone who is authorized to see it merely to make every screen identical.
+
+Write a paired-state test: hold the observer's permissions constant, change only a fact they are not permitted to know, and compare the intended observations. Include a permitted public activity as a control so that the test doesn't pass simply by disabling all social features.
+
+Design specifies what each audience may learn and what actions remain useful. Engineering and security assess indirect disclosure, including service responses and timing; privacy and safeguarding specialists approve the actual policy. The example is a starting point for that review, not a proof that the system preserves privacy.
+
+See [[Game Design/Social and Community Systems Design/Asynchronous Social Play|Asynchronous Social Play]] for delayed disclosures and [[Game Design/Social and Community Systems Design/Social Affordances and Consent|Social Affordances and Consent]] for audience-specific permissions.

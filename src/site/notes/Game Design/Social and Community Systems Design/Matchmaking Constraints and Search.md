@@ -96,3 +96,29 @@ In the three-candidate example, remove candidate B while keeping the player at t
 Specify what the interface communicates while waiting, when the permitted skill difference expands and whether the player may cancel or choose another mode. At 60 seconds candidate C becomes eligible under the stated schedule, but candidate A still violates the hard connection limit.
 
 Test the boundary immediately before and at the relaxation time. Treat these as example search rules, not universal matchmaking requirements.
+
+## Check whether eligible parties can actually fill the match
+
+A fictional competitive mode needs two teams of four players. Parties cannot be split. All queued players meet the mode, connection, version and contact requirements, and there are no other composition restrictions in this fixture.
+
+Eight eligible players are waiting, arranged in parties of three, three and two. There are enough people to fill the match, but no subset of whole parties contains exactly four players.
+
+| Party sizes | Total players | Two teams of four possible? |
+|---|---:|---|
+| 3, 3, 2 | 8 | No |
+| 3, 2, 2, 1 | 8 | Yes |
+| 4, 4 | 8 | Yes |
+| 2, 2, 2, 2 | 8 | Yes |
+| 5, 1, 1, 1 | 8 | No |
+
+The last arrangement contains an oversized party and would normally be rejected at admission for this mode. It illustrates why total population alone cannot establish feasibility.
+
+In the second arrangement, one team contains the party of three and the solo player. The other contains both parties of two. If the queue also requires particular roles, this partition is only a candidate: each team must separately satisfy those requirements.
+
+Distinguish insufficient population, incompatible party sizes, unfilled roles and a shortage of candidates meeting other constraints. Widening a skill preference will not solve a party-size problem if all relevant parties are already eligible. The service may need to wait for a different population mix.
+
+Test a queue that appears full but has no valid partition, then add a solo player and allow selection of an eight-player subset. Three, three, two and one can form teams of three plus one and three only if another solo is available, so the extra player alone still does not resolve this particular queue. Two additional solos permit two teams of three plus one, leaving the party of two waiting.
+
+Design specifies indivisible parties, role requirements, permitted relaxation and acceptable treatment of waiting groups. Engineering chooses the search algorithm. A valid partition does not automatically establish fairness or predicted match quality.
+
+See [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity|Party Formation and Group Continuity]] for party membership and [[Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty|Skill Ratings and Uncertainty]] for evaluating estimates after feasibility is established.

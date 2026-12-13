@@ -136,3 +136,25 @@ Check the predicted win rates against held-out matches, separated by relevant mo
 Ask players whether they understood why the match was made, whether it offered useful decisions and whether the outcome felt recoverable. A calibrated model and a good experience are separate requirements.
 
 See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search\|the matchmaking constraints chapter]] and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails#Choose the unit and the decision\|the experiment decision plan]] for evaluation.
+
+## Inspect aggregate calibration and the conditions it hides
+
+Suppose a fictional match prediction model assigns the reference side a 60% win probability in 100 matches. Sixty reference sides win. At that probability, the aggregate observed rate matches the prediction exactly.
+
+Now separate those same matches by a declared mode characteristic. The first group consists of solo-only matches; the second contains premade groups. There are no draws in this exercise.
+
+| Group | Matches | Expected wins | Observed wins | Observed frequency |
+|---|---:|---:|---:|---:|
+| Solo-only | 50 | 30 | 40 | 80% |
+| Contains premades | 50 | 30 | 20 | 40% |
+| Combined | 100 | 60 | 60 | 60% |
+
+The solo-only group exceeds the prediction by twenty percentage points, and the premade group falls short by twenty. These deviations cancel in the aggregate. A calibration report that only includes the combined result hides the difference.
+
+The numbers are invented for instruction. They do not demonstrate that premade groups perform worse in actual games, nor that party composition caused the discrepancy. The reference side must be selected consistently, and other factors such as map, role and opponent composition may differ.
+
+Ask what decision depends on the estimate. If a matchmaking policy uses the same predicted probability to accept both types of match, a systematic conditional error could result in different experiences even when the aggregate metric appears healthy.
+
+Compare prediction and observed outcome within relevant conditions on held-out data. Record sample sizes and uncertainty; small or repeatedly sampled groups can produce misleading differences. Avoid endlessly subdividing the population until a striking result appears. Establish important comparisons in advance with the analytics team.
+
+See [[Game Design/Social and Community Systems Design/Matchmaking Constraints and Search|Matchmaking Constraints and Search]] for match selection and [[Game Design/Social and Community Systems Design/Community Health Measurement|Community Health Measurement]] for interpreting aggregate evidence.

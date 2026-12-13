@@ -102,3 +102,26 @@ Design owns the player-facing clarity and supported protective actions. Moderati
 Test a false report in a synthetic environment, alongside duplicate submissions and a genuine report. Verify that staff tools and player-facing responses distinguish these cases without exposing protected evidence.
 
 Use [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy#Use a contact policy matrix\|the contact policy matrix]] and [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing#Write a test for each affected person\|the social test matrix]] when specifying protection and review.
+
+## Recover from a corrected decision without erasing independent protections
+
+A fictional game restricts a player's access to ranked competition after an authorized moderation review. A later appeal overturns that decision. During the restriction, another player independently chose to block contact with the affected account.
+
+The appeal changes the reviewed enforcement outcome. It does not grant permission to remove another player's block. Likewise, it does not necessarily remove a separate restriction established under an unrelated reviewed case.
+
+| State | Before correction | After correction |
+|---|---|---|
+| Ranked restriction from case A | Active | Lifted |
+| Independent restriction from case B | Active | Active |
+| Another player's block | Active | Active |
+| Case A review record | Original decision | Corrected decision recorded |
+
+In this fixture, case B restricts public chat rather than ranked participation. Ranked access becomes available again if all other eligibility requirements are satisfied. Public chat remains restricted. Direct contact with the person who blocked the account remains prohibited under the current contact policy.
+
+Consider the player who tries to queue while the corrected decision is still propagating to the gameplay service. Define a recoverable pending state rather than claiming that access is restored before it actually is. Repeated delivery of the same correction must not issue repeated compensation or overwrite an independent restriction.
+
+What happens to missed seasonal rewards is a separate product and policy question. Do not automatically grant every reward the player might have earned or promise a particular remedy without the responsible team's approval.
+
+Test an overturned decision, an upheld decision and a correction that arrives after another restriction has taken effect. Use synthetic accounts and authorized fixtures. Design owns the understandable recovery experience; moderation and legal specialists own the correction policy, and engineering owns authoritative enforcement and reconciliation.
+
+See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|Social Safety Defaults and Privacy]] for independent contact restrictions and [[Game Design/Social and Community Systems Design/Conflict Resolution and Group Recovery|Conflict Resolution and Group Recovery]] for preserving recovery paths.
