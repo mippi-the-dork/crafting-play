@@ -178,3 +178,32 @@ Now compare two policies. Draw uniformly from all eight valid combinations, or f
 The family-first policy makes the single Ravine combination appear frequently. Each Survey combination has probability 1/9, while each Cache combination has probability 1/12. This is an intentional change in the final distribution, not an improvement in the number of accepted candidates.
 
 Choose a policy based on the variety you want the player to encounter. Test whether the new approach actually demands a different plan while preserving the authored beacon moment. See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition\|Meaningful Variation and Repetition]] and [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|Weighted Random Selection]].
+
+## Exercise: compare a bounded replacement policy with the complete search
+
+Return to the baseline Field Station contract. Keep all original module tables, the pressure budget of five and the original candidate IDs. Modify Policy B so that it checks at most three candidate IDs, including the starting ID. It still advances by one ID and wraps at 26. If no valid candidate is found within those three checks, return explicit failure rather than silently relaxing a rule.
+
+Enumerate every starting ID. For each, record the first accepted ID, number of checks and whether the attempt failed. Compare the result with the original complete search.
+
+> [!EXAMPLE]- Reveal the expected results
+>
+> | Final candidate | Starting IDs resolving to it |
+> |---:|---:|
+> | 0 | 1 |
+> | 1 | 1 |
+> | 4 | 3 |
+> | 21 | 3 |
+> | 23 | 2 |
+> | 24 | 1 |
+> | 26 | 2 |
+> | Explicit failure | 14 |
+>
+> Thirteen of the 27 starting IDs succeed, and fourteen fail. Exactly seven succeed on the first check, four on the second and two on the third. The failed attempts all consume three checks.
+>
+> Candidate 21 represents 3/27 of all attempts and 3/13 of successful attempts. The original complete search assigns it 17/27 of all attempts. A smaller search budget changes both reliability and the distribution of successful results.
+
+Now compare an approved fallback that returns candidate 0 whenever the bounded search fails. Under the unchanged baseline contract, every attempt produces valid content. Candidate 0 now appears for fifteen starting IDs, or 15/27. Keep the thirteen successful searches separate from the fourteen fallback results, even when both policies return the same candidate.
+
+Before using this fallback with a changed contract, revalidate it. At pressure budget four, candidate 0 is invalid. The fallback cannot be treated as universally safe merely because it worked in the baseline.
+
+The exercise demonstrates why attempt limits, replacement bias, failure reporting and fallback validity need separate tests. It does not measure the time required to generate geometry or the player's perception of repeated missions. See [[Game Design/Procedural Content Design/Generation Validation and Repair|failure policies]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences|distribution and regression testing]].

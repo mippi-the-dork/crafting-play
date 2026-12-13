@@ -84,3 +84,22 @@ Test a successful regeneration, an impossible request and canceling a preview. T
 The [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|feature ownership]] chapter helps separate decisions about authoring behavior from implementation and technical architecture.
 
 [[Game Design/Design Tooling and Data-Driven Design/Designer-Facing Tool UX\|Tool UX]], [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules\|validation]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption\|workflow testing]] support authoring tools beyond procedural generation.
+
+## Reject a stale preview without losing the designer's current work
+
+A designer previews a regenerated approach while another team member changes the shared module contract. The preview passed validation when it was created, but that result refers to a particular version of the authoring inputs. Accepting it later may introduce a layout that no longer meets the rules.
+
+For a simplified workflow, an approved layout has revision 12 and its rule contract has revision 4. Preview P is generated from both. The proposed layout keeps the pinned beacon and passes validation against those inputs.
+
+| State when accepting P | Layout revision | Rule revision | Result |
+|---|---:|---:|---|
+| Nothing changed | 12 | 4 | Eligible for commit |
+| Another layout edit occurred | 13 | 4 | Stale layout |
+| A rule changed | 12 | 5 | Stale validation |
+| Both changed | 13 | 5 | Both stale |
+
+In this fixture, acceptance requires both recorded revisions to match the current inputs and the proposal to pass validation. A successful acceptance creates layout revision 13. Attempting to apply the same preview again is stale. Canceling or rejecting a preview leaves the current approved content untouched.
+
+A real editor may support merging compatible edits instead of rejecting every stale proposal. That requires an explicit merge policy and validation of the merged result. A preview is not permission to overwrite a newer version just because its original candidate was valid.
+
+Ask the tools and engineering teams to establish which inputs invalidate a preview, including asset dependencies and protected overrides. Show the reason for a stale result and offer to regenerate against current inputs without silently changing the committed layout. Test the workflow with overlapping edits as well as ordinary undo and cancellation. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration|stable identities]] and [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow testing]].

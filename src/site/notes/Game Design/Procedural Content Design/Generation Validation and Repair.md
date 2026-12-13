@@ -142,3 +142,23 @@ In the hypothetical repaired set, A represents 60% of accepted outputs instead o
 Track the original family, final family and repair outcome when a repair can change the content category itself. A high acceptance rate doesn't prove that generated experiences match the intended distribution. Review actual accepted outputs for meaningful variation and challenge.
 
 See [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|meaningful variation]] and [[Game Design/Procedural Content Design/Playtesting Procedural Experiences|procedural playtesting]].
+
+## Check whether a repair preserves the decisions that were pinned
+
+Consider Field Station candidate 10: Ravine, Locked Gate, Tunnel. Its pressure is five but both item requirements fail. Under the baseline rules a replacement may change any unpinned slot, but the beacon and the pressure limit remain fixed. Define repair distance as the number of variable slots changed, with every changed slot costing one.
+
+If no slot is pinned, candidate 1 (Survey, Locked Gate, Tunnel) is a valid one-slot repair. If Ravine is pinned, no valid repair exists anywhere in the baseline candidate space. If only Tunnel is pinned, candidates 1 and 4 are valid repairs; they change one and two slots respectively.
+
+| Protected selection | Valid replacements | Minimum changed slots |
+|---|---|---:|
+| None | All seven baseline valid candidates | 1 |
+| Ravine | None | Not feasible |
+| Tunnel | 1, 4 | 1 |
+| Locked Gate | 0, 1 | 1 |
+| Locked Gate and Bridge | 0 | 2 |
+
+The final row represents a designer changing the requested extraction from Tunnel to Bridge while retaining the original challenge. Count changes relative to the original candidate in every row, including that requested change. A different reference point would give a different repair distance.
+
+A minimum-distance repair is not automatically the best design. Replacing an approach could remove a deliberately authored navigation activity, even if it changes only one slot. Establish which relationships are hard requirements before ranking permissible repairs. Return a conflict when the protected choices cannot coexist.
+
+Use [[Game Design/Procedural Content Design/Procedural Content Design Practice Exercise|Field Station]] to enumerate the replacements and [[Game Design/Procedural Content Design/Procedural Content Authoring Tools|authoring tools]] to communicate the difference between an available repair and a requested change that cannot be satisfied.

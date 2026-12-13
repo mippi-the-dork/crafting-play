@@ -120,3 +120,21 @@ See Chapter 12, *Evaluating content generators*, in the authors' [open chapter c
 ## Further reading
 
 - Gillian Smith and Jim Whitehead, *Analyzing the Expressive Range of a Level Generator* (2010), [research group publication record](https://expressiveintelligence.github.io/publications/).
+
+## Separate representative frequency from deliberate failure coverage
+
+Imagine a generator produces three accepted mission families with probabilities of 80%, 15% and 5%. A targeted QA sample deliberately tests twenty missions from each family. Suppose the observed failures are respectively zero, two and six.
+
+| Family | Expected production share | Targeted tests | Observed failures |
+|---|---:|---:|---:|
+| A | 80% | 20 | 0 |
+| B | 15% | 20 | 2 |
+| C | 5% | 20 | 6 |
+
+The targeted sample has eight failures across sixty tests, or about 13.3%. That number describes the sample. It is not an estimate of production failure frequency under the stated distribution without accounting for the selection method.
+
+If the within-family tests are representative of their respective production families, an illustrative weighted estimate is 0.80 times 0 plus 0.15 times 0.10 plus 0.05 times 0.30, or 3%. These small samples contain uncertainty; zero observed failures in A does not establish a zero failure probability. If QA deliberately selected exceptional cases within each family, the weighted estimate may also be misleading.
+
+The targeted sample remains valuable because it gives more attention to the rare family C than ordinary random sampling would. For an independently sampled sequence of sixty production missions, the expected number of C missions is three, not twenty.
+
+Record the sampling policy, family definition, within-family selection method and failure severity. Do not treat the estimated rate as permission to ship a known progression failure. Use targeted tests to investigate defects and representative samples to study exposure; human playtesting answers a separate question about the experience. See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]] and [[Game Design/Procedural Content Design/Meaningful Variation and Repetition|output families]].
