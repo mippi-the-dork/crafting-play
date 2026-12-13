@@ -43,7 +43,7 @@ These rules need to be understood before players donate or reserve valuable item
 
 Offer several useful ways to contribute. A builder, mentor and occasional participant can all help a community without being ranked against one another by hours played. Consider flexible schedules and avoid creating obligations that punish teammates for someone taking a break.
 
-Read [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]], [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]]. Kraut and Resnick's *Building Successful Online Communities* is a research-based further reading source for membership, contribution, commitment and conflict.
+Read [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership\|Social Exchange and Shared Ownership]], [[Game Design/Social and Community Systems Design/Community Onboarding and Belonging\|Community Onboarding and Belonging]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]]. Kraut and Resnick's [*Building Successful Online Communities*](https://mitpress.mit.edu/9780262528917/building-successful-online-communities/) is a research-based further reading source for membership, contribution, commitment and conflict.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

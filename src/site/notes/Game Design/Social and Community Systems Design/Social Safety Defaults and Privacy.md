@@ -21,7 +21,7 @@ Treat age-appropriate design, privacy, parental controls and legal or platform r
 
 Test with fresh accounts, blocked accounts, group leaders, cross-platform parties and reconnects. Ensure protective actions are discoverable without exposing private reports.
 
-Read [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]], [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Microsoft's Xbox Accessibility Guidelines 119 and 120 provide platform guidance on accessible communication.
+Read [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]], [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations\|Accessibility Design and Accommodations]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Microsoft's Xbox Accessibility Guidelines [119](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/119) and [120](https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/120) provide platform guidance on accessible communication.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

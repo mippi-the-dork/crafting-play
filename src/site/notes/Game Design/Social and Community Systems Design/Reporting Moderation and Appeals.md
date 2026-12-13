@@ -51,7 +51,7 @@ Offer relevant categories and a description field where appropriate. Explain wha
 
 Avoid designing public punishment feedback that lets a group infer which person reported them. A report ID can help support locate a case without exposing the contents to other players.
 
-Electronic Arts' *Positive Play Charter* and its account restriction appeal documentation are examples of distinguishing conduct expectations, protection and enforcement processes. They aren't a substitute for policies tailored to your game. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
+Electronic Arts' [*Positive Play Charter*](https://www.ea.com/commitments/positive-play/charter) and its [account restriction appeal documentation](https://help.ea.com/en/articles/security-and-rules/locked-banned-suspended-accounts/) are examples of distinguishing conduct expectations, protection and enforcement processes. They aren't a substitute for policies tailored to your game. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]] and [[Game Design/Social and Community Systems Design/Community Health Measurement\|Community Health Measurement]].
 
 ## Trace a report without exposing a player
 

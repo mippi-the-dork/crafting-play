@@ -17,7 +17,7 @@ Ask what a player should be able to do with another person that they couldn't do
 | Competition | Oppose each other under shared rules | Hostility exceeds intended contest |
 | Community | Persistent groups and recurring relationships | Exclusion or excessive obligations |
 
-A shared space doesn't have to force cooperation. In *Alone Together? Exploring the Social Dynamics of Massively Multiplayer Online Games* (CHI 2006), Nicolas Ducheneaut, Nicholas Yee, Eric Nickell and Robert J. Moore examined grouping in World of Warcraft. Their work is useful for questioning the assumption that being in a multiplayer world means players are always directly playing together. It describes a particular game and period, not every community.
+A shared space doesn't have to force cooperation. In [*Alone Together? Exploring the Social Dynamics of Massively Multiplayer Online Games*](https://chi2006.chistatic.hosting.acm.org/program/sessiondetail-2211.html) (CHI 2006), Nicolas Ducheneaut, Nicholas Yee, Eric Nickell and Robert J. Moore examined grouping in World of Warcraft. Their work is useful for questioning the assumption that being in a multiplayer world means players are always directly playing together. It describes a particular game and period, not every community.
 
 ## Specify the social promise
 
@@ -61,7 +61,7 @@ If interacting with the chest broadcasts an assistance request to everyone nearb
 
 Write down what each person can see and what each can change. Identify whose experience gets interrupted when another player acts.
 
-Weszt Hart describes considering multiple participants in *Being Multi-Minded: How Player Dynamics Designers Think* (Riot Games, 2022). Apply this approach to a mechanic, not merely a social menu. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] for ways to make these choices explicit.
+Weszt Hart describes considering multiple participants in [*Being Multi-Minded: How Player Dynamics Designers Think*](https://www.riotgames.com/en/news/being-multi-minded-how-player-dynamics-designers-think) (Riot Games, 2022). Apply this approach to a mechanic, not merely a social menu. See [[Game Design/Social and Community Systems Design/Social Affordances and Consent\|Social Affordances and Consent]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency\|Interdependence and Shared Agency]] for ways to make these choices explicit.
 
 ## Exercise: review participation without assuming cooperation
 

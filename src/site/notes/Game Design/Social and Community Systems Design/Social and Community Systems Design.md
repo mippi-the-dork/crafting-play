@@ -32,7 +32,7 @@ flowchart TD
 
 Read [[Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design\|multiplayer design]], [[Game Design/Frameworks & Models/PENS Model/PENS Model\|PENS]], [[Game Design/Multiplayer Design/Social Systems and Player Behavior\|Social Systems and Player Behavior]] and [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] alongside this material. They're useful for the system, motivation and live support questions that social design creates.
 
-For further study, see Robert E. Kraut and Paul Resnick's *Building Successful Online Communities: Evidence-Based Social Design* and the *Digital Thriving Playbook* from the Thriving in Games Group and Joan Ganz Cooney Center.
+For further study, see Robert E. Kraut and Paul Resnick's [*Building Successful Online Communities: Evidence-Based Social Design*](https://mitpress.mit.edu/9780262528917/building-successful-online-communities/) and the [*Digital Thriving Playbook*](https://digitalthrivingplaybook.org/) from the Thriving in Games Group and Joan Ganz Cooney Center.
 
 ### Follow a social interaction from invitation through recovery
 
@@ -68,7 +68,7 @@ A player discovers a shortcut and can mark it for someone else. The recipient ca
 | Repeat companionship | Voluntary party continuation |
 | Persistent community | Shared goals with clear ownership and exit rules |
 
-Weszt Hart's *Player Dynamics Design: Looking Behind the Curtain* (Riot Games, 2022) discusses social behavior as a design concern throughout development rather than something a moderation team fixes after launch. Start with [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]], then use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] to test both the intended experience and unwanted interaction.
+Weszt Hart's [*Player Dynamics Design: Looking Behind the Curtain*](https://www.riotgames.com/en/news/player-dynamics-design-looking-behind-the-curtain) (Riot Games, 2022) discusses social behavior as a design concern throughout development rather than something a moderation team fixes after launch. Start with [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]], then use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] to test both the intended experience and unwanted interaction.
 
 ## Trace the relationship beyond the first successful interaction
 

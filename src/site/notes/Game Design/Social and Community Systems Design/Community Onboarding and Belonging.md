@@ -22,7 +22,7 @@ Introduce a group through low-risk activity rather than dropping people into a t
 
 Try joining your own prototype on a fresh account, with voice disabled. Can you find an activity, understand its expectations and leave without needing a friend to explain it? Then test with real newcomers.
 
-Read [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|relatedness in PENS]]. Victoria Tran's *Designing Game Communities for Kindness* is further study.
+Read [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems\|Mentorship and Helping Systems]], [[Game Design/Multiplayer Design/Player Communication\|Player Communication]], [[Game Design/Live Game Design and Operations/Returning Players and Catch-Up\|Returning Players and Catch-Up]] and [[Game Design/Frameworks & Models/PENS Model/PENS Model\|relatedness in PENS]]. Victoria Tran's [*Designing Game Communities for Kindness*](https://gdcvault.com/play/1026782/Designing-Game-Communities-for) is further study.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

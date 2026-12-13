@@ -35,7 +35,7 @@ xychart-beta
 
 C has four times the reports of A, but the same normalized rate. That's still not a measure of actual harm prevalence. A better reporting tool may increase legitimate reports. Investigate severity, context, duplicate submissions and reporting accessibility separately.
 
-Use [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Further reading: the *Digital Thriving Playbook* covers measurement alongside design practices.
+Use [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry\|Live Metrics and Telemetry]], [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|Metrics and Measurement Limits]], [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement\|Retention and Healthy Engagement]] and [[Game Design/Social and Community Systems Design/Reporting Moderation and Appeals\|Reporting Moderation and Appeals]]. Further reading: the [*Digital Thriving Playbook*](https://digitalthrivingplaybook.org/core-concepts-category/measurement/) covers measurement alongside design practices.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

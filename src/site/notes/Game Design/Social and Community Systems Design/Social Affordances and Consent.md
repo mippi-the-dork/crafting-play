@@ -29,7 +29,7 @@ Don't make declining a request a public humiliation. Limit repeated requests and
 
 Test what the requester and recipient see when the request expires, is canceled or is declined. Check the boundary between an in-game contact and platform permissions. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy\|Social Safety Defaults and Privacy]], [[Game Design/Game UX UI and Accessibility Design/Player Interaction Design\|Player Interaction Design]] and [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity\|Party Formation and Group Continuity]].
 
-Further study: Jenova Chen's GDC session *Free-to-Play Summit: Designing to Reduce Toxicity in Online Games* describes consent-based communication as one design approach.
+Further study: Jenova Chen's GDC session [*Free-to-Play Summit: Designing to Reduce Toxicity in Online Games*](https://gdcvault.com/play/1034512/Free-to-Play-Summit-Designing) describes consent-based communication as one design approach.
 
 See [[Game Design/Social and Community Systems Design/Social and Community Systems Design\|Social and Community Systems Design]] for related chapters.
 

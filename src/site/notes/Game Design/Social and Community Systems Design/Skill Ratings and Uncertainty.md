@@ -16,7 +16,7 @@ A skill rating is an estimate of how someone will perform under a particular rul
 | Rank | Player-facing progression or competitive position |
 | Match quality | Estimated suitability under multiple constraints |
 
-Ralf Herbrich, Tom Minka and Thore Graepel describe a Bayesian rating model in *TrueSkill: A Bayesian Skill Rating System* (2007). It tracks uncertainty and supports team outcomes and draws. This isn't a claim that TrueSkill solves every game. A rating model still needs validation for the actual competition.
+Ralf Herbrich, Tom Minka and Thore Graepel describe a Bayesian rating model in [*TrueSkill: A Bayesian Skill Rating System*](https://www.microsoft.com/en-us/research/publication/trueskilltm-a-bayesian-skill-rating-system/) (2007). It tracks uncertainty and supports team outcomes and draws. This isn't a claim that TrueSkill solves every game. A rating model still needs validation for the actual competition.
 
 ## A simple estimate comparison
 
@@ -74,7 +74,7 @@ Here $R$ is the current rating and $R_o$ is the opponent's fixed rating. A win h
 
 The provisional label is a design choice in this toy model, not a computed uncertainty. The smaller update factor makes the estimate less responsive. It doesn't prove the player is now understood accurately. To see why, imagine the player returns after changing input devices or after a long absence. Their performance may change while the estimate lags.
 
-A real uncertainty-aware rating model chooses a representation for uncertainty and updates it with evidence. Herbrich, Minka and Graepel's *TrueSkill: A Bayesian Skill Rating System* (2007) models uncertainty and team results. Minka, Cleven and Zaykov's *TrueSkill 2: An Improved Bayesian Skill Rating System* (2018) describes a different model using additional match information. Neither is the update rule above.
+A real uncertainty-aware rating model chooses a representation for uncertainty and updates it with evidence. Herbrich, Minka and Graepel's [*TrueSkill: A Bayesian Skill Rating System*](https://www.microsoft.com/en-us/research/publication/trueskilltm-a-bayesian-skill-rating-system/) (2007) models uncertainty and team results. Minka, Cleven and Zaykov's [*TrueSkill 2: An Improved Bayesian Skill Rating System*](https://www.microsoft.com/en-us/research/publication/trueskill-2-improved-bayesian-skill-rating-system/) (2018) describes a different model using additional match information. Neither is the update rule above.
 
 ## An estimate can become more certain without changing its center
 
