@@ -114,3 +114,29 @@ See [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|pr
 ## Further reading
 
 - Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).
+
+## Prevent valid missions from committing the same exclusive resource
+
+A mission board generates three delivery offers. Each is individually valid against the current world state. Depot inventory contains two distinct parcels, P and Q. Each parcel can satisfy only one active delivery and is consumed when delivered.
+
+| Offer | Parcel | Recipient |
+|---|---|---|
+| A | P | Clinic |
+| B | P | Workshop |
+| C | Q | Observatory |
+
+The board can display all three offers if the contract allows competing offers before acceptance. The player may accept any one. The system must then revalidate the remaining offers against committed resources.
+
+| First accepted offer | Other offers still eligible | Committed parcel |
+|---|---|---|
+| A | C | P |
+| B | C | P |
+| C | A, B | Q |
+
+There are three possible individual commitments, but only two valid unordered pairs of commitments: A + C and B + C. A + B cannot both be active under the stated exclusivity rule.
+
+Treat acceptance as a change to authoritative state rather than an interface selection. If two acceptance requests target P, the implementation must prevent both from succeeding, even if both requests originally saw P as available. If cancellation is supported before collection, define when the reservation is released. If cancellation occurs after delivery, it must not recreate a consumed parcel.
+
+The generator may still present competing offers as an intentional choice. The important distinction is that offer validity does not establish simultaneous commitment validity. Record the identity being reserved and when the reservation becomes durable, including restoration from a save.
+
+This paper model assumes exclusive parcels and no replenishment. It does not demonstrate actual transaction safety or multiplayer replication. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest lifecycle]] and [[Game Design/World Design and Environmental Systems/Environmental State and Persistence|persistent state]] to specify the corresponding implementation and regression fixtures.

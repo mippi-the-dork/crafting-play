@@ -120,3 +120,30 @@ Fallback when no sequence passes:
 Enumerate all ten arrangements in the exercise, then decrease the number of L modules to one. With three H modules and only one L, no arrangement passes. Decide whether to regenerate the inventory, insert an approved recovery module or use an authored sequence. Don't relax the rule without making that decision visible to the designer.
 
 Use [[Game Design/Procedural Content Design/Procedural Mission Design#Revalidate a mission after the world changes\|mission revalidation]] to separate valid mission bindings from valid pacing. In playtests, record actual gaps between demanding events rather than assuming every module takes its planned duration.
+
+## Test pacing across module boundaries after the route is assembled
+
+A generator constructs a route using four distinct activity modules. Each module has a short internal schedule of pressure and recovery. H represents one second of high pressure, and R represents one second of uninterrupted recovery. There are no overlapping activities in this paper model.
+
+| Module | Internal schedule |
+|---|---|
+| A | H H R |
+| B | R H H |
+| C | H R R |
+| D | R R H |
+
+Each module independently respects a limit of two consecutive high-pressure seconds. The designer requires the assembled route to obey the same limit. Each module must appear once.
+
+| Route | Longest continuous H interval | Accepted? |
+|---|---:|---|
+| A, B, C, D | 3 s | No |
+| A, C, B, D | 2 s | Yes |
+| B, A, C, D | 4 s | No |
+
+Of the 24 possible orderings, eight preserve the two-second limit. The route can fail even though every individual module passes its own test.
+
+A generator can store each module's leading and trailing pressure runs alongside its maximum internal run. When joining two modules, compare the trailing run of the first with the leading run of the second. For this fixture the combined boundary must not exceed two seconds. For a more general generator, a module containing no recovery must carry the accumulated run forward; otherwise the constraint can be violated across three or more modules.
+
+This is a timing contract, not a universal difficulty model. It assumes deterministic durations and exclusive pressure states. If players can rush through recovery or carry threats into the next module, test the actual uninterrupted interval rather than relying on the schedule.
+
+Use [[Game Design/Procedural Content Design/Authored Moments in Procedural Experiences|protected transitions]] and [[Game Design/World Design and Environmental Systems/World Pacing and Travel|world pacing]] to decide which cross-module conditions must remain intact.

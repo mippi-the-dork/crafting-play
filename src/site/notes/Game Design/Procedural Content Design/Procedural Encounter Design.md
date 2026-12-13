@@ -95,3 +95,29 @@ Budget is a constraint on authoring, not a measurement of the player's experienc
 ## Further reading
 
 - James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015).
+
+## Check whether individually valid threats remove every shared response
+
+An encounter generator has three authored threat modules. Each consumes two pressure units. The arena has three intended defensive responses: a left covered route, a right covered route and a central retreat route. The generator must select two distinct threats within a budget of four.
+
+For this simplified fixture, the following table specifies which responses become unavailable during the same two-second threat interval. Availability is binary and the interval is identical for both selected threats.
+
+| Threat module | Responses denied |
+|---|---|
+| A | Left cover |
+| B | Right cover |
+| C | Left cover, central retreat |
+
+| Selected pair | Pressure | Responses still available |
+|---|---:|---|
+| A + B | 4 | Central retreat |
+| A + C | 4 | Right cover |
+| B + C | 4 | None |
+
+Every individual threat leaves at least one response. Every pair fits the pressure budget. Only two pairs preserve an intended response when their effects overlap.
+
+A designer could reject B + C in this arena, move one threat to a different location, or schedule the two effects so that their denial intervals do not overlap. The last option can preserve a response if the player can transition between routes in time. For example, a one-second gap may not help a character who needs two seconds to reach the newly available route.
+
+Define the required response window, transition time and whether a player needs information before committing. Don't equate an available route in a static table with successful counterplay in the actual encounter.
+
+This fixture is deliberately binary. In a real game, a threatened route may remain usable at a cost, such as damage or expenditure of a resource. Model that cost where it matters to the intended response. See [[Game Design/Combat Design/Defense and Counterplay|counterplay]] and [[Game Design/Combat Design/Enemy Group Composition|enemy composition]] for the combat design responsibilities underlying the compatibility rule.

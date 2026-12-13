@@ -93,3 +93,20 @@ Do not repair a failed route by adding an arbitrary connection if that connectio
 A generated route needs more than connectivity. Use the actual [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration\|movement metrics]] and [[Game Design/Camera Movement and Traversal Design/Camera Collision and Occlusion\|camera constraints]] when validating traversable geometry.
 
 [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World topology]] establishes access relationships to preserve when generating a region. [[Game Design/World Design and Environmental Systems/World Design Playtesting and Validation\|World validation]] connects route tests to actual play.
+
+## Validate the same assembled route for different supported characters
+
+A generator assembles an entry, a junction, a required objective and an exit. The junction offers two routes to the objective. The upper route requires a jump of three distance units and costs two travel units. The lower route has no jump requirement and costs four travel units. The objective connects directly to the exit for one travel unit. An optional connector from the objective back to the junction requires a jump of four distance units.
+
+Assume the following independent paper fixture. A Scout can jump four units; a Carrier can jump two. Both can use ordinary walking connections. A jump exactly equal to the character's limit is permitted. Neither character can reverse a directed connection unless an explicit reverse connection exists.
+
+| Character | Upper route | Lower route | Cheapest objective-to-exit journey from junction | Return from objective to junction |
+|---|---|---|---:|---|
+| Scout | Available | Available | 3 | Available |
+| Carrier | Unavailable | Available | 5 | Unavailable |
+
+The Carrier can complete the required outward journey but cannot return to the junction after reaching the objective. If the mission only requires reaching the exit, this is not necessarily a defect. If the design promises access to an optional pickup at the junction after the objective, the same layout violates that promise for the Carrier.
+
+Now remove the lower route. The Scout retains a completion route, but the Carrier cannot reach the objective. A validation pass using only the Scout would approve a layout that fails for another supported character.
+
+Associate each generated layout with its supported capability profiles. Check mandatory completion, promised return access and optional content separately. When a capability can change during play, include that change in the search state. These jump distances are abstract thresholds; actual traversal also depends on approach speed, collision, landing space and movement implementation. Use [[Game Design/Camera Movement and Traversal Design/Movement Metrics and Level Integration|movement metrics]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization|directed world topology]] to turn the paper contract into representative greybox tests.
