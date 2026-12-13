@@ -161,3 +161,22 @@ Prototype the encounter with a personal payout, a shared payout and no currency 
 Resolve Hold/Hold in the cooperative exercise. The gate opens, but neither player crosses. Resolve Cross/Cross: neither crosses because nobody holds the mechanism. Hold/Cross permits B to cross, while Cross/Hold permits A.
 
 The revised result identifies the number of holders and which player crossed. It describes a single simultaneous decision, not persistent positions across several ticks. To design a multi-stage crossing, specify how players release the mechanism, exchange roles and recover from an interrupted action.
+
+## Give the assisting player a decision that matters
+
+Two players must deliver cargo through a yard. The carrier can move one crate per round. The partner can either open a shortcut or secure a recovery station. Opening the shortcut allows the carrier to deliver two crates in that round. Securing the station prevents the loss of one already delivered crate if an announced hazard occurs at the end of the round. Assume the carrier always attempts delivery and at least one previously delivered crate exists.
+
+| Announced hazard | Partner action | New crates | Crates lost | Net progress |
+|---|---|---:|---:|---:|
+| No | Shortcut | 2 | 0 | 2 |
+| No | Recovery station | 1 | 0 | 1 |
+| Yes | Shortcut | 2 | 1 | 1 |
+| Yes | Recovery station | 1 | 0 | 1 |
+
+Without a hazard, the shortcut gives greater immediate progress. With a hazard, both actions produce the same net crate count. If losing previously delivered cargo also damages equipment or breaks a promise, the recovery station can become preferable, but that additional consequence must be specified rather than inferred.
+
+This table alone does not establish an interesting choice during the hazard round. If every consequence is identical, the two options may be interchangeable. Add a meaningful difference only if it serves the desired cooperation, such as conserving scarce repair supplies or choosing which cargo to preserve.
+
+Have the carrier communicate their intended action without taking control away from the partner. Rotate the responsibilities and test whether the assisting player can explain their own decision rather than merely repeat instructions.
+
+See [[Game Design/Core Mechanics and Systems Design/Meaningful Decisions and Trade-offs|meaningful decisions]] and [[Game Design/Multiplayer Design/Player Communication|player communication]] for evaluating the options and information.

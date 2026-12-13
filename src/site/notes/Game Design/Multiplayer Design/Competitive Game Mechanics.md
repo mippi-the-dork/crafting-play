@@ -111,3 +111,22 @@ See [[Game Design/Theory/Nash Equilibrium#A threat can appear stable until someo
 
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
 - John F. Nash, [*Non-Cooperative Games*](https://www.jstor.org/stable/1969529) (1951).
+
+## Test whether protecting a lead is more useful than contesting
+
+A score contest has two rounds remaining. Team A leads 5 to 4. Each round, both teams secretly choose Contest or Guard. If both contest, each gains one point. If only one contests, that team gains two points unless the other guards. A successful guard against a contest limits the contesting team to zero points. If both guard, neither scores.
+
+| A action / B action | Contest | Guard |
+|---|---|---|
+| Contest | +1, +1 | +0, +0 |
+| Guard | +0, +0 | +0, +0 |
+
+Under this particular two-choice fixture, an unopposed contest does not exist: the non-contesting opponent is always guarding. The stated two-point opportunity would require another action or an explicit condition that makes guarding unavailable.
+
+More importantly, Team A can guarantee its existing lead by guarding both remaining rounds. Team B cannot reduce the difference regardless of its actions. The available counterplay prevents scoring but also eliminates the trailing team's ability to recover.
+
+Try a variant where guarding requires one charge per round and A has only one charge. A must contest in the other round. B can still only match A's score change when both contest, so the deficit remains impossible to overcome. A limited defensive resource does not automatically fix the scoring structure.
+
+To create a recoverable contest, revise the actual score-changing opportunities rather than merely restricting the leading team's preferred action. Test from a tied state, a one-point deficit and the final round. A symmetric mechanic can still create an undesirable incentive once the teams have different scores.
+
+Use [[Game Design/Multiplayer Design/Competitive Integrity|competitive integrity]] and [[Game Design/Theory/Zero-Sum and Non-Zero-Sum Games|payoff interpretation]] to clarify the match result and what each participant is optimizing.

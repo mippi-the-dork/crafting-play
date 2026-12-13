@@ -85,3 +85,22 @@ For cooperative asymmetry, have people exchange roles without giving them a diff
 
 - Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
+
+## Compare information quality as well as information access
+
+A navigator can see whether a bridge is clear or obstructed. An explorer can choose the bridge or a safe detour. The bridge takes two rounds when clear and six when obstructed; the detour always takes four. Assume the bridge condition stays fixed during a trip and both routes reach the same destination.
+
+| Bridge condition | Bridge travel | Detour travel | Faster route |
+|---|---:|---:|---|
+| Clear | 2 rounds | 4 rounds | Bridge |
+| Obstructed | 6 rounds | 4 rounds | Detour |
+
+If the navigator can communicate the current condition before the explorer commits, their information can improve the route decision. If it arrives after the explorer has committed to an irreversible route, the navigator may possess useful information without having useful influence.
+
+Consider a report from a previous trip. If bridge conditions can change between trips, the report is historical evidence, not necessarily a current observation. Decide whether the navigator can refresh it, communicate its age or warn that the state is uncertain.
+
+For a paper comparison with equally frequent clear and obstructed conditions, always choosing the bridge averages four rounds, as does always choosing the detour. Perfect current information permits a conditional choice averaging three rounds. This is an illustrative bound under fixed assumptions, not a prediction of how efficiently real players communicate.
+
+Test both roles with current and outdated reports. Ask whether the navigator can judge what information is reliable and whether the explorer retains an understandable decision.
+
+See [[Game Design/Multiplayer Design/Player Communication|communication]] and [[Game Design/Multiplayer Design/Network-Aware Game Design|network-aware design]] for information freshness, delivery and commitment timing.

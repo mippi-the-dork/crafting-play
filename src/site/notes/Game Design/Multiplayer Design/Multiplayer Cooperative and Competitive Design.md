@@ -89,3 +89,21 @@ Start with [[Game Design/Multiplayer Design/Multiplayer Design Fundamentals\|Mul
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
 - Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
+
+## Choose which outcomes belong to the group
+
+Two players explore a mine and return resources to a shared base. Each can carry two units. The base needs three units to complete its upgrade. Assume deposited resources cannot be withdrawn.
+
+| Deposited by A | Deposited by B | Base upgraded? | Personal contribution recorded |
+|---:|---:|---|---|
+| 2 | 0 | No | A: 2, B: 0 |
+| 2 | 1 | Yes | A: 2, B: 1 |
+| 1 | 2 | Yes | A: 1, B: 2 |
+
+The group outcome and the individual contributions are different facts. If the game awards the upgrade to both participants, that does not require awarding identical personal contribution scores. If the upgrade is a persistent party benefit, decide what happens when one member leaves or another joins.
+
+Now introduce an individual bonus for depositing the final unit. Both players still benefit from the upgrade, but each has a reason to want the other person to deposit earlier. A small reward rule changes the relationship from purely shared progress toward a mixture of cooperation and competition. That may be useful or harmful depending on the intended experience.
+
+When reviewing multiplayer mechanics, identify the owner of each result, the person whose decision causes it and the person who benefits. Do not assume those are always the same.
+
+Use [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared objectives and resources]] to define the contribution and completion rules, then [[Game Design/Multiplayer Design/Multiplayer Progression|multiplayer progression]] to establish who retains the benefit. Test the experience before adding further rewards.

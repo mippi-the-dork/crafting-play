@@ -99,3 +99,22 @@ For a first prototype, record the player's action, intended effect, accepted eff
 The coordination between network engineering, design and QA is part of [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration\|cross-disciplinary collaboration]].
 
 [[Game Design/AI and NPC Behavior Design/Companion and Ally Behavior\|Ally behavior]] and [[Game Design/AI and NPC Behavior Design/Group AI and Coordination\|group coordination]] cover related AI roles when a game includes automated teammates.
+
+## Distinguish a supported group size from a viable group size
+
+A station encounter has three tasks that must remain staffed simultaneously. Each participant can staff at most one task, and an unattended task immediately stops contributing. The encounter does not support automated workers or persistent switches.
+
+| Participants present | Maximum staffed tasks | Encounter completion possible? |
+|---:|---:|---|
+| 1 | 1 | No |
+| 2 | 2 | No |
+| 3 | 3 | Yes |
+| 4 | 3 | Yes |
+
+A lobby that accepts one to four players is not enough to establish that the encounter supports those group sizes. Under these rules, one or two participants cannot succeed regardless of skill. A fourth participant may help with recovery or preparation if those activities exist, but otherwise has no necessary staffing responsibility.
+
+A designer could change the required number of tasks with group size, introduce a persistent mechanism, or require three participants before starting. Each changes the experience. Reducing the requirement may remove the intended interdependence, while a persistent mechanism may create opportunities to alternate responsibilities instead of maintaining constant staffing.
+
+Consider the group dropping from three participants to two during the encounter. A rule that only scales at the beginning will not resolve that interruption. Decide whether the group can recover, restart, receive a substitute or accept failure.
+
+Keep lobby capacity, minimum viable participation and intended contribution opportunities separate in the specification. Work with [[Game Design/Multiplayer Design/Multiplayer Session Design|session design]] on changes in participation and [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]] on the activities available to additional participants.
