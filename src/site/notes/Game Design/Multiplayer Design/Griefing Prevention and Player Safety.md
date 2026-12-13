@@ -102,7 +102,7 @@ See [[Game Design/Multiplayer Design/Shared Objectives and Resources|shared obje
 
 ## Further reading
 
-- Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).
+- Fair Play Alliance and the ADL Center for Technology and Society, [*Disruption and Harms in Online Gaming Framework*](https://www.adl.org/resources/report/disruption-and-harms-online-gaming-framework) (2020).
 
 ## Preserve earned progress when a player uses a protective exit
 

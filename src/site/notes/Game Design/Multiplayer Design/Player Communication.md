@@ -88,7 +88,7 @@ Test with one inaccurate report, one stale report and one correct report. Ask re
 
 ## Further reading
 
-- Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).
+- Ben Kane, [*Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*](https://www.gdcvault.com/play/1023113/Designing-Asymmetric-Gameplay-For-Keep), GDC (2016).
 
 Communication outside gameplay matters when a live feature changes or fails. See [[Game Design/Live Game Design and Operations/Community Feedback and Patch Communication\|Community Feedback and Patch Communication]] and [[Game Design/Live Game Design and Operations/Live Incident Triage\|Live Incident Triage]].
 

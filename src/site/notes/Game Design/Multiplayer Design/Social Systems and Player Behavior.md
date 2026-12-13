@@ -74,7 +74,7 @@ Include a deliberate departure, a network interruption and a returning player. D
 
 ## Further reading
 
-- Fair Play Alliance and the ADL Center for Technology and Society, *Disruption and Harms in Online Gaming Framework* (2020).
+- Fair Play Alliance and the ADL Center for Technology and Society, [*Disruption and Harms in Online Gaming Framework*](https://www.adl.org/resources/report/disruption-and-harms-online-gaming-framework) (2020).
 - Richard M. Ryan, C. Scott Rigby and Andrew Przybylski, [*The Motivational Pull of Video Games: A Self-Determination Theory Approach*](https://doi.org/10.1007/s11031-006-9051-8) (2006).
 
 ## Make the benefit of a social feature independent of unwanted obligations

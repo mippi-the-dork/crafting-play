@@ -83,7 +83,7 @@ For cooperative asymmetry, have people exchange roles without giving them a diff
 
 ## Further reading
 
-- Ben Kane, *Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*, GDC (2016).
+- Ben Kane, [*Designing Asymmetric Gameplay For 'Keep Talking and Nobody Explodes'*](https://www.gdcvault.com/play/1023113/Designing-Asymmetric-Gameplay-For-Keep), GDC (2016).
 - Tom Cadwell, [*Counterplay and Teamplay in Multiplayer Game Design*](https://gdcvault.com/play/1018158/Counterplay-and-Teamplay-in-Multiplayer), GDC (2013).
 
 ## Compare information quality as well as information access

@@ -103,7 +103,7 @@ The specialized chapters on [[Game Design/Social and Community Systems Design/Sk
 
 ## Further reading
 
-- Ralf Herbrich, Tom Minka and Thore Graepel, *TrueSkill: A Bayesian Skill Rating System*, Advances in Neural Information Processing Systems 19 (2007 proceedings publication).
+- Ralf Herbrich, Tom Minka and Thore Graepel, [*TrueSkill: A Bayesian Skill Rating System*](https://proceedings.neurips.cc/paper/2006/hash/f44ee263952e65b3610b8ba51229d1f9-Abstract.html), Advances in Neural Information Processing Systems 19 (NIPS 2006; proceedings publication 2007).
 
 ## Compare team averages with the distribution of responsibilities
 

@@ -74,7 +74,7 @@ You're testing a coordinated rescue action. The intended rule gives a helper one
 | D | Delay variation and loss | Do corrections and retries remain understandable? |
 | E | Helper disconnects | Can the trapped player recover? |
 
-Keep the encounter and rule constant initially. Use multiple representative connection profiles agreed with engineering and record the actual conditions, including direction of added delay, rather than describing every test as high ping. Epic's *Network Emulation* documentation describes a way to simulate network conditions in Unreal Engine. An emulated test is useful but doesn't replace representative real-device and live-network testing.
+Keep the encounter and rule constant initially. Use multiple representative connection profiles agreed with engineering and record the actual conditions, including direction of added delay, rather than describing every test as high ping. Epic's [*Network Emulation*](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine) documentation describes a way to simulate network conditions in Unreal Engine. An emulated test is useful but doesn't replace representative real-device and live-network testing.
 
 ## Record an event from both perspectives
 

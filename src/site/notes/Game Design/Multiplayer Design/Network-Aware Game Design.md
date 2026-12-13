@@ -85,11 +85,11 @@ flowchart TD
 
 These are fictional values, not a latency target. Real paths can be asymmetric, processing may wait for simulation updates and local prediction can change the time at which the player sees an expected result. A simulation running 60 updates per second has a nominal interval of about 16.7 ms, but that doesn't establish the entire input-to-display delay. It also doesn't mean replication messages arrive at 60 updates per second.
 
-Lag compensation may evaluate a past state under defined limits rather than the state visible to the server at receipt time. This can change how a hit feels to both the shooter and the target. Matt deWet and David Straily discuss competing timing perspectives in *Peeking into VALORANT's Netcode* (Riot Games, 2020). Their game's solutions aren't universal defaults.
+Lag compensation may evaluate a past state under defined limits rather than the state visible to the server at receipt time. This can change how a hit feels to both the shooter and the target. Matt deWet and David Straily discuss competing timing perspectives in [*Peeking into VALORANT's Netcode*](https://www.riotgames.com/en/news/peeking-valorants-netcode) (Riot Games, 2020). Their game's solutions aren't universal defaults.
 
 ## Write network acceptance criteria
 
-For each feature, agree on the expected behavior with engineering. Identify which result is authoritative, what the player sees before confirmation, how rejected requests recover and what happens if the connection disappears halfway through. Test clean connections, delay, variation and packet loss using agreed profiles. Epic's *Network Emulation* documentation describes tools for simulating lag and packet loss in Unreal Engine.
+For each feature, agree on the expected behavior with engineering. Identify which result is authoritative, what the player sees before confirmation, how rejected requests recover and what happens if the connection disappears halfway through. Test clean connections, delay, variation and packet loss using agreed profiles. Epic's [*Network Emulation*](https://dev.epicgames.com/documentation/en-us/unreal-engine/using-network-emulation-in-unreal-engine) documentation describes tools for simulating lag and packet loss in Unreal Engine.
 
 Use [[Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries\|Gameplay Timing and Simulation Boundaries]] for timing rules and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs Specifications and Production]] for local control response. Designers should describe the experience and verify it with engineering, not promise that every machine sees everything at exactly the same time.
 
@@ -105,7 +105,7 @@ Do not promise a fixed ordering based on what each player sees on their screen. 
 
 ## Further reading
 
-- Epic Games, *Networking Overview for Unreal Engine* and *Networking and Multiplayer in Unreal Engine*, versioned product documentation. Useful for seeing how one engine approaches these concepts.
+- Epic Games, [*Networking Overview for Unreal Engine*](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine) and [*Networking and Multiplayer in Unreal Engine*](https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-and-multiplayer-in-unreal-engine), versioned product documentation. Useful for seeing how one engine approaches these concepts.
 
 Network assumptions that are not yet verified belong in [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]]. The designer specifies player-facing behavior while engineering evaluates the technical approach.
 
