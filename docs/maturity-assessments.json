@@ -4860,5 +4860,266 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Puzzle Design/Logic and Deduction Puzzles.md": {
+    "sha256": "1624e360313a686cb67697abb2a55eaba2407f4191219b900da9909f72b7d30d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes uniqueness, redundant constraints and accessible clue sets.",
+      "depth": "Enumerate candidate assignments and remove clues to test necessity.",
+      "application": "Four-symbol ordering puzzle: 24, 12, 3, 1 candidates.",
+      "examples": "Four-symbol ordering puzzle: 24, 12, 3, 1 candidates.",
+      "verification": "Pass 126 permutation enumeration and pass 130 all eight clue-sufficiency masks verified; learner reasoning and rendered interaction remain untested.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Accessibility.md": {
+    "sha256": "4eb4800cd3de5a667b97b702068a09426a409f95cfb60eb2bff694eaa8f9afba",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes equivalent sensory information, inspection access and additional assistance.",
+      "depth": "Cue-equivalence matrix and inspection scope; separate information from solution assistance.",
+      "application": "Switchyard Nine gate and seal cues; three receiver inspection fixture.",
+      "examples": "Switchyard Nine gate and seal cues; three receiver inspection fixture.",
+      "verification": "Pass 129 local inspection cases and pass 130 model state coverage; actual assistive technology and participant testing pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "17 wiki occurrences resolve against current tree; 2 section-fragment occurrences match exact source headings.",
+      "references": "4 external reference destinations inventoried; pass 131 listing or guideline topic evidence available; comprehensive source and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Clue Design and Information.md": {
+    "sha256": "f764b85c6d2c414f1598874ddcf420ec71000db395ecf20e9639562701599069",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates evidence existence, availability, interpretation and validity.",
+      "depth": "Evidence map, candidate elimination and timing of commitments.",
+      "application": "Pressure mode changes invalidate previous safe-valve observations.",
+      "examples": "Pressure mode changes invalidate previous safe-valve observations.",
+      "verification": "Pass 127 state-dependent clue cases and pass 130 all four clue-knowledge masks; actual discoverability and player interpretation pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 external reference destinations inventoried; pass 131 listing or guideline topic evidence available; comprehensive source and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Design Fundamentals.md": {
+    "sha256": "47e00f93886605f237f771b5c06e47ac84883d0595c0ffab441f0d0c3ad0bd4e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates reasoning challenge from interaction, execution and successful guessing.",
+      "depth": "Prototype a specific realization and check transfer to unfamiliar arrangements.",
+      "application": "Exactly-one-switch rule versus A-only hypothesis.",
+      "examples": "Exactly-one-switch rule versus A-only hypothesis.",
+      "verification": "Pass 126 truth-table comparisons; actual transfer and usability testing pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 external reference destinations inventoried; pass 131 listing or guideline topic evidence available; comprehensive source and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Design Practice Exercise.md": {
+    "sha256": "c253bdd226b3a88fdf2c30990108a656d47e878c119c01212e4349d2f3155b50",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pass",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Defines bounded deterministic state, terminal states, legal moves and recovery.",
+      "depth": "Enumerate shortest routes, bounded histories, switch locations and connection removal.",
+      "application": "Switchyard Nine: 60 reachable baseline states, nine-action minimum, four shortest sequences.",
+      "examples": "Switchyard Nine: 60 reachable baseline states, nine-action minimum, four shortest sequences.",
+      "verification": "Pass 129 independently reproduced baseline, five switch positions, bounded histories and three connection removals; pass 130 actual model transitions and distances verified. Verification passes for finite paper exercise scope; human participant and browser presentation tests remain outstanding.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 external reference destinations inventoried; pass 131 listing or guideline topic evidence available; comprehensive source and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Design.md": {
+    "sha256": "0a2d9e100b33d61daea47fcbea87f4dd5f3f7e53cd052f36ab3cd39a48472430",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes instruction, deduction and planning as different intended activities.",
+      "depth": "Study path, small prototypes, authored puzzle families and intended realization.",
+      "application": "Three-control maintenance panel: instruction, evidence and interdependent controls.",
+      "examples": "Three-control maintenance panel: instruction, evidence and interdependent controls.",
+      "verification": "Pass 126 instructional fixture; actual study-path usability and player reasoning pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "31 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "Three named works identified, including unlinked Jeremy Gibson Bond second edition; pass 131 omitted that book from the reported inventory. Full reconciliation and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path covers existing chapters but explicitly lists procedural, word and genre-specific expansion as planned."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Difficulty and Sequencing.md": {
+    "sha256": "7c829ff7ce06fdf5936ea220784133c666c7a8a07a57f1d717268072a251d286",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes execution length, planning, lesson availability and actual comprehension.",
+      "depth": "Identify dependencies and test every optional lesson route.",
+      "application": "Four arrival profiles for two optional lessons and local practice.",
+      "examples": "Four arrival profiles for two optional lessons and local practice.",
+      "verification": "Pass 127 route profile checks; actual learning, challenge and progression testing pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "15 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 external reference destinations inventoried; pass 131 listing or guideline topic evidence available; comprehensive source and claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Documentation and Production.md": {
+    "sha256": "fb450d575c2c07d6f54bd239c867e1d91c4d1585a8ad428dfbad9253e7704bef",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates player-facing rules, implementation ownership and configured behavior dependencies.",
+      "depth": "Puzzle sheet, acceptance fixtures and behavior-specific change inventory.",
+      "application": "Continuous versus Latched switch component across three rooms.",
+      "examples": "Continuous versus Latched switch component across three rooms.",
+      "verification": "Pass 129 dependency selection check; actual production integration, persistence and shared component regression pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Puzzle Design/Puzzle Failure Recovery and Reset.md": {
+    "sha256": "2da535f3a04104759958984d80cbb9f69b3ecc2f7d2aa81cb7286859fec9fa5f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes recovery, reset scope, persistent completion and pending events.",
+      "depth": "Specify reset effects, ordering, ownership and retry costs.",
+      "application": "Delayed gate event from obsolete attempt must not open current gate.",
+      "examples": "Delayed gate event from obsolete attempt must not open current gate.",
+      "verification": "Pass 128 simulated event timeline; real cancellation, reset ordering, persistence and multiplayer behavior pending.",
+      "readability": "Current source headings and substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
   }
 }

@@ -2188,6 +2188,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Logic and Deduction Puzzles.md",
+      "sha256": "1624e360313a686cb67697abb2a55eaba2407f4191219b900da9909f72b7d30d",
+      "url": "/game-design/puzzle-design/logic-and-deduction-puzzles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Accessibility.md",
+      "sha256": "4eb4800cd3de5a667b97b702068a09426a409f95cfb60eb2bff694eaa8f9afba",
+      "url": "/game-design/puzzle-design/puzzle-accessibility/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Clue Design and Information.md",
+      "sha256": "f764b85c6d2c414f1598874ddcf420ec71000db395ecf20e9639562701599069",
+      "url": "/game-design/puzzle-design/puzzle-clue-design-and-information/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Design Fundamentals.md",
+      "sha256": "47e00f93886605f237f771b5c06e47ac84883d0595c0ffab441f0d0c3ad0bd4e",
+      "url": "/game-design/puzzle-design/puzzle-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Design Practice Exercise.md",
+      "sha256": "c253bdd226b3a88fdf2c30990108a656d47e878c119c01212e4349d2f3155b50",
+      "url": "/game-design/puzzle-design/puzzle-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Design.md",
+      "sha256": "0a2d9e100b33d61daea47fcbea87f4dd5f3f7e53cd052f36ab3cd39a48472430",
+      "url": "/game-design/puzzle-design/puzzle-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Difficulty and Sequencing.md",
+      "sha256": "7c829ff7ce06fdf5936ea220784133c666c7a8a07a57f1d717268072a251d286",
+      "url": "/game-design/puzzle-design/puzzle-difficulty-and-sequencing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Documentation and Production.md",
+      "sha256": "fb450d575c2c07d6f54bd239c867e1d91c4d1585a8ad428dfbad9253e7704bef",
+      "url": "/game-design/puzzle-design/puzzle-documentation-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Puzzle Design/Puzzle Failure Recovery and Reset.md",
+      "sha256": "2da535f3a04104759958984d80cbb9f69b3ecc2f7d2aa81cb7286859fec9fa5f",
+      "url": "/game-design/puzzle-design/puzzle-failure-recovery-and-reset/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
