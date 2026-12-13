@@ -84,7 +84,7 @@ The rule set is deliberately small. Expand it only when you know which new decis
 
 ## Further reading
 
-- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).
+- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016). [authors' chapter collection](https://www.pcgbook.com/).
 
 ## Count accepted content separately from the choices players encounter
 

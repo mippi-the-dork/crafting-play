@@ -118,7 +118,7 @@ Disable Common: Rare becomes 75% and Special 25%. Disable all candidates: no sam
 
 ## Further reading
 
-- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010). [research group publication record](https://expressiveintelligence.github.io/publications/).
 
 ## Exercise: distinguish configured weight from accepted frequency
 

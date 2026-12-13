@@ -94,7 +94,7 @@ Budget is a constraint on authoring, not a measurement of the player's experienc
 
 ## Further reading
 
-- James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015).
+- James Lantz, *Designing Procedural Stealth for Invisible, Inc.*, GDC (2015). [official session record](https://www.gdcvault.com/play/1021920/Designing-Procedural-Stealth-for-Invisible).
 
 ## Check whether individually valid threats remove every shared response
 

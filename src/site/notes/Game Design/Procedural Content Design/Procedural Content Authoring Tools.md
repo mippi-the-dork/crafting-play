@@ -79,7 +79,7 @@ Test a successful regeneration, an impossible request and canceling a preview. T
 
 ## Further reading
 
-- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010). [research group publication record](https://expressiveintelligence.github.io/publications/).
 
 The [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|feature ownership]] chapter helps separate decisions about authoring behavior from implementation and technical architecture.
 

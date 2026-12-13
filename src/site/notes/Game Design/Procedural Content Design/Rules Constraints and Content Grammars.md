@@ -119,8 +119,8 @@ With both requirements enabled and budget four, Key–Rest–Gate and Rest–Key
 
 ## Further reading
 
-- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016).
-- Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).
+- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games* (2016). [authors' chapter collection](https://www.pcgbook.com/).
+- Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011). [institutional record and published paper](https://research.hva.nl/p/en/research-outputs/generating-missions-and-spaces-for-adaptable-play-experiences).
 
 ## Exercise: compare local legality with a valid continuation
 

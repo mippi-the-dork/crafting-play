@@ -113,7 +113,7 @@ See [[Game Design/Procedural Content Design/Procedural Pacing and Difficulty\|pr
 
 ## Further reading
 
-- Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011).
+- Joris Dormans and Sander Bakkes, *Generating Missions and Spaces for Adaptable Play Experiences* (2011). [institutional record and published paper](https://research.hva.nl/p/en/research-outputs/generating-missions-and-spaces-for-adaptable-play-experiences).
 
 ## Prevent valid missions from committing the same exclusive resource
 

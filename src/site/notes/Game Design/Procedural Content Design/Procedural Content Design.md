@@ -75,8 +75,8 @@ Start with [[Game Design/Procedural Content Design/Designer Intent and Creative 
 
 ## Further reading
 
-- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games: A Textbook and an Overview of Current Research* (2016).
-- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010).
+- Noor Shaker, Julian Togelius and Mark J. Nelson, *Procedural Content Generation in Games: A Textbook and an Overview of Current Research* (2016). [authors' chapter collection](https://www.pcgbook.com/).
+- Gillian Smith, Jim Whitehead and Michael Mateas, *Tanagra: A Mixed-Initiative Level Design Tool* (2010). [research group publication record](https://expressiveintelligence.github.io/publications/).
 
 The ability to author, validate and maintain generated content matters just as much as the generator itself. See [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|prototypes and vertical slices]] for ways to test production repeatability.
 

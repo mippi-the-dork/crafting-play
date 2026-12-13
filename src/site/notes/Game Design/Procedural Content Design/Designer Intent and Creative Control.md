@@ -77,7 +77,7 @@ A designer can require a ferry to depart at the end of a sequence while leaving 
 
 ## Further reading
 
-- Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
+- Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016). [bibliographic record](https://researchr.org/publication/Guardiola16/bibtex).
 
 ## Protect an authored decision when ranking valid candidates
 
