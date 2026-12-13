@@ -105,3 +105,20 @@ Open it in a spreadsheet application that supports CSV formulas. Keep the origin
 Use a verified shortest-path distance from the current state. This sheet does not enumerate states.
 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
+
+## Distinguish an optimal solution from a unique completed state
+
+Consider a finite deterministic puzzle with five states. At Start, the player may activate a left relay or a right relay for one action. Either relay permits a separate Finish action costing one action. The two routes reach the same completed state. There is also a Detour action from Start, which costs one action and leads to a state from which returning to Start costs one action. Completion ends the attempt.
+
+| Route | Actions | Final state |
+|---|---:|---|
+| Left, Finish | 2 | Complete |
+| Right, Finish | 2 | Complete |
+| Detour, Return, Left, Finish | 4 | Complete |
+| Detour, Return, Right, Finish | 4 | Complete |
+
+Treat the detour as repeatable. Under a two-action limit there are exactly two successful sequences. Under a four-action limit there are four successful sequences of at most four actions. Without an action limit, there are infinitely many successful sequences because the detour can be repeated arbitrarily often before finishing.
+
+The model has one completed state, two shortest action sequences and infinitely many unrestricted successful action sequences. These are different answers to the question of uniqueness. If the player needs to find any valid solution, the second relay need not be removed. If mastery requires a specific technique, an action-count threshold alone cannot distinguish the two relay routes.
+
+When comparing solutions, specify whether you count terminal states, action sequences, minimum-cost routes or mechanically distinct strategies. Use [[Game Design/Puzzle Design/Unintended Solutions and Puzzle Exploits|unintended solutions]] and [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|graph reachability]] to decide what to enumerate.

@@ -129,3 +129,22 @@ The candidate display now shows all three possible single-switch assignments, in
 Disable A is off. The candidate set remains B and C. Enable B is off to force C. Now disable B and C differ: A becomes possible again. A clue can be redundant in one collection and necessary in another.
 
 For a larger puzzle, remove each clue independently and enumerate remaining solutions. Record whether the clue is necessary for uniqueness, useful for an earlier deduction, or simply confirms a conclusion. Those are different jobs. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]].
+
+## Verify that clues are available before their consequences are required
+
+Four distinct symbols A, B, C and D occupy four positions from left to right. Each symbol occurs once. The designer supplies three clues: A is before B; C is immediately after A; D is before A.
+
+There are 24 initial arrangements. The first clue leaves 12. Adding the second leaves three: D A C B, A C B D and A C D B. Adding the third leaves only D A C B.
+
+| Available information | Valid arrangements |
+|---|---:|
+| None | 24 |
+| A before B | 12 |
+| Both first and second clues | 3 |
+| All three clues | 1 |
+
+Suppose the third clue is awarded after entering the unique correct arrangement at the lock. The complete clue set is sufficient, but the accessible clue set leaves three possible answers. If the lock accepts only D A C B, the player must choose among three arrangements without the final evidence.
+
+Move the clue to an accessible location, accept all arrangements consistent with the available information if the design allows, or revise the puzzle so that a different available fact resolves the ambiguity. A solver that verifies only the full clue set will miss this problem.
+
+Use [[Game Design/Puzzle Design/Puzzle Clue Design and Information|clue design]] and [[Game Design/Puzzle Design/Puzzle Rules Constraints and Solution Spaces|solution verification]] to record the clue availability state independently of the answer.

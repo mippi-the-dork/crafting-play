@@ -98,3 +98,19 @@ A player suspects that a door opens because a nearby lamp is lit. Their first su
 Keep the lamp lit while removing the weight, then restore the weight and extinguish the lamp. Record the resulting door state in each case. A rule requiring both conditions differs from a rule requiring either; testing just the original successful arrangement cannot distinguish them.
 
 If the experiment cannot be repeated because the door latches open, provide a separate test fixture or observable evidence of its triggering condition. The design need not expose its implementation, but it should support the intended investigation.
+
+## Compare experiments by the explanations they can eliminate
+
+A door has three switches. A player considers three possible rules: the door opens when A is on, when B is on, or when both A and B are on. Switch C is decorative in this example. Assume the player already observed the door open with all three switches on.
+
+| Test setting (A, B, C) | A required | B required | A and B required |
+|---|---|---|---|
+| On, On, Off | Open | Open | Open |
+| On, Off, On | Open | Closed | Closed |
+| Off, On, On | Closed | Open | Closed |
+
+The first test changes a visible control but cannot distinguish any of the three explanations. The second can establish the A-only rule if the door opens. If the door stays closed, the third separates the remaining explanations.
+
+Under these deliberately restricted hypotheses, at most two discriminating tests are needed to identify the rule. One binary observation cannot distinguish all three possible explanations in every case. Other hypotheses may exist in an actual game, and a player may not have formed these three in the first place.
+
+Let players observe the door after each change, and ensure that the result belongs to the current setting rather than a previous latched state. An experiment should yield interpretable evidence even when it does not advance the objective. See [[Game Design/Puzzle Design/Puzzle Clue Design and Information|information design]] and [[Game Design/Puzzle Design/Puzzle Failure Recovery and Reset|experiment recovery]].

@@ -91,3 +91,20 @@ Record the rule each solution relies on, what the player needed to understand an
 
 - Randy Smith, [*Helping Your Players Feel Smart: Puzzles as User Interface*](https://www.gdcvault.com/play/1333/Helping-Your-Players-Feel-Smart), GDC (2009).
 - Jolie Menzel, [*Level Design Workshop: Solving Puzzle Design*](https://www.gdcvault.com/play/1023139/Level-), GDC (2016).
+
+## Distinguish learning a rule from learning a particular answer
+
+A panel contains two switches, A and B. The door opens when exactly one is on. The initial demonstration starts with both off, and a player turns A on to open the door. Two explanations fit that observation: A must be on, or exactly one switch must be on.
+
+| A | B | A alone controls door | Exactly one on |
+|---|---|---|---|
+| Off | Off | Closed | Closed |
+| On | Off | Open | Open |
+| Off | On | Closed | Open |
+| On | On | Open | Closed |
+
+A second panel starts with both switches on. If the player turns A off, the actual door opens. Turning B off also opens it. Either action solves the new panel, but only the first distinguishes the two explanations by its resulting state.
+
+If the intended lesson is the exclusive relationship, allow the player to inspect both configurations or predict both outcomes before acting. Don't require a particular button merely because it is the one the designer used in the demonstration.
+
+The two panels share the same rule and feedback. Their different starting states help expose whether a remembered answer transfers. A successful second attempt is still not proof of comprehension; the player could guess again. Record predictions and subsequent choices separately. See [[Game Design/Puzzle Design/Teaching Puzzle Mechanics|teaching puzzle mechanics]] and [[Game Design/Puzzle Design/Reasoning Discovery and Experimentation|reasoning and experimentation]].

@@ -74,3 +74,19 @@ The [[Game Design/Puzzle Design/Puzzle Design Practice Exercise|Switchyard Nine 
 - Jeremy Gibson Bond, *Introduction to Game Design, Prototyping, and Development*, second edition (2017).
 
 A puzzle that works in isolation still needs to survive integration into its level. [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|Milestones and readiness gates]] helps define that evidence.
+
+## Choose what the player needs to work out
+
+A maintenance panel has three controls and a locked exit. Consider three different contracts for the same assets.
+
+| Version | What the player needs to determine | What success establishes |
+|---|---|---|
+| Instructions identify the correct control | Locate and operate it | The instruction was followed |
+| Evidence identifies the correct control | Interpret the evidence | A compatible answer was selected |
+| Controls change one another's states | Plan a legal sequence | The required state was reached |
+
+None of these versions is inherently better. The first could be an appropriate introduction to an interaction that matters later. The second could test deduction. The third could test planning around state transitions.
+
+Suppose the second version has three possible controls and one correct answer. Without evidence, a uniformly random first choice succeeds one third of the time. If incorrect choices can be retried freely without repetition, the player can guarantee success within three choices. Completion therefore cannot establish that the evidence was understood.
+
+Before building the room, write the intended realization, what the player can inspect, and how you will distinguish a reasoned solution from a successful guess. Then decide which alternative solutions should be accepted. Use [[Game Design/Puzzle Design/Logic and Deduction Puzzles|deduction]] and [[Game Design/Puzzle Design/Puzzle Playtesting|puzzle playtesting]] to separate these questions.
