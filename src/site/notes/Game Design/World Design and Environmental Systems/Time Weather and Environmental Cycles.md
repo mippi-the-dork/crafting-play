@@ -1,4 +1,5 @@
-| Condition | Permitted beats in the twelve-beat cycle |\n|---|---|\n| Water | 0, 1, 4, 5, 8, 9 |\n| Ventilation | 1, 2, 7, 8 |\n| Both | 1, 8 |nk":"/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/","dg-note-properties":{}}
+---
+{"dg-publish":true,"permalink":"/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/","dg-note-properties":{}}
 ---
 
 > **Status: Needs Polish.** Working chapter on introducing changing conditions without undermining player planning.

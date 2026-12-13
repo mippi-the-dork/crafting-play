@@ -1824,6 +1824,149 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Time Weather and Environmental Cycles.md",
+      "sha256": "da040bda31bc1305cf535420b48315fb66986993fa66d03f5663b2ad209900cb",
+      "url": "/game-design/world-design-and-environmental-systems/time-weather-and-environmental-cycles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/Traversal Networks and Shortcuts.md",
+      "sha256": "f33e88ccddb59140582a44622c18f24769a780911ac42a5b6f249a9394557e36",
+      "url": "/game-design/world-design-and-environmental-systems/traversal-networks-and-shortcuts/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Density and Content Distribution.md",
+      "sha256": "75bd9ac5580928db91e9112589f1eba4c981246c204aeb13707ac5a7b8572d7b",
+      "url": "/game-design/world-design-and-environmental-systems/world-density-and-content-distribution/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Design Documentation and Production.md",
+      "sha256": "947db1ff99ae63c725e1f1699332eac4fde32e79383bc2bad14abb45f0820a18",
+      "url": "/game-design/world-design-and-environmental-systems/world-design-documentation-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Design Fundamentals.md",
+      "sha256": "bb981c84eaa0e25e64e64cd572a448c4f7c42497dec71a59935613313dc00910",
+      "url": "/game-design/world-design-and-environmental-systems/world-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Design Playtesting and Validation.md",
+      "sha256": "b38daf46513122511a075c4445b925d454200260ede1f9da1febaeb479951c3b",
+      "url": "/game-design/world-design-and-environmental-systems/world-design-playtesting-and-validation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Design Practice Exercise.md",
+      "sha256": "72cf923773f98cdb2d73e875afb79c772f68f438b9c071b063d1fd4878112b07",
+      "url": "/game-design/world-design-and-environmental-systems/world-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Design and Environmental Systems.md",
+      "sha256": "59f007873da027b737464fb65dc7ea6a2e1f8de60b457917af08d590fe18c207",
+      "url": "/game-design/world-design-and-environmental-systems/world-design-and-environmental-systems/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Pacing and Travel.md",
+      "sha256": "948c67cb436ec190a2870fea1d07d731f20ee8081a19112128346e8be0be3b68",
+      "url": "/game-design/world-design-and-environmental-systems/world-pacing-and-travel/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Streaming and Simulation Boundaries.md",
+      "sha256": "794c2a67f9af0e075bd09f085978a4e8f4b91c02d8666f5ed13daaece1c42555",
+      "url": "/game-design/world-design-and-environmental-systems/world-streaming-and-simulation-boundaries/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/World Design and Environmental Systems/World Topology and Spatial Organization.md",
+      "sha256": "4ce239e57b8307a9434c391f06058573a9b9992c8d0b29478d6a3c8b9160c58f",
+      "url": "/game-design/world-design-and-environmental-systems/world-topology-and-spatial-organization/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
