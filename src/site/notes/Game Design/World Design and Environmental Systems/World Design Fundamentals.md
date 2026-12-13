@@ -44,7 +44,7 @@ A five-minute journey with two meaningful decisions might be more valuable than 
 
 Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|world topology]] to define structure, [[Game Design/World Design and Environmental Systems/Macro Progression and World Gating\|macro progression]] to connect capabilities and access, and [[Game Design/World Design and Environmental Systems/World Density and Content Distribution\|world density]] to establish how much content the team needs to build.
 
-Nels Anderson and Jake Rodkin's GDC session *Designing for Exploration and Choice in Firewatch* (2015) is further reading on world structure in a game built around non-combat exploration and narrative.
+Nels Anderson and Jake Rodkin's GDC session [*Designing for Exploration and Choice in Firewatch*](https://www.gdcvault.com/play/1022108/Designing-for-Exploration-and-Choice) (2015) is further reading on world structure in a game built around non-combat exploration and narrative.
 
 ## Start with a one-page region brief
 

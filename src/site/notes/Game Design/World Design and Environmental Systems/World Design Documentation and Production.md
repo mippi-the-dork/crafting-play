@@ -51,7 +51,7 @@ Build a representative region with actual traversal, environmental changes, NPC 
 
 Engineers and technical designers can provide validation and visualization tools. Designers specify which data relationships matter and what an invalid result means. Production coordinates capacity and dependencies. See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production\|3Cs specifications]], [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|vertical slices]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring and debugging]].
 
-Joel Burgess's *How We Used Iterative Level Design to Ship Skyrim and Fallout 3* (GDC, 2014) is further reading on iterative production at world scale.
+Joel Burgess's [*Level Design in a Day: How We Used Iterative Level Design to Ship Skyrim and Fallout 3*](https://www.gdcvault.com/play/1020171/) (GDC, 2014) is further reading on iterative production at world scale.
 
 ## Make a route contract the team can actually maintain
 
@@ -72,7 +72,7 @@ When a level designer changes the geometry, the route's physical travel time may
 
 When the pump rule changes, the route contract gives quest, AI and environment teams a place to identify affected content. The designer defines the intended rule, engineering owns reliable implementation, and QA helps verify the actual cases. Production needs to know the resulting dependencies before committing the schedule.
 
-Test the workflow on one working region before expanding it. Joel Burgess's GDC 2014 presentation on iterative level design for Skyrim and Fallout 3 provides useful production context. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
+Test the workflow on one working region before expanding it. Joel Burgess's GDC 2014 [*Level Design in a Day: How We Used Iterative Level Design to Ship Skyrim and Fallout 3*](https://www.gdcvault.com/play/1020171/) presentation provides useful production context. See [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|Data Identity References and Migration]], [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA\|Acceptance Criteria and Working with QA]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces\|Feature Contracts and Gameplay Interfaces]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 

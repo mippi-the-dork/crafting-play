@@ -81,10 +81,10 @@ Expand the world only when the small region demonstrates the experience and prod
 
 ## Further reading
 
-- Nels Anderson and Jake Rodkin, *Designing for Exploration and Choice in Firewatch* (GDC, 2015).
-- Joel Burgess, *How We Used Iterative Level Design to Ship Skyrim and Fallout 3* (GDC, 2014).
-- Philippe Bergeron, *360 Approach for Open World Mission Design* (GDC, 2016).
-- Nicholas Routhier, *Assassin's Creed Origins: Monitoring and Validation of World Design Data* (GDC, 2018).
+- Nels Anderson and Jake Rodkin, [*Designing for Exploration and Choice in Firewatch*](https://www.gdcvault.com/play/1022108/Designing-for-Exploration-and-Choice) (GDC, 2015).
+- Joel Burgess, [*Level Design in a Day: How We Used Iterative Level Design to Ship Skyrim and Fallout 3*](https://www.gdcvault.com/play/1020171/) (GDC, 2014).
+- Philippe Bergeron, [*Level Design Workshop: 360 Approach for Open World Mission Design*](https://www.gdcvault.com/play/1023140/Level-Design-Workshop-360-Approach) (GDC, 2016).
+- Nicholas Routhier, [*Assassin's Creed Origins: Monitoring and Validation of World Design Data*](https://gdcvault.com/play/1025054/-Assassin-s-Creed-Origins) (GDC, 2018).
 
 [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability\|Graph reachability]] models connected spaces, while [[Game Design/Technical Game Design/Game State Across Saves and Sessions\|save contracts]] and [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable references]] help retain world changes.
 

@@ -113,3 +113,20 @@ Destinations in modified notes:
 - https://www.gdcvault.com/play/1020831/Bringing-BioShock-Infinite-s-Elizabeth
 - https://www.red3d.com/cwr/steer/gdc99/
 - https://www.routledge.com/Game-AI-Pro/Rabin/p/book/9781466565968
+
+
+## World Design and Environmental Systems, pass 115
+
+All 22 chapter sources inventoried for external reference-bearing lines. Eight chapters contain external references; fourteen have no external citations identified in this inventory. Six chapters updated; the existing Wayfinding and Circulation links in Landmarks and Settlements were retained after reading the relevant public pages. Seven distinct source destinations checked through official pages. GDC metadata, abstracts and free-content labels checked, not full recording playback. Springer chapter abstract and legal purchase/institutional access checked, not full chapter. No third-party unauthorized copies linked.
+
+| Source | Official destination | Evidence and limits |
+|---|---|---|
+| Nels Anderson and Jake Rodkin, Firewatch, GDC 2015 | https://www.gdcvault.com/play/1022108/Designing-for-Exploration-and-Choice | Official session overview supports noncombat narrative, exploration, choice and world structure; free-content listing. |
+| Joel Burgess, iterative level design, GDC 2014 | https://www.gdcvault.com/play/1020171/ | Official overview supports planning, implementation, testing and polishing at scale; free-content listing. |
+| Philippe Bergeron, 360 approach, GDC 2016 | https://www.gdcvault.com/play/1023140/Level-Design-Workshop-360-Approach | Official overview supports open-world objective design and examples; free-content listing. |
+| Nicholas Routhier, Assassin's Creed Origins, GDC 2018 | https://gdcvault.com/play/1025054/-Assassin-s-Creed-Origins | Official overview explicitly supports daily automated tests, reports and regression tracking; free-content listing. |
+| Rilla Khaled, Questions Over Answers, 2018, pp. 3–27 | https://link.springer.com/chapter/10.1007/978-981-10-1891-6_1 | Publisher abstract supports reflection when previous experience and solutions fail; chapter purchase/institutional access. Narrowed attributed claim to abstract-supported scope. |
+| The Level Design Book, Wayfinding | https://book.leveldesignbook.com/process/blockout/wayfinding | Public text supports orientation and navigation distinctions. |
+| The Level Design Book, Circulation | https://book.leveldesignbook.com/process/layout/flow/circulation | Public text supports connectivity and circulation types. |
+
+12 newly linked citation occurrences. Original fictional exercises remain clearly separate from cited examples. Full recording/chapter review not claimed; retain Pending where full source review is required by maturity policy.

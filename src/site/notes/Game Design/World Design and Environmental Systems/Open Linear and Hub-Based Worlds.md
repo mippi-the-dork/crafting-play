@@ -56,7 +56,7 @@ Keep the same four locations and compare sketches before building. A hub doesn't
 
 For a production estimate, list the entrances that can reach each required activity and the progression states the activity must support. That will reveal where you need alternate cues, quest logic or encounter setup. It isn't a promise that effort scales exactly with the number of combinations.
 
-Philippe Bergeron's GDC 2016 presentation *360 Approach for Open World Mission Design* is relevant further reading. Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] to choose a layout that fits how the game is meant to play.
+Philippe Bergeron's GDC 2016 presentation [*Level Design Workshop: 360 Approach for Open World Mission Design*](https://www.gdcvault.com/play/1023140/Level-Design-Workshop-360-Approach) is relevant further reading. Use [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization\|World Topology and Spatial Organization]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility\|Feature Scoping and Feasibility]] to choose a layout that fits how the game is meant to play.
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 

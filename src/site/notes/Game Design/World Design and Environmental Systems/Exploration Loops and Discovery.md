@@ -59,7 +59,7 @@ The reward can be the knowledge that a repaired bridge connects the ridge to the
 
 Test two variations of the same greybox. In one, reveal an exact destination and reward on the map. In the other, show the initial cue and let the player discover the relationship. Don't change the travel cost or activity at the destination during this comparison.
 
-Watch whether players notice the signal, correctly interpret it and choose to engage. Failure at each stage suggests a different problem. A player who notices and chooses not to investigate isn't the same as a player who never saw the cue. Nels Anderson and Jake Rodkin's GDC 2015 session *Designing for Exploration and Choice in Firewatch* is a useful reference for exploration without relying on combat. See [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]].
+Watch whether players notice the signal, correctly interpret it and choose to engage. Failure at each stage suggests a different problem. A player who notices and chooses not to investigate isn't the same as a player who never saw the cue. Nels Anderson and Jake Rodkin's GDC 2015 session [*Designing for Exploration and Choice in Firewatch*](https://www.gdcvault.com/play/1022108/Designing-for-Exploration-and-Choice) is a useful reference for exploration without relying on combat. See [[Game Design/World Design and Environmental Systems/Landmarks and Large-Scale Navigation\|Landmarks and Large-Scale Navigation]] and [[Game Design/Playtesting Iteration and Evidence/Observing Player Behavior\|Observing Player Behavior]].
 
 For the study path, see [[Game Design/World Design and Environmental Systems/World Design and Environmental Systems\|World Design and Environmental Systems]].
 
@@ -67,14 +67,14 @@ For the study path, see [[Game Design/World Design and Environmental Systems/Wor
 
 Discovery can mean finding a new location, but it can also mean changing your understanding of one you've already visited. A player's first visit to a maintenance room might teach them that the door is powered. Later they discover that two different routes draw from a shared supply, which changes what returning to the room means.
 
-Rilla Khaled's 2018 chapter on reflective game design proposes ways to invite people to reconsider assumptions, including through surprise and interpretation.
+Rilla Khaled's 2018 chapter on reflective game design examines how games can prompt reflection when existing experience and solutions no longer suffice. The distinction between rule prediction and personal interpretation below is an instructional application of that idea.
 
 > [!TIP] Test the discovery you intended
 > A discovered rule and a reconsidered value aren't the same kind of insight. For a rule, test a new prediction. For a reflective scene, listen to the player's interpretation rather than grading it against a hidden answer.
 
 See [[Game Design/Core Mechanics and Systems Design/Productive Failure and Experimentation\|Productive Failure and Experimentation]] for opportunities to revise a plan and [[Game Design/Core Mechanics and Systems Design/Emotional and Functional Challenge\|Emotional and Functional Challenge]] for a decision that doesn't need a single ideal answer.
 
-Reference: Khaled, Rilla. *Questions Over Answers: Reflective Game Design*. In Playful Disruption of Digital Media, Springer, 2018.
+Reference: Khaled, Rilla. [*Questions Over Answers: Reflective Game Design*](https://link.springer.com/chapter/10.1007/978-981-10-1891-6_1). In Daniel Cermak-Sassenrath (ed.), *Playful Disruption of Digital Media*, Springer, 2018, pp. 3–27. Publisher abstract and purchase or institutional access.
 
 ## Interactive exercise: Decide when to return
 
