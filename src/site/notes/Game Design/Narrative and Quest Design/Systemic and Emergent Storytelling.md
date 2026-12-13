@@ -86,7 +86,7 @@ A player lights a beacon and the harbor scene immediately shows it glowing. Late
 
 ## Further reading
 
-- Henry Jenkins, *Game Design as Narrative Architecture* (2004).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004; [MIT OpenCourseWare reading citation](https://ocw.mit.edu/courses/cms-300-introduction-to-videogame-studies-fall-2011/pages/readings/)).
 - Katie Salen and Eric Zimmerman, [*Rules of Play: Game Design Fundamentals*](https://mitpress.mit.edu/9780262240451/rules-of-play/) (2003).
 
 [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC routines]] and [[Game Design/World Design and Environmental Systems/Systemic Environmental Interactions\|environmental interactions]] provide examples of shared systems that can produce meaningful events.

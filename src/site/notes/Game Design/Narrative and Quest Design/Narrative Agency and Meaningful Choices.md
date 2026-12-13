@@ -93,7 +93,7 @@ Test acknowledgment even when the desired outcome does not occur. The player sho
 
 ## Further reading
 
-- Janet H. Murray, *Hamlet on the Holodeck* (1997).
+- Janet H. Murray, *Hamlet on the Holodeck* (1997; [MIT Press paperback edition, 1998](https://mitpress.mit.edu/9780262631877/hamlet-on-the-holodeck/)).
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
 

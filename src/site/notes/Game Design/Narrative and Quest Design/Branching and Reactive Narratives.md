@@ -78,7 +78,7 @@ A shared scene must not erase a promised consequence. If the original choice cha
 
 Four independent binary facts permit up to 16 combinations, assuming all combinations are reachable. A later scene might need only two of those facts, giving four relevant combinations for that scene. If each fact can be acknowledged independently, it may require fewer authored lines than a bespoke scene for every combination. Still test the lines together for contradictory meaning.
 
-A rule-driven scripting tool can make this manageable. Inkle's *Writing with Ink* documents choices, conditional text, variables and flow between sections. Use those tools to make the author's intent easier to express, not as a substitute for the game's authoritative quest state.
+A rule-driven scripting tool can make this manageable. Inkle's [*Writing with Ink*](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md) documents choices, conditional text, variables and flow between sections. Use those tools to make the author's intent easier to express, not as a substitute for the game's authoritative quest state.
 
 > [!WARNING] Don't merge away the choice
 > Reconvergence saves duplicated content. It doesn't justify forgetting a consequence the player was promised.
@@ -101,7 +101,7 @@ Two choices across four stages produce 16 possible histories and 30 full-tree sc
 
 ## Further reading
 
-- inkle, *Writing with Ink*, sections on choices, conditional text and variables.
+- inkle, [*Writing with Ink*](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md), sections on choices, conditional text and variables.
 - Noah Wardrip-Fruin and colleagues, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 
 ## Reduce the combinations that a scene actually reads

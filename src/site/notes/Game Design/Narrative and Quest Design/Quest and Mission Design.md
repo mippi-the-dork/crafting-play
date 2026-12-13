@@ -77,7 +77,7 @@ A mission asks the player to obtain a pump component and restore a station. They
 
 Keep the world state separate from the sequence of journal entries. Decide whether restoration performed outside the quest counts, whether the part is consumed and who can grant the reward. Test save and load before and after restoration and repeated quest-giver interactions. See [[Game Design/Core Mechanics and Systems Design/Mechanics Rules and Game State\|Mechanics Rules and Game State]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication\|Feedback and State Communication]].
 
-Tim Stobo's GDC session *Game Narrative Summit: Pitching and Workshopping Side Quests for 'Horizon Forbidden West'* is further reading on a team's side quest pitching and workshopping process.
+Tim Stobo's GDC session [*Game Narrative Summit: Pitching and Workshopping Side Quests for 'Horizon Forbidden West'*](https://www.gdcvault.com/play/1029126/Game-Narrative-Summit-Pitching-and) is further reading on a team's side quest pitching and workshopping process.
 
 ## Design the route to completion, not a list of chores
 
@@ -101,7 +101,7 @@ The routes are hypothetical. If a particular component has narrative importance,
 
 Test arriving with the part, repairing early and leaving before the quest giver's response. Decide whether the world remains restored if the player abandons the quest. If the repair itself is meaningful, don't undo it merely to reset the journal.
 
-Paweł Sasko's *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'* (GDC 2023) is a useful production reference when considering quest design beyond an isolated sequence. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest dependency rules]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] to test how alternatives interact with progression.
+Paweł Sasko's [*10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*](https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons) (GDC 2023) is a useful production reference when considering quest design beyond an isolated sequence. Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|quest dependency rules]] and [[Game Design/Level and Encounter Design/Critical Paths and Optional Exploration\|critical paths]] to test how alternatives interact with progression.
 
 ## Make the objective express the role
 
@@ -123,7 +123,7 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Further reading
 
-- Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.
+- Paweł Sasko, [*10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*](https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons), GDC presentation.
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 
 ## Define when a successful result is no longer sufficient

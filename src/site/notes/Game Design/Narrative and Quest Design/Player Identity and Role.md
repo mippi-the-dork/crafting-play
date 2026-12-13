@@ -106,7 +106,7 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 ## Further reading
 
-- Janet H. Murray, *Hamlet on the Holodeck* (1997).
+- Janet H. Murray, *Hamlet on the Holodeck* (1997; [MIT Press paperback edition, 1998](https://mitpress.mit.edu/9780262631877/hamlet-on-the-holodeck/)).
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 
 ## Distinguish professional authority from physical capability

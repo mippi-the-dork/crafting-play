@@ -86,7 +86,7 @@ A later conversation may acknowledge the repair for every player while discussin
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
-- Henry Jenkins, *Game Design as Narrative Architecture* (2004).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004; [MIT OpenCourseWare reading citation](https://ocw.mit.edu/courses/cms-300-introduction-to-videogame-studies-fall-2011/pages/readings/)).
 
 ## Separate the event, its physical consequence and its acknowledgment
 

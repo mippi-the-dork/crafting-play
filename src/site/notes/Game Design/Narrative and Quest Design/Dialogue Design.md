@@ -73,7 +73,7 @@ A player enters a conversation, asks about a fault and walks away while the repl
 
 The point of delivery might be a particular line, a journal entry, an animation or another reliable interaction. Avoid tying the fact to the end of an audio asset if a muted or skipped version of the conversation must also support it.
 
-Inkle's developer article *Autocut!* (2023) describes interruptible dialogue that responds to the player moving away during a conversation. It's a useful example of treating exit behavior as part of the interaction rather than assuming every line will finish playing.[^autocut]
+Inkle's developer article [*Autocut!*](https://www.inklestudios.com/highland/2023/05/11/autocut-for-responsive) (2023) describes interruptible dialogue that responds to the player moving away during a conversation. It's a useful example of treating exit behavior as part of the interaction rather than assuming every line will finish playing.[^autocut]
 
 ## Write options according to their effect
 
@@ -81,7 +81,7 @@ A conversational question, an expressive response and a state-changing commitmen
 
 When the player reopens the conversation, show what's still available based on the current state. Use [[Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices\|agency]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication\|objective communication]] to establish which facts must remain available outside the conversation.
 
-[^autocut]: inkle, *Autocut!* (2023), developer article about responsive dialogue interruption in Highland.
+[^autocut]: inkle, [*Autocut!*](https://www.inklestudios.com/highland/2023/05/11/autocut-for-responsive) (2023), developer article about responsive dialogue interruption in Highland.
 
 ## Exercise: recheck an offer when the world changes
 
@@ -105,7 +105,7 @@ For translation-sensitive dialogue timing and rule meaning, see [[Game Design/Ga
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
-- inkle, *Writing with Ink* and *Running Your Ink*.
+- inkle, [*Writing with Ink*](https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md) and [*Running Your Ink*](https://github.com/inkle/ink/blob/master/Documentation/RunningYourInk.md).
 
 [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|Social NPCs and relationships]] explores the facts, relationships and availability that can inform dialogue selection.
 

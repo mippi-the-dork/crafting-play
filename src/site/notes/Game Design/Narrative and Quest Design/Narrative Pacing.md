@@ -24,7 +24,7 @@ This isn't a prescription for placing dialogue only in safe areas. A shouted war
 
 ## Use a dramatic arc when it serves the game
 
-A familiar dramatic structure builds from an introduction through rising tension to a climax, then gives the audience time to see the aftermath. Jiuzhen Deng's *The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions* (2025) discusses how this structure can inform game design through theoretical discussion and game examples.
+A familiar dramatic structure builds from an introduction through rising tension to a climax, then gives the audience time to see the aftermath. Jiuzhen Deng's [*The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions*](https://lnep.ewapub.com/article/view/17519) (2024) discusses how this structure can inform game design through theoretical discussion and game examples.
 
 Treat the arc as a planning tool, not a proven recipe for how every player will feel. A sandbox, repeated match or branching quest may have several peaks or long periods of self-directed activity. Plan the experience around what the player is actually doing.
 
@@ -84,9 +84,9 @@ In a greybox, record when the player becomes eligible to hear the line, when it 
 
 ## Further reading
 
-- Henry Jenkins, *Game Design as Narrative Architecture* (2004).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004; [MIT OpenCourseWare reading citation](https://ocw.mit.edu/courses/cms-300-introduction-to-videogame-studies-fall-2011/pages/readings/)).
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
-- Jiuzhen Deng, *The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions* (2025).
+- Jiuzhen Deng, [*The Application of Dramatic Structure in Digital Game Design and Its Impact on Player Emotions*](https://lnep.ewapub.com/article/view/17519) (2024).
 
 ## Check whether interrupted information is still useful when it resumes
 

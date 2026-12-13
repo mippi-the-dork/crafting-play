@@ -83,9 +83,9 @@ Use [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Con
 ## Further reading
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
-- Janet H. Murray, *Hamlet on the Holodeck* (1997).
-- Henry Jenkins, *Game Design as Narrative Architecture* (2004).
-- Paweł Sasko, *10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*, GDC presentation.
+- Janet H. Murray, *Hamlet on the Holodeck* (1997; [MIT Press paperback edition, 1998](https://mitpress.mit.edu/9780262631877/hamlet-on-the-holodeck/)).
+- Henry Jenkins, *Game Design as Narrative Architecture* (2004; [MIT OpenCourseWare reading citation](https://ocw.mit.edu/courses/cms-300-introduction-to-videogame-studies-fall-2011/pages/readings/)).
+- Paweł Sasko, [*10 Key Quest Design Lessons from 'The Witcher 3' and 'Cyberpunk 2077'*](https://gdcvault.com/play/1028897/10-Key-Quest-Design-Lessons), GDC presentation.
 
 Quest dependencies and content commitments are part of [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].
 

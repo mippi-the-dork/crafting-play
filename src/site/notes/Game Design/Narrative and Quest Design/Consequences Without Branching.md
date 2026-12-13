@@ -90,7 +90,7 @@ Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies\|Ques
 
 ## Further reading
 
-- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. *Agency Reconsidered*. DiGRA, 2009.
+- Wardrip-Fruin, Noah, Michael Mateas, Steven Dow and Serdar Sali. [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369). DiGRA, 2009.
 - [[Game Design/Narrative and Quest Design/Systemic and Emergent Storytelling\|Systemic and Emergent Storytelling]]
 
 ## Distinguish an acknowledged choice from a changed opportunity
