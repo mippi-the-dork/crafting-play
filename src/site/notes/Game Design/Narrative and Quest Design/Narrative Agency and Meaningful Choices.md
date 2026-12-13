@@ -96,3 +96,21 @@ Test acknowledgment even when the desired outcome does not occur. The player sho
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
 - Noah Wardrip-Fruin, Michael Mateas, Steven Dow and Serdar Sali, [*Agency Reconsidered*](https://dl.digra.org/index.php/dl/article/view/369) (2009).
 - [[Game Design/Frameworks & Models/Emotioneering Model/Prioritizing Player Agency\|Prioritizing Player Agency]].
+
+## Distinguish an alternative from an unavailable commitment
+
+A relief station has two supply units. The player can allocate one unit to the clinic or two to the shelter. Allocations are permanent for this visit. Neither service can receive a partial delivery, and a service cannot receive its allocation twice.
+
+| Current allocation | Units remaining | Clinic available? | Shelter available? |
+|---|---:|---|---|
+| Neither | 2 | Yes | Yes |
+| Clinic | 1 | Already supplied | No |
+| Shelter | 0 | No | Already supplied |
+
+Both options are genuine at the initial decision. Once the player supplies the clinic, the shelter remains a relevant need but is no longer an available commitment. An interaction can still let the player ask about the shelter or express regret without implying that they can complete a second delivery.
+
+A response labeled "Supply the shelter" should not silently become an expression of sympathy when its requirement fails. If circumstances can change between showing a choice and committing it, recheck its eligibility and explain why it is no longer available.
+
+Test the sequence in both orders, including repeated requests. The allocation must be recorded only once per service and the resource balance must never become negative. The designer can still choose whether the remaining unit has a later use; that is a separate promise.
+
+The intended dilemma is which service to support, not whether the interface will honor its label. See [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective communication]] and [[Game Design/Narrative and Quest Design/Quest States and Dependencies|commitment and state dependencies]].

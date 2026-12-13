@@ -86,3 +86,21 @@ Write an observable response for each outcome, including refusal of the player's
 - [[Game Design/Frameworks & Models/Emotioneering Model/Exploring and Identifying Player Motivations and Goals\|Player motivations and goals]].
 
 [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles\|Agent roles]] translates motivation into observable behavior without requiring the designer to prescribe a specific AI implementation.
+
+## Reevaluate a request when the situation changes
+
+A harbor keeper needs six units of provisions delivered before the next departure. A cart carries up to four units. A second cart is initially unavailable. The keeper can request the player's help carrying the remaining provisions, but does not request help when the entire requirement is already covered.
+
+Assume the first cart is loaded to capacity and its delivery is confirmed. The second cart may then arrive carrying zero, one or two units of provisions that also count toward the goal.
+
+| Confirmed provisions | Remaining requirement | Request still relevant? |
+|---:|---:|---|
+| 4 | 2 | Yes |
+| 5 | 1 | Yes |
+| 6 | 0 | No |
+
+A request written as "Bring two more units" is accurate after the first delivery but becomes outdated after another unit arrives. A request written around the goal can be updated to reflect the remaining need. When the requirement is satisfied, the keeper should stop asking for provisions and move on to whatever responsibility the story supports next.
+
+Keep the confirmed delivery separate from a cart being promised or merely approaching the harbor. If the keeper has not learned about an arrival, decide how they receive that information. A character may make a reasonable request based on incomplete knowledge without the objective system treating that request as a new obligation.
+
+This example requires a small set of conditional responses, not a general-purpose motivation simulation. Use [[Game Design/Narrative and Quest Design/Dialogue Design|dialogue conditions]] and [[Game Design/Narrative and Quest Design/Objective Design and Communication|objective updates]] to make the changed need understandable.

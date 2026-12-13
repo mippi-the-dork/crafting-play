@@ -87,3 +87,24 @@ A later conversation may acknowledge the repair for every player while discussin
 
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
 - Henry Jenkins, *Game Design as Narrative Architecture* (2004).
+
+## Separate the event, its physical consequence and its acknowledgment
+
+A station loses its radio connection. An authored fault has already occurred before the player arrives. The player can restore the connection by repairing the antenna or by using an emergency transmitter. They can also leave without restoring communications.
+
+The antenna and transmitter use different equipment but both provide an operational connection in this example. An operator at a distant station can acknowledge the restoration only after receiving a successful test signal.
+
+| Player action | Connection operational | Restoration confirmed to operator |
+|---|---|---|
+| Leave without repair | No | No |
+| Repair antenna, no test | Yes | No |
+| Use transmitter, no test | Yes | No |
+| Restore by either method and send test | Yes | Yes |
+
+The physical result and the operator's knowledge are separate facts. A shared line such as "We've received your test" is appropriate after either valid method and a successful test. It would be premature merely because the antenna was repaired.
+
+This lets the narrative recognize the player's contribution without requiring unique dialogue for every implementation detail. If the chosen method also creates a cost or leaves equipment unavailable, preserve that fact separately rather than discarding it when the shared response plays.
+
+Specify which event occurred, what changed in the world, who can know about that change and what feedback is required. Coordinate the player-facing behavior with quest design and engineering before writing the final exchange.
+
+Use [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest states]] and [[Game Design/AI and NPC Behavior Design/AI Knowledge Memory and Beliefs|character knowledge]] to distinguish the underlying facts from the delivery.

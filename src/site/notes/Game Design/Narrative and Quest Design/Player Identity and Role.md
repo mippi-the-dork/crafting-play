@@ -108,3 +108,22 @@ See [[Game Design/Genre Dissection/The Player Fantasy Motivation Framework#Worke
 
 - Janet H. Murray, *Hamlet on the Holodeck* (1997).
 - Steve Ince, [*Writing for Video Games*](https://www.bloomsbury.com/us/writing-for-video-games-9780713677614/) (2006).
+
+## Distinguish professional authority from physical capability
+
+A harbor inspector can operate a service gate. An emergency dispatcher can issue an access permit but cannot operate the gate personally. Both can inspect the public incident report. During a rescue, the inspector can open the restricted gate only if a permit exists. Assume these are the supported actions, not a complete simulation of either profession.
+
+| Action | Inspector | Dispatcher |
+|---|---|---|
+| Read report | Allowed | Allowed |
+| Issue permit | Unavailable | Allowed |
+| Operate gate before permit | Unavailable | Unavailable |
+| Operate gate after permit | Allowed | Unavailable |
+
+If the player controls only the inspector, a reachable gate and a working interaction do not establish that the inspector can authorize entry. The player needs a way to request the permit from the dispatcher if opening the gate is a required objective.
+
+If the player directs both roles, the same situation becomes a coordination problem. The player may issue the permit through one character and operate the gate through the other. The physical environment need not change.
+
+Decide whether an unavailable action is outside the character's ability, authority or current circumstances. Communicate that distinction at the interaction. A locked control with no explanation can make the player search for a tool when the intended next action is obtaining authorization.
+
+For a mandatory task, check that the supported player role has a complete route through the dependencies. Do not assume access to an interaction implies permission to perform it. See [[Game Design/Narrative and Quest Design/Quest States and Dependencies|quest dependencies]] and [[Game Design/AI and NPC Behavior Design/Behavior Intent and Agent Roles|agent roles]].

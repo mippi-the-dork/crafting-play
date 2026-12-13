@@ -90,3 +90,21 @@ Use [[Game Design/Narrative and Quest Design/Consequences Without Branching\|Con
 Quest dependencies and content commitments are part of [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk\|development dependencies and risk]].
 
 [[Game Design/World Design and Environmental Systems/Environmental Storytelling at World Scale\|World-scale storytelling]] and [[Game Design/AI and NPC Behavior Design/Social NPCs and Relationships\|social NPCs]] connect authored narrative to places and inhabitants.
+
+## Establish which part of the story the player can influence
+
+A coastal station is evacuated when a storm arrives. The departure is a required event in the story. Before leaving, the player can spend one transport slot on either the station's records or its spare equipment, or leave the slot empty. Both cargo types are available, and no additional transport is coming.
+
+| Commitment | Departure occurs | Records preserved | Equipment preserved |
+|---|---|---|---|
+| Load records | Yes | Yes | No |
+| Load equipment | Yes | No | Yes |
+| Leave empty | Yes | No | No |
+
+The departure can be one shared scene. The cargo choice creates three distinct carried states, not three different endings. If the next settlement can use the cargo, its available activities can reflect the decision without requiring an entirely separate story.
+
+Start with the fixed event, the decision the player owns and the facts that must survive the transition. Then identify how those facts become observable. A line acknowledging the records is appropriate if the choice concerns their preservation. It is insufficient if the game also promised that the player could use those records to investigate a later incident but no such investigation exists.
+
+This is a small illustrative scope decision, not a rule that every story needs persistent alternatives. A game could instead make the cargo selection expressive or omit it altogether. The important part is that the implementation matches the promised experience.
+
+Use [[Game Design/Narrative and Quest Design/Consequences Without Branching|consequences without branching]] to specify shared scenes and [[Game Design/Narrative and Quest Design/Narrative Implementation and Production|narrative production]] to identify the assets and systems needed to deliver each supported consequence.
