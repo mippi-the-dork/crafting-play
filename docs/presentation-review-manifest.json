@@ -2630,6 +2630,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Asymmetric Gameplay.md",
+      "sha256": "4ae02b54f7c7a238c8e612380193df08d8f43bededeb36e064ecb5969f795d21",
+      "url": "/game-design/multiplayer-design/asymmetric-gameplay/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Competitive Game Mechanics.md",
+      "sha256": "3b8457248f3718c407e1706c8d8fcab8a1fbed26216a5903afc630f81502665f",
+      "url": "/game-design/multiplayer-design/competitive-game-mechanics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Competitive Integrity.md",
+      "sha256": "ef29a42f0bb56dda7511a4e547411f5453e0fd0e6810244413bdfad8b239244a",
+      "url": "/game-design/multiplayer-design/competitive-integrity/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Cooperative Game Mechanics.md",
+      "sha256": "2785015038da859fa6107abd774fd3aa5f21b497e176192f78c3fb96541f9e44",
+      "url": "/game-design/multiplayer-design/cooperative-game-mechanics/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Griefing Prevention and Player Safety.md",
+      "sha256": "def029670604208ef15e744be2159f27c1e921712ba183443d19ec1cbb431b51",
+      "url": "/game-design/multiplayer-design/griefing-prevention-and-player-safety/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Matchmaking and Skill Differences.md",
+      "sha256": "c14c48fabacdabb9e7a5965affbbc0e714ccc42039f09692d01e40cb315364b1",
+      "url": "/game-design/multiplayer-design/matchmaking-and-skill-differences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design.md",
+      "sha256": "e57903b8616f83f5153ab2f97a58896423a04d1d4fe9fa7594dd17519de39e97",
+      "url": "/game-design/multiplayer-design/multiplayer-cooperative-and-competitive-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Design Fundamentals.md",
+      "sha256": "08918317fb6e045e3a361bd6b31e9390af8a6479eb6e2aa3c06e796091b7906f",
+      "url": "/game-design/multiplayer-design/multiplayer-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Design Practice Exercise.md",
+      "sha256": "482174f648237000bdc803c9012d584a9c475086082d57b513cfee6e5b8cbbcb",
+      "url": "/game-design/multiplayer-design/multiplayer-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

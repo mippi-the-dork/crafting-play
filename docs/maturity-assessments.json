@@ -5846,5 +5846,266 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Multiplayer Design/Asymmetric Gameplay.md": {
+    "sha256": "4ae02b54f7c7a238c8e612380193df08d8f43bededeb36e064ecb5969f795d21",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes asymmetric capabilities, information, timing and objectives from fairness.",
+      "depth": "Compare decision opportunities and information freshness across roles.",
+      "application": "Bridge route takes two or six rounds; detour four; perfect current information averages three under equal condition frequencies.",
+      "examples": "Bridge route takes two or six rounds; detour four; perfect current information averages three under equal condition frequencies.",
+      "verification": "Pass 142 illustrative route-cost comparison; actual role engagement, communication and fairness pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "7 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Competitive Game Mechanics.md": {
+    "sha256": "3b8457248f3718c407e1706c8d8fcab8a1fbed26216a5903afc630f81502665f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes scoring incentives, response opportunities and contest structure.",
+      "depth": "Test payoff assumptions, score-difference invariants and end-of-match recovery.",
+      "application": "A 5–4 lead remains unchanged through all sixteen two-round paired action histories in the stated fixture.",
+      "examples": "A 5–4 lead remains unchanged through all sixteen two-round paired action histories in the stated fixture.",
+      "verification": "Pass 142 exhaustive two-round history enumeration; actual contest dynamics, player decisions and balance pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Competitive Integrity.md": {
+    "sha256": "ef29a42f0bb56dda7511a4e547411f5453e0fd0e6810244413bdfad8b239244a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes provisional results, committed outcomes, review and correction.",
+      "depth": "Specify cutoff, result ownership and versioned settlement.",
+      "application": "A win corrected to a draw replaces its contribution without losing unrelated standings.",
+      "examples": "A win corrected to a draw replaces its contribution without losing unrelated standings.",
+      "verification": "Pass 144 five illustrative ledger transitions; actual persistence, review authorization, rating correction and specialist approval pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "12 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Cooperative Game Mechanics.md": {
+    "sha256": "2785015038da859fa6107abd774fd3aa5f21b497e176192f78c3fb96541f9e44",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes mutual assistance, hard dependencies, role agency and meaningful choices.",
+      "depth": "Compare synchronization tolerance, partner alternatives and recovery paths.",
+      "application": "Signal Bridge and Twin Gates; cargo shortcut versus recovery station under hazard conditions.",
+      "examples": "Signal Bridge and Twin Gates; cargo shortcut versus recovery station under hazard conditions.",
+      "verification": "Pass 146 actual model exports matched independent positional and continuation fixtures across 17 configurations and 532 reachable configuration states; 7,991 comparisons including coordination. Browser behavior, human cooperation and networked behavior pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "14 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Griefing Prevention and Player Safety.md": {
+    "sha256": "def029670604208ef15e744be2159f27c1e921712ba183443d19ec1cbb431b51",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates immediate protection, gameplay recovery, reporting and intent.",
+      "depth": "Test legitimate and disruptive uses with synthetic accounts and protective exit fixtures.",
+      "application": "Checkpoint credits retained after departure without requiring a finding about another participant.",
+      "examples": "Checkpoint credits retained after departure without requiring a finding about another participant.",
+      "verification": "Pass 144 illustrative credit cases; actual protective defaults, privacy, accessibility and safeguarding require specialist review.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Matchmaking and Skill Differences.md": {
+    "sha256": "c14c48fabacdabb9e7a5965affbbc0e714ccc42039f09692d01e40cb315364b1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Separates estimated skill, matchmaking constraints, visible rank and measured experience.",
+      "depth": "Compare eligibility and role-specific differences without asserting win probability.",
+      "application": "Equal team means of 1200 conceal a 200-point corresponding role difference.",
+      "examples": "Equal team means of 1200 conceal a 200-point corresponding role difference.",
+      "verification": "Pass 143 role-rating arithmetic; actual estimation accuracy, queue simulation, population effects and live outcomes pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "8 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Source explicitly plans specialized rating models and live service examples."
+    }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Cooperative and Competitive Design.md": {
+    "sha256": "e57903b8616f83f5153ab2f97a58896423a04d1d4fe9fa7594dd17519de39e97",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes individual contributions, shared results and mixed incentives.",
+      "depth": "Study path connects roles, shared resources, communication, networking and testing.",
+      "application": "Three-unit shared upgrade with individual deposits and a proposed final-contribution bonus.",
+      "examples": "Three-unit shared upgrade with individual deposits and a proposed final-contribution bonus.",
+      "verification": "Pass 142 illustrative shared-result comparisons; study-path usability and actual incentives pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "37 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "3 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path explicitly plans large online worlds, competitive formats, persistent communities and advanced network behavior."
+    }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Design Fundamentals.md": {
+    "sha256": "08918317fb6e045e3a361bd6b31e9390af8a6479eb6e2aa3c06e796091b7906f",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes participation, interaction, shared capacity and viable group sizes.",
+      "depth": "Specify minimum simultaneous staffing and recovery when participation changes.",
+      "application": "Three simultaneous tasks require at least three participants under stated rules.",
+      "examples": "Three simultaneous tasks require at least three participants under stated rules.",
+      "verification": "Pass 142 illustrative staffing cases; actual participation transitions and encounter design pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried. Pass 147 reported official destination checks, but independent evidence and full source-claim verification are not established in this assessment; keep pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Design Practice Exercise.md": {
+    "sha256": "482174f648237000bdc803c9012d584a9c475086082d57b513cfee6e5b8cbbcb",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Defines a finite shared resource model, simultaneous locked requests and ordered resolution.",
+      "depth": "Enumerate histories, trace rejected requests and compare interacting rule variants.",
+      "application": "Relay Pair capacity one and Courier-first resolution jointly eliminate all winning histories.",
+      "examples": "Relay Pair capacity one and Courier-first resolution jointly eliminate all winning histories.",
+      "verification": "Pass 145 enumerated 26,244 histories across four configurations; reproduced baseline and reverse counts. Timeout protocol, participant experience and any networked prototype remain pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional readability; rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
   }
 }
