@@ -2409,6 +2409,123 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Branching and Reactive Narratives.md",
+      "sha256": "25de5316c8459c7d4eef0c3d63fcd4e8339c0a588e04ba772a922b4dea6d2887",
+      "url": "/game-design/narrative-and-quest-design/branching-and-reactive-narratives/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Character Goals and Motivations.md",
+      "sha256": "db905b3cbe257999f07e4ef51f2185e7602ffcda846d3ea66ceb6ed102617f81",
+      "url": "/game-design/narrative-and-quest-design/character-goals-and-motivations/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Consequences Without Branching.md",
+      "sha256": "0101ec0e281ad2a1b3a23a499e879ca7e7e55306675d6e86466da8ed86201d98",
+      "url": "/game-design/narrative-and-quest-design/consequences-without-branching/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Dialogue Design.md",
+      "sha256": "23dbd262916363eb10bcc3f22d71d67c030abeaf68f9a58804872afa6b88ed50",
+      "url": "/game-design/narrative-and-quest-design/dialogue-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Agency and Meaningful Choices.md",
+      "sha256": "b072887f1298171908990f0339f3b589a00fc93344c08765b7abede7ecb07c8d",
+      "url": "/game-design/narrative-and-quest-design/narrative-agency-and-meaningful-choices/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Design Documentation.md",
+      "sha256": "fb2dbdf784b1754640d3771c9f41cfeeb09f5e71fe84de919e6fc9649527d022",
+      "url": "/game-design/narrative-and-quest-design/narrative-design-documentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Design Fundamentals.md",
+      "sha256": "e3210c3d0bfa721537bed7f0c29388e2363b40c05234645e928c881533595c34",
+      "url": "/game-design/narrative-and-quest-design/narrative-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Implementation and Production.md",
+      "sha256": "92237410f48e6f89c037f5ac60b487b6d4b31774e2a1cfb687b009ab53a5d5fb",
+      "url": "/game-design/narrative-and-quest-design/narrative-implementation-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Narrative and Quest Design/Narrative Pacing.md",
+      "sha256": "aff5b91c4c090ab3d115586a0e93e151a44905d2a61349a9700ca50d223132c4",
+      "url": "/game-design/narrative-and-quest-design/narrative-pacing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
