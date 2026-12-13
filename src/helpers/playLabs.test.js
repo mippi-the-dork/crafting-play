@@ -325,3 +325,40 @@ return stateCount;};
   });
   it("rejects unrecognized coordination requests",()=>{expect(()=>M.coordination("Invalid","Wait")).toThrow(RangeError);expect(()=>M.coordination("Hold","Invalid")).toThrow(RangeError);});
  });
+
+describe("Harbor Crew",()=>{
+  it("matches independent reachable-state model and rejects invalid actions",()=>{
+    const verify=function verifyHarbor(start,step,assert){
+ let states=0,comparisons=0;
+ const check=(a,b)=>{assert(a,b);comparisons++;};
+ for(const threshold of [2,3])for(const recovery of [false,true]){
+ const initial={present:[true,true,true],accepted:[false,false,false],tokens:[false,false,false],outcome:"open"};
+ const queue=[[start(threshold,recovery),initial]],seen=new Set();
+ while(queue.length){const [actual,ref]=queue.shift();const key=JSON.stringify(ref);if(seen.has(key))continue;seen.add(key);states++;
+ const mask=a=>a.reduce((m,v,i)=>m+(v?2**i:0),0);
+ check([actual.present,actual.contributors,actual.tokens,actual.outcome],[mask(ref.present),mask(ref.accepted),mask(ref.tokens),ref.outcome]);
+ for(const player of [-1,0,1,2,3])for(const action of ["contribute","leave","invalid"]){
+ const next=step(actual,player,action);
+ const valid=ref.outcome==="open"&&player>=0&&player<3&&ref.present[player]&&(action==="leave"||action==="contribute"&&!ref.accepted[player]);
+ if(!valid){check(next===actual,true);continue;}
+ const r={present:ref.present.slice(),accepted:ref.accepted.slice(),tokens:ref.tokens.slice(),outcome:ref.outcome};
+ if(action==="leave")r.present[player]=false;else r.accepted[player]=true;
+ if(r.accepted.filter(Boolean).length===threshold){r.outcome="complete";r.tokens=r.accepted.slice();}
+ else if(recovery&&r.present.filter((v,i)=>v||r.accepted[i]).length<threshold)r.outcome="incomplete";
+ check([next.present,next.contributors,next.tokens,next.outcome],[mask(r.present),mask(r.accepted),mask(r.tokens),r.outcome]);queue.push([next,r]);
+ }
+ }
+ }
+ return {states,comparisons};
+};
+    expect(verify(M.harborStart,M.harborStep,(a,b)=>expect(a).toEqual(b))).toEqual({"states":215,"comparisons":3440});
+  });
+  it("preserves departed contributor's token and rejects duplicate contribution",()=>{
+    let s=M.harborStep(M.harborStart(),0,"contribute");
+    expect(M.harborStep(s,0,"contribute")).toBe(s);
+    s=M.harborStep(s,0,"leave");s=M.harborStep(s,1,"contribute");
+    expect(s.tokens).toBe(3);expect(s.present).toBe(6);expect(s.outcome).toBe("complete");
+    expect(M.harborStep(s,2,"contribute")).toBe(s);
+  });
+  it("rejects unsupported rule settings",()=>{expect(()=>M.harborStart(1)).toThrow(RangeError);expect(()=>M.harborStart(2,"yes")).toThrow(RangeError);});
+});

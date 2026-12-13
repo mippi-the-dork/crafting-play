@@ -29,6 +29,16 @@ flowchart TD
     D --> E["Closed: reject new contributions"]
 ```
 
+## Interactive contribution and recovery model
+
+```play-lab
+harbor-crew
+```
+
+Try contributing with A, leaving with A, then contributing with B. Notice that A still receives a token. Reset and try leaving with B and C before either contributes. Compare the original rule with incomplete closure enabled, then repeat using a threshold of three. Changing either rule restarts the exercise. Reset restores the original two-contributor rule without incomplete closure.
+
+This local lab isolates contribution eligibility, departure, completion and token settlement. It does not implement the help-offer or blocking interactions; use the written traces below for those additional contracts. It is not a networked multiplayer simulation.
+
 ## Work through a trace
 
 | Step | Operation | Contributors | Tokens (A/B/C) |
