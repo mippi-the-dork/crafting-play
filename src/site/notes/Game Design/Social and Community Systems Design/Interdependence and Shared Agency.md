@@ -117,3 +117,24 @@ Test the states with no voice chat. Can someone enter a standby role without imp
 > A player saying they're ready doesn't establish a binding agreement. Only the documented rules determine which actions become unavailable or what happens when someone changes their mind.
 
 See [[Game Design/Theory/Cooperative vs. Non-Cooperative Games#An agreement is only useful if the players can carry it out|enforceable agreements]] for the modeling distinction.
+
+## Preserve the value of earlier assistance when plans change
+
+A two-player exploration activity lets a surveyor place a temporary route marker and a climber choose whether to follow it. The surveyor can inspect either of two paths. Inspection reveals a hazard that remains fixed for the current expedition. The climber may use the marked path or take the other one. Both choices are legal.
+
+Suppose a marker expires after three rounds, but a confirmed inspection result remains available in a shared notebook. The marker communicates a current recommendation; the notebook records an observed fact.
+
+| Event | Recommendation visible? | Inspection fact retained? |
+|---|---|---|
+| Surveyor marks inspected route | Yes | Yes |
+| Climber chooses another route | Yes, until expiry | Yes |
+| Marker expires | No | Yes |
+| Surveyor leaves expedition | No | Yes |
+
+Assume departure removes the surveyor's current recommendations but preserves the expedition's confirmed inspection records. The climber retains useful information without being bound to the surveyor's suggested route.
+
+This separates assistance from control. A helpful action can remain valuable even when the recipient makes a different decision. If the actual hazard can change, the notebook must instead describe a historical observation and communicate its age.
+
+Test whether the surveyor understands the result of their work when the climber does not follow the marker. Also test whether the climber can disagree without losing unrelated access. Do not require the recipient to follow a recommendation simply to make the assisting role appear effective.
+
+See [[Game Design/Multiplayer Design/Player Communication|reports and requests]] and [[Game Design/Social and Community Systems Design/Asynchronous Social Play|asynchronous assistance]] for the distinction between transient intent and persistent contribution.

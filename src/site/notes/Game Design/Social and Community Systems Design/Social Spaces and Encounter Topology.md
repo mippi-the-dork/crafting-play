@@ -113,3 +113,30 @@ Record voluntary entrances separately from forced crossings. Count whether the p
 > A layout with two characters may be comfortable while one with twenty is difficult to navigate. Test overlapping prompts, player collision and repeated invitations with realistic occupancy and with non-voice communication.
 
 If the optional activity is ignored, investigate its visibility and value before moving it into the required route. Use [[Game Design/World Design and Environmental Systems/Settlements and Points of Interest\|Settlements and Points of Interest]] to check the cost of repeated visits.
+
+## Check whether observation can occur without entering the interaction
+
+A shared performance space contains an entrance, a viewing balcony, a stage and an exit. Anyone can enter the balcony. Stage access requires accepting a participation invitation. The intended activity lets spectators watch without receiving performer controls or taking up a performer slot.
+
+Consider two directed route graphs with the same four destinations.
+
+```mermaid
+flowchart TD
+    A[Entrance] --> V[Viewing balcony]
+    V --> E[Exit]
+    V -->|Accept invitation| S[Stage]
+    S --> E
+```
+
+In the alternate layout, remove the balcony-to-exit connection. A spectator must enter the stage to leave, unless another recovery rule exists. If they decline participation, there is no permitted route to the exit.
+
+| Layout | Can watch without joining? | Can leave without joining? |
+|---|---|---|
+| Independent balcony exit | Yes | Yes |
+| Exit only through stage | Yes | No |
+
+The problem is not the amount of walking involved. It is that a permission boundary has become a mandatory traversal requirement. Restoring an independent exit solves the reachability problem without requiring unrestricted access to the stage.
+
+A route graph cannot establish that the resulting space is comfortable or accessible. In the greybox, also check sightlines, collision, interaction ranges and whether a spectator can recognize the exit while the performance is active.
+
+Use [[Game Design/Social and Community Systems Design/Social Affordances and Consent|participation permissions]] and [[Game Design/World Design and Environmental Systems/World Topology and Spatial Organization|world topology]] to identify where the physical layout and the interaction rules depend on one another.

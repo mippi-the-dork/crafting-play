@@ -70,3 +70,22 @@ Use a public repair station with a shared contribution target. Create three part
 Run the fixture twice, first with automatic invitations and then with invitations requested explicitly. Record unwanted interruptions, voluntary contributions and whether leaving preserves personal progress. Do not interpret a higher participation count as proof of a better social experience.
 
 Compare the intended relationship with [[Game Design/Social and Community Systems Design/Social Affordances and Consent|consent rules]] and [[Game Design/Social and Community Systems Design/Community Health Measurement|community measurement]].
+
+## Decide whether the benefit is mutual or merely shared
+
+A public garden contains a bench where two players can each craft a seed packet. In one version, each finishes in four rounds regardless of what the other does. In another, either participant can spend one round preparing a tool that reduces the other person's remaining crafting work by two rounds. Assume both start with four rounds of work, preparation can occur once per person, and the reduction cannot exceed remaining work.
+
+| Plan | A's work and preparation rounds | B's work and preparation rounds |
+|---|---:|---:|
+| Both craft independently | 4 | 4 |
+| A prepares for B before B crafts | 5 | 2 |
+| B prepares for A before A crafts | 2 | 5 |
+| Both prepare before crafting | 3 | 3 |
+
+These are individual occupied rounds, not elapsed session duration. Preparation and crafting can overlap between participants. Helping once reduces the group's total occupied rounds from eight to seven, but increases the helper's own workload. Mutual preparation reduces it to six and benefits both people.
+
+The first version supports parallel play. The second introduces an opportunity for assistance, but it does not guarantee that people will choose it or that they will reciprocate. A player may prefer independent crafting or be working on something unrelated.
+
+Decide whether reciprocity is expected, optional or enforced. Making the recipient owe a future action creates a different relationship from giving someone a small unconditional benefit. Test whether participants understand the distinction before adding a reward for helping.
+
+See [[Game Design/Social and Community Systems Design/Mentorship and Helping Systems|helping systems]] and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency|shared agency]] to examine the individual and collective consequences.

@@ -69,3 +69,23 @@ A player discovers a shortcut and can mark it for someone else. The recipient ca
 | Persistent community | Shared goals with clear ownership and exit rules |
 
 Weszt Hart's *Player Dynamics Design: Looking Behind the Curtain* (Riot Games, 2022) discusses social behavior as a design concern throughout development rather than something a moderation team fixes after launch. Start with [[Game Design/Social and Community Systems Design/Social Design Fundamentals\|Social Design Fundamentals]], then use [[Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing\|Social Playtesting and Abuse Case Testing]] to test both the intended experience and unwanted interaction.
+
+## Trace the relationship beyond the first successful interaction
+
+A player attends a public pottery workshop, accepts a request to help another participant finish a piece, then returns to their own activity. The game can support that encounter without automatically creating a persistent relationship.
+
+| Event | State that needs to persist |
+|---|---|
+| Enter workshop | Current presence |
+| Accept assistance request | Permission for the specified assistance |
+| Finish shared piece | Completed contribution and earned credit |
+| Leave workshop | End the activity's temporary permissions |
+| Both accept a separate party invitation | Membership under the party's rules |
+
+The completed contribution should not disappear just because the participants no longer want to interact. Likewise, successful assistance does not establish permission for future invitations, location sharing or persistent membership.
+
+Consider a player who enjoys the workshop but does not want to join a recurring group. That person may be having exactly the experience the feature was designed to support. Treating every encounter as a failed recruitment opportunity can turn a useful activity into an unwanted commitment.
+
+When reviewing the feature, write down the intended relationship, its duration and the evidence that it served the participants. Identify which transitions require a new decision. A useful first interaction may be complete on its own.
+
+Use [[Game Design/Social and Community Systems Design/Party Formation and Group Continuity|party continuity]] to establish how optional relationships extend across activities, and [[Game Design/Social and Community Systems Design/Community Health Measurement|community health measurement]] to distinguish completed interactions from meaningful ongoing participation.

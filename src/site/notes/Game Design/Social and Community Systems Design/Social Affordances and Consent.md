@@ -113,3 +113,23 @@ Define separate permissions for viewing, suggesting and committing changes. When
 Test an invited helper, an uninvited player and a helper whose permission was revoked while a request was pending. Ensure alternate entry points, such as a shortcut menu, enforce the same rule.
 
 The interface should explain who can do what without making the affected player reconstruct a history of invitations. See [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|safety defaults]].
+
+## Separate a permission from the information revealed by its use
+
+A private exhibition lets an invited visitor enter a room, view the displayed objects and optionally leave a public comment. The host may allow entry without allowing comments. The visitor may enter without agreeing to publish their presence to anyone outside the exhibition.
+
+| Permission or action | Result under the example policy |
+|---|---|
+| Accept entry invitation | Access to the exhibition |
+| View displayed objects | No public attendance record |
+| Confirm public comment | Comment visible to its stated audience |
+| Host revokes entry | Visitor returns to the public lobby |
+| Visitor leaves | Entry permission ends |
+
+Assume comments already published remain subject to their own removal and moderation rules. Revoking room access does not silently erase every previous contribution. Conversely, previously contributing a comment does not authorize a visitor to return.
+
+Define the audience for each action before designing the interface. A visitor may be comfortable sharing a comment with the host but not with an entire community. If the feature supports both audiences, make the distinction visible at the point of commitment.
+
+Test invitation acceptance, a changed audience before confirmation, revocation during viewing and return through an old entry link. A room that appears private but exposes attendance through an unrelated presence indicator has a different privacy contract from the one the participants might reasonably expect.
+
+Use [[Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy|privacy defaults]] and [[Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership|contribution ownership]] to define the scope and lifetime of each permission. The actual platform protections and data handling need specialist review.
