@@ -2747,6 +2747,110 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Playtesting.md",
+      "sha256": "b7353ca4ee81b8a6585c47a7ea09a6a8c040a589b0eeadd7593963826b5dc3d2",
+      "url": "/game-design/multiplayer-design/multiplayer-playtesting/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Progression.md",
+      "sha256": "f35b34765f6e6165f4705c2224ea9fb27fbb3c3fe4c1d04bfb6ccebfff549917",
+      "url": "/game-design/multiplayer-design/multiplayer-progression/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Multiplayer Session Design.md",
+      "sha256": "13b0cd9aac62d036820881f5daa5e873bf8a80c5093ee961b94265b6aca68e2b",
+      "url": "/game-design/multiplayer-design/multiplayer-session-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Network-Aware Game Design.md",
+      "sha256": "ed08011bc0be90a0a7ddcd20193188bcbe14c35a8d9c7eae55074d581dc3b779",
+      "url": "/game-design/multiplayer-design/network-aware-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Player Communication.md",
+      "sha256": "2c00dc8ac47ae575a68e164f2c3d8b1ef2ff232a0a156a419abf2f843797e71e",
+      "url": "/game-design/multiplayer-design/player-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Shared Objectives and Resources.md",
+      "sha256": "845aad29c0f943e645e436b3635b0c7523b74cdbf1c0100e881f96ca914b3a67",
+      "url": "/game-design/multiplayer-design/shared-objectives-and-resources/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Social Systems and Player Behavior.md",
+      "sha256": "f0fbdf19ab8560138f66949cf060b372f9594d5f9686f0231ad51456ece4ae04",
+      "url": "/game-design/multiplayer-design/social-systems-and-player-behavior/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Multiplayer Design/Team Composition and Player Roles.md",
+      "sha256": "65318657223fe94ea4e0619e933e7d94beabaed8188195ea3b755f4d00d8cbac",
+      "url": "/game-design/multiplayer-design/team-composition-and-player-roles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

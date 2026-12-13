@@ -6107,5 +6107,237 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Playtesting.md": {
+    "sha256": "b7353ca4ee81b8a6585c47a7ea09a6a8c040a589b0eeadd7593963826b5dc3d2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes session outcomes, individual observations, correlated group outcomes and conditional success rates.",
+      "depth": "Design controlled interruption fixtures and compare recovery with an uninterrupted baseline.",
+      "application": "Six of eight sessions resume; four of six resumed sessions complete; four of eight overall complete.",
+      "examples": "Six of eight sessions resume; four of six resumed sessions complete; four of eight overall complete.",
+      "verification": "Pass 145 illustrative arithmetic; actual group recruitment, network emulation, participant observation and measurement validation pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "12 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried. Independently inspectable destination and source-claim verification remain pending; pass 147 reported confirmation is insufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Progression.md": {
+    "sha256": "f35b34765f6e6165f4705c2224ea9fb27fbb3c3fe4c1d04bfb6ccebfff549917",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates replay access, temporary entitlements, permanent ownership and one-time credit.",
+      "depth": "Test independent account milestones across replays, departures and late joins.",
+      "application": "Two friends can replay all three checkpoints while earning two and six new credits respectively.",
+      "examples": "Two friends can replay all three checkpoints while earning two and six new credits respectively.",
+      "verification": "Pass 144 illustrative account ledger and repeat reward rejection; actual persistence, entitlement recovery, scaling and participant experience pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Multiplayer Session Design.md": {
+    "sha256": "13b0cd9aac62d036820881f5daa5e873bf8a80c5093ee961b94265b6aca68e2b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates session admission, seat ownership, control rights and committed outcomes.",
+      "depth": "Specify reconnect boundaries and compare substitute handoff policies.",
+      "application": "Substitute starts three-second repair; player returns at two seconds; cancel, finish or transfer.",
+      "examples": "Substitute starts three-second repair; player returns at two seconds; cancel, finish or transfer.",
+      "verification": "Pass 145 illustrative handoff contracts; actual reconnect timing, authority transfer, reward settlement and interruption recovery pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "15 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Network-Aware Game Design.md": {
+    "sha256": "ed08011bc0be90a0a7ddcd20193188bcbe14c35a8d9c7eae55074d581dc3b779",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes prediction, accepted state, authoritative resolution and information age; separates design and engineering responsibilities.",
+      "depth": "Specify exclusive timing boundary, valid requests, feedback and shared result before replication implementation.",
+      "application": "Report delivery 20, 60, 80 or 100 ms; decision 80 ms; request transmission 40 ms; 200 ms exclusive validity window.",
+      "examples": "Report delivery 20, 60, 80 or 100 ms; decision 80 ms; request transmission 40 ms; 200 ms exclusive validity window.",
+      "verification": "Pass 145 four illustrative timing comparisons; actual network profiles, clock alignment, request reconciliation and engineering review pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "18 wiki occurrences resolve against current tree; 3 section-fragment occurrences match exact source headings.",
+      "references": "4 distinct external URLs inventoried. Independently inspectable destination and source-claim verification remain pending; pass 147 reported confirmation is insufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Player Communication.md": {
+    "sha256": "2c00dc8ac47ae575a68e164f2c3d8b1ef2ff232a0a156a419abf2f843797e71e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes requests, observations, acknowledgments and version-specific agreement.",
+      "depth": "Test proposal changes, stale confirmations and voice-independent coordination.",
+      "application": "North and South confirmations only permit departure when both apply to the current proposal.",
+      "examples": "North and South confirmations only permit departure when both apply to the current proposal.",
+      "verification": "Pass 143 nine route confirmation combinations and stale proposal fixture; actual message delivery, accessibility and participant understanding pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried. Independently inspectable destination and source-claim verification remain pending; pass 147 reported confirmation is insufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Shared Objectives and Resources.md": {
+    "sha256": "845aad29c0f943e645e436b3635b0c7523b74cdbf1c0100e881f96ca914b3a67",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates ownership, outstanding reservations, permanent deposits, pledges and settlement.",
+      "depth": "Trace ledger changes across concurrent requests, cancellations and departures.",
+      "application": "Two permanent units survive departure, three pledged units return on departure, four new deposits reach six.",
+      "examples": "Two permanent units survive departure, three pledged units return on departure, four new deposits reach six.",
+      "verification": "Pass 143 five illustrative ledger events; actual atomicity, persistence, concurrency and reward reconciliation pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "15 wiki occurrences resolve against current tree; 4 section-fragment occurrences match exact source headings.",
+      "references": "No external attribution identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Social Systems and Player Behavior.md": {
+    "sha256": "f0fbdf19ab8560138f66949cf060b372f9594d5f9686f0231ad51456ece4ae04",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates collective accomplishment, individual recognition and obligations created by reward rules.",
+      "depth": "Compare flexible shared targets and independent personal rewards with conditional alternatives.",
+      "application": "Four members capped at two contributions each; six required; at least three contributors.",
+      "examples": "Four members capped at two contributions each; six required; at least three contributors.",
+      "verification": "Pass 144 all 81 contribution configurations enumerated, 15 meet threshold; actual social pressure, community health and specialist review pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against current tree; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried. Independently inspectable destination and source-claim verification remain pending; pass 147 reported confirmation is insufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
+  },
+  "Game Design/Multiplayer Design/Team Composition and Player Roles.md": {
+    "sha256": "65318657223fe94ea4e0619e933e7d94beabaed8188195ea3b755f4d00d8cbac",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes class capabilities, simultaneous role assignment, contribution and absence resilience.",
+      "depth": "Enumerate valid assignments and test whether a fallback creates actual capacity.",
+      "application": "Three overlapping role pairs permit two full assignments; one departure eliminates all full assignments unless a suitable fallback is introduced.",
+      "examples": "Three overlapping role pairs permit two full assignments; one departure eliminates all full assignments unless a suitable fallback is introduced.",
+      "verification": "Pass 143 assignment enumeration and absence comparisons; actual role experience, encounter coverage, matchmaking and recovery pending.",
+      "readability": "Current source headings and prior substantive editorial review support instructional structure; rendered inspection pending.",
+      "integration": "13 wiki occurrences resolve against current tree; 1 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried. Independently inspectable destination and source-claim verification remain pending; pass 147 reported confirmation is insufficient for approval.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
+    }
   }
 }
