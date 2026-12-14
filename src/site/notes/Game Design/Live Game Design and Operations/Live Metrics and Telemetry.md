@@ -127,3 +127,25 @@ Create an eligible-account tab containing A through E and mark whether each has 
 > A missing or zero denominator needs its own result, not a false 0%.
 
 Try changing event 7 into a matching finish after adding a start for D. The observed linked finish count becomes three, and there are four starters. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation\|the cohort chapter]] to compare populations and [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|test fixtures]] to verify the event contract before deployment.
+
+## Separate the event's occurrence window from the dashboard's arrival window
+
+A fictional delivery event measures verified completions occurring from the beginning of a day up to, but not including, the beginning of the next day. The reporting job runs immediately after that window closes. Some records arrive late.
+
+| Event | Occurrence day | Arrival day |
+|---|---|---|
+| A | Monday | Monday |
+| B | Monday | Tuesday |
+| C | Sunday | Monday |
+| D | Tuesday | Tuesday |
+| A, identical retry | Monday | Tuesday |
+
+The first Monday report contains only A: C arrived on Monday but occurred outside the defined window. Once B arrives, the revised Monday report contains A and B. The repeated A record does not produce another completion. D belongs to Tuesday.
+
+The initial observed Monday count is one and the revised count is two. Neither should be silently presented as a final count while the agreed late-arrival handling is incomplete. The report is about recorded verified completions; it is not itself an entitlement ledger.
+
+Define the allowed arrival delay, the point at which a report is treated as complete enough for its intended decision, and how corrections are represented afterward. For this exercise, retain the original published value alongside the revision. In a production system, the analytics and engineering teams determine the appropriate window, monitoring and correction process.
+
+Test an identical retry, two conflicting records with the same identity, and a completion just outside the occurrence cutoff. Do not assume that deduplication resolves a conflict about what actually happened. Flag contradictory records and investigate the authoritative outcome.
+
+The distinction matters for release decisions. A dashboard generated immediately after an update may contain records produced under earlier rules or lack events from the current rules. See [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails|Live Experimentation and Guardrails]] for evidence readiness and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|Rollback Recovery and Compensation]] for authoritative settlement.

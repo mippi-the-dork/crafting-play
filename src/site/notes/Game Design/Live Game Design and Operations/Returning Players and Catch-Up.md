@@ -80,3 +80,23 @@ During testing, give everyone the goal of joining the same friend's mission. Rec
 Compare a mode that immediately normalizes stats with one that requires a five-minute refresher. The refresher might delay the first shared encounter, but reduce confusion during it. Offer a skip where the player demonstrates the required knowledge or where the knowledge isn't necessary for the next activity.
 
 Test an interrupted refresher, a friend joining midway through the reentry sequence and a player who declines catch-up equipment. All three are valuable cases because returning players have their own goals. A successful reentry isn't necessarily the fastest route to maximum equipment strength.
+
+## Identify which prerequisite actually prevents reentry
+
+A returning player wants to join a friend's expedition. The activity requires a supported travel tool, knowledge of a safety mechanic and a current expedition permit. In this fictional game, the returning account already owns a compatible tool but has neither the permit nor the knowledge.
+
+The permit is earned by completing a short practice route. The route also teaches the safety mechanic. A second proposal grants a stronger tool immediately, while a third unlocks the expedition without a permit.
+
+| Proposed response | Tool requirement | Permit requirement | Learning opportunity |
+|---|---|---|---|
+| Stronger tool grant | Already met | Unchanged | None |
+| Practice route | Already met | Granted on completion | Included |
+| Permit bypass | Already met | Waived | None |
+
+The stronger tool might be desirable, but it does not remove the identified gate. Waiving the permit restores admission if the other enforced requirements are met, but it does not establish the player's understanding. Completing the practice route provides an opportunity to learn; it is not proof that learning occurred.
+
+Suppose the route takes six minutes and the friend is available for only ten more minutes. A twenty-minute expedition is still impractical during that visit, even if the player can become eligible. A supported shorter shared activity may better serve the immediate goal without changing the long-term progression rules.
+
+Prepare fixtures for a player with only the missing permit, a player with an obsolete tool, and a player who knows the mechanic but has not completed the new route. Compare the shortest valid path to an appropriate activity for each. If there is a knowledge-based skip, test how the game establishes eligibility without removing necessary accessibility supports.
+
+This is a dependency review, not a recommendation to impose more gates. Consider removing a prerequisite when it no longer serves a useful purpose. See [[Game Design/Live Game Design and Operations/Seasonal Design and Progression|Seasonal Design and Progression]] for achievable progress and [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|Feature Rollouts and Compatibility]] for older account state.

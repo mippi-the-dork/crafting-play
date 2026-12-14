@@ -108,3 +108,24 @@ Ask what happened when people stopped, whether rewards are durable, and whether 
 > A player who finishes an experience and chooses not to play again can be a successful outcome. Define the type of game and the reason to return before choosing the metric.
 
 See [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry#Practice example: make a small funnel\|the sample event dataset]] for event quality and [[Game Design/Playtesting Iteration and Evidence/Player Interviews and Feedback\|the interview chapter]] for evidence about motivations.
+
+## Check whether a shorter session still accomplishes the player's goal
+
+A fictional expedition takes twenty minutes in the current version. The next update removes an unnecessary return trip, so a successful expedition takes twelve minutes. The intended improvement is to give players a useful stopping point sooner, not to make them play more expeditions.
+
+In a paper comparison, observe one hundred players in each version for a complete window. Assume each completed expedition takes exactly the stated time and that the following counts concern distinct people. In this fixture everyone who starts completes once.
+
+| Observation | Original | Revised |
+|---|---:|---:|
+| Players starting an expedition | 100 | 100 |
+| Players completing an expedition | 100 | 100 |
+| Total successful expedition time | 2,000 min | 1,200 min |
+| Players returning the next day | 40 | 40 |
+
+Successful activity time decreases by 40%, while the number of completed expeditions and exact-day returns remain unchanged. This does not establish improved satisfaction. It does show why a decrease in play time is not automatically a failure of an efficiency improvement.
+
+If the team expected players to use the saved time for another expedition, that is a different hypothesis. Record voluntary additional activities separately. Do not add an artificial delay merely to restore the old session length.
+
+Investigate whether the removed trip contained a useful decision, a chance to socialize or a moment of anticipation. If so, the shorter route might remove something valuable. If the trip was simply a repeated traversal after the decisions were settled, the player may prefer the shorter version.
+
+Compare completion, understanding, optional continuation and reported reasons for stopping. Include participants who do not return in the follow-up research where feasible. See [[Game Design/Live Game Design and Operations/Live Game Design Fundamentals|Live Game Design Fundamentals]] for transferred costs and [[Game Design/Live Game Design and Operations/Live Experimentation and Guardrails|Live Experimentation and Guardrails]] for a controlled comparison.

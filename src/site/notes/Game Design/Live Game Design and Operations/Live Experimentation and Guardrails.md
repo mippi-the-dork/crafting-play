@@ -107,3 +107,24 @@ Distinguish an immediate safety or correctness stop from a scheduled statistical
 Record who can stop exposure, how existing players recover and which version they receive afterward. Test rollback with a player halfway through the new tutorial, not only a fresh account.
 
 See [[Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility|rollout compatibility]] and [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation|recovery]].
+
+## Distinguish assignment from shared exposure in cooperative play
+
+A fictional cooperative tutorial has two versions. A shows the original route marker; B adds a warning. Two players travel together, and each can see the other's marker and follow their decisions. The team initially proposes assigning individual accounts independently.
+
+Suppose twenty pairs participate. Five pairs contain two A accounts, five contain two B accounts, and ten contain one of each. This is an illustrative realized allocation, not a guarantee of independent random assignment.
+
+| Pair composition | Pairs | A accounts | B accounts |
+|---|---:|---:|---:|
+| A and A | 5 | 10 | 0 |
+| A and B | 10 | 10 | 10 |
+| B and B | 5 | 0 | 10 |
+| Total | 20 | 20 | 20 |
+
+Half of the assigned A accounts share an activity with someone assigned B. Those players may benefit from the new warning without receiving it directly. Half of the B accounts likewise share an activity with an A account. Balanced assignment counts do not establish independent exposure.
+
+One alternative is to assign whole pairs to a version before the activity. In this example, ten pairs per version still produce twenty accounts per version, but there are only ten independently assigned units in each group if pair assignment is independent. The analyst must account for outcomes being related within each pair.
+
+Changing the assignment unit changes the question and may not eliminate interference between activities. Parties could reorganize, discuss routes outside the activity or play several sessions under different conditions. Decide which interaction boundaries matter before running the test.
+
+Work with research and engineering to establish a feasible allocation and analysis plan, including how to treat changing group membership. Preserve existing safety protections in all versions. See [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation|Cohorts and Player Segmentation]] for membership definitions and [[Game Design/Social and Community Systems Design/Interdependence and Shared Agency|Interdependence and Shared Agency]] for shared decisions.

@@ -128,3 +128,25 @@ The tool now reports the observed and standardized differences as signed percent
 Change the reference share while leaving the observed populations unchanged. Because the fictional within-group differences are equal, the standardized difference remains ten points. That need not hold with other rates.
 
 The exercise illustrates composition bias, not causal identification. A real comparison needs appropriate denominators and uncertainty estimates.
+
+## Distinguish a moving segment from a changing experience
+
+A fictional game classifies players as either learning or experienced. The experience threshold is completion of a training mission. The team measures the proportion of people starting an optional challenge in each of two complete observation windows.
+
+There are one hundred eligible accounts throughout. At the beginning of the first window, sixty are learning and forty are experienced. Before the second window, twenty of the original learners complete training. No accounts enter or leave the population.
+
+| Original group | Accounts | Challenge starters in window 1 | Challenge starters in window 2 |
+|---|---:|---:|---:|
+| Still learning at second window | 40 | 8 | 8 |
+| Complete training between windows | 20 | 12 | 12 |
+| Already experienced | 40 | 24 | 24 |
+
+The table groups accounts by their observed training history for this retrospective explanation; it is not a randomized comparison. Every subgroup has the same number of challenge starters in both windows.
+
+Under the moving membership definition, the learning segment changes from 20/60 starters to 8/40, or from about 33.3% to 20%. The experienced segment changes from 24/40 to 36/60, remaining at 60%. The overall count stays at forty-four.
+
+Using membership frozen before the first window, both original groups instead retain their original participation rates. The two reports answer different questions. The moving definition describes current audiences; the frozen definition follows the same original groups.
+
+Do not label the decline among current learners as evidence that the challenge became less attractive. Movement between groups can change the rate even without a change in subgroup participation counts. These counts also do not establish that the same individuals started each time.
+
+Keep the two classifications distinct in the analysis record. Use a longitudinal account identifier under the approved privacy policy when the question requires individual transitions. See [[Game Design/Live Game Design and Operations/Retention and Healthy Engagement|Retention and Healthy Engagement]] for observation windows and [[Game Design/Live Game Design and Operations/Live Metrics and Telemetry|Live Metrics and Telemetry]] for the event definitions.
