@@ -403,3 +403,25 @@ describe("UX interaction fixtures",()=>{
  expect(verify(M,(a,b)=>expect(a).toEqual(b))).toBe(361);
  });
 });
+
+
+describe("Technical design fixtures",()=>{
+ it("enumerates all lock states and commands with an independent transition table",()=>{
+ const table={
+ "2,0,false":["1,1,false","2,0,false","2,0,false","2,0,false"],
+ "1,0,false":["0,1,false","1,0,false","2,0,false","1,0,false"],
+ "0,0,false":["0,0,false","0,0,false","1,0,false","0,0,false"],
+ "1,1,false":["1,0,true","1,0,false","1,0,true","1,0,true"],
+ "0,1,false":["0,0,true","0,0,false","0,0,true","0,0,true"],
+ "1,0,true":Array(4).fill("1,0,true"),"0,0,true":Array(4).fill("0,0,true")};
+ const key=s=>[s.charge,s.remaining,s.unlocked].join(",");let events=0,spends=0;
+ expect(key(M.lockStart())).toBe("2,0,false");
+ for(const [k,targets] of Object.entries(table)){const [c,t,u]=k.split(","),s={charge:+c,remaining:+t,unlocked:u==="true"};for(const [i,cmd] of ["Start","Cancel","Recharge","Wait"].entries()){const r=M.lockStep(s,cmd);expect(key(r.state)).toBe(targets[i]);expect(r.accepted).toBe(cmd==="Wait"||!s.unlocked&&(cmd==="Start"&&s.remaining===0&&s.charge>0||cmd==="Cancel"&&s.remaining>0||cmd==="Recharge"&&s.remaining===0));expect(r.event).toBe(!s.unlocked&&r.state.unlocked);expect(r.spent).toBe(Number(cmd==="Start"&&r.accepted));expect(M.lockStep(JSON.parse(JSON.stringify(s)),cmd)).toEqual(r);events+=Number(r.event);spends+=r.spent;}}
+ expect([events,spends]).toEqual([6,2]);expect(()=>M.lockStep(M.lockStart(),"invalid")).toThrow(RangeError);
+ });
+ it("checks all nine save boundary combinations",()=>{
+ const expected={atomic:[[1,false,true],[1,false,true],[0,true,true]],"key-first":[[1,false,true],[0,false,false],[0,true,true]],"gate-first":[[1,false,true],[1,true,false],[0,true,true]]};
+ for(const [p,rows] of Object.entries(expected))for(const [cut,row] of rows.entries()){const s=M.gateSnapshot(p,cut);expect([s.key,s.open,s.valid]).toEqual(row);}
+ expect(()=>M.gateSnapshot("invalid",1)).toThrow(RangeError);expect(()=>M.gateSnapshot("atomic",3)).toThrow(RangeError);
+ });
+});

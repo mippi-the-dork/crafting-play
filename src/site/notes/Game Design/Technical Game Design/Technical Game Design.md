@@ -100,3 +100,9 @@ Start with one platform and one passenger. Add a second passenger, a reversal an
 | Integrated encounter | Does the resulting behavior support the intended traversal? |
 
 A technical investigation is finished when the team has enough evidence to choose its next action, not when every possible subsystem has been investigated. Use [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging]] to narrow the problem and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|feature hardening]] to determine whether a local solution is ready for wider use.
+
+## Practice technical contracts interactively
+
+- [[Game Design/Technical Game Design/Technical Design Practice Exercise#Interactive exercise: Capacitor Lock|Capacitor Lock]]: step through command acceptance, countdown completion and restoration.
+- [[Game Design/Technical Game Design/Game State Across Saves and Sessions#Interactive exercise: Gate save consistency|Gate save consistency]]: compare interrupted writes against a consistent snapshot.
+- [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces#Interactive exercise: Retry an interrupted transaction|Transaction debugger]]: inspect duplicate requests and cancellation.

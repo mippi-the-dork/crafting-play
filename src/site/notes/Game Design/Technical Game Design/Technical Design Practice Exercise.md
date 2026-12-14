@@ -154,3 +154,13 @@ Using the existing command and countdown order, start at (2, 0, false) and execu
 All four commands are accepted under the preceding variant; only the first Wait produces an unlock event. Compare three separate observations: command acceptance, state change and event emission.
 
 Write an acceptance fixture that would fail if the initial Recharge granted an unlock, or if the last Wait replayed one. Don't change the original state machine to implement the observation. See [[Game Design/Technical Game Design/Debugging Gameplay Behavior|debugging traces]].
+
+## Interactive exercise: Capacitor Lock
+
+```play-lab
+capacitor-lock
+```
+
+Start, save the state, then Start again. The second command is rejected but the original countdown completes and emits one unlock event. Restore and Cancel instead: the door remains locked and the charge already spent is not refunded. Save and restore do not advance the simulation; Commands processed counts all commands entered in this session, including those before restoration. Reset clears the session and saved state.
+
+The tool implements the single-command observation variant above, not the competing-command variant. The saved state is an in-memory copy, not a disk save. If the tool is unavailable, reproduce the sequence with the tables above.

@@ -107,3 +107,10 @@ Start with a question, predict the result, change one condition and compare what
 ## Continue practicing
 
 Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Design]] for a study path and [[Game Design/Playtesting Iteration and Evidence/Playtesting Fundamentals\|Playtesting Fundamentals]] to turn a prediction into a test.
+
+## Technical gameplay contracts
+
+| Tool | What to explore |
+|---|---|
+| [[Game Design/Technical Game Design/Technical Design Practice Exercise#Interactive exercise: Capacitor Lock|Capacitor Lock]] | Distinguish command rejection, countdown completion and restored state. |
+| [[Game Design/Technical Game Design/Game State Across Saves and Sessions#Interactive exercise: Gate save consistency|Gate save consistency]] | Compare consistent and split writes at interruption boundaries. |

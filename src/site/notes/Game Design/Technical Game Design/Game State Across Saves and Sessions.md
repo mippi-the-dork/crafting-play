@@ -126,3 +126,13 @@ Treat the missing marker as a recoverable presentation failure if it has no game
 Specify whether recovery may relocate the player, substitute a route or block loading with an explanation. Engineering owns the recovery mechanism; design owns which outcomes preserve legitimate progression. QA should verify that an attempted recovery never silently revokes a completed quest.
 
 See [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|state ownership]].
+
+## Interactive exercise: Gate save consistency
+
+```play-lab
+save-consistency
+```
+
+Choose a write policy, then interrupt between writes. With the atomic snapshot policy the old committed state remains visible until both facts commit. Key first exposes a missing key and closed gate; gate first exposes an open gate and unspent key. Before and after the operation all three policies yield valid snapshots in this model.
+
+Predict the restored facts before selecting each boundary. The nine combinations illustrate the consistency contract, not the mechanics of a filesystem, database transaction or crash recovery. Use the compound operation table above if the tool is unavailable.

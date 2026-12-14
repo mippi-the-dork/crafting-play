@@ -67,6 +67,8 @@
     "harbor-festival": "Harbor Festival",
     "settings-preview": "Settings preview lifecycle",
     "equipment-bench": "Equipment Bench",
+    "capacitor-lock": "Capacitor Lock",
+    "save-consistency": "Gate save consistency",
     "workflow-cost": "Workflow cost comparison"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
@@ -416,5 +418,23 @@ function benchStep(s,action){
  if(action==="Back"||s.choice===0)return {...s,screen:"Detail",choice:0};
  return {...s,screen:"List",equipped:s.item,choice:0};
 }
-  return Object.freeze({ previewStart,previewStep,benchStart,benchStep,festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+function lockStart(){return {charge:2,remaining:0,unlocked:false};}
+function lockStep(s,command){
+ if(!["Start","Cancel","Recharge","Wait"].includes(command))throw new RangeError("Invalid lock command");
+ let {charge,remaining,unlocked}=s,accepted=command==="Wait",spent=0,event=false;
+ if(!unlocked){
+  if(command==="Start"&&remaining===0&&charge>0){accepted=true;charge--;spent=1;remaining=2;}
+  if(command==="Cancel"&&remaining>0){accepted=true;remaining=0;}
+  if(command==="Recharge"&&remaining===0){accepted=true;charge=Math.min(2,charge+1);}
+  if(remaining>0&&--remaining===0){unlocked=true;event=true;}
+ }
+ return {state:{charge,remaining,unlocked},accepted,spent,event};
+}
+function gateSnapshot(policy,cut){
+ if(!["atomic","key-first","gate-first"].includes(policy)||![0,1,2].includes(cut))throw new RangeError("Invalid snapshot fixture");
+ const key=cut===2||cut===1&&policy==="key-first"?0:1;
+ const open=cut===2||cut===1&&policy==="gate-first";
+ return {key,open,valid:key===Number(!open)};
+}
+  return Object.freeze({ lockStart,lockStep,gateSnapshot,previewStart,previewStep,benchStart,benchStep,festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });
