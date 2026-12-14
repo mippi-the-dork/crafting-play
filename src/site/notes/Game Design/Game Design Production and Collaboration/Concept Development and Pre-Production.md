@@ -99,3 +99,15 @@ If the combination fails, try changing when maintenance opportunities occur rath
 > Adding more patrol types and maintenance recipes makes the combined prototype more expensive without necessarily answering whether the mechanics work together.
 
 Define what the next experiment must establish before committing to additional content. See [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction|creative direction]] and [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices|prototype scope]].
+
+## Establish what would make the team abandon an idea
+
+A cooperative traversal mechanic lets two players carry a bridge. The early concept assumes cooperation will produce interesting choices rather than merely requiring both players to hold a button.
+
+Before adding a second bridge type, identify an experiment that could invalidate that assumption. Build one short route with two plausible placement choices and a reason to coordinate. Observe whether players negotiate where to place the bridge, whether one player makes every decision and whether the carrying interaction offers meaningful participation to both.
+
+Define how the team will respond to the result. If meaningful cooperation occurs only during placement, test removing the shared carrying requirement. If placement choices are trivial, change the route before concluding that cooperation itself is uninteresting.
+
+Do not set an arbitrary success percentage without a reason or treat a handful of observations as representative of every player. The initial experiment is a way to reduce uncertainty and decide what to investigate next.
+
+See [[Game Design/Game Design Production and Collaboration/Design Pillars and Creative Direction|design pillars]] and [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|prototype validation]].

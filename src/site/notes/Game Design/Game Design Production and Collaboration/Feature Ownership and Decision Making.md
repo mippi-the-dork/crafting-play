@@ -110,3 +110,21 @@ Record the decision, affected interfaces and acceptance conditions. Don't assign
 See [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|cross-disciplinary collaboration]].
 
 For delegation as a leadership responsibility, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].
+
+## Establish a temporary decision when the permanent one is blocked
+
+Two teams need to continue building encounters, but a shared climbing rule has not yet been approved. One team assumes climbing consumes stamina; another assumes it is unrestricted.
+
+Assign an owner to the unresolved rule. Agree on a temporary assumption for prototype content, record which placements rely on it and set a condition for revisiting it. Avoid publishing provisional values as supported defaults in shared content.
+
+| Record | Example |
+|---|---|
+| Working assumption | No stamina cost in the isolated climbing prototype |
+| Authorized use | Two designated test rooms only |
+| Decision owner | Assigned traversal feature owner |
+| Revisit condition | Comparative stamina prototype reviewed |
+| Affected work | Named room placements and acceptance cases |
+
+This allows useful progress without accidentally making a permanent decision through accumulated content. If the eventual rule differs, the team knows which experiments need revision.
+
+See [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependencies]].

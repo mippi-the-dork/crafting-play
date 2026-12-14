@@ -105,3 +105,15 @@ Use [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communi
 For a focused example of working with audio specialists, see [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|Designing with Game Audio]].
 
 For a focused spatial integration example, see [[Game Design/Game Design Production and Collaboration/Designing with Environment Artists|Designing with Environment Artists]].
+
+## Review a shared trade-off instead of collecting independent approvals
+
+An enemy's attack cue is clearly visible in the animation review. Its sound is identifiable in the audio review. In a crowded encounter, players still miss it because the camera, environment and competing effects change what they can perceive.
+
+Arrange a review of the same playable build with the relevant owners. Agree on the player task and the specific cue that needs to remain recognizable. Capture the moment at which the player could first identify the threat and the time available to respond.
+
+If animation improves the cue's silhouette, test whether additional visual effects are still needed. If audio helps players recognize an off-screen threat, establish what information remains available when sound is unavailable. Avoid independently maximizing the prominence of every channel.
+
+Assign changes to the people who own the affected craft or system. Design evaluates whether the combined result supports the intended decision; it does not need to prescribe every asset modification.
+
+See [[Game Design/Combat Design/Telegraphing and Combat Readability|telegraphing]] and [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|audio collaboration]].

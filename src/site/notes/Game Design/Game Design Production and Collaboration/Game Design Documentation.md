@@ -100,3 +100,19 @@ When changing a document, check dependent acceptance cases and content guidance.
 > A stun example immediately before, during and after an attack's commitment point is more useful than several examples where the enemy is idle.
 
 Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]] to turn settled requirements into testable behavior.
+
+## Record a decision at the scale of its consequences
+
+A designer changes one encounter's enemy recovery time from an illustrative 0.8 seconds to 1.0 second. Another designer proposes the same change to the default recovery of every enemy using the shared attack definition.
+
+The first change may require a tuning record and a local regression check. The second may require a shared rule or default change, an affected-content inventory and a decision about existing overrides.
+
+| Change scope | Appropriate record |
+|---|---|
+| Local authored value | Content record and reason for the exception |
+| Shared default | Canonical tuning definition and migration policy |
+| Required gameplay guarantee | Feature contract and relevant acceptance cases |
+
+Avoid turning every adjustment into a lengthy specification update. Equally, do not hide a shared behavior change in a local task description. The documentation should tell the next person where to find the current decision and what other work relies on it.
+
+See [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]] and [[Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles|definition and instance scope]].

@@ -114,3 +114,20 @@ A successful first prototype doesn't authorize every future use of the mechanic.
 These are decision categories, not a prescribed studio hierarchy. Assign authority according to the actual team.
 
 Follow [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production|pre-production]], [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|scoping]], [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|handoff]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness]] using the same feature. Keep a record of which commitments have been made and which questions remain open. The [[Game Design/Game Design Production and Collaboration/Design Production Practice Exercise|Workshop Access exercise]] provides a small planning model for practicing those distinctions.
+
+## Follow the cost of a decision across departments
+
+A team adds a throwable light to a stealth game. The feature is fun in a test room. Production now needs to know which rooms, enemy behaviors and lighting conditions it supports. A single feature can create different kinds of work for different disciplines.
+
+| Owner | Question before committing to production |
+|---|---|
+| Design | What decisions should throwing the light create? |
+| Engineering | Which runtime capabilities and limits can be supported? |
+| Environment art and lighting | Which existing spaces need changes to communicate those limits? |
+| Audio, VFX and UX | How does the player distinguish a successful throw from a failed one? |
+| QA | What combinations of behavior need verification? |
+| Production | Which dependencies and staffing constraints affect delivery? |
+
+Use this as a conversation starter rather than a universal assignment chart. A small studio may combine responsibilities. The important distinction is between the decision, the work and the evidence required to accept the result.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|feature ownership]] and [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]].

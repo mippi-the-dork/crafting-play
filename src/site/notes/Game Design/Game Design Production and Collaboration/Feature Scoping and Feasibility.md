@@ -124,3 +124,22 @@ Use nonnegative hours; aggregate capacity is not a schedule. Check dependencies 
 Use the default values as a small fixture before replacing them with values from your own project. These are illustrative assumptions, not measured player data.
 
 For estimating the cost of supporting a family of variations, see [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|Content Variation and Authoring Budgets]].
+
+## Estimate capacity by responsibility, not just total effort
+
+A feature requires an illustrative 12 hours of design, 18 hours of engineering and six hours of audio work. The team has 16 design hours, 12 engineering hours and 12 audio hours available before the proposed review.
+
+| Responsibility | Required | Available | Margin |
+|---|---:|---:|---:|
+| Design | 12 | 16 | +4 |
+| Engineering | 18 | 12 | -6 |
+| Audio | 6 | 12 | +6 |
+| Total | 36 | 40 | +4 |
+
+The aggregate capacity appears sufficient, but the proposed scope exceeds engineering capacity by six hours. Audio availability cannot automatically replace that work.
+
+Investigate a smaller supported feature, a qualified reassignment or a later review. If a design prototype can answer the creative question without the missing implementation, label it as a different deliverable rather than treating it as the original commitment.
+
+These values are an effort fixture, not a calendar schedule. Dependencies and specialist availability must still be checked.
+
+See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]].

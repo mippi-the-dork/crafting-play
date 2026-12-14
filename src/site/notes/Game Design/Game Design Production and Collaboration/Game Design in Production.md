@@ -80,3 +80,15 @@ If another discipline repeatedly needs a designer to repair an underlying workfl
 Use [[Game Design/Game Design Production and Collaboration/Feature Prioritization and Scope Control|scope control]] to make the trade-off explicit and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]] to preserve a useful evaluation loop.
 
 For protecting evaluation time and developing designers, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].
+
+## Recognize recurring work that isn't moving the design forward
+
+A designer spends three mornings each week repairing broken encounter references before any new playtesting can happen. Repairing them is useful in the short term, but treating the repair as normal design work hides a production dependency.
+
+For an illustrative five-day week, assume each repair session consumes 90 minutes. The recurring cost is 4.5 hours per week, or 18 hours across four weeks. That is the cost of the repair alone, not the total delay or frustration.
+
+Record the failure, the affected workflow and a representative reproduction. Work with the responsible tooling or engineering owner to decide whether to repair the underlying problem, validate content earlier or temporarily support a manual workaround.
+
+A designer may help investigate the defect, particularly on a small team. That does not mean the designer should indefinitely own an unrelated maintenance service. Revisit the workaround when its agreed support period ends.
+
+See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow testing]] and [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|design leadership]].

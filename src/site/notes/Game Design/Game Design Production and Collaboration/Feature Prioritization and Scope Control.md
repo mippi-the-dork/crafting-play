@@ -124,3 +124,15 @@ This calculation doesn't establish whether the redesigned route teaches effectiv
 Avoid retaining an entire expensive section merely because it contains one important function. Likewise, don't remove the function just because its current implementation is costly.
 
 Record the player-facing consequence of the cut, its replacement if required and who verifies the revised route. See [[Game Design/Game UX UI and Accessibility Design/Game UX UI and Accessibility Design|game UX and accessibility]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]].
+
+## Compare the cost of keeping an option open
+
+A team wants to preserve the possibility of adding a second playable character after launch. Supporting the option now might require shared equipment definitions and a stable character-selection interface. It does not necessarily require building the second character.
+
+Suppose a small extension point costs two person-days now. If the second character is approved later, it could avoid an estimated six person-days of rework. If the feature is never approved, the two days do not recover themselves.
+
+Under a simplified expected-effort comparison, the extension point breaks even when the probability of later approval is one third. That estimate assumes no maintenance cost, no other benefit, and no change in the predicted rework. It is a discussion aid, not a reliable probability forecast.
+
+Consider the near-term cost to the current player experience and the risk of designing an abstraction around requirements that do not yet exist. Sometimes preserving an option means documenting a supported boundary rather than implementing extra architecture.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|scoping]] and [[Game Design/Technical Game Design/Technical Prototyping and Feature Hardening|feature hardening]].

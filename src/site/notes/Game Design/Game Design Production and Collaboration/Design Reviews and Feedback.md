@@ -103,3 +103,20 @@ End the review with a decision, a defined experiment or an explicit escalation t
 See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Playtesting Iteration and Evidence/Playtesting Iteration and Evidence|playtesting and evidence]].
 
 For using reviews to develop a designer's judgment, see [[Game Design/Game Design Production and Collaboration/Design Leadership and Developing Designers|Design Leadership and Developing Designers]].
+
+## Preserve a rejected alternative without making it an active task
+
+A review compares shortening an enemy windup with making its existing cue easier to distinguish. The team chooses to investigate cue readability first. The other proposal may still be useful if the investigation reveals a timing problem.
+
+Record the approved investigation separately from alternatives that were considered but not selected.
+
+| Decision record | Example |
+|---|---|
+| Approved next action | Test the clearer cue at existing timing |
+| Deferred alternative | Shorten the windup only if evidence supports a timing problem |
+| Revisit evidence | Players recognize the cue but cannot respond under intended conditions |
+| Owner | Encounter designer, with animation and QA support |
+
+A rejected solution is not necessarily a bad idea; it may address a different problem or be inappropriate under current constraints. Keeping it as context avoids repeating the same debate, while keeping it out of the active task list avoids conflicting changes.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Game Design Production and Collaboration/Iterative Design in Production|iteration]].

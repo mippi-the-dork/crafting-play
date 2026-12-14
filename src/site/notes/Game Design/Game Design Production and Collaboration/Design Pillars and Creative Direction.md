@@ -93,3 +93,18 @@ A pillar can also have different implications at different scales. A short inter
 Write down which experience the team intends to protect and where the compromise applies. That prevents a local decision about a workbench from silently becoming a rule for every interaction.
 
 See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]] for resolving disagreements using representative evidence.
+
+## Distinguish a pillar from an implementation preference
+
+A creative direction emphasizes improvisation. The team proposes randomizing every enemy's starting location to support it. Random placement is a solution, not the pillar itself.
+
+Compare two ways of producing an improvisational decision. One encounter changes enemy positions; another preserves positions but allows players to redirect hazards through tools they acquire. Both can create unexpected opportunities, but their teaching demands, replayability and authoring costs differ.
+
+| Proposed rule | Evidence to investigate |
+|---|---|
+| Random starting positions | Players recognize changing opportunities rather than merely react to unpredictable threats |
+| Fixed positions with redirectable hazards | Players discover and combine tools in different ways |
+
+A design review should be able to reject the first implementation without abandoning improvisation as a goal. Conversely, a feature that introduces randomness without meaningful adaptation does not necessarily support the pillar.
+
+Record the intended player behavior and the limits that keep it understandable. See [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]].

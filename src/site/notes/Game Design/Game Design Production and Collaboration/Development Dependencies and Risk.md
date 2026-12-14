@@ -118,3 +118,21 @@ flowchart TD
 ```
 
 This does not mean the animation team should wait until trajectory testing finishes. It means the review has two different dependencies. Record which assumptions remain provisional until integration, and avoid presenting the earlier test as final experience validation.
+
+## Establish a trigger for acting on a risk
+
+A feature depends on a new navigation capability. The team has a fallback encounter design that avoids it, but changing to the fallback late would require rebuilding several rooms.
+
+Record a trigger that leaves enough time to act. Assume the final integration review is on Day 12, the fallback requires three working days and its verification requires two more. With consecutive working days and no overlap, the fallback must begin no later than Day 8 to finish on Day 12.
+
+| Risk record | Example |
+|---|---|
+| Uncertainty | Navigation capability not yet verified in representative content |
+| Evidence needed | Successful traversal of the supported obstacle |
+| Trigger | No adequate evidence before work begins on Day 8 |
+| Response | Adopt fallback scope and verify its route |
+| Owner | Feature owner with production and engineering |
+
+A trigger is not a prediction that the dependency will fail. It is a point at which the team must make a decision to retain the ability to deliver.
+
+See [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness gates]].
