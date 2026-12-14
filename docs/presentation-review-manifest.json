@@ -3475,6 +3475,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Input Design and Control Schemes.md",
+      "sha256": "53140078b800f028ab5a88055a8e06e4b7233957833411689d838680d0528049",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/input-design-and-control-schemes/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Feedback and State Communication.md",
+      "sha256": "79f38ecaa86c730ddeb44da4be9dc8a6df6877e30321207e1b6591ca25b76d0b",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/feedback-and-state-communication/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Visual Hierarchy and Information Density.md",
+      "sha256": "bf7ec50cfce8cb1814770be004a85a34a8dcc5830bf5202d195129006f5d01ec",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/visual-hierarchy-and-information-density/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations.md",
+      "sha256": "c5f90d7ccc224e07280bb1a405ba309af7c152dfafa1da10bf46613c4d9fa999",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/accessibility-design-and-accommodations/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention.md",
+      "sha256": "235feefd1348b4c578c21e348fbf73fe108f57a770410bebc6e286986ea8eb51",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/cognitive-load-and-attention/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery.md",
+      "sha256": "2747b10af0671c0aa7576b6ad7729375b39ea97dd5809087174fb4de2ab5be75",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/error-prevention-and-recovery/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/UX Documentation and Production.md",
+      "sha256": "4e1b52280c818548d15bbd5598c7493ec9095e068e37970bf8c4b83ac3cc2709",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/ux-documentation-and-production/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
