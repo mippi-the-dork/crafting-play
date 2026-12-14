@@ -112,3 +112,25 @@ For application, persistence and reset policies for input options, see [[Game De
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input).
+
+## Resolve a held physical input when its meaning changes
+
+A fictional game maps a controller's primary button to Sprint during exploration and Confirm in a menu. A player holds Sprint while opening a menu. The button remains physically held across the context transition.
+
+For this fixture, entering the menu ends the sprint action. Confirm requires a fresh press after the button has been released. The existing held state must not activate a menu choice.
+
+| Event | Expected logical action |
+|---|---|
+| Press during exploration | Start Sprint |
+| Open menu while held | End Sprint; no Confirm |
+| Continue holding | No new action |
+| Release in menu | Clear held-input suppression |
+| Press again in menu | Confirm focused choice |
+
+This is an edge-triggered menu policy, not a rule that every held action must be discarded. A deliberate global push-to-talk action might persist across both contexts, while a movement action should not continue when gameplay input is suspended.
+
+Now consider a press-to-start sprint alternative. The logical sprint state may be active even though the physical button is no longer held. Context closure still needs to resolve that logical state. Treat physical input, logical action and gameplay outcome as distinct pieces of information.
+
+Prepare fixtures for opening and closing the menu, switching input devices, remapping the action while held and disconnecting a controller. Define the expected outcome of a fresh press after each transition. Do not rely on the player's release event arriving under the same context that received the press.
+
+Work with engineering to establish input ownership and ordering. Design specifies which actions persist and what players should experience; UX communicates the resulting bindings and state. See [[Game Design/Game UX UI and Accessibility Design/Menu Design and Navigation|Menu Design and Navigation]] and [[Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences|Game Settings and Player Preferences]].

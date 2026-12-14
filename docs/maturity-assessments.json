@@ -116,7 +116,7 @@
     }
   },
   "Game Design/Game UX UI and Accessibility Design/Onboarding and First-Time Player Experience.md": {
-    "sha256": "fa61121bf2fc4e9f3f9a5d774e6faa71648bde6e5b004b0ae6780ec8ce7b4e5a",
+    "sha256": "0c9e6c138281ba129e409d518128cec820ed4f8eef7fccccbefbc273f051a8e8",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -124,23 +124,23 @@
       "depth": "Pass",
       "application": "Pass",
       "examples": "Pass",
-      "verification": "Pass",
+      "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pass",
+      "integration": "Pending",
       "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
     },
     "evidence": {
-      "accuracy": "Distinguishes prompted operation from rule transfer; independently checked 9/12 and 11/12 and inspected shape-stage logic.",
+      "accuracy": "Distinguishes prompted operation from rule transfer; independently checked 9/12 and 11/12 and inspected shape-stage logic. Pass 171 added independently recalculated 7/12 and 11/12 fictional participant outcomes.",
       "depth": "Includes point of need, different starting experience, returning players, independent decisions and accommodations.",
-      "application": "Guided/independent example, first-attempt observation and three transfer tasks.",
-      "examples": "Fictional power and shape tasks are explicitly scoped; fixed shape answers do not establish measured learning.",
-      "verification": "Inspected transferAnswer and renderer target sequence; recalculated completion fractions; no participant study claimed.",
+      "application": "Guided/independent example, first-attempt observation and three transfer tasks. Distinguish independent first attempts, rule reminders and answer prompts.",
+      "examples": "Fictional power and shape tasks are explicitly scoped; fixed shape answers do not establish measured learning. New 12-participant fictional fixture distinguishes assistance levels.",
+      "verification": "Earlier transferAnswer and renderer inspection retained as historical evidence; pass 171 arithmetic checked. Comprehensive verification against changed source pending.",
       "readability": "Consolidated repeated guidance about removing prompts and clarified the role of accessible cues.",
-      "integration": "All qualified page targets and Marsh Warden heading verified.",
+      "integration": "Earlier internal target checks retained as historical evidence; new and existing targets require complete recheck for changed source.",
       "references": "Official GDC Vault session 1023231 and author's thegamersbrain.com site plus CRC Press 2017 bibliographic metadata verified. Added authoritative destinations; no claim of unrestricted full book access.",
-      "presentation": "Direct keyboard, accessible-name and rendered layout checks pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
+      "presentation": "Earlier CI capture applies to prior hash only; direct rendered inspection and fresh capture pending.",
       "completeness": "Covers first-time path and later unfamiliar systems, including skip, help and testing; not a complete accessibility standard."
     }
   },

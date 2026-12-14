@@ -86,3 +86,24 @@ Open details for B, remove it while inspecting it, then return. The model restor
 ## Further reading
 
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [112](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-112-ui-navigation) (UI navigation) and [114](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-114-ui-context) (UI context).
+
+## Restore focus by identity after a list is reordered
+
+A fictional equipment menu shows three tools in the order A, B and C. A player opens the details for B. While inspecting it, the list refreshes and its sort order becomes C, A and B. All three tools still exist.
+
+Returning to the second row would now focus A. Returning to the original tool identity correctly focuses B in the third row. Neither action should automatically equip the newly focused tool.
+
+| Refresh condition | Example return policy |
+|---|---|
+| B remains in the list but moves | Restore B |
+| B disappears and C remains | Restore C, the next surviving item in the original order |
+| B and C disappear | Restore A, the previous surviving item |
+| All tools disappear | Focus a meaningful empty-state action |
+
+This contract prioritizes the previous task over the current row number. It differs from a policy that selects the nearest row in the newly sorted list; either may be appropriate, but the distinction must be intentional. The existing Focus restoration exercise illustrates removal and fallback, not arbitrary list reordering.
+
+Test sorting, filtering, asynchronous refresh and removal separately. If B remains owned but is hidden by a filter, decide whether returning restores the filter, clears it or places focus on an available control without changing the filter. Do not quietly change the player's equipment because a menu entry disappeared.
+
+Run the same task using keyboard, controller and pointer where supported. Record the stored selection identity, the actual focused control and the equipped item as separate observations. A correct logical selection does not prove that keyboard focus has been restored.
+
+See [[Game Design/Game UX UI and Accessibility Design/Information Architecture for Games|Information Architecture for Games]] and [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|Error Prevention and Recovery]] for preserving task context and preventing unintended commitment.

@@ -141,3 +141,24 @@ flowchart TD
 A timeout is not necessarily a rejection. If the outcome remains unknown, communicate that distinction and avoid encouraging another independent purchase until the result can be reconciled.
 
 Test the presentation with immediate, delayed, rejected and unknown results. Design the observable states with engineering rather than requiring a specific network implementation. See [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|feature contracts]].
+
+## Prevent an older result from replacing a newer confirmed state
+
+A fictional equipment bench allows the player to submit a change and then another change. The authoritative game resolves the first request by equipping A and the second by equipping B. Each result has a revision identifying the resulting equipment state.
+
+| Message received by interface | Confirmed equipment revision | Displayed equipment |
+|---|---:|---|
+| Initial state | 10 | C |
+| Second result arrives first | 12 | B |
+| Delayed first result arrives | 12 | B |
+| Duplicate second result arrives | 12 | B |
+
+The first result describes a real earlier success at revision 11. It does not describe the current equipment after revision 12 has been confirmed. Under this example contract, the interface does not replace a newer confirmed state with an older one.
+
+A notification about a completed earlier request may still be relevant. Distinguish that historical event from persistent state. If the notification would imply the player currently has A equipped, suppress it or describe its meaning accurately.
+
+This fixture assumes revisions are comparable within one equipment state stream. A different system may use a different identity or reconciliation mechanism. Do not compare unrelated counters or infer authoritative ordering from the order in which animations finish.
+
+Test reversed delivery, identical retries, rejection of the second request and a missing result. For the rejection case, the actual confirmed equipment may remain A; the interface must not assume that the latest requested item always wins.
+
+The gameplay designer establishes which state and consequences must be understandable. Engineering owns authoritative revisions and message handling. See [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|Events Messages and Gameplay Ordering]] for ordering and [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|Error Prevention and Recovery]] for uncertain outcomes.

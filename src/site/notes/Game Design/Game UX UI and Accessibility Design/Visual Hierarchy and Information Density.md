@@ -92,3 +92,22 @@ Use [[Game Design/Game UX UI and Accessibility Design/HUD Design\|HUD Design]] f
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [101](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-101-text-display) (Text display), [102](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-102-contrast) (Contrast) and [103](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) (Additional channels for visual and audio cues).
 
 [[Game Design/Camera Movement and Traversal Design/Camera Framing and Composition\|Camera framing]] helps make relevant gameplay information available without assuming every important subject should be centered.
+
+## Keep a comparison understandable when its layout reflows
+
+A fictional upgrade interface compares two tools using reach, energy cost and repair speed. On a wide display, the interface places both tools side by side, with their corresponding values aligned. Larger text or a narrow display requires a different arrangement.
+
+| Tool | Reach | Energy | Repair speed |
+|---|---:|---:|---:|
+| A | 4 m | 2 units | 3 units/s |
+| B | 6 m | 4 units | 2 units/s |
+
+The decision is a trade-off: B reaches farther, while A consumes less energy and repairs faster. A layout that preserves every number but separates each value from its label or tool identity can make the comparison unusable.
+
+At a narrower width, one option is to group by property, repeating the tool names beside each value. Another is to stack complete tool cards while providing a persistent comparison summary. Neither arrangement should depend solely on horizontal position or color to identify the preferred value.
+
+Build both prototypes using short and long localized labels. Check that units remain attached to their quantities and that the visual order agrees with the intended reading and focus order. Test whether a player can explain the same trade-off at each supported scale without remembering values from an off-screen panel.
+
+Do not mark every larger number as better. A greater energy cost is not an advantage, and the desirability of reach depends on the activity. Communicate the actual difference rather than assigning an unexplained positive or negative color.
+
+See [[Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design|Localization-Aware Game Design]] for variable text and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|Accessibility Design and Accommodations]] for equivalent access to comparison information.

@@ -140,3 +140,24 @@ For a production tutorial about matching shapes, construct three transfer tasks:
 Record the first independent choice, whether the player asks for help and whether they can explain the rule. Retain accessible control labels and any necessary accommodations. Removing answer prompts is not the same as removing all information.
 
 If the first task succeeds but the third fails, inspect whether the game communicates when the rule applies. See [[Game Design/Core Mechanics and Systems Design/Player Learning and Mental Models|player learning]].
+
+## Distinguish a successful first attempt from a successful assisted attempt
+
+A fictional tutorial teaches players to route power from a generator to a machine. Twelve participants then attempt a different arrangement using the same rule. Seven solve it on their first independent attempt. Three more solve it after a rule reminder, one solves it after the correct connection is highlighted, and one does not complete the task.
+
+| Outcome | Participants |
+|---|---:|
+| Independent first-attempt success | 7 |
+| Success after rule reminder | 3 |
+| Success after answer prompt | 1 |
+| No completion | 1 |
+
+The final completion rate is 11/12, or approximately 91.7%. Independent first-attempt success is 7/12, approximately 58.3%. Both describe the fixture accurately, but only the second describes first-attempt success without instructional assistance.
+
+The distinction helps locate a teaching problem. Players who succeed after a rule reminder may need better recall or communication of when the rule applies. Players who need the answer highlighted may require another learning opportunity. Neither interpretation is established by the counts alone; investigate their actual reasoning.
+
+Keep required accessibility features and ordinary control information available throughout. A screen reader, remapped input or readable control label is not an answer prompt. Define the instructional assistance being varied before observing the task.
+
+Record the initial response, assistance requested or supplied, subsequent response and the player's explanation. Avoid counting repeated attempts as additional participants. The existing shape-transfer exercise demonstrates how prompted and independent tasks differ, not how much real participants learned.
+
+Use [[Game Design/Playtesting Iteration and Evidence/Testing Player Understanding|Testing Player Understanding]] for evidence of rule application and [[Game Design/Game UX UI and Accessibility Design/Game Usability Testing|Game Usability Testing]] to distinguish an execution barrier from a learning problem.
