@@ -6948,5 +6948,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
     }
+  },
+  "Game Design/Live Game Design and Operations/Live Game Design and Operations.md": {
+    "sha256": "ae18f4e9b88d5460d812525482bbd4c555fb59b64cb4eca4a151e76e4f2cbb32",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes live design from service operation and treats release, commitments and recovery separately.",
+      "depth": "Study path follows intent, cadence, participation, evidence, economic tuning, compatibility, incident response and retirement.",
+      "application": "Trace an accepted Harbor Festival delivery across a release, claim and retry; allocate responsibilities across disciplines.",
+      "examples": "Four states at release: unaccepted, accepted, earned and settled; two vertical release process diagrams.",
+      "verification": "Pass 161 policy review; actual cross-version migration, settlement and learning outcomes not verified.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "37 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "No named external source identified in chapter; original teaching fixtures and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path remains under development; tool coverage and end-to-end learning route review pending."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Game Design Fundamentals.md": {
+    "sha256": "fe67445444c7d3699c099823d4adf73eaba9fa4f148fee9c9b5d68bf868ed03a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates repair, improvement, extension, refresh and maintenance; avoids interpreting attendance as experience quality.",
+      "depth": "Diagnosis before content investment, reversible update briefs, downstream costs and existing player state.",
+      "application": "Compare workshop relocation for different tasks and create alternate briefs addressing access versus content.",
+      "examples": "100 trips with 20 requiring discovery cost 3200 vs 4700 seconds; with 80, 6800 vs 5300 seconds.",
+      "verification": "Pass 161 arithmetic checks; actual journey observations, old objectives and player behavior pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "No named external source identified in chapter; original teaching fixtures and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps.md": {
+    "sha256": "69f0eb74e5fd07b92b7dcf9f55df907ee87d4baaea7e6e26042c02308986b67a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates planned content from shared dependencies and follow-up capacity; retains required verification.",
+      "depth": "Discipline-specific rolling capacity, maintenance, dependencies, readiness, scope fallback and post-release work.",
+      "application": "Use six-week workbook and model delayed release including displaced work and subsequent follow-up.",
+      "examples": "Six QA days, two maintenance, one buffer, two content and one follow-up leave zero; two follow-up days exceed capacity by one.",
+      "verification": "Pass 161 illustrative capacity arithmetic; workbook formulas, import behavior and actual staffing assumptions remain pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "7 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "2 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Seasonal Design and Progression.md": {
+    "sha256": "04b01e37a19d977aa96a415cc84ea496a70ae32b7132e2d162a8bbc59a7d3777",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates durable ownership, earned points, unused allowance, indivisible awards and available activity time.",
+      "depth": "Expiration versus accumulation, time and eligibility limits, missed participation and ownership at cutoff.",
+      "application": "Use seasonal-allowance lab and compare reachable totals under time and allowance limits.",
+      "examples": "190 points, 150 allowance and 60 minutes yield 270; 90 minutes can yield 310 under fixed assumptions.",
+      "verification": "Pass 161 arithmetic; actual lab browser interaction, participant time costs and claim rules pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "No named external source identified in chapter; original teaching fixtures and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Event Design.md": {
+    "sha256": "a2e316207963cd31608c8bc0704fb18c39305db46f536777e3fc9dbbeebe1086",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates participation, completion, claims, suspension, closure and settlement under explicit cutoff policies.",
+      "depth": "Mechanical identity, lifecycle, phase changes, accepted route feasibility, and retained earned entitlements.",
+      "application": "Specify eligibility and authoritative boundary fixtures; test affected and unaffected routes and reconnect.",
+      "examples": "18:00 participation close, 18:05 completion cutoff and 19:00 claim close; separate 15:10 suspension grace boundary.",
+      "verification": "Pass 161 cutoff checks; actual service ordering, suspension behavior, workbook and recovery validation pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "8 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "1 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Retention and Healthy Engagement.md": {
+    "sha256": "a92c7a8df16cbdcd8c3c6fd9b8874e344f3e3c98927d421b0fd81824d04ed1d1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes exact-day retention, complete windows, missing data and voluntary stopping from enjoyment.",
+      "depth": "Cohort denominators, stopping contracts, qualitative reasons to return, and session efficiency.",
+      "application": "Compare equivalent expeditions with optional continuation and collect reasons for stopping.",
+      "examples": "49/180 observed day-seven returns rather than 49/240; successful activity time drops 40% with unchanged returns.",
+      "verification": "Pass 162 illustrative arithmetic; actual instrumentation, participant interviews and causal evidence pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "12 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "No named external source identified in chapter; original teaching fixtures and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Cohorts and Player Segmentation.md": {
+    "sha256": "e003b41367c16a30674d527304cd973cdd504132f72d08bc4e6c51490900a5bd",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates cohorts from moving segments and raw rates from fixed-reference estimates.",
+      "depth": "Composition reversal, population weighting, pre-outcome classification, privacy and changing membership.",
+      "application": "Use cohort-mix lab and compare moving versus frozen membership across windows.",
+      "examples": "Moving learner rate falls from 20/60 to 8/40 while 44 total starters persist; frozen groups unchanged.",
+      "verification": "Pass 162 arithmetic; actual lab browser behavior, individual longitudinal records and statistical uncertainty pending.",
+      "readability": "Source structure, tables and examples reviewed; direct rendered inspection pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact headings. Download delivery and formulas, where applicable, remain separate verification tasks.",
+      "references": "No named external source identified in chapter; original teaching fixtures and internal framework links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
   }
 }

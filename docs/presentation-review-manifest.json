@@ -3124,6 +3124,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Game Design and Operations.md",
+      "sha256": "ae18f4e9b88d5460d812525482bbd4c555fb59b64cb4eca4a151e76e4f2cbb32",
+      "url": "/game-design/live-game-design-and-operations/live-game-design-and-operations/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Game Design Fundamentals.md",
+      "sha256": "fe67445444c7d3699c099823d4adf73eaba9fa4f148fee9c9b5d68bf868ed03a",
+      "url": "/game-design/live-game-design-and-operations/live-game-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps.md",
+      "sha256": "69f0eb74e5fd07b92b7dcf9f55df907ee87d4baaea7e6e26042c02308986b67a",
+      "url": "/game-design/live-game-design-and-operations/live-content-cadence-and-roadmaps/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Seasonal Design and Progression.md",
+      "sha256": "04b01e37a19d977aa96a415cc84ea496a70ae32b7132e2d162a8bbc59a7d3777",
+      "url": "/game-design/live-game-design-and-operations/seasonal-design-and-progression/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Live Event Design.md",
+      "sha256": "a2e316207963cd31608c8bc0704fb18c39305db46f536777e3fc9dbbeebe1086",
+      "url": "/game-design/live-game-design-and-operations/live-event-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Retention and Healthy Engagement.md",
+      "sha256": "a92c7a8df16cbdcd8c3c6fd9b8874e344f3e3c98927d421b0fd81824d04ed1d1",
+      "url": "/game-design/live-game-design-and-operations/retention-and-healthy-engagement/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Live Game Design and Operations/Cohorts and Player Segmentation.md",
+      "sha256": "e003b41367c16a30674d527304cd973cdd504132f72d08bc4e6c51490900a5bd",
+      "url": "/game-design/live-game-design-and-operations/cohorts-and-player-segmentation/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
