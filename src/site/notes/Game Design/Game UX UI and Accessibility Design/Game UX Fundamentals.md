@@ -83,9 +83,9 @@ Use [[Game Design/Frameworks & Models/GameFlow Model/GameFlow Model\|GameFlow]] 
 
 ## Further reading
 
-- Celia Hodent, *The Gamer's Brain* (2017).
+- Celia Hodent, [*The Gamer's Brain*](https://thegamersbrain.com/) (2017; official book site).
 - Don Norman, [*The Design of Everyday Things*](https://www.hachettebookgroup.com/titles/don-norman/the-design-of-everyday-things/9780465050659/), revised and expanded edition (2013).
-- Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, *User Experience in Digital Games* (2008).
+- Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman, [*User Experience in Digital Games*](https://www.intechopen.com/chapters/5728) (2008; open-access chapter from IntechOpen).
 
 ## Separate knowing what to do from being able to do it
 

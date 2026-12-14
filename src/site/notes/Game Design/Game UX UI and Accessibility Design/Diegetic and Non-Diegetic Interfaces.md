@@ -77,7 +77,7 @@ Test critical depletion during the obscured state, not only while the character 
 
 ## Further reading
 
-- Erik Fagerholt and Magnus Lorentzon, *Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games* (2009), master's thesis.
+- Erik Fagerholt and Magnus Lorentzon, [*Beyond the HUD: User Interfaces for Increased Player Immersion in FPS Games*](https://odr.chalmers.se/items/d5fe6889-4cc6-49c2-ba56-0d759e2f37eb/full) (2009), master's thesis available through Chalmers University of Technology's repository.
 
 ## Keep equivalent presentations tied to the same gameplay fact
 

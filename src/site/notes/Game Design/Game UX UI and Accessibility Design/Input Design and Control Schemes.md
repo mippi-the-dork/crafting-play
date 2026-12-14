@@ -73,7 +73,7 @@ Actions and physical bindings are separate, but the mapping needs a clear lifecy
 | Menu closes with button held | No unintended action from a stale press |
 | Input device changes mid-action | Prompt and permissions remain accurate |
 
-Relevant accessibility guidance includes Microsoft [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines) [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input). Use [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for reference frames and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]] for how requests survive timing changes.
+Relevant accessibility guidance includes Microsoft [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines) [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input). Use [[Game Design/Camera Movement and Traversal Design/Control Design for Play\|Control Design for Play]] for reference frames and [[Game Design/Camera Movement and Traversal Design/Input Buffering and Forgiving Mechanics\|Input Buffering and Forgiving Mechanics]] for how requests survive timing changes.
 
 ## Choose how a request survives context changes
 
@@ -105,13 +105,13 @@ Don't confuse an input buffer with coyote time, a short interval after leaving a
 
 A repair requires two seconds of uninterrupted commitment. Holding a button for two seconds is one way to express that commitment. A press-to-start, press-to-cancel alternative can preserve the same duration and cancellation rules without requiring sustained physical input.
 
-Microsoft's [XAG 107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) discusses input alternatives and remapping. Verify the entire path, including menus and prompts, rather than only the gameplay action. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
+Microsoft's [XAG 107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) discusses input alternatives and remapping. Verify the entire path, including menus and prompts, rather than only the gameplay action. See [[Game Design/Camera Movement and Traversal Design/3Cs Interaction Modes\|3Cs Interaction Modes]] and [[Game Design/Camera Movement and Traversal Design/Motion Comfort and Accessibility\|Motion Comfort and Accessibility]].
 
 For application, persistence and reset policies for input options, see [[Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences|Game Settings and Player Preferences]].
 
 ## Further reading
 
-- Microsoft, [*Xbox Accessibility Guidelines*](https://learn.microsoft.com/en-us/xbox/accessibility/guidelines), [107](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/107) (Input).
+- Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines), [107](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-107-input) (Input).
 
 ## Resolve a held physical input when its meaning changes
 

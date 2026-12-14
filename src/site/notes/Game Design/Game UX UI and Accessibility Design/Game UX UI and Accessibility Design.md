@@ -83,7 +83,7 @@ Players learn rules from affordances, prompts and responses, even when you haven
 
 ## Further reading
 
-- Celia Hodent, *The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design* (2017).
+- Celia Hodent, [*The Gamer's Brain: How Neuroscience and UX Can Impact Video Game Design*](https://thegamersbrain.com/) (2017; official book site with purchase options).
 - Anders Drachen, Pejman Mirza-Babaei and Lennart E. Nacke (editors), [*Games User Research*](https://academic.oup.com/book/26677) (2018).
 - Microsoft, [*Xbox Accessibility Guidelines*](https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines).
 

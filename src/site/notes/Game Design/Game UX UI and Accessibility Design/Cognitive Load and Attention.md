@@ -89,7 +89,7 @@ Record the intended demand and the nuisance demand before changing the interface
 
 ## Further reading
 
-- Celia Hodent, *The Gamer's Brain* (2017).
+- Celia Hodent, [*The Gamer's Brain*](https://thegamersbrain.com/) (2017; official book site).
 
 ## Keep the information available after an interruption
 

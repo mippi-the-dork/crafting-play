@@ -100,7 +100,7 @@ Run the same encounter with both layouts. Rotate the order between groups. Recor
 > [!tip] Don't test only the ideal frame
 > Check the same collision at larger text scales, supported aspect ratios and against bright effects. Protect the underlying gameplay cue even when a notice wraps or several eligible prompts compete.
 
-Use [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] to distinguish a meaningful prioritization decision from an avoidable presentation conflict. The archived [Xbox Accessibility Guidelines for additional cues](https://learn.microsoft.com/en-us/xbox/accessibility/xbox-accessibility-guidelines/103) provide guidance on conveying information through more than one channel.
+Use [[Game Design/Game UX UI and Accessibility Design/Cognitive Load and Attention\|Cognitive Load and Attention]] to distinguish a meaningful prioritization decision from an avoidable presentation conflict. The [Xbox Accessibility Guidelines for additional cues](https://docs.xbox.com/build/game-principles/accessibility/xag-deep-dives/xag-103-additional-cues) provide guidance on conveying information through more than one channel.
 
 ## Evaluate whether an action-critical notice arrives in time
 
