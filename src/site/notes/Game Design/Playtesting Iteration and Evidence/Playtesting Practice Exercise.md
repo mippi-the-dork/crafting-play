@@ -180,3 +180,11 @@ Independent completion among all starts is at least 3/6 and at most 4/6 if the m
 Write a study handling rule before collecting new data. Identify whether a technical interruption permits a fresh attempt and how prior exposure will affect its classification. Keep the original attempt rather than silently replacing it with a successful retry.
 
 Do not merge this separate six-start exercise with the original twelve fictional records. Compare your proposed report against [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|missing outcomes]] and [[Game Design/Playtesting Iteration and Evidence/Recruiting and Selecting Playtesters|participant selection]].
+
+## Interactive exercise: Playtest Evidence Workbench
+
+```play-lab
+playtest-evidence
+```
+
+Use the original twelve invented records above. Filter by version, predict the independent win and comprehension counts, then reveal the summary. The optional incomplete B record reproduces the thirteenth-participant protocol error, not the separate six-start extension. The recorded independent wins remain five; the upper bound of six assumes the missing outcome could have been an independent win. Neither bound establishes a population effect.

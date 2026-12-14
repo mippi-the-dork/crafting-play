@@ -129,3 +129,11 @@ Define the outcome carefully: for example, a successful defense followed by a le
 Record assignment, exclusions, assistance and uncertainty. Consider whether a smaller formative study could identify the most useful next experiment without requiring all four configurations.
 
 See [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|testable predictions]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|measurement limits]].
+
+## Interactive exercise: Experimental Comparison Lab
+
+```play-lab
+factorial-comparison
+```
+
+The default counts reproduce the four-condition warning/recovery example: 10 and 40 percentage point warning contrasts, with a 30-point difference between contrasts. Change the observed counts independently. Each configuration represents ten fictional participants. This is descriptive arithmetic, not a statistical test.

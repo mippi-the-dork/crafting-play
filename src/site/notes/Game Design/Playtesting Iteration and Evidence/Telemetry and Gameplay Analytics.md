@@ -122,3 +122,11 @@ A dashboard should specify its observation window and how late events revise ear
 Do not use the missing record as evidence of a specific player decision. Use a controlled gameplay fixture and inspect the runtime state alongside emitted records before interpreting the aggregate.
 
 See [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits|unknown outcomes]] and [[Game Design/Technical Game Design/Events Messages and Gameplay Ordering|event identity and ordering]].
+
+## Interactive exercise: Telemetry Event Inspector
+
+```play-lab
+telemetry-inspector
+```
+
+The fixed fictional stream reproduces attempts 101–104. Toggle duplicate delivery, late completion or reversed arrival. Predict outcomes before revealing reconstruction. Identical event IDs represent identical deliveries; sequence numbers are local to each attempt. The fixture does not model conflicting IDs, absent accepted events or arbitrary malformed streams. Those need separate production tests.

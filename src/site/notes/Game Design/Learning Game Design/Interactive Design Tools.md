@@ -128,3 +128,9 @@ Use [[Game Design/Learning Game Design/Learning Game Design\|Learning Game Desig
 - [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise#Playable exercise: Foundry Dispatch|Foundry Dispatch]]: Play the existing eight-shift contract.
 - [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems#Interactive exercise: Crafting Batch Planner|Crafting Batch Planner]]: Compare whole-batch capacity and acceptance policies.
 - [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives#Interactive exercise: Reward Distribution Explorer|Reward Distribution Explorer]]: Compare equal means and recovery probability.
+
+## Playtesting and evidence
+
+- [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration#Interactive exercise: Experimental Comparison Lab|Experimental Comparison Lab]]: Compare descriptive contrasts across four fictional configurations.
+- [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Interactive exercise: Playtest Evidence Workbench|Playtest Evidence Workbench]]: Classify the original synthetic records and inspect missing outcomes.
+- [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics#Interactive exercise: Telemetry Event Inspector|Telemetry Event Inspector]]: Reconstruct attempts from duplicate and late events.

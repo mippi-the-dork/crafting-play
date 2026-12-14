@@ -126,3 +126,9 @@ These artifacts serve different purposes. The observation is not the hypothesis,
 A useful review preserves the link between them. If a new build changes the repair duration as well as the cue, record that difference and reconsider which claims the comparison can support.
 
 Start with [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses|research questions]], then use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration|controlled comparisons]] and [[Game Design/Playtesting Iteration and Evidence/Prioritizing Design Changes|decision records]]. The responsible feature owner makes the production decision with the relevant specialists.
+
+## Practice interpreting evidence
+
+- [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration#Interactive exercise: Experimental Comparison Lab|Experimental Comparison Lab]]: Compare descriptive contrasts across four fictional configurations.
+- [[Game Design/Playtesting Iteration and Evidence/Playtesting Practice Exercise#Interactive exercise: Playtest Evidence Workbench|Playtest Evidence Workbench]]: Classify the original synthetic records and inspect missing outcomes.
+- [[Game Design/Playtesting Iteration and Evidence/Telemetry and Gameplay Analytics#Interactive exercise: Telemetry Event Inspector|Telemetry Event Inspector]]: Reconstruct attempts from duplicate and late events.
