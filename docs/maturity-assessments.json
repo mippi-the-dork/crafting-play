@@ -126,7 +126,7 @@
       "examples": "Pass",
       "verification": "Pending",
       "readability": "Pass",
-      "integration": "Pending",
+      "integration": "Pass",
       "references": "Pass",
       "presentation": "Pending",
       "completeness": "Pass"
@@ -136,9 +136,9 @@
       "depth": "Includes point of need, different starting experience, returning players, independent decisions and accommodations.",
       "application": "Guided/independent example, first-attempt observation and three transfer tasks. Distinguish independent first attempts, rule reminders and answer prompts.",
       "examples": "Fictional power and shape tasks are explicitly scoped; fixed shape answers do not establish measured learning. New 12-participant fictional fixture distinguishes assistance levels.",
-      "verification": "Earlier transferAnswer and renderer inspection retained as historical evidence; pass 171 arithmetic checked. Comprehensive verification against changed source pending.",
+      "verification": "Earlier transferAnswer and renderer inspection retained as historical evidence; pass 171 arithmetic checked. Comprehensive verification against changed source pending. Pass 178 confirmed current source hash, recalculated independent and overall completion, and verified successful pass 174 repository workflow. Actual participant evidence and comprehensive verification remain pending.",
       "readability": "Consolidated repeated guidance about removing prompts and clarified the role of accessible cues.",
-      "integration": "Earlier internal target checks retained as historical evidence; new and existing targets require complete recheck for changed source.",
+      "integration": "All 15 current wiki occurrences checked against pinned source destinations, including the exact Marsh Warden heading. Rendered navigation remains separate.",
       "references": "Official GDC Vault session 1023231 and author's thegamersbrain.com site plus CRC Press 2017 bibliographic metadata verified. Added authoritative destinations; no claim of unrestricted full book access.",
       "presentation": "Earlier CI capture applies to prior hash only; direct rendered inspection and fresh capture pending.",
       "completeness": "Covers first-time path and later unfamiliar systems, including skip, help and testing; not a complete accessibility standard."
@@ -7930,6 +7930,122 @@
       "verification": "Pass 172 finite enumeration; actual component reachability, implementation and accessibility pending.",
       "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
       "integration": "11 wiki occurrences checked against source note destinations, including 0 exact heading occurrences. Rendered navigation and accessibility remain separate verification tasks.",
+      "references": "No named external source identified; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Game Usability Testing.md": {
+    "sha256": "5658e63ef032281ab1a4ef02a8e89329b482d682e139bdd158deda5d7f0c1496",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes completion, independent completion and time among successful observations; unfinished tasks are not zero-time or cutoff-time completions.",
+      "depth": "Task-based observation, realistic conditions, route evidence, assistance, counterbalancing and observation cutoffs.",
+      "application": "Compare interfaces at the same three-minute observation window, record incomplete outcomes and observed paths.",
+      "examples": "Four of six finish, 66.7%; median of 30,45,60,105 is 52.5 seconds. Second interface six of six, median 70 seconds, not automatically worse.",
+      "verification": "Pass 172 arithmetic and illustrative observation fixture; actual participant evidence, sampling and prototype verification pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "12 wiki occurrences checked against source note destinations, including 0 exact heading occurrences. Rendered navigation and accessibility remain separate verification tasks.",
+      "references": "1 distinct external URLs inventoried; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design.md": {
+    "sha256": "61c583ff9b408444e06641d96e52ecb5370505cbfdeb2674092e933fceed73e0",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates stable gameplay identities from translated labels and spatial positions.",
+      "depth": "Semantic equivalence, timing, writing direction, variable labels, input bindings and retained objective state.",
+      "application": "Test inlet/outlet sequence after layout reorder, language change and partial completion.",
+      "examples": "Inlet then outlet valid independent of button position; reverse sequence invalid under fixture.",
+      "verification": "Pass 173 identity sequence checks; actual language accuracy, cultural appropriateness, supported layout and device navigation pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "8 wiki occurrences checked against source note destinations, including 0 exact heading occurrences. Rendered navigation and accessibility remain separate verification tasks.",
+      "references": "No named external source identified; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences.md": {
+    "sha256": "bec36c0f4da70b7969dea4c246249d2c7b438e289f8d5a2627be16dd0cf216c8",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates edited, applied, effective and confirmed preferences and distinguishes temporary preview from persistence.",
+      "depth": "Setting scope, dependencies, defaults, migration, reset, failure and preview expiry boundaries.",
+      "application": "Use Settings preview lifecycle lab; request, apply, advance simulated time, confirm/cancel/expire and restart.",
+      "examples": "Fifteen-second preview starts after application; 14 seconds valid, 15 expired; application delay of 3 seconds gives expiry 18 seconds after request.",
+      "verification": "Pass 173 boundary arithmetic, Pass 174 model comparisons; workflow 49257847111 completed successful npm test, build and browser smoke. Actual OS/device persistence, restoration failure, stale callback identity and accessibility pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "8 wiki occurrences checked against source note destinations, including 0 exact heading occurrences. Rendered navigation and accessibility remain separate verification tasks.",
+      "references": "No named external source identified; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
+    }
+  },
+  "Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise.md": {
+    "sha256": "55bd22e50f6349b2a63ed8e74a0ca3adc3dc728bfc4d151e089250117fdf8e0c",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes logical focus, inspection, confirmation and committed equipment; locked C cannot be equipped.",
+      "depth": "Original paper model, return-focus variant, immediate-equip comparison, recovery trace and playable lab.",
+      "application": "Run original five-input and immediate three-input paths; compare accidental activation and restoration; test locked item and terminal state.",
+      "examples": "18 versus 14 configurations, 72 versus 56 state/event pairs; ten intentional equip changes 50 versus 30 inputs.",
+      "verification": "Pass 174 enumerated reachable configurations and transitions; workflow 49257847111 completed successful npm test, build and browser smoke. Actual keyboard/controller focus, participant behavior and wider runtime behavior pending.",
+      "readability": "Source headings and recent instructional fixtures reviewed; direct rendered review pending.",
+      "integration": "10 wiki occurrences checked against source note destinations, including 0 exact heading occurrences. Rendered navigation and accessibility remain separate verification tasks.",
       "references": "No named external source identified; original instructional examples and internal links.",
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Current bounded instructional scope includes application, examples and trade-offs."

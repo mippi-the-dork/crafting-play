@@ -3566,6 +3566,58 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Game Usability Testing.md",
+      "sha256": "5658e63ef032281ab1a4ef02a8e89329b482d682e139bdd158deda5d7f0c1496",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/game-usability-testing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Localization-Aware Game Design.md",
+      "sha256": "61c583ff9b408444e06641d96e52ecb5370505cbfdeb2674092e933fceed73e0",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/localization-aware-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Game Settings and Player Preferences.md",
+      "sha256": "bec36c0f4da70b7969dea4c246249d2c7b438e289f8d5a2627be16dd0cf216c8",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/game-settings-and-player-preferences/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Game UX UI and Accessibility Design/Game UX Design Practice Exercise.md",
+      "sha256": "55bd22e50f6349b2a63ed8e74a0ca3adc3dc728bfc4d151e089250117fdf8e0c",
+      "url": "/game-design/game-ux-ui-and-accessibility-design/game-ux-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
