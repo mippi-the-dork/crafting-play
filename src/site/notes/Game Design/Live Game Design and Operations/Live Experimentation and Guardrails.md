@@ -96,7 +96,7 @@ Missing data and allocation checks:
 Decision rule and review owner:
 ```
 
-Ask a qualified analyst to choose the inference method and sample requirements. For allocation checks, see Aleksander Fabijan and colleagues, *Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners*, KDD, 2019. The paper treats mismatch as an indicator of underlying data problems, not something to ignore by adjusting the final counts. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the cohort comparison]] to understand how composition can distort descriptive comparisons.
+Ask a qualified analyst to choose the inference method and sample requirements. For allocation checks, see Aleksander Fabijan and colleagues, [*Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners*](https://www.microsoft.com/en-us/research/publication/diagnosing-sample-ratio-mismatch-in-online-controlled-experiments-a-taxonomy-and-rules-of-thumb-for-practitioners/), KDD, 2019 (research publication record and abstract). The paper treats mismatch as an indicator of underlying data problems, not something to ignore by adjusting the final counts. Use [[Game Design/Live Game Design and Operations/Cohorts and Player Segmentation#Compare the same population mix\|the cohort comparison]] to understand how composition can distort descriptive comparisons.
 
 ## Define the response to a guardrail before starting the test
 

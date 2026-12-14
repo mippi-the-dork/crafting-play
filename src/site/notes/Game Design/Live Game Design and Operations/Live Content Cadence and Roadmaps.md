@@ -56,7 +56,7 @@ A roadmap can show themes and likely windows without guaranteeing an untested fe
 
 Try a six-week paper roadmap. Reserve one week for unexpected repairs, then schedule two small activities and one larger addition. Identify dependencies and what moves if QA needs more time. Read [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|release readiness]].
 
-Further study: Simon Hade, *Life After Launch: How to Grow Mobile Games with In-Game Events* (GDC Europe 2016). Shawna Williams, *Live Service Release Planning: Maintaining 'Destiny 2'* (GDC 2024).
+Further study: Simon Hade, [*Life After Launch: How to Grow Mobile Games with In-Game Events*](https://www.gdcvault.com/play/1023771/Life-After-Launch-How-to) (GDC Europe 2016). Shawna Williams, [*Live Service Release Planning: Maintaining 'Destiny 2'*](https://gdcvault.com/play/1034336/Live-Service-Release-Planning-Maintaining) (GDC 2024).
 
 ## Plan activities at different scales
 

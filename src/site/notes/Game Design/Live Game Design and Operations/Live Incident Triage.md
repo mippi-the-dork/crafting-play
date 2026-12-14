@@ -27,7 +27,7 @@ flowchart TD
 
 Don't confuse loudness with severity. One issue destroying a save can be more urgent than a hundred complaints about an animation. Have escalation paths for safety, security and privacy issues.
 
-After recovery, record timeline, impact, contributing causes and follow-up actions. Avoid blaming the person closest to the failure. Read [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]]. Further study: Michael Vork Larsen, *A QA Perspective on Live Game Production* (GDC).
+After recovery, record timeline, impact, contributing causes and follow-up actions. Avoid blaming the person closest to the failure. Read [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes\|Diagnosing Symptoms and Root Causes]], [[Game Design/Live Game Design and Operations/Rollback Recovery and Compensation\|Rollback Recovery and Compensation]] and [[Game Design/Live Game Design and Operations/Sustainable Live Production\|Sustainable Live Production]]. Further study: Michael Vork Larsen, [*A QA Perspective on Live Game Production*](https://gdcvault.com/play/1026088/A-QA-Perspective-on-Live) (GDC 2019).
 
 ## Separate containment from diagnosis
 
@@ -45,7 +45,7 @@ Don't tell affected players to keep trying a broken claim. If repeated attempts 
 
 An incident record should distinguish the scope confirmed by evidence from the scope suspected by the team. A timestamp when a report arrived isn't necessarily when the fault began. Use rule revisions and verified player records to establish the affected interval.
 
-After the incident, turn the missing protection into a test or tool requirement. For example, a test that submits the same reward request twice and checks inventory would directly address a duplicate grant. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. For broader operational context, Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy edited *Site Reliability Engineering: How Google Runs Production Systems* (2016).
+After the incident, turn the missing protection into a test or tool requirement. For example, a test that submits the same reward request twice and checks inventory would directly address a duplicate grant. See [[Game Design/Design Tooling and Data-Driven Design/Design Test Fixtures and Regression Checks\|Design Test Fixtures and Regression Checks]]. For broader operational context, Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy edited [*Site Reliability Engineering: How Google Runs Production Systems*](https://sre.google/sre-book/table-of-contents/) (2016), available through Google's official first-edition online book.
 
 See [[Game Design/Live Game Design and Operations/Live Game Design and Operations\|Live Game Design and Operations]] for related chapters.
 

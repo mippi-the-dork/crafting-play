@@ -25,7 +25,7 @@ State which activities end, which rewards remain claimable and which records can
 
 Plan well before closure. Data ownership, compatibility and service dependencies established early can determine what is possible later.
 
-Read [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]] and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]]. Further study: Ignacio Abia Carrasco, *From Live to Sunset: Automating Live-Ops and Game Services* (GDC 2021).
+Read [[Game Design/Live Game Design and Operations/Live Configuration and Event Authoring\|Live Configuration and Event Authoring]], [[Game Design/Live Game Design and Operations/Live Content Cadence and Roadmaps\|Live Content Cadence and Roadmaps]] and [[Game Design/Frameworks & Models/DORK Model/Building and Maintaining Player Trust\|Building and Maintaining Player Trust]]. Further study: Ignacio Abia Carrasco, [*From Live to Sunset: Automating Live-Ops and Game Services*](https://www.gdcvault.com/play/1027079/From-Live-to-Sunset-Automating) (GDC 2021).
 
 ## Map the dependencies before promising an offline mode
 
