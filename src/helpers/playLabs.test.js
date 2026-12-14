@@ -362,3 +362,27 @@ describe("Harbor Crew",()=>{
   });
   it("rejects unsupported rule settings",()=>{expect(()=>M.harborStart(1)).toThrow(RangeError);expect(()=>M.harborStart(2,"yes")).toThrow(RangeError);});
 });
+
+describe("Harbor Festival",()=>{
+ it("reproduces the original incident and preserves excess through rollback",()=>{
+  let s=M.festivalStart();const act=(op,a,d)=>{s=M.festivalStep(s,op,a,d);};
+  act("complete",0,1);act("claim",0,1);act("complete",1,1);act("claim",1,1);act("complete",2,1);act("claim",2,1);
+  act("advance");act("v2");act("complete",0,2);act("claim",0,2);act("complete",1,2);act("v1");act("claim",0,2);act("complete",2,2);act("claim",2,2);act("close");act("recover",1,2);act("recover",1,2);
+  expect(M.festivalSummary(s)).toEqual({balances:[45,40,30],total:115,settled:5,excess:5});
+ });
+ it("exhausts recovery eligibility and repeated settlement",()=>{
+  let allowed=0;for(let a=0;a<3;a++)for(const d of [1,2])for(const complete of [false,true])for(const granted of [false,true]){
+   const k=a*2+d-1,grants=Array(6).fill(0);if(granted)grants[k]=10;
+   const s={...M.festivalStart(),phase:"closed",evidence:complete?1<<k:0,grants};
+   const n=M.festivalStep(s,"recover",a,d),valid=(a!==2||d===2)&&complete&&!granted;
+   expect(n!==s).toBe(valid);if(valid){allowed++;expect(n.grants[k]).toBe(10);}
+   expect(M.festivalStep(n,"recover",a,d)).toBe(n);
+  }expect(allowed).toBe(5);
+ });
+ it("preserves verified completion while suspended and blocks ordinary grants after closure",()=>{
+  let s=M.festivalStart();s=M.festivalStep(s,"suspend");s=M.festivalStep(s,"complete",1,1);
+  expect(M.festivalStep(s,"claim",1,1)).toBe(s);s=M.festivalStep(s,"close");
+  expect(M.festivalStep(s,"claim",1,1)).toBe(s);expect(M.festivalStep(s,"resume")).toBe(s);expect(M.festivalStep(s,"recover",2,2)).toBe(s);
+  s=M.festivalStep(s,"recover",1,1);expect(M.festivalSummary(s).balances).toEqual([20,30,20]);
+ });
+});

@@ -16,6 +16,18 @@ You're preparing a two-day fictional event. Every eligible account can earn 10 c
 
 Intended revision V1 grants 10. V2 mistakenly grants 15. A grant key is (account, festival, eligible day). Changing config doesn't change the key. Claims with an existing key have no additional effect. Missing verified grants may be recovered after the event ends under an approved policy. No unverified or ineligible grants are permitted.
 
+## Interactive festival settlement and recovery
+
+Use the lab to record completion separately from claiming a reward. Choose an account and entitlement day. Record completion on the active day, then claim using the current revision. The suspension control stops claims, not the recording of verified completions on the active day. Closing the event prevents new completions and ordinary claims; the recovery action represents an already approved restoration policy.
+
+```play-lab
+harbor-festival
+```
+
+Reproduce the incident below. Advance to day two before activating V2. Leave B's day-two completion unsettled, restore V1, settle C, close the event and recover B. The final supply should be 115 credits, with five settled keys and five credits of preserved excess. Repeat a claim or recovery to confirm that it does not grant another reward.
+
+The lab models sequential decisions and preserves the original excess. It does not implement the optional clawback policy, real network requests, concurrent transactions or incident approval workflows. Reset returns all three accounts to twenty credits and clears the ledger.
+ 
 ## Work through the incident
 
 | Step | Operation | Grant | A | B | C |
