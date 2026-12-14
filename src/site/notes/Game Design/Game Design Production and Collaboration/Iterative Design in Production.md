@@ -78,3 +78,22 @@ A designer is adjusting an enemy's attack recovery. The intended opportunity is 
 Before tuning, define a small fixture, representative player actions and a condition for ending the pass. For example, an uninterrupted successful dodge must leave time for one designated counterattack under the fixture's authored timings. A second attack is deliberately not guaranteed.
 
 Once the contract works, inspect whether the opportunity is understandable and enjoyable in play. Do not continue increasing recovery solely because one participant failed to recognize the cue. Separate a timing deficiency from a communication deficiency and record the next question rather than tuning indefinitely.
+
+## Retain a comparison when several changes are necessary
+
+A combat encounter has a recognition problem and a recovery problem. The designer wants to clarify the windup and extend the recovery interval. Testing both changes together can establish whether the combined candidate is better, but cannot by itself explain which change contributed.
+
+When the work is affordable and the changes can be separated, retain four candidate configurations.
+
+| Candidate | Clearer cue | Longer recovery |
+|---|---|---|
+| A | No | No |
+| B | Yes | No |
+| C | No | Yes |
+| D | Yes | Yes |
+
+Use the same relevant encounter conditions, record which candidate each observation came from and avoid treating repeated runs by a familiar participant as independent evidence. The combined version may produce a different result than either individual change because recognition and response time interact.
+
+A full four-way comparison may be unnecessary if a decision can be made with less work. If only the combined version can be tested, record that the individual contribution remains uncertain.
+
+See [[Game Design/Playtesting Iteration and Evidence/Diagnosing Symptoms and Root Causes|root cause investigation]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]].

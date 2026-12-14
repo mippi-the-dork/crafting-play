@@ -62,3 +62,20 @@ Afterward, ask the designer to summarize the decision and their next investigati
 A useful measure of leadership is whether the team can make increasingly sound decisions without waiting for the lead. That does not remove the lead's responsibility for direction or difficult cross-feature decisions.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
+
+## Increase ownership as the designer demonstrates judgment
+
+A designer is learning to build combat encounters. The lead could specify the exact enemy placement for every room, or delegate all encounters at once. Neither approach necessarily creates useful opportunities to develop judgment.
+
+Give the designer a bounded encounter problem, an agreed set of enemies and a clear intended player decision. Let them choose the arrangement and explain the evidence that supports it. Review the build, not just its compliance with the lead's preferred placement.
+
+| Observed difficulty | Useful leadership response |
+|---|---|
+| Designer cannot identify the intended decision | Clarify the experience and model an analysis |
+| Designer identifies the problem but struggles to isolate it | Help design a focused experiment |
+| Designer finds a workable alternative to the lead's proposal | Evaluate it against the agreed criteria |
+| Designer repeatedly demonstrates sound decisions | Broaden the scope of delegated ownership |
+
+Do not confuse reducing oversight with removing support. The lead remains responsible for shared direction, cross-feature conflicts and the quality of the team's work. A designer should know which decisions are theirs and when they need to involve another owner.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]].

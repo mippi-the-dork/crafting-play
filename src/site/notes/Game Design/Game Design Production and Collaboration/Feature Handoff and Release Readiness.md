@@ -101,3 +101,22 @@ Not every question requires a new tool. Clearer documentation or a better defaul
 Have the new author test a valid placement, a common variation and a deliberately invalid setup. Record which tasks are supported without assistance and which require specialist involvement. A specialist-owned step is acceptable when it is planned and documented rather than discovered accidentally.
 
 See [[Game Design/Design Tooling and Data-Driven Design/Tool Workflow Testing and Adoption|workflow adoption]] and [[Game Design/Technical Game Design/Reusable Gameplay Components and Patterns|reusable gameplay components]].
+
+## Establish ownership after a feature leaves its original team
+
+A shared door component has been handed to level design. Six months later, a new level designer finds a door that cannot restore its open state after loading. The original author is working on another project.
+
+A useful handoff identifies who can answer design questions, who owns the supported runtime behavior and who maintains the content guidance. These duties may belong to different people.
+
+| Incoming issue | First useful owner or action |
+|---|---|
+| Required interaction is unclear | Consult the current feature contract and its design owner |
+| Supported configuration fails to restore | Runtime owner investigates with QA reproduction |
+| Unsupported configuration is attempted | Content owner reviews guidance and validation |
+| New capability is requested | Feature owner and production evaluate a scope change |
+
+Record the supported version, known exceptions, representative placements and relevant regression fixtures. Include a way for the receiving team to report a defect without requiring the original author to perform every repair.
+
+If a defect exposes an undocumented requirement, update the canonical guidance after the responsible owner resolves it. A handoff should transfer usable knowledge and an ownership path, not simply a collection of assets.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]] and [[Game Design/Game Design Production and Collaboration/Managing Design Changes|change management]].

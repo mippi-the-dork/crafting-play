@@ -70,3 +70,20 @@ This is a discussion aid, not an audio implementation specification. Use [[Game 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
 
 For the corresponding visual communication contract, see [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|Designing with Visual Effects]].
+
+## Communicate which signals may be interrupted
+
+A player is operating a machine while an enemy approaches. The machine plays a repeating work sound, the environment has an ambient layer, and the approaching enemy emits a warning. Each may be appropriate on its own, but their information priorities differ.
+
+| Signal | Intended player interpretation | Example requirement |
+|---|---|---|
+| Machine loop | Work is still in progress | Stop or transition when work ends or cancels |
+| Ambient layer | Establish place and mood | May yield when necessary information competes |
+| Enemy warning | A threat requires attention | Remain identifiable in the representative encounter |
+| Completion cue | Work has actually succeeded | Do not play for a rejected or cancelled action |
+
+Do not dictate a fixed mixing level for each sound in the design specification. The audio owner can evaluate ducking, spatialization, spectral separation and other appropriate techniques. Design supplies the priority, meaning, timing and conditions under which the information matters.
+
+Test the same event with overlapping machine sounds, interruption before completion and audio disabled. Provide a suitable alternative for required information where audio is unavailable. Verify the final experience together rather than judging a sound in isolation.
+
+See [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|accessibility]] and [[Game Design/Game Design Production and Collaboration/Designing with Visual Effects|visual effects collaboration]].

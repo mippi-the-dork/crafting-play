@@ -64,3 +64,21 @@ A useful content budget describes what the team can support, not merely how many
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
 
 For a small encounter-family exercise focused on player decisions, see [[Game Design/Level and Encounter Design/Encounter and Activity Variety|Encounter and Activity Variety]].
+
+## Budget for the combinations that create new obligations
+
+A team supports three enemy families, four room layouts and two visibility conditions. Allowing every combination creates 24 configurations, even if the art team only needs to produce a handful of shared assets.
+
+Suppose each configuration takes 20 minutes to inspect against a defined encounter contract. A single inspection of all 24 requires eight hours. This excludes repairs, repeated reviews and additional platform or difficulty coverage.
+
+| Supported content policy | Configurations | Illustrative inspection effort |
+|---|---:|---:|
+| Every combination | 24 | 8 hours |
+| Exclude one unsuitable layout for one enemy family, in both visibility conditions | 22 | 7 hours 20 minutes |
+| Verify eight deliberately selected representative configurations | 8 | 2 hours 40 minutes |
+
+The last policy does not demonstrate that the other 16 configurations are correct. Representative coverage requires a rationale, and unsupported combinations should be prevented or clearly documented.
+
+Decide which combinations create distinct decisions for players, which share a verified behavior and which introduce new risks. Work with QA to establish regression coverage rather than assuming the number of unique assets determines the amount of testing.
+
+See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Procedural Content Design/Rules Constraints and Content Grammars|content constraints]].

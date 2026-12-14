@@ -104,3 +104,17 @@ Consider applying the revised rule only to future content, migrating all existin
 Once the change is approved, update the canonical traversal specification and the relevant validation tools. Record which content has been migrated and what still requires verification.
 
 See [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|3Cs specifications]] and [[Game Design/Design Tooling and Data-Driven Design/Authoring Defaults and Validation Rules|authoring validation]].
+
+## Define when a compatibility exception can be retired
+
+A shared traversal rule changes after several levels have been built. The team temporarily preserves the original behavior in four existing rooms while those rooms are migrated. Without a retirement plan, a temporary exception can quietly become permanent supported behavior.
+
+Give each exception a stable identity and record the affected content, reason, owner, replacement condition and verification case. Avoid relying on a room's display name as its only identifier.
+
+Suppose two rooms are migrated and verified, one is migrated but untested, and one still uses the original rule. Only two exceptions are ready for retirement. A report that counts three migrated rooms does not establish that three exceptions can be removed.
+
+Define whether the old rule is still needed for previously saved games. Removing the compatibility path from the current content does not automatically establish that older saves are safe.
+
+Review the exception list when making further shared changes. If the exception becomes an intentional feature, document that decision explicitly rather than retaining it as an indefinite workaround.
+
+See [[Game Design/Technical Game Design/Game State Across Saves and Sessions|save migration]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|handoff]].

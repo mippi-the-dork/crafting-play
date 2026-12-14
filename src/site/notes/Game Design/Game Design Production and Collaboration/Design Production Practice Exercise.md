@@ -170,3 +170,24 @@ Write a decision record for the second scenario. Consider moving the review, sec
 - [ ] State what evidence remains unavailable if the review scope changes.
 
 See [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependencies and risk]] and [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates|readiness gates]]. The exercise assumes the planned retest succeeds for scheduling purposes only; actual readiness still depends on its result.
+
+## Variant: compare two forms of parallel work
+
+Return to the original Workshop Access baseline without lockpicking or diagnostics. The team considers adding a second qualified engineer from Day 2 onward. The existing tasks and prerequisites remain unchanged, and tasks cannot be split.
+
+There is no way for a second engineer to shorten the seven-day minimum: B takes two consecutive days, F depends on B, G depends on F and E, H follows G, and I follows H. The additional person can help on other work but cannot advance this feature's review under the stated task rules.
+
+Now return to the diagnostics variant, where both F and L require an engineer on or after Day 4 and must finish before G. Compare the two scenarios.
+
+| Scenario | Engineers available | Earliest review | Total effort |
+|---|---:|---:|---:|
+| Baseline | 1 | Day 7 | 11 person-days |
+| Baseline | 2 | Day 7 | 11 person-days |
+| Diagnostics | 1 | Day 8 | 12 person-days |
+| Diagnostics | 2 | Day 7 | 12 person-days |
+
+For the final row, assume the second engineer is qualified and available on Day 4, and F and L can proceed independently. No coordination overhead is modeled. The second engineer's unused availability is not counted as task effort.
+
+Explain why an additional resource helps in one case but not the other. Draw the prerequisite graph and mark tasks competing for the same specialist. Revisit the decision if the second engineer could instead help another delayed feature.
+
+See [[Game Design/Game Design Production and Collaboration/Feature Scoping and Feasibility|feature feasibility]] and [[Game Design/Game Design Production and Collaboration/Development Dependencies and Risk|dependency planning]].

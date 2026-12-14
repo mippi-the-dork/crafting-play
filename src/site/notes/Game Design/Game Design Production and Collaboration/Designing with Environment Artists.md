@@ -62,3 +62,21 @@ If a problem appears, identify the affected requirement before prescribing an as
 See [[Game Design/Level and Encounter Design/Greyboxing and Blockouts|greyboxing]], [[Game Design/Level and Encounter Design/Wayfinding and Environmental Communication|wayfinding]] and [[Game Design/Game Design Production and Collaboration/Cross-Disciplinary Collaboration|cross-disciplinary collaboration]].
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
+
+## Separate movement clearance from the visual opening
+
+An environment artist replaces a blockout doorway with a detailed frame. The visible opening remains the same width, but decorative collision extends inward. The player can see an apparently usable route that the character cannot traverse.
+
+For a fictional fixture, assume a character needs 0.90 m of unobstructed width in a straight approach. The visual opening is 1.20 m wide. If collision intrudes 0.20 m on each side, the remaining clearance is 0.80 m, which falls short by 0.10 m.
+
+| Fixture | Visible opening | Collision clearance |
+|---|---:|---:|
+| Blockout | 1.20 m | 1.20 m |
+| Detailed doorway | 1.20 m | 0.80 m |
+| Required straight approach | Not prescribed | At least 0.90 m |
+
+This simplified calculation is not a universal character dimension or a guarantee that diagonal approaches, animation, cameras or carried objects will fit. Test those separately where supported.
+
+Communicate the required clearance and readable affordance, then let the environment artist propose the visual treatment and work with the collision owner on the implementation. If the required dimensions change, update the spatial contract and inspect affected placements.
+
+See [[Game Design/Level and Encounter Design/Greyboxing and Blockouts|blockouts]] and [[Game Design/Camera Movement and Traversal Design/3Cs Specifications and Production|character specifications]].

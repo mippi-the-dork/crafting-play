@@ -106,3 +106,15 @@ A prototype may demonstrate a movement fantasy using temporary collision and a s
 Attach a brief review contract: the question being tested, supported actions, simulated or missing systems, known limitations and the decision the team needs. Demonstrate the intended behavior, then allow a reviewer to try a contrasting approach. Do not disguise a missing capability merely to make the presentation persuasive.
 
 If the prototype is accepted as evidence for the experience, record which production questions remain open. A convincing demonstration is not an automatic implementation approval. See [[Game Design/Playtesting Iteration and Evidence/Prototype Validation|prototype validation]] and [[Game Design/Game Design Production and Collaboration/Design Reviews and Feedback|design reviews]].
+
+## Measure repeatability without confusing it with volume
+
+A vertical slice includes one polished encounter constructed by the feature's original designer. It demonstrates the intended experience but gives little evidence about whether other designers can produce additional encounters efficiently.
+
+Ask a second designer to build a contrasting encounter with the supported assets and guidance. Record time spent authoring, time spent repairing configurations, specialist assistance and whether the encounter meets the intended decision and verification requirements.
+
+For an illustrative planning comparison, a first encounter takes 12 hours including six hours of reusable setup. A second comparable encounter takes seven hours including one hour of repair. The combined effort is 19 hours, not 24. The six-hour setup cannot automatically be assumed to disappear for every future variation, and the repair may reveal an unaddressed workflow problem.
+
+Measure a third encounter that uses a different supported configuration if the production question depends on variation. Avoid extrapolating a large content schedule from a single successful placement.
+
+See [[Game Design/Game Design Production and Collaboration/Content Variation and Authoring Budgets|content budgets]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness|independent authoring handoff]].

@@ -65,3 +65,23 @@ VFX owner and design reviewer:
 This is a gameplay communication contract, not an effects implementation specification. Review it alongside [[Game Design/Game Design Production and Collaboration/Designing with Game Audio|audio collaboration]] so the channels reinforce rather than obscure each other.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration|Game Design Production and Collaboration]].
+
+## Specify what must survive a presentation budget
+
+A combat arena can contain several simultaneous area hazards. The richest effect uses a persistent field, decorative particles and a burst when damage begins. A reduced-effects setting or a runtime budget may remove some of the decorative elements.
+
+Agree which information is mandatory before deciding which effects may be reduced.
+
+| Effect responsibility | Example requirement |
+|---|---|
+| Warning boundary | Identify the threatened region before activation |
+| Active boundary | Distinguish harmful space from safe space |
+| Transition | Communicate when the hazard becomes active |
+| Decorative particles | May be reduced if the required cues remain readable |
+| Residual effect | Must not imply that damage remains active after expiry |
+
+For overlapping hazards, test whether the player can still recognize the safe region. Do not assume that rendering every effect at full intensity improves communication. Conversely, reducing particle counts is not sufficient evidence that the hazard is still understandable.
+
+The VFX and rendering owners determine the presentation and budget mechanism. Design establishes the information contract and verifies its contribution to the intended decision. Include representative cameras and reduced-presentation settings in the review.
+
+See [[Game Design/Combat Design/Telegraphing and Combat Readability|telegraph readability]] and [[Game Design/Technical Game Design/Performance-Aware Gameplay Design|performance-aware design]].

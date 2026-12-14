@@ -84,3 +84,22 @@ A milestone candidate meets every required criterion except a documented accessi
 Record the actual evidence state, the scope of the exception, the responsible owner, and the condition that must be met before a later release decision. An internal review exception must not silently carry into a public release.
 
 Use [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] to keep the test result separate from the release decision.
+
+## Separate the candidate's evidence from the decision to proceed
+
+A production review requires four results: verified traversal, readable feedback, checkpoint restoration and a representative performance capture. The first two pass, the checkpoint fails and the performance capture has not been performed.
+
+| Criterion | Evidence state |
+|---|---|
+| Traversal | Pass |
+| Feedback | Pass |
+| Checkpoint restoration | Fail |
+| Performance capture | Not tested |
+
+Two of four criteria passing does not establish that the feature is 50% ready. The missing evidence may concern mandatory release requirements, and a failed checkpoint may make the delivery unacceptable regardless of the number of successful tests.
+
+The authorized owner might permit an isolated internal demonstration that avoids reloading. Record that as a limited decision to proceed, not an acceptance of the feature. Keep the failed and untested states intact and identify what must happen before a broader review.
+
+If the candidate changes, inspect which evidence still applies. A corrected checkpoint implementation needs appropriate regression testing, while unchanged and independent evidence may remain useful.
+
+See [[Game Design/Game Design Production and Collaboration/Acceptance Criteria and Working with QA|acceptance criteria]] and [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making|decision ownership]].
