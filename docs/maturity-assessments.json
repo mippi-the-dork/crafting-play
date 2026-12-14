@@ -8050,5 +8050,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Current bounded instructional scope includes application, examples and trade-offs."
     }
+  },
+  "Game Design/Technical Game Design/Technical Game Design.md": {
+    "sha256": "eb5f2d2aa80dced6ae2f3988bfb5cf2d891aeeda43a5e0b48b24723925bdf13b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Separates design intent, implementation support and evidence.",
+      "depth": "Study path covers all twelve companion chapters, lift and platform examples.",
+      "application": "Small reproduction, feature contract, integrated encounter and three linked labs.",
+      "examples": "Lift and platform examples distinguish feel, rule and integration evidence.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "35 wiki occurrences verified against current note paths, including 5 exact section headings. Rendered navigation pending.",
+      "references": "Existing unlinked Epic Balancing Blueprint and C++ attribution found during assessment; reference reconciliation remains incomplete for this hub.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Study path explicitly anticipates more specialized techniques and production case studies."
+    }
+  },
+  "Game Design/Technical Game Design/Technical Game Design Fundamentals.md": {
+    "sha256": "8ad5d3763c6a9c29bf5149824e82b09934947e53c6e60e5cad6874e8992cf1b4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates behavior requirements, tunable values and architecture.",
+      "depth": "Grapple, dodge and magnetic pickup clarify cross-discipline responsibilities.",
+      "application": "Specify invariants, tuning values, ownership and boundary fixtures.",
+      "examples": "Dodge interval 0.10 inclusive to 0.30 exclusive is 0.20 seconds; cost examples distinguish rejection and commitment.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences verified against current note paths, including 0 exact section headings. Rendered navigation pending.",
+      "references": "No named external source identified; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded role introduction includes handoff and practical exercise."
+    }
+  },
+  "Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces.md": {
+    "sha256": "a8305f5360ab970e4367aec48d1624ad15affc730223d6bfd32bf46ac8c3bbbe",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates request, accepted quantity, commitment, receipt and current eligibility.",
+      "depth": "Includes partial acceptance, retry, cancellation, refund and historical outcomes.",
+      "application": "Pickup contract, ore transfer and transaction debugger.",
+      "examples": "Three ore conserved in both transfer policies; duplicate and late cancellation scenarios specified.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "18 wiki occurrences verified against current note paths, including 3 exact section headings. Rendered navigation pending.",
+      "references": "External reference present; comprehensive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Current contract scope includes failure and partial success."
+    }
+  },
+  "Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles.md": {
+    "sha256": "bf61182bd312439f03a60efacde4016ec23fbb8297518f451b2f4db7276de82b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes authored definitions, instance facts, effective access and presentation.",
+      "depth": "Includes owner replacement, expired requests, temporary override and save reconstruction.",
+      "application": "Document lifetimes; test two instances and lock changes during alarm.",
+      "examples": "Four alarm and lock combinations agree with unlocked AND NOT alarm.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "16 wiki occurrences verified against current note paths, including 3 exact section headings. Rendered navigation pending.",
+      "references": "No named external source identified; original instructional examples and internal links.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Current ownership scope includes initialization, reset and invalidation."
+    }
+  },
+  "Game Design/Technical Game Design/Events Messages and Gameplay Ordering.md": {
+    "sha256": "bf421b729bf044caa89fc6bd8c25744561b7eeb551c9f60ec8c02efbea98a1cf",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes commands, queries, committed events and historical payloads.",
+      "depth": "Includes competing requests, reentrancy, secondary reactions and ordering policy.",
+      "application": "Trace lethal hits, shield reactions and same-phase transport requests.",
+      "examples": "10 HP resolves 8+2 or 6+4; reflection 10+5=15; stable tie rule selects request 7.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences verified against current note paths, including 0 exact section headings. Rendered navigation pending.",
+      "references": "External reference present; comprehensive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Current scope includes competition and delayed delivery."
+    }
+  },
+  "Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries.md": {
+    "sha256": "8c6e0cbbad93e54de7654d8f12f2186974d968d85d73cb283969cd5754df2ec3",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes simulation, real and presentation clocks and explicit boundaries.",
+      "depth": "Includes catch-up, input expiry, cancellation and timing changes.",
+      "application": "Test final tick, crossed boundaries, buffer expiry and upgrade policies.",
+      "examples": "Five 10-damage ticks=50; 1.15/0.25 yields four units and 0.15 residual; upgrade remaining 3/1.5/1 seconds.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "10 wiki occurrences verified against current note paths, including 0 exact section headings. Rendered navigation pending.",
+      "references": "External reference present; comprehensive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Current timing scope includes boundaries and timing policy comparisons."
+    }
+  },
+  "Game Design/Technical Game Design/Game State Across Saves and Sessions.md": {
+    "sha256": "8cdace8635d3a7f8ce7ea9a7eb9d237b156f4ea1e53870b4294574e3142ac89e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes persistent facts, presentation reconstruction and consistency boundaries.",
+      "depth": "Includes migration, missing dependencies, compound operations and recovery.",
+      "application": "Gate consistency lab and save/restore fixtures for claims and timed actions.",
+      "examples": "Nine gate snapshot combinations, two invalid; pass 180 model checks, full CI still in progress.",
+      "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
+      "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
+      "integration": "15 wiki occurrences verified against current note paths, including 0 exact section headings. Rendered navigation pending.",
+      "references": "External reference present; comprehensive source-claim verification pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Current save contract scope includes old saves and interrupted operations."
+    }
   }
 }

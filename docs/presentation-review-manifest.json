@@ -3618,6 +3618,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Technical Game Design.md",
+      "sha256": "eb5f2d2aa80dced6ae2f3988bfb5cf2d891aeeda43a5e0b48b24723925bdf13b",
+      "url": "/game-design/technical-game-design/technical-game-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Technical Game Design Fundamentals.md",
+      "sha256": "8ad5d3763c6a9c29bf5149824e82b09934947e53c6e60e5cad6874e8992cf1b4",
+      "url": "/game-design/technical-game-design/technical-game-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces.md",
+      "sha256": "a8305f5360ab970e4367aec48d1624ad15affc730223d6bfd32bf46ac8c3bbbe",
+      "url": "/game-design/technical-game-design/feature-contracts-and-gameplay-interfaces/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Gameplay State Ownership and Lifecycles.md",
+      "sha256": "bf61182bd312439f03a60efacde4016ec23fbb8297518f451b2f4db7276de82b",
+      "url": "/game-design/technical-game-design/gameplay-state-ownership-and-lifecycles/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Events Messages and Gameplay Ordering.md",
+      "sha256": "bf421b729bf044caa89fc6bd8c25744561b7eeb551c9f60ec8c02efbea98a1cf",
+      "url": "/game-design/technical-game-design/events-messages-and-gameplay-ordering/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Gameplay Timing and Simulation Boundaries.md",
+      "sha256": "8c6e0cbbad93e54de7654d8f12f2186974d968d85d73cb283969cd5754df2ec3",
+      "url": "/game-design/technical-game-design/gameplay-timing-and-simulation-boundaries/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Game State Across Saves and Sessions.md",
+      "sha256": "8cdace8635d3a7f8ce7ea9a7eb9d237b156f4ea1e53870b4294574e3142ac89e",
+      "url": "/game-design/technical-game-design/game-state-across-saves-and-sessions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
