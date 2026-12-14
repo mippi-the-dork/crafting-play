@@ -150,3 +150,12 @@ Inventoried all 13 chapters. Four initially contained five named external attrib
 ## Technical Game Design hub correction, pass 183
 
 Linked the missed hub attribution to the two existing Epic Blueprint/C++ destinations from pass 181 (historical UE4.27 and UE5 companion). Final inventory: 10 reference-bearing chapters, three original-material chapters, 13 external link occurrences across 11 unique destinations. No new external destination or comprehensive source-claim approval.
+
+## Game Design Production and Collaboration, pass 188
+
+Inventoried all 23 chapters; four contain 10 named external title occurrences, including repeated bibliography entries, 19 contain no identified named external source. Linked all 10 to four official destinations; no forced citations added to original exercises. Cerny and John: corrected full article title to Game Development Myth vs. Method, June 2002, official GDC Vault magazine archive, PDF page 19 (printed page 32); inspected PDF pages 19 and 21 (printed 32 and 34) for prototype-led pre-production and first-playable context. Lemarchand: MIT Press publisher description, author, October 12 2021 publication and purchase options checked. Keith: InformIT publisher storefront confirms second edition published July 9 2020, copyright 2021; description supports game-specific Scrum/Kanban adaptation. Donovan: official GDC Vault session description confirms Volition's production-readiness purpose and both creative and production questions; recording not played. Full book/talk review not claimed. No unauthorized copies linked, no maturity criterion approvals. Destinations:
+
+- https://media.gdcvault.com/GD_Mag_Archives/GDM_June_2002.pdf#page=19
+- https://mitpress.mit.edu/9780262045513/a-playful-production-process/
+- https://www.informit.com/store/agile-game-development-build-play-repeat-9780136527817
+- https://www.gdcvault.com/play/1022329/

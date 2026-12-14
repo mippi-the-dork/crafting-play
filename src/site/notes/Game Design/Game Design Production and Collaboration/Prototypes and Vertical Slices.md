@@ -30,7 +30,7 @@ Compare the outcome to your [[Game Design/Game Design Production and Collaborati
 
 For testing individual hypotheses, use [[Game Design/Playtesting Iteration and Evidence/Prototype Validation\|prototype validation]]. For review decisions use [[Game Design/Game Design Production and Collaboration/Milestones and Readiness Gates\|milestone readiness]].
 
-Greg Donovan's *The Vertical Slice Challenge* (GDC, 2015) discusses Volition's use of a vertical slice to evaluate readiness for production. Mark Cerny and Michael John describe related prototype-led practices in *Myth vs. Method* (2002). Neither implies every project needs the same deliverables.
+Greg Donovan's [*The Vertical Slice Challenge*](https://www.gdcvault.com/play/1022329/) (GDC, 2015) discusses Volition's use of a vertical slice to evaluate readiness for production. Mark Cerny and Michael John describe related prototype-led practices in [*Game Development Myth vs. Method*](https://media.gdcvault.com/GD_Mag_Archives/GDM_June_2002.pdf#page=19) (2002). Neither implies every project needs the same deliverables.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 
@@ -54,7 +54,7 @@ That slice may show a desirable experience, but hasn't established a viable auth
 
 Build a second, smaller encounter using the intended content workflow. Don't count manual work done for the first scene as automatically reusable. Record setup time, revisions, defects and any special support the designer needed.
 
-Greg Donovan's *The Vertical Slice Challenge* (GDC 2015) discusses using a slice to judge whether a team understands both what it is making and how to make it.
+Greg Donovan's [*The Vertical Slice Challenge*](https://www.gdcvault.com/play/1022329/) (GDC 2015) discusses using a slice to judge whether a team understands both what it is making and how to make it.
 
 ## Separate exploration from acceptance
 

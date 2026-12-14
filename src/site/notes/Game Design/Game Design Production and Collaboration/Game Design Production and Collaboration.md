@@ -57,7 +57,7 @@ These aren't mandatory documents for every feature. A small interaction may need
 
 Follow [[Game Design/Game Design Production and Collaboration/Concept Development and Pre-Production\|Concept Development and Pre-Production]] and [[Game Design/Game Design Production and Collaboration/Prototypes and Vertical Slices\|Prototypes and Vertical Slices]] when the main question is whether something is worth building. Once the game depends on it, use [[Game Design/Game Design Production and Collaboration/Feature Ownership and Decision Making\|Feature Ownership and Decision Making]], [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|Managing Design Changes]] and [[Game Design/Game Design Production and Collaboration/Feature Handoff and Release Readiness\|Feature Handoff and Release Readiness]] to protect the experience.
 
-Richard Lemarchand's *A Playful Production Process* (2021) connects creative game design and project management. Use the process as a way to make better decisions, not a reason to spend more time maintaining documents than playing and improving the game.
+Richard Lemarchand's [*A Playful Production Process*](https://mitpress.mit.edu/9780262045513/a-playful-production-process/) (2021) connects creative game design and project management. Use the process as a way to make better decisions, not a reason to spend more time maintaining documents than playing and improving the game.
 
 ## Work through a feature with the other disciplines
 
@@ -76,9 +76,9 @@ There are other contexts where the needs change. Try [[Game Design/Combat Design
 ## Further reading
 
 - Richard Lemarchand, *A Playful Production Process: For Game Designers (and Everyone)* (2021).
-- Clinton Keith, *Agile Game Development: Build, Play, Repeat* (second edition, 2020).
-- Mark Cerny and Michael John, *Myth vs. Method*, Game Developer (June 2002).
-- Greg Donovan, *The Vertical Slice Challenge*, Game Developers Conference (2015).
+- Clinton Keith, [*Agile Game Development: Build, Play, Repeat*](https://www.informit.com/store/agile-game-development-build-play-repeat-9780136527817) (second edition, 2020).
+- Mark Cerny and Michael John, [*Game Development Myth vs. Method*](https://media.gdcvault.com/GD_Mag_Archives/GDM_June_2002.pdf#page=19), Game Developer (June 2002).
+- Greg Donovan, [*The Vertical Slice Challenge*](https://www.gdcvault.com/play/1022329/), Game Developers Conference (2015).
 - Blazej Zywiczynski, *Fear of Scope: The #1 Reason We Make Ludicrous Production Decisions*, Game Developers Conference (2022).
 
 [[Game Design/World Design and Environmental Systems/World Design Documentation and Production\|World production]] and [[Game Design/AI and NPC Behavior Design/AI Authoring and Debugging\|AI authoring]] address common challenges when many content authors work with shared systems.

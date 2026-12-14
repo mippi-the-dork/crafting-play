@@ -35,7 +35,7 @@ Before growing the team or committing to a content pipeline, establish:
 
 These outcomes can develop over several overlapping cycles. Don't hide unknowns behind a polished pitch. Write down the difference between an approved direction and an approved production commitment.
 
-Mark Cerny and Michael John's *Myth vs. Method* (2002) describes a prototype-led approach to pre-production. Richard Lemarchand's *A Playful Production Process* (2021) is further reading on moving from ideas to a tested production direction.
+Mark Cerny and Michael John's [*Game Development Myth vs. Method*](https://media.gdcvault.com/GD_Mag_Archives/GDM_June_2002.pdf#page=19) (2002) describes a prototype-led approach to pre-production. Richard Lemarchand's [*A Playful Production Process*](https://mitpress.mit.edu/9780262045513/a-playful-production-process/) (2021) is further reading on moving from ideas to a tested production direction.
 
 For the study path, see [[Game Design/Game Design Production and Collaboration/Game Design Production and Collaboration\|Game Design Production and Collaboration]].
 

@@ -25,7 +25,7 @@ These aren't separate phases. A new design problem may require exploratory work 
 
 If a player misses an attack, try changing the cue without also doubling damage and speeding up every enemy. Otherwise you won't know which change mattered. Use [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] for comparisons and [[Game Design/Workbooks & Tools/Production & Maintenance/Design Health Check Workbook\|the Design Health Check]] when the symptoms are spread across systems.
 
-Teams may organize work with timeboxed iterations, continuous flow or a mix of approaches. A planning method doesn't replace playable evidence. Make work visible, finish enough to test it and give other disciplines time to respond. Clinton Keith's *Agile Game Development: Build, Play, Repeat* (second edition, 2020) is further reading on adapting iterative production practices to games.
+Teams may organize work with timeboxed iterations, continuous flow or a mix of approaches. A planning method doesn't replace playable evidence. Make work visible, finish enough to test it and give other disciplines time to respond. Clinton Keith's [*Agile Game Development: Build, Play, Repeat*](https://www.informit.com/store/agile-game-development-build-play-repeat-9780136527817) (second edition, 2020) is further reading on adapting iterative production practices to games.
 
 If a shared rule needs to change, don't hide the work in a tuning ticket. Use [[Game Design/Game Design Production and Collaboration/Managing Design Changes\|change control]] and agree on the affected content before committing it.
 
