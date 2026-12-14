@@ -131,3 +131,19 @@ The model assumes the purchase is affordable initially and does not consume a tu
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 
 [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|Diminishing returns]] and [[Game Design/Mathematics for Game Designers/Numbers Units and Ratios\|bonus stacking]] help compare upgrade paths without accidentally introducing a second stacking rule.
+
+## Compare payback when an upgrade replaces an action
+
+A fictional workshop earns five credits per production turn. An upgrade costs 12 credits and increases income to nine per production turn. Installing it consumes one entire turn. Assume the purchase is affordable initially and there are no other expenses.
+
+After n turns, skipping the upgrade yields 5n additional credits. Installing on the first turn yields 9(n - 1) - 12 net additional credits for n at least one. The difference is 4n - 21.
+
+| Total turns available | No upgrade | Install first |
+|---|---:|---:|
+| 4 | 20 | 15 |
+| 5 | 25 | 24 |
+| 6 | 30 | 33 |
+
+The first whole-turn horizon at which installation is ahead is six turns. Ignoring the installation turn would suggest a three-turn break-even because the price divided by the bonus is three.
+
+The actual decision can also depend on a purchase deadline or mandatory shipment. An upgrade that is profitable eventually may prevent a required earlier action. Record installation time, affordability and remaining opportunities separately. See [[Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise|Foundry Dispatch]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates|gates]].

@@ -131,3 +131,19 @@ The progression tool now lists the currently affordable purchases that preserve 
 Buy Mobility and inspect the list again. Gate is now the only purchase that preserves completion. Buying Bridge instead consumes points without satisfying the remaining gate cost.
 
 Use this analysis as a designer-facing diagnostic. Revealing every safe purchase to a player may undermine the planning experience. Decide separately what warnings or recovery mechanisms the actual game needs.
+
+## Compare incremental requirements with milestone arrival times
+
+A fictional progression path requires 10, 20 and 30 experience for three consecutive upgrades. Players earn eight experience per completed activity, unused experience carries forward and upgrades do not consume an activity.
+
+| Upgrade | Cumulative requirement | Earliest completed activities |
+|---|---:|---:|
+| First | 10 | 2 |
+| Second | 30 | 4 |
+| Third | 60 | 8 |
+
+The intervals are two, two and four activities, not two, three and four. Carryover makes rounding each incremental requirement independently incorrect.
+
+At the third milestone the player has earned 64 experience and retains four after paying all three costs. If experience instead resets at each milestone, the same costs require nine activities and some earned experience is lost. That is a different progression rule.
+
+Plot cumulative requirements against cumulative earnings and inspect arrival times at important gates. If players can choose activities with different yields, compare reachable routes rather than assuming a single average rate. See [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns|growth curves]] and [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|complete activity rewards]].

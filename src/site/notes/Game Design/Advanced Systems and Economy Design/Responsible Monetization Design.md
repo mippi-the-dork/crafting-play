@@ -103,3 +103,15 @@ The FTC's 2022 report *Bringing Dark Patterns to Light* documents examples of ob
 
 - Federal Trade Commission, [*Bringing Dark Patterns to Light*](https://www.ftc.gov/reports/bringing-dark-patterns-light), staff report (2022).
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
+
+## Verify that an offer can be compared without buying it
+
+A fictional game offers a cosmetic item directly for 600 tokens. A player owns 200 tokens, and the smallest available token pack contains 500. Under these conditions the player would need to buy a pack and would retain 100 tokens after obtaining the item.
+
+An offer review should distinguish the advertised item price from the actual additional purchase required, and clearly communicate any remaining balance. The player should be able to inspect these facts, compare available options and decline without making a transaction.
+
+Test the offer with zero balance, partial balance and sufficient balance. Include cancellation, payment failure and repeated input. Check that the displayed entitlement and final account state agree with the confirmed purchase.
+
+Do not use leftover currency, confusion about conversion or friction in declining as a measure of a successful design. Evaluate informed choice, accurate fulfillment and the player's ability to leave as independent outcomes. Applicable consumer, platform and age-related requirements need review by the responsible specialists.
+
+See [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange|effective transaction costs]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|commitment and rejection]].

@@ -78,3 +78,15 @@ Two players begin with ten credits each. A buys an item from B for six credits, 
 Draw the payment as a transfer between owners and the fee as a separate sink. Repeat with a vendor that is outside the defined player economy: the purchase price now leaves that boundary too.
 
 The classification depends on the boundary, not the name of the transaction. Use [[Game Design/Advanced Systems and Economy Design/Resource Sources and Sinks|resource accounting]] to check the ledger before tuning income.
+
+## Distinguish a stock from the capability it represents
+
+A workshop player owns six repair kits. Each kit restores one damaged machine. Three machines are currently damaged, but only one is reachable without opening another route. The player has six units of stock, three units of immediate potential demand and one presently accessible repair opportunity.
+
+If the reachable machine is repaired, the remaining stock is five. If the other machines are still inaccessible, there is no further reachable demand at that moment. Increasing kit rewards may increase inventory without improving progression.
+
+Track separate quantities for stock, requested use, accessible use and completed use. The appropriate unit depends on the decision: kits, repaired machines, travel time or credits may each matter.
+
+Test a route unlock without changing the reward rate. Compare the resulting opportunities with the original state. If spending rises, it may indicate that access was the limiting factor rather than the amount held.
+
+See [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|unmet demand]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|conditional resource access]].

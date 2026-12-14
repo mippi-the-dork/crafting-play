@@ -90,3 +90,19 @@ A defender gains a benefit while protecting a nearby ally. The build performs we
 Compare solo, paired and temporarily separated situations. Decide whether the defender should retain a smaller independent contribution, gain a different action or deliberately depend on a partner.
 
 Record which activities support each build and which restrictions are part of the intended specialization. Do not average all activities into one score without checking whether the build has any meaningful decisions in a required activity. See [[Game Design/Multiplayer Design/Team Composition and Player Roles|team roles]].
+
+## Compare specialization against the actual activity mix
+
+Two fictional builds have different performance profiles. A duelist completes a single-target encounter in 30 seconds and a crowd encounter in 90 seconds. A sweeper completes each in 50 seconds. Assume equal rewards, no travel time and the same number of encounters.
+
+| Encounter mix | Duelist mean time | Sweeper mean time |
+|---|---:|---:|
+| 75% single target | 45 s | 50 s |
+| 50% single target | 60 s | 50 s |
+| 25% single target | 75 s | 50 s |
+
+If the single-target fraction is p, the duelist's average time is 90 - 60p. The builds tie at p = 2/3 under these assumptions. Increasing the frequency of crowd encounters changes the relative value of a build without changing its stats.
+
+This comparison does not establish equal survivability, enjoyment or utility to a team. Nor is the average of individual encounter reward-per-second ratios necessarily the rate earned across a complete sequence. Measure total rewards divided by total time when throughput is the question.
+
+Inspect required encounters separately. An attractive average cannot compensate for a build that cannot complete mandatory content. See [[Game Design/Advanced Systems and Economy Design/Reward Design and Incentives|activity rewards]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates|progression gates]].

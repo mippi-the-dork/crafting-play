@@ -119,3 +119,19 @@ Distinguish guaranteed accessible supply from conditional supply. A map showing 
 
 - Donella H. Meadows, *Thinking in Systems: A Primer* (2008).
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
+
+## Compare reserve requirements when the exit changes
+
+A player carries seven fuel units. An outbound trip costs two. From the destination, a short exit costs two if a bridge remains open, while the alternative exit costs four.
+
+The player has five units after arrival. An optional activity costs two units and yields no fuel. Completing it leaves three fuel: enough for the short exit but not the alternative.
+
+| Exit condition | Required reserve at destination | Optional spend safely available |
+|---|---:|---:|
+| Bridge confirmed open | 2 | 3 |
+| Bridge confirmed closed | 4 | 1 |
+| Bridge state unknown, both possible | 4 for guaranteed exit | 1 |
+
+This fixture assumes the player can take the alternative route and that no other costs occur. If the bridge state can be inspected before spending, uncertainty becomes a different decision from an unavoidable hidden failure.
+
+Decide whether the game promises a guaranteed recovery route, allows a deliberate risk or communicates a failure condition. Do not classify a route as safe simply because it succeeds in one possible world state. See [[Game Design/Mathematics for Game Designers/Graphs Paths and Reachability|reachability]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates|completion feasibility]].

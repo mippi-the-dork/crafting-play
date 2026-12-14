@@ -107,3 +107,20 @@ Measure the actual cost to each participant, including the time spent waiting fo
 - Emmanuel Guardiola, *The Gameplay Loop: a Player Activity Model for Game Design and Analysis* (2016).
 
 For random reward tables, use [[Game Design/Mathematics for Game Designers/Weighted Random Selection\|weighted selection]] and [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|outcome distributions]]. A fixed expected value doesn't guarantee a predictable individual experience.
+
+## Compare equal expected rewards with unequal recovery risk
+
+Two fictional activities take the same amount of time. A reliable activity always grants four supply units. A variable activity grants zero or eight with equal probability. Both grant four units in expectation.
+
+A player needs at least three units to continue after one activity. Starting with no supply, the reliable reward always meets that requirement; the variable reward meets it only half the time.
+
+With two independent variable draws, the chance of receiving no units at all is one quarter. That assumption does not apply to a system with guaranteed outcomes, a pity rule or correlated draws.
+
+| Reward policy | Expected units per activity | Chance of meeting three-unit requirement after one |
+|---|---:|---:|
+| Reliable | 4 | 100% |
+| Variable | 4 | 50% |
+
+The appropriate reward distribution depends on what uncertainty is supposed to contribute to the experience and what happens when a player cannot continue. Check short horizons and recovery paths before equating two rewards by their mean.
+
+See [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions|outcome distributions]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|recovery]].

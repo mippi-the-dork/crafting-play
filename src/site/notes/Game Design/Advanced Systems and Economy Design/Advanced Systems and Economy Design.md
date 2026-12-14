@@ -73,3 +73,20 @@ Changes to shared economy rules can affect every reward and price. See [[Game De
 [[Game Design/World Design and Environmental Systems/Settlements and Points of Interest\|Settlements]] and [[Game Design/AI and NPC Behavior Design/NPC Routines and Schedules\|NPC schedules]] connect resource access to the world and its inhabitants.
 
 [[Game Design/Mathematics for Game Designers/Mathematics for Game Designers\|Game mathematics]] provides useful foundations for [[Game Design/Mathematics for Game Designers/Growth Curves and Diminishing Returns\|growth]], [[Game Design/Mathematics for Game Designers/Expected Value and Outcome Distributions\|expected outcomes]] and [[Game Design/Design Tooling and Data-Driven Design/Spreadsheets and Balance Models\|balance models]].
+
+## Diagnose the bottleneck before adjusting the economy
+
+A salvage game has a repair station that players rarely use. The team proposes doubling credit income. That may solve an affordability problem, but it won't solve a lack of access to the station, an inventory restriction or a repair that provides little benefit.
+
+Follow a representative player through the complete activity.
+
+| Observation | Question to investigate |
+|---|---|
+| Player reaches station without enough credits | Can the intended activity earn the required amount? |
+| Player has credits but cannot reach station | Does the route or unlock condition restrict access? |
+| Player can buy repairs but chooses not to | Is repair worth its opportunity cost? |
+| Player buys repairs but still cannot continue | Does the repair restore the capability needed? |
+
+The same low purchase rate can arise from different problems. Record the available resources, reachable purchases and actual decisions before changing a shared rate. Start with a small deterministic fixture, then compare representative player histories.
+
+See [[Game Design/Advanced Systems and Economy Design/Game Economy Fundamentals|economy boundaries]], [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|simulation]] and [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|recovery routes]].

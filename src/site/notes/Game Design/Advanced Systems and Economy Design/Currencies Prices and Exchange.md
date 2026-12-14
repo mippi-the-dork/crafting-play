@@ -117,3 +117,18 @@ Compare a flat fee, a proportional fee and a minimum transaction size. Record bo
 ## Further reading
 
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
+
+## Compare affordability after conversion, not the displayed rate
+
+A merchant accepts only credits. A player holds seven tokens, each exchange batch consumes two tokens and grants five credits, and each transaction charges a flat one-credit fee. The player starts with no credits.
+
+| Exchange policy | Credits received | Tokens remaining |
+|---|---:|---:|
+| Three batches in one request | 14 | 1 |
+| Three separate one-batch requests | 12 | 1 |
+
+A 13-credit item is affordable under the first policy and unavailable under the second, despite the same nominal conversion rate. A fourth batch is not permitted because only one token remains.
+
+State whether rounding applies to each batch or the whole transaction and whether the fee is charged per request or per batch. Those distinctions can change the attainable purchase set.
+
+Compare the player's actual access to larger transactions. A minimum fee can be a meaningful trade-off when players choose timing, but may become an arbitrary penalty when the game forces frequent small exchanges. See [[Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management|resource access]] and [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems|batch rules]].

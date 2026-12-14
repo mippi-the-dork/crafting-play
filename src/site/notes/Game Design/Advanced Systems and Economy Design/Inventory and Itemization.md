@@ -76,3 +76,19 @@ Test a rejected exchange as well as a successful one. A rejected request should 
 - Ian Schreiber and Brenda Romero, [*Game Balance*](https://www.routledge.com/Game-Balance/Romero-Schreiber/p/book/9781498799577) (2021).
 
 Represent shared item definitions separately from owned instances with [[Game Design/Design Tooling and Data-Driven Design/Data-Driven Gameplay Definitions\|data-driven definitions]] and preserve [[Game Design/Design Tooling and Data-Driven Design/Data Identity References and Migration\|stable IDs]] through renames.
+
+## Measure effective capacity with the actual item distribution
+
+A player has four empty storage slots and a stack limit of five units per material. Different materials cannot share a slot. Compare three inventories containing exactly ten units.
+
+| Material distribution | Slots occupied | Empty slots |
+|---|---:|---:|
+| Ten ore | 2 | 2 |
+| Four ore, three fiber, three resin | 3 | 1 |
+| Six ore, two fiber, two resin | 4 | 0 |
+
+The third inventory still has room for four ore, three fiber and three resin within existing stacks, but cannot accept a new material type without freeing a slot. Ten units of stock therefore do not imply the same capacity for every reward.
+
+Test an incoming reward containing two material types. Specify whether the entire reward must fit or whether partial acceptance is permitted. A player needs to understand what will be received and what remains unclaimed.
+
+If inventory management is intended to create expedition planning, inspect whether these restrictions produce useful decisions rather than repetitive sorting. See [[Game Design/Advanced Systems and Economy Design/Crafting and Conversion Systems|byproduct capacity]] and [[Game Design/Game UX UI and Accessibility Design/Feedback and State Communication|state communication]].

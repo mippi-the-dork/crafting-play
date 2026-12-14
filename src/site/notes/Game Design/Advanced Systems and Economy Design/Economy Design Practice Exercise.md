@@ -161,3 +161,21 @@ Hand someone the state sheet and the action table with no worked solution. Ask t
 If they can't recognize the contract condition, improve the presentation before adjusting payouts. If they understand the system but every player follows the same sequence, investigate which alternatives are actually attractive.
 
 Use [[Game Design/Playtesting Iteration and Evidence/Research Questions and Design Hypotheses\|research questions]] and [[Game Design/Playtesting Iteration and Evidence/Experimental Design and Controlled Iteration\|controlled iteration]] to compare an alternative. Keep this model as the baseline. Don't change the income, prices and objective at the same time.
+
+## Extension: distinguish an end condition from a useful strategic choice
+
+Return to Foundry Dispatch and retain the original action rules, round order and starting state. Choose a reachable state in which the extractor is affordable. Compare buying it immediately with retaining the credits for a later action.
+
+Record the complete continuation for each choice, not just the extra scrap produced by the extractor.
+
+| Observation | What to record |
+|---|---|
+| Investment | Credits committed and round of purchase |
+| Production | Additional scrap actually earned before the end |
+| Conversion | Extra scrap that can be used in legal later actions |
+| Contract | Whether the final credit and shipment conditions are satisfied |
+| Opportunity cost | Which alternative actions are no longer available |
+
+Repeat with one fewer remaining round. The extractor may still generate additional scrap without providing enough time to convert it into a useful contract result.
+
+Use the existing action table to enumerate legal continuations from the chosen state. Keep the winning-history count separate from the number of distinct end states; multiple histories can reach the same state. Explain which alternatives would be worth presenting to a new player and which are merely legal. See [[Game Design/Advanced Systems and Economy Design/Upgrade Systems|investment horizons]] and [[Game Design/Advanced Systems and Economy Design/Progression Curves and Gates|completion feasibility]].

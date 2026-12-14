@@ -131,3 +131,19 @@ Use [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exch
 
 - Ernest Adams and Joris Dormans, [*Game Mechanics: Advanced Game Design*](https://www.peachpit.com/store/game-mechanics-advanced-game-design-9780321820273) (2012).
 - Vili Lehdonvirta and Edward Castronova, [*Virtual Economies: Design and Analysis*](https://mitpress.mit.edu/9780262027250/virtual-economies/) (2014).
+
+## Compare batches when byproducts compete for storage
+
+A refinery consumes three ore and produces two plates and one slag per batch. The player has nine ore, room for six additional plates and room for two additional slag. Under an all-or-nothing batch rule with no automatic disposal, the maximum number of complete batches is two.
+
+| Constraint | Maximum batches |
+|---|---:|
+| Ore available | 3 |
+| Plate capacity | 3 |
+| Slag capacity | 2 |
+
+After two batches the player retains three ore, receives four plates and receives two slag. The unused plate capacity does not make a third batch legal.
+
+Compare a request for three batches under two explicitly different policies: reject the request entirely, or commit the largest permitted whole-batch quantity and report the accepted count. Both can preserve the inventory contract, but their interaction and confirmation requirements differ.
+
+If the game allows slag disposal, that is a separate sink with its own permission and feedback. Never silently assume every byproduct can be discarded. Check that repeated delivery of the same request cannot consume additional materials. See [[Game Design/Advanced Systems and Economy Design/Inventory and Itemization|inventory capacity]] and [[Game Design/Technical Game Design/Feature Contracts and Gameplay Interfaces|partial acceptance]].

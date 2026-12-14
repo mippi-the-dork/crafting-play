@@ -104,3 +104,15 @@ $$
 Here $S_t$ is stock, $T$ is target and $k$ is correction strength. In this simplified model, correction between zero and one approaches the target without alternating sides. Between one and two it alternates with shrinking deviations, provided spending remains within its bounds. The actual fixture clamps spending, which can change this behavior.
 
 This is a useful control-system analogy, not a prescription for imposing automatic sinks on players. Real spending depends on available purchases and player choices. See [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|economy modeling]].
+
+## Separate a price increase from a change in what players buy
+
+A fictional shop sells supplies and upgrades. In period one, supplies cost 10 credits and upgrades cost 40. Players buy eight supplies and two upgrades. In period two, prices are unchanged, but players buy two supplies and eight upgrades.
+
+Average transaction value rises from 16 to 34 credits. Neither price changed.
+
+Now raise both period-two prices by 10%, to 11 and 44. A fixed basket of eight supplies and two upgrades rises from 160 to 176 credits, exactly 10%. The new transaction mix would produce a different average transaction value again.
+
+Record quantities and prices separately. A rising average spend can reflect a change in purchasing mix, progression, access or price. A fixed basket helps isolate the price change, but may not represent every player segment's actual needs.
+
+Do not infer that every player lost purchasing power from aggregate transaction data alone. Compare the resources needed for representative activities and the means by which each segment earns them. See [[Game Design/Advanced Systems and Economy Design/Currencies Prices and Exchange|prices]] and [[Game Design/Advanced Systems and Economy Design/Economy Modeling and Simulation|behavior models]].
