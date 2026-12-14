@@ -3033,6 +3033,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social and Community Systems Design.md",
+      "sha256": "515d6fd661c33c91d82f2f22301cb6eb328dc5adce35355e7e4fb2e2e8961c01",
+      "url": "/game-design/social-and-community-systems-design/social-and-community-systems-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Design Fundamentals.md",
+      "sha256": "5b46cbe697e4edff6caf678327f4575187bcba1dc65a00ea13709d18d069f913",
+      "url": "/game-design/social-and-community-systems-design/social-design-fundamentals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership.md",
+      "sha256": "7ed828d94f64d27a7dd9b7e4c3dfb6a732fff814fcca430751cf3434dd582c98",
+      "url": "/game-design/social-and-community-systems-design/social-exchange-and-shared-ownership/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing.md",
+      "sha256": "1550bb3e74a3f4276fb145ca229806ac928a5e260bc8605bcf5b851a4a134bbc",
+      "url": "/game-design/social-and-community-systems-design/social-playtesting-and-abuse-case-testing/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy.md",
+      "sha256": "308bbcb177b0a2260106c6addc0bdf65d6703ac657c425acc6378de1a553439a",
+      "url": "/game-design/social-and-community-systems-design/social-safety-defaults-and-privacy/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology.md",
+      "sha256": "be7405c62fe0655c9161169391b7096767ce4573a66640f60a25a21e796fe1e5",
+      "url": "/game-design/social-and-community-systems-design/social-spaces-and-encounter-topology/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design.md",
+      "sha256": "c47a0484e29e2e91f4183fd765ed98835e41ef9cedbdcb3d34a430d3f82cdcc7",
+      "url": "/game-design/social-and-community-systems-design/sportsmanship-and-competitive-social-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }

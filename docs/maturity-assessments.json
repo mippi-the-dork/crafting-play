@@ -6745,5 +6745,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
       "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
     }
+  },
+  "Game Design/Social and Community Systems Design/Social and Community Systems Design.md": {
+    "sha256": "515d6fd661c33c91d82f2f22301cb6eb328dc5adce35355e7e4fb2e2e8961c01",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pending"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes social opportunities, voluntary participation and persistent relationships.",
+      "depth": "Organizes the discipline around social intent, commitments, recovery, measurement and practice.",
+      "application": "Trace workshop invitation, participation, earned credit and optional continuation.",
+      "examples": "Pottery workshop state-lifetime example and relationship-first prototype comparison.",
+      "verification": "Pass 150 source and illustrative policy review; actual relationship outcomes and study-path comprehension pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "37 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "3 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Study path explicitly remains under development; further interactive opportunities and completeness review pending."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Design Fundamentals.md": {
+    "sha256": "5b46cbe697e4edff6caf678327f4575187bcba1dc65a00ea13709d18d069f913",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates proximity, participation, mutual benefit and obligations.",
+      "depth": "Individual versus collective costs, optional reciprocity and distinct participant needs.",
+      "application": "Compare independent crafting, unilateral assistance and reciprocal assistance.",
+      "examples": "Occupied rounds total 8, 7 and 6 respectively; no elapsed-duration claim.",
+      "verification": "Pass 150 arithmetic fixture; actual choice behavior and participant comprehension pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Exchange and Shared Ownership.md": {
+    "sha256": "7ed828d94f64d27a7dd9b7e4c3dfb6a732fff814fcca430751cf3434dd582c98",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates ownership, reservation, availability, confirmation and commitment.",
+      "depth": "Versioned trade, atomic settlement, concurrent allocation and recovery.",
+      "application": "Trace offer revisions, duplicate requests, cancellation and competing withdrawals.",
+      "examples": "Ten gears, four reserved, four transferred, two available; conservation preserved.",
+      "verification": "Pass 152 both withdrawal orderings and duplicate fixture; production concurrency, ownership enforcement and recovery pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Playtesting and Abuse Case Testing.md": {
+    "sha256": "1550bb3e74a3f4276fb145ca229806ac928a5e260bc8605bcf5b851a4a134bbc",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes a failed test from an unexercised promise and separates perspectives.",
+      "depth": "Positive, negative and unrelated controls, synthetic identities, evidence and recovery.",
+      "application": "Write actor/recipient/observer fixtures and compare expected authoritative state.",
+      "examples": "Deliberately defective cancellation model detected by illustrative check.",
+      "verification": "Pass 154 minimal model control; actual service, participant, accessibility and specialist tests pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "13 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Safety Defaults and Privacy.md": {
+    "sha256": "308bbcb177b0a2260106c6addc0bdf65d6703ac657c425acc6378de1a553439a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates contact, participation, information visibility and disclosure boundaries.",
+      "depth": "Mute/block policy, stale requests, paired-state observations and independent protection.",
+      "application": "Compare authorized and unauthorized observations across entry points.",
+      "examples": "Private-party membership hidden across two invitation response states.",
+      "verification": "Pass 153 instructional paired-state fixture only; actual security, privacy, timing and specialist review pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Spaces and Encounter Topology.md": {
+    "sha256": "be7405c62fe0655c9161169391b7096767ce4573a66640f60a25a21e796fe1e5",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates physical access, permission and voluntary observation.",
+      "depth": "Optional gathering, traffic, cost of declining, spectator routes and exits.",
+      "application": "Compare directed route graphs and greybox sightlines, collision and exit recognition.",
+      "examples": "Independent balcony exit allows departure without stage participation.",
+      "verification": "Pass 150 graph reachability checks; actual greybox, accessibility, collision and participant behavior pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Sportsmanship and Competitive Social Design.md": {
+    "sha256": "c47a0484e29e2e91f4183fd765ed98835e41ef9cedbdcb3d34a430d3f82cdcc7",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates competitive result, contribution feedback, concession and conduct.",
+      "depth": "Objective incentives, optional closure, voting scope and social pressure.",
+      "application": "Compare escort feedback variants and test concession thresholds and protective exits.",
+      "examples": "Three of four affirmative votes concede; 35 seconds proximity minus 5 contested gives 30 meters.",
+      "verification": "Pass 154 concession fixture; actual competition behavior, reward incentives and specialist review pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with practical examples and trade-offs."
+    }
   }
 }
