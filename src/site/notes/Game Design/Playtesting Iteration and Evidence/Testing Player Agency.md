@@ -20,7 +20,7 @@ For a related analytical lens, see [[Game Design/Frameworks & Models/PENS Model/
 
 These questions distinguish technical correctness from the experience. A broken state transition can invalidate a meaningful choice. A technically correct response can remain invisible to a player.
 
-Jonathan Frome's 2007 model of emotions in games distinguishes responses to what a player observes from responses arising through their own activity. It gives us a way to ask whether the player is reacting to a story event, their own performance or another aspect of play. It is a descriptive model, not a tool that measures agency from a player's emotional report.
+Jonathan Frome's 2007 paper [*Eight Ways Videogames Generate Emotion*](https://dl.digra.org/index.php/dl/article/view/325) distinguishes responses to what a player observes from responses arising through their own activity. It gives us a way to ask whether the player is reacting to a story event, their own performance or another aspect of play. It is a descriptive model, not a tool that measures agency from a player's emotional report.
 
 ## Exercise: Harbor Relay
 

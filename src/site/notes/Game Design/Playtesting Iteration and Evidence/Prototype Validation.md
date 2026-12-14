@@ -6,7 +6,7 @@
 
 A prototype is a way to answer a question. If you're testing whether a resource system creates interesting choices, a paper game might be enough. If you want to know whether aiming a weapon feels responsive, you need a playable implementation of the input, camera and motion. A beautiful mockup of the weapon won't answer that.
 
-Stephanie Houde and Charles Hill distinguish questions about a product's purpose, appearance and interaction, and implementation in [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997). That distinction is useful because prototypes don't all need the same qualities.
+Stephanie Houde and Charles Hill distinguish questions about a product's role, look and feel, and implementation in [*What Do Prototypes Prototype?*](https://doi.org/10.1016/B978-044481862-1/50082-0) (1997). That distinction is useful because prototypes don't all need the same qualities.
 
 ## Match the prototype to the risk
 

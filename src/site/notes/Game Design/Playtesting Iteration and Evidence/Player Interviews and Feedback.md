@@ -32,7 +32,7 @@ Ask when the issue happened, what the participant expected and what information 
 
 A short questionnaire can collect comparable responses, particularly when you have a clearly defined construct and the same wording across sessions. A single rating of fun or difficulty is a rough self-report, not a direct measurement of every aspect of play.
 
-Existing research instruments have specific questions, scoring and use conditions. Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman discuss psychological perspectives on experience in *User Experience in Digital Games*. That work is a reminder that cognition, emotion and motivation can be related but distinct, not a reason to invent one combined experience score.
+Existing research instruments have specific questions, scoring and use conditions. Jari Takatalo, Jukka Häkkinen, Jyrki Kaistinen and Göte Nyman discuss psychological perspectives on experience in [*User Experience in Digital Games*](https://www.intechopen.com/chapters/5728). That work is a reminder that cognition, emotion and motivation can be related but distinct, not a reason to invent one combined experience score.
 
 Don't modify a published questionnaire and claim its original validation still applies. If you make your own simple question, label it as such. See [[Game Design/Frameworks & Models/Emotioneering Model/Defining Success Metrics\|success metrics]] and [[Game Design/Playtesting Iteration and Evidence/Metrics and Measurement Limits\|measurement limits]].
 
