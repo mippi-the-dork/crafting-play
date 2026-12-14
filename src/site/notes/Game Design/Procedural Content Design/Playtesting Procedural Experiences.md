@@ -26,8 +26,10 @@ Log candidate inputs, output measurements, reasons for rejection and selected fa
 
 Imagine that an accepted generator produces a particular mission family on 5% of independent runs. If a designer samples twenty runs, the probability of never seeing that family is approximately 35.8%, assuming the distribution stays fixed.
 
+Let $P_0$ represent the probability of no appearance in twenty runs.
+
 $
-P(\text{no appearance})=(1-0.05)^{20}\approx0.3585
+P_0=0.95^{20}\approx0.3585
 $
 
 To have at least a 95% probability of seeing that family once, under the same assumptions, requires at least 59 independent runs. This does not guarantee that the family will be tested, nor does seeing it once establish that all its variants work.

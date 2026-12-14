@@ -4543,7 +4543,7 @@
     }
   },
   "Game Design/Procedural Content Design/Playtesting Procedural Experiences.md": {
-    "sha256": "3abfe83bb93c275e94145966078a1400478784f98f4ca44dfd0b37ec88e0ec68",
+    "sha256": "d13a8efb8041731c8a1a2561d4f60031f743c35e6746852b0f43a6a304a49608",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -4567,7 +4567,7 @@
       "readability": "Current source structure and prior editorial expansion reviewed; rendered inspection pending.",
       "integration": "12 wiki occurrences resolve against current tree; no section fragments.",
       "references": "2 distinct external destinations inventoried; publication identity supported by publisher, institutional, research group or conference listing. Comprehensive claim and full-source review pending.",
-      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "presentation": "Pass 157 browser audit reported document overflow at 390px. Pass 160 shortened the suspected wide probability expression without changing the calculation; new browser run and direct inspection pending.",
       "completeness": "Bounded instructional scope addressed with examples, trade-offs and contextual links."
     }
   },
