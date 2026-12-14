@@ -51,8 +51,8 @@
       "examples": "Independently evaluated ten-round and five-round examples and four-round ledger.",
       "verification": "Native Foundry spreadsheet formulas and live eight-row baseline verified previously. For downloadable resource-balance.xlsx (Git blob 5ba041bd08f32af43704704c5943a63a45b65a42), extracted the worksheet XML from the original base64 ZIP payload and checked decompressed length (12375 bytes) and CRC32 (efaf81f6). Executed all 70 original formulas at original cell coordinates in artifact_tool, without relying on cached results. Eight cases passed: default 140/0/10 actual/closing/unmet; surplus 100/40/0; all zero 0/0/0; no income 5/0/15; fractional 13/0/2; negative, missing and text inputs each Check inputs with suppressed ledger and totals. Compared every valid round against an independent ledger. Full XLSX import, formatting and Excel/Google Sheets compatibility not tested.",
       "readability": "Clarified when the balance first falls short and removed repeated partial-payment caveat.",
-      "integration": "Qualified page targets and resource-balance.xlsx source path checked.",
-      "references": "Peachpit book listing (2012), DiGRA original paper (2011), Routledge Game Balance (2021) verified; replaced unavailable publisher URL with verified edition listing. Foundry native sheet has anyone-reader permission; A1:P15 live formulas and values match published walkthrough; eight actions valid, final scrap 11, credits 16, kits 1, extractor 1. Downloadable resource-balance.xlsx formula execution checked separately; presentation and application-specific import behavior remain unverified.",
+      "integration": "Qualified page targets and resource-balance.xlsx source path checked. Pass 196 recheck: source and presentation manifest hashes unchanged; 7 qualified wiki occurrences verified against current tree.",
+      "references": "Peachpit book listing (2012), DiGRA original paper (2011), Routledge Game Balance (2021) verified; replaced unavailable publisher URL with verified edition listing. Foundry native sheet has anyone-reader permission; A1:P15 live formulas and values match published walkthrough; eight actions valid, final scrap 11, credits 16, kits 1, extractor 1. Downloadable resource-balance.xlsx formula execution checked separately; presentation and application-specific import behavior remain unverified. Pass 194 could not reopen the previously verified Routledge edition destination; prior evidence retained, current accessibility unresolved.",
       "presentation": "Direct rendered inspection and workbook display pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Covers introductory deterministic ledger, comparison and limits; linked probability and playtesting topics."
     }
@@ -80,7 +80,7 @@
       "examples": "Recomputed both two-round ledgers, including overflow and unmet demand, and one-round case.",
       "verification": "Recalculated source examples against inspected resourceCapacity ordering; conservation independently checked.",
       "readability": "Clarified that spending-first requests are unmet, not removed resources; source/sink classification qualified by boundary.",
-      "integration": "All qualified source targets verified.",
+      "integration": "All qualified source targets verified. Pass 196 recheck: source and presentation manifest hashes unchanged; 5 qualified wiki occurrences verified against current tree.",
       "references": "Peachpit official 2012 listing and MIT Press Virtual Economies 2014 listing verified; both are publisher destinations, not unauthorized full copies.",
       "presentation": "Direct rendered Mermaid, tables and lab inspection pending. Automated capture manifest from successful CI 669 (artifact 16558971700) reports no page or table-cell overflow at 390, 768, 1440 px; direct review not yet complete.",
       "completeness": "Covers intended accounting task, economic purpose and limitations; inflation separately linked."
@@ -9267,6 +9267,209 @@
       "references": "Publication destinations inventoried in pass 194; full claim-level review pending. Game Balance destination accessibility unresolved.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Bounded scope covers contract and recovery responsibilities, not security architecture."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Character Builds and Specialization.md": {
+    "sha256": "23aebd31574670529879d0a40639fe8574a06d7f5c1d8007beb61b8a73d1a581",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes expression, specialization and optimization.",
+      "depth": "Activity distribution, combination effects, supporting conditions and mandatory encounters.",
+      "application": "Compare solo, paired and separated encounters and weighted activity mix.",
+      "examples": "Duelist averages 45,60,75 seconds at 75,50,25 percent single-target; tie at two thirds.",
+      "verification": "Selected arithmetic checked; representative build and participant evidence pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "11 wiki occurrences checked against pinned note paths, including 2 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no external publication claims. Project spreadsheet is a practical resource, not a publication.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Progression Curves and Gates.md": {
+    "sha256": "5e157bf29837f33b0d36e92774d1e4d96baf6e64c3bf0c573571bf922090493d",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes incremental and cumulative costs, affordability and completion feasibility.",
+      "depth": "Growth, gates, carryover, milestones and irreversible decisions.",
+      "application": "Compare progression route tool and cumulative earning timeline.",
+      "examples": "Costs 10,20,30 with eight per activity yield milestones 2,4,8; reset rule takes nine.",
+      "verification": "Arithmetic checked; representative progression routes and participant evidence pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "10 wiki occurrences checked against pinned note paths, including 2 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Official publication destinations inventoried in pass 194; comprehensive claim-level verification pending. Game Balance accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Reward Design and Incentives.md": {
+    "sha256": "20ab1c6e65c29ee96fa2ac4105ed3f9781efb40d7c43bcd727659c520c9e27c9",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes expected reward, distribution, recovery risk and player motivation.",
+      "depth": "Activity cost, incentives, role contribution, conditional choices and random outcomes.",
+      "application": "Use Reward Distribution Explorer and compare actual recovery thresholds.",
+      "examples": "Four guaranteed versus zero/eight equiprobable has equal mean but 100 versus 50 percent one-activity recovery.",
+      "verification": "520 bounded probability cases checked in pass 193; CI and actual player behavior pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "13 wiki occurrences checked against pinned note paths, including 3 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Official publication destinations inventoried in pass 194; comprehensive claim-level verification pending. Game Balance accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management.md": {
+    "sha256": "baead651aa815983adc211201bdffe43f1ae50f12419f18659655f24506a6917",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes meaningful competing uses from inaccessible recovery and unwinnable states.",
+      "depth": "Conditional supply, route-dependent reserves and explicit failure rules.",
+      "application": "Compare bridge open/closed and inspect reachable recovery routes.",
+      "examples": "Five fuel at destination, two spent leaves three; guaranteed reserve four allows only one optional spend.",
+      "verification": "Arithmetic checked; representative route and player comprehension pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned note paths, including 1 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Official publication destinations inventoried in pass 194; comprehensive claim-level verification pending. ",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Upgrade Systems.md": {
+    "sha256": "4567fb0e64b8957870736f8bc4f9d2273e738306a55ca10f1d241cde8774c66e",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes nominal gains, payback, affordability and action opportunity cost.",
+      "depth": "Stacking, commitment, mastery, finite horizons and installation time.",
+      "application": "Compare investment horizon tool, Salvage Station and installation fixture.",
+      "examples": "9(n-1)-12 versus 5n gives first ahead at six turns; four/five/six yield 15/24/33.",
+      "verification": "Arithmetic checked; representative upgrade decisions and participant evidence pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "8 wiki occurrences checked against pinned note paths, including 2 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Official publication destinations inventoried in pass 194; comprehensive claim-level verification pending. Game Balance accessibility unresolved.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Responsible Monetization Design.md": {
+    "sha256": "87d5a3bf4195e5f378b1f10e9d28f3edf36f24ed54ac91d6f01711e80330c1aa",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes game resources from actual purchases and informed consent.",
+      "depth": "Clear entitlement, cancellation, age safeguards, failures and specialist compliance ownership.",
+      "application": "Review partial-balance cosmetic offer and failure/cancellation paths.",
+      "examples": "200+500-600 leaves 100 tokens; no actual monetary price assumed.",
+      "verification": "Arithmetic checked; actual purchase paths, applicable requirements and user testing pending.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "2 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Official publication destinations inventoried in pass 194; comprehensive claim-level verification pending. ",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise.md": {
+    "sha256": "fc3b07adf19be0d17897938664648bc0b503072bd6a807269d6a03372ac51a17",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes completed-round stock, pre-action income, legal histories and human strategy.",
+      "depth": "Eight-shift contract, fixed action rules, investment alternatives and end-state enumeration.",
+      "application": "Play Foundry Dispatch, undo and compare variants; spreadsheet and written fallback retained.",
+      "examples": "Original 310 states/19236 histories/2004 winning; reduced income 165/4323/81; higher threshold one winning state/28 histories.",
+      "verification": "Pass 193 enumeration reproduced; CI and participant evidence pending. Spreadsheet sharing not rechecked this pass.",
+      "readability": "Source headings, examples and instructional sections reviewed; rendered readability pending.",
+      "integration": "6 wiki occurrences checked against pinned note paths, including 0 section occurrences checked against exact headings in preceding validation batch. Rendered navigation pending.",
+      "references": "Original instructional examples and internal links; no external publication claims. Project spreadsheet is a practical resource, not a publication.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded chapter scope includes practical application, examples and limitations."
     }
   }
 }

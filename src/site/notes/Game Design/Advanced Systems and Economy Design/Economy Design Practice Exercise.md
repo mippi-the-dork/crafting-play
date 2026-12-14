@@ -188,4 +188,4 @@ foundry-dispatch
 
 The scrap display includes income for the next uncompleted shift, while the written tables show completed-shift stock. The eighth-shift result contains no extra income. Choose one valid action, undo a shift to compare alternatives, or inspect continuation analysis. Disabled actions cannot commit. Select reduced income or the higher credit requirement to compare the existing variants. Reset returns to the original contract. The original spreadsheet and worked tables remain available.
 
-The original contract has 19 contract-meeting final states reached by 2,004 histories. At 24 credits, 1 final states and 28 histories meet the requirement, including 0 histories with an installed extractor. These are counts of legal histories, not estimates of human success rates.
+The original contract has 19 contract-meeting final states reached by 2,004 histories. At 24 credits, one final state and 28 histories meet the requirement. None of those histories installs the extractor. These are counts of legal histories, not estimates of human success rates.

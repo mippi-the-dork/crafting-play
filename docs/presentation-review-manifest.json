@@ -4164,6 +4164,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Character Builds and Specialization.md",
+      "sha256": "23aebd31574670529879d0a40639fe8574a06d7f5c1d8007beb61b8a73d1a581",
+      "url": "/game-design/advanced-systems-and-economy-design/character-builds-and-specialization/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Progression Curves and Gates.md",
+      "sha256": "5e157bf29837f33b0d36e92774d1e4d96baf6e64c3bf0c573571bf922090493d",
+      "url": "/game-design/advanced-systems-and-economy-design/progression-curves-and-gates/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Reward Design and Incentives.md",
+      "sha256": "20ab1c6e65c29ee96fa2ac4105ed3f9781efb40d7c43bcd727659c520c9e27c9",
+      "url": "/game-design/advanced-systems-and-economy-design/reward-design-and-incentives/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Scarcity and Resource Management.md",
+      "sha256": "baead651aa815983adc211201bdffe43f1ae50f12419f18659655f24506a6917",
+      "url": "/game-design/advanced-systems-and-economy-design/scarcity-and-resource-management/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Upgrade Systems.md",
+      "sha256": "4567fb0e64b8957870736f8bc4f9d2273e738306a55ca10f1d241cde8774c66e",
+      "url": "/game-design/advanced-systems-and-economy-design/upgrade-systems/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Responsible Monetization Design.md",
+      "sha256": "87d5a3bf4195e5f378b1f10e9d28f3edf36f24ed54ac91d6f01711e80330c1aa",
+      "url": "/game-design/advanced-systems-and-economy-design/responsible-monetization-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Advanced Systems and Economy Design/Economy Design Practice Exercise.md",
+      "sha256": "fc3b07adf19be0d17897938664648bc0b503072bd6a807269d6a03372ac51a17",
+      "url": "/game-design/advanced-systems-and-economy-design/economy-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
