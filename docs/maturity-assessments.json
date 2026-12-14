@@ -7151,5 +7151,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
     }
+  },
+  "Game Design/Live Game Design and Operations/Returning Players and Catch-Up.md": {
+    "sha256": "293aadd2ccaae27217d2b77a133b92940d44863f0245cad16af9f28198caee28",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates equipment strength, admission, understanding and temporary assistance; respects durable ownership.",
+      "depth": "Saved-account fixtures, reentry paths, reversible loadout choices, optional learning and available time.",
+      "application": "Compare missing permit, obsolete tool and known-mechanic fixtures; test interrupted refresher and friend joining midway.",
+      "examples": "Six-minute practice plus twenty-minute expedition exceeds ten-minute shared availability; temporary strength 70 does not replace permanent gear.",
+      "verification": "Pass 162 arithmetic and dependency reasoning; actual saved-state migration, accessibility and participant behavior pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Metrics and Telemetry.md": {
+    "sha256": "2144e73384dbae697b3419a4d7490bf7cef26eae566aab09b91c08061eede7ce",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes attempts, authoritative outcomes, event identity, account/attempt units, and occurrence versus arrival.",
+      "depth": "Event contract, deduplication, missing links, denominator selection and revised reports.",
+      "application": "Construct raw-event and eligible-account spreadsheet tabs; compare linked finishes and unmatched events; test conflicting identities.",
+      "examples": "Five eligible accounts, three with observed starts, two linked finishes, one unmatched finish; Monday count revises from one to two.",
+      "verification": "Pass 162 record-count fixture; actual event delivery, spreadsheet execution and pipeline correctness pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "12 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Experimentation and Guardrails.md": {
+    "sha256": "32471ecc937f9a32209c2dd0b988162d9ed78ab56fb3ea95d17d9daa5ce8db60",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes randomized assignment from before/after comparison, exposure selection and shared interference.",
+      "depth": "Predeclared hypothesis, observation window, safety stops, uncertainty, assignment units and recovery.",
+      "application": "Complete experiment planning worksheet and compare individual versus pair assignment with shared markers.",
+      "examples": "Twenty pairs: five AA, ten AB, five BB; half of each assigned group shares activity with the other version.",
+      "verification": "Pass 162 allocation arithmetic; actual causal inference, sample-size and interference analysis require specialist review.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact headings.",
+      "references": "1 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Economy Tuning.md": {
+    "sha256": "4d5e9e08b8a34482385c8c03c67e110ad45f6ebe3e12f3d6a5a19dfa51b0e7db",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes currency supply from market prices and requested sinks from affordable committed spending.",
+      "depth": "Flow and balance distribution, temporary inflow, repeated spending constraints and timing.",
+      "application": "Build account-level tuning sheet and compare extra grant before versus after purchase attempts.",
+      "examples": "Three wallets close at 10/5/45 baseline versus 0/10/50 with prior bonus; closing supply stays 60.",
+      "verification": "Pass 163 ledger arithmetic; actual demand, price behavior, transaction concurrency and spreadsheet execution pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Balance Changes and Player Trust.md": {
+    "sha256": "c636889326e167587a65fed0488a17d469a7862338e54d4fc74e7b9c47a26eb4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes numerical changes from experienced hit breakpoints, attack timing and build investment.",
+      "depth": "Role preservation, alternative parameter changes, refund/respec and competitive fairness.",
+      "application": "Compare weapon variants against exposed intervals, different attack phases and existing upgrade investments.",
+      "examples": "8 damage per 0.2s and 10 per 0.25s both yield 40 ideal DPS but different interrupt opportunities.",
+      "verification": "Pass 163 arithmetic and timing fixtures; real combat behavior, input phase, player investment and approved refund transaction pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Live Configuration and Event Authoring.md": {
+    "sha256": "7dc6db07c937325f108b8d08b072a7d7462354159bbd276bee442d4d8dc241e1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes per-field validation from effective inherited values, overlapping windows and combined grant budgets.",
+      "depth": "Draft validation, revision identity, references, compatibility, claim deadlines, precedence and explicit zero.",
+      "application": "Construct numeric draft validator and resolve regional inherited completion limits before approval.",
+      "examples": "Base 5×6=30 valid; inherited regional 8×6=48 exceeds 40; explicit cap four or reward six fits.",
+      "verification": "Pass 163 inheritance and arithmetic fixtures; actual runtime parity, concurrent editing, permissions and spreadsheet execution pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "9 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact headings.",
+      "references": "2 distinct external URLs inventoried; pass 166 reports official destinations, but comprehensive source-claim review remains pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
+  },
+  "Game Design/Live Game Design and Operations/Feature Rollouts and Compatibility.md": {
+    "sha256": "c2af9663fce7cdcd86efccea55051770c7a81139cf6074af6ef9f1cdd04323c4",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes entry flag, compatible client, captured rule revision, saved ownership and recovery.",
+      "depth": "Versioned release, rule lifetime, old saves, downgrade and expiry policy.",
+      "application": "Complete release-boundary worksheet and test reconnect, closure and removal of old implementation.",
+      "examples": "Build A supports revision 1; B supports both. Disabling revision 2 entry leaves accepted revision 2 commitments on supported client.",
+      "verification": "Pass 163 policy review; actual compatibility matrix, network ordering, migration and recovery implementation pending.",
+      "readability": "Source structure, examples and instructional tables reviewed; direct rendered inspection pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 3 section-fragment occurrences match exact headings.",
+      "references": "No named external source identified in chapter; original instructional examples and internal links.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope addressed with application, examples and trade-offs."
+    }
   }
 }
