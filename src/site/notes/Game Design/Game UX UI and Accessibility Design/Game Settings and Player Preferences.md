@@ -103,3 +103,11 @@ Test failure to apply B, loss of input during the preview and restarting the gam
 Keep unrelated preferences intact. Confirming a display change should not reset text size, input mappings or motion accommodations. A preview time limit is itself an interaction requirement and must be evaluated with accessibility specialists.
 
 See [[Game Design/Game UX UI and Accessibility Design/Error Prevention and Recovery|Error Prevention and Recovery]] for recovery from failed changes and [[Game Design/Game UX UI and Accessibility Design/Accessibility Design and Accommodations|Accessibility Design and Accommodations]] for accessible confirmation and recovery.
+
+## Interactive exercise: Settings preview lifecycle
+
+```play-lab
+settings-preview
+```
+
+Request mode B, then explicitly resolve application. The fifteen-second window starts only after successful application. Advance time one second at a time; compare confirmation at fourteen seconds with expiry at fifteen. Cancel, fail application and restart before or after confirmation. This uses simulated time, not actual display settings or operating-system persistence. Reset restores the original fixture.

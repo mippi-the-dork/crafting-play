@@ -37,6 +37,14 @@ When Confirm opens, focus starts on Cancel. The dialog identifies the inspected 
 
 For this exercise we deliberately use a confirmation even though equipment is reversible. In a real game, the added interaction cost might not be justified. Compare with immediate equipment changes and an undo option when evaluating that decision.
 
+## Interactive exercise: Equipment Bench
+
+```play-lab
+equipment-bench
+```
+
+Use the four abstract action buttons to reproduce the original interaction trace. Confirm mode starts on Cancel; the immediate variant commits on the available item's Detail action. Changing policy restarts the exercise. The displayed focus is logical selection, not actual controller or keyboard focus. Input count includes attempted boundary actions. Reset restores the original confirmation policy and starting equipment.
+
 ## Test the flow
 
 | Goal | Input sequence from initial state | Expected result |

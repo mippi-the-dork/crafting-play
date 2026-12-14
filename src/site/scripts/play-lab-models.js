@@ -65,6 +65,8 @@
     "focus-restoration": "Focus restoration",
     "harbor-crew": "Harbor Crew",
     "harbor-festival": "Harbor Festival",
+    "settings-preview": "Settings preview lifecycle",
+    "equipment-bench": "Equipment Bench",
     "workflow-cost": "Workflow cost comparison"
   });
   const places = Object.freeze({ C: ["F"], F: ["C","W","R"], W: ["F","R"], R: ["F","W","E"], E: [] });
@@ -386,5 +388,33 @@
     const grants=s.grants.slice();grants[k]=recovery?10:s.revision===2?15:10;return {...s,grants};
   }
   function festivalSummary(s){const balances=[0,1,2].map(i=>20+s.grants[i*2]+s.grants[i*2+1]);return {balances,total:balances.reduce((a,b)=>a+b,0),settled:s.grants.filter(Boolean).length,excess:s.grants.reduce((a,b)=>a+Math.max(0,b-10),0)};}
-  return Object.freeze({ festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
+function previewStart(){return {confirmed:"A",effective:"A",phase:"idle",remaining:0};}
+function previewStep(s,action){
+ if(action==="restart")return {...s,effective:s.confirmed,phase:"idle",remaining:0};
+ if(action==="request"&&s.phase==="idle"&&s.confirmed==="A")return {...s,phase:"applying"};
+ if(s.phase==="applying"){if(action==="applied")return {...s,effective:"B",phase:"preview",remaining:15};if(action==="fail"||action==="cancel")return {...s,phase:"idle"};return s;}
+ if(s.phase!=="preview")return s;
+ if(action==="confirm")return {...s,confirmed:s.effective,phase:"idle",remaining:0};
+ if(action==="cancel"||action==="expire"||(action==="tick"&&s.remaining===1))return {...s,effective:s.confirmed,phase:"idle",remaining:0};
+ if(action==="tick")return {...s,remaining:s.remaining-1};
+ return s;
+}
+function benchStart(immediate=false){return {immediate,screen:"List",item:0,equipped:0,choice:0};}
+function benchStep(s,action){
+ if(!["Next","Previous","Activate","Back"].includes(action)||s.screen==="Closed")return s;
+ if(s.screen==="List"){
+  if(action==="Next"||action==="Previous")return {...s,item:Math.max(0,Math.min(2,s.item+(action==="Next"?1:-1)))};
+  if(action==="Activate")return {...s,screen:"Detail"};
+  return {...s,screen:"Closed",item:null,choice:0};
+ }
+ if(s.screen==="Detail"){
+  if(action==="Back")return {...s,screen:"List"};
+  if(action!=="Activate"||s.item===2||s.item===s.equipped)return s;
+  return s.immediate?{...s,screen:"List",equipped:s.item}:{...s,screen:"Confirm",choice:0};
+ }
+ if(action==="Next"||action==="Previous")return {...s,choice:action==="Next"?1:0};
+ if(action==="Back"||s.choice===0)return {...s,screen:"Detail",choice:0};
+ return {...s,screen:"List",equipped:s.item,choice:0};
+}
+  return Object.freeze({ previewStart,previewStep,benchStart,benchStep,festivalStart,festivalStep,festivalSummary,harborStart,harborStep,undoStart,undoStep,focusRestore,workflowCost,gridStart,gridActions,gridStep,gridGoal,gridMastery,gridAnalysis,twinStart,twinActions,twinStep,twinGoal,twinMastery,twinAnalysis,branchWatchStart,branchWatchVisible,branchWatchActions,branchWatchStep,branchWatchGoal,branchWatchMastery,branchWatchAnalysis,contractStart,contractActions,contractStep,contractGoal,contractMastery,contractAnalysis,freightStart,freightStep,freightGoal,freightMastery,freightAnalysis,workshopPlan,workshopStart,workshopActions,workshopStep,workshopGoal,workshopMastery,workshopAnalysis,circuitStart,circuitActions,circuitStep,circuitGoal,circuitMastery,circuitAnalysis,bridgeStart,bridgeActions,bridgeStep,bridgeGoal,bridgeMastery,bridgeAnalysis,cargoCapacity,watchVisible,watchStart,watchActions,watchStep,watchGoal,watchMastery,watchAnalysis,salvageStart,salvageActions,salvageStep,salvageGoal,salvageMastery,salvageAnalysis,cargoStart,cargoStep,cargoGoal,cargoMastery,cargoAnalysis,actionEconomyStart,actionEconomyActions,actionEconomyStep,awarenessStep,expeditionStart,expeditionActions,expeditionStep,expeditionForecast,correctiveEconomy,seasonalAllowance,directorStep,directorLifetimeStep,transactionStep,eligibleWeights,encounterResponses,progressionStart,progressionActions,progressionAction,progressionCanFinish,transferAnswer,constraintPaths,coordination,playtestInterpretation,clueKnowledge,traversalExposure,branchConvergence,sensorFrequency,damageBreakpoints,cohortMix,authoringValidation,questDependencies,resourceCapacity,effectStacking,transitionPriority,waveTrigger,upgradePayback,cueBudget,projection,falloff,halfLife,approach,clues,investment,threshold,reinforcing,signalBench,missingOutcomes,switchStart,switchGoal,switchActions,switchAction,switchRemaining,annexStart,annexActions,annexAction,annexWins,labs,places,names,routeStart,routeAction,shortestRoute,relayStart,relayAction,attackPhase,weights,ticket,sample,economy,benefit,effectiveHealth,stopping,directional,interpolate });
 });

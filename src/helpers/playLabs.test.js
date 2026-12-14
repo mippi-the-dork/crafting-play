@@ -386,3 +386,20 @@ describe("Harbor Festival",()=>{
   s=M.festivalStep(s,"recover",1,1);expect(M.festivalSummary(s).balances).toEqual([20,30,20]);
  });
 });
+
+describe("UX interaction fixtures",()=>{
+ it("enumerates Equipment Bench configurations and preview boundaries",()=>{
+ const verify=function verifyUx(M,assert){
+ let checks=0;const check=(a,b)=>{checks++;assert(a,b);};
+ for(const immediate of [false,true]){
+ const initial=M.benchStart(immediate),queue=[initial],seen=new Set(),actions=["Next","Previous","Activate","Back"];let pairs=0;
+ while(queue.length){const s=queue.shift(),k=JSON.stringify(s);if(seen.has(k))continue;seen.add(k);for(const a of actions){pairs++;const n=M.benchStep(s,a);check(n.equipped!==2,true);const canChange=a==="Activate"&&(immediate?s.screen==="Detail"&&s.item!==2&&s.item!==s.equipped:s.screen==="Confirm"&&s.choice===1);check(n.equipped!==s.equipped,canChange);if(s.screen==="Closed")check(n,s);queue.push(n);}}
+ check(seen.size,immediate?14:18);check(pairs,immediate?56:72);
+ let s=initial;for(const a of immediate?["Next","Activate","Activate"]:["Next","Activate","Activate","Next","Activate"])s=M.benchStep(s,a);check([s.screen,s.equipped],["List",1]);
+ }
+ for(let t=0;t<=15;t++){let s=M.previewStart();s=M.previewStep(s,"request");check(s.remaining,0);check(M.previewStep(s,"tick"),s);s=M.previewStep(s,"applied");for(let i=0;i<t;i++)s=M.previewStep(s,"tick");check(s.phase,t===15?"idle":"preview");check(M.previewStep(s,"confirm").confirmed,t===15?"A":"B");check(M.previewStep(s,"restart").effective,"A");}
+ let s=M.previewStep(M.previewStart(),"request");check(M.previewStep(s,"fail"),M.previewStart());s=M.previewStep(s,"applied");check(M.previewStep(s,"cancel"),M.previewStart());s=M.previewStep(s,"confirm");check(M.previewStep(s,"restart").effective,"B");return checks;
+};
+ expect(verify(M,(a,b)=>expect(a).toEqual(b))).toBe(361);
+ });
+});
