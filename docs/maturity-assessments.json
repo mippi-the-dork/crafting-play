@@ -6542,5 +6542,208 @@
       "presentation": "Direct rendered inspection pending; source-hash-bound capture requested.",
       "completeness": "Whole-party role assignment and production search evaluation need further instructional coverage."
     }
+  },
+  "Game Design/Social and Community Systems Design/Mentorship and Helping Systems.md": {
+    "sha256": "ab3ec44286b19c7684202074e0f816474490630e96faec7b33469da798d45509",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes requested assistance, authorized action and independent learning.",
+      "depth": "Direction, explanation, demonstration and delegated completion retain different decisions.",
+      "application": "Compare requested help with delivered help and test transfer to a different arrangement.",
+      "examples": "Three-control pressure puzzle and revocable assistance examples.",
+      "verification": "Pass 151 policy fixture; actual independent learning, accessibility supports, permission enforcement and incentives pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "12 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Party Formation and Group Continuity.md": {
+    "sha256": "1ffbb52bcfb470a890972d63390f09122f757f4ef81a6bec734a15588d32f075",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates membership, proposal revision, readiness and activity admission.",
+      "depth": "Reconnect reservations, stale confirmations, replacement and membership changes.",
+      "application": "Trace revision changes and simultaneous reconnect/replacement requests.",
+      "examples": "60-second admission cutoff versus 90-second reservation; return at 75 seconds.",
+      "verification": "Pass 151 boundary checks; actual authoritative concurrency, reconnect and reward persistence pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Reporting Moderation and Appeals.md": {
+    "sha256": "5b1afc1a4dbb3dcf702119b0286259608f2e912d8eaefc5d1fea1d44e4d87b4a",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes receipt, review, enforcement, appeal and independent personal protection.",
+      "depth": "Evidence access, disclosure, correction propagation and independent restrictions.",
+      "application": "Test duplicate submissions and overturned decisions with synthetic accounts.",
+      "examples": "Case A ranked restriction lifted while case B chat restriction and personal block persist.",
+      "verification": "Pass 153 policy fixture; actual evidence protection, enforcement and specialist approval pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Reputation and Commendation Systems.md": {
+    "sha256": "f5a7b6a96badbe4ed0ed45ad958cc3aafe56ad9c07552e87f5d1375413497319",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes recognition totals, opportunity rates, sender breadth and conduct.",
+      "depth": "Unequal exposure, optional appreciation, incentives and repeat relationships.",
+      "application": "Compare recurring pairs and rotating groups without treating repetition as misconduct.",
+      "examples": "Twelve thanks from one versus twelve senders; largest share 100% versus 8.3%.",
+      "verification": "Pass 152 arithmetic checks; actual social pressure, recognition access and incentive behavior pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty.md": {
+    "sha256": "8e69d5bab6697dccb5cd4c1dc4532d38d8dca1a332fd4371a871b34aacf64d0b",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates rating, uncertainty, rank, calibration and experience suitability.",
+      "depth": "Toy Elo updates, beta uncertainty, Brier score and conditional calibration.",
+      "application": "Evaluate held-out predictions and compare population conditions.",
+      "examples": "60% aggregate versus 80% and 40% conditional observations; synthetic examples explicitly bounded.",
+      "verification": "Pass 153 arithmetic checks; actual production rating model, sample independence and calibration pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "10 wiki occurrences resolve against pinned source revision; 1 section-fragment occurrences match exact source headings.",
+      "references": "2 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Affordances and Consent.md": {
+    "sha256": "3a307e84320dbeec7498c243d47d9130f4e82b811d78afe759e29e57de60f242",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates invitation, action authorization, revocation and information disclosure.",
+      "depth": "Scoped permissions, competing offers, audience changes and committed consequences.",
+      "application": "Trace delayed action, revoked access and changed audience under example policies.",
+      "examples": "Private exhibition entry does not authorize public attendance disclosure or comments.",
+      "verification": "Pass 150 policy fixture; actual authorization, privacy enforcement and specialist review pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "11 wiki occurrences resolve against pinned source revision; 2 section-fragment occurrences match exact source headings.",
+      "references": "1 distinct external URLs inventoried; independent destination and source-claim review pending.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
+  },
+  "Game Design/Social and Community Systems Design/Social Design Practice Exercise.md": {
+    "sha256": "045a79f4c59015cbacb992f88823e8c45403ef2aa51ab69a57e07f6aa970bb01",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates accepted contribution, voluntary assistance, closure and earned tokens.",
+      "depth": "Two/three contributor variants, departure, incomplete closure and written permission conflicts.",
+      "application": "Interactive Harbor Crew plus paper enumeration and recovery alternatives.",
+      "examples": "162 paper histories; 215 reachable implementation states and 3440 independent comparisons.",
+      "verification": "Pass 155 exact model functions checked against independent reference; Pass 157 CI automated tests and build succeeded. Browser interaction, accessibility, written help/block contracts and network enforcement remain pending.",
+      "readability": "Source headings, tables and instructional examples inspected; direct rendered review pending.",
+      "integration": "12 wiki occurrences resolve against pinned source revision; 0 section-fragment occurrences match exact source headings.",
+      "references": "No named external reference identified; original instructional material.",
+      "presentation": "Direct rendered inspection pending; source-hash-bound capture requested. Prior CI browser audit failed elsewhere; not a presentation approval.",
+      "completeness": "Bounded instructional scope addressed with examples, application and trade-offs."
+    }
   }
 }

@@ -2942,6 +2942,97 @@
         "keyboard focus and labels where applicable",
         "download and link context"
       ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Mentorship and Helping Systems.md",
+      "sha256": "ab3ec44286b19c7684202074e0f816474490630e96faec7b33469da798d45509",
+      "url": "/game-design/social-and-community-systems-design/mentorship-and-helping-systems/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Party Formation and Group Continuity.md",
+      "sha256": "1ffbb52bcfb470a890972d63390f09122f757f4ef81a6bec734a15588d32f075",
+      "url": "/game-design/social-and-community-systems-design/party-formation-and-group-continuity/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Reporting Moderation and Appeals.md",
+      "sha256": "5b1afc1a4dbb3dcf702119b0286259608f2e912d8eaefc5d1fea1d44e4d87b4a",
+      "url": "/game-design/social-and-community-systems-design/reporting-moderation-and-appeals/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Reputation and Commendation Systems.md",
+      "sha256": "f5a7b6a96badbe4ed0ed45ad958cc3aafe56ad9c07552e87f5d1375413497319",
+      "url": "/game-design/social-and-community-systems-design/reputation-and-commendation-systems/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Skill Ratings and Uncertainty.md",
+      "sha256": "8e69d5bab6697dccb5cd4c1dc4532d38d8dca1a332fd4371a871b34aacf64d0b",
+      "url": "/game-design/social-and-community-systems-design/skill-ratings-and-uncertainty/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Affordances and Consent.md",
+      "sha256": "3a307e84320dbeec7498c243d47d9130f4e82b811d78afe759e29e57de60f242",
+      "url": "/game-design/social-and-community-systems-design/social-affordances-and-consent/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Social and Community Systems Design/Social Design Practice Exercise.md",
+      "sha256": "045a79f4c59015cbacb992f88823e8c45403ef2aa51ab69a57e07f6aa970bb01",
+      "url": "/game-design/social-and-community-systems-design/social-design-practice-exercise/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
     }
   ]
 }
