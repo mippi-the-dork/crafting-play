@@ -146,3 +146,7 @@ Inventoried all 13 chapters. Four initially contained five named external attrib
 - https://dev.epicgames.com/documentation/unreal-engine/introduction-to-performance-profiling-and-configuration-in-unreal-engine
 - https://dev.epicgames.com/documentation/unreal-engine/blueprint-debugging-example-in-unreal-engine
 - https://dev.epicgames.com/documentation/unreal-engine/automation-test-framework-in-unreal-engine
+
+## Technical Game Design hub correction, pass 183
+
+Linked the missed hub attribution to the two existing Epic Blueprint/C++ destinations from pass 181 (historical UE4.27 and UE5 companion). Final inventory: 10 reference-bearing chapters, three original-material chapters, 13 external link occurrences across 11 unique destinations. No new external destination or comprehensive source-claim approval.

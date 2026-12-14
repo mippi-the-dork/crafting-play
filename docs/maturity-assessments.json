@@ -8052,7 +8052,7 @@
     }
   },
   "Game Design/Technical Game Design/Technical Game Design.md": {
-    "sha256": "eb5f2d2aa80dced6ae2f3988bfb5cf2d891aeeda43a5e0b48b24723925bdf13b",
+    "sha256": "697783568b3540ffb65b0fb197259ee5031288e152c258e1e4545645899ad800",
     "reviewer": "ChatGPT (assisted editorial source review)",
     "stage": "In Progress",
     "checks": {
@@ -8075,7 +8075,7 @@
       "verification": "Source-level review and selected illustrative checks only; comprehensive independent verification and actual runtime testing pending.",
       "readability": "Source structure, headings and recent instructional fixtures reviewed; rendered readability pending.",
       "integration": "35 wiki occurrences verified against current note paths, including 5 exact section headings. Rendered navigation pending.",
-      "references": "Existing unlinked Epic Balancing Blueprint and C++ attribution found during assessment; reference reconciliation remains incomplete for this hub.",
+      "references": "Missed attribution linked to the same historical UE4.27 and UE5 companion destinations recorded in pass 181; comprehensive source-claim review remains pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Study path explicitly anticipates more specialized techniques and production case studies."
     }
@@ -8252,6 +8252,180 @@
       "references": "External reference present; comprehensive source-claim verification pending.",
       "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
       "completeness": "Current save contract scope includes old saves and interrupted operations."
+    }
+  },
+  "Game Design/Technical Game Design/Visual Scripting and Gameplay Logic.md": {
+    "sha256": "68c0ffd255d5bd2cccd21ad1ba9384e70c8e4fa6a74f0e9789b90d618cc36a45",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates eligibility queries from committed execution and presentation.",
+      "depth": "Delayed request identity, subscription lifetime, graph responsibilities and read-only previews.",
+      "application": "Test resource changes between query and execution, repeated subscriptions and reward replay.",
+      "examples": "90 health plus 20 capped at 100; one battery spent; subscription rewards 1,1,2; two tokens reduced to one.",
+      "verification": "Actual graph execution, subscription removal and runtime ordering pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "10 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Named source linked in pass 181; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Technical Game Design/Reusable Gameplay Components and Patterns.md": {
+    "sha256": "33e35ae639280cefa509397b0529e50f4b239ae29004a832311d37d65f0306b1",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates shared definition, variation points and mutable per-instance state.",
+      "depth": "Composition trade-offs, compatibility, authoring validation and default migration.",
+      "application": "Test two stations, configuration changes and repeatable reward combinations.",
+      "examples": "Three charges each; after use A=2 and B=3; changing defaults is not necessarily refill.",
+      "verification": "Actual component combinations, validation and persisted instance behavior pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "11 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Named source linked in pass 181; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Technical Game Design/Debugging Gameplay Behavior.md": {
+    "sha256": "7f70b692b00712d1808b8f364bb3fa58faf1ce87105942562d711f16134b50b2",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes observed symptom from first incorrect fact.",
+      "depth": "Trace comparison, controlled substitution, activation identity and minimal reproductions.",
+      "application": "Record expected and actual outcomes, retain original and reduced reproductions.",
+      "examples": "One-hit-per-activation trace gives cumulative 0,1,1,1,2; final total alone is insufficient.",
+      "verification": "Actual debugger sessions and timing-sensitive reproductions pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "12 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Named source linked in pass 181; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Technical Game Design/Technical Prototyping and Feature Hardening.md": {
+    "sha256": "e2da03d586931afb25e25a5f997db8a28b616ae75dfd317f90b4e060214dd935",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes exploratory prototype from supported production feature.",
+      "depth": "Reference behavior preservation, ownership, integration and unsupported configurations.",
+      "application": "Compare crate behavior before and after replacement; test stationary and disappearing teleport targets.",
+      "examples": "Original illustrative fixtures distinguish strict collision rule from adjustable feel target.",
+      "verification": "Representative prototype replacement and integration testing pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "13 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Named source linked in pass 181; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Technical Game Design/Performance-Aware Gameplay Design.md": {
+    "sha256": "4a25f4a4cec8b5d7133e658964453e85d6e2a80cf088aeadd30e30654d39aece",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Pending",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Distinguishes workload counts, measured execution time and decision delay.",
+      "depth": "Peak versus average, sampling bounds, critical path and scheduling trade-offs.",
+      "application": "Build representative burst fixture and profile actual runtime.",
+      "examples": "6 ms every fourth frame averages 1.5 ms; 12+6=18 ms exceeds 16.67 ms; 120*4=480, 120/15=8.",
+      "verification": "Actual profiling, platform budgets and player-facing timing validation pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "11 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Named source linked in pass 181; comprehensive source-claim review pending.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
+    }
+  },
+  "Game Design/Technical Game Design/Technical Design Practice Exercise.md": {
+    "sha256": "f4d9877ba701e1b630848c373b819417ac1cec153cd6c9ccde25b49309111386",
+    "reviewer": "ChatGPT (assisted editorial source review)",
+    "stage": "In Progress",
+    "checks": {
+      "accuracy": "Pass",
+      "depth": "Pass",
+      "application": "Pass",
+      "examples": "Pass",
+      "verification": "Pending",
+      "readability": "Pass",
+      "integration": "Pass",
+      "references": "Not applicable",
+      "presentation": "Pending",
+      "completeness": "Pass"
+    },
+    "evidence": {
+      "accuracy": "Separates command acceptance, state transitions and countdown completion.",
+      "depth": "Baseline, competing requests, restoration, observations and interactive fixture.",
+      "application": "Enumerate reachable states and compare restored and uninterrupted execution.",
+      "examples": "Pass 180 checked 7 states, 28 command pairs, 6 completion and 2 spending cases; 56 competing-command cases specified but not independently executed here.",
+      "verification": "Standalone baseline model checks completed in pass 180; competing-command verification, full CI and actual engine testing pending.",
+      "readability": "Source headings and instructional fixtures reviewed; rendered readability pending.",
+      "integration": "11 wiki occurrences verified against pinned note destinations, including 0 exact headings. Rendered navigation pending.",
+      "references": "Original fictional exercise and internal links; no named external source identified.",
+      "presentation": "Direct rendered review pending; source-hash-bound capture requested.",
+      "completeness": "Bounded instructional scope includes practical application, examples and limitations."
     }
   }
 }

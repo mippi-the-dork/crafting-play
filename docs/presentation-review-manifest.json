@@ -3621,7 +3621,7 @@
     },
     {
       "note": "Game Design/Technical Game Design/Technical Game Design.md",
-      "sha256": "eb5f2d2aa80dced6ae2f3988bfb5cf2d891aeeda43a5e0b48b24723925bdf13b",
+      "sha256": "697783568b3540ffb65b0fb197259ee5031288e152c258e1e4545645899ad800",
       "url": "/game-design/technical-game-design/technical-game-design/index.html",
       "checks": [
         "heading hierarchy",
@@ -3701,6 +3701,84 @@
       "note": "Game Design/Technical Game Design/Game State Across Saves and Sessions.md",
       "sha256": "8cdace8635d3a7f8ce7ea9a7eb9d237b156f4ea1e53870b4294574e3142ac89e",
       "url": "/game-design/technical-game-design/game-state-across-saves-and-sessions/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Visual Scripting and Gameplay Logic.md",
+      "sha256": "68c0ffd255d5bd2cccd21ad1ba9384e70c8e4fa6a74f0e9789b90d618cc36a45",
+      "url": "/game-design/technical-game-design/visual-scripting-and-gameplay-logic/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Reusable Gameplay Components and Patterns.md",
+      "sha256": "33e35ae639280cefa509397b0529e50f4b239ae29004a832311d37d65f0306b1",
+      "url": "/game-design/technical-game-design/reusable-gameplay-components-and-patterns/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Debugging Gameplay Behavior.md",
+      "sha256": "7f70b692b00712d1808b8f364bb3fa58faf1ce87105942562d711f16134b50b2",
+      "url": "/game-design/technical-game-design/debugging-gameplay-behavior/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Technical Prototyping and Feature Hardening.md",
+      "sha256": "e2da03d586931afb25e25a5f997db8a28b616ae75dfd317f90b4e060214dd935",
+      "url": "/game-design/technical-game-design/technical-prototyping-and-feature-hardening/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Performance-Aware Gameplay Design.md",
+      "sha256": "4a25f4a4cec8b5d7133e658964453e85d6e2a80cf088aeadd30e30654d39aece",
+      "url": "/game-design/technical-game-design/performance-aware-gameplay-design/index.html",
+      "checks": [
+        "heading hierarchy",
+        "table and code readability",
+        "diagram and math legibility",
+        "callout contrast",
+        "keyboard focus and labels where applicable",
+        "download and link context"
+      ]
+    },
+    {
+      "note": "Game Design/Technical Game Design/Technical Design Practice Exercise.md",
+      "sha256": "f4d9877ba701e1b630848c373b819417ac1cec153cd6c9ccde25b49309111386",
+      "url": "/game-design/technical-game-design/technical-design-practice-exercise/index.html",
       "checks": [
         "heading hierarchy",
         "table and code readability",
